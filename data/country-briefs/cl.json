@@ -2,97 +2,154 @@
  "cl-crea-una-accion-de-tutela-del-derecho-preferente-18508-04": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d69a7cc2e1f2db4a27d99745ee187850ae84aa9d3d3f05463f1552eb88eac4f6",
+  "content": "ae616af0f678b9526fab5e7ffed0fff1938933349b41e03fd010d3ebaac633bf",
   "generated": "2026-10-11",
   "key": "18508-04",
   "ready": false,
-  "sha": "9ff076ccaf5d024d76cf26869b3c03ed103537dbfb2af9b69bb9c55f82be814e",
+  "sha": "d4f315e46ae54b09a37e207684bb3898f660aa05024646f4f9e7d4aa359316e6",
   "title": "Crea una acción de tutela del derecho preferente de los padres a educar a sus hijos"
  },
  "cl-extiende-el-recurso-de-proteccion-al-derecho-pre-18698-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f8433842ef23bde10dc2e90bb8e3dd87ce0bd49ebeb837afd65cafbacb98ca6e",
+  "content": "90aa5dfba5c4be6a91ec240d9accd0f8533f34adc01fc36a8c3674bb77f76ff9",
   "generated": "2026-10-11",
   "key": "18698-07",
   "ready": false,
-  "sha": "0e324a956491cfb324e8643ff1be120e65d04f1b14875ab29d89bf729e38e997",
+  "sha": "80eb003d23d6134a1c6db8a4cb050b091cc9b818cc493df2c7784d47e5687f0c",
   "title": "Extiende el recurso de protección al derecho preferente y el deber de los padres de educar a sus hijos"
+ },
+ "cl-fortalece-el-ejercicio-del-derecho-preferente-de-18733-04": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "836476b24e42639be0de418198a5cc7a0afd41ef419ba3e555d7056fa2972475",
+  "generated": "2026-10-21",
+  "key": "18733-04",
+  "ready": false,
+  "sha": "c4c2295dea7de723c5a272657fb3a9675ee93770d739fee20a4dc45c110a88b3",
+  "title": "Fortalece el ejercicio del derecho preferente de los padres a educar a sus hijos en el sistema educacional"
  },
  "cl-iniciado-en-mocion-de-los-honorables-senadores-s-18505-06": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "197901c49bbe89d3d126024f892720287096bc613479864527d1d035a10bf330",
+  "content": "14c3d6e948fbb9f907b3bca5bf7283a541429a05257c6fb67886aed31d75131d",
   "generated": "2026-10-11",
   "key": "18505-06",
   "ready": false,
-  "sha": "05229ece88a04c8ed8fc01f227c84830e37016c03ef27122aac8544212bab121",
+  "sha": "e65577079d53e6b105f03afa0cacb6e7fb711640a0d5474125130713ae6f81d5",
   "title": "Iniciado en moción de los Honorables Senadores señor Flores y señoras Astudillo, Núñez y Vodanovic, con la que inician un proyecto de ley, que modifica la ley N° 21.325, de Migración y Extranjería, con el objeto de sancionar penalmente la celebración de matrimonios o acuerdos de unión civil con fines migratorios"
  },
  "cl-modifica-diversos-cuerpos-legales-con-el-objeto-18546-34": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ef30af702c3b1fde381dde5f1c6d5777ee691b05a0361b639a9cfde8bd990a9c",
+  "content": "ab6aeb8cc1377d03632e422002978b693cf8a99d9020609b502b4d07f0658bed",
   "generated": "2026-10-11",
   "key": "18546-34",
   "ready": false,
-  "sha": "dae59baaf10abd76e117d087c79129edd96dbc9592ed874571db847e18c6dcf8",
+  "sha": "6825f7b4f1622192716f95908d2647fe2c56436f267bcf4fc8a86525720060dd",
   "title": "Modifica diversos cuerpos legales, con el objeto de regular la gestación por subrogación altruista"
  },
  "cl-modifica-el-codigo-penal-con-el-objeto-de-tipifi-18572-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4e432869660a25049285ef31e0287712aa59b3d0a11f12efffbe4d775264ab8d",
+  "content": "b40ca15f0f5d8a954068ed803659b54a9cfc5badfe5f3c751abe222f7df09b77",
   "generated": "2026-10-11",
   "key": "18572-07",
   "ready": false,
-  "sha": "91537e337036c4bc9b54416e8c23c1f6a989125addad9d8f2597c6d8476b1e6d",
+  "sha": "a649823c6de7b313b7977a9800d9bf83b85e84a822ab6bc374ed4033c3352467",
   "title": "Modifica el Código Penal, con el objeto de tipificar la incitación pública o apología a la explotación, abuso sexual o pornografía infantil, y consagrar una circunstancia agravante en el caso de que la víctima posea una condición de discapacidad o neurodivergencia"
  },
  "cl-modifica-el-codigo-penal-para-incorporar-los-del-18579-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2a321c4950c385961b4d77862b41a46b20cbafecd6e21a254ba66582759ac0ad",
+  "content": "c1a0aea008e4ce3b8c49e8422124d476dee95ee516106a2f4cb952157dc845a9",
   "generated": "2026-10-11",
   "key": "18579-07",
   "ready": false,
-  "sha": "a0917bbf81f50d3eaed234b49671f146397e261e6a3cafef31155ac55be186ce",
+  "sha": "7d69b18345b3515294bd122ae47e6d5c5beddfc0ed8d9c98cf350fc869896211",
   "title": "Modifica el Código Penal, para incorporar los delitos de atentados graves contra la dignidad y la igualdad e incitación pública al odio"
  },
  "cl-modifica-el-codigo-penal-para-sancionar-supuesto-18568-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5720846af72d84587342f684a1a6d3d93ad5b5099350368d6b5aaac8d318008c",
+  "content": "4736f83359c0465876821bfe1be20f9e58ca528c52c751a02d556bf4f1253755",
   "generated": "2026-10-11",
   "key": "18568-07",
   "ready": false,
-  "sha": "207c2e968465f70c237b2ae77a764a0d66aa06059863cd02434355699a6491ba",
+  "sha": "e1cd0e92aa18a8d0aa3d504cf2603b6973025363587c97084858b4c856fa45cf",
   "title": "Modifica el Código Penal para sancionar supuestos de acceso a sustancias o medicamentos abortivos"
  },
  "cl-modifica-la-ley-n-19-638-sobre-constitucion-juri-18540-06": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c78319f189f68c101daf40059b1f27e10b8baecff8072a0e3bac28b7e4a2022f",
+  "content": "2e7f7133da90055f75c58e491ace7a901215e05465e9e1da65ed48b14d22b3f6",
   "generated": "2026-10-11",
   "key": "18540-06",
   "ready": false,
-  "sha": "527f366b10393fa1cf768f9a7c5c484bfc4992166c28e76012f804d4bbfffcb2",
+  "sha": "c26d68c1ae9a8ffba5728b4f4de3b34577e1ab4073de238d2b2b471a1b02471e",
   "title": "Modifica la ley N°19.638, sobre constitución jurídica de las iglesias y organizaciones religiosas, para simplificar la obtención de la personalidad jurídica de las entidades religiosas y garantizar su igualdad de trato ante los órganos del Estado."
+ },
+ "cl-tipifica-como-delito-el-acceso-a-material-pornog-18875-07": {
+  "changelog": [
+   "2026-11-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2e3cb00243e0127b612c95728ca625f73bada1dd45c2a1c719ed204dc3988a83",
+  "generated": "2026-11-19",
+  "key": "18875-07",
+  "ready": false,
+  "sha": "81f4c0274d45c68d8fe4c9978e1db4b138bf325415dc8dff1d66efa3506d66d5",
+  "title": "Tipifica como delito el acceso a material pornográfico infantil"
  }
 }

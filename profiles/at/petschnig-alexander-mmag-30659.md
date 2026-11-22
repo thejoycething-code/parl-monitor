@@ -1,6 +1,6 @@
 # Petschnig Alexander, MMag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 1A Burgenland Nord (B)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -45,11 +56,27 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Mitglied, since 24 October 2024); Finanzausschuss (Mitglied, since 26 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 6 March 2025); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss in ESM-Angelegenheiten (Mitglied, since 24 October 2024); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 21 January 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Estland, Lettland, Litauen (Mitglied); Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2024 |  | 2 (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied Bundesparteipräsidium | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied Bundesparteivorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Burgenland | Landesparteiobmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Finanzamt für Großbetriebe | Fachexperte Fachbereich Innendienst | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 9 July 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

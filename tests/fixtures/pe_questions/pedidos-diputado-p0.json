@@ -1,0 +1,56 @@
+{
+ "code": 200,
+ "status": "success",
+ "data": {
+  "totalItems": 398,
+  "totalPages": 1,
+  "currentPage": 1,
+  "content": [
+   {
+    "numeroPedido": "00398",
+    "pedidoId": 13409,
+    "secuenciaNumeroPedido": "00398/2026",
+    "sumilla": "Requiere opinión técnico-legal sobre el Proyecto de Ley 00407/2026-2031-CD, denominado Ley de asfixia financiera de la extorsión y de protección de las víctimas que denuncian.",
+    "entidad": "SUNAT Superintendencia Nacional de  Aduanas y de Administración Tributaria",
+    "autor": "Marcelo Salazar, José Miguel",
+    "tipoAtencion": "ATENDIDO",
+    "codTipoParl": null,
+    "total": 398
+   },
+   {
+    "numeroPedido": "00397",
+    "pedidoId": 13408,
+    "secuenciaNumeroPedido": "00397/2026",
+    "sumilla": "Requiere opinión técnico-legal sobre el Proyecto de Ley 00407/2026-2031-CD, denominado Ley de asfixia financiera de la extorsión y de protección de las víctimas que denuncian.",
+    "entidad": "Banco Central de Reserva del Perú",
+    "autor": "Marcelo Salazar, José Miguel",
+    "tipoAtencion": "ATENDIDO",
+    "codTipoParl": null,
+    "total": 398
+   },
+   {
+    "numeroPedido": "00396",
+    "pedidoId": 13407,
+    "secuenciaNumeroPedido": "00396/2026",
+    "sumilla": "Requiere opinión técnico-legal sobre el Proyecto de Ley 00407/2026-2031-CD, denominado Ley de asfixia financiera de la extorsión y de protección de las víctimas que denuncian.",
+    "entidad": "Ministerio de Justicia y Derechos Humanos",
+    "autor": "Marcelo Salazar, José Miguel",
+    "tipoAtencion": "ATENDIDO",
+    "codTipoParl": null,
+    "total": 398
+   },
+   {
+    "numeroPedido": "00395",
+    "pedidoId": 13406,
+    "secuenciaNumeroPedido": "00395/2026",
+    "sumilla": "Requiere opinión técnico-legal sobre el Proyecto de Ley 00407/2026-2031-CD, denominado Ley de asfixia financiera de la extorsión y de protección de las víctimas que denuncian.",
+    "entidad": "Superintendencia de Banca, Seguros y AFP",
+    "autor": "Marcelo Salazar, José Miguel",
+    "tipoAtencion": "ATENDIDO",
+    "codTipoParl": null,
+    "total": 398
+   }
+  ]
+ },
+ "timestamp": "2026-10-19T19:13:37.941-05:00"
+}

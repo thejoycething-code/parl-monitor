@@ -1,6 +1,6 @@
 # Andrea Caroni
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** FDP-Liberale; latest seen in the member list
 - **Constituency or region:** Appenzell A.-Rh.
@@ -18,21 +18,30 @@ Group spells, as the source dates them: RL (5 December 2011 to now).
 
 Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 
+## 5CA placement
+
+- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-12; weak (automatic verdict, not signed off)).
+- gender medicine and children (Ständerat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; neutral (spoke, no stance)).
+- marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 3 rest on speech readings.
+
 ## Party history
 
 - Recorded at votes in the store: RL (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Präsident” 49, “Ja” 26, “Nein” 19, “Nicht teilgenommen” 6, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 5, “Nein” 2; assisted dying: “Präsident” 2, “Ja” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 7, “Nein” 6, “Präsident” 1; parental rights and education: “Ja” 1, “Präsident” 1; free speech and civil liberties: “Ja” 7, “Präsident” 4, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Präsident” 42, “Nein” 15, “Ja” 14, “Nicht teilgenommen” 5; prostitution and trafficking: “Ja” 5, “Nein” 2, “Enthaltung” 1.
+Recorded positions (102): “Präsident” 49, “Ja” 27, “Nein” 19, “Nicht teilgenommen” 6, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 5, “Nein” 2; assisted dying: “Präsident” 2, “Ja” 1; sex-based rights: “Ja” 7, “Nein” 6, “Präsident” 1; parental rights and education: “Ja” 1, “Präsident” 1; free speech and civil liberties: “Ja” 7, “Präsident” 4, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Präsident” 42, “Ja” 15, “Nein” 15, “Nicht teilgenommen” 5; prostitution and trafficking: “Ja” 5, “Nein” 2, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 42, against it 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Sep 2026 | Ja | RL (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
-| 24 Sep 2026 | Nein | RL (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | gender medicine and children, sex-based rights, tier 2 |
+| 24 Sep 2026 | Nein | RL (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | sex-based rights, tier 2 |
 | 19 Jun 2026 | Ja | RL (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 4 Jun 2026 | Ja | RL (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 20 Mar 2026 | Ja | RL (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passing the final law that lets married people combine both surnames into a double-barrelled name (read by the free session judge) | marriage and family, tier 1 |
@@ -52,11 +61,18 @@ The latest 20:
 | 23 Sep 2025 | Präsident | RL (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) | marriage and family, tier 1 |
 | 23 Sep 2025 | Präsident | RL (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Mar 2022 | [Zeitgemässes Abstammungsrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223235) | 22.3235 | submitted by | marriage and family, surrogacy and embryology |
+
+## Committees and groups (20)
 
 - **Committees:** Gerichtskommission (Vizepräsident/in); Kommission für Rechtsfragen Ständerat (Präsident/in); Kommission für Wirtschaft und Abgaben Ständerat (Vizepräsident/in); RK-S Subkommission Einen Pacs für die Schweiz (Präsident/in); Staatspolitische Kommission Ständerat (Mitglied).
+- **Cross-party groups:** Auslandschweizer (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Präsident/in); Fair ist anders (Mitglied); Italianità (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Musik PGM (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Lateinamerika (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Schweiz - Vereinte Nationen (Mitglied); Sport (Mitglied); TC Bundeshaus (Präsident/in); Volkskultur & Volksmusik (Mitglied).
 - **Delegations:** Delegation bei der Interparlamentarischen Union (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

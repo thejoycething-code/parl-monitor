@@ -467,3 +467,135 @@ Reader: `src/gov_doc_sources/cl.py` (TAXONOMIES taxonomy-es for Chile), tests `t
 **Measured, live run 16 October 2026** (scratch store): 12 editions back to 2 October (16 pages asked, about 90 s: the host is slow), 165 norms listed, 0 on our ground; 3 laws and one consultation among them.
 
 **Examples (listed, not on our ground)**: "Resolución exenta número 545, de 2026.- Dispone efectuar consulta ciudadana en el marco de la elaboración de..." (regulation_draft, Ministerio de las Culturas, las Artes y el Patrimonio, 15 October); "Resolución exenta número 668, de 2026.- Determina tasas de interés de referencia..." (regulation, Ministerio de Hacienda, 16 October).
+
+## Resolutions and agreements: what the vote is ON (20 October 2026, branch `amendtext-latam`)
+
+The Cámara's open data records a vote on a resolution as "Proyecto de Resolución
+N° 72" and nothing else. On store sha 6875186d5594 that covers 544 such votes and
+56 "Proyecto de Acuerdo" votes, none of them with an area. The text is published
+on www.camara.cl, which answers us with a Cloudflare 403. That is never worked
+around, and Chris is asking the Cámara for access. opendata.camara.cl offers no
+resolutions operation: WSLegislativo, WSSala, WSComun, WSDiputado and WSComision
+were probed, and guessed service names answer an error page.
+
+**The legitimate alternative route: the BCN's session diaries.** The
+Biblioteca del Congreso Nacional publishes every Cámara session diary as linked
+data at datos.bcn.cl/sparql, a documented machine API. datos.bcn.cl's
+robots.txt allows us everything with a Crawl-delay of 10 s, and that delay is
+kept. Each diary is cut into Akoma Ntoso sections:
+- each resolution or agreement has its own section, titled with what it asks and
+  the Cámara's number, e.g. "... (SOLICITUD DE RESOLUCIÓN N° 22)";
+- the Prosecretario reads the title in full, a passage that states what the
+  Cámara resolves or asks;
+- the debate's speeches follow the reading.
+
+`src/amendtext_cl.py` reads all of this in one SPARQL query per sitting day, a
+step of `jobs/cl-weekly.sh` (the GitHub backup runs the same script).
+
+**The link** uses the vote's sitting date plus its kind and number. Exactly one
+top-level section that day must match. An item put without debate has no section
+of its own, so its one reading by number that day is used instead. Since 2026 the
+Cámara calls these items "solicitudes"; its open data still says "Proyecto de".
+
+**The BCN lags weeks behind.** The latest Cámara diary was of 21 July 2026, so a
+vote after the BCN's latest diary waits quietly and is never a gap.
+
+**The purpose** is the reading, from the ask onwards ("en virtud de la cual ...",
+"solicita ..."), with the authors' names skipped. When no reading is found, the
+diary's own heading for the item is used. The speeches are body and only ever
+reach review.
+
+**Mask:** the name of the Comisión de Gobierno Interior, Nacionalidad, Ciudadanía
+y Regionalización is taken out, because its "Nacionalidad" is not about
+nationality (resolution 1.424).
+
+**Measured live on 20 October 2026 (scratch store sha 6875186d5594):**
+
+| Outcome | Votes |
+|---|---|
+| Read | 476 |
+| Gaps | 54: 46 with no section or reading of that number on that day, 8 on days with no Cámara diary at the BCN |
+| Not yet published by the BCN (after 21 July 2026) | 70 |
+| Matched in the text | 79 |
+| Passed the gate, each gaining an area the vote lacked | 4 |
+
+The four newly flagged votes:
+- N° 1.167 (24 July 2024): backs "libertad de expresión" against the censorship
+  of Isabel Allende's books in the US. Area 7.
+- N° 1.363 (4 March 2025): asks for urgency on the bill amending Ley 19.638 on
+  churches and religious organisations. Area 8.
+- N° 1.571 (3 December 2025): asks for an auditorium for religious bands "como
+  expresión del derecho a la libertad de culto". Area 8.
+- N° 1.328 (17 December 2024): asks to close the northern border over
+  "migración irregular". Area 11, hidden.
+
+75 more matches are review only, mostly terms that appear in the speeches.
+
+The full backlog takes about 30 minutes at 10 s a request; the weekly step
+reads what 300 s allow. `jobs/amendtext-backfill.sh` with `AMENDTEXT_CC=cl`
+clears it in one run.
+
+## Resolutions from the Cámara's Open Data (23 October 2026)
+
+(23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies.) The Cámara's
+Unidad de Informática (reply from ofciudad@congreso.cl, 23 October 2026)
+answered Chris's request of 20 October: the website is not for automated
+use; use the Open Data instead. **www.camara.cl is therefore an owner scope
+that admits nothing** (`src/robots_guard.OWNER_SCOPES`): no collector may ask
+it, by any path, on any redirect hop. Its addresses stay in the store as
+links for people.
+
+The Open Data has a resolutions service after all (`WSProyectosResolucion.asmx`,
+not among the services probed on 19 October):
+
+- `retornarProyectosResolucionXAnno?prmAnno=YYYY`: every resolution entered
+  that year, with `Id`, `Numero`, `FechaIngreso`, `Estado` (En trámite,
+  Aprobado, Rechazado, Retirado, Inadmisible), `Materia` and `Periodo` (Id and
+  Nombre). 309 in 2026 on 23 October (numbers 1 to about 200 of 2026-2030 and
+  up to 1.691 of 2022-2026).
+- `retornarProyectoResolucion?prmProyectoResolucionId=N`: one resolution, adding
+  `Autores` (each deputy's Cámara Id, the key of `cl_members` as 'D-<Id>', and
+  their order) and `RespuestasRecibidas` (the oficios answered).
+
+**Numbers are unique per legislative period** (the Cámara's periods run from
+11 March: 2022-2026, 2026-2030), so `cl_resolutions` (src/cl_store.py) keys
+each '<period>:<number>' and a vote finds its resolution by the period of its
+own date (`cl_store.period_for`, `resolution_key`).
+
+**The reader** (`tools/cl_resolutions.py`, a step of jobs/cl-weekly.sh after
+the collector): this year's and last year's lists (two requests), plus up to
+two older years that stored votes still need (a resolution is listed by the
+year it was entered, often the year before its vote), every
+resolution stored with its areas from taxonomy-es (cl) on the materia;
+then the details of those the stored votes name (newest vote first), then
+the newest, at most 40 a run within 180 s; a detail is read again when the
+status changes. 2 s between requests (the client's throttle and the host's).
+`--year` reads an older year.
+
+**For the judge** (`src/vote_context.py`): a Cámara vote on "Proyecto de
+Resolución N° 76" now carries the resolution's materia (a core line, so an
+UNCLEAR answer is offered again under the re-offer rule), its status and its
+authors as the mover. The BCN's diary reading (`src/amendtext_cl.py`) stays
+as the amendment text; it lags weeks behind, the Open Data does not.
+
+**Dry run, 23 October 2026** (store sha 170caa6b833e, read-only; 4 live
+requests in all, of the 20 allowed: the 2026, 2025 and 2024 lists and
+resolution 8875): Chile had 98 UNCLEAR vote verdicts. Only **1** is a vote on a
+numbered resolution (camara-52745, N° 1.363 of 2022-2026, 4 March 2025:
+"Solicita a S. E. el Presidente de la República hacer presente la urgencia en
+la discusión del proyecto de ley que modifica ..." the Ley 19.638 on
+churches); it now gains the materia as a core line and is re-offered. The
+other 97 are bill votes ("Boletín N° ...", 94; a comisión investigadora, an
+"Otros" line, one Senate bill line), which this source does not touch. Of all
+547 stored Cámara resolution votes, the 2024 to 2026 lists find 520 (all of
+2025 and 2026; 136 of 163 in 2024, the rest entered in 2023). 499 resolutions
+listed, 22 with areas on the materia.
+
+
+## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
+
+No legitimate current source answered. www.camara.cl answers a Cloudflare "Attention Required" challenge (403), never worked around; the Senate's `wspublico/sesiones.php` gives each sitting's IDIARIO, but `diariosesion.php` returns an image, the appsenado getDocto route 0 bytes, and the new senado.cl JSON:API has no diario type; diarios exist only up to 23 September (IDIARIO 0 since). BCN's `datos.bcn.cl` has the Diarios de Sesión as Akoma Ntoso XML (SPARQL `bcnres:DiarioDeSesion`, crawl-delay 10 s) but the newest was of 5 August 2026 (eleven weeks behind) and its 2026 files carry no speech markup (`debateSection`/`p` only). A gap.
+
+## Written requests (oficios de fiscalización): blocked (23 October 2026, branch `tier2-pq-secleg`)
+
+The Cámara's oficios de fiscalización and their answers are on www.camara.cl, which answers us with a Cloudflare challenge (403 to the pages; its robots.txt is Cloudflare's managed file); opendata.camara.cl offers no oficios service. Not worked round; Chris's access request to the Cámara covers it. See docs/country-parity-handover.md, "Source the data where we are short".

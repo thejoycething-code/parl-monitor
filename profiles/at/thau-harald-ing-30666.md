@@ -1,6 +1,6 @@
 # Thau Harald, Ing.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3 Niederösterreich (N)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -51,11 +62,31 @@ The latest 20:
 |---|---|---|---|---|
 | 23 Dec 2025 | [NGO-Business: 194.000 € für den Verein Intergeschlechtlicher Menschen Österreich (VIMÖ)? - beantwortet durch 3885/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/4387) | XXVIII/J/4387 | named on the item (Schriftliche Anfrage) | sex-based rights |
 
-## Committees and groups (10)
+## Committees and groups (12)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Landesverteidigungsausschuss (Ersatzmitglied, since 24 September 2026); Rechnungshofausschuss (Mitglied, since 26 February 2025); Sportausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 24 September 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Obmannstellvertreter, since 16 October 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-China (Mitglied); Parlamentarische Gruppe Österreich-Irland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2024 |  | 1 (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Fachstudentische Burschenschaft Wiking zu Mödling | Schriftführer | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bezirksgruppe Mödling | Mitglied des Bezirksparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Mödling | Obmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitlicher Gemeindevertreterverband Bezirk Mödling | Bezirksobmann Mödling (ab 05.11.2025) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Arminius Holding GmbH | Geschäftsführender Gesellschafter | Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Einzelunternehmer | Einzelunternehmer | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Mödling | Gemeinderat | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Mödling | Mitglied des Stadtrates (ab 04.04.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 22 May 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

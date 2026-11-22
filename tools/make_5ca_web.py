@@ -44,22 +44,27 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, intel, stance
+from src import brand, db, intel, parties, stance
 
 OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-sheets.html"),
            os.path.join(ROOT, "docs", "5ca-sheets.html"))
 PEERS_OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-peers.html"),
                  os.path.join(ROOT, "docs", "5ca-peers.html"))
+# The Chamber tab of the staff site's 5CA (Christopher, 19 October 2026): the
+# hemicycle with party tiles, one control bar and a Share menu. Staff site only.
+CHAMBER_OUTPUTS = {"Commons": os.path.join(ROOT, "partner_site", "5ca-chamber.html"),
+                   "Lords": os.path.join(ROOT, "partner_site", "5ca-peers-chamber.html")}
+CHAMBER_TEMPLATE = os.path.join(ROOT, "templates", "fca_chamber.html")
 
 # A change counts if its changed_at is AFTER today minus this many days: the
 # page is built on Mondays, so last Monday's changes fall just outside.
 SINCE_DAYS = 7
 
 BANNER_PARTNER = (
-    "<strong>Coalition partner edition.</strong> Every placement is derived from a member's "
+    "<strong>CitizenGO staff edition.</strong> Every placement is derived from a member's "
     "own votes, speeches, motions and questions in the public record. The gradient is "
     "CitizenGO's campaign assessment, not the member's stated position, and is a working "
-    "draft. Please do not circulate beyond your organisation.")
+    "draft. Please do not circulate.")
 BANNER_INTERNAL = (
     "<strong>Internal.</strong> CitizenGO's own placements for named parliamentarians, "
     "derived from the evidence ledger. Suggestions for a campaigner to confirm.")
@@ -164,6 +169,7 @@ tfoot td.lab { font-weight:500; font-size:.94em; }
 .prow { display:grid; grid-template-columns:12rem 1fr 3.5rem; gap:.7rem; align-items:center; padding:.26rem 0; border-bottom:1px solid var(--line); font-size:.84rem; }
 .prow .pn { display:flex; align-items:center; gap:.5rem; font-weight:700; }
 .prow .sw { width:12px; height:12px; border-radius:2px; flex:none; }
+/*__PARTY_CSS__*/
 .prow .pb { display:flex; height:16px; gap:2px; }
 .prow .pb i { display:block; border-radius:2px; }
 .prow .tot { text-align:right; color:var(--mute); font:700 .8rem/1 "Roboto Condensed", sans-serif; }
@@ -189,9 +195,10 @@ tfoot td.lab { font-weight:500; font-size:.94em; }
 .tip b { display:block; font-size:.9rem; }
 @media (max-width:860px) { .chamber-wrap { grid-template-columns:1fr; } .head .num { font-size:2.2rem; } }
 @media (max-width:600px) { .cards { grid-template-columns:repeat(2,1fr); } .prow { grid-template-columns:7rem 1fr 3rem; } }
+/*__BRAND_CSS__*/
 </style></head><body>
-<h1>Five Column Analysis <span style="font-weight:400;font-size:.7em">__SUBTITLE__</span></h1>
-<p class="banner">__BANNER__</p>
+<header class="b-head"><div class="b-ey">Five Column Analysis · __HOUSE_NAME__ · By issue</div>
+<h1 class="b-h1">Where __WHO__ stand, issue by issue</h1></header>
 
 <div class="top">
   <select id="area">__AREA_OPTIONS__</select>
@@ -251,11 +258,7 @@ const COLS = ["++","+","0","-","--"];
 const CLS = {"++":"pp","+":"p","0":"z","-":"m","--":"mm"};
 const CK = ["pp","p","z","m","mm"];
 const CCOL = {pp:"#1B7F3B", p:"#7BC47F", z:"#C3C8CF", m:"#E58A86", mm:"#B80000"};
-const PCOL = {"Labour":"#E4003B","Labour (Co-op)":"#E4003B","Conservative":"#0087DC","Liberal Democrat":"#FAA61A",
-  "Reform UK":"#12B6CF","Green Party":"#02A95B","Scottish National Party":"#F1D400","Plaid Cymru":"#005B54",
-  "Democratic Unionist Party":"#D46A4C","Sinn Féin":"#326760","Social Democratic & Labour Party":"#2AA82C",
-  "Alliance":"#F6CB2F","Ulster Unionist Party":"#48A5EE","Traditional Unionist Voice":"#0C3A6A",
-  "Crossbench":"#8A8F96","Non-affiliated":"#B0B5BC","Bishops":"#7C3AED","Lord Speaker":"#555","Speaker":"#555"};
+/*__PARTY_JS__*/
 const PORDER = ["Labour","Labour (Co-op)","Conservative","Liberal Democrat","Reform UK","Scottish National Party",
   "Crossbench","Independent","Non-affiliated","Green Party","Democratic Unionist Party","Sinn Féin","Plaid Cymru","Bishops"];
 const areaSel = document.getElementById("area"), q = document.getElementById("q"),
@@ -295,7 +298,6 @@ function chg(d, good){
   const cls = good ? ((d * good > 0) ? "up" : "dn") : "";
   return '<span class="chg ' + cls + '">' + (d > 0 ? "&#9650; +" : "&#9660; ") + d + '</span>';
 }
-function pcol(p){ return PCOL[p] || "#8A8F96"; }
 function areaName(){ return areaSel.options[areaSel.selectedIndex].text; }
 function renderBoard(){
   const rows = allRows(), t = tally(rows), pt = prevTally(t, rows), N = rows.length;
@@ -332,7 +334,7 @@ function renderBoard(){
   const names = Object.keys(byP).sort((a, b) => (sum(byP[b]) - sum(byP[a])) || a.localeCompare(b));
   document.getElementById("parties").innerHTML = names.map(p => {
     const tp = byP[p];
-    return '<div class="prow"><div class="pn"><i class="sw" style="background:' + pcol(p) + '"></i>' + esc(p) + '</div><div class="pb">' +
+    return '<div class="prow"><div class="pn">' + ptag(p) + esc(p) + '</div><div class="pb">' +
       tp.map((n, i) => n ? '<i style="flex:' + n + ';background:' + CCOL[CK[i]] + '" title="' + COLS[i] + ' ' + n + '"></i>' : '').join("") +
       '</div><div class="tot">' + sum(tp) + '</div></div>'; }).join("");
 }
@@ -384,7 +386,7 @@ function showSeat(m){
   const p = DATA.placements[areaSel.value][m.i]; if (!p) return;
   const c = p[0], moved = movedSet().has(String(m.i)), loy = loyaltyLine(m);
   document.getElementById("seatcard").innerHTML = '<b class="k">Seat</b><div class="nm">' + esc(m.n) + '</div>' +
-    '<div class="mt">' + esc(m.p) + ' &middot; ' + esc(m.s) + (loy ? '<br>' + loy : '') + '</div>' +
+    '<div class="mt">' + ptag(m.p) + esc(m.s) + (loy ? '<br>' + loy : '') + '</div>' +
     '<div style="margin-top:.4rem"><span class="pl ' + CK[c] + '" style="background:' + CCOL[CK[c]] + '">' + COLS[c] + '</span> ' +
     '<span class="conf">' + (p[2] >= 0 ? TIER[p[2]] + ' &middot; ' + p[1] + ' evidence items' : p[1] + ' evidence items') + '</span></div>' +
     '<div style="margin-top:.35rem">' + flagHtml(p[4] || 0, moved) + '</div>';
@@ -474,9 +476,9 @@ function render(){
       '<span class="cf cf' + r.f + '" title="' +
       (TIER[r.f] + ": " + (DATA.reasons[r.fr] || "")).replace(/"/g, "&quot;") +
       '">' + DOT[r.f] + '</span>';
-  const PP = "__PROFILE_PREFIX__";  // empty when no profile page exists (peers)
+  const PP = "__PROFILE_PREFIX__";  // the member's Politician Profile, by id (23 October 2026)
   const nameCell = r => (PP
-      ? '<a href="' + PP + r.m.i + '">' + r.m.n + '</a>'
+      ? '<a href="' + PP + encodeURIComponent(r.m.i) + '.html">' + r.m.n + '</a>'
       : r.m.n) +
       ((r.fl & 1) ? ' <span class="flag w" title="Wavering: backed our side in votes, or thin majority with recent words not hostile">W</span>' : '') +
       ((r.fl & 2) ? ' <span class="flag t" title="Targeted by one of our campaigns">T</span>' : '') +
@@ -487,7 +489,7 @@ function render(){
       (m.tu != null ? ', voted in ' + m.tu + '%' : '');
   const body = rows.length ? '<tbody>' + rows.map(r =>
       '<tr class="' + CLS[r.c] + '"><td class="dm">' + nameCell(r) +
-      conf(r) + '<span class="meta">' + r.m.p + ', ' + r.m.s + loyalty(r.m) + '</span></td>' +
+      conf(r) + '<span class="meta">' + ptag(r.m.p) + esc(r.m.s) + loyalty(r.m) + '</span></td>' +
       COLS.map(c => '<td class="c' + (c === r.c ? " on" : "") + '">' +
                     (c === r.c ? "1" : "") + '</td>').join("") +
       '<td class="c"></td></tr>').join("") + '</tbody>' : "";
@@ -614,6 +616,27 @@ def build_datasets(members, placements, reasons, moves, since):
     return internal, partner
 
 
+def write_chamber(house, options, stamp, dataset):
+    """The Chamber tab: every member as a seat, five column tiles with each
+    column's party mix, and Present / download / copy. The partner dataset
+    (no confidence, flags or moves) is all it needs."""
+    with open(CHAMBER_TEMPLATE, encoding="utf-8") as handle:
+        page = handle.read()
+    day = datetime.date.fromisoformat(stamp)
+    monday = day - datetime.timedelta(days=day.weekday())      # "week of" the Monday
+    page = (brand.inject(parties.inject(page)).replace("__BANNER__", BANNER_PARTNER)
+                .replace("__HOUSE_NAME__", "House of Commons" if house == "Commons" else "House of Lords")
+                .replace("__HOUSE_LABEL__", "MPs" if house == "Commons" else "Peers")
+                .replace("__HOUSE__", house)
+                .replace("__AREA_OPTIONS__", options)
+                .replace("__STAMP__", "{0} {1}".format(monday.day, monday.strftime("%B %Y")))
+                .replace("__DATASET__", dataset.replace("</", "<\\/")))
+    path = CHAMBER_OUTPUTS[house]
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(page)
+    return path
+
+
 def main():
     conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
     cfg = stance.load_overrides(os.path.join(ROOT, "config", "stance_overrides.yaml"))
@@ -695,9 +718,11 @@ def main():
       for path, banner, dataset in ((outputs[0], BANNER_PARTNER, dataset_partner),
                                     (outputs[1], BANNER_INTERNAL, dataset_internal)):
           os.makedirs(os.path.dirname(path), exist_ok=True)
-          page = (PAGE.replace("__BANNER__", banner)
-                      .replace("__PROFILE_PREFIX__",
-                               "mp-votes.html#mp-" if house == "Commons" else "")
+          page = (brand.inject(parties.inject(PAGE)).replace("__BANNER__", banner)
+                      .replace("__HOUSE_NAME__", "House of Commons" if house == "Commons" else "House of Lords")
+                      .replace("__WHO__", "MPs" if house == "Commons" else "peers")
+                      # The member's Politician Profile, by id (23 October 2026).
+                      .replace("__PROFILE_PREFIX__", "/politicians/mps/" if house == "Commons" else "/politicians/peers/")
                       .replace("__TITLE__", title)
                       .replace("__SUBTITLE__", subtitle)
                       .replace("__HOUSE__", house)
@@ -706,6 +731,7 @@ def main():
                       .replace("__DATASET__", dataset))
           with open(path, "w", encoding="utf-8") as handle:
               handle.write(page)
+      write_chamber(house, options, today, dataset_partner)
       n_moves = sum(len(v) for v in moves.values())
       made.append("{0}: {1} areas, {2} members, {3} moves since {4}".format(
           house, len(areas), len(members), n_moves, since))

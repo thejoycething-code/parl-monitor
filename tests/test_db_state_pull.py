@@ -24,6 +24,28 @@ os.environ.setdefault("DB_STATE_MIRROR", "off")   # a test never copies the stor
 
 import db_state  # noqa: E402
 
+
+# The repo's own sidecar and the Mini's environment say how the LIVE store is
+# published (shard form since 12 November 2026, DB_STATE_SHARDS=1 in the
+# runner's env). These tests are about the single-file form: pin it, so they
+# never read the real sidecar or the machine's flag (the 12 November deploy's
+# suite gate failed on five of them). Shard form has tests/test_store_shards.py.
+REAL_SIDECAR = db_state.SIDECAR
+_PINS = []
+
+
+def setUpModule():
+    d = tempfile.mkdtemp()
+    for p in (mock.patch.dict(os.environ, {"DB_STATE_SHARDS": "0"}),
+              mock.patch.object(db_state, "SIDECAR", os.path.join(d, "no-sidecar.json"))):
+        p.start()
+        _PINS.append(p)
+
+
+def tearDownModule():
+    while _PINS:
+        _PINS.pop().stop()
+
 PAYLOAD = os.urandom(5 * (1 << 20) + 12345)       # a little over 5 MB, uneven
 
 

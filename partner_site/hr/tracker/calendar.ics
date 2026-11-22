@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:hr-row-29516766c8-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: PREDSTAVLJANJE REZULTATA ISTRAŽIVANJA „WOMEN IN MEDIA” O SEKSUALNOM UZNEMIRAVANJU I NASILJU NAD ŽENAMA U MEDIJIMA - Sindikat novinara Hrvatske
+CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:42. sjednica odbora za ravnopravnost spolova
+URL:https://www.sabor.hr/hr/press/42-sjednica-odbora-za-ravnopravnost-spolova
+END:VEVENT
+END:VCALENDAR

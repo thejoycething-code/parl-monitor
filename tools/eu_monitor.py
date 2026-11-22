@@ -18,6 +18,24 @@ window's dates; ONE detail fetch per new initiative adds the EN dossier
 summary for classification. Classification is the same taxonomy pass the
 devolved monitors run, over title + summary.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout). render_edition is now src/monitor_countdown.assemble over
+render_classic: the sitting-days line, big dates, This week and Further
+afield from the shared agenda (country_agenda, src/agendas/eu.py: the
+plenary's foreseen debates and votes from tools/eu_agenda.py and the watched
+committees' meetings from tools/eu_committees.py; feedback windows closing
+inside eight weeks as COMMISSION rows, src/editions/eu.py), then the
+written questions as Key questions, the citizens' initiatives, and the
+feedback windows on our ground as Consultations, then Reference (the
+dossier board, the plenary divisions, adopted texts, the court judgments,
+the committees, the watching list). Since 20 October 2026 the questions
+(the countdown's Key questions table, with the answer's line), the
+initiatives (with their collection deadline) and the court judgments
+(Luxembourg and Strasbourg, one entry per case) are read through the reader
+adapter, src/editions/eu.py, as the EU tracker reads them. "Coming up in plenary" is dropped: the
+tables replace it. A rewrite from a store with an older agenda run keeps the
+edition on disk.
+
 Separation guarantee, as for every devolved source: this tool writes
 eu_consultations ONLY -- never items or mp_events, so nothing here can
 reach the published Westminster digest until Christopher wires it in
@@ -203,7 +221,108 @@ def _why(r):
         w, " (score {0})".format(s) if s is not None else "")
 
 
-def render_edition(conn, today):
+# --- courts, questions, citizens' initiatives (20 October 2026) ------------------
+#
+# Read through the reader adapter (src/editions/eu.py: ruling_items,
+# questions, eci_items), so the edition, its tracker and the countdown say
+# the same thing about each. Before this they were read here row by row:
+# "Strasbourg watch (ECtHR)" listed Luxembourg's judgments under
+# Strasbourg's name, the questions were a list without the countdown's Key
+# questions table, and an initiative showed no deadline.
+
+COURT_DAYS = 90
+QUESTION_LIST = 8
+
+
+def _adapter():
+    from src import country_edition as ce
+    from src.editions import eu as eu_edition
+    return ce, eu_edition, ce.watchlist_of(eu_edition.COUNTRY)
+
+
+def court_lines(conn, today):
+    """Court judgments on our ground over COURT_DAYS: court, case number,
+    date, issue and one line, one entry per case."""
+    import sqlite3
+    ce, eu_edition, wl = _adapter()
+    conn.row_factory = sqlite3.Row
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=COURT_DAYS)).isoformat()
+    got = sorted(eu_edition.ruling_items(conn, since, today, wl),
+                 key=lambda i: (i["date"] or "", i["key"]), reverse=True)
+    if not got:
+        return []
+    out = ["## Court judgments on our ground (Court of Justice, General Court, ECtHR; "
+           "last {0} days)".format(COURT_DAYS), "",
+           "*One entry per case: the court, the case number, the date and one line. Titles are "
+           "the courts' own; a Luxembourg title is often only the formation and the date, and "
+           "the case is at the link.*", ""]
+    for it in got:
+        out.append("- **{0}** {1}, {2}{3}: *{4}* *Issue: {5}.* {6}".format(
+            ce.short_date(it["date"]), it["status"], it["document"],
+            ", " + it["case"] if it.get("case") else "",
+            ce.clip(ce.clean(it["source_title"]), 140).rstrip(".").replace("|", "/"),
+            ce.area_text(it["areas"]), it["url"] or ""))
+        for ln in it["lines"]:
+            out.append("  - " + ln)
+    return out + [""]
+
+
+def question_lines(conn, today):
+    """The written questions: the countdown's Key questions table (score 2
+    or 3, or tier 1 while unread, last three weeks, with the answer's line),
+    then the latest others on our ground, each with its answer's line."""
+    import sqlite3
+    from src import country_countdown as ccd
+    ce, eu_edition, wl = _adapter()
+    conn.row_factory = sqlite3.Row
+    kq = ccd.key_questions(conn, eu_edition.COUNTRY, today)
+    conn.row_factory = sqlite3.Row
+    shown = {k for c in kq for k in c["refs"]}
+    from src import pq_answers
+    items = pq_answers.annotate(conn, "eu", eu_edition.questions(conn, "0000-00-00", today, wl))
+    rest = sorted((it for it in items if it["kind"] == "question" and it["key"] not in shown),
+                  key=lambda i: (i["date"] or "", i["key"]), reverse=True)[:QUESTION_LIST]
+    if not kq and not rest:
+        return []
+    out = ["## Written questions on our ground", ""]
+    table = ccd.render_key_questions(kq)
+    if table:
+        out += table.split("\n")[2:]          # the table without its own heading
+    if rest:
+        out += ["*{0} on our ground:*".format("Other recent questions" if table else
+                                              "The latest questions"), ""]
+        for it in rest:
+            out.append("- **{0}** {1}: *{2}* {3}".format(
+                it["date"], it["takeaway"].split(". ")[0], ce.clean(it["title"]).replace("|", "/"),
+                it["url"] or ""))
+            for ln in it["lines"]:
+                out.append("  - " + ln)
+    return out + [""]
+
+
+def eci_lines(conn, today):
+    """European Citizens' Initiatives on our ground the register lists now:
+    signatures, the week's movement and, while collecting, the deadline."""
+    import sqlite3
+    ce, eu_edition, wl = _adapter()
+    conn.row_factory = sqlite3.Row
+    got = eu_edition.eci_items(conn, "0000-00-00", today, wl)
+    if not got:
+        return []
+    got.sort(key=lambda i: -int(re.sub(r"\D", "", i["lines"][0]) or 0))
+    out = ["## Citizens' initiatives on our ground", "",
+           "*European Citizens' Initiatives on the Commission's register, with their signatures. "
+           "{0}*".format(eu_edition.ECI_RULE), ""]
+    for it in got:
+        out.append("- **{0}** *{1}* ({2}) {3}".format(
+            it["status"], ce.clean(it["title"]).replace("|", "/"), it["key"], it["url"] or ""))
+        for ln in it["lines"]:
+            if ln != eu_edition.ECI_RULE:
+                out.append("  - " + ln)
+    return out + [""]
+
+
+def render_classic(conn, today):
     """The weekly EU edition, its own document (Christopher, 2026-09-01:
     'a separate one for the EU edition'). Same grammar as the Westminster
     edition -- our ground first with urgency-banded deadlines, then the
@@ -362,68 +481,9 @@ def render_edition(conn, today):
                      "scored).".format(len(tx_matched), len(tx), len(tx_shown),
                                        TEXT_SCORE_FLOOR))
         lines.append("")
-    # Strasbourg watch (2026-09-02): ECtHR judgments on our ground --
-    # courts create the consultations the monitors later catch.
-    try:
-        js = conn.execute("SELECT * FROM eu_judgments WHERE date >= ? "
-                          "ORDER BY date DESC LIMIT 8",
-                          ((datetime.date.fromisoformat(today)
-                            - datetime.timedelta(days=90)).isoformat(),
-                           )).fetchall()
-    except Exception:
-        js = []
-    if js:
-        seen_cases = set()
-        lines.append("## Strasbourg watch (ECtHR, last 90 days)")
-        lines.append("")
-        for r in js:
-            key = (r["app_no"] or r["case_name"] or "")[:40]
-            if key in seen_cases:
-                continue        # one line per case, not per HUDOC doc
-            seen_cases.add(key)
-            areas_lbl = ", ".join(names.get(a, str(a))
-                                  for a in json.loads(r["areas"] or "[]"))
-            lines.append("- **{0}** - {1} - {2} - {3}".format(
-                r["date"], (r["case_name"] or "").replace("|", "/"),
-                areas_lbl, r["url"] or ""))
-        lines.append("")
-    # EP written questions on our ground, drained under a per-run cap.
-    try:
-        pqs_ = conn.execute("SELECT p.*, m.name AS asker_name FROM eu_pqs p "
-                            "LEFT JOIN eu_meps m ON m.person_id = p.asker "
-                            "WHERE p.areas != '[]' ORDER BY p.date DESC "
-                            "LIMIT 8").fetchall()
-    except Exception:
-        pqs_ = []
-    if pqs_:
-        lines.append("## Written questions on our ground")
-        lines.append("")
-        for r in pqs_:
-            lines.append("- **{0}** {1} - {2}".format(
-                r["date"], r["asker_name"] or "?",
-                (r["title"] or "").replace("|", "/")))
-        lines.append("")
-    # Citizens' initiatives (2026-09-02): ECIs on our ground with their
-    # signature counts -- a hostile ECI crossing one million validated
-    # signatures forces a Commission response, and the weekly delta says
-    # which way the ground is moving.
-    try:
-        ecis = conn.execute("SELECT * FROM eu_ecis WHERE areas != '[]' "
-                            "ORDER BY supporters DESC").fetchall()
-    except Exception:
-        ecis = []
-    if ecis:
-        lines.append("## Citizens' initiatives on our ground")
-        lines.append("")
-        for r in ecis:
-            delta = ""
-            if r["prev_supporters"] is not None and r["supporters"] is not None                     and r["supporters"] != r["prev_supporters"]:
-                d = r["supporters"] - r["prev_supporters"]
-                delta = " ({0}{1:,} this week)".format("+" if d > 0 else "", d)
-            lines.append("- **{0}** - {1} - {2:,} supporters{3} - {4}".format(
-                r["status"], (r["title"] or "").replace("|", "/"),
-                r["supporters"] or 0, delta, r["support_link"] or ""))
-        lines.append("")
+    lines += court_lines(conn, today)
+    lines += question_lines(conn, today)
+    lines += eci_lines(conn, today)
     # In committee (2026-09-02): upcoming watched-committee meetings and
     # the taxonomy-matched pipeline documents -- draft reports and opinions
     # live in committee for months before plenary, the deepest forward
@@ -439,12 +499,24 @@ def render_edition(conn, today):
                             (cutoff,)).fetchall()
     except Exception:
         mts, docs = [], []
-    if mts or docs:
+    # Agenda points on our ground or on a watched dossier (20 October 2026,
+    # src/eu_cmte_agenda.py: eMeeting's agendas, every committee, one to
+    # three weeks ahead as the Parliament publishes them).
+    from src import eu_cmte_agenda
+    points = eu_cmte_agenda.upcoming(conn, today, limit=12)
+    if mts or docs or points:
         lines.append("## In committee")
         lines.append("")
         if mts:
             lines.append("Meetings ahead: " + " · ".join(
                 "{0} {1}".format(r["committee"], r["date"]) for r in mts))
+            lines.append("")
+        if points:
+            lines.append("Agenda points on our ground (committee agendas as published, "
+                         "one to three weeks ahead):")
+            lines.append("")
+            for r in points:
+                lines.append(eu_cmte_agenda.line(r, names))
             lines.append("")
             lines.append("Pipeline documents (drafts and opinions inside 18 "
                          "months) on our ground:")
@@ -455,6 +527,30 @@ def render_edition(conn, today):
             lines.append("- **{0}** {1} ({2}) - {3} - {4}".format(
                 r["committee"], r["date"], r["work_type"] or "?",
                 (r["title"] or "").replace("|", "/"), areas_lbl))
+        lines.append("")
+    # Delegated acts (20 October 2026, src/secondary_leg_sources/eu.py): the
+    # objection periods ahead on our ground, with the coverage line. The end
+    # of each period is COUNTED from the Observatory's printed transmission
+    # date and period, and says so.
+    from src import secondary_leg
+    far = (datetime.date.fromisoformat(today) + datetime.timedelta(days=120)).isoformat()
+    dls = secondary_leg.deadline_rows(conn, "eu", today, far)
+    cover = secondary_leg.coverage_lines(conn, "eu")
+    if dls or cover:
+        lines.append("## Delegated acts: objection periods")
+        lines.append("")
+        for r in dls:
+            areas_lbl = ", ".join(names.get(a, str(a)) for a in json.loads(r["areas"] or "[]"))
+            lines.append("- **{0}** {1} - {2} - {3} {4}".format(
+                r["deadline_date"], r["what"], secondary_leg.no_dash(r["title"]).replace("|", "/"),
+                areas_lbl or "watched", r["url"] or ""))
+        if dls:
+            lines.append("")
+            lines.append("End dates counted from the transmission date and the period the Legislative "
+                         "Observatory prints; no source prints the date itself.")
+            lines.append("")
+        for c in cover:
+            lines.append(c)
         lines.append("")
     # The dossier board (phase 2a): watched EP procedures with movement,
     # tracked by tools/eu_dossiers.py from config/eu_watchlist.yaml.
@@ -494,9 +590,41 @@ def render_edition(conn, today):
     lines.append("Gaps: none." if not gaps else
                  "Gaps: " + "; ".join(g["detail"] for g in gaps))
     lines.append("")
+    return "\n".join(lines)
+
+
+REFERENCE_ORDER = ("Dossier board", "Plenary divisions", "Adopted by the Parliament",
+                   "Court judgments", "In committee", "Watching")
+PROMOTE = (("Written questions", "Key questions · {0}"),
+           ("Citizens' initiatives", "Petitions · {0}"),
+           ("On our ground", lambda old: "Consultations · Commission feedback windows " + old.lower()))
+DROPPED = ("Coming up in plenary",)
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import eu as eu_edition
+    return mc.build(conn, eu_edition.COUNTRY, today)
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT in the module
+    docstring), written to editions/eu-monitor-<date>.md unless the edition
+    there was built from a newer agenda run; returns the path."""
+    import sqlite3
+    from src import monitor_countdown as mc
+    from src.agendas import eu as eu_agenda
+    from src.editions import eu as eu_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    conn.row_factory = sqlite3.Row
+    notes = mc.notes(conn, eu_edition.COUNTRY, today, cdn, eu_agenda.SOURCE)
+    text = mc.assemble(render_classic(conn, today), cdn, today, eu_edition.COUNTRY,
+                       promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
+                       coverage="Coverage notes", note_lines=notes, board=False,
+                       extra=secondary_leg_blocks(conn, today))
     path = os.path.join(ROOT, "editions", "eu-monitor-{0}.md".format(today))
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
+    mc.write_guarded(conn, "eu", path, text)
     return path
 
 
@@ -550,6 +678,13 @@ def plenary_lines(conn, today, days=30):
                   if v.get("signed_off") and v.get("our_side")}
     except Exception:                                       # noqa: BLE001
         pass
+    # The Mac Mini's AUTOMATIC verdicts where nothing is signed (23 October
+    # 2026: Chris, "Just go for the Mac Mini suggestions"), always labelled.
+    try:
+        from src import vote_verdicts as _vv
+        auto = _vv.automatic(conn, "eu")
+    except Exception:                                       # noqa: BLE001
+        auto = {}
     by_date = {}
     for r in rows:
         by_date.setdefault(r["date"], []).append(r)
@@ -573,6 +708,12 @@ def plenary_lines(conn, today, days=30):
                 ours = (c["our_side"] == "favor") == carried
                 line += "  -> *{0}* (signed: our side {1})".format(
                     "WENT OUR WAY" if ours else "WENT AGAINST US", c["our_side"])
+            elif auto.get(str(r["vote_id"])):
+                v = auto[str(r["vote_id"])]
+                ours = (v["side"] == "yes") == carried
+                line += "  -> *{0}** (automatic verdict, not signed off: our side {1})".format(
+                    "WENT OUR WAY" if ours else "WENT AGAINST US",
+                    "favor" if v["side"] == "yes" else "against")
             else:
                 line += "  -> _no verdict signed; places nobody_"
             out.append(line)
@@ -581,6 +722,24 @@ def plenary_lines(conn, today, days=30):
             out.append("   _{0} further roll call(s) that day: recital, "
                        "paragraph and amendment splits._".format(rest))
     return out
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    'source the data where we are short'): the delegated acts and RPS measures (the Parliament's objection periods) on our ground in
+    sec_leg (src/secondary_leg_sources/eu.py) that moved in the edition's
+    week, then those still live, each with its procedure and its status read
+    from its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si and as tools/us_monitor.py and ca_monitor.py do.
+    Nothing on our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=7)).isoformat()
+    try:
+        block = ccd.secondary_leg_block(conn, ["eu"], since, today)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
+    return (block,) if block else ()
 
 
 def dm_summary(conn, today):
@@ -628,6 +787,13 @@ def dm_summary(conn, today):
     else:
         lines.append("_No plenary business on our ground in the last 30 days._")
         lines.append("")
+    try:                                    # the countdown's lines (19 October 2026)
+        import sqlite3
+        from src import monitor_countdown as mc
+        lines += mc.dm_lines(countdown(conn, today), today) + [""]
+        conn.row_factory = sqlite3.Row
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
     lines.append("{0} Commission feedback windows open, {1} on our ground. "
                  "Full edition: editions/eu-monitor-{2}.md in the repo."
                  .format(nc[0] or 0, int(nc[1] or 0), today))

@@ -1,6 +1,6 @@
 # Catherine Ibled
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** EPR; latest seen in the member list
 - **Constituency or region:** Paris, circonscription 13
@@ -14,38 +14,51 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025); EPR (14 November 2025 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- marriage and family (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 November 2025, last 13 October 2026).
+- Recorded at votes in the store: EPR (first 14 November 2025, last 12 November 2026).
 
 ## Votes on our ground (64)
 
 Recorded positions (64): “contre” 40, “pour” 19, “abstention” 5.
-By area (every vote): abortion: “contre” 2; assisted dying: “pour” 8, “contre” 7, “abstention” 5; parental rights and education: “contre” 6, “pour” 2; free speech and civil liberties: “contre” 25, “pour” 7, “abstention” 1; religious freedom: “contre” 5; prostitution and trafficking: “pour” 3.
+By area (every vote): abortion: “contre” 2; assisted dying: “pour” 8, “contre” 7, “abstention” 5; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 7; religious freedom: “contre” 5; prostitution and trafficking: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 54, against it 5.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 15, against us 11 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 9 Oct 2026 | contre | EPR (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, parental rights and education, tier 1 |
-| 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: to adopt amendment 1160 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: to adopt amendment 1274 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 6 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 30 Jun 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 30 Jun 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 1 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 1 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: to adopt amendment 184 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 25 Feb 2026 | abstention | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 25 Feb 2026 | contre | EPR (at the vote) | [l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5727) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 5 de M. Valletoux à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5726) · **watched** · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 25 Feb 2026 | contre | EPR (at the vote) | [l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5727) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 5 de M. Valletoux à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5726) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | EPR (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | EPR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | EPR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | abstention | EPR (at the vote) | [l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5705) · **watched** | assisted dying, tier 1 |
 
 44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
@@ -58,15 +71,55 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (31)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Activité de consultant | Com'As | CONSEIL | rémunéré | 2020-01 to 2020-09 |
+| Activité de consultant | Com'As | Conseil | rémunéré | 2021-01 to 2021-12 |
+| Activité de consultant | Com'As | conseil | rémunéré | 2024-01 to 2024-09 |
+| Activité professionnelle (cinq dernières années) | GPM | Responsable communication | rémunéré | 2024-01 to 2024-12 |
+| Activité professionnelle (cinq dernières années) | GPM | Responsable Communication | rémunéré | 2023-09 to 2023-12 |
+| Activité professionnelle (cinq dernières années) | GPM | Directrice adjointe de la communication | rémunéré | 2025-01 to 2025-11 |
+| Fonction bénévole | Territoire Solidaire d'Avenir | Presidente - Actions de soutien aux auxiliaires de vie |  |  |
+| Mandat électif | Conseillere de Paris |  | rémunéré | 2020-07 to 2020-12 |
+| Mandat électif | Conseillère municipale |  | non rémunéré | 2020-07 to now |
+| Participation à un organe dirigeant | AFD | Membre du CA | non rémunéré | 2026-01 to now |
+| Participation à un organe dirigeant | com'As | societe de conseil en communciation | rémunéré | 2020-09 to now |
+| Participation à un organe dirigeant | Conseil Parisein de la prévention et de la sécurité | membre du CA | non rémunéré | 2023-07 to now |
+| Participation à un organe dirigeant | FemmesAvec | Vice Presidente | non rémunéré | 2023-01 to now |
+| Participation à un organe dirigeant | HCFRN | HAUT COMITÉ FRANCAIS DE RESILIENCE | non rémunéré | 2023-06 to 2024-06 |
+| Participation à un organe dirigeant | Regie de l'ecole des ingenieurs de la ville de Paris | membre du CA | non rémunéré | 2020-10 to 2026-03 |
+| Participation à un organe dirigeant | Sem PariSeine | membre du CA | rémunéré | 2020-07 to 2026-03 |
+| Participation à un organe dirigeant | Ville de Paris - Commision superieure de la chaleur urbaine | membre du CA | non rémunéré | 2020-11 to now |
+| Participation financière | air france klm | 1 part(s) |  |  |
+| Participation financière | air liquide | 19 part(s) |  |  |
+| Participation financière | air liquide prime | 172 part(s) |  |  |
+| Participation financière | AIRBUS 15 | 15 part(s) |  |  |
+| Participation financière | CANAL + | 10 part(s) |  |  |
+| Participation financière | COM'AS | 100 % du capital |  |  |
+| Participation financière | Crédit mutuel | 4552 part(s) |  |  |
+| Participation financière | HAVAS | 1 part(s) |  |  |
+| Participation financière | LOUIS hACHETTE | 10 part(s) |  |  |
+| Participation financière | SAFRAN | 66 part(s) |  |  |
+| Participation financière | SCI BELU | 35 % du capital |  |  |
+| Participation financière | TOTAL ENERGIE | 55 part(s) |  |  |
+| Participation financière | UNIVERSAL MUSIC | 10 part(s) |  |  |
+| Participation financière | VIVENDI SE | 10 part(s) |  |  |
+
+From the declaration lodged with the HATVP on 9 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/ibled-catherine-29925).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 32 of 80 sitting(s), 2025-11-19 to 2026-10-14.
+- **Commission des affaires culturelles et de l'éducation**: attended 35 of 90 sitting(s), 2025-11-19 to 2026-11-10.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 20 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 19 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 2 of 14 sitting(s), 2026-06-09 to 2026-11-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 8 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2026-01-20 to 2026-06-22.
-- **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-11-26 to 2026-04-01.
+- **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2025-11-26 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2026-06-29 to 2026-06-29.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 2 of 2 sitting(s), 2026-09-16 to 2026-09-29.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.

@@ -1,0 +1,430 @@
+{
+ "members": {
+  "1": {
+   "name": "MARCOS ENRIQUE CASTILLERO BARAHONA",
+   "route": "asamblea-nacional",
+   "file": "4b0ca208ab1904b1.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/1/publicacion_1_0.jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/Marco_Castillero",
+   "fetched": "2026-10-22",
+   "bytes": 3177,
+   "sitting": true
+  },
+  "110": {
+   "name": "FLOR ISABEL BRENES MEDINA",
+   "route": "asamblea-nacional",
+   "file": "a527e23e6ce4f07f.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/110/Foto_2024_10_09_11_55_44_059.jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/FLOR_BRENES",
+   "fetched": "2026-10-22",
+   "bytes": 8924,
+   "sitting": true
+  },
+  "116": {
+   "name": "JORGE LUIS HERRERA",
+   "route": "asamblea-nacional",
+   "file": "789930e53bf49ee6.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/116/Foto_2024_09_06_10_27_29_279..jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JORGE_HERRERA",
+   "fetched": "2026-10-22",
+   "bytes": 8946,
+   "sitting": true
+  },
+  "131": {
+   "name": "ERNESTO CEDEÑO ALVARADO",
+   "route": "asamblea-nacional",
+   "file": "4ba7af406ea471f6.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/131/Foto_2025_08_12_14_59_18_644.jpeg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ERNESTO_CEDENO",
+   "fetched": "2026-10-22",
+   "bytes": 4930,
+   "sitting": true
+  },
+  "132": {
+   "name": "JOSE PÉREZ BARBONI",
+   "route": "asamblea-nacional",
+   "file": "a0866e13504e4a91.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/132/publicacion_132_0..jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JOSE_PEREZ_BARBONI",
+   "fetched": "2026-10-22",
+   "bytes": 4470,
+   "sitting": true
+  },
+  "138": {
+   "name": "SERGIO RAFAEL GALVEZ EVERS",
+   "route": "asamblea-nacional",
+   "file": "e74a16059eeb1130.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/138/Foto_2024_07_23_14_15_14_296..jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/SERGIO_RAFAEL_GALVEZ_EVERS",
+   "fetched": "2026-10-22",
+   "bytes": 4296,
+   "sitting": true
+  },
+  "2": {
+   "name": "JAIME EDGARDO VARGAS CENTELLA",
+   "route": "asamblea-nacional",
+   "file": "d7097507488f5b97.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/2/publicacion_2_0.jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JAIME_EDGARDO_VARGAS_CENTELLA",
+   "fetched": "2026-10-22",
+   "bytes": 3826,
+   "sitting": true
+  },
+  "57": {
+   "name": "JAVIER FRANCISCO SUCRE MEJÍA",
+   "route": "asamblea-nacional",
+   "file": "f57702d4f8bf7921.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/57/publicacion_57_0.png",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JAVIER_SUCRE",
+   "fetched": "2026-10-22",
+   "bytes": 3989,
+   "sitting": true
+  },
+  "7": {
+   "name": "CRISPIANO ADAMES NAVARRO",
+   "route": "asamblea-nacional",
+   "file": "d2e22273b9fe4be6.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/7/publicacion_7_0.jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/CRISPIANO_ADAMES_NAVARRO",
+   "fetched": "2026-10-22",
+   "bytes": 3520,
+   "sitting": true
+  },
+  "75": {
+   "name": "ARQUESIO ARIAS FELIX",
+   "route": "asamblea-nacional",
+   "file": "17e847299440399e.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/75/Foto_2026_08_17_14_49_24_828.jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ARQUESIO__ARIAS_FELIX",
+   "fetched": "2026-10-22",
+   "bytes": 3933,
+   "sitting": true
+  },
+  "93": {
+   "name": "WALKIRIA AURORA CHANDLER D'ORCY",
+   "route": "asamblea-nacional",
+   "file": "d13d52131adace90.jpg",
+   "image_url": "https://www.asamblea.gob.pa/Uploads/diputado/imagenes/93/Foto_2024_07_10_11_59_32_979..jpg",
+   "page_url": "https://www.asamblea.gob.pa/diputados/WALKIRIA_CHANDLER_D39ORCY",
+   "fetched": "2026-10-22",
+   "bytes": 5918,
+   "sitting": true
+  }
+ },
+ "missing": {
+  "100": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JAMIS_ACOSTA"
+  },
+  "101": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/VICTOR_DE_JESUS"
+  },
+  "102": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ROGELIO_REVELLO"
+  },
+  "103": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/SHIRLEY__CASTA209EDAS"
+  },
+  "104": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/TOMAS_BENAVIDES"
+  },
+  "105": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/LUIS_EDUARDO__CAMACHO"
+  },
+  "107": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ARIEL_VALLARINO"
+  },
+  "108": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/YUZAIDA_MARIN"
+  },
+  "109": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/OMAR_ORTEGA"
+  },
+  "111": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/RAPHAEL_BUCHANAN"
+  },
+  "113": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/NIXON_ANDRADE"
+  },
+  "114": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JOSE_LUIS_POPI_VARELA"
+  },
+  "115": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/RICARDO_VIGIL_LOPEZ"
+  },
+  "117": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ROBERTO__ARCHIBOLD"
+  },
+  "118": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ARIANA__COBA"
+  },
+  "119": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/MEDIN_JIMENEZ_PITTI"
+  },
+  "120": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/YESSICA__ROMERO"
+  },
+  "121": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/CARLOS_TITO_AFu"
+  },
+  "122": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/FRANCISCO__BREA"
+  },
+  "123": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/EDWIN_VERGARA"
+  },
+  "124": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/MANUEL_COHEN_SALERNO"
+  },
+  "125": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/DIDIANO_PINILLA_RIOS"
+  },
+  "126": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ORLANDO_CARRASQUILLA"
+  },
+  "127": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JULIO_DE_LA_GUARDIA"
+  },
+  "128": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/EDUARDO_VASQUEZ"
+  },
+  "129": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/GERTRUDIS_TULE_RODRIGUEZ"
+  },
+  "130": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/GRACE_HERNANDEZ"
+  },
+  "133": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/OSMAN_GOMEZ"
+  },
+  "134": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JONY_GUEVARA"
+  },
+  "135": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ELIECER_CASTRELLON"
+  },
+  "136": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/PATSY__LEE_RENTERIA"
+  },
+  "137": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ISAAC_MOSQUERA"
+  },
+  "46": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/NESTOR_ANTONIO_GUARDIA_JAEN"
+  },
+  "49": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/BENICIO_ROBINSON"
+  },
+  "56": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JAIRO_SALAZAR"
+  },
+  "66": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/NELSON_JACKSON"
+  },
+  "68": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/RAUL__PINEDA"
+  },
+  "76": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ALAIN_ALBENIS_CEDENO_HERRERA"
+  },
+  "77": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/LILIA_E_BATISTA_DE_GUERRA"
+  },
+  "78": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/DANA__CASTANEDA"
+  },
+  "79": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/AUGUSTO_PALACIOS"
+  },
+  "80": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JHONATHAN_VEGA"
+  },
+  "81": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JAIME_PRADO"
+  },
+  "82": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/MIGUEL_ANGEL_CAMPOS"
+  },
+  "83": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/CARLOS_SALDA209A"
+  },
+  "84": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/LENIN_A_ULATE"
+  },
+  "85": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/MANUEL_CHENG_PENALBA"
+  },
+  "86": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/BETSARAI_RICHARD"
+  },
+  "87": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/MANUEL_SAMANIEGO"
+  },
+  "88": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/NEFTALI_ZAMORA"
+  },
+  "89": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JORGE_GONZALEZ"
+  },
+  "90": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/YAMIRELIZ_CHONG"
+  },
+  "91": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ROBERTO_ZU209IGA"
+  },
+  "92": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/JORGE_BLOISE_IGLESIAS"
+  },
+  "94": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/PAULETTE_THOMAS"
+  },
+  "95": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/EDUARDO_GAITAN"
+  },
+  "96": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/ALEXANDRA_BRENES"
+  },
+  "97": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/LUIS_LUCHO_DUKE"
+  },
+  "98": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/YARELIS_RODRIGUEZ"
+  },
+  "99": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://www.asamblea.gob.pa/diputados/RONALD_DE_GRACIA"
+  }
+ },
+ "country": "pa",
+ "routes": [
+  {
+   "route": "asamblea-nacional",
+   "chamber": "Asamblea Nacional",
+   "legislature": "2024-2029",
+   "licence_class": "unclear_used",
+   "licence": "no terms read",
+   "terms_url": "https://www.asamblea.gob.pa/",
+   "credit": "Asamblea Nacional de Panamá (official portrait)",
+   "fetched": true,
+   "hold": null
+  }
+ ]
+}

@@ -40,7 +40,7 @@ def store():
     return conn
 
 
-TAX = filt.load_taxonomy(ust.TAXONOMY)
+TAX = ust.load_taxonomy()
 WL = ust.empty_watchlist()
 
 
@@ -72,6 +72,60 @@ def refusal(code, body):
     err = urllib.error.HTTPError("https://v3.openstates.org/bills", code, "x", {},
                                  io.BytesIO(body.encode()))
     return FetchError("https://v3.openstates.org/bills", ust.FEED, "s", 1, err)
+
+
+class BulkLoginTests(unittest.TestCase):
+    """22 November 2026: Open States (now Plural) puts its bulk downloads page
+    behind a login. A bulk file answering with a web page is a clear gap."""
+
+    def test_a_login_page_is_not_a_zip(self):
+        self.assertTrue(ust.bulk_login_page(b"<!DOCTYPE html><html><form action='/accounts/login/'>"))
+        self.assertTrue(ust.bulk_login_page(b"\n\n<html><title>Log in | Plural</title>"))
+        self.assertFalse(ust.bulk_login_page(b"PK\x03\x04 a zip"))
+        self.assertFalse(ust.bulk_login_page(b""))
+
+    def test_the_gap_says_so_and_nothing_is_read(self):
+        conn = sqlite3.connect(":memory:")
+        client = mock.Mock()
+        client.get_bytes.return_value = b"<html><a href='/accounts/login/?next=/data/'>Log in</a></html>"
+        gaps, logged = [], []
+        with mock.patch.object(ust, "_gap", lambda c, t, m: gaps.append(m)):
+            ok = ust.bulk_read(conn, client, None, None,
+                               {"state": "ak", "session": "34", "zip_url": "https://x/a.zip"},
+                               "2026-11-27", ust.Tally(), log=logged.append)
+        self.assertFalse(ok)
+        self.assertEqual(gaps, ["AK 34: Open States bulk files now need a login"])
+        self.assertIn("[gap] Open States bulk files now need a login", logged[0])
+
+
+class BulkUrlTests(unittest.TestCase):
+    """13 November 2026: a space in California's special-session bulk file
+    name raised http.client.InvalidURL and ended the fifty-state loop."""
+
+    def test_spaces_are_encoded(self):
+        u = ("https://data.openstates.org/csv/latest/"
+             "CA_20252026 Special Session 1_csv_7MZO6v5oD3YhAYnDg3z7pP.zip")
+        self.assertEqual(ust.bulk_url(u), "https://data.openstates.org/csv/latest/"
+                         "CA_20252026%20Special%20Session%201_csv_7MZO6v5oD3YhAYnDg3z7pP.zip")
+
+    def test_plain_and_encoded_urls_unchanged(self):
+        for u in ("https://data.openstates.org/csv/latest/TX_89R_csv_abc.zip",
+                  "https://data.openstates.org/csv/latest/CA_2025%20S1_csv_abc.zip"):
+            self.assertEqual(ust.bulk_url(u), u)
+
+    def test_unrequestable_url_is_a_gap_not_a_crash(self):
+        conn = sqlite3.connect(":memory:")
+        client = mock.Mock()
+        client.get_bytes.side_effect = ValueError("bad url")
+        gaps = []
+        with mock.patch.object(ust, "_gap", lambda c, t, m: gaps.append(m)):
+            ok = ust.bulk_read(conn, client, None, None,
+                               {"state": "ca", "session": "S1", "zip_url": "https://x/a b.zip"},
+                               "2026-11-18", ust.Tally(), log=lambda *a: None)
+        self.assertFalse(ok)
+        self.assertEqual(len(gaps), 1)
+        self.assertIn("CA S1", gaps[0])
+        self.assertEqual(client.get_bytes.call_args[0][0], "https://x/a%20b.zip")
 
 
 class KeyTests(unittest.TestCase):
@@ -612,6 +666,103 @@ class EditionTests(unittest.TestCase):
     def test_never_read(self):
         text = "\n".join(us_monitor.states_section(store(), "2026-10-02", TODAY, {}))
         self.assertIn("Not read yet", text)
+
+
+def put_bill(conn, bill_id, state, ident, areas, introduced, score=None, tier=2, law=None):
+    conn.execute("INSERT INTO uss_bills (bill_id, bill_key, state, session, identifier, title, "
+                 "areas, tier, introduced_at, latest_action_at, law_at, triage_score) VALUES "
+                 "(?,?,?,?,?,?,?,?,?,?,?,?)",
+                 (bill_id, "{0}/2026/{1}".format(state.upper(), ident.replace(" ", "")), state,
+                  "2026", ident, "A bill " + ident, areas, tier, introduced, law or introduced,
+                  law, score))
+
+
+class SalienceTests(unittest.TestCase):
+    """Chris, 28 October 2026: states by salience, live fights first."""
+
+    def section(self, conn):
+        conn.execute("INSERT OR IGNORE INTO uss_sessions (state, session, read_at) "
+                     "VALUES ('al','2026','2026-10-09')")
+        conn.row_factory = sqlite3.Row
+        return "\n".join(us_monitor.states_section(conn, "2026-10-01", "2026-10-09",
+                                                    us_monitor.area_names()))
+
+    def test_states_ordered_by_their_strongest_bill(self):
+        conn = store()
+        put_bill(conn, "b1", "al", "HB 1", "[1]", "2026-10-03", score=1)        # introduced
+        put_bill(conn, "b2", "wy", "HB 2", "[1]", "2026-09-01", score=1,
+                 law="2026-10-05")                                              # a law
+        put_bill(conn, "b3", "ca", "AB 3", "[1]", "2026-10-03", score=3)        # introduced, 3
+        put_bill(conn, "b4", "ak", "HB 4", "[1]", "2026-09-01", score=0,
+                 law="2026-10-05")                                              # discarded law
+        text = self.section(conn)
+        order = [line[4:] for line in text.splitlines() if line.startswith("### ")]
+        self.assertEqual(order, ["Wyoming", "California", "Alabama", "Alaska"])
+        self.assertIn("the live fights first", text)
+
+    def test_either_chambers_passage_is_the_same_step(self):
+        conn = store()
+        conn.execute("INSERT INTO uss_bills (bill_id, bill_key, state, session, identifier, "
+                     "title, areas, tier, latest_action_at, passed_upper_at, passed_lower_at, "
+                     "triage_score) VALUES ('s','AL/2026/SB1','al','2026','SB 1','A bill','[1]',2,"
+                     "'2026-10-05','2026-10-05',NULL,1), ('h','WY/2026/HB1','wy','2026','HB 1',"
+                     "'A bill','[1]',2,'2026-10-05',NULL,'2026-10-05',3)")
+        put_bill(conn, "i", "ak", "HB 9", "[1]", "2026-10-03", score=3)   # introduced only
+        order = [line[4:] for line in self.section(conn).splitlines() if line.startswith("### ")]
+        self.assertEqual(order, ["Wyoming", "Alabama", "Alaska"])
+
+    def test_ties_fall_back_to_the_name(self):
+        conn = store()
+        put_bill(conn, "b1", "wy", "HB 1", "[1]", "2026-10-03")
+        put_bill(conn, "b2", "al", "HB 2", "[1]", "2026-10-03")
+        order = [line[4:] for line in self.section(conn).splitlines() if line.startswith("### ")]
+        self.assertEqual(order, ["Alabama", "Wyoming"])
+
+    def test_a_bill_narrowed_off_our_ground_is_not_printed(self):
+        conn = store()
+        put_bill(conn, "b1", "nj", "A 1", "[]", "2026-10-03")
+        put_bill(conn, "b2", "nj", "A 2", "[11]", "2026-10-03")
+        put_bill(conn, "b3", "pa", "HB 3", "[6]", "2026-10-03")
+        text = self.section(conn)
+        self.assertNotIn("New Jersey", text)
+        self.assertIn("### Pennsylvania", text)
+        self.assertIn("**0 signed into law, 0 passed a chamber, 1 introduced**, in 1 state(s).", text)
+
+
+class StateGuardTests(unittest.TestCase):
+    """v1.32 (Chris, 28 October 2026: "guard them for the states")."""
+
+    def areas(self, title, tax=TAX, subjects=()):
+        b = {"state": "nj", "session": "2026", "identifier": "A 1", "title": title,
+             "other_titles": [], "subjects": list(subjects), "abstracts": []}
+        return ust.classify(tax, WL, b).issue_areas
+
+    def test_child_welfare_noise_leaves_our_ground(self):
+        self.assertEqual(self.areas('Designates May of each year as "Foster Care Month".'), [])
+        self.assertEqual(self.areas("Requires Division of Child Protection and Permanency to "
+                                    "develop training for caseworkers."), [])
+        self.assertEqual(self.areas("Requires hotels to post the Human Trafficking Hotline."), [])
+        self.assertEqual(self.areas("Adult foster care facility licensing fees.",
+                                    subjects=["Human services: adult foster care"]), [])
+
+    def test_guarded_terms_keep_their_company(self):
+        self.assertEqual(self.areas("Requires child's religion not be changed due to foster care "
+                                    "or adoption."), [6])
+        self.assertEqual(self.areas("Task Force on Child Protection in the Digital Age."), [6])
+        self.assertIn(12, self.areas("Upgrades offense of prostitution as patron; Human "
+                                     "Trafficking Survivor's Assistance Fund."))
+        self.assertEqual(self.areas("Study of human trafficking and illicit massage parlors."), [12])
+
+    def test_the_border_vetoes_still_apply(self):
+        self.assertNotIn(12, self.areas("Human trafficking and sex trafficking at the border; "
+                                        "illegal immigration."))
+
+    def test_other_collectors_keep_the_bare_terms(self):
+        from src import filter as filt
+        plain = filt.load_taxonomy(ust.TAXONOMY)
+        self.assertEqual(self.areas('Designates May as "Foster Care Month".', tax=plain), [6])
+        self.assertEqual(self.areas("Requires hotels to post the Human Trafficking Hotline.",
+                                    tax=plain), [12])
 
 
 class JudgeTests(unittest.TestCase):

@@ -24,10 +24,16 @@ decisions:
   - id: verify-german-taxonomy
     decision: Who on the German team verifies config/taxonomy-de.yaml, and by when?
     about: "taxonomy"
-    owner: null
+    owner: Christopher
     decide_by: 2026-10-31
     opened: 2026-09-23
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      No one on the German team: "No one. Verify them." Claude
+      verifies config/taxonomy-de.yaml (Chris, decisions page, 28
+      October 2026).
     # Why it is a decision and not a task: every German surface carries
     # "TAXONOMY v0.4 UNVERIFIED" on its face until someone signs it off, and
     # the edition cannot be presented internally as finished before then.
@@ -73,7 +79,13 @@ decisions:
     owner: Christopher
     decide_by: 2026-10-10
     opened: 2026-09-23
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Yes: the German weekly runs de_documents.py --mode window as
+      well ("Or ensure it does", Chris, decisions page, 28 October
+      2026).
     # The weekly runs --mode terms, which writes Vorgänge only, so
     # de_documents is empty by design and the edition says so. --mode window
     # sweeps ~150 documents a week and body-matches them. It is a runtime
@@ -108,3 +120,193 @@ decisions:
     # people's traffic, and it is a terms-of-use exposure rather than only a
     # technical one. DIP_API_KEY and config/secrets.yaml already take
     # precedence, so the swap is a secret, never a commit.
+
+  # ======================================================================
+  # DRAFT ENTRIES -- DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+  # Appended to the live German log for Chris's review. Each carries
+  # `draft: true`: the German edition's Decisions block leaves them out and
+  # the country home labels them, until Chris confirms, corrects or strikes
+  # them (then remove the `draft` line). Keys as the schema in
+  # config/decisions-ie.yaml (options, recommended, reason, source).
+  # Note for the existing entries above: verify-german-taxonomy is narrowed
+  # by Chris's sign-off of v0.5 (29 September, "the taxonomy which I have
+  # verified"); schedule-document-window-mode passed its decide-by date
+  # (10 October) with the weekly still on --mode terms.
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a German campaigner or channel get the German edition, or does it stay a DM to Chris alone?"
+    about: "Bundestag Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-22
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/germany-scope.md:151-155 (own edition plus a DM, the channel held); tools/de_monitor.py:1815; Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: de-reclassify-run
+    decision: "Is DE_RECLASSIFY run once on the Mini, re-deriving stored roll calls' areas and re-gating amendment text?"
+    about: "NIPT"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
+    options:
+      - "run it once"
+      - "leave it"
+    recommended: "run it once"
+    reason: "the NIPT polls 6727/6715 come out right only after the reclassify"
+    source: "jobs/de-weekly.sh:3-4, 26-34; PR #251. Command: DE_RECLASSIFY=true ~/runner/parl-monitor/tools/mini_run.sh de-weekly"
+
+  - id: dip-terms-of-use
+    decision: "Who reads DIP's terms of use before the German weekly runs unattended on the published example key?"
+    about: "DIP Vorgang"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-22
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Chris reads them" on the decisions page, 28 October
+      2026.
+    options:
+      - "Chris reads them"
+      - "the German team reads them"
+      - "keep relying on the example key"
+    recommended: "Chris reads them"
+    reason: "the scope calls the example-key use a terms-of-use exposure"
+    source: "docs/germany-scope.md:139-141, 427-430"
+
+  - id: mediathek-footage
+    decision: "May Bundestag Mediathek footage be downloaded for clips, or only linked?"
+    about: "Mediathek"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-25
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "keep link-only" on the decisions page, 28 October
+      2026.
+    options:
+      - "keep link-only"
+      - "read the terms and allow clips"
+      - "ask the Bundestag"
+    recommended: "keep link-only"
+    reason: "until someone reads the terms; social clips are \"not yet\" anyway (20 October)"
+    source: "docs/germany-scope.md:230-235; config/clip-sources.yaml has no de entry"
+
+  - id: fill-watchlist
+    decision: "Who fills config/watchlist-de.yaml (empty on purpose) with the bills and organisations to track?"
+    about: "Gesetzentwurf"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-22
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude seeds it from what is on our ground, the
+      team prunes" on the decisions page, 28 October 2026.
+    options:
+      - "Claude seeds it from what is on our ground, the team prunes"
+      - "the German team fills it"
+      - "leave it empty"
+    recommended: "Claude seeds it from what is on our ground"
+    reason: "Chris used that route for the regions (\"Seed from what's on our ground\", 12 October)"
+    source: "config/watchlist-de.yaml:1-12"
+
+  - id: laender-access-requests
+    decision: "Do we ask Berlin for a documented agenda feed and Sachsen about its sitzungskalender disallow (Saarland: retry)?"
+    about: "Abgeordnetenhaus"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "email both" on the decisions page, 28 October 2026.
+    options:
+      - "email both"
+      - "accept the gaps"
+    recommended: "email both"
+    reason: "cheap, and robots.txt is the only blocker"
+    source: "docs/germany-laender-scope.md:174-184"
+
+  - id: positions-agreed
+    decision: "Are the drafted German readings agreed?"
+    about: "de_stance"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-29
+    status: decided
+    decided_on: 2026-09-29
+    outcome: "\"I agree with all of the positions. We'll let the German team amend in the future if helpful or necessary.\""
+    source: "config/de_stance.yaml:8-11; config/de_land_record.yaml header"
+    draft: true
+
+  - id: taxonomy-signoff-v05
+    decision: "Is the German taxonomy v0.5 signed off by Chris?"
+    about: "taxonomy v0.5"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-23
+    status: decided
+    decided_on: 2026-09-29
+    outcome: "\"the taxonomy which I have verified\" (29 September 2026). Who on the German team reads it stays open (verify-german-taxonomy)."
+    source: "docs/keyword-taxonomy-de.md:15-18"
+    draft: true
+
+  - id: organ-donation
+    decision: "Is organ donation covered?"
+    about: "Organspende"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-09-26
+    outcome: "\"check we are covering Organspendern and Organspende.\" Organ donation sits in area 2."
+    source: "docs/germany-scope.md:370-379"
+    draft: true
+
+  - id: committee-flags
+    decision: "Are the member-intel committee flags approved?"
+    about: "committee flag"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-16
+    outcome: "Approved by Chris, areas extended (16 October 2026; the record has no verbatim words)."
+    source: "PR #224 (commit 578763ac2)"
+    draft: true
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+    draft: true

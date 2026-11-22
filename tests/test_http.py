@@ -103,6 +103,31 @@ class SuccessPathTests(unittest.TestCase):
         self.assertEqual(client.get_text("https://www.legislation.gov.uk/z", "legislation", "z"), "<xml>hi</xml>")
 
 
+class HostUserAgentTests(unittest.TestCase):
+    """The honest UA everywhere except the hosts Chris authorised one by one."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+
+    def test_only_the_authorised_hosts_get_the_browser_ua(self):
+        client, _ = make_client(self.tmp, ScriptedOpener([]))
+        self.assertEqual(
+            set(client.host_user_agents),
+            {"business.senedd.wales", "www.gov.wales", "www.senado.es"},
+        )
+
+    def test_senado_sends_the_browser_ua_and_the_congreso_ours(self):
+        opener = ScriptedOpener([FakeResponse("<html/>"), FakeResponse("<html/>")])
+        client, _ = make_client(self.tmp, opener)
+        client.get_text("https://www.senado.es/web/index.html", "es_senado", "home")
+        client.get_text("https://www.congreso.es/es/opendata", "es_congreso", "home")
+        senado, congreso = (r.get_header("User-agent") for r in opener.requests)
+        self.assertTrue(senado.startswith("Mozilla/5.0"), senado)
+        self.assertEqual(congreso, client.user_agent)
+        # The bare apex is not authorised: the exception is one host only.
+        self.assertEqual(client._ua_for("https://senado.es/"), client.user_agent)
+
+
 class RetryTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()

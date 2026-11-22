@@ -1,6 +1,6 @@
 # Krklec Torres, Frank
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** renovacion-popular; latest seen in the member list
 - **Constituency or region:** lima-metropolitana
@@ -13,14 +13,21 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Terms in the source:** 2026-2031, renovacion-popular (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- prostitution and trafficking (diputados): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/pe-5ca-*.csv): 1 of these 1 rest on speech readings.
+
 ## Party history
 
-- Recorded at votes in the store: RP (first 5 August 2026, last 6 October 2026).
+- Recorded at votes in the store: RP (first 5 August 2026, last 17 November 2026).
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS | 00785-2026-2031-CD | author | prostitution and trafficking |
+| 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA SOBRE LA PROTECCIÓN DE LA SALUD MENTAL Y BIENESTAR DIGITAL DE NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES. | 00780-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
 | 2 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABL… | 00502-2026-2031-CD | author | abortion, marriage and family, **watched** |
 | 1 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE PROTEGE LA SALUD MENTAL DE NIÑAS, NIÑOS Y ADOLESCENTES FRENTE A LOS RIESGOS DEL ENTORNO DIGITAL. | 00472-2026-2031-CD | author | parental rights and education |
 | 29 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA AUTORIDAD PEDAGÓGICA, LA DISCIPLINA Y LA CONVIVENCIA ESCOLAR. | 00455-2026-2031-CD | author | parental rights and education |
@@ -29,9 +36,9 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 16 of 17 recorded vote(s) (1 absent), 2026-08-05 to 2026-10-06.
+- **Plenary votes** (derived): cast a vote in 20 of 31 recorded vote(s) (1 absent, 10 excused or on leave), 2026-08-05 to 2026-11-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

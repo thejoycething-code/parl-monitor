@@ -12,8 +12,13 @@ lists the feeds whose robots.txt, read live from the laptop on 12 October
 - `src/robots_guard.guard(client, feed)` wraps a collector's `HttpClient` in one
   line. Every request asks robots.txt first, read once per host per run, with
   the provinces' rules (`src/prov_fetch.Context`): Robots and star_rules must
-  both allow the URL; a 4xx robots.txt means no rules; a 5xx or no answer at all
-  means Disallow: / for the whole host (RFC 9309 2.3.1); a Crawl-delay larger
+  both allow the URL; a 4xx robots.txt means no rules (a 429: back off,
+  Disallow: / for the run, since 22 October 2026); a 5xx or no answer at all
+  means Disallow: / for the whole host (RFC 9309 2.3.1) until it has been
+  unreachable for 30 days, after which it reads as unavailable, no rules (RFC
+  9309 2.3.1.4; 13 November 2026, Chris; the first failing day per host is in
+  `data/robots-unreachable.json`, committed with data/, and a good read
+  removes the host); a Crawl-delay larger
   than the client's throttle raises that host's interval and never lowers one.
   The read itself is patient and bounded: see "Patient robots.txt reads" below.
 - A URL under one of `robots_guard.DOCUMENTED_APIS` (a URL prefix: host and
@@ -56,7 +61,7 @@ Will go dark (robots.txt refuses or does not answer):
 
 | Collector | Host | What stops | Live answer |
 |---|---|---|---|
-| tools/pa_rollcalls.py | sistemas.asamblea.gob.pa | segLegis: every bill, its stage history and text (deputies and the orden del dia on www.asamblea.gob.pa still read) | robots.txt answers HTTP 500, twice: read as Disallow: / |
+| tools/pa_rollcalls.py | sistemas.asamblea.gob.pa | segLegis: every bill, its stage history and text (deputies and the orden del dia on www.asamblea.gob.pa still read) | robots.txt answers HTTP 500, twice: read as Disallow: /. Still 500 on 13 November 2026 (GitHub runner), so from that day the 30-day rule (RFC 9309 2.3.1.4) reads it as no rules and segLegis is read again. Legispan has no bill list (norms, gazettes and actas only), so there was no other source for the bills |
 | tools/mx_rollcalls.py | sitl.diputados.gob.mx | SITL roll calls by group and member positions | robots.txt (and the site) timed out, three tries. The job runs on GitHub Actions (mx-weekly.yml), not the laptop: if it times out there too, the feed stops |
 | tools/mx_rollcalls.py | gaceta.diputados.gob.mx | the Gaceta's iniciativas and votaciones indexes | as above |
 | tools/ar_rollcalls.py | votaciones.hcdn.gob.ar | nothing new: already unreachable and not collected (docs/argentina-scope.md); the weekly knock now asks robots.txt first and logs the refusal | TLS handshake timed out |
@@ -80,11 +85,30 @@ Slower (Crawl-delay now honoured):
 | www.assemblee-nationale.fr | 30 s | tools/fr_chamber.py (up to 60 opendata XMLs a run: the run's budget ends sooner and the rest lands next run, disclosed), src/country_clips.py (fr), the FR day sweep (3 listing pages) |
 | questions.assemblee-nationale.fr | 30 s | tools/fr_chamber.py |
 | www.tc.gob.pe | 30 s | tools/pe_courts.py (up to 3 listing pages and 6 notes) |
-| www.impo.com.uy | 10 s | tools/uy_rollcalls.py (law texts) |
+| www.impo.com.uy | 10 s | tools/uy_rollcalls.py (law texts), src/secondary_leg_sources/uy.py (decrees, `/bases/decretos/`, allowed; since 20 October 2026, within a ten-minute cap) |
 | www.legnb.ca | 10 s | tools/review_photos.py (manual) |
 | www.lachambre.be | 5 s | src/agendas/be.py, tools/be_rollcalls.py, tools/be_chamber.py (src/country_clips.py already used 5 s) |
 
 Every other scraper host answered and allows every sample URL.
+
+## Owner scopes
+
+21 October 2026. The reverse of a written permission: a host whose owner has
+told us in writing which part of it programs may read.
+`src/robots_guard.OWNER_SCOPES` records the host, the paths admitted, who
+said so, when, and their condition. Any other URL on the host is refused
+before it is requested, with robots.txt unasked, by every `GuardedClient`
+(`check`, `allowed`, `scope_refusal`), on every redirect hop (`RobotsGuard.
+redirect_refusal`) and by `probe_refusal`. Nothing overrides a scope: not
+`DOCUMENTED_APIS`, not a `PERMISSIONS` entry (tested). The refusal is a
+`RobotsRefused`, so a collector records it as a gap; a collector that loops
+over one kind of page asks `client.scope_refusal(url)` once first and
+records one gap with the count owed, not one per page.
+
+| Host | Admitted | Said by | Date | Condition | Our side |
+|---|---|---|---|---|---|
+| www.nrsr.sk (and nrsr.sk, any scheme; tv.nrsr.sk is another host and not covered) | `/opendata/` | Radim Fajkus, ICT director, Kancelária Národnej rady SR (Radim.Fajkus@nrsr.sk) | 21 Oct 2026 | Since 20 October the site answers programs with a BunkerWeb bot check; automated access is permitted to the `/opendata/` section only. (Paraphrased.) Its robots.txt of 21 October names AI crawlers only and would not refuse us, which is why the scope is needed. | The open data is read as before (`tools/sk_rollcalls.py`, `src/agendas/sk.py`, `src/pq_answers_sk.py`, the day sweep, member service). The vote pages, print pages and documents, interpellation pages and scans, debate records and committees' joint reports under `/web/` are not asked: each reader records one gap. The Mini's weekly of 21 October, before this, had asked for 792 vote pages and got the bot check back each time. Never probe the open data by guessing endpoint names: BunkerWeb bans the address after a burst of 404s (it did on 21 October, see docs/slovakia-scope.md) |
+| www.camara.cl (and camara.cl) | nothing | Unidad de Informática, Cámara de Diputadas y Diputados de Chile (reply from ofciudad@congreso.cl) | 23 Oct 2026 | The website is not for automated use; use Open Data (opendata.camara.cl/camaradiputados/WServices/) instead. (Paraphrased.) Our request had asked for the resolutions' texts, which www.camara.cl publishes behind Cloudflare. | Nothing on www.camara.cl is ever asked (it was already never fetched; the scope makes that a rule, on every hop). The resolutions are read from the Open Data instead: `WSProyectosResolucion.asmx` (`retornarProyectosResolucionXAnno`, `retornarProyectoResolucion`), through `tools/cl_resolutions.py`, 2 s apart (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies). The website's addresses stay in the store as links for people only |
 
 ## Written permissions
 
@@ -107,14 +131,28 @@ dataset not listed is asked.
 | data.bs.ch | `/api/explore/v2.1/catalog/datasets/` 100311 (Grosser Rat: Geschäfte), 100313 (Dokumente), 100314 (Vorgänge von Geschäften), 100186 (Live-Abstimmungsergebnisse, members' votes) | Orhan Saeedi, Statistisches Amt Basel-Stadt | 13 Oct 2026 | "Sie können sehr gerne die API benutzen unter Einhaltung der Lizenz. Das heisst sie müssen die Datenquelle irgendwie verlinken." If the API is slow, download in batches. | Licence CC BY 4.0 (Parlamentsdienst des Grossen Rates). Every Basel-Stadt item and vote in the Swiss edition carries a "Source:" link to its dataset (`ch_canton_acts.source_url`, `ch_canton_divisions.source_url`), and the Cantons coverage line links all four datasets. Exports filtered server-side; votes fetched in 14-day batches; 3 s between requests |
 | data.tg.ch | `/api/explore/v2.1/catalog/datasets/` sk-stat-140 (Politische Geschäfte des Grossen Rats), sk-stat-141 (Vorstösserinnen und Vorstösser), sk-stat-136 (Abstimmungen im Grossen Rat, members' votes), sk-stat-139 (Dokumente; listed, not read yet) | Felix Lorenz, Amt für Daten und Statistik (ogd@tg.ch) | 13 Oct 2026 | robots.txt is aimed at crawlers indexing the whole portal; targeted API retrieval of individual datasets is explicitly intended; our client "CitizenGO-ParlMonitor/1.0" may retrieve the Grosser Rat datasets about weekly via the API; the licence allows commercial and non-commercial use. | Licence CC0 1.0. Read once a week by jobs/ch-weekly.sh; votes from the newest stored day on (the first read: the 2024-2028 legislature in quarterly batches). Items carry their dataset link too |
 | data.bl.ch | `/api/explore/v2.1/catalog/datasets/` 13090 (Landratsgeschäfte seit 2017), 13140 (Beteiligungen von Landratsmitgliedern an Vorstössen: authors and co-signatories), 13130 (Unterlagen zu Landratsgeschäften: documents), 13080 (Abstimmungsverhalten der Landratsmitglieder seit 2018: members' votes) | Johannes Hool, Project Manager, Statistisches Amt / Office for Data and Statistics, Finance and Church Directorate, Canton of Basel-Landschaft | 13 Oct 2026 | Client "CitizenGO-ParlMonitor/1.0" is authorised to retrieve the Landrat's open data records, voting results included, via the data.bl.ch API; large-scale retrieval is fine. The robots.txt `/api/` disallow targets generic crawlers; requests to specific, deliberately selected dataset endpoints (`/api/explore/v2.1/catalog/datasets/<id>/records?...`) count as API-client usage and the rule does not apply. No robots.txt change is needed; the email is the confirmation. (Paraphrased.) | Publisher Landeskanzlei des Kantons Basel-Landschaft; licence opendata.swiss `terms_by` (free use, commercial allowed, the source must be cited): every Basel-Landschaft item and vote carries a "Source:" link to its dataset, and the Cantons coverage line links all four. Read once a week by jobs/ch-weekly.sh: exports filtered server-side, business in the last 45 days plus everything in progress, votes from the newest stored day on (the first read: the 2023-2027 legislature in quarterly batches, about 1,100 votes and 97,000 member votes, under two minutes on 13 October 2026); 3 s between requests. The other Landrat datasets (13100 interests, 13110 memberships, 13120 agendas, 13150/13160 bodies) are not listed and are still asked (refused) |
-| www.abgeordnetenwatch.de | `/api/v2/` (the whole keyless API: it has no datasets; the website's pages, and the bare `/api/v2` without the slash, are still asked) | Till Wolschina, Product Owner, abgeordnetenwatch \| Parlamentwatch e.V. (wolschina@abgeordnetenwatch.de) | 16 Oct 2026 | The robots.txt `Disallow: /api/v2/` targets general crawlers and search engines and is not a ban on targeted automated API queries; client "CitizenGO-ParlMonitor/1.0" may use the API as described to them: weekly votes of the Bundestag and the Landtage, MP profiles, daily vote briefs. Conditions: technical limit 30 requests per minute per IP; fair use at most 1 request per second; larger pulls preferably between 22:00 and 06:00; on HTTP 429, throttle and retry after a short wait. (Paraphrased.) | Licence CC0 1.0. Read by `tools/de_rollcalls.py` (weekly: the Bundestag and the sixteen Landtage), `tools/de_profiles.py` (MP profiles and the sitting roster) and `src/vote_brief_sources.DE` (the daily vote briefs, through `tools/country_vote_briefs.py`), all through the guarded client (`robots_guard.guard`), which logs the permission once per run. 2.5 s between requests (24 a minute, under both limits); a 429 is retried with the backoff (2, 8, 20 s) and waits at least the `Retry-After` it carries, capped at 60 s (`src/http.py`). Backfills (`--all`) belong in the night window. **Not covered and still OFF:** the sidejobs endpoint (Nebentätigkeiten, `src/member_intel.DE_SIDEJOBS`), by Chris's decision of 16 October 2026 |
-| dadosabertos.almg.gov.br | `/api/v2/` (recorded with `asks_robots=True`: **not** a skip, see below) | ALMG Centro de Atendimento ao Cidadão (protocolo 126599) | 14 Oct 2026 | At our written request ALMG changed its robots.txt to `Allow: /documentacao/`, `Allow: /api/ajuda/`, `Allow: /api/v2/`, while keeping `Disallow: /api/v2/*?*p=`, `/api/v2/*?*ord=`, `/api/v2/*?*tp=`, `/api/v2/*?*ordenacao=` and `Disallow: /`. We asked whether paging is acceptable; no answer yet. | Read by `tools/br_states.py` (`fetch_mg_api`), Minas Gerais, weekly. robots.txt is still read every run and obeyed: the wildcard rules refuse every paged or sorted URL (Robots and star_rules both match `*` and take the longest rule; `tests/test_robots_runtime.py`, `AlmgRobotsTests`), and the collector's `mg_api_url()` refuses to build one. Searches narrow by publication date (a week, split to days when a week holds more than one page of 20); a day holding more than one page is completed by reading bills one by one by number, and what a run's cap leaves is a gap carried to the next run. ALMG's own limits are kept: one request at a time, 1.5 s apart (they ask for at most two at once and one second between). If ALMG confirms paging and lifts the Disallow lines, paging can replace the date splitting |
+| www.abgeordnetenwatch.de | `/api/v2/` (the whole keyless API: it has no datasets; the website's pages, and the bare `/api/v2` without the slash, are still asked) | Till Wolschina, Product Owner, abgeordnetenwatch \| Parlamentwatch e.V. (wolschina@abgeordnetenwatch.de) | 16 Oct 2026 | The robots.txt `Disallow: /api/v2/` targets general crawlers and search engines and is not a ban on targeted automated API queries; client "CitizenGO-ParlMonitor/1.0" may use the API as described to them: weekly votes of the Bundestag and the Landtage, MP profiles, daily vote briefs. Conditions: technical limit 30 requests per minute per IP; fair use at most 1 request per second; larger pulls preferably between 22:00 and 06:00; on HTTP 429, throttle and retry after a short wait. (Paraphrased.) | Licence CC0 1.0. Read by `tools/de_rollcalls.py` (weekly: the Bundestag and the sixteen Landtage), `tools/de_profiles.py` (MP profiles and the sitting roster) and `src/vote_brief_sources.DE` (the daily vote briefs, through `tools/country_vote_briefs.py`), all through the guarded client (`robots_guard.guard`), which logs the permission once per run. 2.5 s between requests (24 a minute, under both limits); a 429 is retried with the backoff (2, 8, 20 s) and waits at least the `Retry-After` it carries, capped at 60 s (`src/http.py`). Backfills (`--all`) belong in the night window. **Sidejobs (Nebentätigkeiten), since 19 October 2026:** read weekly by `src/member_intel.fetch_de` (`/api/v2/sidejobs`, five requests of 1,000 for this Bundestag, 2.5 s apart, through the guarded client) at Chris's decision of 19 October 2026, as part of the MP profiles the permission names (they were OFF by his decision of 16 October; `DE_SIDEJOBS=0` switches them off). The email names votes, MP profiles and vote briefs, not sidejobs by name; Chris confirmed on 19 October 2026 that sidejobs were agreed with abgeordnetenwatch outside that email, so no further confirmation is needed |
+| dadosabertos.almg.gov.br | `/api/v2/` (recorded with `asks_robots=True`: **not** a skip, see below) | ALMG Centro de Atendimento ao Cidadão (protocolo 126599) | 14 Oct 2026 | At our written request ALMG changed its robots.txt to `Allow: /documentacao/`, `Allow: /api/ajuda/`, `Allow: /api/v2/`, while keeping `Disallow: /api/v2/*?*p=`, `/api/v2/*?*ord=`, `/api/v2/*?*tp=`, `/api/v2/*?*ordenacao=` and `Disallow: /`. We asked whether paging is acceptable. **10 Nov 2026:** ALMG lifted the four paging/sorting Disallow lines and asked us to page instead of reading bills one by one. | Read by `tools/br_states.py` (`fetch_mg_api`), Minas Gerais, weekly. robots.txt is still read every run and obeyed: the wildcard rules refuse every paged or sorted URL (Robots and star_rules both match `*` and take the longest rule; `tests/test_robots_runtime.py`, `AlmgRobotsTests`), and the collector's `mg_api_url()` refuses to build one. Searches narrow by publication date (a week, split to days when a week holds more than one page of 20); a day holding more than one page is completed by reading bills one by one by number, and what a run's cap leaves is a gap carried to the next run. ALMG's own limits are kept: one request at a time, 1.5 s apart (they ask for at most two at once and one second between). Since 13 Nov 2026 the reader pages with `p=` (weekly searches, every page, default size and order) and still never sends `tp=`, `ord=` or `ordenacao=` |
+| repository.overheid.nl, www.internetconsultatie.nl | `https://repository.overheid.nl/sru?` (the SRU search endpoint with its query; the repository's `/frbr/` files and the bare `/sru` are still asked, and refused) and `https://www.internetconsultatie.nl/rss/feed` (the one feed; every page of the portal is still asked, and refused) | Logius (KOOP), Ministry of the Interior and Kingdom Relations: written reply from meldingen.publicatie@logius.nl, melding KOOP26101236 | 22 Oct 2026 | "De SRU API is openbaar beschikbaar en bevragen in bulk is toegestaan. Er is geen registratie, een User-Agent meegeven wordt gewaardeerd. Een gangbare frequentie is 100 verzoeken/minuut, maar deze limieten kunnen veranderen; daarom de vraag om af te houden bij het ontvangen van een 429-respons." and "Consultaties die via Internet Consultatie worden gepubliceerd zijn niet via SRU opvraagbaar. Via https://www.internetconsultatie.nl/rss/feed zijn deze wel in een RSS feed opvraagbaar." (The SRU API is public and bulk queries are allowed; no registration; a User-Agent is appreciated; about 100 requests a minute is usual, but limits may change, so back off on a 429. Consultations are not in SRU but in the RSS feed.) | Our request (Chris) said: weekly, a few dozen requests at least 5 s apart, only the Staatsblad, the Staatscourant, the Kamerstukken and the list of open consultations, with attribution, no bulk crawl; we keep to that, below what they allow. Read by `src/gov_doc_sources/nl.py` (gov docs `stb`, `stcrt`, `kst`, `icrss`; `tools/country_gov_docs.py nl`, a step of the Dutch weekly) through the guarded client, which logs the permission once per run; the shared client's User-Agent (`CitizenGO-ParlMonitor/1.0 (contact: ...)`); 5 s between requests to each host (`set_host_throttle`); 1,000 records a request, at most 8 pages a publication a run (a weekly run: one page each; 22 October 2026: 68 Staatsblad records in 35 days, 157 Staatscourant records of ministries and 809 Kamerstuk records with their annexes in 10 days); a 429 is retried by `src/http` (waiting for any Retry-After) and, if it persists, closes the host for the run (`close_host`), one gap. Only the listing is read: no document is fetched from the repository, and Staatscourant and Kamerstuk entries are not text-read. Each entry links to its page on zoek.officielebekendmakingen.nl or internetconsultatie.nl |
+| data.bka.gv.at, ogd.ris.bka.gv.at | `https://data.bka.gv.at/ris/api/v2.6/` + `Bundesrecht`, `History`, `Judikatur`, `Landesrecht` (the OGD RIS API controllers we read); `https://data.bka.gv.at/ris/ogd/v2.6/ogdrisservice.asmx` (OGD RIS SERVICE, XML; not used yet); `https://ogd.ris.bka.gv.at/Dokumente/` (documents, only at a ContentUrl a reply returned). www.ris.bka.gv.at (the website) is not covered and never fetched | RIS-IT Support, Bundeskanzleramt (ris.it@bka.gv.at), reply of 23 October 2026 to our request of 16 October | 23 Oct 2026 | Both interfaces are public, no registration (docs: https://www.data.gv.at/datasets/0fb9ae1a-92cb-4ab8-a589-470c16d4fe21, FAQ https://www.ris.bka.gv.at/UI/Ogd.aspx). Conditions, verbatim: "Höchstens 0,5 Requests pro Sekunde (d.h. eine Pause von mindestens zwei Sekunden zwischen den Abfragen); keine parallelen Verbindungen; Durchführung der Abfragen nur außerhalb der Bürozeiten (d.h. zwischen 20:00 und 05:00 Uhr; Sommerzeit: UTC+2, Winterzeit: UTC+1) oder an Wochenenden bzw. österreichischen Feiertagen". No bulk downloads; the History query for changes; documents only via the ContentUrl addresses the API returns (ogd.ris.bka.gv.at/Dokumente/...). "Unsere robots.txt wurde überarbeitet, sodass ein Zugriff durch Ihre Anwendung nun möglich sein sollte." Licence CC BY 4.0. | **Confirmed to them on 23 October 2026** (Chris approved; sent by the coordinator): our address 31.51.160.254 (the Mac Mini) and User-Agent, and that we follow every rule above, for a weekly read of the Bundesgesetzblatt and the Begutachtungsentwürfe with attribution. Enforced in code by `src/ris_ogd.RisClient`, around every RIS request any collector makes (tested in `tests/test_ris_ogd.py`): Vienna 20:00 to 05:00, Saturdays, Sundays and the 13 statutory Austrian holidays only, asked before every request (outside: no request, a gap, the next run in the window catches up); never from GitHub's runners (`GITHUB_ACTIONS`); at least 2 s from the end of one RIS request to the start of the next, one at a time (a process-wide lock), and the hosts' client throttle set to 2 s; at most 60 requests a process; a document URL only if a reply of the same process returned it; nothing on data.bka.gv.at but the listed interfaces and robots.txt. Readers: gov docs `bgbl` and `begut` (`src/gov_doc_sources/at.py`; History from the last ok run, a date search only on the first run and in the history backfill), the secondary-legislation reader of BGBl II Verordnungen (`src/secondary_leg_sources/at.py`, 27 October 2026: History from its last ok run, a 92-day search on its first; each Verordnung's text once, through the HTML ContentUrl its reply returned, at most 40 a run; outside the window a logged skip, nothing asked), the VfGH reader (`src/court_sources/at.py`, now inside the window only, the Court's press feed otherwise) and `tools/at_landtage.py --ris` (on request only). Attribution: each row's status and each run's note say "RIS, CC BY 4.0". The Austrian weekly runs Saturdays 04:00 Vienna, inside the window |
+| parlamentny-monitor-d6d7f53f.base44.app | `/functions/speechesApi` and, from 16 Nov 2026, `/functions/speechesExport` (the two functions; nothing else on the host) | Kristián Zgibor, founder of parlamentsr.sk (Civis Actum) | 16 Nov 2026 | "Regarding your request, you are welcome to reuse the speech transcripts through the following API, with a limit of 200 records per week." Key by email. He cannot guarantee an uninterrupted feed (his own sources are sometimes blocked). | Confirmed to him on 16 Nov 2026 (Chris approved): his API, at most 200 records a week, "Parlament SR, Civis Actum" credited on every speech. Read by `tools/sk_parlamentsr.py` (sk-weekly, Mini only) with the key from `~/runner/env` (`SK_PARLAMENTSR_KEY`, header `x-api-key`, never in a URL or the raw archive). The cap is enforced in code: every record the API returns counts against a rolling seven-day ledger in `sk_record_reads`, kept at 190 so hand probes have room; a run stops at the cap and records a gap. The site's own public list (`parlamentsr.sk/api/apps/.../MPSpeech`), read on 15 Nov 2026 before his reply, is no longer read. Export (16 Nov 2026, after we asked for a date filter and a one-off export): "a separate read-only export API specifically designed for accessing the full historical archive, rather than relying on the original API with its 200-record weekly limit"; he suggested one 9th-term export then `updated_since` syncs. Thanked and confirmed 17 Nov 2026 (Chris approved). Read by `tools/sk_parlamentsr_export.py` (sk-weekly sync; the one-off `jobs/sk-export-backfill.sh`), same key and header, 2 s a page of 500 |
 
 Collector: `tools/ch_cantons.py` (`fetch_baselstadt_api`, `fetch_thurgau_api`,
 `fetch_baselland_api`). If an API fails, the canton is read from its
 parliament's own pages as before (grosserrat.bs.ch, grgeko.tg.ch,
 baselland.talus.ch) and one gap line says so. Scope:
 docs/switzerland-cantons-scope.md.
+
+**Logius (KOOP), 22 October 2026 (Chris, "Action 2").** Our request asked
+about KOOP's SRU search (repository.overheid.nl/sru) and internetconsultatie.nl,
+whose robots.txt both say `User-agent: * Disallow: /`. KOOP's written reply
+(melding KOOP26101236, from meldingen.publicatie@logius.nl) is in the table
+above, in their words. The permission lists the SRU endpoint with its query
+string and the one RSS feed, nothing wider: a document file under `/frbr/` or
+any internetconsultatie.nl page is still asked of robots.txt and refused
+(tested in `tests/test_robots_runtime.py`, `LogiusKoopPermissionTests`).
+Readers and their pacing: `src/gov_doc_sources/nl.py` and
+docs/netherlands-scope.md.
 
 **abgeordnetenwatch.de, 16 October 2026.** Replaces the note of 13 October
 ("keep reading pending permission": the API was read unguarded as a
@@ -148,7 +186,9 @@ was a robots.txt change, not an exemption, so its `Permission` carries
 `asks_robots=True`: `permission_for()` never returns it (no skip), while
 `recorded_permission()` does, so the record stays with the others. A paged
 or sorted URL (`p=`, `tp=`, `ord=`, `ordenacao=`) is refused by the guard
-exactly as before the change.
+exactly as before the change. On 10 November 2026 ALMG removed those
+Disallow lines and asked us to page; the guard still reads robots.txt every
+run, so the paged searches (since 13 November) are allowed by the file itself.
 
 **Basel-Stadt, daily downloads (15 October 2026).** Peter Frankenbach (IT
 lead, Parlamentsdienst des Grossen Rates Basel-Stadt) wrote on 13 October
@@ -167,6 +207,36 @@ A new permission is added by appending a `Permission(...)` to
 `robots_guard.PERMISSIONS` with the same fields and a row here;
 `tests/test_robots_runtime.py` (`WrittenPermissionTests`) checks that every
 entry is dated, attributed, dataset-narrow and documented on this page.
+
+## Hungary's W-API (20 October 2026)
+
+The Országgyűlés publishes a documented machine API, the W-API
+(`https://www.parlament.hu/cgi-bin/web-api-pub/<service>.cgi`, XML), for
+registered users only: each registrant receives a personal access code
+(passed as `access_token=` on every request; the Office logs every request)
+and the manual (v2.5, not redistributed). The whole of www.parlament.hu sits
+behind a bot-management CAPTCHA (docs/hungary-scope.md, "The blocker"), which
+we never solve or work around.
+
+| Step | Date | What |
+|---|---|---|
+| Registration | before 14 Oct 2026 | the Office of the National Assembly (Országgyűlés Hivatala) registered the project as a W-API user (HU1) |
+| IP exception | 14 Oct 2026 | the Office exempted the Mac Mini's IP address from the CAPTCHA |
+| Credentials | 20 Oct 2026 | the access code was issued; a test call to `kepviselok.cgi` from the Mini returned HTTP 200 |
+
+So the API's path is listed in `robots_guard.DOCUMENTED_APIS` (a documented,
+keyed API meant for programs; it needs no `Permission`, since robots.txt does
+not refuse it: www.parlament.hu/robots.txt is `User-Agent: *` / `Disallow:`,
+read from the Mini on 20 October 2026). Every other URL on the host, the
+papers' PDFs under `/irom43/` included, is still asked.
+
+Our side: the code is read from `HU_WAPI_TOKEN` (`~/runner/env` on the Mini,
+the Actions secret on GitHub), never stored, logged, archived or committed
+(`src/hu_wapi.redact`, tested); requests at least 1 s apart (karzat, the
+third-party client that documented the API, uses 0.6 s); the term's votes
+asked day by day. GitHub's runners are not covered by the IP exception: a
+CAPTCHA or HTML answer there is a gap (`hu-wapi`), and nothing more is asked
+that run. Collector: `tools/hu_rollcalls.py`.
 
 ## Redirects: every hop is asked (13 October 2026)
 
@@ -230,6 +300,7 @@ calls, member service and day sweep. robots.txt is now read in ONE place,
 |---|---|
 | 2xx | rules read; the text is saved to `data/robots-cache/` with its fetch time |
 | 4xx | no rules (RFC 9309 2.3.1.2), at once, no retry; saved as "no rules" |
+| 429 (since 22 October 2026) | back off: Disallow: / for this run, at once, no retry, no saved copy stands in. 401 and 403 stay "no rules" (the 4xx row); a host that refuses real requests is closed by `src/http`'s breaker: see "Hosts that refuse us" below |
 | 3xx | followed, to any host and unasked, at most 5 hops (`src/http.ROBOTS_MAX_REDIRECTS`, urllib and the curl fallback alike); the file at the end is read as if served at the first URL. A sixth hop: unavailable, so no rules (RFC 9309 2.3.1.2) |
 | 2xx web page | a body that is an HTML document (opens with `<!DOCTYPE html>`/`<html>`/`<head>`/`<body>` and has no line-initial `User-agent`/`Allow`/`Disallow`) has no robots groups: no rules, logged "robots.txt answered a web page, not a robots file; no rules" |
 | timeout or connection error | retried: 3 attempts in all, 45 s each, 5 s then 15 s between them |
@@ -264,10 +335,35 @@ robots.txt URLs only (`-L --max-redirs 5`, http/https only) and raises the
 final status as an HTTP error (so a 404 is no rules and a 503 is still a
 skipped host); any other URL is still not followed by curl, whose hops would
 bypass the redirect guards. Unchanged: 5xx and unreachable = Disallow: /;
-4xx = no rules; every hop of a fetched document's redirect chain is asked of
+4xx = no rules (429: back off for the run, since 22 October 2026); every hop of a fetched document's redirect chain is asked of
 its own host's robots.txt. A genuine robots file reached by redirect is
 honoured. Tests: `tests/test_robots_redirects.py`
 (RobotsTxtRedirectToPageTests, LooksLikeHtmlTests, CurlFallbackRedirectTests).
+
+## Hosts that refuse us (22 October 2026)
+
+The House of Commons' hosts (www.ourcommons.ca, www.noscommunes.ca,
+www.parl.ca) answered 403 to everything from the Mac Mini from 21 October,
+robots.txt included, and the next ca-weekly still asked them for some 214
+pages, one gap each. What changed, for every country:
+
+- **robots.txt, read once.** A 4xx (401 and 403 included) is "unavailable",
+  no rules, as RFC 9309 2.3.1.2 says: business.senedd.wales's ModernGov API,
+  the Italian popular-initiative portal, pallast2.stmk.gv.at and the Senado's
+  non-API paths answer behind a 403 robots.txt and are still read. A 429 is
+  "back off": Disallow: / for this run. Neither is retried, and no saved copy
+  stands in for them (a copy saved with a 401/403/429 is never a stand-in).
+- **A host that refuses three requests in a row is closed for the run**
+  (`src/http.HttpClient`, `REFUSALS_TO_CLOSE`): a request ending, after its
+  retries, in 401, 403 or 429, the robots.txt read included. Every later
+  request to it raises `HostClosed` (a `FetchError` with `host_skipped`)
+  without being sent, and the run says so in ONE line: `[gap] host <host>
+  closed for this run: <why>; <n> request(s) not sent`. Any answer (2xx, 404,
+  5xx, timeout) resets the count, so a host whose robots.txt says 403 but
+  whose pages answer is never closed. On the Mini the closure lasts the whole
+  job (`tools/mini_run.sh` sets `PM_HOST_BREAKER`), so later steps do not ask
+  again. Collectors that loop over one host's pages fold the refusals into
+  one gap (`src/http.ClosedHosts`).
 
 ## Counts
 
@@ -297,6 +393,7 @@ names the client that is wrapped when it is not the collector's own.
 | be | www.lachambre.be/agenda/api/ | scraper | yes | undocumented backend of the website; Crawl-delay 5 |
 | br | dadosabertos.camara.leg.br, legis.senado.leg.br/dadosabertos/ | API | API | Dados Abertos |
 | ch | ws.parlament.ch/odata.svc/ | API | API | OData |
+| co | www.camara.gov.co (/wp-json/wp/v2/evento and the taxonomies, the orders of the day's PDFs under /wp-content/uploads/), www.senado.gov.co (/index.php/documentos/senado-prensa/agenda-legislativa-actual and its `/file` PDFs) | scraper | yes | WordPress REST of the Cámara's website and the Senate's press documents (21 Oct 2026); both allowed. Not fetched: secretariasenado.gov.co (robots.txt timed out on every attempt, read as Disallow: /) |
 | es | www.congreso.es | scraper | yes | agenda page and its PDFs; robots.txt intermittent |
 | fr | data.assemblee-nationale.fr/static/openData/ | API | API | open-data repository |
 | it | www.camera.it | scraper | yes | calendar pages; allowed |
@@ -322,6 +419,18 @@ names the client that is wrapped when it is not the collector's own.
 | nl | gegevensmagazijn.tweedekamer.nl/OData/ | API | API | |
 | pl | api.sejm.gov.pl | API | API | |
 | pt | www.parlamento.pt | scraper | yes | allowed |
+| pe | api.congreso.gob.pe/spley-portal-service/ | scraper | yes | robots.txt 404 (no rules); the bills JSON tools/pe_rollcalls.py reads (21 October 2026) |
+| sk | api-gateway.slov-lex.sk/internal/elegislativa/, /internal/sprava-pripomienok/ | scraper | yes | 404, no rules; the JSON Slov-Lex's public comment pages load (21 October 2026) |
+
+Petition routes refused or unreachable (21 October 2026, branch petitions-more; nothing
+read, nothing worked around): www.valasztas.hu (Hungary's National Election Office:
+robots.txt `User-agent: *` / `Disallow: /`, so its referendum-initiative pages are not
+read; vtr.valasztas.hu and static.valasztas.hu allow all but carry per-election results,
+not initiatives); www.vlada.gov.sk and vlada.gov.sk (connection reset on robots.txt from
+the UK laptop); www.prezident.sk (an F5 "Request Rejected" page for robots.txt and pages);
+www.nrsr.sk (BunkerWeb bot check, `Disallow: /`, not asked); www.ine.mx (its pages answer an
+AWS WAF `x-amzn-waf-action: challenge` with an empty body); www.registraduria.gov.co (403);
+sistemas.asamblea.gob.pa (robots.txt answers 500, so the host is skipped).
 
 ### src/gov_doc_sources (via tools/country_gov_docs.py, 16 October 2026)
 
@@ -349,6 +458,8 @@ stored this week.
 | ch | www.newsd.admin.ch | /newsd/feeds/rss | scraper | yes | 404, no rules |
 | ch | fedlex.data.admin.ch | /sparqlendpoint | API | API | |
 | cl | www.diariooficial.interior.gob.cl | /edicionelectronica/index.php | scraper | yes | Disallow /edicionelectronica/ with Allow index.php; select_edition.php refused and never requested (editions are asked by number on index.php) |
+| ec | www.registroficial.gob.ec | /category/productos/<cat>/feed/ (registro-oficial, suplemento, edicion-especial, ediciones-constitucionales) | scraper | yes | Disallow /wp-admin/ only (20 October 2026, branch gaps-latam) |
+| do | www.consultoria.gov.do | /api/documents, /uploads/<gazette>.pdf, /api/public-consultations | scraper | yes | allows /; disallows /oficina-virtual/dashboard/, /api/auth/, /api/admin/ only (20 October 2026, branch gaps-latam); POST /api/consultas/search answers a Cloudflare challenge and is not used |
 | de | www.bmjv.de (www.bmj.de redirects) | /SiteGlobals/Functions/RSSNewsfeed/, /SharedDocs/ | scraper | yes | Allow /SiteGlobals/Functions/RSSNewsfeed/; the rest of /SiteGlobals/ disallowed and not used |
 | de | www.bmbfsfj.bund.de | /bmbfsfj/ministerium/gesetze, /service/rss/ | scraper | yes | Disallow: (empty) |
 | de | www.bundesgesundheitsministerium.de | /service/gesetze-und-verordnungen, /pressemitteilungen.xml | scraper | yes | Allow /; ?id=, cHash, forms disallowed |
@@ -369,6 +480,7 @@ stored this week.
 | mx | sidof.segob.gob.mx | /dof/sidof/notas/ | scraper | yes | /CopiasCert? and about 100 single notes disallowed (documented keyless web service) |
 | nl | gegevensmagazijn.tweedekamer.nl/OData/ | Document | API | API | |
 | nl | www.officielebekendmakingen.nl, zoek.officielebekendmakingen.nl | /staatsblad, /stb-YYYY-N.html | scraper | yes | disallows only /noindex/*, /zoeken/resultaat*, /resultaten* |
+| pa | www.gacetaoficial.gob.pa | /storage/gacetas/<y>/<m>/<n>/GacetaNo_<n>_<ymd>.pdf (Range requests for a 404 probe) | scraper | yes | "Disallow:" with nothing after it (allows all); every HTML page answers an Incapsula challenge and is never requested (20 October 2026, branch gaps-latam) |
 | pe | diariooficial.elperuano.pe | /Normas/Filtro | scraper | yes | /NormasElperuano/, /DatosAbiertos/ etc. disallowed; the filter allowed |
 | pe | busquedas.elperuano.pe | /dispositivo/ | scraper | yes | Allow / |
 | pl | www.gov.pl | /web/premier/wplip-rm, /register-file/*.csv | scraper | yes | Allow / |
@@ -376,11 +488,17 @@ stored this week.
 | pt | files.diariodarepublica.pt | /rss/ | scraper | yes | robots.txt answers the app shell: no rules |
 | pt | www.consultalex.gov.pt | / | scraper | yes | 404, no rules |
 | sk | api-gateway.slov-lex.sk | /internal/elegislativa/legislativne-materialy/ | scraper | yes | 404, no rules (the JSON slov-lex.sk's pages load) |
+| sv | www.diariooficial.gob.sv | POST /api/v1/diarios-disponibles, /seleccion/<Id> | scraper | yes | "Disallow:" with nothing after it (allows all); the API needs TLS 1.3 (the Mini's runner Python and GitHub's have it; the laptop's Python 3.9 does not) (20 October 2026, branch gaps-latam) |
 
 ### src
 
 | Collector | Host | Kind | Wrapped | Note |
 |---|---|---|---|---|
+| amendtext_ca (via tools/amendment_text.py, 19 October 2026) | www.ourcommons.ca/members/en/votes/, www.ourcommons.ca/DocumentViewer/, sencanada.ca/en/in-the-chamber/votes/details/, sencanada.ca/en/content/sen/chamber/ | scraper | yes | vote pages and Journals; allowed (ourcommons.ca disallows only /Embed/, /ErrorPage/, /ParlDataWidgets/, /PublicationSearch/, /Search/; sencanada.ca's robots.txt is empty) |
+| amendtext_ie (via tools/amendment_text.py, 19 October 2026) | data.oireachtas.ie | API | API | debate records (Akoma Ntoso XML) |
+| amendtext_au (via tools/amendment_text.py, 19 October 2026) | data.openaustralia.org.au | API | API | day files, 1 s apart; amendment sheets, Journals and Votes and Proceedings are on www.aph.gov.au / parlinfo.aph.gov.au (403 to robots.txt itself, WAF): a gap per vote, never worked around |
+| amendtext_us (via tools/amendment_text.py, 19 October 2026) | api.congress.gov | API | API | keyed (congress_api_key as an X-Api-Key header, never in a URL) |
+| amendtext_us | www.congress.gov/<congress>/crec/, www.congress.gov/<congress>/crpt/ | scraper | yes | Congressional Record and Rules report text; allowed, Crawl-delay 2 |
 | attendance (via country_attendance) | dadosabertos.camara.leg.br, data.assemblee-nationale.fr, gegevensmagazijn, opendata.camara.cl | API | API | |
 | attendance | www.parlamento.pt | scraper | yes | plenary attendance pages; allowed |
 | chamber_store (main) | see tools/*_chamber.py | | yes | the shared client of every chamber collector |
@@ -393,15 +511,33 @@ stored this week.
 | day_sweep_sources | www.parlamento.pt, www.sabor.hr | scraper | yes | allowed |
 | day_sweep_sources | the rollcall modules' sources | as below | as below | reuses tools/<cc>_rollcalls.py readers; same classification |
 | member_intel (tools/member_intel.py) | api.sejm, dadosabertos, data.assemblee, dati.camera.it/sparql, gegevensmagazijn, ws.parlament.ch, www.parlament.gv.at/Filter/api/ | API | no | API only |
+| member_intel committee seats (src/member_intel.py fetch_hr, fetch_pt, fetch_be; 20 October 2026) | www.sabor.hr/hr/radna-tijela/, www.parlamento.pt (DAComposicaoOrgaos) and app.parlamento.pt/webutils/docs/, www.dekamer.be/kvvcr/ | scraper | yes (each fetcher wraps its client with `guard`) | allowed; dekamer.be's Crawl-delay 5 honoured |
+| member_intel co committee seats (src/member_intel.py fetch_co; 21 October 2026) | www.camara.gov.co (/wp-json/wp/v2/search and /pages, then admin-ajax.php, which robots.txt allows by name), www.senado.gov.co (/index.php/comisiones and each committee's page) | scraper | yes (`guard`) | allowed; no Crawl-delay; about 50 requests a week |
+| member_intel ie/us committee seats (20 October 2026) | api.oireachtas.ie, unitedstates.github.io/congress-legislators/ | API | API | documented APIs |
+| member_intel registers and groups (UK-parity package 6, 21 October 2026: src/member_registers.py fetch_eu, fetch_pt, fetch_be, fetch_br, fetch_ar; src/member_intel.py fetch_de_groups, fetch_us_cmo, fetch_ca_groups, fetch_pt_groups) | data.europarl.europa.eu/api/v2/meps-declarations; www.parlamento.pt (ROfertasDHList, RDH, DAGPA) and app.parlamento.pt/webutils/docs/; www.ccrek.be (/nl/mandaten/publicaties, /sites/default/files/PDF/); cdn.tse.jus.br/estatistica/sead/odsele/; datos.jus.gob.ar/dataset/ (pages and downloads; never /api/); www.bundestag.de/europa_internationales/parlamentariergruppen; cha.house.gov (the CMO page and its PDF); www.parl.ca/diplomacy/en/ | API (EP) and scraper | yes (every fetcher wraps its client with `guard`; the EP API is exempt as before) | allowed; datos.jus.gob.ar's Crawl-delay 10 honoured; parl.ca's 404 for an interparliamentary group's members page redirects to /ErrorPage/, which robots.txt disallows: the hop is refused, so only the associations are read. Not fetched: www.europarl.europa.eu (AWS WAF challenge), www.sejm.gov.pl (Disallow: / for all but Googlebot), www.sukobinteresa.hr/hr/crm-core/contact/ (disallowed), dadosabertos.tse.jus.br/api/ (disallowed), datos.jus.gob.ar's family-group file (never, by rule) |
+| member_intel groups and registers (UK-parity package 8, 21 October 2026: src/member_intel.py fetch_ch_groups, fetch_pl_groups, fetch_at_groups, fetch_hr_groups, fetch_eu_intergroups, fetch_ec; src/member_registers.py fetch_hr, fetch_hu, fetch_cl) | www.parlament.ch/centers/documents/de/ (the two Article 63 ParlG registers); api.sejm.gov.pl/sejm/term10/bilateralGroups; www.parlament.gv.at/dokument/eu-internationales/bilaterales/; www.sabor.hr/hr/medunarodna-suradnja/; data.europarl.europa.eu/api/v2/ (meps, corporate-bodies); www.asambleanacional.gob.ec/es/contenido/; www.sukobinteresa.hr/export/; www.parlament.hu (/keresheto-vagyonnyilatkozatok-kepv, /documents/d/guest/); www.infoprobidad.cl (/Home/Listado, /Declaracion/Declaracion) | scraper, and API (Sejm, EP) | yes (every fetcher wraps its client with `guard`; the documented APIs exempt as before). archive=False where a page carries third parties' or family data: the Swiss registers (secretariats' contacts), the EP Member records (birthday, e-mail), the Croatian CSV, the Hungarian PDFs, the InfoProbidad pages | allowed; sukobinteresa.hr's Crawl-delay 10 and the Asamblea's Crawl-delay 1 honoured. Not fetched: www.sejm.gov.pl (zespoły and declarations; Disallow: / for all but Googlebot), www.sukobinteresa.hr/hr/crm-core/contact/ (disallowed), gdppdf01.camera.it (Disallow: /), internazionale.camera.it, ipu.senate.be, www.senado.es, camara.cl, www.senado.cl, datos.cplt.cl, parlamento.gub.uy, congreso.gob.gt (403), every diputados.gob.mx host (robots.txt times out), senado.gob.mx (403), www3.congreso.gob.pe (disallowed as the guard reads it), www.hcdn.gob.ar (not read, by decision), the Felicitas query API behind parlament.hu's widgets (undocumented POST; not used) |
+| member_intel register, Austria (23 October 2026: Chris, 'source the data where we are short'; src/member_registers.py fetch_at) | www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html and -BR.html, each with ?json=TRUE | scraper (the site's own JSON switch) | yes (guard) | allowed: /person/ is not among robots.txt's takedown paths; two requests a week. Not fetched for registers: www.senat.gov.pl (Cloudflare challenge, 23 Oct), www.nrsr.sk (BunkerWeb; /opendata/ has no declarations) |
+
+| member_intel cross-party groups, tier 2 (23 October 2026: Chris, 'source the data where we are short'; src/member_intel.py fetch_ar_groups, fetch_it_groups, fetch_be_groups) | www.senado.gob.ar/micrositios/RInternacionalesGrupos; internazionale.camera.it (/uip/bilaterali-amicizia and the PDF it links under /sites/internazionale/files/); ipu.senate.be/ipu/sections_fr.html | scraper | yes (`guard`) | allowed: senado.gob.ar shuts out only the Internet Archive's crawlers, internazionale.camera.it's robots.txt has no rules, ipu.senate.be's robots.txt is absent. internazionale.camera.it and ipu.senate.be answered 403 on 21 October 2026 and 200 on 23 October 2026 (a refusal is a [gap] line). archive=False for the AR page (names its staff) and the BE page (a staff e-mail in its head); the sections' secretaries are never read. One, two and one requests a week |
+| src/agendas/hr.py (20 October 2026) | www.sabor.hr/hr/press/najave, /hr/press/<sitting>, /hr/sjednice/dnevni-red | scraper | yes | allowed |
+| src/agendas/it.py committee convocations (20 October 2026) | www.camera.it/leg19/76 (weekly tab), /leg19/1099 | scraper | yes | allowed (robots.txt has no rules) |
+| www.nrsr.sk (20 October 2026) | the whole site, open data included | blocked | — | BunkerWeb "Bot Detection" page to the laptop and a robots.txt that disallows `/`; the open data is a documented API and still answered the Mini on 20 October. Committee pages (sid=vybory) not read: never worked around |
+| datasets-server.huggingface.co/rows, huggingface.co/api/datasets/NaiveNeuron/SloPal (23 October 2026: Chris, 'Try everything here now'; tools/sk_slopal.py) | SloPal, the NR SR's plenary transcripts 2001-2024 (CC BY 4.0, NaiveNeuron) | API (Hugging Face's documented dataset-viewer API) | yes | allowed: datasets-server has no robots.txt (404), huggingface.co `Allow: /`; 3 s a request; the dataset card's licence is checked every run (not CC BY 4.0: nothing read). Never nrsr.sk |
+| parlamentsr.sk/api/apps/<app>/entities/MPSpeech/v2/list (15 November 2026: Chris, "try and collect data from it now also"; tools/sk_parlamentsr.py) | Parlament SR (Civis Actum), the MPs' speeches of the NR SR's 9th term as automatic transcripts of the session video, with the PoslanecID | scraper (the site's own public JSON, which its pages load; not documented) | yes (`guard`) | allowed: robots.txt `Allow: /` except the account pages; 2 s a request, 2 to 4 requests a run. No licence stated; reuse request sent to kontakt@parlamentsr.sk on 15 November 2026. Never nrsr.sk |
+| zenodo.org (27 October 2026: Chris, "build the Zenodo readers"; src/zenodo.py, tools/sk_zenodo_votes.py, tools/sk_svkcorp.py) | two CC BY 4.0 datasets of the NR SR: Müller's voting dataset (record 18818472) and Mochtak's SVKCorp debates (record 7020474, latest version 18543598) | scraper (not listed as a documented API) | yes (`guard`) | robots.txt read through the guard on 27 October 2026: `Disallow: /api` (so the REST API's `/api/records/<id>` is never asked, though Zenodo documents it), `Allow: /api/records/*/files` (the files listing and each file's `/content`), `Disallow: /api/records/*/files-archive`, `Disallow: /records/*/preview`, `Crawl-delay: 10` (honoured; the readers also set 10 s). The record's metadata and licence come from `/records/<id>/export/json` (allowed), checked every run: not CC BY 4.0, nothing read. Each file is downloaded once and archived under data/raw/zenodo/; a run whose listing gives the same md5 as the archived copy requests no file. About 4 requests a period after the first. Never nrsr.sk's /web/ |
+| www.psp.cz/eknih/ (23 October 2026, asked by hand, 9 requests) | the joint Czech-Slovak digital parliamentary library, Czech side | not read | — | robots.txt allows /eknih/ (disallows /cgi-bin/eng/eknih and others); holds the NR SR's stenoprotocols of terms 2 to 4 (1998-2010) only and links every other NR SR term, the 9th included, to www.nrsr.sk/dl/ (OWNER_SCOPES), so no reader was built |
+| api-gateway.slov-lex.sk/internal/elegislativa (21 October 2026, tools/sk_slovlex.py) | legislative materials at the Národná rada | allowed (no robots.txt; www.slov-lex.sk `Disallow:` empty) | — | the partial route around nrsr.sk's bot check: bills' stage, result and Collection number; undocumented backend of Slov-Lex's own pages. data.slovensko.sk's NR SR datasets only link back to www.nrsr.sk (not used) |
 | vote_brief_sources (via country_vote_briefs) | api.sejm, dadosabertos, dati.camera.it/sparql; www.abgeordnetenwatch.de/api/v2/ (DE, since 16 October 2026) | API | API; abgeordnetenwatch under written permission | API only; DE reads the guarded client as it comes (no unwrapping), 2.5 s apart |
 
 ### tools/*_rollcalls.py
 
 | Collector | Host | Kind | Wrapped | Note |
 |---|---|---|---|---|
-| ar | www.senado.gob.ar | scraper | yes | actas, detalle, verExp, DatosAbiertos export pages; allowed |
+| ar | www.senado.gob.ar | scraper | yes | actas, detalle, verExp, ordenDelDiaResultadoLink (21 Oct 2026), DatosAbiertos export pages; allowed |
 | ar | datos.hcdn.gob.ar/api/ | API | API | CKAN |
-| ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known) |
+| ar | es.wikipedia.org/wiki/ | scraper | yes | the Diputados roster's fallback when datos.hcdn.gob.ar refuses it (21 Oct 2026): one page, the current Cámara's list; robots.txt allows /wiki/ |
+| ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known; TLS handshake timeout from the laptop and the Mini, 21 Oct 2026) |
+| ar (tools/ar_hcdn_actas.py) | www.hcdn.gob.ar | scraper | yes | the Diputados actas probe (21 Oct 2026): Mac Mini only (AR4), robots.txt and Crawl-delay asked every run, no retries, at most a listing (plus the home page once) and three actas; never fetched by a Claude session, so unmeasured until its first scheduled run. Since 29 Oct 2026 also the committee agenda (/comisiones/agenda/, one page a run, plus at most 12 meeting pages not read before; src/agendas/ar_hcdn.py), same rules |
 | au | data.openaustralia.org.au, handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | API only |
 | be | www.lachambre.be | scraper | yes | CRI, flwb pages; Crawl-delay 5 |
 | bo | diputados.gob.bo/wp-json, apisi.senado.gob.bo | scraper | yes | WordPress and SPA backends; allowed |
@@ -410,6 +546,7 @@ stored this week.
 | ch | www.parlament.ch (Council of States xlsx) | scraper | yes | allowed |
 | cl | opendata.camara.cl, tramitacion.senado.cl/wspublico/ | API | API | |
 | cl | www.senado.cl | scraper | yes | senators page; allowed |
+| cl | datos.bcn.cl/sparql (the sitting senators, when www.senado.cl refuses; 15 November 2026) | API | no | |
 | co | www.camara.gov.co (pages, admin-ajax), leyes.senado.gov.co/api | scraper | yes | allowed |
 | co | www.datos.gov.co/resource/ | API | API | Socrata |
 | do | www.diputadosrd.gob.do/sil/api/ | scraper | yes | SIL backend, undocumented; allowed |
@@ -419,6 +556,9 @@ stored this week.
 | gt | www.congreso.gob.gt | scraper | yes | allowed |
 | hn | congresonacional.hn, api.congresonacional.hn, enag.gob.hn | scraper | yes | allowed |
 | hr | www.sabor.hr | scraper | yes | allowed |
+| hu | www.parlament.hu/cgi-bin/web-api-pub/ | API | API | the W-API, keyed; registered with the Office of the National Assembly (see "Hungary's W-API") |
+| hu | www.parlament.hu/irom43/ (papers' PDFs, by tools/amendment_text.py --cc hu) | scraper | yes | robots.txt `Disallow:` (empty): allowed (read from the Mini, 20 October 2026) |
+| hu | www.parlament.hu/felicitas/api/query/ (the public pages' JSON: votes, papers, members and committees by tools/hu_felicitas.py, speeches and sitting days by tools/hu_chamber.py) | scraper | yes | robots.txt `Disallow:` (empty): allowed (read from the Mini, 13 November 2026); no token; the Mini's address is exempt from the CAPTCHA |
 | ie | api.oireachtas.ie | API | no | API only |
 | it | dati.camera.it/sparql, dati.senato.it/sparql, service.opdm.openpolis.io | API | no | API only |
 | mx | sitl.diputados.gob.mx, gaceta.diputados.gob.mx | scraper | yes | unreachable from the laptop (see above) |
@@ -429,7 +569,7 @@ stored this week.
 | pl | api.sejm.gov.pl | API | no | API only |
 | pt | www.parlamento.pt | scraper | yes | allowed |
 | sk | www.nrsr.sk/opendata/ | API | API | |
-| sk | www.nrsr.sk/web/ | scraper | yes | vote, print and document pages; allowed |
+| sk | www.nrsr.sk/web/ | scraper | refused | vote, print, interpellation and document pages: outside the owner's scope since 21 Oct 2026 (see "Owner scopes"), never asked |
 | sv | www.asamblea.gob.sv | scraper | yes | allowed |
 | us | api.congress.gov, www.govinfo.gov/bulkdata/, unitedstates.github.io | API | API | |
 | us | clerk.house.gov/evs/, www.senate.gov/legislative/LIS/ | scraper | yes | roll-call XML on websites; allowed |
@@ -453,7 +593,7 @@ stored this week.
 | nl | gegevensmagazijn.tweedekamer.nl/OData/ | API | API | API only |
 | pl | api.sejm.gov.pl | API | API | API only |
 | pt | www.parlamento.pt | scraper | yes | allowed |
-| sk | www.nrsr.sk/web/ | scraper | yes | allowed |
+| sk | www.nrsr.sk/web/ | scraper | refused | outside the owner's scope since 21 Oct 2026 (see "Owner scopes") |
 
 ### tools/*_courts.py
 
@@ -466,20 +606,59 @@ stored this week.
 | pt | www.tribunalconstitucional.pt | scraper | yes | allowed |
 | us | www.supremecourt.gov | scraper | yes | allowed (its static ROBOTS_DISALLOW stays) |
 
+### src/court_sources (via tools/country_courts.py, 21 October 2026)
+
+Constitutional and supreme courts for sixteen more editions (parity package
+6). One guarded client per country (`guard()`); none of these hosts is in
+DOCUMENTED_APIS, so robots.txt is asked for every request, including the
+documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
+2026 from the laptop.
+
+| Reader | Host | Kind | Note |
+|---|---|---|---|
+| fr | echanges.dila.gouv.fr/OPENDATA/CONSTIT/ | open-data bulk (tar.gz increments) | allowed |
+| es | www.boe.es/datosabiertos/api/boe/sumario/ | documented API | allowed; www.tribunalconstitucional.es answers a "Voight-Kampff Browser Test" JavaScript challenge: not read |
+| nl | data.rechtspraak.nl/uitspraken/zoeken | documented API | allowed |
+| at | data.bka.gv.at/ris/api/v2.6/Judikatur | documented API | **robots.txt changed**: read 20 October 2026 (Last-Modified that day) it is only "User-agent: DG_JUSTICE_CRAWLER" and Sitemap lines, no '*' group and no Disallow, so allowed; it was "User-agent: * Disallow: /" (see the AT row of the government documents table). Since 23 October 2026 under RIS-IT Support's written permission and conditions ("Written permissions"): asked only inside their hours, through `src/ris_ogd.RisClient`; outside them, or on a refusal, www.vfgh.gv.at/rss/rss_Feed.de.xml ("Disallow:" empty) |
+| it | www.gazzettaufficiale.it | scraper (issue index, issue, decision pages) | no robots.txt (404); www.cortecostituzionale.it answers a Radware CAPTCHA page after its home page: not read; dati.cortecostituzionale.it (allowed) has only whole-archive ZIPs |
+| be | fr.const-court.be/judgments | scraper (Nuxt payload) | allowed; the Court's /api/ is disallowed on its language hosts and its /apis page forbids mass download: not used, nor reached through www. |
+| ch | search.bger.ch/ext/eurospider/ | scraper (daily lists) | Crawl-delay 2 honoured; /php/azabvger, /php/taf, /php/jurivoc disallowed and never asked |
+| pl | trybunal.gov.pl | scraper | allowed; its wyroki RSS is an empty channel; ipo.trybunal.gov.pl robots.txt unreachable (read as Disallow: /); saos.org.pl disallows /api/ |
+| sk | static.slov-lex.sk | scraper (Zbierka zákonov register and texts) | no robots.txt (404); www.ustavnysud.sk's decisions search is behind Google reCAPTCHA: not read |
+| hr | narodne-novine.nn.hr | scraper (official part, per issue) | allowed (its Disallow list names other articles and kategorija=3); sljeme.usud.hr, where usud.hr links its decisions, is "Disallow: /" |
+| hu | alkotmanybirosag.hu | scraper (Next.js payload) | no robots.txt (404); the payload's PDF links on an IP host and public.mkab.hu are never followed |
+| ie | www.bailii.org/recent-decisions-ie.html; www.irishlegal.com/category/case-reports and /articles/ | scraper (interim, since 3 Nov 2026) | BAILII disallows /ie (judgment pages linked, never fetched), the root recent-decisions page is allowed; Irish Legal News allows all; 5 s a request on each. judgments.courts.ie (where www.courts.ie/judgments 301s since 28 Oct) is robots.txt `Disallow: /` for everyone (probed 3 Nov, Last-Modified 2 Nov): not asked, nor www2/ww2/highcourtsearch.courts.ie. Asked the Courts Service (Conor O'Reilly) 3 Nov for written permission and the planned API |
+| br | www.stf.jus.br, portal.stf.jus.br | scraper (weekly Informativo) | allowed (portal disallows /processos, never asked); transparencia.stf.jus.br 403 even for robots.txt; jurisprudencia.stf.jus.br a POST-only search |
+| ar | sjconsulta.csjn.gov.ar | JSON behind a web page | no robots.txt (404); www.cij.gov.ar redirects into a path www.csjn.gov.ar disallows; datos.csjn.gov.ar disallows /api/ |
+| mx | www.scjn.gob.mx | scraper (comunicados list) | allowed; sjf2/www2.scjn.gob.mx answer an Incapsula challenge, bj.scjn.gob.mx 403 for robots.txt, www.internet2.scjn.gob.mx a JavaScript redirect loop: none read |
+| au | www.hcourt.gov.au | none | robots.txt unreachable (stream reset after TLS): Disallow: /; AustLII lists 403; JADE outlines disallowed. **Not collected** |
+
 ### Other tools
 
 | Collector | Host | Kind | Wrapped | Note |
 |---|---|---|---|---|
 | au_debates | www.openaustralia.org.au | scraper | yes | allowed |
+| prov_collect sk (src/ingest/prov_sk.py, 28 October 2026) | www.legassembly.sk.ca (/legislative-business/bills/, the Progress of Bills PDF it links); publications.saskatchewan.ca/api/v1/ (categories 1560 and 1595, product lists, products, format downloads) | scraper (the public JSON API Publications Saskatchewan's own pages call, no key) | yes (prov_fetch.Context) | robots.txt 404 on both (no rules); each host spaced 2 s (prov_sk.HOSTS). Bill and chapter texts are read to classify only; the King's Printer's terms speak of "personal use" for Freelaw, flagged for Chris |
 | au_division_brief | data.openaustralia.org.au | API | no | API only (au_rollcalls.make_client) |
 | au_schedule | handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | |
 | bo_questions | apisi.senado.gob.bo, diputados.gob.bo/wp-json | scraper | yes | allowed |
+| pq_answers (bo) | apisi.senado.gob.bo/images/ | scraper | yes | the answer PDFs the Senate API links; allowed (20 October 2026, branch gaps-latam) |
+| pe_questions, pq_answers (pe) | api.congreso.gob.pe/visor-pedidos-informacion-service/ | scraper | yes | robots.txt 404 (no rules); the JSON the Congreso's public pedidos viewer calls (20 October 2026, branch gaps-latam) |
+| amendment_text (do) | www.diputadosrd.gob.do/sil/api/sesion/documentos, s-sil.camaradediputados.gob.do:8095/ReportesGenerales/VerDocumento | scraper | yes | both robots.txt 404 (no rules); the SIL's session documents and the actas (20 October 2026, branch gaps-latam) |
+| pa_tallies | legispan.asamblea.gob.pa/api/search/record | scraper | yes | robots.txt answers the app's page (no rules); the plenary actas' full text (20 October 2026, branch gaps-latam) |
+| mx_reservas | gaceta.diputados.gob.mx/Gaceta/66/ | scraper | yes | not measured: the host times out from the UK; robots.txt is asked on GitHub's runner (20 October 2026, branch gaps-latam) |
+| mx_gaceta (tools/mx_gaceta.py, src/agendas/mx.py; 23 October 2026) | gaceta.diputados.gob.mx/Gaceta/66/ (day issues, Anexo O, OV, III and III-k), sitl.diputados.gob.mx/LXVI_leg/curricula.php | scraper | yes | not measured: the hosts refuse the UK; robots.txt is asked on GitHub's runner. Built on the raw archive's day issues and Wayback copies |
+| be_senators | nl.wikipedia.org/w/api.php (action=parse, and generator=links with pageprops); query.wikidata.org/sparql (P3298) | API | API | the Belgian Senate's roster (28 October 2026): www.senate.be is behind a Cloudflare challenge and is never asked. Three requests a week, a second apart |
 | be_regions | ws.vlpar.be/e/opendata/, www.parlement-wallonie.be/opendata/ | API | API | the Flemish Parliament's open-data web services and the Walloon Parliament's documented Open Data (13 October 2026) |
 | be_regions | ws.vlpar.be/api/search/ | scraper | yes | the Flemish website's search route; robots.txt redirects to the host's access page (no rules) |
 | be_regions | www.parlement.brussels, www.pfwb.be | scraper | yes | the Brussels dossier file behind the website; the PFWB pages; both allowed |
 | ca_committee_reports | www.ourcommons.ca, www.parl.ca, sencanada.ca | scraper | yes | allowed (12 October 2026) |
 | ca_committees | www.ourcommons.ca, www.parl.ca | scraper | yes | allowed |
 | ca_senate_committees | sencanada.ca | scraper | yes | allowed (12 October 2026) |
+| ca_openparliament | api.openparliament.ca | API (third party) | no (documented API) | robots.txt reads `User-agent: * / Disallow: /` (checked 22 October 2026; openparliament.ca itself disallows only `/search`), but the API's page invites programs; listed under DOCUMENTED_APIS by Chris's decision (22 October 2026: "Treat it as a documented API"). openparliament.ca has not been contacted and its API mailing list not joined, pending his OK. Since the same day's second round (Chris, more of the House from openparliament.ca while the House refuses us) it also reads `/bills/`, `/bills/<session>/<number>/`, `/politicians/<slug>/` (MP contact details, each at most weekly), `/committees/`, `/committees/<slug>/` and `/committees/meetings/?date__gte=` on the same terms: one request at a time a second apart, `version=v1`, never `/search`, never the main site; a 429 or a refusal stops the part for the run (the main site: since 22 October 2026 its committee meeting pages only, see parts 9 and 10 below) |
+| ca_openparliament (parts 9 and 10, 22 October 2026: Chris, 'Build all 4') | openparliament.ca (the main site), api.openparliament.ca | scraper (main site), API | yes (main site), no (API) | The main site's robots.txt is read at run time through the guard: `User-agent: * / Disallow: /search` (read live 22 October 2026, 33 bytes). Only House committee meeting pages are requested (`/committees/<committee>/<session>/<n>/`, `site_url` refuses any other path and `/search`), for "On the agenda" (study titles); each meeting ahead at most daily, two seconds apart, at most 40 a run. Part 10 (the Thursday Business of the House) reads the API's `/speeches/?document=` on the API's terms above |
+| ca_parlinfo (22 October 2026: Chris, 'Build all 4') | lop.parl.ca, query.wikidata.org/sparql | scraper, API | yes (lop.parl.ca), no (Wikidata) | lop.parl.ca/robots.txt answers 200 (read live 22 October 2026) and allows `/sites/ParlInfo/default/en_CA/People/Profile?*` (the bare path is disallowed; `/ParlinfoWebAPI/` is not named). But the profile page and the web API behind it both answer **403 with Cloudflare's "Just a moment..." challenge** (`cf-mitigated: challenge`), as on 21 October: a bot check, never worked around. ONE profile request a run (three seconds apart on the host), recorded as a gap; the ParlInfo ids come from Wikidata's P6616. The ParlInfo sitting calendar is on the same host: not read |
+| member_photos (Canada's House of Commons, 22 October 2026: Chris, 'Build all 4') | query.wikidata.org/sparql, commons.wikimedia.org/w/api.php, upload.wikimedia.org, thumb.wikimedia.org | API, images | no (both APIs documented), yes (images, through src/portraits.Robots) | commons.wikimedia.org/robots.txt disallows `/w/` to every agent (read live 22 October 2026: "Friendly, low-speed bots are welcome viewing article pages, but not dynamically-generated pages please"), which covers `/w/api.php`; Chris asked for the licence "from Commons API extmetadata", and the MediaWiki Action API is documented for programs (API:Etiquette: requests in series, `maxlag`, a User-Agent with a contact), so `https://commons.wikimedia.org/w/api.php` alone is listed in DOCUMENTED_APIS: the file pages and everything else on the host still ask. upload.wikimedia.org's robots.txt is read for the images (allowed, 22 October 2026). One SPARQL request and one imageinfo request per 50 files, a second apart, `maxlag=5` (a maxlag answer is a gap for the run) |
 | ca_senate_debates | sencanada.ca | scraper | yes | allowed |
 | ch_cantons (CH7, 13 October 2026) | parlzhcdws.cmicloud.ch, ogd.parl.apps.be.ch, ge.ch, www.vd.ch, www4.ti.ch | scraper and open data | yes (GuardedClient, no exemptions) | all allowed on 13 October 2026 (cmicloud and ogd.parl 404, ge.ch serves a web page as robots.txt); Ticino's acts search is disallowed and not used. data.bs.ch and data.tg.ch (`/api/` disallowed): the Grand Council datasets only, read with written permission since 13 October 2026 (see "Written permissions"); data.bl.ch likewise (the Landrat datasets 13090, 13140, 13130, 13080, branch `ch-bl-ods`). Not read because robots.txt refuses: daten.sg.ch (`/api/`), www.ag.ch (`/grossrat`). Added 13 October 2026 (access-routes), all allowed: grosserrat.bs.ch (disallows `/api/`, not used; since `bs-gribs` its `/component/gribs` exports, allowed, are Basel-Stadt's primary business source), baselland.talus.ch (disallows `/*searchTerm=`, not used; Basel-Landschaft's fallback since `ch-bl-ods`), www.ratsinfo.sg.ch (serves its app page as robots.txt: no rules), grgeko.tg.ch (allows all), gesetzessammlungen.ag.ch (disallows its search paths, not used) |
 | cl_senate_parties | datos.bcn.cl/sparql | API | no | |
@@ -498,6 +677,10 @@ stored this week.
 | member_intel | (see src/member_intel) | API | no | |
 | member_service | www.congreso.es, www.parlament.gv.at/person/ | scraper | yes | intermittent (congreso.es); AT also read robots.txt itself |
 | member_service | the national APIs | API | API | |
+| member_service (ca, 21 Oct 2026) | www.ourcommons.ca/Members/en/<id>/roles/xml | export | yes | allowed (robots.txt disallows only /Embed, /ParlDataWidgets, /PublicationSearch, /Search). Parlinfo (lop.parl.ca) answers a Cloudflare JavaScript challenge (403): never worked around, not read |
+| member_service (us, 21 Oct 2026) | unitedstates.github.io/congress-legislators/ | documented | no (DOCUMENTED_APIS) | |
+| member_service (eu, 21 Oct 2026) | data.europarl.europa.eu/api/v2/ (meps, corporate-bodies) | API | no (DOCUMENTED_APIS) | Crawl-delay 2 kept as the host throttle |
+| member_service (hr, 21 Oct 2026) | www.sabor.hr/hr/zastupnici/<slug> | scraper | yes | allowed; the page's birth date and place are never read into the store |
 | nic_gaceta | www.lagaceta.gob.ni | scraper | yes | robots.txt 404 |
 | nic_probe | verifica.asamblea.gob.ni | scraper | yes (probe_refusal) | allowed |
 | nl_eerstekamer | www.eerstekamer.nl | scraper | yes | allowed |
@@ -507,6 +690,8 @@ stored this week.
 | uy_diario | www.diputados.gub.uy (PDFs) | scraper | yes | allowed |
 | us_division_brief | www.govinfo.gov/bulkdata/ | API | API | |
 | us_division_brief | clerk.house.gov, www.senate.gov | scraper | yes | allowed |
+| us_live (via country_debate_today, 23 Oct 2026) | clerk.house.gov/floor/<date>.xml | scraper | yes | allowed |
+| au_live (via country_debate_today, 23 Oct 2026) | live.reps.gov.au/docs/vp/<date> | scraper | yes | robots.txt 404: no rules |
 | us_federal_register | www.federalregister.gov/api/ | API | no | |
 | us_record | api.govinfo.gov | API | API | |
 | us_record | www.govinfo.gov (metadata, content) | scraper | yes | allowed |
@@ -521,7 +706,7 @@ stored this week.
 | ve_news | www.asambleanacional.gob.ve | scraper | yes | allowed |
 | sp_agenda (15 October 2026) | www.parliament.scot (`/chamber-and-committees/whats-on-and-watch-live/whats-on?dateFrom=`) | scraper | yes | allowed: robots.txt disallows only `/sitecore`, `/temp/`, `/upload/`, `/xsl/` and app folders. The old Business Bulletin paths 301 to webarchive.nrscotland.gov.uk (the new site's catch-all for unknown paths); not followed, not used |
 | sp_agenda | data.parliament.scot (`/api/MotionsQuestionsAnswersMotionsBusiness?motionfilter=programme`) | open data | yes | robots.txt 404 (no rules); the Parliament's open-data API, asked anyway like the rest of the client |
-| sd_agenda (15 October 2026) | business.senedd.wales (`/mgWebService.asmx/`) | API (ModernGov web service) | yes | robots.txt answers the Azure WAF's 403 page (a 4xx: no rules, RFC 9309). The web service answers the identified UA with 200 and XML; the host's web pages (calendar, agenda pages) answer that UA and every non-browser client 403, and are not read. The browser UA src/http.py keeps for this host is removed on this client |
+| sd_agenda (15 October 2026) | business.senedd.wales (`/mgWebService.asmx/`) | API (ModernGov web service) | yes | robots.txt answers the Azure WAF's 403 page (a 4xx: no rules, RFC 9309). The web service's 200s keep `src/http`'s breaker from closing the host (see "Hosts that refuse us"). The web service answers the identified UA with 200 and XML; the host's web pages (calendar, agenda pages) answer that UA and every non-browser client 403, and are not read. The browser UA src/http.py keeps for this host is removed on this client |
 | ve_news_crawl, ve_probe | www.asambleanacional.gob.ve (and any probed URL) | scraper | yes (probe_refusal) | allowed |
 | uk_petitions (16 October 2026) | petition.parliament.uk (`/petitions.json?state=open` or `closed`, `&page=N`, `/petitions/<id>.json`) | public JSON behind the website (treated as a scraper) | yes | allowed: robots.txt disallows only admin, check, signing, sponsor and thank-you paths |
 | govuk_docs (16 October 2026) | www.gov.uk (`/api/search.json`, `/api/content/<path>`) | documented API (not on DOCUMENTED_APIS, so asked) | yes | allowed: robots.txt disallows only `/*/print$` and `/search/all*` |
@@ -552,11 +737,11 @@ replaced by a legitimate alternative.
 
 | Country | Host | Refusal | Alternative |
 |---|---|---|---|
-| NL | www.internetconsultatie.nl | robots.txt `User-agent: * Disallow: /` | none found: repository.overheid.nl (KOOP SRU), zoekservice.overheid.nl, linkeddata.overheid.nl and open.overheid.nl are all `Disallow: /`; data.overheid.nl disallows /data/ (CKAN); zoek.officielebekendmakingen.nl/sru/Search is allowed but answers 500; the Rijksoverheid open-data API keeps only school holidays. Read instead: Kamerbrieven (Tweede Kamer OData) and the Staatsblad pages. Consultation deadlines: a gap. Route: KOOP's documented SRU if Chris lists it, or a written permission |
+| NL | www.internetconsultatie.nl | robots.txt `User-agent: * Disallow: /` | **22 October 2026: written permission** from Logius (KOOP) for the RSS feed of open consultations and for KOOP's SRU search on repository.overheid.nl (see "Written permissions"); gov docs `icrss`, `stb`, `stcrt`, `kst`. **20 October 2026 (branch gaps-europe): found.** KOOP's bulk repository repository.officiele-overheidspublicaties.nl (no robots.txt: 404, asked every run; described by KOOP at /officielepublicaties/ and in its SRU manual) carries the Wetgevingskalender: each draft's internet consultation with its start and, once closed, its end (gov docs 'ic', 'wgk'); the Tweede Kamer's OData prints each voorhang's term (Zaak.Termijn; gov docs 'vh'). Still a gap: an OPEN consultation's closing date (the calendar enters it only after it closes). Still `Disallow: /`: repository.overheid.nl (KOOP SRU), zoekservice.overheid.nl, linkeddata.overheid.nl, open.overheid.nl, wetgevingskalender.overheid.nl (linked for people, never fetched); data.overheid.nl disallows /data/ |
 | PL | legislacja.gov.pl | `Disallow: /` | the Council of Ministers' register CSV on www.gov.pl (drafts, no deadlines), Dziennik Ustaw and Monitor Polski through the ELI API; isap.sejm.gov.pl, dziennikustaw.gov.pl, monitorpolski.gov.pl are `Disallow: /` (links only) |
-| IE | www.gov.ie | CloudFront 403 "Request blocked", robots.txt included | irisoifigiuil.ie (robots.txt refuses us), data.gov.ie (Disallow /api/; its catalogue search finds statistics, no consultations register), merrionstreet.ie and ncca.ie (403), hse.ie (no consultations page), hiqa.ie, cnam.ie, electoralcommission.ie, lawreform.ie, citizensassembly.ie, tusla.ie (allowed, no list with closing dates), assets.gov.ie (no listing). Read instead: statutory instruments from the Irish Statute Book. Consultations: a gap. GitHub's runners tried 16 October 2026 (probe-hosts.yml run 38899782777, honest UA): robots.txt answered the same 919-byte CloudFront 403 "Request blocked", so the probe stopped the host and the consultations listing was not asked. Blocked from the Mini, the laptop and GitHub alike: no reader built |
-| AT | data.bka.gv.at (RIS OGD API) | robots.txt `User-agent: * Disallow: /` | none for the Bundesgesetzblatt: www.ris.bka.gv.at answers a Myra "Security Check" (503). Documented at data.bka.gv.at/ris/ogd/v2.6/Documents/Dokumentation_OGD-RIS_API.pdf: a written permission, or Chris's decision to list it, would open made law |
-| BE | www.ejustice.just.fgov.be (Moniteur belge; also moniteur.be, staatsblad.be) | robots.txt disallows /cgi/, /eli/, /mopdf/, /loi/, /wet/ and the rest | no Moniteur dataset on data.gov.be; news.belgium.be, premier.be, belgiquelex.be answer 403. Read instead: belgium.be news and consultations, FPS Health, FPS Justice, IEFH. Route: a written permission from the FPS Justice |
+| IE | www.gov.ie | CloudFront 403 "Request blocked", robots.txt included | irisoifigiuil.ie (robots.txt refuses us), data.gov.ie (Disallow /api/; its catalogue search finds statistics, no consultations register), merrionstreet.ie and ncca.ie (403), hse.ie (no consultations page), hiqa.ie, cnam.ie, electoralcommission.ie, lawreform.ie, citizensassembly.ie, tusla.ie (allowed, no list with closing dates), assets.gov.ie (no listing). Read instead: statutory instruments from the Irish Statute Book. Consultations: a gap. GitHub's runners tried 16 October 2026 (probe-hosts.yml run 38899782777, honest UA): robots.txt answered the same 919-byte CloudFront 403 "Request blocked", so the probe stopped the host and the consultations listing was not asked. Blocked from the Mini, the laptop and GitHub alike: no reader built. **20 October 2026: three routes read** (the next section): the Department of Enterprise on its own host (enterprise.gov.ie sitemap and pages), General Schemes at pre-legislative scrutiny (Oireachtas API committee debates), Coimisiún na Meán's RSS feed |
+| AT | data.bka.gv.at (RIS OGD API) | was robots.txt `User-agent: * Disallow: /` | **23 October 2026: written permission** from RIS-IT Support (see "Written permissions"): the Bundesgesetzblatt (gov docs `bgbl`) and the Begutachtungsentwürfe (gov docs `begut`) are read under their conditions. www.ris.bka.gv.at (Myra "Security Check", 503) is still never fetched |
+| BE | www.ejustice.just.fgov.be (Moniteur belge; also moniteur.be, staatsblad.be) | robots.txt disallows /cgi/, /eli/, /mopdf/, /loi/, /wet/ and the rest | no Moniteur dataset on data.gov.be; news.belgium.be, premier.be, belgiquelex.be answer 403. Read instead: belgium.be news and consultations, FPS Health, FPS Justice, IEFH. Rechecked 20 October 2026: still every listing path disallowed (/eliwet/ is allowed but is only the ELI help page, which documents /eli/arrete/YYYY/MM as the machine listing: ask for exactly that in the permission email); the Council of State's monthly lists of published legislation-section opinions (raadvst-consetat.be ?page=lastmonthWetLeg_MM, allowed) name each royal decree with an opinion, but only by matter, with no title, and only after the decree is published (its texts under /dbx/ are disallowed), so nothing can be tagged and no draft is ever seen: not built. Route: a written permission from the FPS Justice |
 | FR | www.vie-publique.fr; www.legifrance.gouv.fr; www.info.gouv.fr; sante.gouv.fr | a JavaScript and cookie wall; 403; Incapsula 403; an F5 bot page | the JORF from DILA's open data (echanges.dila.gouv.fr), the ecology ministry's consultations site, solidarites.gouv.fr RSS. The PISTE Legifrance API needs an account: not created |
 | BR | www.in.gov.br (DOU) | `Disallow: /`; INLABS a WAF page and a login | Senado Dados Abertos legislation list (laws, MPs, decrees) |
 | MX | www.dof.gob.mx; cofemersimir.gob.mx / conamer.gob.mx | certificate for another host; do not resolve or hostname mismatch | SIDOF's documented web service (sidof.segob.gob.mx); CONAMER's draft regulations: a gap |
@@ -565,6 +750,127 @@ replaced by a legitimate alternative.
 | PT | diariodarepublica.pt | an OutSystems app whose data calls need an anti-forgery token from its scripts | the official RSS feeds on files.diariodarepublica.pt (latest issue only) |
 | HR | esavjetovanja.gov.hr | a Blazor Server app, content only over a websocket | the government's open-data copy of the consultations on data.gov.hr (refreshed about monthly) |
 | CO | www.diariooficial.gov.co | does not resolve | SUCOP drafts (mirrored) |
+
+## Europe gaps round: hosts classified (20 October 2026, branch gaps-europe)
+
+Every one is asked through `guard()`; none is added to DOCUMENTED_APIS or
+PERMISSIONS.
+
+| Reader | Host (paths) | Class | robots.txt | Note |
+|---|---|---|---|---|
+| tools/eu_committees.py (src/eu_cmte_agenda.py) | emeeting.europarl.europa.eu (/emeeting/plmrep/meeting/events/, /OJ/oj, /organs/) | web backend (undocumented) | 404, no rules; asked every run | the agenda route was found in the service's own JavaScript (AGENDA="OJ/oj"); www.europarl.europa.eu answers an AWS WAF challenge to programs (robots.txt included): never fetched. The tool's client is now guarded (it was a plain HttpClient) |
+| src/amendtext_eu.py (21 Oct 2026) | data.europarl.europa.eu/api/v2/plenary-documents/ (API, exempt) and data.europarl.europa.eu/distribution/... -> redmapl3.europarl.europa.eu/RedmapFront/media/ | API + files | robots.txt Allow / (Crawl-delay 2); redmapl3: 404, no rules; every hop asked | the English DOCX of the amendment range the vote names; www.europarl.europa.eu never asked |
+| src/amendtext_ar.py (21 Oct 2026) | www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/, /<id>/downloadOrdenDia | web page + PDF | robots.txt shuts out only the Internet Archive's crawlers | the Senate's Orden del Día and its annexes; nothing from HCDN (AR4) |
+| tools/eu_committees.py | consilium.europa.eu, register.consilium.europa.eu | refused | 403 Cloudflare challenge | Council agendas: a gap, no route |
+| src/secondary_leg_sources/eu.py | data.europarl.europa.eu/api/ | API (exempt, as before) | - | DEA and RPS procedures |
+| src/secondary_leg_sources/eu.py | oeil.secure.europarl.europa.eu (/oeil/en/procedure-file) | web page | 404, no rules; asked | read only for procedures on our ground |
+| src/secondary_leg_sources/eu.py | webgate.ec.europa.eu/regdel | not read | 404 | its search POST answers 403 to programs; not worked around |
+| src/agendas/de.py | www.bundesrat.de (/DE/plenum/to-plenum/, /SharedDocs/TO/) | web pages | allowed; Crawl-delay 30 (honoured) | /SiteGlobals/ (but its RSS), /DE/Service/, /EN/Service/ are disallowed and not used |
+| src/gov_doc_sources/nl.py ('ic') | repository.officiele-overheidspublicaties.nl (/wgk/) | KOOP's bulk repository | 404, no rules; asked every run | the Wetgevingskalender's daily event files and fiches |
+| src/pq_answers_de.py | dserver.bundestag.de (/btp/) | the Bundestag's open-data XML | 404, no rules; asked | the Plenarprotokoll XML DIP links (fundstelle.xml_url) |
+| src/pq_answers_at.py | www.parlament.gv.at (/dokument/XXVIII/NRSITZ/...html) | web pages | allowed for these paths | the Fragestunde's protocol fragments |
+| src/pq_answers_es.py (23 Oct 2026) | www.congreso.es (/es/busqueda-de-iniciativas mostrarDetalle record pages; /l15p/ registered question and reply PDFs) | web pages + PDFs | robots.txt disallows only some BOCG Serie B and recruitment PDFs; asked every run; paced 3 s | the written question's record page and the reply the BOCG Serie D lists for it; the Serie D issue itself is not downloaded |
+| src/pq_answers_hr.py | edoc.sabor.hr (/Views/ZastupnickoPitanjeView.aspx) | web pages | 404, no rules | the oral question's fonogram |
+| src/amendtext_it.py | dati.camera.it/sparql | API (exempt, as before) | - | now the fallback for motion texts |
+
+## gov.ie: the routes tried, 20 October 2026
+
+Chris (20 October 2026): "Find other ways to browse gov.ie". www.gov.ie
+still answers `CitizenGO-ParlMonitor/1.0` with the CloudFront 403 ("Request
+blocked"), robots.txt included, from the laptop, the Mini and GitHub's
+runners. Every candidate below was asked through `src/robots_guard.guard`
+(robots.txt read, every redirect hop asked) with the honest user agent and
+nothing else: no other user agent, no browser, no archive or third-party
+copy, no key from a site's code. What is read is in
+`src/gov_doc_sources/ie.py` (sources `dete`, `pls`, `cnam`, beside `isb`).
+
+| Route | Answer | Outcome |
+|---|---|---|
+| www.gov.ie (consultations, publications, press releases, the Government Legislation Programme) | 403 to robots.txt and to every page | blocked: permission is the only route (email draft below) |
+| merrionstreet.ie, www.merrionstreet.ie (Government Information Service) | 302 to www.gov.ie/en/news/, which answers 403 | blocked (the service now lives on gov.ie) |
+| Legacy departmental hosts: health.gov.ie, education.ie, justice.ie, taoiseach.gov.ie, agriculture.gov.ie, finance.gov.ie, housing.gov.ie, per.gov.ie, chg.gov.ie, opw.ie, decc.gov.ie, emergencyplanning.ie | 301/302 into www.gov.ie | blocked: the guard follows the hop into the same 403 |
+| **enterprise.gov.ie** (Department of Enterprise, Tourism and Employment) | robots.txt allows all but MJ12bot; sitemap.xml (about 5,900 URLs with lastmod) and pages answer | **read** (`dete`): consultations (closing dates from the page), publications, department news |
+| assets.gov.ie (gov.ie's file host) | robots.txt allows all but named AI crawlers; a file by its full URL answers 200 (two PDFs cited in Dáil written answers); its root and /sitemap.xml answer 403 | works for a known URL, but nothing lists its files. Dáil written answers 15 September to 16 October 2026 (133 records via the Oireachtas API) cite 26 assets.gov.ie links, none to the Legislation Programme. URLs are never guessed. Not a reader |
+| data.gov.ie (CKAN) | robots.txt disallows /api/ and every faceted search; /catalog.rdf (DCAT, 229 pages) and /feeds/*.atom answer | allowed but empty for us: statistics only (CSO tables, departmental registers); the Department of the Taoiseach publishes no dataset, no department publishes consultations or the programme there |
+| api.gov.ie, www.transport.gov.ie | resolve to gov.ie's origin load balancers (govie-prod-cms-lb, govie-prod-frontend-lb) | **not asked**: reaching an origin behind the CDN that refuses us would be going round the block; no public gov.ie API is documented |
+| citizensinformation.ie, ireland.ie (Foreign Affairs), ncca.ie, ombudsman.ie | CloudFront or WAF 403 to robots.txt | blocked |
+| irisoifigiuil.ie (state gazette) | robots.txt `Disallow: /` | not read (unchanged) |
+| **api.oireachtas.ie /v1/debates** (documented API) | committee debate records with every section and its text | **read** (`pls`): each "General Scheme of the ... Bill: Discussion" section, the public step after the Government approves a scheme on the Legislation Programme |
+| The Legislation Programme in the Oireachtas record | ministers cite it in written answers ("The Autumn Legislative Programme, published on 16 September, sets out the 32 Bills ... prioritised for publication") | never linked or listed there: no reader |
+| opac.oireachtas.ie (Library), the docs-laid page | robots.txt disallows; CAPTCHA | not read (unchanged) |
+| **www.cnam.ie** (Coimisiún na Meán, the media and online safety regulator) | robots.txt allows; WordPress RSS | **read** (`cnam`): ten newest posts, 'Consultations' category, closing dates from the post text |
+| hse.ie, tusla.ie, hiqa.ie, oco.ie, teachingcouncil.ie, electoralcommission.ie, citizensassembly.ie and the other agencies | answer | **read** since 20 October 2026: the next section |
+| dataprotection.ie, ncse.ie, housingagency.ie | answer | not read (off our issue areas) |
+
+**Draft email to the gov.ie web team (not sent; Chris's decision).** gov.ie's
+contact is the Office of the Government Chief Information Officer's digital
+team (the "Contact" link in the gov.ie footer; webmaster address to be
+confirmed from a browser, since we cannot read the site):
+
+> Subject: Automated access to gov.ie for a parliamentary monitoring service
+>
+> Dear gov.ie team,
+>
+> I run a small parliamentary monitoring service for CitizenGO, a civil
+> society organisation, which tracks Irish legislation, Oireachtas business
+> and Government consultations and publications. Our client identifies
+> itself honestly as "CitizenGO-ParlMonitor/1.0 (contact: <address>)", obeys
+> robots.txt and fetches about once a week, a few hundred requests at most,
+> throttled to one request a second or slower.
+>
+> www.gov.ie currently answers this client with a CloudFront 403
+> ("Request blocked"), robots.txt included, so we cannot read the
+> consultations list, Government press releases, departmental publications
+> or the Government Legislation Programme. We have not tried to work round
+> the block (no other user agent, no browser automation).
+>
+> Could you either allow our user agent, or tell us of an official feed or
+> API (RSS, a sitemap, a content API) that we may use for the consultations,
+> publications, press releases and the Legislation Programme? We would
+> follow any rate limit or condition you set, and would record your
+> permission in our code alongside the others we hold.
+>
+> With thanks,
+> Chris Joyce, CitizenGO
+
+## Irish agencies, 20 October 2026
+
+Chris (20 October 2026): "Build readers for the other Irish agencies", to
+fill what www.gov.ie would have given. Every host was asked through
+`src/robots_guard.guard` (robots.txt read, every redirect hop asked, a
+Crawl-delay honoured) with `CitizenGO-ParlMonitor/1.0` and nothing else.
+The readers are in `src/gov_doc_sources/_ie_agencies.py`, run as sources of
+`src/gov_doc_sources/ie.py` inside the existing `bash tools/gov_docs_step.sh
+ie` step.
+
+| Host | robots.txt | Route read | Outcome |
+|---|---|---|---|
+| about.hse.ie (the HSE; www.hse.ie's press release address now lands here) | disallows only /api/v2/download-file/file_based_publications/ and /hcp-publications/ | `/news/?page=N`, `/publications/?page=N` (ten dated items a page, N from 1; page 0 is an empty shell) | **read** (`hse`), at most 30 pages a section |
+| www2.hse.ie (health A to Z) | allows | sitemap1.xml (2,716 URLs) | not read: patient information, not documents |
+| www.hiqa.ie | Drupal defaults (/admin/, /search/, /core/ ...) | `/hiqa-news-updates?page=N` (twelve dated items a page) | **read** (`hiqa`), at most 12 pages; `/rss.xml` is centre inspection reports only; `/reports-and-publications/consultations` and `/all-publications` answered 503 four times (not retried harder) |
+| www.tusla.ie | `User-agent: *` and nothing else | `/news/` (one page, dated lead lines) | **read** (`tusla`); /feed/ 404; sitemap.xml has one lastmod for every URL (regenerated), so no window |
+| www.oco.ie (Ombudsman for Children) | WordPress: /wp/wp-admin/ only | `/wp-json/wp/v2/posts`, `/wp-json/wp/v2/library` | **read** (`oco`) |
+| www.ihrec.ie | allows `*`; `Content-Signal: search=yes,ai-train=no,use=reference`; disallows named AI crawlers (not us) | `/news-press`, `/publications`, then `/<section>/p2` ... (dated, labelled cards) | **read** (`ihrec`), at most 6 pages a section; /feed/ and sitemap_index.xml 404; sitemap.xml is 15 MB with one lastmod (June 2026) for all |
+| www.lawreform.ie | Yoast: `Disallow:` (nothing) | `/wp-json/wp/v2/posts` | **read** (`lrc`); its consultation papers and reports are announced as posts |
+| ahrra.ie (Assisted Human Reproduction Regulatory Authority) | WordPress: /wp-admin/ only | `/wp-json/wp/v2/posts` | **read** (`ahrra`); its own name is struck before matching |
+| www.decisionsupportservice.ie | Drupal defaults; Crawl-delay honoured (about 10 s a request) | `/news-events` (one page, dated cards) | **read** (`dss`) |
+| www.teachingcouncil.ie | WordPress: /wp-admin/ only | `/wp-json/wp/v2/posts` | **read** (`tc`) |
+| www.electoralcommission.ie | WordPress: /wp/wp-admin/ only | `/wp-json/wp/v2/posts` (/feed/ answered 500) | **read** (`ec`) |
+| citizensassembly.ie | allows (wpforms uploads only) | `/wp-json/wp/v2/posts` | **read** (`ca`); dormant: newest post November 2024 |
+| nda.ie | disallows /css/, /fonts/, /js/, /publications/p* | `/news` (one page, dated cards) | **read** (`nda`); sitemap.xml (Screaming Frog) has no lastmod in the window |
+| www.hrb.ie | Yoast: `Disallow:` (nothing) | `/wp-json/wp/v2/posts`, `/wp-json/wp/v2/publication` | **read** (`hrb`); /feed/ answers an HTML page |
+| www.medicalcouncil.ie | `Disallow:` (nothing) | the press release list (month headings, no day) | **read** (`mc`): the date stored is the month's first day, the status says "month only"; sitemap.xml has no lastmod in the window |
+| www.nmbi.ie | allows but /search* | googlesitemap.xml (297 URLs) | not read: section pages, not dated documents (two consultation pages) |
+| www.thepsi.ie / www.psi.ie | Drupal defaults | sitemap.xml with lastmod | not read: lastmod is an edit date (a 2023 survey shows October 2026) and pages carry no date |
+| ncca.ie (curriculum council: SPHE and RSE) | 403 to robots.txt | none | blocked |
+| www.attorneygeneral.ie | 403 to robots.txt | none | blocked (the Statute Book, `isb`, is the AG's and is read) |
+| Comhairle na nOspidéal | | | dissolved in 2005 (functions in the HSE): nothing to read |
+| The gender recognition register | | | not public (Gender Recognition Act 2015): nothing to read |
+
+WordPress's REST API (`/wp-json/wp/v2/`) is WordPress's own public,
+documented interface, served by every WordPress site and disallowed by none
+of these robots.txt files; it is still asked through the guard like any
+other path (it is not in `DOCUMENTED_APIS`).
 
 ## Regional forward agendas (16 October 2026)
 

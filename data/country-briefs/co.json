@@ -1,102 +1,119 @@
 {
  "co-comision-nacional-de-verdad-y-reparacion-clerica-camara-2026-331": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5679537742631b1173f2d91dbddf08bdddc7cc1d6a39319c6ef7857c2cdbcc2c",
+  "content": "7fb02042b50420cbaf0c0b28d28008541497a192bd16739a5f3b4c8b9a37c06b",
   "generated": "2026-10-11",
   "key": "camara/2026/331",
   "ready": false,
-  "sha": "3773d7a82a0becfc35d813f86553edf1c760a00048970b219ecac965687b6272",
+  "sha": "0cccf93aa100e93b3a18bc7037bd29a1df4e0930c9799146528246d7e30ad68a",
   "title": "COMISIÓN NACIONAL DE VERDAD Y REPARACIÓN CLERICAL"
  },
  "co-ley-los-padres-educan-camara-2026-273": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a432f107c4ecb1a03c5a4ae5ebc74ac2b5e015e9f6b0d067e27c620b6795c00d",
+  "content": "faebdf2acf2d087dec868780120d93631e71aa89f6469359b4fbd24ab2589547",
   "generated": "2026-10-11",
   "key": "camara/2026/273",
   "ready": false,
-  "sha": "b59f201add5aa53ea2e6e75f0a8f733ba2e49235c7313efed2abbabd50982aee",
+  "sha": "e7da28b736a586cd793c8d8a04adb2254da9ea0b34d485e2298c7a3f43d8fa5c",
   "title": "LEY LOS PADRES EDUCAN"
  },
  "co-ley-no-me-difames-camara-2026-127": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "fb4476ae4db9e42309668707b46c761361ae68d413aa0c702e9f32ebbdd28f70",
+  "content": "d573b739d2e2f8b4efb9f6c7c9014231929ac60514a14805701185360ae726e4",
   "generated": "2026-10-11",
   "key": "camara/2026/127",
   "ready": false,
-  "sha": "dd56f5d6474c66fd4c34e1bdfb16ba85390983712a75576597d2ed077fb25c0e",
+  "sha": "a3fe568c29f9b3c30528656d810da6c04933928c465c06608333fe38c2602ef5",
   "title": "LEY NO ME DIFAMES"
  },
  "co-ninos-sin-redes-camara-2026-208": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1032510b1d7c258b61b6d20d9ec8ca07365fa4af525d83dc8e3f43ce30585d73",
+  "content": "76749aadd9a6434a1523f040559892304d82159533589b73c98bbc2021a59075",
   "generated": "2026-10-11",
   "key": "camara/2026/208",
   "ready": false,
-  "sha": "0d738aa81099ae25ae115c51a655d45e2a7b8279f547261da105c2aefe8d704f",
+  "sha": "8ecb713c6137718eadb5bed06fca1c365af8a0dde170106fcc0e6ce184a88543",
   "title": "NIÑOS SIN REDES"
  },
  "co-prohibicion-de-la-maternidad-subrogada-camara-2026-215": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "441b3f874423b46d7890b4834bb9261d38bbd9b5fef39711769470124593e00a",
+  "content": "dcc73bfdb97745e938447941e6836c6296c8a4c4fc9f1e6f8509f6de08cf81c1",
   "generated": "2026-10-11",
   "key": "camara/2026/215",
   "ready": false,
-  "sha": "778c5fb1ae56c33916a64d0e2812fe9bd54d23af1a5c9e2f00a4aaccd706851e",
+  "sha": "70f0db8607baf3d14ecd4dfe56247ac8072e4cb67b952f1157b5cc2c21f11367",
   "title": "PROHIBICIÓN DE LA MATERNIDAD SUBROGADA"
  },
  "co-proteccion-constitucional-de-la-vida-en-gestacio-camara-2026-114": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8f9c7e16bc917d405362161b27ef0b66d429843135ff128edc2902b51c07ecdf",
+  "content": "00b127a95f001f432bbc03fc56144bc243717ed49672d382c3ea9ad92a5103e7",
   "generated": "2026-10-11",
   "key": "camara/2026/114",
   "ready": false,
-  "sha": "a0540c0cfbaba0e3ee2dc13068fd75f5823918ed92064e2a72e8cd076e421a1e",
+  "sha": "0d7a19276da6b13f6ea63b36325f7af1b7f3a6528cdecd1802905b4d90f9d3dc",
   "title": "PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN"
  },
  "co-proteccion-de-la-vida-desde-la-fecundacion-camara-2026-53": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "afdc1c0dab46d9f80343f734e989ca55110b8be1e8d49ffdac934b5e36deb879",
+  "content": "e365f8e61b919da26f3ab2f640227acf388452bb88ee65489139c80320296cda",
   "generated": "2026-10-11",
   "key": "camara/2026/53",
   "ready": false,
-  "sha": "17b906292a3cb9265c900e51db2c940b29ee7b396d8d07a810021c10e55962ae",
+  "sha": "e31d15045654ce995e540175b10e2fb98c0d9ffb2662517fb003979225cb5bf7",
   "title": "PROTECCIÓN DE LA VIDA DESDE LA FECUNDACIÓN"
  },
  "co-regulacion-de-redes-sociales-camara-2026-83": {
   "changelog": [
-   "2026-10-15 tools/country_briefs.py drafted every cell"
+   "2026-10-15 tools/country_briefs.py drafted every cell",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "117323614e55301c95dc802fe4716667e8710a5c8b1e077a47fb9888c1830359",
+  "content": "bb2a2a7f4d88c440713ae1ccb74d16c39289b67f94b65cf5581c030819095998",
   "generated": "2026-10-15",
   "key": "camara/2026/83",
   "ready": false,
-  "sha": "e614fd36d2f3b53f2d650f4198ad3117cf3d997f529886f28168af0215212139",
+  "sha": "1b598668d9626947d6ae506815edb08511fba37ec99c0f6f48d47e171b7cff7d",
   "title": "REGULACIÓN DE REDES SOCIALES"
  },
  "co-tarifa-especial-para-entidades-religiosas-camara-2026-361": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-15 tools/country_briefs.py refreshed by the builder"
+   "2026-10-15 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder",
+   "2026-11-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "6f0d16017f27011aa131c1ef60b9a500a2c749389b429156656280e8822a4dbd",
+  "content": "c96a8fc06dc10cbb1330f7a14a2449c9dd9ef079e9d6c4c9c39dc07c6083126d",
   "generated": "2026-10-11",
   "key": "camara/2026/361",
   "ready": false,
-  "sha": "637a75a2e9231ca3facea3af38264f03284cc7995950e9ef7c98b0caa47ac34f",
+  "sha": "b5957491cafcf2ec5ecab40eb826d0f6c7519639b702c893e65db14958194643",
   "title": "TARIFA ESPECIAL PARA ENTIDADES RELIGIOSAS"
  }
 }

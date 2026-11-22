@@ -23,6 +23,10 @@
 # published, and this script exits 0 so the caller commits the sidecars with
 # it. Any other failure publishes NOTHING and exits non-zero.
 # mini_run: commit profiles briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on
@@ -53,12 +57,28 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_vote_briefs.py --country ec --send \
     || echo "  [gap] vote briefs failed for ec; the next run retries"
 fi
+# Government publications and secondary legislation (20 October 2026, branch
+# gaps-latam): the Registro Oficial's issue sumarios (src/gov_doc_sources/ec.py,
+# its WordPress feeds, about ten requests) into gov_docs, then the decrees,
+# acuerdos, resoluciones and ordinances on our ground into sec_leg
+# (src/secondary_leg_sources/ec.py, a mirror). Never fatal: a source that
+# failed is a [gap] line and a gaps row.
+bash tools/gov_docs_step.sh ec
+bash tools/secondary_leg_step.sh ec
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/ec.json (committed with data/). Never stops the run.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/latam_alerts.py --country ec --send \
     || echo "  [gap] latam-alerts failed for ec; the next run retries"
+fi
+# Cross-party groups (tools/member_intel.py ec, src/member_intel.fetch_ec, 21
+# October 2026, UK-parity package 8): the Asamblea's interparliamentary
+# friendship groups, one page, into mi_groups before the profiles read them.
+# A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py ec \
+    || echo "  [gap] member-intel: ec not fully read; last week's rows kept"
 fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ec/
 # rewritten from the store just collected and committed with it; never posted
@@ -81,5 +101,6 @@ python3 tools/country_briefs.py --cc ec \
   || echo "  [gap] country-briefs failed for ec; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

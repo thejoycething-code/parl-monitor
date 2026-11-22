@@ -25,6 +25,22 @@
 # 2 to 3 seconds a vote on average on the Mini with the 1-second throttle,
 # single pages up to 96 seconds. Never while the Slovak weekly runs (Tuesdays
 # 02:00 London; mini_run.sh's lock keeps them apart anyway).
+#
+# 22 October 2026 (branch sk-votes-alt): since 20 October www.nrsr.sk lets
+# programs read /opendata/ only, so the vote pages are refused by the guard
+# and the step below records one gap. With
+#     SK_POSITIONS_MIRROR=true
+# the votes still owed are filled instead from a public mirror of those pages
+# (github.com/zltastopa/nrsr-dochadzka, read through GitHub; it ends at vote
+# 58499, 20 October 2026), checked vote by vote against the open data's
+# totals, keys exact, positions_src recording the commit
+# (tools/sk_positions_mirror.py). Off unless set: the mirror declares no
+# licence, and running it is Chris's call. One run fills the 2,283 the mirror
+# has in about a minute; the 22 block votes it lacks stay one gap.
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weekly's (tools/coverage.py ON_DEMAND).
@@ -36,12 +52,17 @@ fi
 BUDGET="${BUDGET:-$(bash tools/collector_budget.sh 10800 "$SECONDS")}"
 [[ "$BUDGET" =~ ^[0-9]+$ ]] || { echo "BUDGET must be a number of seconds, not '$BUDGET'"; exit 2; }
 rc=0
-python3 tools/sk_rollcalls.py --positions all --no-interpellations --no-documents \
-  --budget-seconds "$BUDGET" || rc=$?
+if [ "${SK_POSITIONS_MIRROR:-}" = "true" ]; then
+  python3 tools/sk_positions_mirror.py --budget-seconds "$BUDGET" || rc=$?
+else
+  python3 tools/sk_rollcalls.py --positions all --no-interpellations --no-documents \
+    --budget-seconds "$BUDGET" || rc=$?
+fi
 if [ "$rc" -ne 0 ] && [ "$rc" -ne 3 ]; then
-  echo "sk-rollcalls failed (exit $rc); nothing published"
+  echo "sk positions failed (exit $rc); nothing published"
   exit "$rc"
 fi
 # The archive before the store; both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

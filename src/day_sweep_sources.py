@@ -112,12 +112,36 @@ the whole daily run, votes and sweep, went from 55 s to about 2 minutes):
       then the file itself only when it moved (1.09 MB, 17-34 s, no gzip;
       the only source of pedidos de informes, UY3).
 
+ADDED ON BRANCH day-sweep-more (21 October 2026, parity package 4), measured
+from the laptop on 21 October (the Dáil and the Australian Parliament in
+recess, the House of Representatives out):
+
+  ca  LEGISinfo's session bill list (977 KB, 2 s) and the House's written
+      questions asked in the window (one list page of 20 and each new
+      question's page: 21 that day, 1 on our ground); agenda: five pages
+      (src/agendas/ca.py). 35 s.
+  us  Congress.gov's bills updated in the window (2 pages of 250, 5 s each;
+      20 introduced since 18 October), keyed (the weekly's key, never
+      created here); the House floor lists for this week and the next
+      (docs.house.gov, 404 in a recess week, then the latest posted), the
+      Majority Leader's weekly schedule, the Clerk's next sitting and the
+      Record's next Senate meeting (govinfo). 9 s.
+  ie  /legislation since the window began (3 bills, 25 KB), /questions over
+      the window without answers (45 asked to 21 October in the recess; a
+      sitting week is about 2,000), the detailed schedule (1.9 MB) and the
+      Dáil order paper app. 8 s.
+  au  OpenAustralia's two day listings and each Hansard day file in the
+      window (7 files and 8 first readings for 11 to 17 October), and
+      HouseLive's calendar, Daily Programs and Notice Paper. 13-29 s, once a
+      day.
+  hu  the W-API paper list and up to HU_DETAILS paper records (the token is
+      on the Mini alone; from the laptop the reader is a [gap] line).
+
 NOT SWEPT: Mexico (its hosts refuse UK connections, the Mini's too; and the
 Gaceta lists iniciativas only per period, no date filter); Colombia (no
 cheap list carries a filing date; each bill's page is 750 KB, and CO3 rules
 out its votes); El Salvador (a vote's subject comes only from the session
-archive, filed days late and 40 s a sitting day); Hungary (not measured in
-this pass).
+archive, filed days late and 40 s a sitting day).
 """
 
 from __future__ import annotations
@@ -137,7 +161,7 @@ if TOOLS not in sys.path:
 
 
 SWEEP = ("nl", "pl", "ch", "br", "it", "at", "fr", "es", "be", "pt", "hr", "sk", "ar",
-         "cl", "pe", "ec", "bo", "do", "pa", "hn", "uy", "de")
+         "cl", "pe", "ec", "bo", "do", "pa", "hn", "uy", "de", "ca", "us", "ie", "au", "hu")
 LATAM = ("cl", "pe", "ec", "bo", "do", "pa", "hn", "uy")   # the Latam alerts' path
 AGENDA_DAYS = 14            # what the sweep reads ahead, as the edition shows
 QUESTION_BUDGET_S = 60.0    # Brazil's per-request author lookups, at most
@@ -761,6 +785,10 @@ class PT(Reader):
 HR_NEW_ACTS = "/hr/sjednice/novi-akti"
 HR_ROW = re.compile(r"(?s)<div class=\"date export-row-data\">\s*(\d\d)\.(\d\d)\.(\d{4})\.\s*</div>"
                     r"\s*<div class=\"title export-row-data\">(.*?)</div>.*?<a href=\"([^\"]+)\">")
+# The list's own container with nothing in it: every act received has gone on
+# to a plenary agenda. Measured 13 and 17 November 2026: the same layout as a
+# full day, the views-listing-items div simply empty. Not a changed page.
+HR_EMPTY = re.compile(r"<div class=\"views-listing-items export-items[^\"]*\">\s*</div>")
 HR_TABLE = """CREATE TABLE IF NOT EXISTS hr_sweep_acts (
     act_key       TEXT PRIMARY KEY,   -- the bill '11/352', or 'act:<page slug>'
     received      TEXT,               -- the date the list prints
@@ -803,7 +831,7 @@ class HR(Reader):
         _throttle(client, "www.sabor.hr", hr.THROTTLE_S)
         page = client.get_text(hr.SITE + HR_NEW_ACTS, hr.FEED, "sweep-novi-akti-{0}".format(today))
         acts = hr_new_acts(page)
-        if not acts and "export-row-data" not in page:
+        if not acts and "export-row-data" not in page and not HR_EMPTY.search(page):
             raise ValueError("the new-acts page has changed: no rows found")
         conn.execute(HR_TABLE)
         tax = hr.load_taxonomy()
@@ -1337,9 +1365,512 @@ class DE(Reader):
         return n
 
 
+
+# --- Canada, the US, Ireland, Australia, Hungary (21 October 2026) -------------------
+#
+# Branch day-sweep-more (parity package 4). These five editions are not
+# rendered by src/country_edition.py (tools/ca_monitor.py, us_monitor.py,
+# ie_monitor.py, au_monitor.py; Hungary's is, through src/editions/hu.py);
+# their src/editions/<cc>.py are READER adapters that carry votes (and
+# Canada's bills, Hungary's papers) for the shared frameworks. So each reader
+# below stores what the country's own collector stores, through its own
+# parsers and classifiers, and gives the sweep, as extra_items, the kinds
+# the adapter does not carry (Ireland's bills and questions, the US bills
+# and House floor, Australia's first readings, Canada's written questions).
+
+
+def _sweep_question_items(conn, cc, since, until, wl):
+    """Questions on our ground from a src/chamber_store <cc>_questions table, for
+    a country chamber_store.edition_items leaves to its own edition (LEGACY:
+    Canada). The same item as that function makes, so the sweep keys it as
+    the shared question reader does."""
+    from src import chamber_store as cs
+    from src import country_edition as ce
+    out = []
+    for r in ce.rows(conn, "SELECT * FROM {0}_questions WHERE {1} ORDER BY date, question_id"
+                     .format(cc, ce.window_sql("date")), (since, until)):
+        watched = r["question_id"] in wl
+        if not ce.on_ground(r["areas"], watched):
+            continue
+        take = cs.QUESTION_KINDS.get(r["kind"], (r["kind"] or "Question").capitalize())
+        if r["asker"]:
+            take += " from {0}{1}".format(r["asker"], " ({0})".format(r["party"])
+                                          if r["party"] else "")
+        if r["addressee"]:
+            take += " to {0}".format(r["addressee"])
+        out.append(ce.item(cc, "question", r["question_id"], r["date"], r["title"],
+                           ce.areas_of(r["areas"]), r["tier"], watched, url=r["url"],
+                           terms=r["matched_terms"], takeaway=ce.clip(take, 300)))
+    return out
+
+
+class CA(Reader):
+    """Canada (federal). New bills: LEGISinfo's session list (one request,
+    977 KB, 2 s on 21 October 2026), stored whole by the collector's own
+    tools/ca_rollcalls.pull_bills; the adapter (src/editions/ca.py) reads a
+    bill whose introduction falls in the window as a new item. Written
+    questions: the House's Written Questions site, newest number first, a
+    page of 20 (518 KB) and each question asked in the window
+    (tools/ca_chamber.questions, within QUESTION_BUDGET_S), as the weekly's
+    chamber step reads them; the adapter leaves questions to the Canada
+    edition (chamber_store LEGACY), so they are the sweep's own items.
+    Agenda: src/agendas/ca.py (the House's committee notices and Projected
+    Order of Business, its sitting calendar, the Senate's committee table
+    and its Order Paper and Notice Paper; five requests)."""
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import ca_chamber
+        import ca_rollcalls as car
+        listed, ours = car.pull_bills(conn, client, today)
+        new = conn.execute("SELECT COUNT(*) FROM ca_bills WHERE substr(introduced_at,1,10) > ?",
+                           (since,)).fetchone()[0]
+        log("ca: {0} bill(s) in {1}, {2} introduced since {3}; {4} on our ground in the "
+            "session".format(listed, car.CURRENT_SESSION, new, since, ours))
+        return new + run_questions("ca", ca_chamber, conn, client, since, today, log)
+
+    @staticmethod
+    def extra_items(conn, since, until, wl):
+        return _sweep_question_items(conn, "ca", since, until, wl)
+
+
+# --- the United States ---------------------------------------------------------------
+
+US_BILLS = ("https://api.congress.gov/v3/bill/{0}?fromDateTime={1}T00:00:00Z"
+            "&toDateTime={2}T23:59:59Z&sort=updateDate+desc&limit=250&format=json")
+US_MAX_PAGES = 6               # 1,500 bills updated in the window; 333 in the three days to 21 October
+US_TYPES = {"HR": "hr", "S": "s", "HRES": "hres", "SRES": "sres", "HJRES": "hjres",
+            "SJRES": "sjres", "HCONRES": "hconres", "SCONRES": "sconres"}
+
+
+def us_new_bills(payload, since):
+    """Congress.gov's bill list -> the bills INTRODUCED after `since` (the list
+    is of bills updated in the window; each record carries introducedDate)."""
+    out = []
+    for b in (payload or {}).get("bills") or []:
+        kind = US_TYPES.get((b.get("type") or "").upper())
+        intro = (b.get("introducedDate") or "")[:10]
+        if not kind or not b.get("number") or not intro or intro <= since:
+            continue
+        action = b.get("latestAction") or {}
+        out.append({"congress": int(b.get("congress") or 0), "type": kind,
+                    "number": int(b["number"]), "title": (b.get("title") or "").strip() or None,
+                    "introduced": intro, "latest_action": action.get("text"),
+                    "latest_action_at": (action.get("actionDate") or "")[:10] or None,
+                    "update_date": b.get("updateDate")})
+    return out
+
+
+def _us_bill_url(key):
+    from src.editions import us as us_edition
+    return us_edition.bill_url(key)
+
+
+class US(Reader):
+    """The US Congress. New bills: Congress.gov's API (api.congress.gov, a
+    documented API; robots_guard.DOCUMENTED_APIS), the bills UPDATED in the
+    window sorted newest first, 250 a page (333 in the three days to 21
+    October 2026, 2 pages, 175 KB and 5 s a page), kept when introducedDate
+    falls in the window (20 that day), classified on the title with the
+    shared taxonomy and config/watchlist-us.yaml by key (us_store), stored
+    in us_bills. The key is the one the weekly already uses
+    (tools/us_rollcalls.congress_key: congress_api_key in config/secrets.yaml,
+    CONGRESS_API_KEY in the Mini's ~/runner/env and on GitHub); never
+    created here. With no key the bills step is a [gap] line and the rest
+    runs. The CRS subjects and summaries are the weekly's (BILLSTATUS).
+
+    The floor, keyless (tools/us_schedule.py's own readers): the Majority
+    Leader's floor list for this week and the next (docs.house.gov, a 404
+    for a week the House is out), his weekly schedule's day headings, the
+    Clerk's next sitting and the Congressional Record's next Senate meeting
+    (govinfo). House floor rows on our ground are the sweep's own agenda
+    items (the agenda module leaves the House floor to the edition's
+    timeline); the Senate's and the Clerk's go through src/agendas/us.py.
+    senate.gov is not asked (it refuses the laptop and the Mini). Committee
+    meetings (a page per meeting) stay with the weekly."""
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import us_rollcalls as usr
+        import us_schedule as uss
+        from src import filter as filt
+        from src import us_store
+        tax = filt.load_taxonomy(usr.TAXONOMY)
+        wl = usr.empty_watchlist()
+        n = ours = 0
+        key = usr.congress_key()
+        if not key:
+            log("  [gap] us: no Congress.gov key (congress_api_key / CONGRESS_API_KEY); new "
+                "bills not read, the floor still is")
+        else:
+            congress = us_store.congress_on(today)
+            url, page = US_BILLS.format(congress, since, today), 0
+            while url and page < US_MAX_PAGES:
+                got = usr._cg(client, url, "sweep-bills-{0}-p{1}".format(since, page), key)
+                for b in us_new_bills(got, since):
+                    bkey = usr.bill_key(b["congress"], b["type"], b["number"])
+                    res = us_store.add_watch_areas(
+                        filt.filter_item(tax, wl, b["title"] or "", title=b["title"] or ""), bkey)
+                    conn.execute(
+                        "INSERT INTO us_bills (bill_key, congress, bill_type, number, title, "
+                        "introduced, latest_action, latest_action_at, update_date, areas, "
+                        "matched_terms, tier, first_seen, last_seen) VALUES "
+                        "(?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(bill_key) DO UPDATE SET "
+                        "title=excluded.title, latest_action=excluded.latest_action, "
+                        "latest_action_at=excluded.latest_action_at, last_seen=excluded.last_seen",
+                        (bkey, b["congress"], b["type"], b["number"], b["title"], b["introduced"],
+                         b["latest_action"], b["latest_action_at"], b["update_date"],
+                         us_store.dumps(res.issue_areas),
+                         us_store.dumps((res.matched_terms or []) + (res.watchlist_hits or [])),
+                         res.tier, today, today))
+                    n += 1
+                    ours += usr.on_our_ground(res.issue_areas)
+                nxt = ((got or {}).get("pagination") or {}).get("next")
+                url, page = (nxt.replace(" ", "+") if nxt else None), page + 1
+            conn.commit()
+            log("us: {0} bill(s) introduced since {1}, {2} on our ground".format(n, since, ours))
+        day = datetime.date.fromisoformat(today)
+        monday = uss.monday(day)
+        weeks = [monday.isoformat(), (monday + datetime.timedelta(days=7)).isoformat()]
+        t = uss.pull_house_floor(conn, client, weeks, today, tax, wl, log=log)
+        uss.pull_days(conn, client, today, tax, wl, log=log, t=t, senate=True)
+        conn.commit()
+        return n + t.rows
+
+    @staticmethod
+    def extra_items(conn, since, until, wl):
+        from src import country_edition as ce
+        out = []
+        for r in ce.rows(conn, "SELECT * FROM us_bills WHERE " + ce.window_sql("introduced"),
+                         (since, until)):
+            watched = r["bill_key"] in wl
+            if not ce.on_ground(r["areas"], watched):
+                continue
+            take = "Introduced {0}".format(ce.short_date(r["introduced"]))
+            if r["latest_action"]:
+                take += "; latest action: {0}".format(ce.clip(r["latest_action"], 160))
+            out.append(ce.item("us", "new", r["bill_key"], r["introduced"], r["title"],
+                               ce.areas_of(r["areas"]), r["tier"], watched,
+                               url=_us_bill_url(r["bill_key"]), terms=r["matched_terms"],
+                               takeaway=take, watch_key=r["bill_key"] if watched else None))
+        horizon = (datetime.date.fromisoformat(until)
+                   + datetime.timedelta(days=AGENDA_DAYS)).isoformat()
+        for r in ce.rows(conn, "SELECT s.*, b.title AS bill_title, b.areas AS bill_areas, "
+                               "b.tier AS bill_tier FROM us_schedule s LEFT JOIN us_bills b "
+                               "USING (bill_key) WHERE s.kind = 'floor' AND s.chamber = 'house' "
+                               "AND s.status = 'listed' AND COALESCE(s.date, s.week_of) <= ? "
+                               "AND COALESCE(s.date, date(s.week_of, '+6 days')) >= ?",
+                         (horizon, until)):
+            watched = r["bill_key"] in wl
+            areas = sorted(set(ce.areas_of(r["own_areas"])) | set(ce.areas_of(r["bill_areas"])))
+            if not areas and not watched:
+                continue
+            when = r["date"] or r["week_of"]
+            take = "House floor, {0}{1}".format(
+                "{0}".format(ce.short_date(r["date"])) if r["date"]
+                else "week of {0}".format(ce.short_date(r["week_of"])),
+                "; {0}".format(r["category"]) if r["category"] else "")
+            out.append(ce.item("us", "agenda", r["bill_key"], when,
+                               r["text"] or r["bill_title"] or r["legis_num"], areas,
+                               r["bill_tier"] or (1 if ce.areas_of(r["own_areas"]) else None),
+                               watched, url=r["doc_url"], terms=r["matched_terms"],
+                               takeaway=take + " (the Majority Leader's floor list; may be "
+                                               "considered, not a schedule)",
+                               watch_key=r["bill_key"] if watched else None))
+        return out
+
+
+# --- Ireland -------------------------------------------------------------------------
+
+IE_QUESTION_PAGE = 1000
+
+
+class IE(Reader):
+    """Ireland: the Oireachtas Open Data API (keyless, a documented API).
+    New bills: /legislation with date_start (bills with any event since the
+    window began: 3 bills, 25 KB, 0.3 s on 21 October 2026), parsed and
+    classified by tools/ie_rollcalls.parse_bill and classify_bill and kept
+    when the First Stage falls in the window. Questions: /questions over the
+    window WITHOUT the answers (the answer never lends an area; the weekly
+    keeps one sentence of it), parsed and classified by
+    tools/ie_questions.parse_question and classify (the Minister's office
+    struck first) and stored when on our ground. Agenda: the Oireachtas's
+    detailed schedule (one page, 1.9 MB, 0.9 s) and the Dáil order paper app,
+    read by tools/ie_schedule.py's own parsers into ie_schedule, which
+    src/agendas/ie.py maps. The Irish adapter carries votes only, so bills
+    and questions are the sweep's own items, keyed as the weekly keys them
+    ('2026/95'; the question's URI key)."""
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import ie_questions as ieq
+        import ie_rollcalls as roll
+        import ie_schedule as ies
+        from src import filter as filt
+        tax = filt.load_taxonomy(roll.TAXONOMY)
+        wl = roll.empty_watchlist()
+        recs, _complete = roll.fetch_all(client, "legislation", {"date_start": since},
+                                         "sweep-legislation-{0}".format(since), size=1000)
+        bills = ours = 0
+        for rec in recs:
+            b = roll.parse_bill(rec)
+            if not b.get("introduced") or b["introduced"][:10] <= since:
+                continue
+            res = roll.classify_bill(tax, wl, b)
+            roll.store_bill(conn, b, res, today)
+            bills += 1
+            ours += roll.on_our_ground(res.issue_areas)
+        start = (datetime.date.fromisoformat(since) + datetime.timedelta(days=1)).isoformat()
+        asked, skip, read = [], 0, 0
+        while True:
+            query = urllib.parse.urlencode({"date_start": start, "date_end": today,
+                                            "show_answers": "false", "limit": IE_QUESTION_PAGE,
+                                            "skip": skip}, safe=":/", quote_via=urllib.parse.quote)
+            got = client.get_json("{0}questions?{1}".format(roll.API, query), ieq.FEED,
+                                  "sweep-questions-{0}-{1}".format(start, skip), archive=False)
+            page = (got or {}).get("results")
+            if not isinstance(page, list):
+                raise ValueError("questions: no results list in the answer")
+            asked += page
+            if len(page) < IE_QUESTION_PAGE or skip >= 9000:
+                break
+            skip += IE_QUESTION_PAGE
+        parties = roll.PartyBook(conn)
+        stored = 0
+        for rec in asked:
+            q = ieq.parse_question(rec)
+            if not q["key"] or (q["date"] or "") <= since:
+                continue
+            read += 1
+            res = ieq.classify(tax, wl, q)
+            if not roll.on_our_ground(res.issue_areas):
+                continue
+            party = parties.at(q["member_code"], q["date"], q["house_key"]) \
+                if q["member_code"] and q["date"] else None
+            ieq.store_question(conn, q, res, party, today)
+            stored += 1
+        conn.commit()
+        markup = client.get_text(ies.PAGE_URL, ies.FEED, "sweep-detailed-schedule-" + today,
+                                 archive=False)
+        parsed = ies.parse_page(markup)
+        if not sum(len(v) for v in parsed.values()):
+            log("  [gap] ie: the detailed schedule held no day (has the page changed?)")
+        else:
+            for g in ies.read_order_paper(client, parsed, today, archive=False, log=log):
+                log("  [gap] " + g)
+            ies.store(conn, parsed, today, tax, wl)
+        log("ie: {0} bill(s) introduced since {1} ({2} on our ground); {3} question(s) asked, "
+            "{4} on our ground".format(bills, since, ours, read, stored))
+        return bills + stored
+
+    @staticmethod
+    def extra_items(conn, since, until, wl):
+        from src import country_edition as ce
+        out = []
+        for r in ce.rows(conn, "SELECT * FROM ie_bills WHERE " + ce.window_sql("introduced"),
+                         (since, until)):
+            watched = r["bill_key"] in wl
+            if not ce.on_ground(r["areas"], watched):
+                continue
+            take = "{0} bill, First Stage {1}".format(r["source"] or "A", ce.short_date(
+                r["introduced"]))
+            out.append(ce.item("ie", "new", r["bill_key"], r["introduced"][:10],
+                               r["title"] or r["long_title"], ce.areas_of(r["areas"]), r["tier"],
+                               watched, url="https://www.oireachtas.ie/en/bills/bill/{0}/".format(
+                                   r["bill_key"]), terms=r["matched_terms"], takeaway=take,
+                               watch_key=r["bill_key"] if watched else None))
+        for r in ce.rows(conn, "SELECT * FROM ie_questions WHERE " + ce.window_sql("date"),
+                         (since, until)):
+            watched = r["question_key"] in wl
+            if not ce.on_ground(r["areas"], watched):
+                continue
+            take = "{0} question from {1}{2} to the {3}".format(
+                (r["qtype"] or "parliamentary").capitalize(), r["asker"] or "a deputy",
+                " ({0})".format(r["party"]) if r["party"] else "",
+                "Minister for " + r["department"] if r["department"] else "Government")
+            out.append(ce.item("ie", "question", r["question_key"], r["date"],
+                               r["heading"] or ce.clip(r["question"], 160),
+                               ce.areas_of(r["areas"]), r["tier"], watched, url=r["url"],
+                               terms=r["matched_terms"], takeaway=take,
+                               lines=["Asked: {0}".format(ce.clip(r["question"], 300))]
+                               if r["question"] else None))
+        return out
+
+
+# --- Australia -----------------------------------------------------------------------
+
+AU_FIRST_READING = re.compile(r"\b(?:first reading|introduction)\b", re.I)
+AU_ORIGIN = {"house": "r", "senate": "s"}
+
+
+class AU(Reader):
+    """Australia (federal). New bills: the OpenAustralia Foundation's parse of
+    the official Hansard (data.openaustralia.org.au, the weekly's own source,
+    open and keyless, robots_guard.DOCUMENTED_APIS): the two chambers' day
+    listings and each day file dated in the window, parsed by
+    tools/au_rollcalls.parse_day; a bill whose stage that day is its
+    introduction or first reading is new, keyed on the Parliament's own bill
+    ID ('r7553'), classified as the weekly classifies it (the shared
+    taxonomy, config/watchlist-au.yaml by ID). OpenAustralia's API (which
+    needs a key) is not used; its terms ask for attribution, which the
+    edition gives. The Hansard reaches OpenAustralia the next day, so the
+    window's three days carry it. Agenda: HouseLive (live.reps.gov.au, the
+    House's own site; src/au_houselive.py), the House's calendar, Daily
+    Programs and Notice Paper, stored by tools/au_schedule.house_agenda and
+    mapped by src/agendas/au.py. www.aph.gov.au refuses us (an Azure WAF,
+    never worked around), so the Senate's business is not read. Once a day:
+    the Notice Paper is 600 KB."""
+
+    ONCE_A_DAY = True
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import au_rollcalls as aur
+        import au_schedule as aus
+        from src import filter as filt
+        tax = filt.load_taxonomy(aur.TAXONOMY)
+        wl = aur.empty_watchlist()
+        _throttle(client, "data.openaustralia.org.au", aur.OA_THROTTLE_S)
+        conn.execute(AU_TABLE)
+        days = new = ours = 0
+        for chamber, folder in aur.CHAMBERS:
+            listing = aur.parse_listing(client.get_text(aur.LISTING.format(folder), aur.FEED,
+                                                        "sweep-listing-" + folder, archive=False))
+            if not listing:
+                raise ValueError("the {0} listing names no day file".format(folder))
+            for date, _modified in listing:
+                if date <= since or date > today:
+                    continue
+                day = aur.parse_day(client.get_bytes(aur.DAY.format(folder, date), aur.FEED,
+                                                     "{0}-{1}".format(chamber, date)),
+                                    chamber, date)
+                days += 1
+                for bid, stage in day["stages"]:
+                    # New to Parliament: a first reading in the chamber the
+                    # bill comes from ('r' the House, 's' the Senate); a House
+                    # bill's first reading in the Senate is a stage, not news.
+                    if not AU_FIRST_READING.search(stage or "") or bid[:1] != AU_ORIGIN[chamber]:
+                        continue
+                    res = aur.store_bill(conn, tax, wl, bid, day["bills"].get(bid), date, today)
+                    aur.store_stage(conn, bid, chamber, date, stage)
+                    conn.execute("INSERT OR IGNORE INTO au_sweep_bills (bill_id, chamber, date, "
+                                 "stage) VALUES (?,?,?,?)", (bid, chamber, date, stage))
+                    new += 1
+                    ours += aur.on_our_ground(res.issue_areas)
+        conn.commit()
+        log("au: {0} Hansard day file(s) since {1}; {2} bill(s) introduced, {3} on our "
+            "ground".format(days, since, new, ours))
+        aus.house_agenda(conn, client, today, log=log)
+        conn.commit()
+        return new
+
+    @staticmethod
+    def extra_items(conn, since, until, wl):
+        from src import country_edition as ce
+        out = []
+        for r in ce.rows(conn, "SELECT s.*, b.title, b.areas, b.matched_terms, b.tier FROM "
+                               "au_sweep_bills s JOIN au_bills b USING (bill_id) WHERE "
+                               + ce.window_sql("s.date") + " ORDER BY s.date", (since, until)):
+            watched = r["bill_id"] in wl
+            if not ce.on_ground(r["areas"], watched):
+                continue
+            house = "House of Representatives" if r["chamber"] == "house" else "Senate"
+            out.append(ce.item("au", "new", r["bill_id"], r["date"], r["title"],
+                               ce.areas_of(r["areas"]), r["tier"], watched,
+                               url="https://parlinfo.aph.gov.au/parlInfo/search/display/"
+                                   "display.w3p;query=Id%3A%22legislation%2Fbillhome%2F{0}%22"
+                               .format(r["bill_id"]), terms=r["matched_terms"],
+                               takeaway="{0}: {1}, {2} (OpenAustralia's Hansard)".format(
+                                   house, r["stage"], ce.short_date(r["date"])),
+                               watch_key=r["bill_id"] if watched else None))
+        return out
+
+
+AU_TABLE = """CREATE TABLE IF NOT EXISTS au_sweep_bills (
+    bill_id  TEXT,
+    chamber  TEXT,
+    date     TEXT,
+    stage    TEXT,
+    PRIMARY KEY (bill_id, chamber)
+)"""
+
+
+# --- Hungary -------------------------------------------------------------------------
+
+HU_NEWEST = 80          # the newest papers by their number in the term
+HU_DETAILS = 20         # at most this many iromany records a run (one a second)
+
+
+def hu_newest(papers, n=HU_NEWEST):
+    """The `n` papers with the highest number in the term (izon), newest
+    first: the W-API's paper list carries no date, and the term numbers its
+    papers in the order they are filed."""
+    def num(p):
+        try:
+            return int(p.get("izon") or 0)
+        except ValueError:
+            return 0
+    return sorted(papers, key=num, reverse=True)[:n]
+
+
+class HU(Reader):
+    """Hungary: the Országgyűlés's W-API (src/hu_wapi.py; registered use, the
+    token HU_WAPI_TOKEN only on the Mac Mini and in the Actions secret, never
+    written down or logged). The paper list (iromanyok, one request) carries
+    no date, so the HU_NEWEST papers with the highest number in the term are
+    stored and classified on their titles (tools/hu_rollcalls.store_paper_row,
+    config/taxonomy-hu.yaml, config/watchlist-hu.yaml and HU4), and the
+    record (iromany: its submission date, type and events) is read for those
+    on our ground or watched, at most HU_DETAILS a run, one a second; the
+    adapter (src/editions/hu.py) reads a paper submitted in the window as a
+    new item, an interpellation or question as a question. The W-API has no
+    agenda service (src/agendas/hu.py), so there is no agenda here. No token
+    (the laptop, a runner): a [gap] line, nothing asked."""
+
+    AGENDA = False
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import hu_rollcalls as hur
+        from src import hu_store, hu_wapi
+        api = hu_wapi.Wapi(client, log=log)
+        if not api.token:
+            raise ValueError("no W-API token ({0}): the Mini's ~/runner/env holds it".format(
+                hu_wapi.TOKEN_ENV))
+        tax, wl = hu_store.load_taxonomy(), hu_store.watchlist()
+        held = conn.execute("SELECT paper_key, izon, title, status_kind, submitters, page_url "
+                            "FROM hu_papers WHERE source = ? AND as_of = ?",
+                            (hur.SOURCE, today)).fetchall()
+        if held:              # the vote reader read the list this run: not asked twice
+            papers = [{"paper_key": r[0], "izon": r[1], "title": r[2], "status_kind": r[3],
+                       "submitters": json.loads(r[4] or "[]"), "page_url": r[5]} for r in held]
+        else:
+            papers = hu_wapi.parse_papers(api.get("iromanyok", archive=False))
+        if not papers:
+            raise ValueError("iromanyok listed no paper")
+        newest = hu_newest(papers)
+        for p in newest:
+            hur.store_paper_row(conn, p, tax, wl, today)
+        conn.commit()
+        todo = [r[0] for r in conn.execute(
+            "SELECT izon FROM hu_papers WHERE details_at IS NULL AND (areas != '[]' OR watched = 1 "
+            "OR rule IS NOT NULL) ORDER BY CAST(izon AS INTEGER) DESC LIMIT ?", (HU_DETAILS,))]
+        read = 0
+        for izon in todo:
+            d = hu_wapi.parse_paper(api.get("iromany", p_izon=izon))
+            if d:
+                hur.store_paper_detail(conn, d, tax, wl, today)
+                read += 1
+        conn.commit()
+        n = conn.execute("SELECT COUNT(*) FROM hu_papers WHERE substr(submitted_on,1,10) > ?",
+                         (since,)).fetchone()[0]
+        log("hu: the newest {0} of {1} paper(s) read; {2} record(s) on our ground read, {3} "
+            "submitted since {4}".format(len(newest), len(papers), read, n, since))
+        return n
+
 READERS = {"nl": NL, "pl": PL, "ch": CH, "br": BR, "it": IT, "at": AT, "fr": FR, "es": ES,
            "be": BE, "pt": PT, "hr": HR, "sk": SK, "ar": AR, "cl": CL, "pe": PE, "ec": EC, "bo": BO, "do": DO, "pa": PA, "hn": HN,
-           "uy": UY, "de": DE}
+           "uy": UY, "de": DE, "ca": CA, "us": US, "ie": IE, "au": AU, "hu": HU}
 
 
 def agenda(conn, cc, client, today, log=print, days=AGENDA_DAYS):

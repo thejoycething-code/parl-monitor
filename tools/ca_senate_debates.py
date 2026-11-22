@@ -655,7 +655,7 @@ def main():
             n("SELECT COUNT(*) FROM ca_speeches WHERE chamber='senate'"),
             n("SELECT COUNT(*) FROM ca_speeches WHERE chamber='senate' AND person_id IS NULL")))
     conn.close()
-    return 1 if out["gaps"] else 0
+    return 3 if out["gaps"] else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":

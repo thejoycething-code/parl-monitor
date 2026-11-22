@@ -141,6 +141,50 @@ SCHEMA = (
         party        TEXT,               -- AT THE VOTE, from ie_member_parties; NULL if none covers it
         PRIMARY KEY (division_key, member_code)
     ) WITHOUT ROWID""",
+    # The Ministers page (29 October 2026, tools/pull_ie_ministers.py,
+    # src/ie_ministers.py, src/country_ministers_page.py). ie_gov_posts is
+    # every office the Oireachtas members API lists for a membership of the
+    # 34th Dáil or 27th Seanad (Taoiseach, Ministers, Ministers of State,
+    # the chairs), dated by the API and keyed on the memberCode, history
+    # kept; plus the Tánaiste, who is not an office there, from English
+    # Wikipedia's "Tánaiste" infobox (source 'wikipedia', matched by name).
+    """CREATE TABLE IF NOT EXISTS ie_gov_posts (
+        member_code  TEXT NOT NULL,
+        office       TEXT NOT NULL,      -- as the API prints it: 'Minister for Health'
+        started      TEXT NOT NULL,      -- the API's start ('' when Wikipedia gives none)
+        name         TEXT,
+        kind         TEXT,               -- 'taoiseach' | 'tanaiste' | 'minister' | 'minister_of_state' | 'chair' | 'other'
+        house_key    TEXT,               -- 'dail/34'
+        ended        TEXT,               -- the API's end; NULL while held
+        source       TEXT,               -- 'oireachtas' | 'wikipedia'
+        url          TEXT,               -- the Wikipedia revision read, for a Wikipedia row
+        rev          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (member_code, office, started)
+    )""",
+    # The opposition's spokespeople (29 October 2026: Chris approved
+    # Wikipedia for them): each party's front-bench article on English
+    # Wikipedia, one row per member and portfolio, matched to a sitting
+    # member by name and constituency (a Senator by name), unique or nothing:
+    # an entry nobody fits is a gap, never stored. No dates in the articles:
+    # changes are first_seen / gone_seen.
+    """CREATE TABLE IF NOT EXISTS ie_spokespeople (
+        article      TEXT NOT NULL,      -- 'Sinn Féin Front Bench'
+        member_code  TEXT NOT NULL,
+        role         TEXT NOT NULL,      -- as printed: 'Spokesperson on Health'
+        party        TEXT,
+        name         TEXT,               -- as printed
+        section      TEXT,               -- the article's heading over the table
+        elected      TEXT,               -- 'TD for Donegal'
+        position     INTEGER,            -- order in the article
+        url          TEXT,               -- the revision read
+        rev          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (article, member_code, role)
+    )""",
     # --- phase 2 (9 October 2026): questions, debates, the week ahead -------
     #
     # STORED ON OUR GROUND ONLY. About 8,000 questions and 15,000 utterances
@@ -206,8 +250,36 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # Committee witnesses (tools/ie_debates.py, 28 October 2026; Chris:
+    # "collect, internal use only"). A witness has no memberCode: never a
+    # member, never in ie_speeches, never judged, never scored, never on a
+    # member's record, an edition or the staff site. What they said on our
+    # ground is kept here as a witness index -- who testified, at which
+    # hearing, on which bill.
+    """CREATE TABLE IF NOT EXISTS ie_testimony (
+        testimony_key TEXT PRIMARY KEY,  -- '<record>/<dbsect_N>/witness/<name>': all one witness said in one section
+        date         TEXT,
+        committee    TEXT,               -- 'Joint Committee on Health'
+        debate_uri   TEXT,
+        debate_section TEXT,
+        section_title TEXT,              -- 'Health (Abolition of Three Day Wait Rule) (Amendment) Bill 2026: Discussion (Resumed)'
+        debate_type  TEXT,
+        witness      TEXT,               -- the name as printed: 'Dr. Andrew O'Regan' (no organisation: the record prints none)
+        words        INTEGER,
+        turns        INTEGER,
+        bill_key     TEXT,               -- the section's bill, by ID, as for ie_speeches
+        own_areas    TEXT,               -- JSON: the witness's OWN WORDS
+        areas        TEXT,               -- JSON: own, or what was lent (areas_from), the ie_speeches rule
+        areas_from   TEXT,
+        matched_terms TEXT,
+        tier         INTEGER,
+        excerpt      TEXT,               -- <= 400 chars; never the evidence
+        url          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
     """CREATE TABLE IF NOT EXISTS ie_windows (
-        feed         TEXT NOT NULL,      -- 'questions' / 'debates-house' / 'debates-committee'
+        feed         TEXT NOT NULL,      -- 'questions' / 'debates-house' / 'debates-committee' / 'testimony-committee'
         week_of      TEXT NOT NULL,      -- the Monday
         status       TEXT,               -- 'read' / 'gap' / 'partial'
         records      INTEGER,            -- questions, or debate records, read
@@ -218,6 +290,32 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT,
         PRIMARY KEY (feed, week_of)
+    )""",
+    # The Elections page (29 October 2026, tools/ie_elections.py,
+    # src/ie_elections_page.py): the next Dáil general election (its latest
+    # possible polling day, by the rules in config/ie_elections.yaml) and
+    # every by-election of this Dáil, its vacancy and winner from the
+    # Oireachtas members API, its polling day from the Electoral Commission's
+    # page where that names the constituency (else NULL, never a guess).
+    """CREATE TABLE IF NOT EXISTS ie_elections (
+        election_key TEXT PRIMARY KEY,   -- 'dail-ge', 'dail-by-galway-west-2025-10-25'
+        kind         TEXT NOT NULL,      -- 'dail-ge' | 'dail-by'
+        constituency TEXT,
+        status       TEXT NOT NULL,      -- 'scheduled' | 'vacant' | 'held'
+        poll_date    TEXT,               -- a general election's latest polling day; a by-election's polling day
+        poll_rule    TEXT,               -- 'at the latest' (a general election)
+        last_date    TEXT,               -- the last general election
+        first_meeting TEXT,              -- the Dáil's first meeting
+        latest_dissolution TEXT,
+        vacancy_date TEXT,               -- the membership's end (the API)
+        call_by      TEXT,               -- six months from the vacancy: the writ's deadline
+        vacated_by   TEXT, vacated_code TEXT, vacated_party TEXT,
+        winner       TEXT, winner_code TEXT, winner_party TEXT,
+        sworn        TEXT,               -- the winner's membership start (the API)
+        statute      TEXT,
+        verified     TEXT,               -- how the date was confirmed, or why it was not
+        source       TEXT, url TEXT,
+        last_seen    TEXT NOT NULL
     )""",
     """CREATE TABLE IF NOT EXISTS ie_schedule (
         item_key     TEXT PRIMARY KEY,   -- '<chamber>/<date>/<HH:MM>/<n>': a slot, not a key to join on
@@ -244,18 +342,78 @@ SCHEMA = (
         last_seen    TEXT,
         PRIMARY KEY (chamber, date)
     )""",
+    # The Constituencies page (29 October 2026, tools/pull_ie_seat_history.py,
+    # src/ie_constituencies.py). Today's constituency is `current`, the slug of
+    # its name in data/geo/ie-dail.geojson ('galway-west'); history is linked
+    # to it BY NAME: the seat of that name at each election, not these lines.
+    # ie_seat_holders: every Dáil membership from the 1st Dáil, the Oireachtas
+    # members API's (`current` NULL for a constituency no longer of any
+    # current name).
+    """CREATE TABLE IF NOT EXISTS ie_seat_holders (
+        house_no     INTEGER NOT NULL,   -- 1 .. 34
+        member_code  TEXT NOT NULL,
+        seat         TEXT NOT NULL,      -- the constituency as the API prints it then
+        current      TEXT,               -- today's constituency of that name, or NULL
+        name         TEXT,
+        party        TEXT,               -- the membership's first party spell
+        party_end    TEXT,               -- its last
+        start        TEXT, end TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (house_no, member_code, seat)
+    )""",
+    # ie_seat_results: each election in the constituency's English Wikipedia
+    # article (approved 29 October 2026), one row per candidate: first
+    # preferences (count1), share, elected (bold in the article), and the
+    # count's totals on every row. source 'wikipedia', with the revision.
+    """CREATE TABLE IF NOT EXISTS ie_seat_results (
+        current      TEXT NOT NULL,
+        election     TEXT NOT NULL,      -- '2024', 'Feb 1982', '2026 by-election'
+        position     INTEGER NOT NULL,   -- the article's order (most first preferences first)
+        candidate    TEXT,
+        party        TEXT,               -- as the article prints it
+        votes        INTEGER,            -- first preferences
+        share        REAL,
+        elected      INTEGER,
+        electorate   INTEGER, valid INTEGER, quota INTEGER,
+        turnout      REAL,
+        source       TEXT NOT NULL,
+        url          TEXT,               -- the revision read
+        rev          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (current, election, position)
+    )""",
+    """CREATE TABLE IF NOT EXISTS ie_seat_articles (
+        current      TEXT PRIMARY KEY,
+        title        TEXT,
+        rev          TEXT,               -- the revision last read; a new one is read again
+        elections    INTEGER,
+        read_at      TEXT,
+        last_seen    TEXT                -- the week's revision check
+    )""",
     "CREATE INDEX IF NOT EXISTS ie_questions_date ON ie_questions (date)",
     "CREATE INDEX IF NOT EXISTS ie_speeches_date ON ie_speeches (date)",
     "CREATE INDEX IF NOT EXISTS ie_speeches_bill ON ie_speeches (bill_key)",
+    "CREATE INDEX IF NOT EXISTS ie_testimony_date ON ie_testimony (date)",
     "CREATE INDEX IF NOT EXISTS ie_schedule_bill ON ie_schedule (bill_key)",
     "CREATE INDEX IF NOT EXISTS ie_divisions_bill ON ie_divisions (bill_key)",
     "CREATE INDEX IF NOT EXISTS ie_votes_member ON ie_votes (member_code)",
     "CREATE INDEX IF NOT EXISTS ie_bill_debates_bill ON ie_bill_debates (bill_key)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py ie.
+from src import courts as _courts  # noqa: E402
+from src import db  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("ie")
+
 TABLES = ("ie_members", "ie_member_parties", "ie_bills", "ie_sponsors",
           "ie_bill_debates", "ie_divisions", "ie_votes",
-          "ie_questions", "ie_speeches", "ie_windows", "ie_schedule", "ie_schedule_days")
+          "ie_gov_posts", "ie_spokespeople",                 # the Ministers page (29 October 2026)
+          "ie_questions", "ie_speeches", "ie_testimony", "ie_windows", "ie_schedule", "ie_schedule_days",
+          "ie_elections",                                    # the Elections page (29 October 2026)
+          "ie_rulings")
+TABLES = TABLES + ("ie_seat_holders", "ie_seat_results", "ie_seat_articles")   # the Constituencies page (29 October 2026)
 
 
 # Added with the edition (9 October 2026). The judge's score and why-line
@@ -371,5 +529,5 @@ def record_week(conn, feed, week_of, status, records, items, ours, by_area, toda
 
 def stamp(conn, heartbeat, today, note):
     """A STEP heartbeat in source_runs (tools/coverage.py AWAITING_FIRST_RUN)."""
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (heartbeat, today, os.environ.get("GITHUB_RUN_ID"), note))
+    db.step_heartbeat(conn, heartbeat, today,
+                      note)

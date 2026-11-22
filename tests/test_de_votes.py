@@ -1,5 +1,6 @@
-"""The German vote page (tools/make_de_votes.py) and the weekly wiring of the
-German 5CA (9 October 2026).
+"""The German vote page (tools/make_de_votes.py until 23 October 2026; since
+then src/older_vote_pages.py on the shared template) and the weekly wiring of
+the German 5CA (9 October 2026).
 
 The rule the page shares with the 5CA sheet: which lobby is ours comes only
 from a SIGNED reading in config/de_stance.yaml. A draft, unread or
@@ -26,7 +27,41 @@ def _load(name):
     return mod
 
 
-votes = _load("make_de_votes")
+# (23 October 2026: Chris, 'Move them onto the shared template'): tools/make_de_votes.py and
+# templates/de-votes.html are gone. Its build_data moved to
+# src/older_vote_pages.de_data (which reads a stance FILE, so the fixture's
+# stance is written to one), and the page is the shared template's.
+import tempfile  # noqa: E402
+
+import yaml  # noqa: E402
+
+from src import country_votes as cv  # noqa: E402
+from src import older_vote_pages as ovp  # noqa: E402
+
+de_5ca = _load("de_5ca")
+
+
+def _stance_path(stance):
+    fh = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False, encoding="utf-8")
+    yaml.safe_dump(stance, fh, allow_unicode=True)
+    fh.close()
+    return fh.name
+
+
+def build_data(conn, stance, names):
+    path = _stance_path(stance)
+    try:
+        return ovp.de_data(conn, None, names, "2026-10-09", stance_path=path)
+    finally:
+        os.unlink(path)
+
+
+def shared_page(conn, stance):
+    path = _stance_path(stance)
+    try:
+        return cv.render_page(ovp.build(conn, "de", "2026-10-09", stance_path=path))
+    finally:
+        os.unlink(path)
 NAMES = {1: "Abortion", 2: "Assisted dying", 9: "Marriage family", 11: "Migration"}
 
 
@@ -85,13 +120,13 @@ STANCE = {"divisions": [
 
 class VotePageTests(unittest.TestCase):
     def setUp(self):
-        self.data = votes.build_data(_db(), STANCE, NAMES)
+        self.data = build_data(_db(), STANCE, NAMES)
         self.divs = {d["id"]: d for d in self.data["divisions"]}
 
     def test_no_roster_check_no_page(self):
         conn = db.init_db(db.connect(":memory:"))
         _member(conn, "x", "Someone", "SPD")
-        self.assertIsNone(votes.build_data(conn, STANCE, NAMES))
+        self.assertIsNone(build_data(conn, STANCE, NAMES))
 
     def test_bundestag_divisions_on_our_ground_only(self):
         # 5 is below the triage bar with no reading; 6 is migration; 7 is a Landtag.
@@ -108,12 +143,12 @@ class VotePageTests(unittest.TestCase):
         self.assertEqual(r["status"], "draft")
         for key in ("ja", "nein", "why_ja", "why_nein"):
             self.assertNotIn(key, r)
-        self.assertNotIn("draft ja", votes.render(self.data))
+        self.assertNotIn("draft ja", shared_page(_db(), STANCE))
 
     def test_unplaceable_and_unread_ship_no_direction(self):
         (r,) = self.divs["3"]["readings"]
-        self.assertEqual(r, {"area": 9, "area_name": "Marriage family",
-                             "status": "unplaceable", "reason": "neither lobby is ours"})
+        # (23 October 2026: Chris, 'Move them onto the shared template'): the area's name is the page's to print, no longer in the reading.
+        self.assertEqual(r, {"area": 9, "status": "unplaceable", "reason": "neither lobby is ours"})
         self.assertEqual(self.divs["4"]["readings"], [])
         self.assertEqual(self.data["counts"],
                          {"signed": 1, "unplaceable": 1, "draft": 1, "unread": 1})
@@ -125,27 +160,29 @@ class VotePageTests(unittest.TestCase):
         self.assertEqual({m["id"] for m in self.data["members"]}, {"s1", "c1"})
 
     def test_the_fraktion_split_counts_everyone_who_sat(self):
-        split = {s["p"]: s for s in self.divs["1"]["split"]}
+        split = self.divs["1"]["split"]          # {Fraktion: counts} since 23 October 2026
         self.assertEqual((split["SPD"]["J"], split["SPD"]["E"]), (1, 1))
         self.assertEqual(split["CDU/CSU"]["N"], 1)
 
     def test_the_page_embeds_its_data_safely(self):
-        data = dict(self.data, divisions=[dict(self.divs["1"], label="</script><b>")])
-        page = votes.render(data)
+        conn = _db()
+        conn.execute("UPDATE de_divisions SET label = '</script><b>' WHERE vote_id = '1'")
+        page = shared_page(conn, STANCE)
         self.assertNotIn("/*__DATA__*/{}", page)
         self.assertNotIn("</script><b>", page)
 
     def test_the_real_config_builds_a_page_with_only_signed_directions(self):
-        stance = votes.de_5ca.load_yaml(votes.de_5ca.STANCE_PATH)
-        data = votes.build_data(_db(), stance, NAMES)
+        stance = de_5ca.load_yaml(de_5ca.STANCE_PATH)
+        data = build_data(_db(), stance, NAMES)
         for d in data["divisions"]:
             for r in d["readings"]:
                 self.assertEqual("ja" in r, r["status"] == "confirmed", (d["id"], r))
 
 
 class WeeklyWiringTests(unittest.TestCase):
-    """Both callers of the Germany weekly build the sheets and the page, and a
-    failure in either is a [gap], never a stop."""
+    """Both callers of the Germany weekly build the sheets (a failure is a [gap],
+    never a stop). Since 23 October 2026 the vote page is not theirs: the shared
+    builder makes it at every deploy and on Sundays."""
 
     def _text(self, *parts):
         return open(os.path.join(ROOT, *parts), encoding="utf-8").read()
@@ -153,10 +190,11 @@ class WeeklyWiringTests(unittest.TestCase):
     def test_both_callers_build_and_commit(self):
         for text in (self._text("jobs", "de-weekly.sh"),
                      self._text(".github", "workflows", "de-weekly.yml")):
-            for cmd in ("python3 tools/de_5ca.py --all", "python3 tools/make_de_votes.py"):
-                i = text.index(cmd)
-                self.assertIn("[gap]", text[i:i + 220], cmd)
-            self.assertIn("partner_site/de-votes.html", text)
+            i = text.index("python3 tools/de_5ca.py --all")
+            self.assertIn("[gap]", text[i:i + 220])
+            # (23 October 2026: Chris, 'Move them onto the shared template'): the old builder and its commit path are gone.
+            self.assertNotIn("python3 tools/make_de_votes.py", text)
+            self.assertNotRegex(text, r"(git add|commit)[^\n]*partner_site/de-votes\.html")
 
     def test_the_mini_runs_them_outside_the_stop_at_first_failure_block(self):
         script = self._text("jobs", "de-weekly.sh")
@@ -167,11 +205,11 @@ class WeeklyWiringTests(unittest.TestCase):
         import yaml
         doc = yaml.safe_load(self._text(".github", "workflows", "de-weekly.yml"))
         steps = doc["jobs"]["pull"]["steps"]
-        for name in ("Build the 5CA sheets", "Build the vote page"):
-            step = next(s for s in steps if s.get("name") == name)
-            self.assertIn("always()", step["if"])
+        step = next(s for s in steps if s.get("name") == "Build the 5CA sheets")
+        self.assertIn("always()", step["if"])
         names = [s.get("name") for s in steps]
-        self.assertLess(names.index("Build the vote page"), names.index("Publish the store"))
+        # (23 October 2026: Chris, 'Move them onto the shared template'): no "Build the vote page" step.
+        self.assertNotIn("Build the vote page", names)
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Jurčević, Josip
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** NZ; as listed, not party at the vote, X6
 - **Constituency or region:** VII. izborna jedinica
@@ -9,12 +9,18 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; NZ; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 11, NZ (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- Nezavisni: 20 September 2024 to 2 October 2026 (the Sabor's transcripts, seen in debate 180 time(s))
+- Nezavisni: 16 May 2024 to 10 November 2026 (the Sabor's transcripts, seen in debate 204 time(s))
 
 ## Votes on our ground (13)
 
@@ -36,8 +42,15 @@ Every vote:
 | 14 Mar 2025 | against | Nezavisni (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2023. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2023-godinu-podnositeljica?t=152680&tid=213318) | parental rights and education, tier 2 |
 | 14 Mar 2025 | against | Nezavisni (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2023. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2023-godinu?t=152678&tid=213317) | sex-based rights, tier 2 |
 | 11 Oct 2024 | abstained | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) | free speech and civil liberties, tier 1 |
-| 21 Jun 2024 | against | NZ (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
-| 24 May 2024 | abstained | NZ (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
+| 21 Jun 2024 | against | Nezavisni (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
+| 24 May 2024 | abstained | Nezavisni (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
+
+## Committees and groups (31)
+
+- **Committees:** Odbor za informiranje, informatizaciju i medije (Članovi); Odbor za ratne veterane (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Albanija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Austrija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bugarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Iran (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kosovo (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kuvajt (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Njemačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Sjeverna Makedonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Turska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

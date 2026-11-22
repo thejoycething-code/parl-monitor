@@ -1,20 +1,8 @@
 name: Provinces weekly
 on:
-  schedule:
-    # Wednesday 10:00 UTC, retry 12:00. Chosen from the crons of every other
-    # workflow (3 October 2026): sixteen share the parl-monitor-state group and
-    # GitHub keeps only ONE run pending per group, so a third arrival cancels
-    # the one already waiting. Wednesday holds only the day sweep (07:00,
-    # 21:00), the division watch (18:00, 21:00), the EU day sweep (23:00) and,
-    # on the 10th of the month, Member profiles (08:00). 10:00-18:00 is clear
-    # even with the 3-5 hours of cron drift this repo has measured, and the
-    # Canada weekly (Tuesday 10:00) is a day earlier. Every provincial
-    # legislature has finished its sitting week by then except on a Wednesday
-    # sitting, which the next run's lookback re-reads.
-    #
-    # Both slots on the same UTC day so the gate below can compare them.
-    - cron: "0 10 * * 3"
-    - cron: "0 12 * * 3"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh prov-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       # THE BACKFILL IS A DELIBERATE ACT, never the weekly's job (the rule
@@ -120,7 +108,7 @@ jobs:
     # is a fraction of that. 260 leaves room for the pulls, the 5CA sheets
     # and the publish. The backfill gets the 330-minute maximum; its own
     # clock is capped at 300 below.
-    timeout-minutes: ${{ inputs.provinces != '' && 330 || 260 }}
+    timeout-minutes: ${{ inputs.provinces != '' && 330 || 275 }}
     env:
       # Unbuffered, or a step killed mid-run leaves an empty log.
       PYTHONUNBUFFERED: "1"
@@ -131,6 +119,9 @@ jobs:
         # ahead of it published.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -155,7 +146,10 @@ jobs:
         # (tests/test_raw_state.py). It merges, never clobbers.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       #
       # ONE STEP PER PROVINCE, EACH ON ITS OWN CLOCK, EACH RUN WHATEVER THE ONE
       # BEFORE DID. A collector exits 1 on any gap, which fails its step (and so
@@ -205,6 +199,31 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 30
         run: python3 tools/prov_collect.py --prov ns --resume --budget-seconds 900 | tee /tmp/prov-ns.log
+      - name: Yukon
+        # yukonassembly.ca allowlisted the Mac Mini's address only (9 November
+        # 2026): from a runner it answers a Cloudflare challenge, recorded as a
+        # gap and never worked around. Here for parity with jobs/prov-weekly.sh.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_collect.py --prov yt --resume --budget-seconds 300 | tee /tmp/prov-yt.log
+      - name: Northwest Territories
+        # Hansard PDFs (10 November 2026): members from each day's cover,
+        # recorded votes by constituency. Here for parity with jobs/prov-weekly.sh.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_collect.py --prov nt --resume --budget-seconds 300 | tee /tmp/prov-nt.log
+      - name: Nunavut
+        # Hansard PDFs (10 November 2026): members from each day's page 2,
+        # the rare recorded votes read by surname. Parity with jobs/prov-weekly.sh.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_collect.py --prov nu --resume --budget-seconds 300 | tee /tmp/prov-nu.log
+      - name: Prince Edward Island
+        # The Hansard days listed in config/prov_pe_hansard.yaml and the Order
+        # Paper (13 November 2026). Parity with jobs/prov-weekly.sh.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_collect.py --prov pe --resume --budget-seconds 300 | tee /tmp/prov-pe.log
       - name: Quebec roster (read again every week)
         # The general election of 5 October 2026: election.html closes the
         # 43rd legislature's terms once it lists the poll, and the 44th
@@ -260,10 +279,35 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 15
         run: python3 tools/prov_speeches.py --prov nl --resume --budget-seconds 480 | tee /tmp/prov-sp-nl.log
+      - name: Speeches, Nova Scotia
+        # Built 9 November 2026: every label links the member's profile slug,
+        # the member key. Ten seconds a request (robots.txt Crawl-delay).
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 20
+        run: python3 tools/prov_speeches.py --prov ns --resume --budget-seconds 600 | tee /tmp/prov-sp-ns.log
       - name: Speeches, Quebec
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 20
         run: python3 tools/prov_speeches.py --prov qc --resume --budget-seconds 600 | tee /tmp/prov-sp-qc.log
+      - name: Speeches, Yukon
+        # Built 10 November 2026: the printed Hansard PDF, one per sitting.
+        # yukonassembly.ca answers the Mac Mini only; here it meets a
+        # challenge and says so as a gap.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 20
+        run: python3 tools/prov_speeches.py --prov yt --resume --budget-seconds 600 | tee /tmp/prov-sp-yt.log
+      - name: Hansard speeches, Northwest Territories
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_speeches.py --prov nt --resume --budget-seconds 300 | tee /tmp/prov-sp-nt.log
+      - name: Hansard speeches, Nunavut
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_speeches.py --prov nu --resume --budget-seconds 300 | tee /tmp/prov-sp-nu.log
+      - name: Hansard speeches, Prince Edward Island
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/prov_speeches.py --prov pe --resume --budget-seconds 300 | tee /tmp/prov-sp-pe.log
       # Forward regional agendas (16 October 2026), as jobs/prov-weekly.sh runs
       # them: order papers, calendars and committee notices into
       # regional_agenda for the countdown, at most five minutes, never fatal.
@@ -368,9 +412,25 @@ jobs:
       - name: 5CA sheets, Nova Scotia
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         run: python3 tools/prov_5ca.py --prov ns --all | tee /tmp/prov-5ca-ns.log
+      - name: 5CA sheets, Yukon
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        run: python3 tools/prov_5ca.py --prov yt --all | tee /tmp/prov-5ca-yt.log
+      - name: 5CA sheets, Northwest Territories
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        run: python3 tools/prov_5ca.py --prov nt --all | tee /tmp/prov-5ca-nt.log
+      - name: 5CA sheets, Nunavut
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        run: python3 tools/prov_5ca.py --prov nu --all | tee /tmp/prov-5ca-nu.log
+      - name: 5CA sheets, Prince Edward Island
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        run: python3 tools/prov_5ca.py --prov pe --all | tee /tmp/prov-5ca-pe.log
       - name: 5CA sheets, Quebec
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         run: python3 tools/prov_5ca.py --prov qc --all | tee /tmp/prov-5ca-qc.log
+      - name: Member profiles
+        # tools/prov_profiles.py (10 November 2026): profiles/ca-prov/, committed.
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        run: python3 tools/prov_profiles.py || echo "  [gap] prov-profiles failed to render"
       - name: Write secrets file
         # The DM goes to Christopher alone (9 October 2026), as for the US and
         # Irish editions.
@@ -454,7 +514,7 @@ jobs:
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ editions/
+          git add data/ editions/ profiles/
           git diff --cached --quiet || git commit -m "Provinces weekly: $(date -u +%Y-%m-%dT%H:%M)Z"
           # Hardened (docs/mac-mini-runner.md, step 4): six tries with longer,
           # jittered waits, and never retry while stuck mid-rebase.

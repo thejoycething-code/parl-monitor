@@ -35,6 +35,8 @@ def store(perf, looker=()):
     """perf: (pid, launch, sigs, new, reactivated, areas);
     looker: (pid, start, sigs, otd, md[, areas])."""
     conn = db.init_db(db.connect(":memory:"))
+    conn.execute("DROP TABLE campaign_performance")
+    conn.execute("DROP TABLE looker_campaigns")
     conn.execute(CREATE_PERF)
     conn.execute(LOOKER)
     for pid, launch, sig, new, rea, areas in perf:

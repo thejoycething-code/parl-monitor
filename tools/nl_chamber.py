@@ -233,13 +233,22 @@ def parse_question(z):
 def questions(run):
     soorten = " or ".join("Soort eq '{0}'".format(s) for s in QUESTION_SOORTEN)
     url = odata("Zaak", **{
-        "$filter": "Verwijderd eq false and ({0}) and GestartOp ge {1}T00:00:00Z".format(
-            soorten, run.since),
+        "$filter": "Verwijderd eq false and ({0}) and GestartOp ge {1}T00:00:00Z{2}".format(
+            soorten, run.since,
+            # A past period's end (the history backfill's --until, 23 October 2026).
+            " and GestartOp le {0}T23:59:59Z".format(run.until)
+            if getattr(run, "until", None) else ""),
         "$expand": "ZaakActor($select=ActorNaam,ActorFractie,Relatie,Functie)",
         "$select": "Id,Nummer,Soort,Onderwerp,Titel,GestartOp,Afgedaan",
-        "$orderby": "GestartOp desc", "$top": 250})
+        "$orderby": "GestartOp desc"})
+    # No $top (22 October 2026, branch pq-answers-fix): with "$top": 250 the
+    # portal sends 250 zaken and no nextLink, so a window of more than 250
+    # questions (the questions' one-off backfill to QUESTIONS_FROM, or the
+    # first run's September) was cut at its newest 250 without a word.
+    # Without it the portal pages by 250 with @odata.nextLink (pages()).
     try:
-        zaken = pages(run, url, "vragen-" + run.since)
+        zaken = pages(run, url, "vragen-" + run.since + (
+            "-" + run.until if getattr(run, "until", None) else ""))
     except FetchError as exc:
         run.gap("questions since {0} unreadable: {1}".format(run.since, str(exc)[:100]))
         return
@@ -253,7 +262,8 @@ def questions(run):
             continue
         matched += 1
         run.question(q, m)
-    run.read("vragen:{0}:{1}".format(run.since, run.today), "questions", run.today, None,
+    run.read("vragen:{0}:{1}".format(run.since, getattr(run, "until", None) or run.today),
+             "questions", run.today, None,
              len(zaken), matched, 0)
     run.log("  [vragen] {0} question(s) tabled since {1}, {2} on our ground".format(
         len(zaken), run.since, matched))

@@ -87,6 +87,9 @@ jobs:
       # the right thing to act on.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -101,7 +104,13 @@ jobs:
         # One tar per day folder, only the folders whose content moved.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        # The history its steps glob across day folders: the retags read the
+        # questions, Hansard, EDMs and EU texts, the tracker ledger the
+        # division payloads.
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos --feeds hansard_,pq_,edm_,division_,hansard-division_,eu-texts_
       - name: Backfill questions and EDMs
         if: inputs.what == 'speeches, questions and EDMs'
         run: |

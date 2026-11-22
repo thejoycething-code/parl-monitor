@@ -1,0 +1,267 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the EU monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: delegated-deadline-counted
+    decision: "Does the EU edition show delegated acts' objection deadlines, which no source prints and we count (Reg. 1182/71), labelled \"counted\", or hide them?"
+    about: "objection period"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "show them labelled "counted"" on the decisions
+      page, 28 October 2026.
+    options:
+      - "show them labelled \"counted\""
+      - "hide them"
+      - "show the transmission date and period only"
+    recommended: "show them labelled \"counted\""
+    reason: "the count follows the Regulation and is labelled as not printed; it can be a day early around EU holidays"
+    source: "src/secondary_leg_sources/eu.py:36-47; docs/eu-monitor-spec.md:237-242; PR #275. PARKED by Chris on 20 October 2026 (\"Park both decisions for now. I'll return to them\", per Chris's session notes, not in the repo)"
+
+  - id: islamist-entryism
+    decision: "How are the 102 roll calls on the Islamist entryism / Muslim Brotherhood resolution (8 October 2026) read, since free speech and religious freedom pull both ways?"
+    about: "Islamist entryism"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "sign the whole-text vote only" on the decisions
+      page, 28 October 2026.
+    options:
+      - "sign the whole-text vote only"
+      - "read each split vote"
+      - "leave all as evidence only"
+    recommended: "sign the whole-text vote only"
+    reason: "it worked for the Democracy Shield; most split votes have no direction"
+    source: "docs/eu-monitor-spec.md:431-433 (\"left to Christopher whole\"); docs/5ca-eu-readings.md:47; config/eu_divisions.yaml:4791"
+
+  - id: grid-placement
+    decision: "Does the EU 5CA grid move from tallies to readings5ca.place() before the drafted readings are signed in bulk?"
+    about: "EU 5CA grid"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "move first, then sign" on the decisions page, 28
+      October 2026.
+    options:
+      - "move first, then sign"
+      - "sign as it is"
+    recommended: "move first, then sign"
+    reason: "the record says that with every draft signed on the tally grid almost every MEP shows as mixed"
+    source: "docs/eu-monitor-spec.md:457-459; tools/make_eu_5ca.py:8"
+
+  - id: readings-backlog
+    decision: "Are the 192 drafted, unsigned EP 5CA readings signed (202 more have no direction yet)?"
+    about: "EP reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "leave them to the automatic settled-positions
+      verdicts" on the decisions page, 28 October 2026.
+    options:
+      - "sign the drafts with a proposed side"
+      - "sign evidence-only ticks too"
+      - "leave them to the automatic settled-positions verdicts"
+    recommended: "sign the drafts with a proposed side, after the grid moves"
+    reason: "only 12 signed readings place MEPs today"
+    source: "docs/5ca-eu-readings.md:22; docs/eu-monitor-spec.md:416-418"
+
+  - id: adopted-text-numbering
+    decision: "Who checks that adopted-text paragraph numbers match the motion's before the 17 EU readings that quote them are signed?"
+    about: "adopted text"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "check before signing" on the decisions page, 28
+      October 2026.
+    options:
+      - "check before signing"
+      - "sign as drafted"
+    recommended: "check before signing"
+    reason: "the drafts say the numbering is assumed, unchecked"
+    source: "docs/5ca-eu-readings.md:475 and 16 other lines (\"adopted-text numbering assumed equal to the motion (unchecked)\")"
+
+  - id: council-gap
+    decision: "The Council of the EU has no legitimate route (Cloudflare 403; SPARQL a placeholder): is it recorded as a gap, or does someone ask the Council's secretariat?"
+    about: "Council of the EU"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-02
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "ask the Council's secretariat" on the decisions
+      page, 28 October 2026.
+    options:
+      - "accept the gap"
+      - "ask the Council's secretariat"
+    recommended: "accept the gap"
+    reason: "dossier stages already arrive through the EP procedures API"
+    source: "docs/eu-monitor-spec.md:218-236 (\"No legitimate route: a gap.\")"
+
+  - id: cross-parliament-note
+    decision: "Is a weekly cross-parliament themes note built, and if so where does it live?"
+    about: "cross-parliament"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-02
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "not built" on the decisions page, 28 October 2026.
+    options:
+      - "a section of the EU edition"
+      - "a separate note"
+      - "not built"
+    recommended: "not built for now"
+    reason: "nothing has followed it up since 2 September"
+    source: "docs/eu-monitor-spec.md:248-252 (\"needs a design decision on where it lives\")"
+
+  - id: edition-readers
+    decision: "Does an EU campaigner or channel get the EU edition, or does it stay a DM to Chris alone?"
+    about: "European Parliament Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-01
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October; the EU channel has been held since 1 September"
+    source: "docs/eu-monitor-spec.md:174-177 (\"Delivery: DM only.\"), :319; Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: separate-edition
+    decision: "Is the EU monitor its own edition, apart from Westminster?"
+    about: "Westminster digest"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-01
+    status: decided
+    decided_on: 2026-09-01
+    outcome: "Yes: a separate EU edition; nothing EU touches the Westminster digest (Checkpoint 1)."
+    source: "docs/eu-monitor-spec.md:51, 61-65"
+
+  - id: democracy-shield
+    decision: "Is the Democracy Shield whole-text vote signed?"
+    about: "Democracy Shield"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-17
+    status: decided
+    decided_on: 2026-09-17
+    outcome: "\"sign off the Democracy Shield whole-text vote.\" Our side is against."
+    source: "docs/eu-monitor-spec.md:343-347"
+
+  - id: sweep-per-sitting-day
+    decision: "Is the EU sweep run per sitting day?"
+    about: "sitting day"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-17
+    status: decided
+    decided_on: 2026-09-17
+    outcome: "\"Make the EU sweep per sitting day like Westminster.\""
+    source: "docs/eu-monitor-spec.md:374"
+
+  - id: remove-vote-tracker
+    decision: "Does the old EU partner vote tracker stay?"
+    about: "vote tracker"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No: \"Remove the partner vote trackers.\" eu-votes.html is built on the shared template."
+    source: "docs/eu-monitor-spec.md:88-90; PR #391"
+
+  - id: mep-portraits
+    decision: "Are MEP portraits on Wikimedia Commons carrying the EP's own licence template used?"
+    about: "MEP portrait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-22
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "Accepted (about 400 MEPs). The record has no verbatim words: the commit says \"Chris accepted them on 23 October 2026\"."
+    source: "PR #382 (commit bb7d0ee51); docs/portraits-logos-licences.md:450-453"
+
+  - id: settled-positions-verdicts
+    decision: "Are EP votes with no signed reading given an automatic verdict from the settled positions?"
+    about: "automatic verdict"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-20
+    outcome: "Yes: \"Apply scores for me based on our settled positions. No human check needed.\""
+    source: "config/settled_positions.yaml:4-5; src/vote_verdicts.py (EUSource)"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"

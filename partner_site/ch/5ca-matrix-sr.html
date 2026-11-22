@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cross-issue matrix - Ständerat</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Christopher, 20 October 2026: question tabs over member cards, with a
+   focus issue and a Cards / Table switch (docs/cgo-5ca-matrix-cards.html,
+   option 3). Tabs: Everyone first, then allies, opponents, mixed records,
+   no record. Focus issues in alphabetical order. */
+:root { --blue:#4285f4; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --line:#EEF1F6; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--blue); text-decoration:none; }
+.mxp { max-width:76rem; margin:0 auto; padding:1.2rem 1.5rem 3rem; }
+.ey { font-size:.7rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:var(--blue); }
+.mxp h1 { margin:.2rem 0 .7rem; font:900 2rem Roboto, sans-serif; color:var(--head); }
+.banner { font-size:.8rem; background:#FFF6D6; border:1px solid #F1DE9B; color:#6b5300; border-radius:10px; padding:.5rem .8rem; margin:0 0 1rem; }
+.qtabs { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.5rem; }
+.qtabs button { background:#fff; border:2px solid #E3E8F0; border-radius:12px; padding:.45rem .9rem; font:700 .86rem Roboto, sans-serif; color:#2B2F33; cursor:pointer; text-align:left; }
+.qtabs button em { display:block; font-style:normal; font-size:1.2rem; font-weight:900; color:var(--blue); }
+.qtabs button[data-g="allies"] em { color:#1B7F3B; } .qtabs button[data-g="opp"] em { color:#B80000; } .qtabs button[data-g="none"] em { color:#8A9097; }
+.qtabs button.on { border-color:var(--blue); box-shadow:0 6px 18px #4285f426; }
+.gdesc { margin:0 0 .8rem; font-size:.88rem; }
+.focus { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem; margin-bottom:.8rem; }
+.lbi { font-size:.62rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; margin-right:.3rem; }
+.focus button { border:1px solid #D6E4FD; border-radius:999px; padding:.22rem .7rem; font:700 .76rem Roboto, sans-serif; color:var(--blue); background:#fff; cursor:pointer; }
+.focus button.on { background:#2B2F33; color:#fff; border-color:#2B2F33; }
+/* Each picked issue gets its own colour (option C3, Christopher, 20 October
+   2026): a ring and dot on the selector, a dot on the card's chip and a bar
+   under its square in the strip, so with several picks you can tell which
+   square is which. The colours avoid green, yellow, grey and red, which
+   already mean with us, mixed, no evidence and against. */
+.focus button[aria-pressed="true"] { background:#fff; color:#2B2F33; border:2px solid var(--fc); padding:.17rem .65rem; }
+.focus button[aria-pressed="true"]::before { content:""; display:inline-block; width:.55rem; height:.55rem; border-radius:50%; background:var(--fc); margin-right:.35rem; vertical-align:.02em; }
+.foc { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.35rem; }
+.fz { display:inline-flex; align-items:center; gap:.35rem; background:var(--bg); border-radius:9px; padding:.2rem .5rem .2rem .2rem; font-size:.78rem; font-weight:700; color:var(--head); }
+.fz::after { content:""; width:.55rem; height:.55rem; border-radius:50%; background:var(--fc); margin:0 .1rem 0 .1rem; }
+.fz i { display:inline-grid; place-items:center; min-width:2.2rem; height:1.5rem; border-radius:7px; font-style:normal; font-weight:900; font-size:.74rem; }
+.cbar { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; background:#fff; border-radius:14px; padding:.55rem .7rem; box-shadow:0 1px 3px #2B2F3314; margin-bottom:.9rem; position:relative; }
+.cbar input { flex:1; min-width:14rem; border:1px solid #E3E8F0; border-radius:999px; padding:.45rem .9rem; font:inherit; }
+.pill { border:1px solid #D6E4FD; background:#fff; color:var(--blue); border-radius:999px; padding:.4rem .85rem; font:700 .8rem Roboto, sans-serif; cursor:pointer; }
+.pill.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+.cbar select { border:0; background:#EEF4FF; color:var(--blue); font:700 .8rem Roboto, sans-serif; border-radius:999px; padding:.42rem .8rem; }
+.vt { display:inline-flex; background:#F4F7FC; border-radius:999px; padding:3px; }
+.vt button { border:0; background:none; border-radius:999px; padding:.3rem .8rem; font:700 .8rem Roboto, sans-serif; color:#52575C; cursor:pointer; }
+.vt button.on { background:#fff; color:var(--blue); box-shadow:0 1px 4px #2B2F3326; }
+.shown { font-size:.8rem; margin-left:auto; } .shown b { color:var(--head); }
+.pcnote { font-size:.78rem; color:var(--blue); }
+#partypanel { display:none; position:absolute; top:3rem; left:.7rem; z-index:20; background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; padding:.7rem .9rem; columns:2; column-gap:1.4rem; max-width:34rem; }
+#partypanel.open { display:block; }
+#partypanel label { display:block; white-space:nowrap; font-size:.86rem; padding:.08rem 0; }
+#partypanel .count { opacity:.55; }
+#partypanel .acts { column-span:all; border-top:1px solid #EEF1F6; margin-top:.4rem; padding-top:.4rem; }
+.key { display:flex; flex-wrap:wrap; gap:.3rem .9rem; font-size:.74rem; margin-bottom:.7rem; }
+.key b { display:inline-grid; place-items:center; width:1.15rem; height:1.15rem; border-radius:4px; background:#2B2F33; color:#fff; font-size:.6rem; margin-right:.25rem; }
+.mcs { display:grid; grid-template-columns:repeat(auto-fill, minmax(17.5rem, 1fr)); gap:.6rem; }
+.mc { background:#fff; border-radius:14px; padding:.8rem; box-shadow:0 1px 3px #2B2F3314; display:grid; grid-template-columns:auto 1fr auto; gap:.3rem .6rem; align-items:center; }
+.ph { width:44px; height:44px; border-radius:50%; object-fit:cover; object-position:50% 20%; background:var(--line); }
+.mci b { display:block; color:var(--head); line-height:1.25; } .mci b a { color:var(--head); }
+.mci small { font-size:.74rem; color:#8A9097; }
+.ptag{display:inline-block;font:900 .62rem/1.35 Roboto,-apple-system,sans-serif;letter-spacing:.01em;border-radius:5px;padding:.05rem .32rem;margin-right:.35rem;vertical-align:.08em;white-space:nowrap}
+.nt { font-weight:900; font-size:1.1rem; } .nt.pos { color:#1B7F3B; } .nt.neg { color:#B80000; }
+.strip { grid-column:1/-1; display:grid; grid-template-columns:repeat(11, 1fr); gap:3px; margin-top:.3rem; }
+.strip i { height:1.15rem; border-radius:4px; }
+.strip.f { padding-bottom:.45rem; }
+.strip i.fo { position:relative; }
+.strip i.fo::after { content:""; position:absolute; left:0; right:0; bottom:-.45rem; height:.25rem; border-radius:2px; background:var(--fc); }
+.mx th.ang.on { box-shadow:inset 0 -4px 0 var(--fc, var(--blue)); }
+.why2 { grid-column:1/-1; font-size:.78rem; line-height:1.4; margin-top:.3rem; }
+.why2 .g { color:#1B7F3B; font-weight:700; } .why2 .r { color:#B80000; font-weight:700; }
+.more { display:block; margin:1rem auto 0; }
+.tw { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; overflow:auto; max-height:80vh; }
+table.mx { border-collapse:separate; border-spacing:0; width:100%; font-size:.86rem; }
+.mx th { position:sticky; top:0; background:#fff; z-index:2; border-bottom:1px solid #E3E8F0; vertical-align:bottom; cursor:pointer; }
+.mx th.who { text-align:left; padding:.6rem 1rem; font-size:.66rem; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; left:0; z-index:3; }
+.mx th.ang { height:8rem; width:3rem; padding:0 0 .5rem; white-space:nowrap; }
+.mx th.ang span { display:inline-block; transform:rotate(-45deg); transform-origin:left bottom; margin-left:1.6rem; font-weight:700; font-size:.74rem; color:#2B2F33; }
+.mx th.ang.on span { color:var(--blue); }
+.mx td { border-bottom:1px solid var(--line); text-align:center; padding:.3rem .15rem; }
+.mx td.who { text-align:left; padding:.45rem 1rem; min-width:16rem; position:sticky; left:0; background:#fff; }
+.mx td.who a, .mx td.who b { font-weight:700; color:var(--head); display:block; }
+.mx td.who small { font-size:.74rem; color:#8A9097; }
+.sq { display:inline-grid; place-items:center; width:2.2rem; height:1.6rem; border-radius:7px; font-weight:900; font-size:.76rem; }
+.sq.thin { outline:2px dashed #2B2F3366; }
+.na { color:#C3C8CF; }
+.mx td.tot { font-weight:900; min-width:5rem; } .mx td.tot small { display:block; font-weight:500; font-size:.68rem; color:#8A9097; }
+.mx tfoot td { font-size:.74rem; font-weight:700; padding:.4rem .15rem; } .mx tfoot td.lab { text-align:left; padding-left:1rem; color:#8A9097; }
+.legend { font-size:.78rem; margin:.9rem 0 .3rem; }
+.legend i { display:inline-block; width:1rem; height:1rem; border-radius:3px; margin:0 .25rem 0 .7rem; vertical-align:-.1rem; }
+.note { font-size:.78rem; color:#8A9097; max-width:60rem; }
+@media (max-width:760px) { .mxp h1 { font-size:1.45rem; } .mcs { grid-template-columns:1fr; } }
+
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+
+</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/ch/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇨🇭</span><span><b>Switzerland</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="cur" aria-current="page">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/ch/" class=""><span class="nic">◉</span>Home</a><a href="/ch/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/ch-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/ch/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/ch/constituencies.html" class=""><span class="nic">⌂</span>Constituencies</a><a href="/ch/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-ch" class=""><span class="nic">◐</span>5CA tracker</a><a href="/ch/5ca-sheets-nr.html" class="on"><span class="nic">◐</span>5CA sheets and matrix</a><a href="/ch/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/ch/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/ch/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/ch/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/ch/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#ch" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/ch/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/ch/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ch/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/ch/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/ch/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/ch/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + (p.speakers ? p.speakers + ' speakers &middot; pack ready' : 'Prep pack ready before the debate') + '</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/ch/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/ch/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt">' + (e.url ? '<a class="b1" href="' + esc(e.url) + '" target="_blank" rel="noopener">The agenda</a>' : '') + '<a class="b2" href="/ch/debate-packs.html">Debate packs</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/ch/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/ch\/(index\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/ch/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><!--fca-bar--><style>
+.fca-bar { position:sticky; top:0; z-index:40; display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap;
+  padding:.6rem 2rem; background:#fffffff2; backdrop-filter:blur(6px); border-bottom:1px solid #E3E8F0;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.fca-bar a { text-decoration:none; }
+.fca-bar .t { font-size:1.05rem; font-weight:900; color:#2B2F33; }
+.fca-bar .tabs { display:flex; gap:.3rem; }
+.fca-bar .tabs a { border-radius:9px; padding:.4rem .8rem; font-weight:700; font-size:.86rem; color:#52575C; }
+.fca-bar .tabs a:hover { background:#F4F7FC; }
+.fca-bar .tabs a.on { background:#EEF4FF; color:#4285f4; }
+.fca-bar .seg { margin-left:auto; display:inline-flex; background:#fff; border:1px solid #D6E4FD; border-radius:999px; padding:3px; }
+.fca-bar .seg a { border-radius:999px; padding:.3rem 1rem; font-weight:700; font-size:.82rem; color:#4285f4; }
+.fca-bar .seg a.on { background:#4285f4; color:#fff; }
+@media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }</style><div class="fca-bar" role="navigation" aria-label="5CA views"><span class="t">5CA</span><div class="tabs"><a href="/ch/5ca-sheets-sr.html" class="">▥ By issue</a><a href="/ch/5ca-matrix-sr.html" class="on">▦ Matrix</a><a href="/ch/5ca-chamber-sr.html" class="">◠ Chamber</a></div><div class="seg"><a href="/ch/5ca-matrix-nr.html" class="">Nationalrat</a><a href="/ch/5ca-matrix-sr.html" class="on">Ständerat</a></div></div><!--/fca-bar--><div class="cgo-page">
+<div class="mxp">
+<header class="b-head"><div class="b-ey">Five Column Analysis · Ständerat · Matrix</div>
+<h1 class="b-h1">Where members stand on every issue</h1></header>
+
+<div class="qtabs" id="qtabs"></div>
+<p class="gdesc" id="gdesc"></p>
+<div class="focus" id="focus"><span class="lbi">Focus issues</span></div>
+
+<div class="cbar">
+  <input type="search" id="q" placeholder="Find a member: name, seat or party" autocomplete="off">
+  <button class="pill" id="partybtn" aria-expanded="false">All parties</button>
+  <div id="partypanel"></div>
+  <span class="pcnote" id="pcnote"></span>
+  <select id="sort" aria-label="Sort">
+    <option value="net">Strongest allies first</option>
+    <option value="netasc">Strongest opponents first</option>
+    <option value="evidence">Most evidence</option>
+    <option value="name">Name</option>
+    <option value="party">Party</option>
+  </select>
+  <div class="vt"><button class="on" data-v="cards">▦ Cards</button><button data-v="table">☰ Table</button></div>
+  <span class="shown"><b id="n">0</b> shown</span>
+  <button class="pill" id="clear">Clear</button>
+  <button class="pill" id="export">⇩ Export CSV</button>
+</div>
+
+<div id="out"></div>
+
+<p class="legend"><b>Key:</b><i style="background:#1B7F3B"></i>++ strong ally<i style="background:#DDF1DE;box-shadow:inset 0 0 0 2px #1B7F3B"></i>+ leans our way<i style="background:#FBD85D"></i>0 mixed: evidence both ways<i style="background:#FBE1DF;box-shadow:inset 0 0 0 2px #B80000"></i>&minus; leans against<i style="background:#B80000"></i>&minus;&minus; strong opponent<i style="background:#C9CED6"></i>no evidence</p>
+<p class="note">No evidence (grey) is not the same as mixed (yellow, evidence pointing both ways): it adds nothing to the total. The total adds the placements where evidence exists (++ counts 2, + counts 1, &minus; counts &minus;1, &minus;&minus; counts &minus;2), a summary rather than a verdict, since the issues are not equally important. Allies on everything: with us on six or more issues and against on none. Opponents: against on six or more and with us on none. Mixed records: with us on at least two and against on at least two. Generated 2026-11-16.</p>
+</div>
+
+<script>
+const DATA = {"areas":["Abortion","Assisted dying","Conversion practices","Free speech, privacy and civil liberties","Freedom of religion","Gender medicine children","Marriage family","Parental rights education","Sex based rights","Surrogacy embryology"],"members":[{"i":1,"n":"Brigitte Häberli-Koller","p":"M-E","s":"-","c":[0,null,null,null,1,null,null,null,null,0],"f":[null,null,null,null,null,null,null,null,null,null],"e":8,"t":5,"w":3,"a":0},{"i":2,"n":"Maya Graf","p":"G","s":"-","c":[1,null,null,null,null,0,null,3,null,0],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":4,"w":3,"a":1},{"i":4,"n":"Andrea Gmür-Schönenberger","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":4,"w":2,"a":0},{"i":6,"n":"Beat Rieder","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":4,"w":2,"a":0},{"i":7,"n":"Benedikt Würth","p":"M-E","s":"-","c":[2,0,2,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":34,"t":4,"w":2,"a":0},{"i":22,"n":"Heidi Z'graggen","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":4,"w":2,"a":0},{"i":23,"n":"Isabelle Chassot","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":4,"w":2,"a":0},{"i":28,"n":"Marianne Binder-Keller","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":4,"w":2,"a":0},{"i":29,"n":"Marianne Maret","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":4,"w":2,"a":0},{"i":35,"n":"Peter Hegglin","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":4,"w":2,"a":0},{"i":38,"n":"Pirmin Bischof","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":36,"t":4,"w":2,"a":0},{"i":40,"n":"Stefan Engler","p":"M-E","s":"-","c":[2,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":35,"t":4,"w":2,"a":0},{"i":48,"n":"Brigitte Häberli-Koller","p":"M-E","s":"-","c":[null,0,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":29,"t":4,"w":2,"a":0},{"i":49,"n":"Mauro Poggia","p":"V","s":"-","c":[null,0,null,null,null,null,0,null,2,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":31,"t":4,"w":2,"a":0},{"i":12,"n":"Daniel Fässler","p":"M-E","s":"-","c":[2,0,null,null,null,null,1,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":3,"w":2,"a":0},{"i":51,"n":"Beat Rieder","p":"M-E","s":"-","c":[null,null,1,1,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":3,"w":3,"a":0},{"i":58,"n":"Peter Hegglin","p":"M-E","s":"-","c":[null,null,1,1,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":3,"w":3,"a":0},{"i":76,"n":"Stefan Engler","p":"M-E","s":"-","c":[null,null,null,1,0,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":13,"t":3,"w":2,"a":0},{"i":10,"n":"Charles Juillard","p":"M-E","s":"-","c":[2,2,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":2,"w":1,"a":0},{"i":17,"n":"Fabio Regazzi","p":"M-E","s":"-","c":[2,2,null,null,null,null,0,null,2,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":34,"t":2,"w":1,"a":0},{"i":60,"n":"Stefan Engler","p":"M-E","s":"-","c":[null,null,1,null,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":4,"t":2,"w":2,"a":0},{"i":62,"n":"Erich Ettlin","p":"M-E","s":"-","c":[null,null,2,1,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":2,"w":2,"a":0},{"i":80,"n":"Benjamin Mühlemann","p":"RL","s":"-","c":[null,null,null,1,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":2,"w":2,"a":0},{"i":82,"n":"Hans Wicki","p":"RL","s":"-","c":[null,null,null,1,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":2,"w":2,"a":0},{"i":99,"n":"Pirmin Bischof","p":"M-E","s":"-","c":[null,null,null,null,0,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":1,"t":2,"w":1,"a":0},{"i":52,"n":"Daniel Fässler","p":"M-E","s":"-","c":[null,null,1,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":1,"w":2,"a":1},{"i":53,"n":"Hannes Germann","p":"V","s":"-","c":[null,null,1,null,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":2,"t":1,"w":1,"a":0},{"i":55,"n":"Jakob Stark","p":"V","s":"-","c":[null,null,1,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":1,"w":2,"a":1},{"i":56,"n":"Marco Chiesa","p":"V","s":"-","c":[null,null,1,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":1,"w":2,"a":1},{"i":59,"n":"Pirmin Bischof","p":"M-E","s":"-","c":[null,null,1,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":1,"w":2,"a":1},{"i":61,"n":"Werner Salzmann","p":"V","s":"-","c":[null,null,1,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":1,"w":2,"a":1},{"i":77,"n":"Martin Schmid","p":"RL","s":"-","c":[null,null,null,1,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":1,"w":1,"a":0},{"i":78,"n":"Hannes Germann","p":"V","s":"-","c":[null,null,null,1,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":8,"t":1,"w":1,"a":0},{"i":79,"n":"Petra Gössi","p":"RL","s":"-","c":[null,null,null,1,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":8,"t":1,"w":1,"a":0},{"i":85,"n":"Fabien Fivaz","p":"G","s":"-","c":[null,null,null,1,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":1,"t":1,"w":1,"a":0},{"i":86,"n":"Severin Brüngger","p":"RL","s":"-","c":[null,null,null,1,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":1,"t":1,"w":1,"a":0},{"i":14,"n":"Erich Ettlin","p":"M-E","s":"-","c":[2,4,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":15,"n":"Esther Friedli","p":"V","s":"-","c":[2,4,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":18,"n":"Flavia Wasserfallen","p":"S","s":"-","c":[2,0,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":19,"n":"Franziska Roth","p":"S","s":"-","c":[2,0,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":20,"n":"Hannes Germann","p":"V","s":"-","c":[2,4,null,null,null,null,0,null,2,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":35,"t":0,"w":1,"a":1},{"i":24,"n":"Jakob Stark","p":"V","s":"-","c":[2,4,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":27,"n":"Marco Chiesa","p":"V","s":"-","c":[2,4,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":32,"n":"Mathilde Crevoisier Crelier","p":"S","s":"-","c":[2,0,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":37,"n":"Pierre-Yves Maillard","p":"S","s":"-","c":[2,0,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":39,"n":"Pirmin Schwander","p":"V","s":"-","c":[2,4,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":34,"t":0,"w":1,"a":1},{"i":43,"n":"Werner Salzmann","p":"V","s":"-","c":[2,4,null,null,null,null,0,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":0,"w":1,"a":1},{"i":46,"n":"Viktor Rossi","p":"Unknown","s":"-","c":[null,null,null,null,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":0,"t":0,"w":0,"a":0},{"i":75,"n":"Thierry Burkart","p":"RL","s":"-","c":[null,null,3,1,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":0,"w":1,"a":1},{"i":81,"n":"Esther Friedli","p":"V","s":"-","c":[null,null,null,1,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":0,"w":1,"a":1},{"i":83,"n":"Marianne Binder-Keller","p":"M-E","s":"-","c":[null,null,null,1,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":0,"w":1,"a":1},{"i":84,"n":"Tiana Angelina Moser","p":"GL","s":"-","c":[null,null,null,1,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":0,"w":1,"a":1},{"i":88,"n":"Pirmin Schwander","p":"V","s":"-","c":[null,null,null,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":10,"t":0,"w":1,"a":1},{"i":90,"n":"Benedikt Würth","p":"M-E","s":"-","c":[null,null,null,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":0,"w":1,"a":1},{"i":94,"n":"Josef Dittli","p":"RL","s":"-","c":[null,null,null,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":0,"w":1,"a":1},{"i":97,"n":"Pascal Broulis","p":"RL","s":"-","c":[null,null,null,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":0,"w":1,"a":1},{"i":100,"n":"Andrea Caroni","p":"RL","s":"-","c":[null,null,null,null,null,2,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":1,"t":0,"w":0,"a":0},{"i":101,"n":"Carlo Sommaruga","p":"S","s":"-","c":[null,null,null,null,null,null,null,2,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":1,"t":0,"w":0,"a":0},{"i":54,"n":"Heidi Z'graggen","p":"M-E","s":"-","c":[null,null,1,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":57,"n":"Marianne Maret","p":"M-E","s":"-","c":[null,null,1,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":64,"n":"Andrea Gmür-Schönenberger","p":"M-E","s":"-","c":[null,null,3,1,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":65,"n":"Brigitte Häberli-Koller","p":"M-E","s":"-","c":[null,null,3,1,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":67,"n":"Charles Juillard","p":"M-E","s":"-","c":[null,null,3,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":68,"n":"Damian Müller","p":"RL","s":"-","c":[null,null,3,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":69,"n":"Daniel Jositsch","p":"FRAKTIONSLOS","s":"-","c":[null,null,3,3,null,null,null,null,1,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":72,"n":"Mathias Zopfi","p":"G","s":"-","c":[null,null,3,1,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-1,"w":1,"a":2},{"i":91,"n":"Fabio Regazzi","p":"M-E","s":"-","c":[null,null,null,3,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":7,"t":-1,"w":0,"a":1},{"i":96,"n":"Mauro Poggia","p":"V","s":"-","c":[null,null,null,3,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":7,"t":-1,"w":0,"a":1},{"i":102,"n":"Petra Gössi","p":"RL","s":"-","c":[null,null,null,null,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":2,"t":-1,"w":0,"a":1},{"i":3,"n":"Andrea Caroni","p":"RL","s":"-","c":[2,2,null,null,null,null,4,null,2,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":37,"t":-2,"w":0,"a":1},{"i":16,"n":"Eva Herzog","p":"S","s":"-","c":[2,2,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-2,"w":0,"a":1},{"i":30,"n":"Martin Schmid","p":"RL","s":"-","c":[2,2,2,null,null,null,4,null,2,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":38,"t":-2,"w":0,"a":1},{"i":45,"n":"Severin Brüngger","p":"RL","s":"-","c":[null,4,null,null,null,null,2,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":12,"t":-2,"w":0,"a":1},{"i":63,"n":"Andrea Caroni","p":"RL","s":"-","c":[null,null,3,3,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":-2,"w":0,"a":2},{"i":71,"n":"Johanna Gapany","p":"RL","s":"-","c":[null,null,3,3,null,null,null,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":-2,"w":0,"a":2},{"i":87,"n":"Isabelle Chassot","p":"M-E","s":"-","c":[null,null,null,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":10,"t":-2,"w":0,"a":2},{"i":89,"n":"Baptiste Hurni","p":"S","s":"-","c":[null,null,null,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":-2,"w":0,"a":2},{"i":92,"n":"Flavia Wasserfallen","p":"S","s":"-","c":[null,null,null,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":-2,"w":0,"a":2},{"i":93,"n":"Franziska Roth","p":"S","s":"-","c":[null,null,null,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":-2,"w":0,"a":2},{"i":95,"n":"Mathilde Crevoisier Crelier","p":"S","s":"-","c":[null,null,null,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":-2,"w":0,"a":2},{"i":98,"n":"Pierre-Yves Maillard","p":"S","s":"-","c":[null,null,null,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":9,"t":-2,"w":0,"a":2},{"i":66,"n":"Carlo Sommaruga","p":"S","s":"-","c":[null,null,3,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":13,"t":-3,"w":0,"a":3},{"i":70,"n":"Eva Herzog","p":"S","s":"-","c":[null,null,3,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-3,"w":0,"a":3},{"i":73,"n":"Matthias Michel","p":"RL","s":"-","c":[null,null,3,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":12,"t":-3,"w":0,"a":3},{"i":74,"n":"Maya Graf","p":"G","s":"-","c":[null,null,3,3,null,null,null,null,3,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":11,"t":-3,"w":0,"a":3},{"i":5,"n":"Baptiste Hurni","p":"S","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-4,"w":0,"a":2},{"i":8,"n":"Benjamin Mühlemann","p":"RL","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-4,"w":0,"a":2},{"i":9,"n":"Carlo Sommaruga","p":"S","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-4,"w":0,"a":2},{"i":11,"n":"Damian Müller","p":"RL","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-4,"w":0,"a":2},{"i":13,"n":"Daniel Jositsch","p":"FRAKTIONSLOS","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-4,"w":0,"a":2},{"i":21,"n":"Hans Wicki","p":"RL","s":"-","c":[2,4,2,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":34,"t":-4,"w":0,"a":2},{"i":25,"n":"Johanna Gapany","p":"RL","s":"-","c":[2,4,null,null,null,null,4,null,2,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":34,"t":-4,"w":0,"a":2},{"i":26,"n":"Josef Dittli","p":"RL","s":"-","c":[2,4,2,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":34,"t":-4,"w":0,"a":2},{"i":31,"n":"Mathias Zopfi","p":"G","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-4,"w":0,"a":2},{"i":33,"n":"Matthias Michel","p":"RL","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":32,"t":-4,"w":0,"a":2},{"i":34,"n":"Pascal Broulis","p":"RL","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":33,"t":-4,"w":0,"a":2},{"i":36,"n":"Petra Gössi","p":"RL","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":33,"t":-4,"w":0,"a":2},{"i":41,"n":"Thierry Burkart","p":"RL","s":"-","c":[2,4,null,null,null,null,4,null,2,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":34,"t":-4,"w":0,"a":2},{"i":42,"n":"Tiana Angelina Moser","p":"GL","s":"-","c":[2,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":33,"t":-4,"w":0,"a":2},{"i":44,"n":"Fabien Fivaz","p":"G","s":"-","c":[null,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":18,"t":-4,"w":0,"a":2},{"i":47,"n":"Mauro Poggia","p":"V","s":"-","c":[4,null,null,null,null,null,null,4,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":5,"t":-4,"w":0,"a":2},{"i":50,"n":"Maya Graf","p":"G","s":"-","c":[null,4,null,null,null,null,4,null,null,null],"f":[null,null,null,null,null,null,null,null,null,null],"e":30,"t":-4,"w":0,"a":2}]};
+const PP = "";  // the member's Politician Profile, by id (src/politicians.py, 23 October 2026)
+const SYM = ["++","+","0","−","−−"];
+const CSVSYM = ["++","+","0","-","--"];
+/* Christopher, 20 October 2026: strong and leaning must differ at a glance,
+   even faded; 0 (evidence both ways, genuinely mixed) is yellow; no evidence
+   is a plain grey. Strong = solid; leaning = pale fill with a coloured border. */
+const CCOL = ["#1B7F3B","#1B7F3B","#E8B400","#B80000","#B80000"];
+const FILL = ["#1B7F3B","#DDF1DE","#FBD85D","#FBE1DF","#B80000"];
+const TXT = ["#fff","#1B7F3B","#5C4600","#B80000","#fff"];
+const NONE = "#C9CED6";
+const sqStyle = v => v === null ? "background:" + NONE :
+  "background:" + FILL[v] + ";color:" + TXT[v] + (v === 1 || v === 3 ? ";box-shadow:inset 0 0 0 2px " + CCOL[v] : "");
+const PARTY = {"Labour":["#E41C3E","Lab","L","#FFFFFF"],"Labour (Co-op)":["#E41C3E","Lab","L","#FFFFFF"],"Conservative":["#0087DC","Con","C","#FFFFFF"],"Liberal Democrat":["#FAA61A","LD","LD","#2B2F33"],"Scottish National Party":["#FDF38E","SNP","SNP","#2B2F33"],"Green Party":["#02A95B","Green","G","#FFFFFF"],"Reform UK":["#1EB8D0","Reform","R","#2B2F33"],"Plaid Cymru":["#008672","PC","PC","#FFFFFF"],"Democratic Unionist Party":["#D46A4C","DUP","DUP","#FFFFFF"],"Sinn Féin":["#326760","SF","SF","#FFFFFF"],"Social Democratic & Labour Party":["#2AA82C","SDLP","SDLP","#FFFFFF"],"Alliance":["#F6CB2F","Alliance","APNI","#2B2F33"],"Ulster Unionist Party":["#48A5EE","UUP","UUP","#2B2F33"],"Traditional Unionist Voice":["#201863","TUV","TUV","#FFFFFF"],"Your Party":["#FF3131","Your Party","YP","#FFFFFF"],"Restore Britain":["#051D3F","Restore","RB","#FFFFFF"],"Alba Party":["#005EB8","Alba","A","#FFFFFF"],"Workers Party of Britain":["#B90000","Workers","WP","#FFFFFF"],"Independent":["#DCDCDC","Ind","I","#2B2F33"],"Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Crossbench":["#8B8B8B","XB","XB","#FFFFFF"],"Non-affiliated":["#B9BEC4","Non-aff","NA","#2B2F33"],"Bishops":["#8B008B","Bishop","B","#FFFFFF"],"Lord Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Independent Ulster Unionist":["#7BA7C7","Ind UU","IUU","#2B2F33"]};
+const pinfo = p => PARTY[p] || ["#5B6770", p || "?", (p || "?").slice(0, 2), "#FFFFFF"];
+const pcol = p => pinfo(p)[0];
+const pshort = p => pinfo(p)[1];
+const ptag = p => { const x = pinfo(p), e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  return '<span class="ptag" style="background:' + x[0] + ';color:' + x[3] + '" title="' + e(p || "") + '">' + e(x[1]) + '</span>'; };
+
+/* The issues in alphabetical order, everywhere on the page (Christopher, 20 Oct 2026). */
+const ORD = DATA.areas.map((a, i) => i).sort((x, y) => DATA.areas[x].localeCompare(DATA.areas[y]));
+const SHORTA = a => a.replace(/ children$/, "").replace(/ education$/, "").replace(/, privacy and civil liberties$/, "")
+  .replace(/, trafficking and sexual exploitation$/, "").replace(/ embryology$/, "").replace(/ family$/, " and family");
+const GROUPS = [
+  ["all", "Everyone", "Every member, sorted as chosen below.", m => true],
+  ["allies", "Allies on everything", "With us on six or more issues, against us on none.", m => m.w >= 6 && m.a === 0],
+  ["opp", "Opponents", "Against us on six or more issues, with us on none.", m => m.a >= 6 && m.w === 0],
+  ["mixed", "Mixed records", "With us on some issues and against on others: the people to work on.", m => m.w >= 2 && m.a >= 2],
+  ["none", "No record", "No placement on any issue yet.", m => m.c.every(v => v === null || v === 2)]];
+const $ = id => document.getElementById(id);
+const q = $("q"), out = $("out"), sortSel = $("sort"), partyBtn = $("partybtn"), panel = $("partypanel"), pcnote = $("pcnote");
+// Focus issues: any number at once (Christopher, 20 October 2026: "I still
+// can't pick more than one issue at a time").
+const focus = new Set();
+// Issue -> colour, given at the pick and kept until it's unpicked, so the
+// other picks don't change colour when one is removed.
+const FOCUS_COLOURS = ["#7E57C2","#D81B60","#EF6C00","#3949AB","#8D6E63","#0097A7","#AD1457","#5D4037","#283593","#6A1B9A","#BF360C","#00695C"];
+const fcol = new Map();
+const fc = i => ' style="--fc:' + fcol.get(i) + '"';
+let group = "all", view = "cards", party = new Set(), pcConstituency = null, sortArea = null, sortDir = -1, limit = 60;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function norm(s){ return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
+const name = m => PP ? '<a href="' + PP + encodeURIComponent(m.i) + '.html">' + esc(m.n) + '</a>' : esc(m.n);
+const net = m => '<span class="nt ' + (m.t > 0 ? "pos" : m.t < 0 ? "neg" : "") + '">' + (m.t > 0 ? "+" : "") + m.t + '</span>';
+
+$("qtabs").innerHTML = GROUPS.map(([k, label, , f]) => '<button data-g="' + k + '" class="' + (k === group ? "on" : "") + '">' + label +
+  '<em>' + DATA.members.filter(f).length + '</em></button>').join("");
+$("focus").innerHTML += '<button data-f="" class="on">None</button>' + ORD.map(i => '<button data-f="' + i + '" aria-pressed="false">' + esc(SHORTA(DATA.areas[i])) + '</button>').join("");
+// Placement as a score for sorting: ++ 2 ... -- -2; nothing recorded sorts last.
+const score = v => v === null ? -9 : 2 - v;
+
+function buildPartyPanel(){
+  const counts = {};
+  DATA.members.forEach(m => counts[m.p] = (counts[m.p]||0)+1);
+  const names = Object.keys(counts).sort((a,b) => a.localeCompare(b));
+  panel.innerHTML = names.map(p => '<label><input type="checkbox" data-p="' + esc(p) + '"' + (party.has(p) ? " checked" : "") + '> ' + esc(p) +
+    ' <span class="count">(' + counts[p] + ')</span></label>').join("") +
+    '<div class="acts"><button class="pill" id="pall">Select all</button> <button class="pill" id="pnone">Clear</button></div>';
+  panel.querySelectorAll("[data-p]").forEach(el => el.onchange = e => {
+    e.target.checked ? party.add(e.target.dataset.p) : party.delete(e.target.dataset.p); syncPartyBtn(); render(); });
+  $("pall").onclick = () => { names.forEach(n => party.add(n)); buildPartyPanel(); panel.classList.add("open"); syncPartyBtn(); render(); };
+  $("pnone").onclick = () => { party.clear(); buildPartyPanel(); panel.classList.add("open"); syncPartyBtn(); render(); };
+}
+function syncPartyBtn(){ const n = party.size;
+  partyBtn.textContent = n === 0 ? "All parties" : (n === 1 ? [...party][0] : n + " parties"); partyBtn.classList.toggle("on", n > 0); }
+
+function filtered(){
+  const term = norm(q.value), gf = GROUPS.find(g => g[0] === group)[3];
+  const rows = DATA.members.filter(m => {
+    if (!gf(m)) return false;
+    if (party.size && !party.has(m.p)) return false;
+    if (pcConstituency) return norm(m.s) === pcConstituency;
+    if (term) return norm(m.n).includes(term) || norm(m.s).includes(term) || norm(m.p).includes(term);
+    return true; });
+  const mode = sortSel.value;
+  // A column heading clicked in the table sorts by that issue; otherwise the
+  // focus issues together (strongest with us across them first).
+  if (sortArea !== null) rows.sort((a, b) => (score(b.c[sortArea]) - score(a.c[sortArea])) * sortDir || b.t - a.t || a.n.localeCompare(b.n));
+  else if (focus.size) rows.sort((a, b) => { const fa = [...focus].reduce((t, i) => t + score(a.c[i]), 0), fb = [...focus].reduce((t, i) => t + score(b.c[i]), 0);
+      return fb - fa || b.t - a.t || a.n.localeCompare(b.n); });
+  else if (mode === "name") rows.sort((a,b) => a.n.localeCompare(b.n));
+  else if (mode === "party") rows.sort((a,b) => a.p.localeCompare(b.p) || a.n.localeCompare(b.n));
+  else if (mode === "evidence") rows.sort((a,b) => b.e - a.e || a.n.localeCompare(b.n));
+  else if (mode === "netasc") rows.sort((a,b) => a.t - b.t || a.n.localeCompare(b.n));
+  else rows.sort((a,b) => b.t - a.t || a.n.localeCompare(b.n));
+  return rows;
+}
+function card(m){
+  const strip = ORD.map(i => { const v = m.c[i];
+    return '<i class="' + (focus.has(i) ? "fo" : "") + '" style="' + sqStyle(v) + (focus.has(i) ? ";--fc:" + fcol.get(i) : "") + '" title="' +
+      esc(DATA.areas[i]) + ': ' + (v === null ? "nothing recorded" : SYM[v]) + '"></i>'; }).join("");
+  const w = ORD.filter(i => m.c[i] === 0 || m.c[i] === 1).map(i => SHORTA(DATA.areas[i]));
+  const a = ORD.filter(i => m.c[i] === 3 || m.c[i] === 4).map(i => SHORTA(DATA.areas[i]));
+  return '<div class="mc"><span class="ph" style="display:inline-flex;align-items:center;justify-content:center;' + 'flex:none;font-weight:700;font-size:15px;color:#4285f4;background:#EAF1FE">' + esc(String(m.n).replace(/\s*\[[A-Z]+\]$/, '').split(/[\s,]+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('')) + '</span>' +
+    '<div class="mci"><b>' + name(m) + '</b><small>' + ptag(m.p) + esc(m.s) + '</small></div>' + net(m) +
+    (focus.size ? '<div class="foc">' + ORD.filter(i => focus.has(i)).map(i => '<span class="fz"' + fc(i) + '><i style="' + sqStyle(m.c[i]) + '">' +
+      (m.c[i] === null ? "" : SYM[m.c[i]]) + '</i>' + esc(SHORTA(DATA.areas[i])) + '</span>').join("") + '</div>' : "") +
+    '<div class="strip' + (focus.size ? " f" : "") + '">' + strip + '</div>' +
+    (w.length || a.length ? '<div class="why2">' + (w.length ? '<span class="g">With us:</span> ' + esc(w.join(", ")) : "") +
+      (w.length && a.length ? "<br>" : "") + (a.length ? '<span class="r">Against:</span> ' + esc(a.join(", ")) : "") + '</div>' : "") + '</div>';
+}
+function table(rows){
+  let html = '<div class="tw"><table class="mx"><thead><tr><th class="who" data-sort="name">Member</th>' +
+    ORD.map(i => '<th class="ang' + (sortArea === i || (sortArea === null && focus.has(i)) ? " on" : "") + '" data-area="' + i + '"' + (focus.has(i) ? fc(i) : "") + ' title="' + esc(DATA.areas[i]) +
+      '"><span>' + esc(SHORTA(DATA.areas[i])) + '</span></th>').join("") + '<th data-sort="net">Total</th></tr></thead><tbody>' +
+    rows.map(m => '<tr><td class="who">' + (PP ? name(m) : '<b>' + esc(m.n) + '</b>') + '<small>' + ptag(m.p) + esc(m.s) + '</small></td>' +
+      ORD.map(i => { const v = m.c[i];
+        if (v === null) return '<td title="No evidence"><span class="sq" style="' + sqStyle(null) + '"></span></td>';
+        const t = m.f && m.f[i] != null ? m.f[i] : null;
+        return '<td><span class="sq' + (t === 2 ? " thin" : "") + '" style="' + sqStyle(v) + '"' +
+          (t != null ? ' title="confidence: ' + ["strong","moderate","thin"][t] + '"' : "") + '>' + SYM[v] + '</span></td>'; }).join("") +
+      '<td class="tot">' + net(m) + '<small>' + m.w + ' with · ' + m.a + ' against</small></td></tr>').join("") + '</tbody>';
+  const withUs = ORD.map(i => rows.filter(m => m.c[i] !== null && m.c[i] < 2).length);
+  const against = ORD.map(i => rows.filter(m => m.c[i] !== null && m.c[i] > 2).length);
+  html += '<tfoot><tr><td class="lab">With us, by issue</td>' + withUs.map(n => '<td style="color:#1B7F3B">' + n + '</td>').join("") + '<td></td></tr>' +
+    '<tr><td class="lab">Against us, by issue</td>' + against.map(n => '<td style="color:#B80000">' + n + '</td>').join("") + '<td></td></tr></tfoot></table></div>';
+  return html;
+}
+function render(){
+  const rows = filtered();
+  $("n").textContent = rows.length;
+  $("gdesc").textContent = GROUPS.find(g => g[0] === group)[2];
+  if (!rows.length) { out.innerHTML = '<p class="note">No members match.</p>'; return; }
+  if (view === "table") {
+    out.innerHTML = table(rows);
+    out.querySelectorAll("th[data-area]").forEach(th => th.onclick = () => { const i = +th.dataset.area;
+      if (sortArea === i) sortDir = -sortDir; else { sortArea = i; sortDir = -1; } render(); });
+    out.querySelectorAll("th[data-sort]").forEach(th => th.onclick = () => { sortArea = null; sortSel.value = th.dataset.sort; render(); });
+    return;
+  }
+  out.innerHTML = '<div class="mcs">' + rows.slice(0, limit).map(card).join("") + '</div>' +
+    (rows.length > limit ? '<button class="pill more" id="more">Show ' + Math.min(60, rows.length - limit) + ' more of ' + (rows.length - limit) + '</button>' : "");
+  const more = $("more"); if (more) more.onclick = () => { limit += 60; render(); };
+}
+async function postcode(v){
+  const pc = v.replace(/\s+/g,"").toUpperCase();
+  if (!/^[A-Z]{1,2}\d[A-Z\d]?\d[A-Z]{2}$/.test(pc)) { pcConstituency = null; pcnote.textContent = ""; return; }
+  try { const r = await fetch("https://api.postcodes.io/postcodes/" + encodeURIComponent(pc)); const j = await r.json();
+    const c = j && j.result && j.result.parliamentary_constituency; if (!c) throw 0;
+    pcConstituency = norm(c); pcnote.textContent = c;
+  } catch (e) { pcConstituency = null; pcnote.textContent = "Postcode not found"; }
+}
+$("qtabs").querySelectorAll("button").forEach(b => b.onclick = () => { group = b.dataset.g; limit = 60;
+  $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+$("focus").querySelectorAll("button").forEach(b => b.onclick = () => {
+  if (b.dataset.f === "") { focus.clear(); fcol.clear(); }
+  else { const i = +b.dataset.f; focus.has(i) ? focus.delete(i) : focus.add(i);
+    if (focus.has(i)) fcol.set(i, FOCUS_COLOURS.find(c => ![...fcol.values()].includes(c)) || FOCUS_COLOURS[fcol.size % FOCUS_COLOURS.length]);
+    else fcol.delete(i); }
+  sortArea = null;
+  $("focus").querySelectorAll("button").forEach(x => { const on = x.dataset.f === "" ? !focus.size : focus.has(+x.dataset.f);
+    x.classList.toggle("on", on && x.dataset.f === ""); if (x.dataset.f !== "") { x.setAttribute("aria-pressed", on); x.style.setProperty("--fc", on ? fcol.get(+x.dataset.f) : ""); } });
+  render(); });
+document.querySelectorAll(".vt button").forEach(b => b.onclick = () => { view = b.dataset.v;
+  document.querySelectorAll(".vt button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+q.addEventListener("input", async () => { pcConstituency = null; pcnote.textContent = "";  limit = 60; render(); });
+sortSel.addEventListener("change", () => { sortArea = null; render(); });
+partyBtn.addEventListener("click", e => { e.stopPropagation(); const open = panel.classList.toggle("open");
+  partyBtn.setAttribute("aria-expanded", open ? "true" : "false"); });
+document.addEventListener("click", e => { if (!panel.contains(e.target) && e.target !== partyBtn) panel.classList.remove("open"); });
+$("clear").addEventListener("click", () => { party.clear(); q.value = ""; pcConstituency = null; pcnote.textContent = "";
+  sortArea = null; sortSel.value = "net"; focus.clear(); fcol.clear(); group = "all"; limit = 60;
+  $("focus").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x.dataset.f === ""); if (x.dataset.f !== "") x.setAttribute("aria-pressed", false); });
+  $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset.g === "all"));
+  buildPartyPanel(); syncPartyBtn(); render(); });
+$("export").addEventListener("click", () => {
+  const rows = filtered();
+  const head = ["Decision-Maker"].concat(ORD.map(i => DATA.areas[i])).concat(["Total","With us","Against us"]);
+  const body = rows.map(m => ['"' + m.n + " (" + m.p + ", " + m.s + ')"'].concat(ORD.map(i => m.c[i] === null ? "" : CSVSYM[m.c[i]]))
+    .concat([m.t, m.w, m.a]).join(","));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([[head.join(",")].concat(body).join("\n")], {type:"text/csv"}));
+  a.download = "5ca-matrix.csv"; a.click(); });
+buildPartyPanel(); syncPartyBtn(); render();
+</script>
+</div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

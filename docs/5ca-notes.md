@@ -583,3 +583,185 @@ Favorevole: 166 with us, 109 against, 4 abstained, 121 did not vote; the
 placement held for 251 of 252 members it tested (flagged circular: the vote
 predates the snapshot). Before sign-off the same campaign suggests nobody
 and lists 350 candidates by vote record over 42 unconfirmed votes.
+## The stance pass for twenty editions (23 October 2026, branch `stance-pass`)
+
+Chris, 23 October 2026: "Do whatever else is possible for parity". Canada's
+and Germany's stance pass (a member's own speeches and questions read onto
+-2..+2 by the free session judge) now covers the US, Ireland, Australia, the
+EU, France, Spain, Italy, Portugal, the Netherlands, Belgium, Austria,
+Switzerland, Poland, Slovakia, Croatia, Hungary, Brazil, Argentina, Mexico
+and the Latam monitor, through ONE module with an adapter per store
+(`src/stance_pass.py`; `tools/stance_pass.py --pending` counts the backlog).
+
+* Queued only when on our ground (migration and position-less areas left
+  out) and attributed to a member of the country's 5CA roster (the source's
+  member id, else the printed name); ministers and other government
+  speakers never. Uruguay and Bolivia have no 5CA: counted, not queued.
+* Where a store holds only the matched passage (US, IE, AU and EU speeches)
+  or only a question's title (most chamber collectors, the EU, Slovakia's
+  interpellations, Peru), the judge is told so, and a passage reading is a
+  weaker kind than a whole speech.
+* The Sunday editions-session-judge runs it after Canada's pass, on its own
+  cap, STANCE_PASS_MAX (100) a week, sessions of 20, whole speeches first,
+  the countries in turn, newest first.
+* Placement is Canada's rule in every builder (`stance_pass.finish_row`;
+  `src/country5ca.py`, `tools/us_5ca.py`, `tools/ie_5ca.py`,
+  `tools/au_5ca.py`, `tools/make_eu_5ca.py`): a signed reading decides; else
+  the readings (Germany's side rule, strongest tier present); else an
+  automatic verdict. A row a reading decides says [SPEECH READING] and "automatic,
+  not signed off"; an area no vote reading reaches gets a sheet when a
+  reading places someone on it. The member profiles read the new countries'
+  sheets ("## 5CA placement", `src/member_profiles.SHEET_PLACEMENT`).
+* Backlog on store 075b376e48c1 (23 October 2026): 4,870 items (Ireland
+  3,247, of them 2,502 questions; Australia 785; the rest 838): about 49
+  judge-days at 100 a day, 17 with JUDGE_WORKERS=3.
+
+### Disqualifying votes in every parliament (27 October 2026, `src/core_votes.py`)
+
+Chris, 27 October 2026: "Comb all of our documentation for our view and 5CA
+logic and apply the learnings." Two of his UK rules are stated about any
+member, not one bill, but until now only the UK sheets applied them
+(`config/stance_overrides.yaml` `floors:` and `caps:`):
+
+- "If any MP voted for abortion decrim they are -- regardless of other
+  votes." (22 October 2026): a floor at -- on abortion.
+- "no one who previously voted in favour of assisted suicide can be a ++"
+  (12 September 2026): a cap at + on assisted dying.
+
+`config/core_votes.yaml` lists the votes they apply to in the other
+parliaments, by bill (the stance files' own bill keys, whole-text, final,
+reject and inverted votes only) or by division key (Canada, the provinces,
+Germany). Each bill is one a stance file already records as decriminalising
+abortion or legalising, extending or bringing into force assisted suicide or
+euthanasia. A hit is the member's own vote in the lobby scored against us
+(signed or automatic); a group vote derived for X5 never hits. The sheets
+apply them after placement and say so at the head of Comments ("FIXED at
+--: ..." or "CAPPED at +: ..."): `src/country5ca.py` (the newer countries),
+`tools/ca_5ca.py` (C-14 and C-7), `tools/prov_5ca.py` (Quebec's Bill 52) and
+`tools/de_5ca.py` (the 2023 liberal assisted-suicide bill). The US, Irish
+and Australian files list no such vote yet.
+
+Settled positions version 3 (`config/settled_positions.yaml`, same day)
+adds Chris's general rulings of 11 and 12 October (religious-symbol bans,
+smacking bans, measures that weaken marriage in law, a referendum on
+euthanasia) as positions, so the free judge offers its UNCLEAR answers on
+areas 2, 6, 8 and 9 again. "Children online: against" was left out: it
+points the other way from the signed UK issue on children's social media,
+and is on the decisions page for Chris.
+
+## Mixed voting records on every sheet (2026-11-13)
+
+Checked against CitizenGO's Campaigns Brief Cheat Sheet and the filled-in
+5CA examples (Ireland, Hungary, Austria): the sheet layout matches, but the
+28 October rule ("Mixed records + or -") lived only in the EU grid. Chris, 13
+November 2026: "Yes, everywhere but remember mixed (0) is also a score."
+
+`stance.mixed_record` / `stance.place_mixed` now apply in every placer
+(UK and devolved `stance.suggest_rows`, `readings5ca.place` for the country
+sheets and the EU grid, `tools/ca_5ca.py`, `prov_5ca.py`, `ni_5ca.py`,
+`sd_5ca.py`, `sp_5ca.py`, `de_5ca.py`): a member whose votes on the issue
+(signed readings and automatic verdicts; never speeches, questions or
+signatures) point both ways is + or - in the direction most of those votes
+took, or 0 when they split evenly (Chris, 13 November 2026: "A compilation of
+votes should determine the score not just the most recent"). The "based on"
+item is the most recent vote on the majority side. ++ and -- are kept for members whose
+every vote went one way. Floors still fix the placement afterwards (the
+abortion decriminalisation floor keeps those members at --). Germany's
+"two more on one side" margin no longer applies: a majority of one decides.
+
+On the store of 13 November the UK sheets carry 1,603 mixed rows: 735 at +,
+670 at -, 198 at 0 (1,557 of them were ++ or -- before).
+
+## ++ means a champion (2026-11-14)
+
+Chris, 14 November 2026: "++ is a champion on an issue, they speak out,
+they're on committees etc." On the UK sheets (`stance.suggest_rows`), a member
+whose every vote went with us is ++ only if they also lead on the issue: at
+least 3 speeches, written questions or tabled EDMs of their own on our side
+(`champions: min_acts` in config/stance_overrides.yaml), or office in an APPG
+that campaigns on our side (`stance.CHAMPION_APPGS`: Pro-Life, Dying Well;
+Choice at the End of Life counts for the other side). Everyone else whose votes
+all went with us is +, with a "NOT A CHAMPION" note. -- is unchanged: every
+vote against us, plus the decriminalisation floor (Chris chose "champion rule
+for ++ only").
+
+Store of 13 November, Commons ++ before -> after: abortion 76 -> 17, assisted
+dying 273 -> 42, gender 137 -> 21, single-sex spaces 129 -> 20, parental
+rights 51 -> 1, free speech 96 -> 47, marriage 30 -> 6.
+
+Every country sheet too (Chris, 14 November 2026: "apply 5ca logic for all
+countries, apply everywhere"): `stance.champion_cap` runs in
+`stance_pass.finish_row` (Australia, Ireland, the US and every country sheet),
+Canada federal, the provinces, NI, Senedd, Holyrood, the Bundestag and the EU.
+Own acts there: speeches, questions, motions tabled and bills sponsored (never
+a vote, an automatic verdict, a signature or a co-sponsorship). In the
+Bundestag only speeches and questions count, because bills and motions belong
+to the group; in the European Parliament, speech readings. Threshold 3 "for
+now" (Chris).
+
+## Flags that never move a column (2026-11-14)
+
+Chris, 14 November 2026: "Add leading opponent tags without changing columns",
+"An absence should add a flag", "flag if someone is showing signs of changing
+position but keep the weighting".
+
+- LEADING OPPONENT (every sheet, `stance.opponent_tag`): a member at - or --
+  with 3 own speeches, questions or motions against us (UK: or office in an
+  APPG campaigning against us).
+- SHIFTING? (every sheet, `stance.shift_note`): the member's most recent vote
+  went the other way from most of their earlier votes.
+- ABSENT (Commons sheets, `stance.absence_notes`): a sitting MP who held the
+  seat on the day of one of the area's 2 latest key divisions this Parliament
+  (400 or more MPs voting) and cast no vote.
+
+## Party line (UK, 14 November 2026)
+
+Chris: "Yes + or - when whipped", only where "it has to be obvious they do and
+repeatedly so", and no party estimates on conscience issues. A Commons member
+with no votes of their own on an issue takes + or - from their party when, this
+Parliament, the party voted as one (95% or more of at least 10 of its MPs in one
+lobby) on at least 3 divisions on the issue, all the same way, and split on no
+more than a tenth of them. Free-vote titles never count, and abortion, assisted
+dying and surrogacy/embryology are excluded (`party_line:` in
+config/stance_overrides.yaml). Never ++ or --. A member's own vote always wins,
+so the floors still make decriminalisation and assisted-suicide voters --, and a
+member at 0 on a mixed record or placed on their own words keeps that.
+
+First run (14 Nov store): only free speech qualifies (Labour against us,
+Conservative with us; 5 MPs moved off 0). Gender medicine has two such
+divisions; at 2 it would move 49 MPs (Labour -, Conservative +).
+
+## Assisted suicide readings and the NI regulations (UK, 15 November 2026)
+
+Two rules from Chris replace the old caps at + (config/stance_overrides.yaml,
+`floors:`):
+
+- **Assisted suicide readings.** An Aye at a reading of an assisted suicide
+  Bill (TIA 2024 and 2026 Second Readings, 2025 Third Reading; Assisted Dying
+  (No. 2) Bill 2015) is - at best, whatever the amendment votes add up to;
+  members already at -- stay there. Aye at a reading, then No at a later one,
+  is fixed at 0: "a mixed vote, despite the change of heart". The `readings:`
+  rule reads the member's reading votes in date order.
+- **Northern Ireland abortion regulations.** "A - or mixed": a vote for them
+  (Commons approvals 2020-2022, the 2020 Lords approval, or No on a Lords
+  motion to block them) puts the member at most at 0. A member whose votes
+  already count to - stays -. `at_most: true` marks a floor that never lifts.
+
+Found on the way: the Lords motions to block or regret the NI regulations
+carry the instrument's title, so the title-only override scored peers who
+voted to BLOCK them as voting for them (Lord Alton, Baroness O'Loan, the DUP
+peers). Override rules can now name their `divisions:`; the approval votes
+score Aye -1, the blocking motions Aye +2 / No -2, the 2022 regret motion
+Aye +1 / No -1.
+
+Later the same day Chris said "Yes" to the stricter assisted suicide rule
+everywhere: config/core_votes.yaml now caps every parliament at - for a vote
+for an assisted suicide or euthanasia bill, with `switch_column: "0"` for a
+member whose latest covered vote went our way after an earlier one against.
+Builders report both lobbies of a covered vote, with dates, through
+`cv.hit(..., date=, against=)`.
+
+The 2013 Lobbying Act (Transparency of Lobbying, Non-Party Campaigning and
+Trade Union Administration Bill, divisions h1144, h2192, h2193, h2194): "Don't
+have this vote score but mark it on our records of MPs". Its votes stay on
+every record at 0 and never move a free speech column.

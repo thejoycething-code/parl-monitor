@@ -1,6 +1,6 @@
 # Quotes: Infants, Parents and Carers Bill (2026-09-04)
 
-*Whole sentences, on topic, linked to the paragraph in Hansard. UNCONFIRMED: speakers the stance pass read as with us; confirm in checklist.md and run --apply.*
+*Whole sentences, on topic, linked to the paragraph in Hansard. Speakers confirmed onside in checklist.md.*
 
 ## Torcuil Crichton (Lab, Na h-Eileanan an Iar)
 

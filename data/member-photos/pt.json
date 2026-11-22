@@ -1,0 +1,2349 @@
+{
+ "members": {
+  "1047": {
+   "name": "Nuno Melo",
+   "route": "assembleia-da-republica",
+   "file": "b83ada2c759ef6e6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1047&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1047",
+   "fetched": "2026-10-22",
+   "bytes": 4519,
+   "sitting": true
+  },
+  "1132": {
+   "name": "António Rodrigues",
+   "route": "assembleia-da-republica",
+   "file": "ad94e4d0017d0926.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1132&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1132",
+   "fetched": "2026-10-22",
+   "bytes": 4674,
+   "sitting": true
+  },
+  "1458": {
+   "name": "Carlos Alberto Gonçalves",
+   "route": "assembleia-da-republica",
+   "file": "e04b09ad7246322c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1458&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1458",
+   "fetched": "2026-10-22",
+   "bytes": 4430,
+   "sitting": true
+  },
+  "1478": {
+   "name": "Gonçalo Dinis Capitão",
+   "route": "assembleia-da-republica",
+   "file": "5ce9fdb9832172e2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1478&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1478",
+   "fetched": "2026-10-22",
+   "bytes": 4522,
+   "sitting": true
+  },
+  "1517": {
+   "name": "Rui Jorge Santos",
+   "route": "assembleia-da-republica",
+   "file": "2814074118718761.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1517&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1517",
+   "fetched": "2026-10-22",
+   "bytes": 4454,
+   "sitting": true
+  },
+  "1554": {
+   "name": "Filipe Neto Brandão",
+   "route": "assembleia-da-republica",
+   "file": "97b9350510861056.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1554&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1554",
+   "fetched": "2026-10-22",
+   "bytes": 4493,
+   "sitting": true
+  },
+  "162": {
+   "name": "Edite Estrela",
+   "route": "assembleia-da-republica",
+   "file": "5cfad9300620a970.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=162&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=162",
+   "fetched": "2026-10-22",
+   "bytes": 5306,
+   "sitting": true
+  },
+  "1657": {
+   "name": "João Pinho de Almeida",
+   "route": "assembleia-da-republica",
+   "file": "cd99a28a6b024efe.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1657&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1657",
+   "fetched": "2026-10-22",
+   "bytes": 4859,
+   "sitting": true
+  },
+  "1713": {
+   "name": "Bruno Vitorino",
+   "route": "assembleia-da-republica",
+   "file": "84918dd5299d5655.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1713&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1713",
+   "fetched": "2026-10-22",
+   "bytes": 4465,
+   "sitting": true
+  },
+  "1738": {
+   "name": "Pedro Alves",
+   "route": "assembleia-da-republica",
+   "file": "23fe23a102d14f96.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1738&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1738",
+   "fetched": "2026-10-22",
+   "bytes": 4826,
+   "sitting": true
+  },
+  "1893": {
+   "name": "Pedro Coimbra",
+   "route": "assembleia-da-republica",
+   "file": "07f3e2fbf6582d54.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1893&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1893",
+   "fetched": "2026-10-22",
+   "bytes": 4550,
+   "sitting": true
+  },
+  "1897": {
+   "name": "Teresa Morais",
+   "route": "assembleia-da-republica",
+   "file": "4f4d8505bdcb5728.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1897&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1897",
+   "fetched": "2026-10-22",
+   "bytes": 5248,
+   "sitting": true
+  },
+  "1992": {
+   "name": "Pedro Roque",
+   "route": "assembleia-da-republica",
+   "file": "3601f233a086d2e7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=1992&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=1992",
+   "fetched": "2026-10-22",
+   "bytes": 4916,
+   "sitting": true
+  },
+  "2051": {
+   "name": "Pedro Nuno Santos",
+   "route": "assembleia-da-republica",
+   "file": "e1892a423804efc3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2051&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2051",
+   "fetched": "2026-10-22",
+   "bytes": 4371,
+   "sitting": true
+  },
+  "2061": {
+   "name": "José Pedro Aguiar-Branco",
+   "route": "assembleia-da-republica",
+   "file": "6e31a2bf9d15e261.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2061&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2061",
+   "fetched": "2026-10-22",
+   "bytes": 4793,
+   "sitting": true
+  },
+  "2071": {
+   "name": "Miguel Santos",
+   "route": "assembleia-da-republica",
+   "file": "8d51c469ca8f22a1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2071&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2071",
+   "fetched": "2026-10-22",
+   "bytes": 4813,
+   "sitting": true
+  },
+  "2105": {
+   "name": "José Luís Carneiro",
+   "route": "assembleia-da-republica",
+   "file": "9b6011753281289e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2105&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2105",
+   "fetched": "2026-10-22",
+   "bytes": 4633,
+   "sitting": true
+  },
+  "2106": {
+   "name": "Regina Bastos",
+   "route": "assembleia-da-republica",
+   "file": "4a6391d9f50ebe1e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2106&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2106",
+   "fetched": "2026-10-22",
+   "bytes": 4196,
+   "sitting": true
+  },
+  "2114": {
+   "name": "Emídio Guerreiro",
+   "route": "assembleia-da-republica",
+   "file": "a245025dab136a45.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2114&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2114",
+   "fetched": "2026-10-22",
+   "bytes": 4852,
+   "sitting": true
+  },
+  "2209": {
+   "name": "Marcos Perestrello",
+   "route": "assembleia-da-republica",
+   "file": "f35092986425668c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2209&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2209",
+   "fetched": "2026-10-22",
+   "bytes": 4886,
+   "sitting": true
+  },
+  "2297": {
+   "name": "Cristóvão Norte",
+   "route": "assembleia-da-republica",
+   "file": "d7a0cab619bce033.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2297&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2297",
+   "fetched": "2026-10-22",
+   "bytes": 4775,
+   "sitting": true
+  },
+  "2304": {
+   "name": "Bruno Ventura",
+   "route": "assembleia-da-republica",
+   "file": "4a9c63a470948ce8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2304&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2304",
+   "fetched": "2026-10-22",
+   "bytes": 4747,
+   "sitting": true
+  },
+  "2397": {
+   "name": "Francisco Covelinhas Lopes",
+   "route": "assembleia-da-republica",
+   "file": "dad88c8db7b89f19.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2397&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2397",
+   "fetched": "2026-10-22",
+   "bytes": 4579,
+   "sitting": true
+  },
+  "2445": {
+   "name": "Tiago Barbosa Ribeiro",
+   "route": "assembleia-da-republica",
+   "file": "9245329996169de8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2445&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2445",
+   "fetched": "2026-10-22",
+   "bytes": 4633,
+   "sitting": true
+  },
+  "2576": {
+   "name": "Eduardo Teixeira",
+   "route": "assembleia-da-republica",
+   "file": "cbdf70b80df47ada.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2576&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2576",
+   "fetched": "2026-10-22",
+   "bytes": 4728,
+   "sitting": true
+  },
+  "2641": {
+   "name": "Paulo Cavaleiro",
+   "route": "assembleia-da-republica",
+   "file": "b2a80e7e16bcf2a8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2641&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2641",
+   "fetched": "2026-10-22",
+   "bytes": 4960,
+   "sitting": true
+  },
+  "2885": {
+   "name": "Joana Lima",
+   "route": "assembleia-da-republica",
+   "file": "34da232f83dd97ac.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=2885&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=2885",
+   "fetched": "2026-10-22",
+   "bytes": 5078,
+   "sitting": true
+  },
+  "321": {
+   "name": "Francisco José Martins",
+   "route": "assembleia-da-republica",
+   "file": "3ad20dfe22cd8bfd.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=321&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=321",
+   "fetched": "2026-10-22",
+   "bytes": 4651,
+   "sitting": true
+  },
+  "3918": {
+   "name": "Paula Cardoso",
+   "route": "assembleia-da-republica",
+   "file": "2e08c6c69e82a55c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=3918&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=3918",
+   "fetched": "2026-10-22",
+   "bytes": 5648,
+   "sitting": true
+  },
+  "3939": {
+   "name": "Hernâni Loureiro",
+   "route": "assembleia-da-republica",
+   "file": "e1efb23db5d5f1be.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=3939&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=3939",
+   "fetched": "2026-10-22",
+   "bytes": 4310,
+   "sitting": true
+  },
+  "4086": {
+   "name": "António Leitão Amaro",
+   "route": "assembleia-da-republica",
+   "file": "6b452e40ca782bb1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4086&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4086",
+   "fetched": "2026-10-22",
+   "bytes": 4954,
+   "sitting": true
+  },
+  "4090": {
+   "name": "Margarida Saavedra",
+   "route": "assembleia-da-republica",
+   "file": "d2b5770ea5b794f6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4090&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4090",
+   "fetched": "2026-10-22",
+   "bytes": 6164,
+   "sitting": true
+  },
+  "4126": {
+   "name": "Luís Moreira Testa",
+   "route": "assembleia-da-republica",
+   "file": "3abfbf45f1159a26.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4126&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4126",
+   "fetched": "2026-10-22",
+   "bytes": 4693,
+   "sitting": true
+  },
+  "4147": {
+   "name": "Carla Barros",
+   "route": "assembleia-da-republica",
+   "file": "6997d64d3f8d0aaa.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4147&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4147",
+   "fetched": "2026-10-22",
+   "bytes": 4751,
+   "sitting": true
+  },
+  "416": {
+   "name": "Pedro do Carmo",
+   "route": "assembleia-da-republica",
+   "file": "7de807ebcecba70e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=416&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=416",
+   "fetched": "2026-10-22",
+   "bytes": 4773,
+   "sitting": true
+  },
+  "4186": {
+   "name": "Eurídice Pereira",
+   "route": "assembleia-da-republica",
+   "file": "3d47518661146690.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4186&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4186",
+   "fetched": "2026-10-22",
+   "bytes": 4439,
+   "sitting": true
+  },
+  "4197": {
+   "name": "Paula Santos",
+   "route": "assembleia-da-republica",
+   "file": "5a52df7859f8db7d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4197&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4197",
+   "fetched": "2026-10-22",
+   "bytes": 5246,
+   "sitting": true
+  },
+  "4209": {
+   "name": "Elza Pais",
+   "route": "assembleia-da-republica",
+   "file": "b3a668401d37a12e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4209&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4209",
+   "fetched": "2026-10-22",
+   "bytes": 4934,
+   "sitting": true
+  },
+  "4221": {
+   "name": "Vânia Jesus",
+   "route": "assembleia-da-republica",
+   "file": "a793ef8adcde3b78.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4221&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4221",
+   "fetched": "2026-10-22",
+   "bytes": 4847,
+   "sitting": true
+  },
+  "4223": {
+   "name": "Francisco Gomes",
+   "route": "assembleia-da-republica",
+   "file": "4404a1f0a17286b0.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4223&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4223",
+   "fetched": "2026-10-22",
+   "bytes": 4513,
+   "sitting": true
+  },
+  "4300": {
+   "name": "Hugo Soares",
+   "route": "assembleia-da-republica",
+   "file": "365731c14596bcb2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4300&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4300",
+   "fetched": "2026-10-22",
+   "bytes": 4905,
+   "sitting": true
+  },
+  "4328": {
+   "name": "Maurício Marques",
+   "route": "assembleia-da-republica",
+   "file": "038aaaf476d68591.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4328&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4328",
+   "fetched": "2026-10-22",
+   "bytes": 4990,
+   "sitting": true
+  },
+  "4330": {
+   "name": "Ana Oliveira",
+   "route": "assembleia-da-republica",
+   "file": "5f2c9c455dc6f1cf.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4330&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4330",
+   "fetched": "2026-10-22",
+   "bytes": 4635,
+   "sitting": true
+  },
+  "4365": {
+   "name": "Manuela Tender",
+   "route": "assembleia-da-republica",
+   "file": "b8c0b6fd258a55a8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4365&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4365",
+   "fetched": "2026-10-22",
+   "bytes": 5438,
+   "sitting": true
+  },
+  "4396": {
+   "name": "Andreia Neto",
+   "route": "assembleia-da-republica",
+   "file": "55b477c627c40dfa.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4396&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4396",
+   "fetched": "2026-10-22",
+   "bytes": 5329,
+   "sitting": true
+  },
+  "4405": {
+   "name": "João Torres",
+   "route": "assembleia-da-republica",
+   "file": "91fa1da6d008f3e5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4405&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4405",
+   "fetched": "2026-10-22",
+   "bytes": 4764,
+   "sitting": true
+  },
+  "4452": {
+   "name": "Isabel Alves Moreira",
+   "route": "assembleia-da-republica",
+   "file": "8adb09f03b670365.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4452&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4452",
+   "fetched": "2026-10-22",
+   "bytes": 4654,
+   "sitting": true
+  },
+  "4453": {
+   "name": "Pedro Delgado Alves",
+   "route": "assembleia-da-republica",
+   "file": "2e3cf5d3cb3f47a2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4453&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4453",
+   "fetched": "2026-10-22",
+   "bytes": 5037,
+   "sitting": true
+  },
+  "4484": {
+   "name": "Marco Claudino",
+   "route": "assembleia-da-republica",
+   "file": "eabcc6fd112bf636.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4484&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4484",
+   "fetched": "2026-10-22",
+   "bytes": 4685,
+   "sitting": true
+  },
+  "4551": {
+   "name": "Júlia Rodrigues",
+   "route": "assembleia-da-republica",
+   "file": "8e43c23d647507a4.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=4551&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=4551",
+   "fetched": "2026-10-22",
+   "bytes": 5074,
+   "sitting": true
+  },
+  "469": {
+   "name": "Porfírio Silva",
+   "route": "assembleia-da-republica",
+   "file": "4463f2cc707fd175.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=469&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=469",
+   "fetched": "2026-10-22",
+   "bytes": 4640,
+   "sitting": true
+  },
+  "5490": {
+   "name": "Helga Correia",
+   "route": "assembleia-da-republica",
+   "file": "70ccf0597318ee65.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5490&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5490",
+   "fetched": "2026-10-22",
+   "bytes": 4945,
+   "sitting": true
+  },
+  "5509": {
+   "name": "Hugo Oliveira",
+   "route": "assembleia-da-republica",
+   "file": "3bcabddb82e2181d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5509&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5509",
+   "fetched": "2026-10-22",
+   "bytes": 4740,
+   "sitting": true
+  },
+  "5595": {
+   "name": "Leonor Cipriano",
+   "route": "assembleia-da-republica",
+   "file": "fec46f442d7db2f7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5595&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5595",
+   "fetched": "2026-10-22",
+   "bytes": 5798,
+   "sitting": true
+  },
+  "5600": {
+   "name": "Eurico Brilhante Dias",
+   "route": "assembleia-da-republica",
+   "file": "4f3490316b1de577.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5600&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5600",
+   "fetched": "2026-10-22",
+   "bytes": 4304,
+   "sitting": true
+  },
+  "5610": {
+   "name": "Rosa Isabel Cruz",
+   "route": "assembleia-da-republica",
+   "file": "63a4cb787339bf49.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5610&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5610",
+   "fetched": "2026-10-22",
+   "bytes": 5187,
+   "sitting": true
+  },
+  "5677": {
+   "name": "Luís Graça",
+   "route": "assembleia-da-republica",
+   "file": "61d67166520b5696.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5677&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5677",
+   "fetched": "2026-10-22",
+   "bytes": 5263,
+   "sitting": true
+  },
+  "5749": {
+   "name": "Sandra Pereira",
+   "route": "assembleia-da-republica",
+   "file": "7ceb79dd80e90a29.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5749&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5749",
+   "fetched": "2026-10-22",
+   "bytes": 5102,
+   "sitting": true
+  },
+  "5841": {
+   "name": "Miguel Cabrita",
+   "route": "assembleia-da-republica",
+   "file": "54a5bc6e2c17cca4.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5841&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5841",
+   "fetched": "2026-10-22",
+   "bytes": 4712,
+   "sitting": true
+  },
+  "5852": {
+   "name": "Davide Amado",
+   "route": "assembleia-da-republica",
+   "file": "b723351e05e3299e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5852&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5852",
+   "fetched": "2026-10-22",
+   "bytes": 4778,
+   "sitting": true
+  },
+  "5984": {
+   "name": "Germana Rocha",
+   "route": "assembleia-da-republica",
+   "file": "418237b578e65936.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5984&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5984",
+   "fetched": "2026-10-22",
+   "bytes": 5733,
+   "sitting": true
+  },
+  "5993": {
+   "name": "Alberto Fonseca",
+   "route": "assembleia-da-republica",
+   "file": "b1f98238161499ad.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=5993&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=5993",
+   "fetched": "2026-10-22",
+   "bytes": 4555,
+   "sitting": true
+  },
+  "6013": {
+   "name": "Hugo Costa",
+   "route": "assembleia-da-republica",
+   "file": "abf5146533e2c69e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6013&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6013",
+   "fetched": "2026-10-22",
+   "bytes": 4612,
+   "sitting": true
+  },
+  "6050": {
+   "name": "André Pinotes Batista",
+   "route": "assembleia-da-republica",
+   "file": "23d79268834ff8a4.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6050&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6050",
+   "fetched": "2026-10-22",
+   "bytes": 4790,
+   "sitting": true
+  },
+  "6081": {
+   "name": "Sonia dos Reis",
+   "route": "assembleia-da-republica",
+   "file": "f3cc6ff059c3852a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6081&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6081",
+   "fetched": "2026-10-22",
+   "bytes": 5381,
+   "sitting": true
+  },
+  "6178": {
+   "name": "Paulo Neves",
+   "route": "assembleia-da-republica",
+   "file": "bb42eaca95fb2ff8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6178&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6178",
+   "fetched": "2026-10-22",
+   "bytes": 4567,
+   "sitting": true
+  },
+  "6187": {
+   "name": "Carlos Pereira",
+   "route": "assembleia-da-republica",
+   "file": "d67d91da94389a6b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6187&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6187",
+   "fetched": "2026-10-22",
+   "bytes": 4547,
+   "sitting": true
+  },
+  "6371": {
+   "name": "Patrícia Faro",
+   "route": "assembleia-da-republica",
+   "file": "e9b188416ab5c1d9.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6371&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6371",
+   "fetched": "2026-10-22",
+   "bytes": 5180,
+   "sitting": true
+  },
+  "6535": {
+   "name": "André Ventura",
+   "route": "assembleia-da-republica",
+   "file": "a057cdd5e8808763.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6535&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6535",
+   "fetched": "2026-10-22",
+   "bytes": 4787,
+   "sitting": true
+  },
+  "6537": {
+   "name": "Paulo Moniz",
+   "route": "assembleia-da-republica",
+   "file": "73977c80f656db64.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6537&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6537",
+   "fetched": "2026-10-22",
+   "bytes": 4391,
+   "sitting": true
+  },
+  "6544": {
+   "name": "Isaura Morais",
+   "route": "assembleia-da-republica",
+   "file": "2f74f011f8de606d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6544&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6544",
+   "fetched": "2026-10-22",
+   "bytes": 5074,
+   "sitting": true
+  },
+  "6547": {
+   "name": "Cristina Rodrigues",
+   "route": "assembleia-da-republica",
+   "file": "c778220b221bd962.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6547&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6547",
+   "fetched": "2026-10-22",
+   "bytes": 5760,
+   "sitting": true
+  },
+  "6706": {
+   "name": "Miguel Matos",
+   "route": "assembleia-da-republica",
+   "file": "520895b2fbfdb93f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6706&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6706",
+   "fetched": "2026-10-22",
+   "bytes": 4792,
+   "sitting": true
+  },
+  "6710": {
+   "name": "Sofia Andrade",
+   "route": "assembleia-da-republica",
+   "file": "a5b6409ac1ae9d9a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6710&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6710",
+   "fetched": "2026-10-22",
+   "bytes": 4645,
+   "sitting": true
+  },
+  "6731": {
+   "name": "José Carlos Barbosa",
+   "route": "assembleia-da-republica",
+   "file": "71edf1e64460fe6e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6731&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6731",
+   "fetched": "2026-10-22",
+   "bytes": 4469,
+   "sitting": true
+  },
+  "6857": {
+   "name": "Hugo Patrício Oliveira",
+   "route": "assembleia-da-republica",
+   "file": "f049cec15ff718ad.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6857&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6857",
+   "fetched": "2026-10-22",
+   "bytes": 4927,
+   "sitting": true
+  },
+  "6858": {
+   "name": "Diogo Pacheco de Amorim",
+   "route": "assembleia-da-republica",
+   "file": "b32018fab6b3b41e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6858&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6858",
+   "fetched": "2026-10-22",
+   "bytes": 4475,
+   "sitting": true
+  },
+  "6864": {
+   "name": "Inês de Sousa Real",
+   "route": "assembleia-da-republica",
+   "file": "2dd564e0bcc6513d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6864&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6864",
+   "fetched": "2026-10-22",
+   "bytes": 4919,
+   "sitting": true
+  },
+  "6870": {
+   "name": "Marina Gonçalves",
+   "route": "assembleia-da-republica",
+   "file": "fde3ebd09327e47f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6870&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6870",
+   "fetched": "2026-10-22",
+   "bytes": 5003,
+   "sitting": true
+  },
+  "6878": {
+   "name": "Nuno Fazenda",
+   "route": "assembleia-da-republica",
+   "file": "68e031dee114d4fb.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6878&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6878",
+   "fetched": "2026-10-22",
+   "bytes": 4534,
+   "sitting": true
+  },
+  "6932": {
+   "name": "Paulo Muacho",
+   "route": "assembleia-da-republica",
+   "file": "4387d177cdaf0d64.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6932&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6932",
+   "fetched": "2026-10-22",
+   "bytes": 4761,
+   "sitting": true
+  },
+  "6934": {
+   "name": "Mariana Vieira da Silva",
+   "route": "assembleia-da-republica",
+   "file": "38b4ed2a76a118d7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6934&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6934",
+   "fetched": "2026-10-22",
+   "bytes": 4596,
+   "sitting": true
+  },
+  "6937": {
+   "name": "Alberto Machado",
+   "route": "assembleia-da-republica",
+   "file": "4f3147d77c28fe2a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6937&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6937",
+   "fetched": "2026-10-22",
+   "bytes": 4580,
+   "sitting": true
+  },
+  "6945": {
+   "name": "Rodrigo Saraiva",
+   "route": "assembleia-da-republica",
+   "file": "b3d6910b2a1cb9f0.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6945&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6945",
+   "fetched": "2026-10-22",
+   "bytes": 4580,
+   "sitting": true
+  },
+  "6962": {
+   "name": "Susana Correia",
+   "route": "assembleia-da-republica",
+   "file": "baa57739046286a1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6962&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6962",
+   "fetched": "2026-10-22",
+   "bytes": 4659,
+   "sitting": true
+  },
+  "6968": {
+   "name": "Patrícia Gonçalves",
+   "route": "assembleia-da-republica",
+   "file": "30b98865217018b7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=6968&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=6968",
+   "fetched": "2026-10-22",
+   "bytes": 4950,
+   "sitting": true
+  },
+  "7039": {
+   "name": "Liliana Sousa",
+   "route": "assembleia-da-republica",
+   "file": "3a80836b23cc9e6e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7039&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7039",
+   "fetched": "2026-10-22",
+   "bytes": 5424,
+   "sitting": true
+  },
+  "7040": {
+   "name": "Fabian Figueiredo",
+   "route": "assembleia-da-republica",
+   "file": "c5f3b78e7c4cae25.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7040&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7040",
+   "fetched": "2026-10-22",
+   "bytes": 4217,
+   "sitting": true
+  },
+  "7205": {
+   "name": "Ricardo Oliveira",
+   "route": "assembleia-da-republica",
+   "file": "e8e88626b81784a3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7205&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7205",
+   "fetched": "2026-10-22",
+   "bytes": 4516,
+   "sitting": true
+  },
+  "7240": {
+   "name": "Alexandre Poço",
+   "route": "assembleia-da-republica",
+   "file": "89a212b799400e46.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7240&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7240",
+   "fetched": "2026-10-22",
+   "bytes": 4577,
+   "sitting": true
+  },
+  "7274": {
+   "name": "Hugo Carneiro",
+   "route": "assembleia-da-republica",
+   "file": "550cd50ce9af4650.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7274&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7274",
+   "fetched": "2026-10-22",
+   "bytes": 4716,
+   "sitting": true
+  },
+  "7317": {
+   "name": "João Antunes dos Santos",
+   "route": "assembleia-da-republica",
+   "file": "766739ec74ec046f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7317&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7317",
+   "fetched": "2026-10-22",
+   "bytes": 4823,
+   "sitting": true
+  },
+  "7325": {
+   "name": "Carlos Cação",
+   "route": "assembleia-da-republica",
+   "file": "a19c0478c1c12f3c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7325&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7325",
+   "fetched": "2026-10-22",
+   "bytes": 4849,
+   "sitting": true
+  },
+  "7330": {
+   "name": "Jorge Galveias",
+   "route": "assembleia-da-republica",
+   "file": "38d2d3f99d518d86.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7330&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7330",
+   "fetched": "2026-10-22",
+   "bytes": 4989,
+   "sitting": true
+  },
+  "7331": {
+   "name": "Rui Rocha",
+   "route": "assembleia-da-republica",
+   "file": "a4e59264ebe633ae.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7331&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7331",
+   "fetched": "2026-10-22",
+   "bytes": 4419,
+   "sitting": true
+  },
+  "7332": {
+   "name": "Filipe Melo",
+   "route": "assembleia-da-republica",
+   "file": "c6c629054836de5d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7332&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7332",
+   "fetched": "2026-10-22",
+   "bytes": 4767,
+   "sitting": true
+  },
+  "7336": {
+   "name": "Pedro Pinto",
+   "route": "assembleia-da-republica",
+   "file": "a939125ddb1b76d8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7336&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7336",
+   "fetched": "2026-10-22",
+   "bytes": 4874,
+   "sitting": true
+  },
+  "7337": {
+   "name": "Rui Tavares",
+   "route": "assembleia-da-republica",
+   "file": "63da14e828126b22.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7337&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7337",
+   "fetched": "2026-10-22",
+   "bytes": 4671,
+   "sitting": true
+  },
+  "7338": {
+   "name": "Bruno Nunes",
+   "route": "assembleia-da-republica",
+   "file": "bbcfea281737070c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7338&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7338",
+   "fetched": "2026-10-22",
+   "bytes": 4698,
+   "sitting": true
+  },
+  "7339": {
+   "name": "Joana Cordeiro",
+   "route": "assembleia-da-republica",
+   "file": "fb14660267fd5e0d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7339&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7339",
+   "fetched": "2026-10-22",
+   "bytes": 4734,
+   "sitting": true
+  },
+  "7341": {
+   "name": "Francisco César",
+   "route": "assembleia-da-republica",
+   "file": "b88b4cb1105364a8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7341&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7341",
+   "fetched": "2026-10-22",
+   "bytes": 4442,
+   "sitting": true
+  },
+  "7342": {
+   "name": "Rui Paulo Sousa",
+   "route": "assembleia-da-republica",
+   "file": "b62f455a2b8724c1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7342&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7342",
+   "fetched": "2026-10-22",
+   "bytes": 4915,
+   "sitting": true
+  },
+  "7343": {
+   "name": "Carlos Guimarães Pinto",
+   "route": "assembleia-da-republica",
+   "file": "4ed70d1598fdb0fd.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7343&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7343",
+   "fetched": "2026-10-22",
+   "bytes": 4649,
+   "sitting": true
+  },
+  "7344": {
+   "name": "Rui Afonso",
+   "route": "assembleia-da-republica",
+   "file": "6b31e22717b7b835.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7344&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7344",
+   "fetched": "2026-10-22",
+   "bytes": 4908,
+   "sitting": true
+  },
+  "7345": {
+   "name": "Pedro dos Santos Frazão",
+   "route": "assembleia-da-republica",
+   "file": "10f7288878d4b53b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7345&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7345",
+   "fetched": "2026-10-22",
+   "bytes": 4657,
+   "sitting": true
+  },
+  "7346": {
+   "name": "Pedro Correia",
+   "route": "assembleia-da-republica",
+   "file": "f84a3e533856bfd1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7346&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7346",
+   "fetched": "2026-10-22",
+   "bytes": 4808,
+   "sitting": true
+  },
+  "7347": {
+   "name": "Manuel Magno",
+   "route": "assembleia-da-republica",
+   "file": "b6e846b02c33165f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7347&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7347",
+   "fetched": "2026-10-22",
+   "bytes": 4745,
+   "sitting": true
+  },
+  "7351": {
+   "name": "Francisco Pimentel",
+   "route": "assembleia-da-republica",
+   "file": "e9d515bc32c1b7ee.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7351&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7351",
+   "fetched": "2026-10-22",
+   "bytes": 4554,
+   "sitting": true
+  },
+  "7353": {
+   "name": "Luís Paulo Fernandes",
+   "route": "assembleia-da-republica",
+   "file": "19e24b7fe4cbbcb5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7353&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7353",
+   "fetched": "2026-10-22",
+   "bytes": 4814,
+   "sitting": true
+  },
+  "7355": {
+   "name": "Patrícia Carvalho",
+   "route": "assembleia-da-republica",
+   "file": "06194651063f991b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7355&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7355",
+   "fetched": "2026-10-22",
+   "bytes": 4898,
+   "sitting": true
+  },
+  "7356": {
+   "name": "Isabel Mendes Lopes",
+   "route": "assembleia-da-republica",
+   "file": "70a72696c6a6a6df.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7356&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7356",
+   "fetched": "2026-10-22",
+   "bytes": 4943,
+   "sitting": true
+  },
+  "7358": {
+   "name": "João Paulo Graça",
+   "route": "assembleia-da-republica",
+   "file": "99fcc61798e98a71.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7358&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7358",
+   "fetched": "2026-10-22",
+   "bytes": 4726,
+   "sitting": true
+  },
+  "7359": {
+   "name": "Francisco Figueira",
+   "route": "assembleia-da-republica",
+   "file": "ae931a2541bced8d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7359&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7359",
+   "fetched": "2026-10-22",
+   "bytes": 4687,
+   "sitting": true
+  },
+  "7363": {
+   "name": "Rodrigo Alves Taxa",
+   "route": "assembleia-da-republica",
+   "file": "abeba23d7bc238cd.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7363&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7363",
+   "fetched": "2026-10-22",
+   "bytes": 4437,
+   "sitting": true
+  },
+  "7369": {
+   "name": "Vanessa Barata",
+   "route": "assembleia-da-republica",
+   "file": "126d86349f67d933.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7369&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7369",
+   "fetched": "2026-10-22",
+   "bytes": 4941,
+   "sitting": true
+  },
+  "7373": {
+   "name": "Sandra Ribeiro",
+   "route": "assembleia-da-republica",
+   "file": "fc1b7f3341e03e44.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7373&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7373",
+   "fetched": "2026-10-22",
+   "bytes": 5343,
+   "sitting": true
+  },
+  "7385": {
+   "name": "Marta Martins da Silva",
+   "route": "assembleia-da-republica",
+   "file": "309f2ec422a6ce37.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7385&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7385",
+   "fetched": "2026-10-22",
+   "bytes": 5661,
+   "sitting": true
+  },
+  "7387": {
+   "name": "Catarina Salgueiro",
+   "route": "assembleia-da-republica",
+   "file": "308835c1da96fa9e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7387&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7387",
+   "fetched": "2026-10-22",
+   "bytes": 4987,
+   "sitting": true
+  },
+  "7388": {
+   "name": "Inês Barroso",
+   "route": "assembleia-da-republica",
+   "file": "e4fd2ae565ddca8a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7388&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7388",
+   "fetched": "2026-10-22",
+   "bytes": 5348,
+   "sitting": true
+  },
+  "7390": {
+   "name": "Rita Matias",
+   "route": "assembleia-da-republica",
+   "file": "43a89b64eb40f9da.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7390&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7390",
+   "fetched": "2026-10-22",
+   "bytes": 4342,
+   "sitting": true
+  },
+  "7391": {
+   "name": "Pedro Pessanha",
+   "route": "assembleia-da-republica",
+   "file": "40e5e9a0d5329c11.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7391&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7391",
+   "fetched": "2026-10-22",
+   "bytes": 4458,
+   "sitting": true
+  },
+  "7396": {
+   "name": "José Dotti",
+   "route": "assembleia-da-republica",
+   "file": "dc6d403d346da37f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7396&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7396",
+   "fetched": "2026-10-22",
+   "bytes": 4667,
+   "sitting": true
+  },
+  "7406": {
+   "name": "José Lago Gonçalves",
+   "route": "assembleia-da-republica",
+   "file": "1c4fb0e42904d42d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7406&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7406",
+   "fetched": "2026-10-22",
+   "bytes": 4658,
+   "sitting": true
+  },
+  "7408": {
+   "name": "João Pedro Louro",
+   "route": "assembleia-da-republica",
+   "file": "c4772da886cb1ec0.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7408&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7408",
+   "fetched": "2026-10-22",
+   "bytes": 4404,
+   "sitting": true
+  },
+  "7460": {
+   "name": "Eduardo Pinheiro",
+   "route": "assembleia-da-republica",
+   "file": "f451e6516fc3c974.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7460&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7460",
+   "fetched": "2026-10-22",
+   "bytes": 4620,
+   "sitting": true
+  },
+  "7489": {
+   "name": "Adriana Rodrigues",
+   "route": "assembleia-da-republica",
+   "file": "42dd6a90e802e142.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7489&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7489",
+   "fetched": "2026-10-22",
+   "bytes": 5188,
+   "sitting": true
+  },
+  "7494": {
+   "name": "Irene Costa",
+   "route": "assembleia-da-republica",
+   "file": "5b9e1b49d16c99a5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7494&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7494",
+   "fetched": "2026-10-22",
+   "bytes": 4873,
+   "sitting": true
+  },
+  "7504": {
+   "name": "Paulo Edson Cunha",
+   "route": "assembleia-da-republica",
+   "file": "5c061df6b6e61744.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7504&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7504",
+   "fetched": "2026-10-22",
+   "bytes": 4526,
+   "sitting": true
+  },
+  "7586": {
+   "name": "Ricardo Carlos",
+   "route": "assembleia-da-republica",
+   "file": "83a343e150aac48c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7586&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7586",
+   "fetched": "2026-10-22",
+   "bytes": 4752,
+   "sitting": true
+  },
+  "7589": {
+   "name": "João Lopes Aleixo",
+   "route": "assembleia-da-republica",
+   "file": "42dabe5b7ba0860c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7589&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7589",
+   "fetched": "2026-10-22",
+   "bytes": 4487,
+   "sitting": true
+  },
+  "7667": {
+   "name": "Liliana Fidalgo",
+   "route": "assembleia-da-republica",
+   "file": "c7d64d780737a157.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7667&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7667",
+   "fetched": "2026-10-22",
+   "bytes": 4755,
+   "sitting": true
+  },
+  "77": {
+   "name": "José Cesário",
+   "route": "assembleia-da-republica",
+   "file": "45506b39cfa21a35.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=77&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=77",
+   "fetched": "2026-10-22",
+   "bytes": 4900,
+   "sitting": true
+  },
+  "7723": {
+   "name": "José Barreira Soares",
+   "route": "assembleia-da-republica",
+   "file": "f6b31660e60b8ab3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7723&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7723",
+   "fetched": "2026-10-22",
+   "bytes": 4783,
+   "sitting": true
+  },
+  "7731": {
+   "name": "Ricardo Lima",
+   "route": "assembleia-da-republica",
+   "file": "baf1bb61e93f0112.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7731&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7731",
+   "fetched": "2026-10-22",
+   "bytes": 4659,
+   "sitting": true
+  },
+  "7796": {
+   "name": "Francisco Sousa Vieira",
+   "route": "assembleia-da-republica",
+   "file": "a26c2fbf252b8608.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7796&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7796",
+   "fetched": "2026-10-22",
+   "bytes": 4618,
+   "sitting": true
+  },
+  "7883": {
+   "name": "Ricardo Moreira",
+   "route": "assembleia-da-republica",
+   "file": "f8c0ec2bfe461a18.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7883&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7883",
+   "fetched": "2026-10-22",
+   "bytes": 4894,
+   "sitting": true
+  },
+  "7888": {
+   "name": "António Mendonça Mendes",
+   "route": "assembleia-da-republica",
+   "file": "7e9554e934ba704e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7888&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7888",
+   "fetched": "2026-10-22",
+   "bytes": 4912,
+   "sitting": true
+  },
+  "7890": {
+   "name": "Cristina Vieira Henriques",
+   "route": "assembleia-da-republica",
+   "file": "a69eafa4b3b985bd.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7890&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7890",
+   "fetched": "2026-10-22",
+   "bytes": 5789,
+   "sitting": true
+  },
+  "7913": {
+   "name": "Ana Bernardo",
+   "route": "assembleia-da-republica",
+   "file": "e97235bd8be52d74.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7913&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7913",
+   "fetched": "2026-10-22",
+   "bytes": 4621,
+   "sitting": true
+  },
+  "7928": {
+   "name": "Célia Freire",
+   "route": "assembleia-da-republica",
+   "file": "5add05fdd0e26603.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7928&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7928",
+   "fetched": "2026-10-22",
+   "bytes": 4969,
+   "sitting": true
+  },
+  "7948": {
+   "name": "Carlos Barbosa",
+   "route": "assembleia-da-republica",
+   "file": "669807d6fe5e2c1e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7948&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7948",
+   "fetched": "2026-10-22",
+   "bytes": 4849,
+   "sitting": true
+  },
+  "7965": {
+   "name": "Marcus Santos",
+   "route": "assembleia-da-republica",
+   "file": "7e17bebd3da1e178.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7965&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7965",
+   "fetched": "2026-10-22",
+   "bytes": 4868,
+   "sitting": true
+  },
+  "7971": {
+   "name": "Patrícia Almeida",
+   "route": "assembleia-da-republica",
+   "file": "7e8d4b48efda4da6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7971&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7971",
+   "fetched": "2026-10-22",
+   "bytes": 5106,
+   "sitting": true
+  },
+  "7973": {
+   "name": "Mariana Leitão",
+   "route": "assembleia-da-republica",
+   "file": "fc69b7c0788a189e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=7973&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=7973",
+   "fetched": "2026-10-22",
+   "bytes": 5459,
+   "sitting": true
+  },
+  "8017": {
+   "name": "Felicidade Vital",
+   "route": "assembleia-da-republica",
+   "file": "19877306a1c77fe7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8017&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8017",
+   "fetched": "2026-10-22",
+   "bytes": 5393,
+   "sitting": true
+  },
+  "8091": {
+   "name": "Sónia Monteiro",
+   "route": "assembleia-da-republica",
+   "file": "0c755455da279483.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8091&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8091",
+   "fetched": "2026-10-22",
+   "bytes": 4873,
+   "sitting": true
+  },
+  "8152": {
+   "name": "Almiro Moreira",
+   "route": "assembleia-da-republica",
+   "file": "105485787a2e4b97.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8152&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8152",
+   "fetched": "2026-10-22",
+   "bytes": 4586,
+   "sitting": true
+  },
+  "8157": {
+   "name": "Amílcar Almeida",
+   "route": "assembleia-da-republica",
+   "file": "9fba008d97f0b114.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8157&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8157",
+   "fetched": "2026-10-22",
+   "bytes": 4783,
+   "sitting": true
+  },
+  "8165": {
+   "name": "Catarina Louro",
+   "route": "assembleia-da-republica",
+   "file": "890e7530b01f191b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8165&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8165",
+   "fetched": "2026-10-22",
+   "bytes": 4965,
+   "sitting": true
+  },
+  "817": {
+   "name": "Alfredo Maia",
+   "route": "assembleia-da-republica",
+   "file": "34d4458cc53d8f1a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=817&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=817",
+   "fetched": "2026-10-22",
+   "bytes": 4515,
+   "sitting": true
+  },
+  "8179": {
+   "name": "Ana Gabriela Cabilhas",
+   "route": "assembleia-da-republica",
+   "file": "a461f1ac10bc0b49.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8179&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8179",
+   "fetched": "2026-10-22",
+   "bytes": 4730,
+   "sitting": true
+  },
+  "8196": {
+   "name": "Ana Martins",
+   "route": "assembleia-da-republica",
+   "file": "b4be451fef905036.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8196&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8196",
+   "fetched": "2026-10-22",
+   "bytes": 5606,
+   "sitting": true
+  },
+  "8230": {
+   "name": "André Rijo",
+   "route": "assembleia-da-republica",
+   "file": "9e4f4181962dfc40.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8230&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8230",
+   "fetched": "2026-10-22",
+   "bytes": 4886,
+   "sitting": true
+  },
+  "8246": {
+   "name": "Angélique Da Teresa",
+   "route": "assembleia-da-republica",
+   "file": "a2ed44168d79615e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8246&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8246",
+   "fetched": "2026-10-22",
+   "bytes": 5003,
+   "sitting": true
+  },
+  "8255": {
+   "name": "António Carneiro",
+   "route": "assembleia-da-republica",
+   "file": "4dd306bd8d6ab017.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8255&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8255",
+   "fetched": "2026-10-22",
+   "bytes": 4459,
+   "sitting": true
+  },
+  "8269": {
+   "name": "Armando Grave",
+   "route": "assembleia-da-republica",
+   "file": "33cd9e730457a9ea.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8269&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8269",
+   "fetched": "2026-10-22",
+   "bytes": 4780,
+   "sitting": true
+  },
+  "8343": {
+   "name": "Jorge Miguel Teixeira",
+   "route": "assembleia-da-republica",
+   "file": "3ade4e20b001833c.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8343&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8343",
+   "fetched": "2026-10-22",
+   "bytes": 4713,
+   "sitting": true
+  },
+  "8353": {
+   "name": "José Carvalho",
+   "route": "assembleia-da-republica",
+   "file": "87b686cf6d4a8072.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8353&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8353",
+   "fetched": "2026-10-22",
+   "bytes": 5066,
+   "sitting": true
+  },
+  "8359": {
+   "name": "José Dias Fernandes",
+   "route": "assembleia-da-republica",
+   "file": "8ac7b9a412407007.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8359&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8359",
+   "fetched": "2026-10-22",
+   "bytes": 4506,
+   "sitting": true
+  },
+  "8374": {
+   "name": "Miguel Guimarães",
+   "route": "assembleia-da-republica",
+   "file": "605b6f4f63db2f74.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8374&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8374",
+   "fetched": "2026-10-22",
+   "bytes": 4513,
+   "sitting": true
+  },
+  "8396": {
+   "name": "Luís Dias",
+   "route": "assembleia-da-republica",
+   "file": "677a294ec618e597.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8396&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8396",
+   "fetched": "2026-10-22",
+   "bytes": 4702,
+   "sitting": true
+  },
+  "8418": {
+   "name": "Madalena Cordeiro",
+   "route": "assembleia-da-republica",
+   "file": "5f82f9c058325979.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8418&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8418",
+   "fetched": "2026-10-22",
+   "bytes": 5501,
+   "sitting": true
+  },
+  "8425": {
+   "name": "Joaquim Barbosa",
+   "route": "assembleia-da-republica",
+   "file": "e3e6df7e9c52eba9.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8425&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8425",
+   "fetched": "2026-10-22",
+   "bytes": 4563,
+   "sitting": true
+  },
+  "8465": {
+   "name": "Eliseu Neves",
+   "route": "assembleia-da-republica",
+   "file": "14a24fe19ca05011.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8465&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8465",
+   "fetched": "2026-10-22",
+   "bytes": 4823,
+   "sitting": true
+  },
+  "8476": {
+   "name": "Eva Brás Pinho",
+   "route": "assembleia-da-republica",
+   "file": "a0c43039d547a6f6.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8476&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8476",
+   "fetched": "2026-10-22",
+   "bytes": 5066,
+   "sitting": true
+  },
+  "8491": {
+   "name": "Filipa Pinto",
+   "route": "assembleia-da-republica",
+   "file": "5ae057b24f9f12b2.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8491&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8491",
+   "fetched": "2026-10-22",
+   "bytes": 4994,
+   "sitting": true
+  },
+  "8525": {
+   "name": "Gonçalo Valente",
+   "route": "assembleia-da-republica",
+   "file": "d0e6f4b4ef0feea9.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8525&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8525",
+   "fetched": "2026-10-22",
+   "bytes": 4855,
+   "sitting": true
+  },
+  "8526": {
+   "name": "Gonçalo Lage",
+   "route": "assembleia-da-republica",
+   "file": "16e5610f62d60b42.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8526&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8526",
+   "fetched": "2026-10-22",
+   "bytes": 4579,
+   "sitting": true
+  },
+  "8546": {
+   "name": "Hernâni Dias",
+   "route": "assembleia-da-republica",
+   "file": "eaf29f5287837809.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8546&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8546",
+   "fetched": "2026-10-22",
+   "bytes": 4535,
+   "sitting": true
+  },
+  "8551": {
+   "name": "Idalina Durães",
+   "route": "assembleia-da-republica",
+   "file": "9f539982ec5bf4ea.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8551&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8551",
+   "fetched": "2026-10-22",
+   "bytes": 5120,
+   "sitting": true
+  },
+  "8558": {
+   "name": "Isabel Fernandes",
+   "route": "assembleia-da-republica",
+   "file": "6d428c6005d4adda.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8558&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8558",
+   "fetched": "2026-10-22",
+   "bytes": 5371,
+   "sitting": true
+  },
+  "8591": {
+   "name": "João Ribeiro",
+   "route": "assembleia-da-republica",
+   "file": "4ec56f1e07673e7f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8591&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8591",
+   "fetched": "2026-10-22",
+   "bytes": 4794,
+   "sitting": true
+  },
+  "8596": {
+   "name": "João Tilly",
+   "route": "assembleia-da-republica",
+   "file": "49b0dca7dafffb05.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8596&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8596",
+   "fetched": "2026-10-22",
+   "bytes": 4682,
+   "sitting": true
+  },
+  "8613": {
+   "name": "Maria José Aguiar",
+   "route": "assembleia-da-republica",
+   "file": "1299f15493fabe37.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8613&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8613",
+   "fetched": "2026-10-22",
+   "bytes": 4554,
+   "sitting": true
+  },
+  "8636": {
+   "name": "Mário Amorim Lopes",
+   "route": "assembleia-da-republica",
+   "file": "9c021831e95d6029.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8636&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8636",
+   "fetched": "2026-10-22",
+   "bytes": 4681,
+   "sitting": true
+  },
+  "8650": {
+   "name": "Martim Syder",
+   "route": "assembleia-da-republica",
+   "file": "1e2f67ca59787fac.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8650&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8650",
+   "fetched": "2026-10-22",
+   "bytes": 4604,
+   "sitting": true
+  },
+  "8689": {
+   "name": "Nuno Jorge Gonçalves",
+   "route": "assembleia-da-republica",
+   "file": "c8bc0fde65c30e5d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8689&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8689",
+   "fetched": "2026-10-22",
+   "bytes": 4785,
+   "sitting": true
+  },
+  "8693": {
+   "name": "Nuno Gabriel",
+   "route": "assembleia-da-republica",
+   "file": "7f843bf8ca999b47.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8693&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8693",
+   "fetched": "2026-10-22",
+   "bytes": 4573,
+   "sitting": true
+  },
+  "8698": {
+   "name": "Olga Freire",
+   "route": "assembleia-da-republica",
+   "file": "f366c8203f976145.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8698&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8698",
+   "fetched": "2026-10-22",
+   "bytes": 4386,
+   "sitting": true
+  },
+  "8719": {
+   "name": "Paulo Raimundo",
+   "route": "assembleia-da-republica",
+   "file": "9fe2170c64827221.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8719&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8719",
+   "fetched": "2026-10-22",
+   "bytes": 4409,
+   "sitting": true
+  },
+  "8723": {
+   "name": "Paulo Núncio",
+   "route": "assembleia-da-republica",
+   "file": "6685562f0918454a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8723&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8723",
+   "fetched": "2026-10-22",
+   "bytes": 4584,
+   "sitting": true
+  },
+  "8730": {
+   "name": "Paulo Seco",
+   "route": "assembleia-da-republica",
+   "file": "2847d4ff2a6d7021.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8730&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8730",
+   "fetched": "2026-10-22",
+   "bytes": 4630,
+   "sitting": true
+  },
+  "8736": {
+   "name": "Bernardo Pessanha",
+   "route": "assembleia-da-republica",
+   "file": "dd3f87bf02fe9991.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8736&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8736",
+   "fetched": "2026-10-22",
+   "bytes": 4508,
+   "sitting": true
+  },
+  "8778": {
+   "name": "Nuno Simões de Melo",
+   "route": "assembleia-da-republica",
+   "file": "8a6e5ca4549118f8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8778&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8778",
+   "fetched": "2026-10-22",
+   "bytes": 4536,
+   "sitting": true
+  },
+  "8783": {
+   "name": "Carlos Silva Santiago",
+   "route": "assembleia-da-republica",
+   "file": "2f73ce2c851039fa.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8783&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8783",
+   "fetched": "2026-10-22",
+   "bytes": 4488,
+   "sitting": true
+  },
+  "8788": {
+   "name": "Carolina Marques",
+   "route": "assembleia-da-republica",
+   "file": "961ea2c6f3007221.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8788&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8788",
+   "fetched": "2026-10-22",
+   "bytes": 4825,
+   "sitting": true
+  },
+  "8812": {
+   "name": "Cláudia Estêvão",
+   "route": "assembleia-da-republica",
+   "file": "4e0156931196c994.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8812&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8812",
+   "fetched": "2026-10-22",
+   "bytes": 5005,
+   "sitting": true
+  },
+  "8832": {
+   "name": "Daniel Teixeira",
+   "route": "assembleia-da-republica",
+   "file": "1addbeba6530bf7e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8832&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8832",
+   "fetched": "2026-10-22",
+   "bytes": 4729,
+   "sitting": true
+  },
+  "8863": {
+   "name": "Dulcineia Catarina Moura",
+   "route": "assembleia-da-republica",
+   "file": "5cf25c320f7a08a8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8863&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8863",
+   "fetched": "2026-10-22",
+   "bytes": 4830,
+   "sitting": true
+  },
+  "8869": {
+   "name": "Jorge Pinto",
+   "route": "assembleia-da-republica",
+   "file": "e536464f6c4cb681.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8869&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8869",
+   "fetched": "2026-10-22",
+   "bytes": 4473,
+   "sitting": true
+  },
+  "8879": {
+   "name": "Pedro Coelho",
+   "route": "assembleia-da-republica",
+   "file": "074cdcb3fae9154d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8879&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8879",
+   "fetched": "2026-10-22",
+   "bytes": 4711,
+   "sitting": true
+  },
+  "8888": {
+   "name": "Pedro Vaz",
+   "route": "assembleia-da-republica",
+   "file": "85cbdf2b4b342c9a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8888&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8888",
+   "fetched": "2026-10-22",
+   "bytes": 4578,
+   "sitting": true
+  },
+  "8898": {
+   "name": "Pedro Tavares",
+   "route": "assembleia-da-republica",
+   "file": "58835a63c2a3000b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8898&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8898",
+   "fetched": "2026-10-22",
+   "bytes": 4522,
+   "sitting": true
+  },
+  "8916": {
+   "name": "Ricardo Carvalho",
+   "route": "assembleia-da-republica",
+   "file": "f723f510c9485261.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8916&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8916",
+   "fetched": "2026-10-22",
+   "bytes": 5079,
+   "sitting": true
+  },
+  "8918": {
+   "name": "Ricardo Dias Pinto",
+   "route": "assembleia-da-republica",
+   "file": "92abe3249ce5012f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8918&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8918",
+   "fetched": "2026-10-22",
+   "bytes": 4582,
+   "sitting": true
+  },
+  "8921": {
+   "name": "Ricardo Aires",
+   "route": "assembleia-da-republica",
+   "file": "2602f3e54b6e0327.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8921&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8921",
+   "fetched": "2026-10-22",
+   "bytes": 4621,
+   "sitting": true
+  },
+  "8946": {
+   "name": "Rui Fernandes",
+   "route": "assembleia-da-republica",
+   "file": "fa0ac6a798fc7173.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8946&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8946",
+   "fetched": "2026-10-22",
+   "bytes": 4028,
+   "sitting": true
+  },
+  "8951": {
+   "name": "Rui Cardoso",
+   "route": "assembleia-da-republica",
+   "file": "7acd06f1d1acd9b3.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8951&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8951",
+   "fetched": "2026-10-22",
+   "bytes": 4695,
+   "sitting": true
+  },
+  "8962": {
+   "name": "Sandra Lopes",
+   "route": "assembleia-da-republica",
+   "file": "683de1ee09a0137e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8962&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8962",
+   "fetched": "2026-10-22",
+   "bytes": 5473,
+   "sitting": true
+  },
+  "8982": {
+   "name": "Sofia Pereira",
+   "route": "assembleia-da-republica",
+   "file": "a1bbb339f80a25f7.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=8982&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=8982",
+   "fetched": "2026-10-22",
+   "bytes": 4845,
+   "sitting": true
+  },
+  "9007": {
+   "name": "Raul Melo",
+   "route": "assembleia-da-republica",
+   "file": "fdf9a947957eb353.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9007&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9007",
+   "fetched": "2026-10-22",
+   "bytes": 4679,
+   "sitting": true
+  },
+  "9020": {
+   "name": "Nuna Menezes",
+   "route": "assembleia-da-republica",
+   "file": "a7161290cac7b2ae.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9020&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9020",
+   "fetched": "2026-10-22",
+   "bytes": 4161,
+   "sitting": true
+  },
+  "9060": {
+   "name": "Firmino Ferreira",
+   "route": "assembleia-da-republica",
+   "file": "3cb15209cfad2015.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9060&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9060",
+   "fetched": "2026-10-22",
+   "bytes": 4474,
+   "sitting": true
+  },
+  "9073": {
+   "name": "Lina Pinheiro",
+   "route": "assembleia-da-republica",
+   "file": "41205f39bf7918fc.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9073&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9073",
+   "fetched": "2026-10-22",
+   "bytes": 4789,
+   "sitting": true
+  },
+  "9097": {
+   "name": "Paulo Lopes Silva",
+   "route": "assembleia-da-republica",
+   "file": "8853d628127e024b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9097&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9097",
+   "fetched": "2026-10-22",
+   "bytes": 4636,
+   "sitting": true
+  },
+  "9107": {
+   "name": "Sofia Machado Fernandes",
+   "route": "assembleia-da-republica",
+   "file": "b0756129acc02b6a.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9107&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9107",
+   "fetched": "2026-10-22",
+   "bytes": 5045,
+   "sitting": true
+  },
+  "9108": {
+   "name": "Ricardo Barroso",
+   "route": "assembleia-da-republica",
+   "file": "9f8e67429f62a1e1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9108&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9108",
+   "fetched": "2026-10-22",
+   "bytes": 4632,
+   "sitting": true
+  },
+  "9109": {
+   "name": "Sónia Margarida Fernandes",
+   "route": "assembleia-da-republica",
+   "file": "e3a967373aa7703e.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9109&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9109",
+   "fetched": "2026-10-22",
+   "bytes": 5256,
+   "sitting": true
+  },
+  "9110": {
+   "name": "Leandro Ferreira Luís",
+   "route": "assembleia-da-republica",
+   "file": "8e13f7af68143085.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9110&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9110",
+   "fetched": "2026-10-22",
+   "bytes": 4623,
+   "sitting": false
+  },
+  "9112": {
+   "name": "Ana Catarina Peixoto",
+   "route": "assembleia-da-republica",
+   "file": "6d4df664ef9696b5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9112&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9112",
+   "fetched": "2026-11-03",
+   "bytes": 2847,
+   "sitting": true
+  },
+  "9149": {
+   "name": "Joana Seabra",
+   "route": "assembleia-da-republica",
+   "file": "8efe0c8a67d71997.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9149&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9149",
+   "fetched": "2026-10-22",
+   "bytes": 4864,
+   "sitting": true
+  },
+  "9174": {
+   "name": "Vítor Guerreiro",
+   "route": "assembleia-da-republica",
+   "file": "7d72144c26870c38.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9174&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9174",
+   "fetched": "2026-10-22",
+   "bytes": 4470,
+   "sitting": true
+  },
+  "9184": {
+   "name": "Bárbara do Amaral Correia",
+   "route": "assembleia-da-republica",
+   "file": "52e21f63d1d9cf94.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9184&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9184",
+   "fetched": "2026-10-22",
+   "bytes": 4541,
+   "sitting": true
+  },
+  "9194": {
+   "name": "Aida Carvalho",
+   "route": "assembleia-da-republica",
+   "file": "ac5230babe661359.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9194&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9194",
+   "fetched": "2026-10-22",
+   "bytes": 5478,
+   "sitting": true
+  },
+  "9331": {
+   "name": "Frederico Francisco",
+   "route": "assembleia-da-republica",
+   "file": "44320b4141be3560.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9331&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9331",
+   "fetched": "2026-10-22",
+   "bytes": 4679,
+   "sitting": true
+  },
+  "9332": {
+   "name": "Eva Cruzeiro",
+   "route": "assembleia-da-republica",
+   "file": "3ad13feed8b6e137.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9332&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9332",
+   "fetched": "2026-10-22",
+   "bytes": 4603,
+   "sitting": true
+  },
+  "9357": {
+   "name": "Paulo Lopes Marcelo",
+   "route": "assembleia-da-republica",
+   "file": "5e92d4e99068e2a9.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9357&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9357",
+   "fetched": "2026-10-22",
+   "bytes": 4439,
+   "sitting": true
+  },
+  "9358": {
+   "name": "Pedro Soares Pimenta",
+   "route": "assembleia-da-republica",
+   "file": "5154bfc820e93b5d.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9358&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9358",
+   "fetched": "2026-10-22",
+   "bytes": 4347,
+   "sitting": true
+  },
+  "9378": {
+   "name": "Filipe Sousa",
+   "route": "assembleia-da-republica",
+   "file": "09ba5816b1a919f4.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9378&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9378",
+   "fetched": "2026-10-22",
+   "bytes": 4360,
+   "sitting": true
+  },
+  "9389": {
+   "name": "Emanuel Câmara",
+   "route": "assembleia-da-republica",
+   "file": "ac8ac13bfa1cc37f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9389&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9389",
+   "fetched": "2026-10-22",
+   "bytes": 4643,
+   "sitting": true
+  },
+  "9409": {
+   "name": "Patrícia Nascimento",
+   "route": "assembleia-da-republica",
+   "file": "330f7d39b8042d0f.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9409&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9409",
+   "fetched": "2026-10-22",
+   "bytes": 5610,
+   "sitting": true
+  },
+  "9428": {
+   "name": "Miguel Rangel",
+   "route": "assembleia-da-republica",
+   "file": "8e9d43f78a37a8f1.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9428&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9428",
+   "fetched": "2026-10-22",
+   "bytes": 4755,
+   "sitting": true
+  },
+  "9483": {
+   "name": "Dália Miranda",
+   "route": "assembleia-da-republica",
+   "file": "bef98c9af12480d8.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9483&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9483",
+   "fetched": "2026-10-22",
+   "bytes": 4914,
+   "sitting": true
+  },
+  "9484": {
+   "name": "Humberto Brito",
+   "route": "assembleia-da-republica",
+   "file": "3b20eab6fa9d0072.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9484&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9484",
+   "fetched": "2026-10-22",
+   "bytes": 4016,
+   "sitting": true
+  },
+  "9505": {
+   "name": "Rui Rocha Pereira",
+   "route": "assembleia-da-republica",
+   "file": "af7dd2b8abbb5296.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9505&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9505",
+   "fetched": "2026-10-22",
+   "bytes": 4450,
+   "sitting": true
+  },
+  "9506": {
+   "name": "Ana Isabel Ferreira",
+   "route": "assembleia-da-republica",
+   "file": "8bc71b14fee0ebff.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9506&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9506",
+   "fetched": "2026-10-22",
+   "bytes": 5461,
+   "sitting": true
+  },
+  "9543": {
+   "name": "Ricardo Lopes Reis",
+   "route": "assembleia-da-republica",
+   "file": "5ff1266e209b5a14.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9543&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9543",
+   "fetched": "2026-10-22",
+   "bytes": 4590,
+   "sitting": true
+  },
+  "9577": {
+   "name": "Margarida Afonso",
+   "route": "assembleia-da-republica",
+   "file": "42eabe59d4c4467b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9577&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9577",
+   "fetched": "2026-10-22",
+   "bytes": 4710,
+   "sitting": true
+  },
+  "9617": {
+   "name": "Manuela Carvalho",
+   "route": "assembleia-da-republica",
+   "file": "4f2a39e1c41ce353.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9617&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9617",
+   "fetched": "2026-10-22",
+   "bytes": 4797,
+   "sitting": true
+  },
+  "9628": {
+   "name": "Fernando Queiroga",
+   "route": "assembleia-da-republica",
+   "file": "70891b9d77e18668.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9628&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9628",
+   "fetched": "2026-10-22",
+   "bytes": 4479,
+   "sitting": true
+  },
+  "9629": {
+   "name": "Ana Silveira",
+   "route": "assembleia-da-republica",
+   "file": "2ffd2cf21a95b191.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9629&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9629",
+   "fetched": "2026-10-22",
+   "bytes": 4817,
+   "sitting": true
+  },
+  "9641": {
+   "name": "Armando Mourisco",
+   "route": "assembleia-da-republica",
+   "file": "bde75fd8240c1e96.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9641&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9641",
+   "fetched": "2026-10-22",
+   "bytes": 4417,
+   "sitting": true
+  },
+  "9650": {
+   "name": "Bruno Faria",
+   "route": "assembleia-da-republica",
+   "file": "d1d92dadd6ceca1b.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9650&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9650",
+   "fetched": "2026-10-22",
+   "bytes": 4658,
+   "sitting": true
+  }
+ },
+ "missing": {},
+ "country": "pt",
+ "routes": [
+  {
+   "route": "assembleia-da-republica",
+   "chamber": "Assembleia da República",
+   "legislature": "XVII Legislatura",
+   "licence_class": "unclear_used",
+   "licence": "open data terms do not mention photos",
+   "terms_url": "https://www.parlamento.pt/Cidadania/Paginas/DadosAbertos.aspx",
+   "credit": "Assembleia da Republica (official portrait)",
+   "fetched": true,
+   "hold": null
+  }
+ ]
+}

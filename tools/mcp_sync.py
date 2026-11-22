@@ -1,0 +1,699 @@
+"""Copy the store into the MCP's Supabase database (schema pm), nightly.
+
+    python3 tools/mcp_sync.py              # needs PM_SYNC_DSN
+    python3 tools/mcp_sync.py --dry-run    # fingerprints only, no connection
+
+The Parliamentary Monitor MCP (mcp_server/, Chris 22 October 2026: "for
+internal use first so it should get everything readable") answers staff from
+a Postgres copy of the store, because the store is one 2.5 GB SQLite file and
+Vercel can hold none of it. This is the copy. jobs/mcp-sync.sh runs it on the
+Mac Mini after mini_run.sh has pulled the published store.
+
+READ-ONLY on the store: opened with mode=ro, so the run can never change
+what the jobs publish. Writes go only to schema pm, as the pm_sync role
+(mcp_server/sql/setup.sql), which owns that schema and nothing else.
+
+EVERY TABLE, copied only when it changed; a table that only GREW gets just
+its new rows (append_rows, 13 November 2026). Each table's fingerprint is its row
+count plus a BLAKE2 hash of every row in the order SQLite returns them; an
+unchanged table is skipped, so a quiet night moves almost nothing over the
+Mini's home connection. A changed table is loaded beside the live one
+(<name>__load) with COPY, given the store's primary key and indexes, then
+swapped in by a rename inside one transaction: a reader sees the old table
+or the new one, never half of either.
+
+TYPES. SQLite types are advisory, so a column declared INTEGER can hold
+text. A column keeps its declared type (bigint, double precision, bytea)
+only when every value fits it; otherwise it is copied as text. Text values
+with NUL characters, which Postgres refuses, lose them.
+
+ALSO COPIED, from the repo rather than the store: the latest 5CA sheet of
+each kind (data/5ca/*.csv) into pm._fiveca, the member profiles
+(profiles/<cc>/*.md) into pm._profiles and the editions (editions/*.md) into
+pm._editions. Each set is reloaded whole when any of its files changed.
+
+BIG TABLES (22 November 2026). A table of BIG_ROWS rows or more (the vote
+tables, us_cosponsors) is copied in its key order and given a BRIN index on
+the key's first column instead of a primary key. The copy is read-only and
+the store already guarantees the key, so the unique index only cost disk:
+2.9 GB of the 10.4 GB database, with no recorded use (pg_stat_user_indexes).
+Rows in key order put each division's votes in a few adjacent pages, which a
+BRIN index of a few hundred kB finds as fast as a B-tree did; the member
+indexes stay as they were. A big table whose copy has no BRIN index yet (the
+old form, keyed or with its key dropped by hand on 22 November) is copied
+again in the new form, MIGRATE_PER_RUN a night, so the one-off
+rewrite never piles up write-ahead log on the Supabase disk.
+
+Tables the store no longer has are dropped from pm. pm._tables records what
+each copy held; pm._sync_runs one row per run, for the MCP's freshness line.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime
+import glob
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+from src import vote_intern  # noqa: E402
+
+STORE = os.path.join(ROOT, "data", "parl-monitor.db")
+SIDECAR = os.path.join(ROOT, "data", "parl-monitor.db.json")
+FIVECA_DIR = os.path.join(ROOT, "data", "5ca")
+# The European Parliament's grid is written to briefs/, not data/5ca
+# (tools/make_eu_5ca.py OUT), as ONE sheet over every signed area with its
+# placement in a "Column" column. Until 13 November 2026 the MCP never saw it,
+# so get_5ca_sheet had no EU sheet for 747 MEPs. Read beside data/5ca.
+EU_SHEET = os.path.join(ROOT, "briefs", "eu-5ca.csv")
+EU_KEY = ("eu:ep-all-issues", "eu", "ep", "all-issues", None)
+PROFILES_DIR = os.path.join(ROOT, "profiles")
+# The UK, devolved, US, Irish and Australian members (src/mcp_profiles.py,
+# 13 November 2026), rendered by tools/mcp_profiles.py just before the sync
+# from the staff site's Politician Profiles data; not kept in git.
+MCP_PROFILES_DIR = os.path.join(ROOT, "data", "mcp-profiles")
+EDITIONS_DIR = os.path.join(ROOT, "editions")
+
+SCHEMA = "pm"
+LOAD_SUFFIX = "__load"
+# Bookkeeping tables live in pm beside the copies; a store table can never be
+# named like them (SQLite names starting with an underscore are not used).
+OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions")
+# Store tables the MCP never sees (Chris, 10 November 2026). They stay in the
+# store for the jobs that use them; a table added here is dropped from pm at
+# the next sync, like one the store no longer has.
+#   api_spend         the pipeline's own ledger of paid AI calls
+#   looker_campaigns  CitizenGO's campaign results from Looker (make_briefs.py)
+HIDDEN = ("api_spend", "looker_campaigns")
+# Big tables: copied in key order, BRIN on the key's first column, no primary
+# key (see the module notes).
+BIG_ROWS = 1_000_000
+BRIN_PAGES = 32
+MIGRATE_PER_RUN = 3
+PLACEMENTS = ("++", "+", "0", "-", "--")
+CSV_FIELD_LIMIT = 50 * 1024 * 1024
+
+
+# --- the store side ----------------------------------------------------------------
+
+def open_store(path=STORE):
+    return sqlite3.connect("file:{0}?mode=ro".format(path), uri=True)
+
+
+def q(name):
+    """A quoted identifier, for SQLite and Postgres alike."""
+    return '"' + str(name).replace('"', '""') + '"'
+
+
+def _interned(conn):
+    """{view name: Spec} for the vote tables stored as numbers
+    (src/vote_intern.py). The MCP sees each as the table it always was:
+    the view under the old name, with text in every column; its number
+    table and dictionary stay out of pm."""
+    return {name: spec for name, spec in vote_intern.SPECS.items()
+            if vote_intern.is_interned(conn, spec)}
+
+
+def store_tables(conn):
+    interned = _interned(conn)
+    behind = {n for spec in interned.values() for n in (spec.store, spec.keys)}
+    names = [r[0] for r in conn.execute(
+        "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%' "
+        "AND name NOT LIKE '\\_%' ESCAPE '\\'")
+        if r[0] not in HIDDEN and r[0] not in behind]
+    return sorted(names + list(interned))
+
+
+def fingerprint(conn, table):
+    h = hashlib.blake2b(digest_size=16)
+    n = 0
+    for row in conn.execute("SELECT * FROM {0}".format(q(table))):
+        h.update(repr(row).encode("utf-8", "surrogatepass"))
+        n += 1
+    return n, "{0}:{1}".format(n, h.hexdigest())
+
+
+def pg_type(conn, table, column, declared):
+    """bigint / double precision / bytea when every value fits, else text."""
+    d = (declared or "").upper()
+    if "INT" in d:
+        want, pg = ("integer",), "bigint"
+    elif any(k in d for k in ("REAL", "FLOA", "DOUB")):
+        want, pg = ("integer", "real"), "double precision"
+    elif "BLOB" in d:
+        want, pg = ("blob",), "bytea"
+    else:
+        return "text"
+    bad = conn.execute(
+        "SELECT 1 FROM {0} WHERE {1} IS NOT NULL AND typeof({1}) NOT IN ({2}) LIMIT 1".format(
+            q(table), q(column), ", ".join("'{0}'".format(w) for w in want))).fetchone()
+    return "text" if bad else pg
+
+
+def columns(conn, table):
+    """[(name, pg type, pk position)] in the table's order."""
+    spec = _interned(conn).get(table)
+    out = []
+    for cid, name, declared, notnull, default, pk in conn.execute(
+            "PRAGMA table_info({0})".format(q(table))):
+        if spec is not None:
+            # A view has no key of its own: the number table's.
+            pk = spec.pk.index(name) + 1 if name in spec.pk else 0
+        out.append((name, pg_type(conn, table, name, declared), pk))
+    return out
+
+
+def indexes(conn, table):
+    """[[column, ...]] for each plain-column index (expression indexes skipped)."""
+    spec = _interned(conn).get(table)
+    if spec is not None:
+        return [list(spec.pk)] + [list(c) for _n, c in sorted(spec.indexes.items())]
+    out = []
+    for row in conn.execute("PRAGMA index_list({0})".format(q(table))):
+        cols = [r[2] for r in conn.execute("PRAGMA index_info({0})".format(q(row[1])))]
+        if cols and all(c is not None for c in cols) and cols not in out:
+            out.append(cols)
+    return out
+
+
+def create_sql(conn, table):
+    row = conn.execute("SELECT sql FROM sqlite_master WHERE type IN ('table', 'view') AND name = ?",
+                       (table,)).fetchone()
+    return row[0] if row else None
+
+
+def clean(value):
+    if isinstance(value, str) and "\x00" in value:
+        return value.replace("\x00", "")
+    return value
+
+
+def text_value(value):
+    """A value bound for a text column: bytes become hex, numbers their text."""
+    if value is None or isinstance(value, str):
+        return clean(value)
+    if isinstance(value, bytes):
+        return value.hex()
+    return str(value)
+
+
+# --- the repo side -----------------------------------------------------------------
+
+def file_set_fingerprint(paths):
+    h = hashlib.blake2b(digest_size=16)
+    for p in sorted(paths):
+        st = os.stat(p)
+        h.update("{0}\0{1}\0{2}\n".format(os.path.relpath(p, ROOT), st.st_size,
+                                          int(st.st_mtime)).encode())
+    return "{0}:{1}".format(len(paths), h.hexdigest())
+
+
+SHEET_RE = (
+    # UK: 5ca-<issue>[-peers]-<YYYY-MM-DD>.csv
+    re.compile(r"^5ca-(?P<issue>.+?)(?P<peers>-peers)?-(?P<date>\d{4}-\d{2}-\d{2})$"),
+    # elsewhere: <cc>-5ca-<chamber>-<issue>.csv, or <cc>-5ca-<issue>.csv
+    re.compile(r"^(?P<cc>[a-z]+)-5ca-(?P<rest>.+)$"),
+)
+
+
+# The devolved sheets name no chamber: <cc>-5ca-<issue>.csv.
+ONE_CHAMBER = {"ni": "assembly", "sp": "holyrood", "sd": "senedd"}
+
+
+def sheet_of(stem):
+    """(key, country, chamber, issue, date) for a 5CA file name, or None.
+    The key names the sheet across dates, so only the latest of each is kept."""
+    m = SHEET_RE[0].match(stem)
+    if m:
+        chamber = "lords" if m.group("peers") else "commons"
+        return ("uk:{0}:{1}".format(chamber, m.group("issue")), "uk", chamber,
+                m.group("issue"), m.group("date"))
+    m = SHEET_RE[1].match(stem)
+    if m:
+        cc, rest = m.group("cc"), m.group("rest")
+        dated = re.match(r"^(.+)-(\d{4}-\d{2}-\d{2})$", rest)
+        date = dated.group(2) if dated else None
+        rest = dated.group(1) if dated else rest
+        if cc in ONE_CHAMBER:
+            chamber, issue = ONE_CHAMBER[cc], rest
+        else:
+            parts = rest.split("-", 1)
+            chamber, issue = (parts[0], parts[1]) if len(parts) == 2 else (None, rest)
+        return ("{0}:{1}".format(cc, rest), cc, chamber, issue, date)
+    return None
+
+
+def eu_sheet_path(directory=FIVECA_DIR):
+    """briefs/eu-5ca.csv when reading the real data/5ca and it exists (a test's
+    own directory gets an eu-5ca.csv placed beside its sheets instead)."""
+    if os.path.abspath(directory) == os.path.abspath(FIVECA_DIR):
+        path = EU_SHEET
+    else:
+        path = os.path.join(directory, "eu-5ca.csv")
+    return path if os.path.exists(path) else None
+
+
+def latest_sheets(directory=FIVECA_DIR):
+    """{key: (path, country, chamber, issue, date)}, the newest file of each sheet.
+    An undated file is the sheet as it stands (its job rewrites it in place), so
+    it beats the dated copies kept beside it; among dated files the latest wins."""
+    best = {}
+    for path in glob.glob(os.path.join(directory, "*.csv")):
+        stem = os.path.basename(path)[:-4]
+        if "evaluate" in stem:      # a vote's evaluation (5ca-evaluate-tia-*), not a sheet
+            continue
+        got = sheet_of(stem)
+        if not got:
+            continue
+        key, cc, chamber, issue, date = got
+        rank = (date or "9999-99-99", os.path.getmtime(path))
+        if key not in best or rank > best[key][0]:
+            best[key] = (rank, (path, cc, chamber, issue, date))
+    out = {k: v[1] for k, v in best.items()}
+    eu_sheet = eu_sheet_path(directory)
+    if eu_sheet:
+        out[EU_KEY[0]] = (eu_sheet,) + EU_KEY[1:]
+    # The Westminster sheets are written as a set, every one dated the Monday it
+    # was built. One whose latest file is older than its chamber's newest is a
+    # retired name ("prostitution" became "prostitution-trafficking-and-sexual-
+    # exploitation"), not the current view: leave it out. Elsewhere a sheet's
+    # latest file stands, dated or not.
+    newest = {}
+    for path, cc, chamber, issue, date in out.values():
+        if cc == "uk":
+            newest[chamber] = max(newest.get(chamber, ""), date)
+    return {k: v for k, v in out.items() if v[1] != "uk" or v[4] == newest[v[2]]}
+
+
+# The footer lines every sheet writer adds under its members (tools/*_5ca.py,
+# src/readings5ca.py): the column totals, the voice votes, the untrusted
+# divisions. Read as members they were 263 "Totals" rows placed at ++ on
+# 22 October 2026, one per sheet in every country.
+FOOTER = ("totals", "passed on voice", "not trusted", "readings for", "automatic")
+
+
+def is_footer(name, row):
+    """A sheet's footer line, not a member: a known footer heading, or a row
+    with more than one placement column filled (the totals hold a count in
+    every column; a member has one mark)."""
+    if name.lower().startswith(FOOTER):
+        return True
+    return sum(1 for p in PLACEMENTS if str(row.get(p) or "").strip()) > 1
+
+
+def placement_of(row):
+    for p in PLACEMENTS:
+        if str(row.get(p) or "").strip():
+            return p
+    # The EU grid (tools/make_eu_5ca.py) names the placement in one column.
+    col = str(row.get("Column") or "").strip()
+    return col if col in PLACEMENTS else None
+
+
+def _int(v):
+    try:
+        return int(str(v).strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def fiveca_rows(directory=FIVECA_DIR):
+    csv.field_size_limit(CSV_FIELD_LIMIT)
+    for key, (path, cc, chamber, issue, date) in sorted(latest_sheets(directory).items()):
+        sheet = os.path.basename(path)[:-4]
+        with open(path, newline="", encoding="utf-8") as f:
+            # A NUL byte is dropped before the csv module sees it: Python
+            # before 3.11 refuses a line that holds one ("line contains NUL").
+            for i, row in enumerate(csv.DictReader(line.replace("\0", "") for line in f), 1):
+                name = (row.get("Decision-Maker") or "").strip()
+                if not name or is_footer(name, row):
+                    continue
+                yield (sheet, cc, chamber, issue, date, i, clean(name), placement_of(row),
+                       clean(row.get("Target (Y/N)")), clean(row.get("Based on")),
+                       clean(row.get("Confidence")), _int(row.get("Evidence items")),
+                       json.dumps({k: clean(v) for k, v in row.items() if k}, ensure_ascii=False))
+
+
+def profile_paths(directories=(PROFILES_DIR, MCP_PROFILES_DIR)):
+    """[(directory, path)] of every profile file, the repo's first."""
+    return [(d, p) for d in directories for p in sorted(glob.glob(os.path.join(d, "*", "*.md")))]
+
+
+def profile_rows(directory=None):
+    dirs = (directory,) if directory else (PROFILES_DIR, MCP_PROFILES_DIR)
+    for directory, path in profile_paths(dirs):
+        cc = os.path.basename(os.path.dirname(path))
+        if cc == "samples" or os.path.basename(path) == "index.md":
+            continue
+        body = open(path, encoding="utf-8").read()
+        first = body.split("\n", 1)[0]
+        name = first[2:].strip() if first.startswith("# ") else os.path.basename(path)[:-3]
+        yield (cc, os.path.relpath(path, directory), clean(name), clean(body))
+
+
+EDITION_DATE = re.compile(r"(\d{4}-\d{2}-\d{2})")
+
+
+def edition_rows(directory=EDITIONS_DIR):
+    for path in sorted(glob.glob(os.path.join(directory, "**", "*.md"), recursive=True)):
+        rel = os.path.relpath(path, directory)
+        base = os.path.basename(path)
+        m = EDITION_DATE.search(base)
+        country = None
+        if base.startswith("parliamentary-monitor-"):
+            country = "uk"          # the Westminster edition's own name
+        elif "-monitor-" in base:
+            country = base.split("-", 1)[0]
+        yield (rel, country, m.group(1) if m else None,
+               clean(open(path, encoding="utf-8").read()))
+
+
+def key_order_select(conn, table, cols, pk):
+    """SELECT for a big table's whole copy, in key order without a sort: an
+    interned table read straight from its number table in that table's own
+    (WITHOUT ROWID) key order, joined to its dictionary; any other table by
+    ORDER BY its key, which SQLite answers from the key's index."""
+    names = [c for c, _, _ in cols]
+    spec = _interned(conn).get(table)
+    if spec is None:
+        sql = "SELECT {0} FROM {1}".format(", ".join(q(c) for c in names), q(table))
+        return sql + (" ORDER BY " + ", ".join(q(c) for c in pk) if pk else "")
+    kinds = dict(spec.columns)
+    sel, joins = [], []
+    for i, c in enumerate(names):
+        if not kinds.get(c):
+            sel.append("v.{0}".format(q(c)))
+            continue
+        alias = "k{0}".format(i)
+        sel.append("{0}.k".format(alias))
+        joins.append("{0} {1} {2} ON {2}.id = v.{3}".format(
+            "JOIN" if c in spec.pk else "LEFT JOIN", q(spec.keys), alias, q(c)))
+    return "SELECT {0} FROM {1} v {2} ORDER BY {3}".format(
+        ", ".join(sel), q(spec.store), " ".join(joins),
+        ", ".join("v." + q(c) for c in spec.pk))
+
+
+def pk_of(cols):
+    return [c for c, _, k in sorted(cols, key=lambda c: c[2]) if k]
+
+
+# --- the Postgres side -------------------------------------------------------------
+
+def copy_table(pg, store, table, cols, big=False):
+    """Load a store table into pm.<table>__load (a big one in key order).
+    Returns the row count."""
+    load = table + LOAD_SUFFIX
+    select = key_order_select(store, table, cols, pk_of(cols)) if big else \
+        "SELECT {0} FROM {1}".format(", ".join(q(c) for c, _, _ in cols), q(table))
+    with pg.cursor() as cur:
+        cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(load)))
+        cur.execute("CREATE TABLE {0}.{1} ({2})".format(
+            SCHEMA, q(load), ", ".join("{0} {1}".format(q(c), t) for c, t, _ in cols)))
+        text_cols = [i for i, (_, t, _) in enumerate(cols) if t == "text"]
+        n = 0
+        with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
+                SCHEMA, q(load), ", ".join(q(c) for c, _, _ in cols))) as cp:
+            for row in store.execute(select):
+                if text_cols:
+                    row = list(row)
+                    for i in text_cols:
+                        row[i] = text_value(row[i])
+                cp.write_row(row)
+                n += 1
+    return n
+
+
+def finish_table(pg, table, cols, idx, run_tag, big=False):
+    """Key, index and swap pm.<table>__load in for pm.<table>. A big table
+    gets a BRIN index on its key's first column in place of the key."""
+    load = table + LOAD_SUFFIX
+    pk = pk_of(cols)
+    with pg.cursor() as cur:
+        if pk and big:
+            name = "brin_{0}_{1}".format(hashlib.md5(table.encode()).hexdigest()[:12], run_tag)
+            cur.execute("CREATE INDEX {0} ON {1}.{2} USING brin ({3}) WITH (pages_per_range = {4})".format(
+                q(name), SCHEMA, q(load), q(pk[0]), BRIN_PAGES))
+        elif pk:
+            # SQLite lets a key hold NULLs and duplicates that Postgres refuses;
+            # the copy is still useful without the constraint, so keep it.
+            cur.execute("SAVEPOINT pk")
+            try:
+                cur.execute("ALTER TABLE {0}.{1} ADD PRIMARY KEY ({2})".format(
+                    SCHEMA, q(load), ", ".join(q(c) for c in pk)))
+                cur.execute("RELEASE SAVEPOINT pk")
+            except Exception as e:   # noqa: BLE001 - any refusal leaves it unkeyed
+                cur.execute("ROLLBACK TO SAVEPOINT pk")
+                print("  {0}: no primary key ({1})".format(table, str(e).splitlines()[0]))
+        for i, icols in enumerate(idx):
+            if icols == pk:
+                continue
+            name = "ix_{0}_{1}".format(hashlib.md5(table.encode()).hexdigest()[:12],
+                                       "{0}_{1}".format(run_tag, i))
+            cur.execute("CREATE INDEX {0} ON {1}.{2} ({3})".format(
+                q(name), SCHEMA, q(load), ", ".join(q(c) for c in icols)))
+        cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(table)))
+        cur.execute("ALTER TABLE {0}.{1} RENAME TO {2}".format(SCHEMA, q(load), q(table)))
+        cur.execute("ANALYZE {0}.{1}".format(SCHEMA, q(table)))
+
+
+def record_table(pg, table, rows, fp, cols, sql):
+    with pg.cursor() as cur:
+        cur.execute(
+            "INSERT INTO pm._tables (name, rows, fingerprint, columns, create_sql, synced_at) "
+            "VALUES (%s, %s, %s, %s, %s, now()) ON CONFLICT (name) DO UPDATE SET "
+            "rows = excluded.rows, fingerprint = excluded.fingerprint, "
+            "columns = excluded.columns, create_sql = excluded.create_sql, synced_at = now()",
+            (table, rows, fp, json.dumps([{"name": c, "type": t} for c, t, _ in cols]), sql))
+
+
+def brin_tables(pg):
+    """Names of the pm copies that have a BRIN index (the big-table form)."""
+    with pg.cursor() as cur:
+        cur.execute("SELECT DISTINCT c.relname FROM pg_index x JOIN pg_class i ON i.oid = x.indexrelid "
+                    "JOIN pg_am a ON a.oid = i.relam JOIN pg_class c ON c.oid = x.indrelid "
+                    "JOIN pg_namespace n ON n.oid = c.relnamespace "
+                    "WHERE n.nspname = %s AND a.amname = 'brin' AND i.relname NOT LIKE 'zz\\_%%'",
+                    (SCHEMA,))
+        return {r[0] for r in cur.fetchall()}
+
+
+def known_fingerprints(pg):
+    with pg.cursor() as cur:
+        cur.execute("SELECT name, fingerprint FROM pm._tables")
+        return dict(cur.fetchall())
+
+
+def known_columns(pg):
+    """{table: [(name, type)]} as each copy was made."""
+    with pg.cursor() as cur:
+        cur.execute("SELECT name, columns FROM pm._tables")
+        out = {}
+        for name, cols in cur.fetchall():
+            try:
+                got = json.loads(cols) if isinstance(cols, str) else (cols or [])
+                out[name] = [(c.get("name"), c.get("type")) for c in got]
+            except (TypeError, ValueError, AttributeError):
+                continue
+        return out
+
+
+def append_rows(pg, store, table, cols, old_fp):
+    """Add only the new rows when a table has only grown (13 November 2026).
+
+    A changed table used to be copied whole: it_votes, 3.9 million rows, 92 s
+    for a night's few hundred new votes; 15 minutes a day in all. The rows
+    are read in the order the fingerprint reads them; when the first N hash
+    to the copy's fingerprint (N its row count), everything after them is new
+    and is COPYed into the live table in the caller's transaction. Returns
+    (rows, fingerprint), or None when the table did not only grow (a row
+    changed or went), and the caller copies it whole as before."""
+    try:
+        old_n = int(str(old_fp).split(":", 1)[0])
+    except (TypeError, ValueError):
+        return None
+    if old_n <= 0:
+        return None
+    h = hashlib.blake2b(digest_size=16)
+    text_cols = [i for i, (_, t, _) in enumerate(cols) if t == "text"]
+    rows = store.execute("SELECT * FROM {0}".format(q(table)))
+    n = 0
+    for row in rows:
+        h.update(repr(row).encode("utf-8", "surrogatepass"))
+        n += 1
+        if n == old_n:
+            break
+    if n < old_n or "{0}:{1}".format(n, h.hexdigest()) != old_fp:
+        return None
+    added = 0
+    with pg.cursor() as cur:
+        with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
+                SCHEMA, q(table), ", ".join(q(c) for c, _, _ in cols))) as cp:
+            for row in rows:
+                h.update(repr(row).encode("utf-8", "surrogatepass"))
+                n += 1
+                added += 1
+                out = list(row)
+                for i in text_cols:
+                    out[i] = text_value(out[i])
+                cp.write_row(out)
+    if not added:
+        return None
+    return n, "{0}:{1}".format(n, h.hexdigest())
+
+
+def reload_set(pg, table, cols, rows):
+    """Replace a bookkeeping table's contents whole, in the caller's transaction."""
+    with pg.cursor() as cur:
+        cur.execute("DELETE FROM pm.{0}".format(table))
+        n = 0
+        with cur.copy("COPY pm.{0} ({1}) FROM STDIN".format(table, ", ".join(cols))) as cp:
+            for row in rows:
+                cp.write_row(row)
+                n += 1
+    return n
+
+
+FILE_SETS = (
+    ("_fiveca", lambda: glob.glob(os.path.join(FIVECA_DIR, "*.csv")) + ([EU_SHEET] if os.path.exists(EU_SHEET) else []),
+     ("sheet", "country", "chamber", "issue", "sheet_date", "row_no", "decision_maker",
+      "placement", "target", "based_on", "confidence", "evidence_items", "data"),
+     fiveca_rows),
+    ("_profiles", lambda: [p for _d, p in profile_paths()],
+     ("country", "file", "name", "body"), profile_rows),
+    ("_editions", lambda: glob.glob(os.path.join(EDITIONS_DIR, "**", "*.md"), recursive=True),
+     ("file", "country", "published", "body"), edition_rows),
+)
+
+
+def sidecar():
+    try:
+        with open(SIDECAR, encoding="utf-8") as f:
+            d = json.load(f)
+        return d.get("sha256"), d.get("published_utc")
+    except (OSError, ValueError):
+        return None, None
+
+
+def sync(dsn, store_path=STORE, only=None):
+    import psycopg   # the Mini's venv only (docs/mcp-server.md); nothing else needs it
+
+    started = datetime.datetime.now(datetime.timezone.utc)
+    run_tag = started.strftime("%y%m%d%H%M")
+    store = open_store(store_path)
+    loaded = kept = 0
+    with psycopg.connect(dsn, autocommit=False) as pg:
+        pg.execute("SET statement_timeout = 0")
+        known = known_fingerprints(pg)
+        known_cols = known_columns(pg)
+        in_new_form = brin_tables(pg)
+        pg.commit()
+        migrations = 0
+        tables = store_tables(store)
+        for table in tables:
+            if only and table not in only:
+                continue
+            t0 = time.time()
+            rows, fp = fingerprint(store, table)
+            big = rows >= BIG_ROWS
+            # A big copy not yet in the new form (no BRIN index) is copied
+            # again in it, a few a night (MIGRATE_PER_RUN).
+            migrate = big and table not in in_new_form and migrations < MIGRATE_PER_RUN
+            if known.get(table) == fp and not migrate:
+                kept += 1
+                continue
+            cols = columns(store, table)
+            if not cols:
+                continue
+            if migrate:
+                migrations += 1
+            elif rows > int(str(known.get(table) or "0:").split(":", 1)[0] or 0) and \
+                    known_cols.get(table) == [(c, t) for c, t, _ in cols]:
+                try:
+                    got = append_rows(pg, store, table, cols, known.get(table))
+                except Exception as exc:   # noqa: BLE001 - a refused row (a key clash): copy it whole
+                    pg.rollback()
+                    print("  {0}: could not add rows ({1}); copying whole".format(
+                        table, str(exc).splitlines()[0] if str(exc) else exc))
+                    got = None
+                if got is not None:
+                    n, fp = got
+                    record_table(pg, table, n, fp, cols, create_sql(store, table))
+                    pg.commit()
+                    loaded += 1
+                    print("  {0}: {1:,} new row(s) added, {2:,} in all, in {3:.0f}s".format(
+                        table, rows - int(str(known.get(table)).split(":", 1)[0]), n, time.time() - t0))
+                    continue
+                pg.rollback()
+            n = copy_table(pg, store, table, cols, big)
+            finish_table(pg, table, cols, indexes(store, table), run_tag, big)
+            record_table(pg, table, n, fp, cols, create_sql(store, table))
+            pg.commit()
+            loaded += 1
+            print("  {0}: {1:,} rows in {2:.0f}s".format(table, n, time.time() - t0))
+        if not only:
+            gone = sorted(set(known) - set(tables) - set(OWN))
+            for table in gone:
+                pg.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(table)))
+                pg.execute("DELETE FROM pm._tables WHERE name = %s", (table,))
+                print("  {0}: gone from the store, dropped".format(table))
+            pg.commit()
+            for name, paths, cols, rows in FILE_SETS:
+                fp = file_set_fingerprint(paths())
+                if known.get(name) == fp:
+                    continue
+                n = reload_set(pg, name, cols, rows())
+                record_table(pg, name, n, fp, [(c, "", 0) for c in cols], None)
+                pg.commit()
+                print("  {0}: {1:,} rows".format(name, n))
+            # The MCP's brute-force log keeps 30 days (mcp_server/sql/setup.sql).
+            pg.execute("DELETE FROM public.pm_auth_failures WHERE at < now() - interval '30 days'")
+            pg.commit()
+        sha, published = sidecar()
+        pg.execute(
+            "INSERT INTO pm._sync_runs (started_at, finished_at, store_sha256, "
+            "store_published_utc, tables_loaded, tables_kept) VALUES (%s, now(), %s, %s, %s, %s)",
+            (started, sha, published, loaded, kept))
+        pg.commit()
+    print("mcp_sync: {0} table(s) copied, {1} unchanged".format(loaded, kept))
+    return loaded, kept
+
+
+def dry_run(store_path=STORE):
+    store = open_store(store_path)
+    for table in store_tables(store):
+        rows, fp = fingerprint(store, table)
+        print("{0}\t{1}\t{2}".format(table, rows, fp))
+    for name, paths, _, _ in FILE_SETS:
+        print("{0}\t-\t{1}".format(name, file_set_fingerprint(paths())))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--dry-run", action="store_true", help="fingerprints only, no connection")
+    ap.add_argument("--table", action="append", help="copy only this table (repeatable)")
+    args = ap.parse_args(argv)
+    if not os.path.exists(STORE):
+        print("mcp_sync: no store at {0}".format(STORE))
+        return 1
+    if args.dry_run:
+        dry_run()
+        return 0
+    dsn = os.environ.get("PM_SYNC_DSN")
+    if not dsn:
+        print("mcp_sync: PM_SYNC_DSN is not set (~/runner/env on the Mini)")
+        return 1
+    sync(dsn, only=set(args.table) if args.table else None)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

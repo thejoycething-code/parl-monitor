@@ -531,6 +531,44 @@ the crosswalk (all 100 carry one), former senators from the historical
 crosswalk, fetched only when an unknown ID appears. An ID nobody knows is
 dropped and recorded as a gap, never stored under a guess.
 
+### Senate roll calls from the Congressional Record (30 October 2026)
+
+senate.gov now answers GitHub's runners with a bot challenge as well (probe
+of 30 October: a challenge at `vote_menu_119_2.xml`; GovTrack challenges
+too), so the Senate half the Mini asks GitHub for has failed daily since 24
+October and the store's last Senate vote was roll 256 of 30 September.
+Never worked around.
+
+`tools/us_senate_record.py` reads the same roll calls from the Congressional
+Record on www.govinfo.gov, keyless and readable from the Mini. Each roll
+call is printed in full in the granule where it happened ("[Rollcall Vote
+No. 253 Leg.]", YEAS--53 and the surnames, NAYS--47 and the surnames), and
+the Daily Digest's Senate section says how many were taken that day, the
+last one's number and their pages ("Record Votes: Four record votes were
+taken today. (Total--256) Pages S5199-S5200, S5241"). So a day costs the
+MODS and the Digest, plus the granules on those pages when a vote is
+missing. A roll call is stored only when every list holds the number its
+heading gives and the yeas and nays match the clerk's tally; each surname
+must match one senator (the state is printed where two share it, "Scott
+(FL)"), else that name is a gap. Rows carry `record_source = 'crec'`, the
+same division key as senate.gov's, and the Record's own words for the
+question and result; `pull_senate` replaces them with senate.gov's file
+when that answers again. Runs in `jobs/us-weekly.sh` every week after the
+Congress step. Fixtures: `tests/fixtures/us_senate_record/`.
+
+**Second fallback: watch.vote (31 October 2026).** Roll calls of the current
+session that neither senate.gov nor the Record gave are read from
+watch.vote's documented public API (`/api/public/v1/votes`, newest first,
+then `/votes/{id}/positions`), keyless at 100 requests per 15 minutes and
+paced at one per 10 s, at most 8 list pages and 25 roll calls a run. Its
+positions carry Bioguide IDs, so nothing is matched by name; a roll call is
+stored only when every position is Yea/Nay/Present/Not Voting and their
+count is the total given. Rows carry `record_source = 'watchvote'`; senate.gov
+replaces them like the Record's. watch.vote's terms (section 4) bar
+systematic scraping and redistribution, so it is a narrow last resort, not a
+bulk source: if it is ever needed for more than a few votes a week, ask for
+an API key and their permission first.
+
 ### Senate amendment purposes: the House rule, both chambers (9 October 2026)
 
 A Senate amendment vote names its amendment's purpose in the vote file
@@ -806,7 +844,7 @@ Parity with the UK Division watch (Christopher: "start the same-day vote briefs"
 - **House.** The Clerk has no index and answers 200 for a roll that does not exist, so the newest roll is found by bisection (about ten small requests) and the walk goes down from it to the start of the window (two days). Each roll in the window is archived. A vote is classified exactly as `us_rollcalls.classify_division` does, with the bill's areas from that bill's own BILLSTATUS file on GovInfo (`bulkdata/BILLSTATUS/<c>/<type>/BILLSTATUS-<c><type><n>.xml`, keyless, a few KB), which also carries the House amendments and the rolls they were voted on. BILLSTATUS lags the floor by days, so a same-day amendment vote's purpose comes from Congress.gov when `CONGRESS_API_KEY` is set; otherwise the brief says the purpose is not published yet and the vote keeps its bill's areas.
 - **What it says.** Chamber and roll, date, measure, question, the Clerk's result word, the tally, the party split, what matched (`amendment`, `own text` or `bill only`, with the areas and terms), the amendment's purpose, the full name lists by position, links, and the 5CA reading's STATUS for that key in `config/us_stance.yaml` ("reading awaiting sign-off" while it is a draft). Never a direction, never a verdict.
 - **Schedule, from measurement.** The 314 House roll calls of 2026 (to 16 September): votes Monday evening to Friday; the last vote of a sitting day fell 00:00-01:00 London on 17 days, 21:00-24:00 on 28, 15:00-16:00 on 9 getaway days, 02:00-04:00 on 5. The Wayback Machine caught rolls 243 and 293 live 42 and 54 minutes after the gavel (the crawler is the limit, not the Clerk). Slots: 22:40 London Mon-Fri, 01:40 and 04:40 London Tue-Sat, the Mac Mini first, GitHub the gated backup.
-- **The Senate: its half runs on GitHub only.** senate.gov refuses the Mini's network (403 on 9 October 2026, as the laptop) and answers GitHub's runners, and the Mini's gate would skip a GitHub backup it did not need, so the Senate half is its own UNGATED job in the same workflow (`senate`, crons `50 0,3 * * 2-6`, 00:50 and 03:50 UTC Tue-Sat, after the Senate's evening votes). One menu request per session dates every vote; each vote in the window is read from its own file, whose amendment purpose is part of its own text. About ten Actions minutes a week. The weekly still collects every Senate vote for the edition; the watch only adds the same-day brief. If senate.gov ever refuses GitHub too, the job fails loudly (alert) and the weekly remains the record.
+- **The Senate: its half runs on GitHub only.** senate.gov refuses the Mini's network (403 on 9 October 2026, as the laptop) and answers GitHub's runners, and the Mini's gate would skip a GitHub backup it did not need, so the Senate half is its own UNGATED job in the same workflow (`senate`, crons `50 0,3 * * 2-6`, 00:50 and 03:50 UTC Tue-Sat, after the Senate's evening votes). One menu request per session dates every vote; each vote in the window is read from its own file, whose amendment purpose is part of its own text. About ten Actions minutes a week. The weekly still collects every Senate vote for the edition; the watch only adds the same-day brief. If senate.gov ever refuses GitHub too, the job fails loudly (alert) and the weekly remains the record. **It did** (late October 2026; the job failed daily from 27 October), so on 6 November 2026 (Chris, "Yes") the cron went and the Mini briefs Senate votes from the Congressional Record after the House half: `tools/us_division_brief.py --chamber senate --source record`, the Record parser of `tools/us_senate_record.py`, a five-day window (the Record prints a day's votes the next day), surnames matched to congress-legislators' sitting senators, a vote whose lists do not add up never briefed. The `senate` job stays for a hand dispatch.
 - Dry run of 9 October 2026 (House not sitting since 16 September, so a window from 14 July): 79 roll calls read, 10 on our ground, among them the three NDAA amendment votes the 5CA drafts name (266, 267, 268), each matched on its amendment purpose and shown as "reading awaiting sign-off".
 
 ## Proposed phasing
@@ -825,6 +863,16 @@ Parity with the UK Division watch (Christopher: "start the same-day vote briefs"
    built 9 October) and the US 5CA (votes, cosponsorships, and the
    per-member speech count 3a already keeps).
 5. **Phase 4: state legislatures, in blocks.** See below.
+
+## The Elections page (29 October 2026, branch `us-elections`)
+
+Chris, 29 October 2026: the US gets the Elections page Canada got on 28 October (PR #513), in the UK's layout (`src/us_elections_page.py`, dispatched from `src/country_elections_page.write`; the sidebar's "Elections" entry appears when the page exists). Five days before the midterms.
+
+- **Sources** (`tools/us_elections.py`, a US weekly step, two requests): the House Clerk's vacancies page (`clerk.house.gov/Members/ViewVacancies`; robots.txt answers 404, so no rules): every seat vacated in the current Congress with the reason and day, the member who left, and either the successor ("Succeeded August 25, 2026" is the special election's day; "Oath of Office on September 01, 2026") or the special election to come ("Date TBD", or its date). congress-legislators' `legislators-current.json`: every sitting member, each senator's class and term end, and appointees' `end-type: special-election` (Ohio and Florida in 2026). `config/us_elections.yaml` (by hand): the statutory rule (2 U.S.C. 7; 2 U.S.C. 1 for the Senate), 5 November 2024, 3 November 2026 and 7 November 2028, the Senate class each elects and the day each new Congress meets (the Twentieth Amendment). uscode.house.gov answered 404 to the section URLs tried from the Mini, so the statute was not re-read; the dates were checked against the rule.
+- **Stored in `us_elections`**: kind `general`, `house-vacancy`, `senate-seat`, `house-seat` (the seats replaced whole by each complete read).
+- **The page**: Coming up (the general election, the 435 House seats and the Senate seats up; each vacant House seat with its special election's day or the Clerk's "Date TBD" and the party that last held it, from `us_members`); the Senate seats up, class by class, appointees' specials marked; Recent results (the Congress's special elections, successor against predecessor, hold or gain where the store has both parties, the oath); the House and the Senate at a glance (each class's next election and seats by party now).
+- **When the polling day passes**: the general election moves to Recent results as "held", with "Results are not yet certified ... this page reports no winner" until the new Congress meets (3 January 2027); the next general election (7 November 2028) becomes the one coming up. No winner is ever stored from this step: the members elected reach the store through the Clerk's roll and congress-legislators.
+- **Measured from the Mac Mini, 29 October 2026**, into a scratch store: 13 vacancies in the 119th Congress (11 filled by special elections, 2 awaiting one: Florida's 20th and Texas's 23rd, both "Date TBD"), 100 Senate seats (35 up on 3 November 2026: class 2's 33 and the Ohio and Florida specials), 439 House seats held (433 voting and 6 non-voting), 3 general elections, no gap. The page is 52 KB.
 
 ## Dates that matter
 
@@ -866,6 +914,15 @@ Parity with the UK Division watch (Christopher: "start the same-day vote briefs"
   resolution agreed to in its chamber is finished business, not a fall,
   and no longer counts as pending either (740 pending on 9 October became
   727 that can actually fall).
+
+## The Constituencies pages (29 October 2026, branch `us-constituencies`)
+
+Chris, 29 October 2026: the US gets the Constituencies pages Canada got on 28 October (PRs #514, #518): `/us/constituencies.html` (map, hemicycle, panel, table; Party or Margin colouring; the Census regions as tabs) and a page per district (`/us/constituencies/florida-20.html`), built by `src/us_constituencies.py` from the UK page's parts.
+
+- **Boundaries**: the Census Bureau's cartographic boundary file of the 119th Congress's districts, 1:500,000 (`cb_2024_us_cd119_500k.zip`, public domain, fetched from the Mini), read in pure Python by `tools/fetch_boundaries.py --us` (already longitude and latitude; simplified topology-aware as Canada's, about 1 km; the Aleutians moved west of -180) into `data/geo/us-cd.geojson`: 441 areas (435 districts and the six delegates), 1.06 MB. The 1:20,000,000 file was too coarse for city districts.
+- **Sources** (`tools/pull_us_seat_results.py`, a US weekly step, and once at deploy while the store has none): the House Clerk's `MemberData.xml` (each seat's member or vacancy; the Clerk codes American Samoa AQ, stored as AS) into `us_house_roll`; congress-legislators' current (weekly) and historical (once) files, every House term since 1789 by state and district number, into `us_seat_terms`; the FEC's "Federal Elections" spreadsheets into `us_seat_results`, read once per cycle (2016, 2018, 2020, 2022 have an .xlsx; 2024 has only a candidate list on 29 October 2026, so the step looks for it on the FEC's index each run; older cycles are .xls or print layouts and are not read). www.fec.gov's Crawl-delay 10 is honoured. MIT Election Lab (WAF challenge) and Wikipedia are not used. A candidate on several party lines is one row (the FEC's combined total, under the major party).
+- **A district number is not a place**: every page says the results and members for a number are for the ground it covered then (the 2010s lines to 2020, the 2020s lines from 2022, some redrawn since).
+- **Measured from the Mac Mini, 29 October 2026**, into a scratch store: 441 seats on the roll (2 vacant), 41,545 House terms (2,523 current, 39,022 historical), 5,332 FEC results (2016: 1,359; 2018: 1,343; 2020: 1,351; 2022: 1,279), no gap, 75 seconds. Pages: the index 328 KB, a district page about 56 KB (441 pages, 24 MB in all), plus the 1.06 MB boundary file.
 
 ## State legislatures: all 50 (decided 9 October 2026, built the same day)
 
@@ -926,3 +983,55 @@ jurisdictions). Possible build orders:
 7. ~~Which state block first?~~ All 50 (decided 9 October), via Open
    States; built 9 October (docs/us-states-scope.md, which has its own open
    questions).
+
+## The day, not only the week (20 October 2026, branch `gaps-anglo`)
+
+`tools/us_schedule.py` dates House floor items by the Majority Leader's
+weekly schedule (majorityleader.gov), reads the Clerk's next sitting
+(clerk.house.gov/floor/<date>.xml), and the Senate's next sitting and
+program from govinfo's Congressional Record Daily Digest, which answers the
+Mini where senate.gov does not. Details: docs/country-parity-handover.md,
+last section.
+
+## The Congressional Record without a key (21 October 2026, branch `speeches-questions`)
+
+`us_record_speeches` was empty because the Mac Mini has no congress_api_key (it is a GitHub secret and a laptop secret only): every Mini run logged "no congress_api_key: the Congressional Record step skipped". Without a key the days are now listed from GovInfo's keyless CREC sitemap (`www.govinfo.gov/sitemap/CREC_<year>_sitemap.xml`, named in its robots.txt; one <url> per day with its lastmod); the metadata and pages were always keyless. **Measured live** on a scratch copy of store sha 4432bac27535: 25 days from 1 September to 19 October, 1,547 speech granules, 2,043 member speeches, **62 on our ground** by 49 members, 0 gaps.
+
+## Parity for the leaders: the secondary legislation block and CRA receipts (23 October 2026, branch `leaders-pq-secleg-us`)
+
+Chris, 23 October 2026: bring the US to the UK's "Secondary legislation with scrutiny stages" and its edition block, per the UK Parity audit of 21 October.
+
+- **The edition's block.** `tools/us_monitor.render_edition` passes `secondary_leg_blocks()` to the countdown assembly (`src/monitor_countdown.assemble(extra=...)`), so the US edition prints the UK-style "Secondary legislation" table (`src/country_countdown.secondary_leg_block`): the rules on our ground that moved in the week, then those still live (a comment period running, or a step in 92 days), each with its procedure and status from its recorded steps. Measured on store f71c0c8b0384: 8 rows (child welfare reporting and the scholarship tax credit with comment periods open to 4 November and 1 December, the hospice wage index, the Title IX recodification, ...).
+- **Received by each House (the CRA window's start).** `src/us_cra.py`, run by `tools/us_record.py` after the speeches: each Record day's "EXECUTIVE COMMUNICATIONS, ETC." (House) and "EXECUTIVE AND OTHER COMMUNICATIONS" (Senate) granules (keyless GovInfo; three requests a day, 30 days a run, each day once: `us_cra_days`) are parsed into `us_cra_receipts` (EC number, title, date received, sender, committee). `src/secondary_leg_sources/us.py` adds a `laid` step for that House to a stored rule whose title matches exactly (folded), never before the rule's first step. The CRA's own clock (days of continuous session, Senate session days) is still not printed anywhere we read, so no deadline is invented. Measured on a copy of the store: 14 Record days (21 September to 19 October, 42 requests), 299 rule communications (92 House, 207 Senate; 297 with a title and date), 190 joined to stored rules, 1 of them on our ground (the Title IX recodification, received in the Senate on 30 September). The rest of the 119th Congress is read 30 days a run.
+- **Written questions: not applicable.** Congress has no written-question procedure: members write letters to agencies, which are not published by either House, and questions for the record are printed (if at all) months later inside hearing transcripts with no answer date or index. Nothing is built; the US has no questions page.
+
+## The Ministers page: the Cabinet and the party leadership (29 October 2026, branch `us-ministers`)
+
+Chris, 29 October 2026: the US gets the Ministers page Canada got on 28 October (PR #512), in the UK's layout (`src/country_ministers_page.py`, `BUILDERS['us']`, drawn by `src/us_ministers.sections`), linked in the sidebar as "Ministers & departments" when the page exists.
+
+- **Sources** (`tools/pull_us_ministers.py`, a US weekly step, three requests): the White House's Cabinet page (`www.whitehouse.gov/administration/cabinet/`; robots.txt disallows only `?s=` searches), read for each card's name and title headings only: the cards' biographies name spouses and children and are never read. congress-legislators (public domain, a documented source): `executive.json` for the President and the Vice President in office, with their term's dates, and `legislators-current.json` for each chamber's `leadership_roles` (Speaker, President pro tempore, the leaders and whips, the conference and caucus officers), with their start dates. Stored in `us_gov_posts` (kind `executive`, `cabinet`, `leadership`); the White House gives no dates, so its changes are snapshot diffs (first_seen / gone_seen, the first read the baseline), as the UK's gov_posts and Canada's parliamentary secretaries.
+- **No shadow cabinet.** The United States has none; each chamber's tab shows the majority and the minority party's leadership as party leadership, a role grouped by the party its title names (Bernie Sanders, an Independent, holds a Senate Democratic post and sits with the Democrats' leadership).
+- **Senate confirmation dates: the hook, waiting for the key.** Congress.gov's `/v3/nomination/{congress}` lists each nomination's description ("Marco Rubio, of Florida, to be Secretary of State.") and latest action ("Confirmed by the Senate by Yea-Nay Vote. 99 - 0."). With `congress_api_key` / `CONGRESS_API_KEY` (read as `tools/us_rollcalls.congress_key` reads it; an X-Api-Key header, never in a URL, a log or a gap row) the step reads this Congress's and the last one's civilian nominations, 250 a page, and `us_ministers.match_confirmations` dates each Cabinet holder where one confirmed nominee has the holder's surname and the holder's title (a "Deputy Attorney General" is not the "Attorney General"). The Mini has no key yet: the step prints one line, records no gap, and the page says the dates will be added. Built and tested against the API's documented reply shape, not a recorded reply: check the first keyed run's log.
+- **Measured from the Mac Mini, 29 October 2026**, into a scratch store: 2 executive, 21 Cabinet, 28 leadership posts, no gap. The page is 48 KB without member photos and 228 KB with the 28 leaders' photos embedded (the deploy's photo pack; Cabinet members outside Congress show initials).
+
+## Congress back to 2010, both chambers (18 November 2026)
+
+Chris, 18 November 2026: "get data on the federal level for all 50 states".
+The store then held the current Congress in full (all 535 seats, every House
+and Senate roll call of the 119th with positions, bills from the 118th) but
+nothing older: House roll calls began in January 2023, Senate roll calls in
+January 2025, floor speeches in July 2025.
+
+- **House votes, 111th to 117th Congresses, and speeches since 2010**: the
+  history plans `us:votes` (periods `congress-<n>`) and `us:speeches` were
+  already built and READY, but the nightly drain had never reached them:
+  `auto_keys` takes AUTO_LIMIT (12) plans a night, votes first and then by
+  country code, and on 15 November it picked `br ch do ec es eu hr hu ie it nl
+  pl`. They run by hand on the Mini (`HB_PLANS="us:votes us:speeches"`).
+- **Senate votes, 2009 to 2024**: new periods `senate-<year>` of the same
+  `us:votes` plan, `tools/us_senate_record.py --history`, from the
+  Congressional Record on www.govinfo.gov (senate.gov refuses the Mini and
+  GitHub). Names are matched against the senators in office on the day
+  (`TermRoster`, from the congress-legislators current and historical files),
+  with the term's party and state; a name that matches none or two is a gap,
+  never a guess.

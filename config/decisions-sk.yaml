@@ -1,0 +1,217 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the SLOVAKIA monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Slovak campaigner or channel get the Slovak edition, or does it stay a DM to Chris alone?"
+    about: "Národná rada Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/slovakia-scope.md:12 (\"delivered to Christopher alone by Slack DM\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: positions-mirror-run
+    decision: "Is SK_POSITIONS_MIRROR=true run once on the Mini, to fill 2,283 owed vote positions from the Žltá stopa GitHub mirror, which declares no licence?"
+    about: "Žltá stopa"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-22
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once now" on the decisions page, 28 October
+      2026.
+    options:
+      - "ask Žltá stopa for a licence, then run"
+      - "run it once now"
+      - "don't run; leave the gap"
+    recommended: "ask Žltá stopa for a licence, then run"
+    reason: "every check against our own pages matched, but the repository declares no licence"
+    source: "docs/slovakia-scope.md:654 (\"Chris's call: the repository declares no licence\"); jobs/sk-positions-backfill.sh:30-39; PR #343"
+
+  - id: unread-votes
+    decision: "Which side is ours on the three Slovak votes that need reading (the \"My Voice, My Choice\" abortion initiative resolution 56671; Hanuliaková's Family Act bill 55573; Horecký's amendment 2 to tlač 733, 56689)?"
+    about: "My Voice, My Choice"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "read each and write yea/nay" on the decisions page,
+      28 October 2026.
+    options:
+      - "read each and write yea/nay"
+      - "mark them not placeable"
+      - "leave them unscored"
+    recommended: "read each"
+    reason: "all three are on abortion or the family"
+    source: "config/sk_stance.yaml:214, 360, 494"
+
+  - id: vlada-petitions
+    decision: "Is www.vlada.gov.sk retried once from the Mini, and the Úrad vlády written to if it still refuses?"
+    about: "Úrad vlády"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-21
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "retry once, then write" on the decisions page, 28
+      October 2026.
+    options:
+      - "retry once, then write"
+      - "leave the gap"
+    recommended: "retry once from the Mini"
+    reason: "the scope calls it worth one retry before writing"
+    source: "docs/slovakia-scope.md:599"
+
+  - id: jbig2dec
+    decision: "Does Chris run `brew install jbig2dec` on the Mini so Slovak scanned answers can be OCR'd?"
+    about: "jbig2dec"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "drop it" on the decisions page, 28 October 2026.
+    options:
+      - "install it"
+      - "drop it"
+    recommended: "drop it"
+    reason: "since 21 October the scans sit under nrsr.sk /web/, which we no longer read"
+    source: "docs/country-parity-handover.md:2442, 2445; src/ocr.py:70"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Slovak term list as a native speaker, using the review pack of 20 October?"
+    about: "36/2005"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/sk.md:22; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: no-kancelaria-letter
+    decision: "Is the Kancelária NR SR written to?"
+    about: "Kancelária"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-21
+    status: decided
+    decided_on: 2026-10-22
+    outcome: "No: \"don't write to the Kancelária; find an alternative.\""
+    source: "docs/slovakia-scope.md:636"
+
+  - id: smacking-bans
+    decision: "Which side are the smacking bans (9/673, 9/1218)?"
+    about: "9/673"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Smacking bans: against (parental rights)\"."
+    source: "docs/country-decisions-2026-10-12.md:20; config/sk_stance.yaml:82-89, 109-116"
+
+  - id: scope-calls
+    decision: "What is in scope for Slovakia?"
+    about: "NGO Act"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "SK1 terms approved; NGO Act in (SK2); Education Act net kept (SK3); parental allowance area 9 (SK4); watchlist with tlač 733 approved (SK5)."
+    source: "docs/country-decisions-2026-10-10.md:67, 82, 102"
+
+  - id: portraits-off
+    decision: "Are Slovak MP photos used?"
+    about: "portrait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "No: \"Not allowed stays off\" (\"Všetky práva vyhradené\")."
+    source: "docs/portraits-logos-licences.md:138, 188-191"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

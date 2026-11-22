@@ -1,68 +1,152 @@
 {
+ "pt-apresentacao-discussao-e-votacao-do-projeto-de-v-48445-14": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "280ed60bb8a276a9930382ca4e2d2471e2938d41b60c95fa323cec4536151b6a",
+  "generated": "2026-10-21",
+  "key": "48445-14",
+  "ready": false,
+  "sha": "c4f5966ef9ab3c98b68f11733106cae28ba4df418f8a5b04c42cffca4e65fac6",
+  "title": "Apresentação, discussão e votação do Projeto de Voto n.º 739/XVII/2.ª (L) - De condenação da perseguição de ativistas e organizações LGBTQIA+ na Turquia."
+ },
+ "pt-aprova-o-estatuto-do-conselho-nacional-de-procri-xvii-j-623": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "df278652b4d4f3a75ba9798d53cb2c9e20014a2dc9aa389806c1c260cf6d6d13",
+  "generated": "2026-10-21",
+  "key": "XVII/J/623",
+  "ready": false,
+  "sha": "1b29f932dd432ae0460fafd1cf485d867b71677ba64abe82d098034b3e4242b4",
+  "title": "Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho"
+ },
+ "pt-definicao-da-metodologia-de-apreciacao-na-especi-48488-5": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f03b7bf5566f8c507561c2c343995561044dfcd9bb36b59d37ec6edea57c9d58",
+  "generated": "2026-10-21",
+  "key": "48488-5",
+  "ready": false,
+  "sha": "ec55085628063903e1fd625dbc98ac6efc8c51ac16d21ee6a804a10e6236580f",
+  "title": "Definição da metodologia de apreciação, na especialidade, dos seguintes projetos de lei:"
+ },
+ "pt-definicao-da-metodologia-de-apreciacao-na-especi-48488-7": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2efebdae18688fba02ec4226eeb411ddc2b7d9a0e2a6415d939ae677f240d3c4",
+  "generated": "2026-10-21",
+  "key": "48488-7",
+  "ready": false,
+  "sha": "1f97392c1a93ef04283d1475338ca9c4616d8c93355bb01e30214925e6a092b3",
+  "title": "Definição da metodologia de apreciação, na especialidade, dos seguintes projetos de resolução:"
+ },
  "pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "bc18de97c6bf7aae1405f2992920b5b152e53e437ed22f340f4c82eea943572c",
+  "content": "3ad7b8c41e709fd7d17c593fa8a2670d4a2d8f92416a267e0d8d059eb2d446ba",
   "generated": "2026-10-10",
   "key": "XVII/R/1202",
   "ready": false,
-  "sha": "d4e616083bd63173028b561c72f5851fd4a30d13c14b456cf2e62258417d6482",
+  "sha": "41305c8b2a5077ea70bab44251c36df18fdffedea3c250061ecd8091f746e15d",
   "title": "Pela garantia do acesso efetivo e atempado à interrupção voluntária da gravidez no Serviço Nacional de Saúde"
  },
  "pt-pela-isencao-de-irs-das-compensacoes-financeiras-xvii-r-835": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1f1a3f1a8220387863b0b8780b0b500f66cbd4e19a5bf8aa60161fd1e02ae34c",
+  "content": "cd0b9911592c2e36c46acb78d224c0e8885ed2bc7c0aa1cc3e8dfa7f8db7b04b",
   "generated": "2026-10-10",
   "key": "XVII/R/835",
   "ready": false,
-  "sha": "299338cdc431bfa057cc222cb190dd0386febf61d6c3678cd2221c2edf350ee9",
+  "sha": "dbff891813dead8895d5d35bb0704f9c06f9a233257f40976220894feaa7213e",
   "title": "Pela isenção de IRS das compensações financeiras atribuídas a vítimas de abusos sexuais ocorridos no contexto da Igreja Católica em Portugal"
  },
  "pt-recomenda-ao-governo-a-autonomizacao-dos-crimes-xvii-r-874": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "73de125ba795a15f548c0a12d6b8fa691cf5d10f7008c9dae660c8782894fc6d",
+  "content": "87cfcfe44b11bff9128bf62d71588591889b359074b13d13020eb43cbe7b7308",
   "generated": "2026-10-10",
   "key": "XVII/R/874",
   "ready": false,
-  "sha": "3534dfad943be88e76785d25825dd0397f0ea7b7cf4892df97c0e43a0c40c137",
+  "sha": "5489b48d4dbe5de0ab7587eeb3d2436c200db24049ec87b625e9f530af885684",
   "title": "Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna"
  },
  "pt-recomenda-ao-governo-o-reforco-das-competencias-xvii-r-1294": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "bb43d0329b115c3f107c91379f3770a4db88f4ba7e296497fa91fb9efda28eb4",
+  "content": "5fdd7d05f4873142db9c2a1a1e0ab92e52b00da172ec7fe9ed135ac2821cf5b8",
   "generated": "2026-10-10",
   "key": "XVII/R/1294",
   "ready": false,
-  "sha": "c1f47f24103ed7df9233ab448d3beb10a81950b8d1362fdf03eb7b85301a616e",
+  "sha": "9671bfc5365aeb0ead9f18aa8de0e837858342458abc1d7c19b2d2355c4c8ee8",
   "title": "Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de centros de PMA"
+ },
+ "pt-recomenda-ao-governo-o-reforco-do-acesso-a-procr-xvii-r-727": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "3e13f7e428296a4dcb10fd459cdaf2b65a39acb6678de22f3e9f6f5506abd668",
+  "generated": "2026-10-21",
+  "key": "XVII/R/727",
+  "ready": false,
+  "sha": "1d916fd0d34a806d1e3f6ba8b0a905ed05a0b66548e7dd13a30c1bf965f51d19",
+  "title": "Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida"
  },
  "pt-recomenda-ao-governo-que-garanta-a-sustentabilid-xvii-r-1008": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "381a9c401c27dfa3f1747157c16a7a7ee172349cf083095546b4cd12dd9db128",
+  "content": "5552ae74dd7d0d076f32b6cd1a0e97faa7d96abb12430e28910a1655d6f3d082",
   "generated": "2026-10-10",
   "key": "XVII/R/1008",
   "ready": false,
-  "sha": "159a5cbe764f82b6cdd0ffc0bd359e4dc8dc10016624ef790d1bd89c57f8808d",
+  "sha": "408ccbc424da66e562503140e69c27e0e9ab988df4e10b5102324f5fc3054b2f",
   "title": "Recomenda ao Governo que garanta a sustentabilidade financeira e operacional das respostas de apoio a vítimas de violência doméstica e de tráfico de seres humanos"
  },
  "pt-recomenda-ao-governo-que-se-oponha-resolutamente-xvii-r-1144": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a1b857c9e364f6d068b6b4d9b0ce22c459c4b8797979983640c2649c52e6e5d4",
+  "content": "1005cf2a13c82bc6ebf58441b4636ca3392d27ff1b04cca98fc6e1a6eea21a4a",
   "generated": "2026-10-10",
   "key": "XVII/R/1144",
   "ready": false,
-  "sha": "a16cbab7271e79976d1b1d24929fe393b4417f3a62b736fd6e3b1133d6c05e0e",
+  "sha": "b5c038f97365760a7ca076b2390893ee583d7617ce94f55524baa6c8c0e722f8",
   "title": "Recomenda ao Governo que se oponha resolutamente à adopção do European Democracy Shield"
  }
 }

@@ -1,6 +1,6 @@
 # Jean-Louis Roumégas
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** ECOS; latest seen in the member list
 - **Constituency or region:** Hérault, circonscription 1
@@ -15,31 +15,43 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI (20 May 2016 to 20 June 2017); NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 14 October 2026).
+- Recorded at votes in the store: ECOLO (first 26 February 2013, last 24 November 2015); NI (first 18 October 2016, last 22 November 2016); ECOS (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (12)
+## Votes on our ground (16)
 
-Recorded positions (12): “pour” 11, “contre” 1.
-By area (every vote): assisted dying: “pour” 4; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 1; religious freedom: “pour” 4, “contre” 1.
+Recorded positions (16): “pour” 12, “contre” 3, “abstention” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 4, “abstention” 1; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 4, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 30 Jun 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 21 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 30 Jun 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 22 Jan 2026 | contre | ECOS (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | ECOS (at the vote) | [l'amendement n° 18 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5105) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | ECOS (at the vote) | [l'amendement n° 7 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5104) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | ECOS (at the vote) | [l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5091) · their vote meant: to adopt amendment 2 to the text “Inscrire la mouvance des frères musulmans sur la liste européenne des organisations…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 22 Jan 2026 | pour | ECOS (at the vote) | [l'amendement n° 1 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5090) | religious freedom, tier 2 |
+| 9 Nov 2025 | pour | ECOS (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · their vote meant: to adopt amendment 1624 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 6 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 6 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et incondit…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1556) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 28 Jan 2025 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à renforcer la lutte contre les violences sexuelles et sexistes (première lecture).; on: Renforc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/657) · bill's areas | sex-based rights |
 | 28 Jan 2025 | pour | ECOS (at the vote) | [l'amendement n° 12 de Mme Capdevielle après l'article 4 de la proposition de loi visant à renforcer la lutte contre les violences sexuelles…](https://www.assemblee-nationale.fr/dyn/17/scrutins/656) · bill's areas | sex-based rights |
+| 17 Mar 2015 | abstention | ECOLO (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
 
 ## Committees and groups (10)
 
@@ -64,7 +76,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 121 of 179 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 123 of 185 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 4 sitting(s), 2024-11-13 to 2026-09-30.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

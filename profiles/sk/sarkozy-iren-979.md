@@ -1,0 +1,59 @@
+# Sárközy, Irén
+
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
+
+- **Party:** MOST - HÍD; latest seen in the member list
+- **Constituency or region:** Trnavský
+- **Elected on the list of:** MOST-HÍD
+- **Source id:** `979`
+
+## Length of service
+
+- **Terms in the source:** term 7, MOST - HÍD (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: MOST - HÍD (first 18 April 2016, last 26 February 2020).
+
+## Votes on our ground (183)
+
+Recorded positions (183): “? (zdržal sa)” 86, “Z (za)” 71, “P (proti)” 19, “0 (neprítomný)” 6, “N (nehlasoval)” 1.
+By area (every vote): abortion: “? (zdržal sa)” 3, “0 (neprítomný)” 1, “P (proti)” 1, “Z (za)” 1; sex-based rights: “? (zdržal sa)” 6, “0 (neprítomný)” 4, “P (proti)” 2; parental rights and education: “Z (za)” 39, “? (zdržal sa)” 34, “P (proti)” 7; free speech and civil liberties: “Z (za)” 8, “? (zdržal sa)” 6, “P (proti)” 5, “N (nehlasoval)” 1; religious freedom: “Z (za)” 8, “? (zdržal sa)” 2, “P (proti)” 1; marriage and family: “? (zdržal sa)” 35, “Z (za)” 11, “P (proti)” 3, “0 (neprítomný)” 1; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 87, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 25 Feb 2020 | 0 (neprítomný) | MOST - HÍD (at the vote) | [Hlasovanie o procedurálnom návrhu posl. Dostál, 1. návrh. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovoro…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43643) | sex-based rights, tier 2 |
+| 25 Feb 2020 | 0 (neprítomný) | MOST - HÍD (at the vote) | [Hlasovanie o procedurálnom návrhu posl. Dostál, 2. návrh. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovoro…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43644) | sex-based rights, tier 2 |
+| 25 Feb 2020 | 0 (neprítomný) | MOST - HÍD (at the vote) | [Hlasovanie o návrhu uznesenia, ktorým vyslovuje súhlas. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovorom…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43645) | sex-based rights, tier 2 |
+| 25 Feb 2020 | 0 (neprítomný) | MOST - HÍD (at the vote) | [Hlasovanie o návrhu uznesenia, ktorým nevyslovuje súhlas. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovoro…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43646) | sex-based rights, tier 2 |
+| 28 Nov 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o návrhu posl. Pašku o novom znení návrhu uznesenia. Návrh poslancov Národnej rady Slovenskej republiky Jaroslava PAŠKU, Tibora…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43453) | sex-based rights, tier 1 |
+| 28 Nov 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o námietke posl. Dostála. Návrh poslancov Národnej rady Slovenskej republiky Jaroslava PAŠKU, Tibora BERNAŤÁKA a Evy SMOLÍKOVEJ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43454) | sex-based rights, tier 1 |
+| 26 Nov 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o pripomienke prezidentky Slovenskej republiky. Zákon zo 16. októbra 2019, ktorým sa mení a dopĺňa zákon č. 201/2008 Z. z. o náh…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43388) | marriage and family, tier 1 |
+| 26 Nov 2019 | 0 (neprítomný) | MOST - HÍD (at the vote) | [Hlasovanie o vrátenom zákone ako o celku. Zákon zo 16. októbra 2019, ktorým sa mení a dopĺňa zákon č. 201/2008 Z. z. o náhradnom výživnom a…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43389) | marriage and family, tier 1 |
+| 28 Oct 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Simony PETRÍK na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43327) | parental rights and education, tier 2 |
+| 28 Oct 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43300) | parental rights and education, tier 2 |
+| 17 Oct 2019 | Z (za) | MOST - HÍD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1, 4, 6, 8, 10 až 14 a 17 až 19. Návrh poslancov Národnej rady Slove…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43184) | parental rights and education, tier 2 |
+| 17 Oct 2019 | Z (za) | MOST - HÍD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Štefana VAVREKA a Ladislava BALÓDIHO na vydanie…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43186) | parental rights and education, tier 2 |
+| 16 Oct 2019 | Z (za) | MOST - HÍD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Návrh poslancov Národnej rady Slovenskej republiky Róberta M…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43154) | marriage and family, tier 1 |
+| 16 Oct 2019 | Z (za) | MOST - HÍD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Róberta MADEJA, Roberta FICA, Erika TOMÁŠA a Jur…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43156) | marriage and family, tier 1 |
+| 16 Oct 2019 | Z (za) | MOST - HÍD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Vládny návrh zákona o finančnej podpore činnosti cirkví a ná…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43092) | religious freedom, tier 2 |
+| 16 Oct 2019 | Z (za) | MOST - HÍD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona o finančnej podpore činnosti cirkví a náboženských spoločností (tlač 1597) - tr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43094) | religious freedom, tier 2 |
+| 25 Sep 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42998) | abortion, tier 1 |
+| 25 Sep 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Milana KRAJNIAKA a J…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42997) | abortion, tier 1 |
+| 25 Sep 2019 | P (proti) | MOST - HÍD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Ras…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42996) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 25 Sep 2019 | ? (zdržal sa) | MOST - HÍD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Ota ŽARNAYA na vydani…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42992) | parental rights and education, tier 2 |
+
+163 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the vote page groups each member under (no club: independent). Positions are the Národná rada's codes, with its word beside each.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

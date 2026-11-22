@@ -1,0 +1,35 @@
+{
+ "cc": "ie",
+ "date": "2026-10-21",
+ "built": "2026-10-21",
+ "sample": false,
+ "subject": "2026/19",
+ "title": "Government Business: Media Regulation Bill 2026 - Committee Stage (Department of Culture, Communications and Sport)",
+ "ids": [
+  "2026/19",
+  "agenda:seanad/2026-10-21/13:00/4"
+ ],
+ "areas": [
+  7
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "seanad/2026-10-21/13:00/4"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "SEANAD",
+  "matched_by": "2026/19"
+ }
+}

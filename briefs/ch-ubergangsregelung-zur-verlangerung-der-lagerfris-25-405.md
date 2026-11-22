@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen
 
-> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Readings of its votes awaiting confirmation: 1. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-17 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -35,13 +35,13 @@ Life
 
 What: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: In Kommission des Nationalrats (last recorded event: 2026-10-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 67 with us, 126 against, 8 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen (25.405)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: In Kommission des Nationalrats (2026-10-16)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11.
+- 5CA summary: 67 with us, 126 against, 8 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Ratsmitglieder).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 198; allies (++): 1; firm opponents (--): 2, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Nationalrat (Ratsmitglieder).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11.
+1. **Vote arithmetic:** 67 with us, 126 against, 8 undecided or with no record (Nationalrat).
 2. **Earlier votes:** 2026-06-09 'Proposition de la majorité (donner suite à l'initiative)' (Ja 124, Nein 62, Abst. 6)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -152,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Nationalrat): ++ x1  + x66  0 x8  - x124  -- x2. Targets (Y): 198. The sheet is beside this file: ch-ubergangsregelung-zur-verlangerung-der-lagerfris-25-405-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,10 +164,14 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the CH store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `25.405`, https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405, areas 10 (surrogacy and embryology).
 - Store takeaway: Parliamentary initiative 25.405 in the Nationalrat; status changed on 16 October 2026
+- Session judge: A Swiss initiative to extend the storage limit for frozen eggs has moved to committee. It reshapes reproductive medicine rules, so it belongs in the weekly edition as the law is watched.
 - Key dates: introduced 2025-02-21; last recorded event 2026-10-16; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `25.405`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 25.405 --by NAME`.
-- No watched or tier-1 vote on this bill in the store yet.
+- Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
+  - `nr-36318` 2026-06-09 Proposition de la majorité (donner suite à l'initiative): needs reading
+- Confirm in docs/5ca-ch-readings.md (tick, then `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME`).
+- 5CA: NR surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 3 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 3 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2026-06-09 NR 'Proposition de la majorité (donner suite à l'initiative)' Ja 124, Nein 62, Abst. 6
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
@@ -176,3 +181,6 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

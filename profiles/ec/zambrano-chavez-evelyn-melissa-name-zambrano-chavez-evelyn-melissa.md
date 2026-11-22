@@ -1,19 +1,20 @@
 # ZAMBRANO CHÁVEZ EVELYN MELISSA
 
-Ecuador. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Ecuador members](index.md).
+Ecuador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “SI” 1.
-By area (every vote): marriage and family: “SI” 1.
+Recorded positions (2): “SI” 2.
+By area (every vote): marriage and family: “SI” 1; prostitution and trafficking: “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: to approve the text “Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 
 ## Notes

@@ -1,0 +1,105 @@
+name: Member photos
+
+# Official member portraits for the member cards (src/member_photos.py,
+# 22 October 2026): each edition's sitting members, only what is due (new
+# members, changed portraits, 180-day refreshes, 30-day rechecks), as 120 px
+# thumbnails in the raw archive (data/raw/member-photos/) with manifests in
+# data/member-photos/. The deploy packs them into one file per country.
+#
+# THE MAC MINI RUNS THIS FIRST, Tuesdays 14:10 London (tools/mini_run.sh
+# member-photos, jobs/member-photos.sh); this cron is the backup and skips
+# itself when the Mini has run (mini-check). One script, two callers: the
+# steps are jobs/member-photos.sh's own. On GitHub there is no sips, so the
+# thumbnails come from Pillow (src/portraits.shrink), and the hcdn.gob.ar
+# hosts are never asked (AR4: the Mini's scheduled monitor only).
+#
+# READS the store, never writes it: no store publish, no sidecar for it.
+on:
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh member-photos); dispatch it here by hand only when the Mini cannot.
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash -eo pipefail {0}
+
+# The same lock as every workflow that commits data/.
+concurrency:
+  group: parl-monitor-state
+  cancel-in-progress: false
+
+jobs:
+  mini-check:
+    uses: ./.github/workflows/mini-check.yml
+    with:
+      job: MEMBER_PHOTOS
+
+  photos:
+    needs: mini-check
+    if: needs.mini-check.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pyyaml pillow==11.3.0
+      - name: Fetch the store
+        id: fetch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/db_state.py --pull
+      - name: Member photos
+        env:
+          # The script's raw pull: the recent day folders and member-photos,
+          # never the whole archive, which outgrows a runner's disk
+          # (24 October 2026: Chris, "Apply all these fixes"); the photos it already holds are member-photos.
+          RAW_PULL_ARGS: "--since-days 1 --include member-photos"
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash jobs/member-photos.sh | tee /tmp/photos.log
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## Member photos"
+            echo '```'
+            grep -E "^member-photos|\[gap\]" /tmp/photos.log | tail -60 || echo "(no summary lines)"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit state
+        # The manifests and the raw sidecar the job's own push rewrote. Never
+        # the store: this workflow does not publish it.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          git config user.name "parl-monitor bot"
+          git config user.email "bot@parl-monitor.invalid"
+          git add data/member-photos data/raw.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Member photos: $(date -u +%Y-%m-%dT%H:%M)Z"
+          # Hardened (docs/mac-mini-runner.md, step 4): six tries with longer,
+          # jittered waits, and never retry while stuck mid-rebase.
+          for attempt in 1 2 3 4 5 6; do
+            if git pull --rebase --autostash origin main; then
+              git push origin main && break
+            else
+              git rebase --abort || true
+              echo "rebase conflict (attempt $attempt)"
+            fi
+            echo "push not landed (attempt $attempt); retrying"
+            sleep $(( attempt * 10 + RANDOM % 10 ))
+          done
+          # A loop that falls out without a successful push must FAIL the step.
+          git fetch -q origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+            echo "the manifest commit never reached origin"; exit 1
+          fi

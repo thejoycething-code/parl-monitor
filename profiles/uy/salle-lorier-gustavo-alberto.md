@@ -1,15 +1,16 @@
 # SALLE LORIER, GUSTAVO ALBERTO
 
-Uruguay, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Uruguay members](index.md).
+Uruguay, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Uruguay members](index.md).
 
 - **Party:** Identidad Soberana; as listed on the member roster
 - **Constituency or region:** Canelones
 - **Source id:** `SALLE LORIER, GUSTAVO ALBERTO`
 
-## Questions on our ground (11)
+## Questions on our ground (12)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [PROGRAMA DE COOPERACIÓN EN SEGURIDAD PÚBLICA FINANCIADO POR EL DEPARTAMENTO DE ESTADO Y EL CONVENIO DE BUDAPEST SOBRE LA CIBERDELINCUENCIA](https://documentos.diputados.gub.uy/docs/L50/Oficio/08167.pdf) | L50/08167 | pedido de informes to MINISTERIO DE RELACIONES EXTERIORES | free speech and civil liberties |
 | 29 Apr 2026 | [PROCESO DE PÉRDIDA DE LA PATRIA POTESTAD OCURRIDO EN EL AÑO 2023, ESTATUS JURÍDICO ACTUAL DEL MENOR Y EXISTENCIA DE AUTORIZACIÓN PARA SALIR…](https://documentos.diputados.gub.uy/docs/L50/Oficio/05602.pdf) | L50/05602 | pedido de informes to MINISTERIO DE DESARROLLO SOCIAL | parental rights and education |
 | 14 Apr 2026 | [DELITOS INFORMÁTICOS E IMPACTO DE LA COOPERACIÓN INTERNACIONAL PARA SU INVESTIGACIÓN](https://documentos.diputados.gub.uy/docs/L50/Oficio/05269.pdf) | L50/05269 | pedido de informes to MINISTERIO DEL INTERIOR | free speech and civil liberties |
 | 30 Jul 2025 | [PRESUPUESTO DESTINADO PARA IMPLEMENTAR LA AGENDA 2030 DESDE EL AÑO 2015 A LA FECHA Y SU PROYECCIÓN FUTURA](https://documentos.diputados.gub.uy/docs/L50/Oficio/02009.pdf) | L50/02009 | pedido de informes to OFICINA DE PLANEAMIENTO Y PRESUPUESTO | free speech and civil liberties |

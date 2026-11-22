@@ -1,6 +1,6 @@
 # LOPEZ SALAZAR KAREN JULIANA
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CITREP 16 YO SOY URABÁ; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** ANTIOQUIA
@@ -11,6 +11,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
+
+## Committees and groups (3)
+
+- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

@@ -1,6 +1,6 @@
 # Harrer Peter Manfred, Mag. (FH)
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6 Steiermark (St)
@@ -12,6 +12,10 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: SPÖ (7 March 2025 to now).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (55)
 
@@ -45,11 +49,24 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (10)
 
 - **Committees:** Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 7 March 2025); Budgetausschuss (Mitglied, since 7 March 2025); Finanzausschuss (Ersatzmitglied, since 7 March 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 24 March 2025); Tourismusausschuss (Mitglied, since 7 March 2025); Umweltausschuss (Ersatzmitglied, since 7 March 2025); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Mitglied, since 3 June 2026); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 21 January 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Irland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Passail | Ortsparteiobmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Marktgemeinde Passail | Vizebürgermeister | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

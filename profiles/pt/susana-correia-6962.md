@@ -1,6 +1,6 @@
 # Susana Correia
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Aveiro
@@ -12,17 +12,32 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Serving since:** 25 October 2019 (Assembleia da República; legislature XIV, XV, XVI, XVII; PS; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
+Group spells, as the source dates them: PS (25 October 2019 to 13 November 2026).
 
-## Votes on our ground (71)
+## 5CA placement
 
-DERIVED positions (71, from the group's vote, X5; not recorded per member): “A Favor” 32, “Abstenção” 22, “Contra” 17.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 5, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 7, “Contra” 5, “A Favor” 4; prostitution and trafficking: “A Favor” 7.
+- abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
+## Votes on our ground (331)
+
+Recorded positions (4): “Abstenção” 4.
+DERIVED positions (327, from the group's vote, X5; not recorded per member): “A Favor” 161, “Contra” 104, “Abstenção” 62.
+By area (every vote): abortion: “A Favor” 14, “Contra” 7, “Abstenção” 4; assisted dying: “A Favor” 30, “Contra” 18, “Abstenção” 16; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 2, “Abstenção” 2; sex-based rights: “A Favor” 35, “Abstenção” 9, “Contra” 9; parental rights and education: “A Favor” 28, “Contra” 23, “Abstenção” 5; free speech and civil liberties: “A Favor” 13, “Contra” 13, “Abstenção” 6; religious freedom: “A Favor” 8, “Contra” 4, “Abstenção” 2; marriage and family: “Contra” 17, “A Favor” 15, “Abstenção” 13; surrogacy and embryology: “A Favor” 15, “Abstenção” 10, “Contra” 2; prostitution and trafficking: “Contra” 17, “A Favor” 16, “Abstenção” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Oct 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em ca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) · **watched** · bill's areas | surrogacy and embryology |
 | 30 Sep 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pel…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Reforço dos direitos dos docentes do Ensino Particular e Cooperativo (2.º alteração ao Decreto-Lei n.º 152/201…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377229) · bill's areas | parental rights and education |
@@ -40,13 +55,10 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Apoio à infância e equidade fiscal: criação de um crédito fiscal que incentiva a natalidade, apoia as famílias…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356951) · bill's areas | marriage and family |
 | 25 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
-| 19 Jun 2026 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
-| 19 Jun 2026 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Caminho para a Flexissegurança alterando o Código do Trabalho e o Regime jurídico de proteção social na parent…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356913) · bill's areas | marriage and family |
-| 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Reforça os direitos laborais em matéria de parentalidade, saúde, bem-estar e conciliação da vida profissional,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356911) · bill's areas | marriage and family |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+311 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -55,10 +67,23 @@ The latest 20:
 | 13 Feb 2026 | [Recomenda ao Governo a valorização dos Cuidados Paliativos Comunitários](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356165) | XVII/R/600 | author | assisted dying |
 | 11 Dec 2025 | [Recomenda a criação de um Projeto-Piloto de Literacia em Fertilidade e Parentalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315860) | XVII/R/422 | author | marriage and family, surrogacy and embryology |
 | 4 Dec 2025 | [Esclarece a criminalização da esterilização forçada, nomeadamente das pessoas com deficiência, e implementa medidas de garantia dos direito…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315823) | XVII/J/313 | author | abortion |
+| 27 Sep 2024 | [Pela garantia e promoção dos direitos sexuais e reprodutivos ao longo da vida, incluindo na menopausa](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294142) | XVI/R/330 | author | abortion |
+| 17 Sep 2024 | [Procede à 3.ª Alteração à Lei n.º 16/2007, de 17 de abril alterando alguns dos requisitos para a realização da interrupção voluntária da gr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284083) | XVI/J/264 | author | abortion, religious freedom, **watched** |
+| 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
+| 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
+| 15 Oct 2021 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121202) | XIV/J/995 | author | sex-based rights |
+| 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
+
+## Committees and groups (5)
+
+- **Committees:** Comissão de Assuntos Europeus (Efetivo, since 26 June 2025); Comissão de Educação e Ciência (Suplente, since 25 September 2025); Comissão de Saúde (CGP, since 26 June 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - África do Sul (Membro, since 17 July 2025); Grupo Parlamentar de Amizade Portugal - Andorra (Presidente, since 17 July 2025).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 38 of 40 sitting(s) (2 excused or with a reason given), 2026-05-06 to 2026-10-15.
+- **Plenary**: present at 123 of 128 sitting(s) (5 excused or with a reason given), 2025-06-03 to 2026-10-28.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

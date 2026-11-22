@@ -4,6 +4,8 @@ No network. The payloads are REAL, recorded on 9 October 2026:
 tests/fixtures/us_division_brief (two Clerk roll calls, the Clerk's error page
 for a roll that does not exist, two BILLSTATUS files), tests/fixtures/us_senate,
 tests/fixtures/ie and tests/fixtures/au (the collectors' own fixtures).
+tests/fixtures/vote_briefs holds the draft 5CA readings the briefs report on,
+so a signing in the live config/<cc>_stance.yaml does not move these tests.
 """
 
 import datetime as dt
@@ -28,6 +30,17 @@ import ie_division_brief as ieb  # noqa: E402
 import us_division_brief as usb  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures")
+# Draft readings as the live config/<cc>_stance.yaml held them before they were
+# signed (28 October 2026, #491): the live files move on, these stay drafts.
+STANCE = os.path.join(FIX, "vote_briefs")
+
+
+def stance_path(cc):
+    return os.path.join(STANCE, "{0}_stance.yaml".format(cc))
+
+
+def stance_status(cc, key):
+    return vote_brief.stance_status(cc, key, path=stance_path(cc))
 
 
 def _read(path):
@@ -114,9 +127,9 @@ class UsHouseTests(unittest.TestCase):
         self.assertFalse(votes["house-119-2-285"]["on_ground"])   # the quorum call
 
     def test_the_stance_status_is_read_never_the_direction(self):
-        self.assertEqual(vote_brief.stance_status("us", "house-119-2-266"),
-                         "reading awaiting sign-off (a draft in config/us_stance.yaml).")
-        self.assertIn("no 5CA reading", vote_brief.stance_status("us", "house-119-2-286"))
+        self.assertEqual(stance_status("us", "house-119-2-266"),
+                         "reading awaiting sign-off (a draft in tests/fixtures/vote_briefs/us_stance.yaml).")
+        self.assertIn("no 5CA reading", stance_status("us", "house-119-2-286"))
 
 
 class UsSenateTests(unittest.TestCase):
@@ -133,7 +146,7 @@ class UsSenateTests(unittest.TestCase):
         self.assertTrue(v["on_ground"])
         self.assertEqual(v["matched"], "own text")
         self.assertIn("senate.gov", v["url"])
-        self.assertIn("awaiting sign-off", vote_brief.stance_status("us", v["key"]))
+        self.assertIn("awaiting sign-off", stance_status("us", v["key"]))
 
 
 # --- Ireland -----------------------------------------------------------------
@@ -181,7 +194,7 @@ class IrelandTests(unittest.TestCase):
         # config/ie_stance.yaml's lobbies line, counted from the store: FF 12 Tá, 30 Níl.
         self.assertEqual((parties["Fianna Fáil"]["Tá (Yes)"], parties["Fianna Fáil"]["Níl (No)"]), (12, 30))
         self.assertTrue(any("joined by its debate section" in n for n in v["notes"]))
-        self.assertIn("awaiting sign-off", vote_brief.stance_status("ie", v["key"]))
+        self.assertIn("awaiting sign-off", stance_status("ie", v["key"]))
         self.assertEqual(v["file_key"], "dail-34-2026-06-17-vote_149")
 
     def test_the_window_is_kept(self):
@@ -225,7 +238,7 @@ class AustraliaTests(unittest.TestCase):
         parties = dict(v["parties"])
         self.assertEqual(parties["Liberal Party"]["Aye"], 14)
         self.assertEqual(parties["Australian Labor Party"]["No"], 19)
-        self.assertIn("awaiting sign-off", vote_brief.stance_status("au", v["key"]))
+        self.assertIn("awaiting sign-off", stance_status("au", v["key"]))
 
     def test_nothing_posted_reads_nothing(self):
         fake = FakeOpenAustralia()
@@ -289,7 +302,7 @@ class NoVerdictTests(unittest.TestCase):
                              usr.empty_watchlist(), log=lambda *_: None)
         ie = ieb.collect(FakeOireachtas(), "2026-06-15", "2026-06-18", log=lambda *_: None)
         for v in [x for x in us + ie + au_votes() if x["on_ground"]]:
-            stance = vote_brief.stance_status(v["cc"], v["key"])
+            stance = stance_status(v["cc"], v["key"])
             yield v, (vote_brief.brief_markdown(v, names, stance, generated="now"),
                       vote_brief.dm_text(v, names, stance, "https://example/brief.md"))
 
@@ -307,7 +320,7 @@ class NoVerdictTests(unittest.TestCase):
         +/- values; none of it may reach a brief before a human signs."""
         from src import readings5ca as r5
         for v, texts in self._all():
-            entry = r5.load_stance(os.path.join(ROOT, "config", "{0}_stance.yaml".format(v["cc"]))).get(v["key"])
+            entry = r5.load_stance(stance_path(v["cc"])).get(v["key"])
             if not entry:
                 continue
             for text in texts:
@@ -359,7 +372,9 @@ class WiringTests(unittest.TestCase):
             self.assertIn("U05LJP0BT61", job)
 
     def test_each_workflow_is_gated_named_and_alerted_on(self):
-        alert = _read(os.path.join(ROOT, ".github", "workflows", "alert.yml"))
+        # Alerted on by the Mac Mini's runner since 22 October 2026 (alert.yml
+        # is gone); the Senate half, GitHub's alone, DMs its own failure.
+        alert = _read(os.path.join(ROOT, "tools", "mini_run.sh"))
         for cc, (gate, name) in WATCHES.items():
             flow = self._flow(cc)
             self.assertTrue(flow.startswith("name: {0}\n".format(name)), cc)
@@ -369,7 +384,7 @@ class WiringTests(unittest.TestCase):
             self.assertIn("bash jobs/{0}-division-watch.sh".format(cc), flow)
             self.assertIn("group: parl-monitor-state", flow)
             self.assertNotIn("db_state.py", flow)
-            self.assertIn('"{0}"'.format(name), alert)
+            self.assertIn("tools/alert_failure.py", alert)
 
     def test_the_senate_half_runs_on_github_only_and_ungated(self):
         import yaml
@@ -379,26 +394,38 @@ class WiringTests(unittest.TestCase):
         self.assertIn("50 0,3 * * 2-6", senate["if"])
         self.assertIn("50 0,3 * * 2-6", doc["jobs"]["mini-check"]["if"])     # no gate minute spent
         self.assertIn("US_DIVISION_CHAMBER: senate", self._flow("us"))
+        # Nothing on the Mini watches this half, so it reports its own failure.
+        last = senate["steps"][-1]
+        self.assertEqual(last.get("if"), "failure()")
+        self.assertIn("tools/alert_failure.py", last["run"])
+        self.assertIn("SLACK_BOT_TOKEN", last["env"])
 
-    def test_the_mini_runs_the_london_hours_the_crons_name_in_summer(self):
-        """launchd keeps London time; the crons are UTC, written for BST
-        (London = UTC+1), as for the UK division watch. The Senate cron has no
-        Mini half."""
+    def test_the_mini_holds_every_slot_and_github_none(self):
+        """launchd keeps London time. GitHub's House/Dail/Reps backup crons
+        went on 22 October 2026 (Actions minutes), and the US Senate cron on
+        6 November 2026 (PR #568: the Mini briefs Senate votes from the
+        Congressional Record), so no division watch has a GitHub cron."""
         import plistlib
+        # The US and Australian watches run inside the Mini's chained jobs
+        # since 13 November 2026 (jobs/evening-chain.sh, jobs/overnight-watch.sh).
+        chained = set()
+        for chain in ("evening-chain", "overnight-watch"):
+            src = open(os.path.join(ROOT, "jobs", chain + ".sh"), encoding="utf-8").read()
+            chained.update(re.search(r"^# mini_run: chain (.+)$", src, re.M).group(1).split())
         for cc in WATCHES:
-            with open(os.path.join(ROOT, "ops", "launchd",
-                                   "net.citizengo.parlmonitor.{0}-division-watch.plist".format(cc)), "rb") as fh:
-                plist = plistlib.load(fh)
-            self.assertEqual(plist["ProgramArguments"][-1], "{0}-division-watch".format(cc))
-            self.assertTrue(plist["ProgramArguments"][1].startswith("/Users/christopherjoyce/runner/"))
-            london = {(s["Weekday"] % 7, s["Hour"], s["Minute"]) for s in plist["StartCalendarInterval"]}
-            utc = set()
-            for cron in _crons(self._flow(cc)):
-                if cron.startswith("50 0,3"):
-                    continue
-                utc |= _expand(cron)
-            as_london = {((d + (h + 1) // 24) % 7, (h + 1) % 24, m) for d, h, m in utc}
-            self.assertEqual(as_london, london, cc)
+            path = os.path.join(ROOT, "ops", "launchd",
+                                "net.citizengo.parlmonitor.{0}-division-watch.plist".format(cc))
+            if not os.path.exists(path):
+                self.assertIn("{0}-division-watch".format(cc), chained, cc)
+            else:
+                with open(path, "rb") as fh:
+                    plist = plistlib.load(fh)
+                self.assertEqual(plist["ProgramArguments"][-1], "{0}-division-watch".format(cc))
+                self.assertTrue(plist["ProgramArguments"][1].startswith("/Users/christopherjoyce/runner/"))
+                self.assertTrue(plist["StartCalendarInterval"], cc)
+            left = [c for c in _crons(self._flow(cc)) if not c.startswith("50 0,3")]
+            self.assertEqual(left, [], cc)
+        self.assertEqual(_crons(self._flow("us")), [])
 
     def test_no_slot_collides_with_another_workflow(self):
         mine, others = {}, {}

@@ -13,6 +13,16 @@ Measured 10 October 2026: the Herbstsession 2026 (to 2 October) is the
 latest session in the service; the Wintersession (from 30 November) has no
 meetings yet. Refs are the short business numbers ('25.3944'), the keys
 config/watchlist-ch.yaml and ch_businesses.short_number use.
+
+WHY FOUR RUNS STORED NOTHING (checked 20 October 2026, UK-parity audit).
+Not a fault: the archived replies of 12, 13 and 20 October are `{"d":[]}`
+for both Meeting (today to 63 days on) and Session (StartDate from today),
+because the Herbstsession closed on 2 October and the service holds no
+Wintersession meeting or session record yet. The same Meeting query over
+28 September to 2 October gives 510 points, so the reader works; it fills
+when the Wintersession programme is published (a few weeks before 30
+November). Committee meetings are confidential (ParlA art. 47) and are not
+an agenda source: N/A, not a gap.
 """
 
 from __future__ import annotations

@@ -490,3 +490,47 @@ Reader: `src/gov_doc_sources/pe.py` (TAXONOMIES taxonomy-es for Peru), tests `te
 **Measured, live run 16 October 2026** (scratch store): 26 September to 16 October, 1,162 national norms listed, 0 on our ground; 24 drafts out for comment (23 draft pages read), 22 with a computed closing date (one period is in working days; one norm extends an earlier draft's period from a date it does not give, so it is left undated rather than dated wrongly). A longer probe (16 July to 25 September, 4,943 norms) found one tier-1 norm on our ground, the appointment of the Director General de Justicia y Libertad Religiosa (14 September, area 8): national output on our ground is rare and mostly appointments.
 
 **Examples (deadline rows, not on our ground)**: R.M. 613-2026-MINEDU, draft supreme decree on discipline in schools (regulation_draft, Educación, published 12 October, closes 27 October); R.M. 369-2026-MINCETUR, draft regulation of the film incentives law (regulation_draft, Comercio Exterior y Turismo, closes 5 November); Resolución D000193-2026-CONADIS-PRE (regulation_draft, Mujer y Poblaciones Vulnerables, 30 working days, no date computed).
+
+## Written requests for information and the answers (built 20 October 2026, branch `gaps-latam`)
+
+The Constitution's art. 96 lets every member ask a minister or public body
+for information in writing. The Congreso's Sistema de gestión de pedidos de
+información records each request, its reminders and the sector's answer, and
+publishes them in a public viewer linked from diputados.congreso.gob.pe. Its
+JSON service (api.congreso.gob.pe/visor-pedidos-informacion-service/
+reporte-web; robots.txt 404, no rules; asked through the guard) is keyless.
+
+- `tools/pe_questions.py` (new table `pe_questions`): both chambers' requests
+  of the current period (POST `/pedidos-diputado`, `/pedidos-senador`),
+  classified on the sumilla and the body asked (taxonomy-es, pe), and the
+  detail (date, due date, author, committee) of each request on our ground.
+  `tipoAtencion` ("ATENDIDO") is not an answered flag and is kept as listed.
+- `src/pq_answers_pe.py` (the shared `pq_answers`): the request's documents
+  (`-web-documentos/<pedidoId>`), the request's oficio and the answer's PDF
+  read with pypdf; an answer document is linked only through the request's
+  own document list. A migrated 2021-2024 answer (pedidos.congreso.gob.pe,
+  which no longer resolves) is unreadable, never "unanswered".
+- In the Latam edition as "question" items with the answer's line
+  (`src/latam.items_pe_questions`, `pq_answers.annotate`).
+- Steps in `jobs/pe-weekly.sh` (the workflow runs the script; its timeout
+  raised to 70 minutes).
+- Live on 20 October 2026 (scratch database from store sha cd398c87f1c2):
+  502 requests (398 Diputados, 104 Senado) since the bicameral Congress was
+  installed; 4 on our ground (two on abortion statistics to the Ministerio de
+  Salud, one on trafficking for organs, one on school equipment); all 4
+  unanswered, each with its due date; all 4 askers linked to `pe_members`.
+  The 2021-2026 Congress's 11,876 requests are not read (nothing after March
+  2025 in the register; migrated answers unreachable). Interpelaciones and
+  invitaciones are answered orally in the Pleno: not written answers.
+
+## Citizens' legislative initiatives (petitions step, 21 October 2026, branch `petitions-more`)
+
+Reader: `src/petition_sources/pe.py` (`tools/country_petitions.py pe`, a step of `jobs/pe-weekly.sh` before the Latam edition; shown through `src/latam.py` PETITIONS). Kind `initiative`, item id `ic:<proyectoLey>`.
+
+- **Source**: the Congress's bills JSON (api.congreso.gob.pe `spley-portal-service/proyecto-ley/lista-con-filtro`, the call `tools/pe_rollcalls.py` makes; robots.txt 404, no rules). The service returns no proponent id to filter on, so the current period (2026) is listed for the three chamber codes and the citizens' bills kept: a number ending `-IC`, or proponent "Iniciativas Ciudadanas" (backed by signatures of 0.3 per cent of the electorate, verified by RENIEC). Kept two years after filing.
+- **Rare**: 1 in 13,000 bills of the 2021-2026 Congress (11821/2024-IC, a constitutional reform barring a constituent assembly).
+- **Not covered**: ONPE signature drives still collecting (they name private promoters; no official list found); the Foro Legislativo Virtual (opinions, not petitions).
+
+## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
+
+The Diario de los Debates sits on www2.congreso.gob.pe, whose robots.txt is `User-Agent: * / Disallow: /` (only Google is let in), and its view stops at the 2011-2016 period; the bicameral Congress's own transcripts were not found on www.congreso.gob.pe. A gap; a written request to diariodebates@congreso.gob.pe would be the route.

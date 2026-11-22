@@ -1,0 +1,67 @@
+# The Honourable Wilfred P. Moore
+
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
+
+- **Party:** Senate Liberal Caucus; latest seen in the member list
+- **Province:** Nova Scotia
+- **Source id:** `senator-124`
+
+## Length of service
+
+- **In our records since:** 14 December 2011 (Senate; DERIVED: the first division or speech the store records for this member, last 22 November 2016. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 17 June 2016).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “Nay” 9, “Yea” 5.
+By area (every vote): assisted dying: “Nay” 9, “Yea” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 14 vote(s): with their party's majority 12, against it 2.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 1, against us 10.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 17 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Government Motion no.…](https://sencanada.ca/en/in-the-chamber/votes/details/433010/42-1) · their vote meant: against that motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Government Motion no.…](https://sencanada.ca/en/in-the-chamber/votes/details/432969/42-1) · their vote meant: to adopt Senator Joyal's amendment to the motion accepting the House of Commons' response on Bill C-14 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 15 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432564/42-1) · **against us** (confirmed reading) · their vote meant: to pass Bill C-14 (medical assistance in dying) at third reading in the Senate, as amended (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 14 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432315/42-1) · **against us** (confirmed reading) · their vote meant: to adopt Senator Lankin's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 13 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432114/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 13 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432095/42-1) · their vote meant: to adopt Senator Jaffer's subamendment to Senator Cowan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 13 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432056/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 10 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431912/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 10 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431897/42-1) · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431823/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431794/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 8 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against us** (confirmed reading) · their vote meant: to adopt Senator Joyal's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+
+## Debates on our ground they spoke in (8)
+
+The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Where | Their speeches | Areas |
+|---|---|---|---|---|
+| 22 Nov 2016 | [Ending the Captivity of Whales and Dolphins Bill - Motion in Amendment (Bill S-203)](https://sencanada.ca/en/content/sen/chamber/421/debates/074db_2016-11-22-e) | Senate | 1 | surrogacy and embryology |
+| 17 Jun 2016 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and for Non-Insistence Upon Certain Sen…](https://sencanada.ca/en/content/sen/chamber/421/debates/052db_2016-06-17-e) | Senate | 2 | assisted dying |
+| 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 2 | assisted dying |
+| 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 3 | assisted dying |
+| 8 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/045db_2016-06-08-e) | Senate | 2 | assisted dying |
+| 12 May 2016 | [Human Rights Abuses in Iran - Inquiry - Debate Continued](https://sencanada.ca/en/content/sen/chamber/421/debates/036db_2016-05-12-e) | Senate | 1 | free speech and civil liberties |
+| 26 May 2015 | [Intelligence and Security Committee of Parliament Bill - Second Reading - Debate Continued (Bill S-220)](https://sencanada.ca/en/content/sen/chamber/412/debates/143db_2015-05-26-e) | Senate | 1 | free speech and civil liberties |
+| 14 Dec 2011 | [The Honourable Irwin Cotler, P.C., O.C.](https://sencanada.ca/en/content/sen/chamber/411/debates/042db_2011-12-14-e) | Senate | 1 | free speech and civil liberties |
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

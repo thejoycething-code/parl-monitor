@@ -1,0 +1,228 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the SWITZERLAND monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Swiss campaigner or channel get the Swiss edition, or does it stay a DM to Chris alone?"
+    about: "Bundesversammlung Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/switzerland-scope.md:11 (\"delivered to Christopher alone (Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: 24026-article-votes
+    decision: "Which side is ours on the article votes of individual taxation 24.026 (tariff and deduction detail), now the bill itself is against us?"
+    about: "Individualbesteuerung"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "score them as the bill (against)" on the decisions
+      page, 28 October 2026.
+    options:
+      - "score them as the bill (against)"
+      - "read each"
+      - "mark them not placeable"
+    recommended: "mark them not placeable unless an article changes the marriage effect"
+    reason: "the drafter says the family-policy effect pulls both ways"
+    source: "docs/5ca-ch-shortlist.md (#1-2: sr-7403, sr-7404)"
+
+  - id: proposed-readings
+    decision: "Does Chris confirm the 10 proposed Swiss readings in one command?"
+    about: "Volksinitiative"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-18
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "confirm after a skim" on the decisions page, 28
+      October 2026.
+    options:
+      - "confirm after a skim"
+      - "read each first"
+    recommended: "confirm after a skim"
+    reason: "they are drafted with a proposed side and clear Switzerland's queue"
+    source: "docs/5ca-ch-shortlist.md (the --confirm line)"
+
+  - id: aargau
+    decision: "Aargau's whole parliament section is blocked: was the request to its Parlamentsdienst sent (one record says 13 October, another says it awaits Chris), and is it chased?"
+    about: "Aargau"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "chase parlamentsdienst@ag.ch" on the decisions
+      page, 28 October 2026.
+    options:
+      - "chase parlamentsdienst@ag.ch"
+      - "read adopted acts only"
+    recommended: "chase parlamentsdienst@ag.ch"
+    reason: "the record conflicts, so one message settles both"
+    source: "docs/country-parity-handover.md:1211; docs/switzerland-cantons-scope.md:535-536, 576-579"
+
+  - id: st-gallen
+    decision: "St. Gallen has not answered the open-data permission email: chase it, or keep reading ratsinfo.sg.ch?"
+    about: "St. Gallen"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "keep the alternative route" on the decisions page,
+      28 October 2026.
+    options:
+      - "chase"
+      - "keep the alternative route"
+    recommended: "keep the alternative route"
+    reason: "it already works"
+    source: "docs/country-parity-handover.md:1209; docs/switzerland-cantons-scope.md:520-521"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Swiss (German, French, Italian) term list as a native speaker, using the review pack of 20 October?"
+    about: "E-ID"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/switzerland-scope.md:421-422; docs/taxonomy-review/ch.md:22-34; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: individual-taxation
+    decision: "Which side is individual taxation 24.026?"
+    about: "24.026"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "Against (\"they weaken marriage in law\"), the 12 October theme."
+    source: "docs/country-decisions-2026-10-12.md:25-26; PR #125"
+
+  - id: scope-calls
+    decision: "What is in scope for Switzerland?"
+    about: "burqa"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "E-ID (CH3), burqa ban (CH4), Italian texts (CH6); antisemitism out (X13); femicide in at tier 2 (X11)."
+    source: "docs/country-decisions-2026-10-10.md:43, 45, 62-63, 99"
+
+  - id: family-reunification
+    decision: "Are the family-reunification bills scored?"
+    about: "24.4444"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "No: \"No CitizenGO stake (Chris, 12 Oct 2026)\"."
+    source: "docs/country-decisions-2026-10-12.md:60-64"
+
+  - id: blocked-cantons
+    decision: "Are the blocked cantons asked for access?"
+    about: "canton"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "\"Email all and explore external ways too\"; Basel-Stadt, Basel-Landschaft and Thurgau granted it."
+    source: "docs/switzerland-cantons-scope.md:155; PR #183"
+
+  - id: openparldata
+    decision: "Is OpenParlData.ch used for the cantons?"
+    about: "OpenParlData"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-16
+    outcome: "Approved for every canton it covers other than Aargau (CC BY 4.0)."
+    source: "docs/switzerland-cantons-scope.md:584-586"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

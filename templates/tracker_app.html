@@ -9,26 +9,48 @@
 <style>
 /* CitizenGO palette: #4285f4 / #FFFFFF / #EEEEEE / #52575C; tags #DB544F #55B159 #FFEBAD.
    Built by src/tracker_app.py from templates/tracker_app.html; mockup docs/tracker-shell-mockup.html. */
-:root { --blue:#4285f4; --ink:#52575C; --grey:#EEEEEE; --line:#DDE2E8; --red:#DB544F;
+:root { --sidebg:#FFFFFF; --head:#2B2F33; --green-d:#2E8B3A; --amber-d:#B07F00; --line2:#EEF1F6; --blue:#4285f4; --ink:#52575C; --grey:#EEEEEE; --line:#DDE2E8; --red:#DB544F;
         --green:#55B159; --amber:#FFEBAD; --soft:#F6F8FB; --side:#3A3F44; --side2:#30353A; --bg:#F3F5F8; --card:#FFFFFF; }
 * { box-sizing:border-box; }
 html, body { margin:0; }
 body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
 a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
 button, input, select, textarea { font:inherit; color:inherit; }
-.app { display:grid; grid-template-columns:15.5rem minmax(0,1fr); min-height:100vh; }
-.side { background:var(--side); color:#E8EAED; display:flex; flex-direction:column; position:sticky; top:0; height:100vh; overflow-y:auto; }
-.brand { padding:1rem 1rem .8rem; border-bottom:1px solid #ffffff14; }
-.brand b { display:block; font-size:1.02rem; color:#FFF; } .brand span { font-size:.75em; opacity:.7; }
-.nav { padding:.3rem 0 1rem; }
-.nav h6 { margin:1rem 1rem .25rem; font-size:.66rem; letter-spacing:.09em; text-transform:uppercase; opacity:.55; font-weight:500; }
-.nav a { display:flex; justify-content:space-between; align-items:center; gap:.5rem; color:#E8EAED; padding:.36rem 1rem; font-size:.9em; border-left:3px solid transparent; }
-.nav a:hover { background:#ffffff0d; text-decoration:none; }
-.nav a.on { background:#ffffff14; border-left-color:var(--blue); color:#FFF; font-weight:500; }
-.nav .n { font-size:.72em; background:#ffffff1f; border-radius:999px; padding:0 .5em; }
+.app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* ---------- sidebar ---------- */
+.side { background:var(--sidebg); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
 .nav .n.hot { background:var(--red); color:#FFF; }
-.side .foot { margin-top:auto; padding:.8rem 1rem 1rem; font-size:.78em; border-top:1px solid #ffffff14; }
-.side .foot a { color:#C9CDD2; display:block; padding:.12rem 0; }
+.side .foot a { display:block; padding:.12rem 0; }
+
 .main { min-width:0; }
 .top { position:sticky; top:0; z-index:5; background:#FFF; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.7rem; padding:.55rem 1.3rem; }
 .burger { display:none; background:none; border:0; font-size:1.3rem; cursor:pointer; }
@@ -149,11 +171,62 @@ aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); bord
 .ev:hover { text-decoration:none; background:#E8EEF8; }
 .ev.bill{border-color:#4285f4}.ev.si{border-color:#7B61C9}.ev.consult,.ev.evidence{border-color:#1C8C8C}.ev.pet{border-color:#C77412}.ev.event{border-color:#2E8B57}.ev.foreign{border-color:#A54E8D}
 .listcal { display:none; }
+.cv-bar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin:.4rem 0 .8rem; }
+.cv-bar .seg { display:inline-flex; background:var(--soft); border-radius:999px; padding:3px; gap:2px; }
+.cv-bar .seg button { border:0; background:none; font:700 .78rem inherit; font-family:inherit; color:#5F6670; padding:.4rem .7rem; border-radius:999px; cursor:pointer; }
+.cv-bar .seg button.on { background:#fff; color:var(--blue); box-shadow:0 1px 2px #0002; }
+.cv-bar select { font:500 .82rem inherit; font-family:inherit; border:1.5px solid #D6E4FD; border-radius:999px; padding:.38rem .8rem; background:#fff; }
+.cv-keys { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin-bottom:.7rem; font-size:.8rem; }
+.cv-keys b { font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:#d93025; }
+.cv-keys button { border:0; background:#FBE1DF; color:#20242a; border-radius:999px; padding:.3rem .7rem; font:500 .78rem inherit; font-family:inherit; cursor:pointer; }
+.cv-keys button span { font-weight:700; color:#d93025; margin-right:.35rem; }
+.cv-nav { display:flex; align-items:center; gap:.5rem; margin-bottom:.6rem; } .cv-nav h2 { margin:0 .3rem; font-size:1.05rem; }
+.cv-wrap { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; align-items:start; }
+.cv-weeks { display:grid; gap:.45rem; }
+.cv-week { display:grid; gap:.45rem; }
+.cv-day { background:#fff; border-radius:10px; box-shadow:0 1px 2px #2B2F3314; min-height:6.2rem; padding:.4rem; display:grid; gap:.3rem; align-content:start; min-width:0; }
+.cv-day .n { font:700 .72rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
+.cv-day.key .n { color:#fff; background:#d93025; border-radius:5px; padding:.05rem .35rem; justify-self:start; }
+.cv-day.today { outline:2px solid var(--blue); }
+.cv-day.past { display:none; } .showpast .cv-day.past { display:grid; opacity:.5; } .month .cv-day.past { display:grid; opacity:.5; }
+.cv-day.off, .cv-col.off { background:repeating-linear-gradient(135deg,#fff 0 7px,#F1F3F6 7px 14px); }
+.cv-day .why, .cv-col .why { font-size:.66rem; color:#7A5B00; }
+.cv-chip { position:relative; display:block; width:100%; text-align:left; border:0; border-left:4px solid var(--iss); background:#F4F7FC; border-radius:6px; padding:.3rem 1.3rem .3rem .45rem;
+  font:500 .74rem/1.3 inherit; font-family:inherit; color:var(--ink); cursor:pointer; overflow-wrap:anywhere; }
+.cv-chip:hover { background:#E8EEF8; } .cv-chip small { display:block; color:#8A9097; font-size:.66rem; }
+.cv-chip .ini, .cv-blk .ini, .cv-legend .ini { position:absolute; right:.25rem; top:.25rem; width:.85rem; height:.85rem; border-radius:50%; background:var(--hc); color:#fff;
+  font:900 .52rem/.85rem inherit; font-family:inherit; text-align:center; }
+.cv-legend .ini { position:static; display:inline-block; margin-right:.3rem; vertical-align:-.1rem; }
+.cv-link { border:0; background:none; color:var(--blue); font:700 .8rem inherit; font-family:inherit; cursor:pointer; padding:.4rem 0; }
+.cv-hours { display:grid; gap:0 .35rem; align-items:start; }
+.cv-hd { font:700 .72rem inherit; font-family:inherit; color:#5F6670; text-align:center; padding:.3rem 0; } .cv-hd.today { color:var(--blue); }
+.cv-adl { font:700 .62rem inherit; font-family:inherit; color:#8A9097; text-align:right; padding-top:.35rem; }
+.cv-ad { display:grid; gap:.25rem; background:var(--soft); border-radius:6px; padding:.25rem; min-height:1.8rem; margin-bottom:.35rem; }
+.cv-tls { grid-column:1; } .cv-tl { font:700 .64rem "Roboto Mono", monospace; color:#8A9097; text-align:right; padding-right:.3rem; border-top:1px solid var(--grey); box-sizing:border-box; }
+.cv-col { position:relative; background:repeating-linear-gradient(#fff 0 39px,var(--grey) 39px 40px); border-radius:6px; }
+.cv-col.today { outline:2px solid var(--blue); }
+.cv-blk { position:absolute; border:0; border-left:4px solid var(--iss); background:#fff; border-radius:6px; box-shadow:0 1px 3px #0002; padding:.2rem 1.1rem .2rem .35rem;
+  font:600 .68rem/1.2 inherit; font-family:inherit; text-align:left; overflow:hidden; cursor:pointer; color:var(--ink); }
+.cv-blk small { display:block; font:700 .62rem "Roboto Mono", monospace; color:#8A9097; }
+.cv-col .why { position:absolute; left:.3rem; bottom:.3rem; right:.3rem; }
+.cv-ag { display:grid; grid-template-columns:7rem minmax(0,1fr); gap:.6rem; padding:.45rem 0; border-bottom:1px solid var(--grey); }
+.cv-ag .d { font:700 .78rem inherit; font-family:inherit; color:#5F6670; } .cv-ag.key .d { color:#d93025; }
+.cv-ag > div { display:grid; gap:.3rem; }
+.cv-panel[hidden] { display:none; }
+.cv-panel { width:19rem; max-width:calc(100vw - 2rem); max-height:calc(100vh - 7rem); overflow:auto; background:#fff; border-radius:12px; box-shadow:0 8px 30px #0003; padding:.9rem 1rem; position:fixed; right:1rem; top:5.5rem; z-index:60; display:grid; gap:.35rem; font-size:.86rem; }
+.cv-panel h3 { margin:.1rem 0; font-size:1rem; } .cv-panel p { margin:0; }
+.cv-x { position:absolute; right:.5rem; top:.4rem; border:0; background:none; font-size:1.2rem; cursor:pointer; color:#8A9097; }
+.cv-kd { font:900 .66rem inherit; font-family:inherit; letter-spacing:.1em; color:#fff; background:#d93025; border-radius:999px; padding:.2rem .5rem; justify-self:start; }
+.cv-links { display:grid; gap:.25rem; margin-top:.3rem; } .cv-links a { font-weight:700; }
+.cv-legend { display:flex; flex-wrap:wrap; gap:.4rem .9rem; font-size:.72rem; color:#5F6670; margin-top:.8rem; }
+.cv-legend i { display:inline-block; width:.6rem; height:.6rem; border-radius:2px; margin-right:.3rem; } .cv-legend i.hatch { background:repeating-linear-gradient(135deg,#fff 0 3px,#C9CED6 3px 6px); }
+.dot { display:inline-block; width:.55rem; height:.55rem; border-radius:50%; margin-right:.35rem; }
+@media (max-width: 900px) { .cv-panel { left:1rem; right:1rem; top:auto; bottom:1rem; width:auto; } .cv-week { grid-template-columns:1fr !important; } }
 .listcal h4 { margin:.9rem 0 .2rem; font-size:.85em; }
 .note { font-size:.8em; background:var(--card); border-left:3px solid var(--blue); padding:.5rem .8rem; margin:1.2rem 0 0; border-radius:0 4px 4px 0; max-width:60rem; }
 @media (max-width: 900px) {
   .app { grid-template-columns:minmax(0,1fr); }
-  .side { position:fixed; left:0; top:0; bottom:0; width:16rem; z-index:20; transform:translateX(-100%); transition:transform .2s; }
+  .side { position:fixed; left:0; top:0; bottom:0; width:17rem; z-index:20; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .burger { display:block; }
   .top { padding:.5rem .8rem; } .hide-s { display:none; }
@@ -164,25 +237,18 @@ aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); bord
   .dwrap { grid-template-columns:minmax(0,1fr); }
   .cal { display:none; } .listcal { display:block; }
 }
+/*__SHELL_CSS__*/
 @media print { .side, .top, .actions, .star, aside .notes { display:none !important; } .app { display:block; } body { background:#FFF; } }
 </style></head><body>
 <div class="app">
-<nav class="side" id="side" aria-label="Main">
-  <div class="brand"><b>Parliamentary Monitor</b><span id="built"></span></div>
-  <div class="nav" id="nav"></div>
-  <div class="foot">
-    <a href="/edition.html">This week's edition</a>
-    <a href="/tracker/calendar.ics">Calendar feed (.ics)</a>
-    <a href="/tracker/feed.xml">What changed (RSS)</a>
-    <a href="/tracker/items.csv">Everything as CSV</a>
-  </div>
-</nav>
+<!--SIDEBAR-->
 <div class="main">
   <header class="top">
     <button class="burger" aria-label="Menu" id="burger">&#9776;</button>
     <div class="search"><input id="q" type="search" placeholder="Search everything we track" aria-label="Search"><kbd>/</kbd></div>
     <span class="spacer"></span>
     <a class="topbtn hide-s" href="#home" id="sinceBtn">What changed</a>
+    <a class="topbtn hide-s" href="/tracker/calendar.ics" title="Calendar feed for Outlook or Google">Calendar feed</a>
     <button class="topbtn hide-s" onclick="window.print()">Print or save PDF</button>
   </header>
   <div class="page">
@@ -223,28 +289,18 @@ const tag = i => i.priority ? `<span class="tag ${esc(i.priority)}">${esc(i.prio
 
 // ---------- sidebar ----------
 function renderNav(view, type) {
-  const count = t => ITEMS.filter(i => (t === 'all' || (t === 'foreign' ? !isUK(i) : isUK(i) && i.type === t))).length;
-  const present = Object.keys(TYPES).filter(t => count(t));
-  const link = (href, label, n, on, hot) => `<a href="${href}" class="${on ? 'on' : ''}">${label}${n != null ? `<span class="n ${hot ? 'hot' : ''}">${n}</span>` : ''}</a>`;
-  const nchg = DATA.changes.length;
-  document.getElementById('nav').innerHTML =
-    link('#home', 'This week', nchg ? nchg + ' changes' : null, view === 'home', nchg) +
-    link('#calendar', 'Calendar', null, view === 'calendar') +
-    link('#watch', 'Watch list', watched.size, view === 'watch') +
-    '<h6>Tracker</h6>' + link('#tracker/all', 'Everything we track', count('all'), view === 'tracker' && type === 'all') +
-    present.map(t => link('#tracker/' + t, TYPES[t][1], count(t), view === 'tracker' && type === t)).join('') +
-    (count('foreign') ? link('#tracker/foreign', 'Other parliaments', count('foreign'), view === 'tracker' && type === 'foreign') : '') +
-    '<h6>People and votes</h6>' + link('/mp-votes.html', 'How did my MP vote?') + link('/5ca.html', 'Parliamentarians (5CA)') +
-    link('/votes-countries.html', 'Votes in other countries') + link('/bill-timelines.html', 'Bill timelines') +
-    '<h6>Our issues</h6>' + DATA.meta.areas.map(a => link('#tracker/all/' + encodeURIComponent(a), esc(a), null, false)).join('') +
-    link('/issues.html', 'Issue pages') + '<h6>Editions</h6>' + link('/edition.html', "This week's edition") +
-    link('/questions.html', 'Questions and answers') + link('/petitions.html', 'All petitions');
+  // The sidebar is the site's shared one (src/home_page.py); here it only
+  // marks where you are: the calendar, or everything we track.
+  document.querySelectorAll('#side .nav a').forEach(a => {
+    const h = a.getAttribute('href');
+    a.classList.toggle('on', view === 'calendar' ? h === '/tracker/#calendar' : h === '/tracker/#tracker/all');
+  });
 }
 
 // ---------- rows ----------
 function rowHtml(i) {
   return `<div class="row">
-    <button class="star ${watched.has(i.id) ? 'on' : ''}" data-id="${esc(i.id)}" aria-label="Watch" title="Add to watch list">&#9733;</button>
+
     <div><div class="meta">${tag(i)}${typeChip(i)}${(i.areas || []).map(a => `<span class="area">${esc(a)}</span>`).join('')}${mv(i)}</div>
       <h4><a href="#item/${encodeURIComponent(i.id)}">${esc(i.title)}</a></h4>
       ${i.parent ? `<div class="meta">to the ${esc(i.parent)}</div>` : ''}${i.why ? `<p class="why">${esc(i.why)}</p>` : ''}</div>
@@ -277,7 +333,6 @@ function renderHome() {
         <div class="stat ${deadlines.filter(i => days(i.next) <= 21).length ? 'alert' : ''}"><b>${deadlines.filter(i => days(i.next) <= 21).length}</b><span>deadlines in the next 21 days</span></div>
         <div class="stat"><b>${upcoming.length}</b><span>dated items in the next 14 days</span></div>
         <div class="stat"><b>${DATA.changes.length}</b><span>changes since ${DATA.meta.since ? fmtD(DATA.meta.since) : 'the first build'}</span></div>
-        <div class="stat"><b>${newAm}</b><span>new amendments on watched bills</span></div>
         <div class="stat"><b>${pets[0] ? '+' + pets[0].gain.toLocaleString('en-GB') : '0'}</b><span>fastest petition this week</span></div>
       </div>
       <div class="panel span8"><h3>What changed ${unseen ? '<span class="mv new">since your last visit</span>' : ''}<span>${DATA.meta.since ? 'since the ' + fmtD(DATA.meta.since) + ' build' : 'first build: nothing to compare yet'}</span></h3>
@@ -291,7 +346,7 @@ function renderHome() {
           <div class="bar"><i style="width:${Math.min(100, p.signatures / p.target * 100).toFixed(1)}%"></i></div>
           <span class="small muted">${p.signatures.toLocaleString('en-GB')} of ${p.target.toLocaleString('en-GB')} ${p.target === 10000 ? 'for a Government response' : 'for a debate'}</span></div>`).join('') : '<p class="small muted">No weekly movement recorded yet.</p>'}</div>
     </div>
-    <p class="note">Your watch list, notes and the "since your last visit" marker are kept in this browser only. Subscribe to the <a href="/tracker/calendar.ics">calendar feed</a> or the <a href="/tracker/feed.xml">what-changed RSS</a> (Slack and Teams can follow RSS).</p>`;
+    <p class="note">Notes and the "since your last visit" marker are kept in this browser only. Subscribe to the <a href="/tracker/calendar.ics">calendar feed</a> or the <a href="/tracker/feed.xml">what-changed RSS</a>.</p>`;
 }
 
 // ---------- tracker ----------
@@ -314,7 +369,7 @@ function renderTracker() {
   const list = filtered();
   document.getElementById('v-tracker').innerHTML = `
     <h1>${esc(F.type === 'all' ? 'Everything we track' : name(F.type))}${F.area ? ': ' + esc(F.area) : ''}</h1>
-    <p class="sub">${list.length} item${list.length === 1 ? '' : 's'}${F.q ? ' matching "' + esc(F.q) + '"' : ''}. Star an item to put it on your watch list.</p>
+    <p class="sub">${list.length} item${list.length === 1 ? '' : 's'}${F.q ? ' matching "' + esc(F.q) + '"' : ''}.</p>
     <div class="toolbar">
       <div class="chips">${present.map(t => `<button data-type="${t}" class="${F.type === t ? 'on' : ''}">${esc(name(t))}</button>`).join('')}</div>
       <div class="right">
@@ -370,7 +425,7 @@ function renderItem(id) {
   el.innerHTML = `<div class="dwrap"><div>
     <div class="crumb"><a href="#tracker/${i.cc === 'uk' ? esc(i.type) : 'foreign'}">${esc(i.cc === 'uk' ? TYPES[i.type][1] : 'Other parliaments')}</a>${(i.areas || []).length ? ' / ' + (i.areas || []).map(a => `<a href="#tracker/all/${encodeURIComponent(a)}">${esc(a)}</a>`).join(', ') : ''}</div>
     <div class="dtitle"><h1>${esc(i.title)}</h1>
-      <div class="actions"><button class="star btn ${watched.has(i.id) ? 'on' : ''}" data-id="${esc(i.id)}">&#9733; ${watched.has(i.id) ? 'Watching' : 'Watch'}</button>
+      <div class="actions">
       ${i.next && days(i.next) >= 0 ? '<button class="btn" id="oneIcs">Add date to calendar</button>' : ''}
       ${i.url ? `<a class="btn" href="${esc(i.url)}" rel="noopener">Official record</a>` : ''}</div></div>
     <div class="meta">${tag(i)}${typeChip(i)}${mv(i)}</div>
@@ -386,7 +441,7 @@ function renderItem(id) {
     ${rel.length ? `<div class="box"><h5>Linked on our board</h5><ul>${rel.slice(0, 6).map(r => `<li>${typeChip(r)} <a href="#item/${encodeURIComponent(r.id)}">${esc(r.title)}</a><span class="s">${esc(r.stage || '')}</span></li>`).join('')}</ul></div>` : ''}
     ${peers.length ? `<div class="box"><h5>More on the same ground</h5><ul>${peers.map(r => `<li><a href="#item/${encodeURIComponent(r.id)}">${esc(r.title)}</a><span class="s">${esc(r.stage || '')}</span></li>`).join('')}</ul></div>` : ''}
     <div class="box notes"><h5>My notes</h5><textarea id="note" placeholder="Notes on this item, kept in this browser.">${esc(notes[i.id] || '')}</textarea></div>
-    <div class="box"><h5>Follow this</h5><ul><li><a href="/tracker/feed.xml">What changed (RSS)</a><span class="s">Paste into Slack's /feed or Teams' RSS connector</span></li><li><a href="/tracker/calendar.ics">Calendar feed (.ics)</a></li></ul></div>
+    <div class="box"><h5>Follow this</h5><ul><li><a href="/tracker/feed.xml">What changed (RSS)</a><span class="s">For any feed reader</span></li><li><a href="/tracker/calendar.ics">Calendar feed (.ics)</a></li></ul></div>
   </aside></div>`;
   el.querySelectorAll('.tabs button').forEach(b => b.onclick = () => el.querySelectorAll('[data-tab]').forEach(x => x.classList.toggle('on', x.dataset.tab === b.dataset.tab)));
   document.getElementById('note').oninput = e => { const n = store.get('pm-notes', {}); n[i.id] = e.target.value; store.set('pm-notes', n); };
@@ -395,36 +450,183 @@ function renderItem(id) {
 }
 
 // ---------- calendar ----------
-let calMonth = TODAY.slice(0, 7);
+// ---------- calendar (Christopher, 25 October 2026: calendar mock-ups rounds 1-2) ----------
+// Parliament tabs; Weeks / Week by hour / Agenda / Month; Type and Issue filters;
+// chips with the issue as the left edge and the House as a small initial (C2);
+// one entry per Bill per day (3A); a side panel (5A); key dates above (6B);
+// days a House isn't sitting hatched with why (7A); past days drop off (8A);
+// this view as a calendar file (9A); arrows and Today (10B); prep sheet before,
+// pack after (11A). Week by hour puts untimed items in an All day row and
+// overlapping ones side by side (W1).
+const CAL = {view: 'weeks', parl: 'all', type: '', area: '', anchor: null, past: false, open: null};
+const PARLS = [['all','All'],['westminster','Westminster'],['holyrood','Holyrood'],['senedd','Senedd'],['stormont','Stormont']];
+const HOUSE = {Commons:['C','#0b6e4f'], Lords:['L','#9c1c2b'], Holyrood:['S','#5b3fa0'], Senedd:['W','#b4471a'], 'NI Assembly':['N','#2f6fe0']};
+const ISSUE_COL = ['#7B4FD0','#E8B400','#D46A4C','#0F9D8A','#4285f4','#C2185B','#2E7D32','#8D6E63','#00838F','#6D4C41','#5C6BC0','#EF6C00','#546E7A'];
+const AREAS = (DATA.meta.areas || []);
+const issueCol = a => a ? ISSUE_COL[Math.max(0, AREAS.indexOf(a)) % ISSUE_COL.length] : '#8A9097';
+const SIT = DATA.meta.sitting || [], PREP = DATA.meta.prep || {}, PACKS = DATA.meta.packs || [];
+function houseOf(i) {
+  const f = Object.fromEntries((i.facts || []).filter(x => Array.isArray(x) && x.length === 2));
+  const h = (f.House || i.where || '').toLowerCase();
+  if (i.cc && i.cc !== 'uk') return null;
+  if (h.startsWith('lords')) return 'Lords';
+  if (h.startsWith('commons') || /joint|public bill/.test(h)) return 'Commons';
+  if (/holyrood|scottish/.test(h)) return 'Holyrood';
+  if (/senedd|welsh/.test(h)) return 'Senedd';
+  if (/assembly|northern ireland|stormont/.test(h)) return 'NI Assembly';
+  return /^(\d|.*commons debate)/i.test(i.title || '') ? 'Commons' : 'Commons';
+}
+const parlOf = h => ({Commons:'westminster', Lords:'westminster', Holyrood:'holyrood', Senedd:'senedd', 'NI Assembly':'stormont'})[h] || 'other';
+const TIME = /^(\d{1,2})(?:\.(\d{2}))?(am|pm),\s*[^.]*\.\s*/i;
+function timeOf(t) { const m = TIME.exec(t || ''); if (!m) return null; let h = +m[1] % 12 + (m[3].toLowerCase() === 'pm' ? 12 : 0); return h + (+(m[2] || 0)) / 60; }
+const cleanTitle = t => (t || '').replace(TIME, '').replace(/\s*[-–(]+\s*(committee stage\s*)?\(?day \d+\)?\s*$/i, '').trim();
+const baseKey = t => cleanTitle(t).split(/\s+-\s+|:\s/)[0].toLowerCase();
+const hhmm = x => x == null ? '' : `${Math.floor(x)}.${String(Math.round(x % 1 * 60)).padStart(2, '0')}`;
+function calItems() {
+  const out = [];
+  ITEMS.forEach(i => {
+    const ds = (i.next ? [i.next] : []).concat((i.events || []).filter(e => e.date && e.date !== i.next).map(e => e.date));
+    if (i.type === 'event' && i.date && !ds.includes(i.date)) ds.push(i.date);
+    const house = houseOf(i), parl = house ? parlOf(house) : 'other';
+    if (CAL.parl !== 'all' && parl !== CAL.parl) return;
+    if (CAL.type && i.type !== CAL.type) return;
+    if (CAL.area && !(i.areas || []).includes(CAL.area)) return;
+    [...new Set(ds)].forEach(d => out.push({d, i, house, t: timeOf(i.title)}));
+  });
+  return out;
+}
+function folded(list) {                                   // 3A: one entry per Bill per day
+  const by = {};
+  list.forEach(x => { const k = x.d + '|' + (x.house || '') + '|' + baseKey(x.i.title); (by[k] = by[k] || []).push(x); });
+  return Object.values(by).map(g => { g.sort((a, b) => (a.t ?? 99) - (b.t ?? 99));
+    const title = g.map(x => cleanTitle(x.i.title)).sort((a, b) => b.length - a.length)[0];
+    return {d: g[0].d, i: g.find(x => x.i.type === 'event')?.i || g[0].i, house: g[0].house, t: g[0].t, times: g.map(x => x.t).filter(x => x != null), title, all: g.map(x => x.i)}; });
+}
+const isKey = x => x.all.some(i => i.priority === 'ACT') || (/second reading|third reading|report stage/i.test(x.title) && x.all.some(i => (i.areas || []).length));
+function notSitting(iso) {                                // 7A
+  const want = CAL.parl === 'all' ? ['Commons', 'Lords'] : CAL.parl === 'westminster' ? ['Commons', 'Lords'] :
+    CAL.parl === 'holyrood' ? ['Holyrood'] : CAL.parl === 'stormont' ? ['NI Assembly'] : [];
+  const hits = SIT.filter(r => r[1] <= iso && iso <= r[2] && want.includes(r[0]));     // All: Westminster's reasons; each tab its own
+  const off = want.length && want.every(h => hits.some(r => r[0] === h));
+  const one = {};                                          // one reason per House: a recess over a non-sitting Friday
+  hits.forEach(r => { if (!one[r[0]] || one[r[0]] === 'Non-sitting Friday') one[r[0]] = r[3]; });
+  return {off, why: Object.entries(one).map(([h, w]) => (h === 'NI Assembly' ? 'Assembly' : h) + ': ' + w)};
+}
+function chip(x, big) {                                   // 2A with C2
+  const h = HOUSE[x.house] || ['•', '#8A9097'], area = (x.i.areas || [])[0];
+  const times = x.times.length ? ' · ' + x.times.map(hhmm).join(' & ') : '';
+  return `<button class="cv-chip${isKey(x) ? ' key' : ''}" data-cv="${esc(x.i.id)}|${x.d}" style="--iss:${issueCol(area)};--hc:${h[1]}" title="${esc(x.title)}">` +
+    `<span class="ini" title="${esc(x.house || 'Other')}">${h[0]}</span>${esc(big ? x.title : (x.title.length > 64 ? x.title.slice(0, 62) + '…' : x.title))}<small>${esc(times.slice(3) ? times : '')}</small></button>`;
+}
+const isoD = d => d.toISOString().slice(0, 10);
+const addD = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return isoD(d); };
+const mondayOf = iso => { const d = new Date(iso + 'T12:00:00Z'), w = (d.getUTCDay() + 6) % 7; return w >= 5 && iso === TODAY ? addD(iso, 7 - w) : addD(iso, -w); };   // at the weekend, the week ahead
+const dayLabel = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', {weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC'});
+function cellHTML(iso, evs, big) {
+  const ns = notSitting(iso), key = evs.some(isKey);
+  return `<div class="cv-day${iso < TODAY ? ' past' : ''}${iso === TODAY ? ' today' : ''}${ns.off ? ' off' : ''}${key ? ' key' : ''}">` +
+    `<span class="n">${dayLabel(iso)}</span>${ns.why.length ? `<span class="why">${esc(ns.why.join(' · '))}</span>` : ''}${evs.map(x => chip(x, big)).join('')}</div>`;
+}
+function weekRow(mon, byDay, big) {
+  const days = [0,1,2,3,4,5,6].map(k => addD(mon, k)).filter((iso, k) => k < 5 || (byDay[iso] || []).length);
+  return `<div class="cv-week" style="grid-template-columns:repeat(${days.length},minmax(0,1fr))">${days.map(iso => cellHTML(iso, byDay[iso] || [], big)).join('')}</div>`;
+}
 function renderCalendar() {
-  const [y, m] = calMonth.split('-').map(Number);
-  const first = new Date(Date.UTC(y, m - 1, 1)), start = new Date(first); start.setUTCDate(1 - ((first.getUTCDay() + 6) % 7));
-  const dated = {};
-  ITEMS.forEach(i => { (i.next ? [i.next] : []).concat((i.events || []).filter(e => e.date && e.date >= TODAY && e.date !== i.next).map(e => e.date)).forEach(d => (dated[d] = dated[d] || []).push(i)); });
-  const evA = (i, d) => `<a class="ev ${i.cc === 'uk' ? esc(i.type) : 'foreign'}" href="#item/${encodeURIComponent(i.id)}" title="${esc(i.title)}">${esc(i.cc === 'uk' ? '' : i.flag + ' ')}${esc(i.title.length > 70 ? i.title.slice(0, 68) + '...' : i.title)}</a>`;
-  let cells = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d => `<div class="dow">${d}</div>`).join(''), list = '';
-  for (let k = 0; k < 42; k++) {
-    const d = new Date(start); d.setUTCDate(start.getUTCDate() + k);
-    const iso = d.toISOString().slice(0, 10), es = dated[iso] || [];
-    cells += `<div class="day ${d.getUTCMonth() !== m - 1 ? 'out' : ''} ${iso < TODAY ? 'past' : ''} ${iso === TODAY ? 'today' : ''}"><div class="num">${d.getUTCDate()}</div>${es.slice(0, 4).map(i => evA(i, iso)).join('')}${es.length > 4 ? `<span class="small muted">+${es.length - 4} more</span>` : ''}</div>`;
-    if (es.length && d.getUTCMonth() === m - 1 && iso >= TODAY) list += `<h4>${d.toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short', timeZone:'UTC'})}</h4>${es.map(i => evA(i, iso)).join('')}`;
+  const all = folded(calItems()), byDay = {};
+  all.forEach(x => (byDay[x.d] = byDay[x.d] || []).push(x));
+  Object.values(byDay).forEach(l => l.sort((a, b) => (a.t ?? 99) - (b.t ?? 99)));
+  const anchor = CAL.anchor || TODAY, thisMon = mondayOf(anchor);
+  let body = '', label = '';
+  if (CAL.view === 'weeks') {
+    const start = CAL.past ? addD(thisMon, -28) : thisMon;
+    label = 'From ' + dayLabel(start);
+    for (let w = 0; w < (CAL.past ? 10 : 6); w++) body += weekRow(addD(start, 7 * w), byDay, false);
+    body = `<div class="cv-weeks${CAL.past ? ' showpast' : ''}">${body}</div><button class="cv-link" id="cvPast">${CAL.past ? 'Hide earlier weeks' : 'Show earlier weeks'}</button>`;
+  } else if (CAL.view === 'hours') {                      // W1
+    const days = [0,1,2,3,4].map(k => addD(thisMon, k)).concat([5,6].map(k => addD(thisMon, k)).filter(iso => (byDay[iso] || []).length));
+    label = 'Week of ' + dayLabel(thisMon);
+    const H0 = 8, H1 = 22, PX = 40;
+    const allday = days.map(iso => `<div class="cv-ad">${(byDay[iso] || []).filter(x => x.t == null).map(x => chip(x, false)).join('')}</div>`).join('');
+    const cols = days.map(iso => {
+      const ev = [];
+      (byDay[iso] || []).filter(x => x.t != null).forEach(x => x.times.forEach(t => ev.push({x, t, e: t + 1.5})));
+      ev.sort((a, b) => a.t - b.t); const lanes = [];
+      ev.forEach(v => { let k = lanes.findIndex(end => end <= v.t); if (k < 0) { k = lanes.length; lanes.push(0); } lanes[k] = v.e; v.k = k; });
+      const n = Math.max(1, lanes.length), ns = notSitting(iso);
+      return `<div class="cv-col${ns.off ? ' off' : ''}${iso === TODAY ? ' today' : ''}" style="height:${(H1 - H0) * PX}px">` + ev.map(v => {
+        const h = HOUSE[v.x.house] || ['•', '#8A9097'];
+        return `<button class="cv-blk" data-cv="${esc(v.x.i.id)}|${v.x.d}" style="top:${(Math.max(H0, v.t) - H0) * PX}px;height:${1.5 * PX - 3}px;left:${100 * v.k / n}%;width:calc(${100 / n}% - 3px);--iss:${issueCol((v.x.i.areas || [])[0])};--hc:${h[1]}"><small>${hhmm(v.t)}</small><span class="ini">${h[0]}</span>${esc(v.x.title)}</button>`;
+      }).join('') + `${ns.why.length ? `<span class="why">${esc(ns.why.join(' · '))}</span>` : ''}</div>`;
+    }).join('');
+    const tl = Array.from({length: H1 - H0}, (_, k) => `<div class="cv-tl" style="height:${PX}px">${H0 + k}.00</div>`).join('');
+    const g = `grid-template-columns:3rem repeat(${days.length},minmax(0,1fr))`;
+    body = `<div class="cv-hours" style="${g}"><span></span>${days.map(iso => `<span class="cv-hd${iso === TODAY ? ' today' : ''}">${dayLabel(iso)}</span>`).join('')}` +
+      `<span class="cv-adl">All day</span>${allday}<div class="cv-tls">${tl}</div>${cols}</div><p class="small muted">Times are as Parliament lists them; items it hasn't timed sit in All day. Each block shows an hour and a half.</p>`;
+  } else if (CAL.view === 'agenda') {
+    label = 'From ' + dayLabel(TODAY);
+    const days = Object.keys(byDay).filter(d => d >= TODAY && d <= addD(TODAY, 56)).sort();
+    body = days.map(iso => `<div class="cv-ag${byDay[iso].some(isKey) ? ' key' : ''}"><span class="d">${dayLabel(iso)}</span><div>${byDay[iso].map(x => chip(x, true)).join('')}</div></div>`).join('') ||
+      '<p class="small muted">Nothing dated in the next eight weeks for this view.</p>';
+  } else {
+    const [y, m] = (CAL.anchor || TODAY).slice(0, 7).split('-').map(Number);
+    const first = `${y}-${String(m).padStart(2, '0')}-01`;
+    label = new Date(first + 'T12:00:00Z').toLocaleDateString('en-GB', {month: 'long', year: 'numeric', timeZone: 'UTC'});
+    for (let mon = mondayOf(first); mon.slice(0, 7) <= first.slice(0, 7) || mon < first; mon = addD(mon, 7)) body += weekRow(mon, byDay, false);
+    body = `<div class="cv-weeks month">${body}</div>`;
   }
-  const label = first.toLocaleDateString('en-GB', {month:'long', year:'numeric', timeZone:'UTC'});
+  const keys = all.filter(x => x.d >= TODAY && x.d <= addD(TODAY, 42) && isKey(x)).sort((a, b) => a.d < b.d ? -1 : 1);
+  const keyStrip = keys.length ? `<div class="cv-keys"><b>Key dates</b>${keys.slice(0, 6).map(x => `<button data-cv="${esc(x.i.id)}|${x.d}"><span>${esc(dayLabel(x.d))}</span>${esc(x.title)}</button>`).join('')}</div>` : '';
+  const typesHere = [...new Set(ITEMS.filter(i => i.next || i.type === 'event').map(i => i.type))];
   document.getElementById('v-calendar').innerHTML = `<h1>Calendar</h1>
-    <p class="sub">Every dated item we track: sittings, bill stages, SI deadlines, consultation and petition closes, other parliaments.</p>
-    <div class="toolbar"><div class="calhead"><button class="btn" id="calPrev" aria-label="Previous month">&larr;</button><h2>${label}</h2><button class="btn" id="calNext" aria-label="Next month">&rarr;</button><button class="btn" id="calToday">Today</button></div>
-      <div class="right"><a class="btn primary" href="/tracker/calendar.ics">Subscribe (.ics)</a></div></div>
-    <div class="cal">${cells}</div><div class="listcal">${list || '<p class="small muted">Nothing dated from today in this month.</p>'}</div>`;
-  const shift = n => { const d = new Date(Date.UTC(y, m - 1 + n, 1)); calMonth = d.toISOString().slice(0, 7); renderCalendar(); };
-  document.getElementById('calPrev').onclick = () => shift(-1);
-  document.getElementById('calNext').onclick = () => shift(1);
-  document.getElementById('calToday').onclick = () => { calMonth = TODAY.slice(0, 7); renderCalendar(); };
+    <div class="cv-bar"><div class="seg" id="cvParl">${PARLS.map(([k, l]) => `<button data-v="${k}" class="${CAL.parl === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+      <div class="seg" id="cvView">${[['weeks','Weeks'],['hours','Week by hour'],['agenda','Agenda'],['month','Month']].map(([k, l]) => `<button data-v="${k}" class="${CAL.view === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+      <select id="cvType" aria-label="Type"><option value="">All types</option>${typesHere.map(t => `<option value="${t}"${CAL.type === t ? ' selected' : ''}>${esc((TYPES[t] || [t, t])[1])}</option>`).join('')}</select>
+      <select id="cvArea" aria-label="Issue"><option value="">All issues</option>${AREAS.filter(a => a !== 'Migration').map(a => `<option${CAL.area === a ? ' selected' : ''}>${esc(a)}</option>`).join('')}</select>
+      <button class="btn" id="cvIcs">⤓ This view as a calendar file</button></div>
+    ${keyStrip}
+    <div class="cv-nav">${CAL.view === 'agenda' ? '' : '<button class="btn" id="cvPrev" aria-label="Back">&larr;</button>'}<h2>${esc(label)}</h2>${CAL.view === 'agenda' ? '' : '<button class="btn" id="cvNext" aria-label="On">&rarr;</button><button class="btn" id="cvToday">Today</button>'}</div>
+    <div class="cv-wrap"><div class="cv-main">${body}</div><aside class="cv-panel" id="cvPanel" hidden></aside></div>
+    <div class="cv-legend">${AREAS.filter(a => a !== 'Migration').map(a => `<span><i style="background:${issueCol(a)}"></i>${esc(a)}</span>`).join('')}<span><i class="hatch"></i>Not sitting</span>${Object.entries(HOUSE).map(([k, v]) => `<span><b class="ini" style="--hc:${v[1]}">${v[0]}</b>${k}</span>`).join('')}</div>`;
+  const seg = (id, key) => document.querySelectorAll('#' + id + ' button').forEach(b => b.onclick = () => { CAL[key] = b.dataset.v; renderCalendar(); });
+  seg('cvParl', 'parl'); seg('cvView', 'view');
+  document.getElementById('cvType').onchange = e => { CAL.type = e.target.value; renderCalendar(); };
+  document.getElementById('cvArea').onchange = e => { CAL.area = e.target.value; renderCalendar(); };
+  const step = CAL.view === 'month' ? null : CAL.view === 'weeks' ? 42 : 7;
+  const move = n => { if (CAL.view === 'month') { const [y, m] = (CAL.anchor || TODAY).slice(0, 7).split('-').map(Number); const d = new Date(Date.UTC(y, m - 1 + n, 15)); CAL.anchor = isoD(d); }
+    else CAL.anchor = addD(CAL.anchor || TODAY, n * step); renderCalendar(); };
+  const P = document.getElementById('cvPrev'), N = document.getElementById('cvNext'), T = document.getElementById('cvToday'), PS = document.getElementById('cvPast');
+  if (P) P.onclick = () => move(-1); if (N) N.onclick = () => move(1); if (T) T.onclick = () => { CAL.anchor = null; renderCalendar(); };
+  if (PS) PS.onclick = () => { CAL.past = !CAL.past; renderCalendar(); };
+  document.getElementById('cvIcs').onclick = () => { const list = [...new Set(all.filter(x => x.d >= TODAY).flatMap(x => x.all))];
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsFor(list)], {type: 'text/calendar'})); a.download = 'parliamentary-monitor-calendar.ics'; a.click(); };
+  document.querySelectorAll('[data-cv]').forEach(b => b.onclick = () => openPanel(b.dataset.cv, all));
+  if (CAL.open) openPanel(CAL.open, all);
+}
+function openPanel(key, all) {                            // 5A and 11A
+  const [id, d] = key.split('|'), x = all.find(y => y.i.id === id && y.d === d) || all.find(y => y.all.some(i => i.id === id));
+  const p = document.getElementById('cvPanel'); if (!x || !p) return;
+  CAL.open = key;
+  const i = x.i, ns = notSitting(d), area = (i.areas || []).join(', ');
+  const pack = PACKS.find(([pd, pt]) => pd === d && (pt.toLowerCase().includes(baseKey(x.title)) || baseKey(x.title).includes(pt.toLowerCase().split(':')[0])));
+  const prep = x.all.map(y => PREP[y.id]).find(Boolean);
+  const links = [d >= TODAY && prep ? `<a href="/debate-packs/prep/${encodeURIComponent(prep)}.html">Prep sheet →</a>` : '',
+    pack ? `<a href="/debate-packs/${encodeURIComponent(pack[2])}.html">Debate pack →</a>` : '',
+    i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${/bills\.parliament/.test(i.url) ? 'The Bill' : 'Source'} ↗</a>` : '',
+    `<a href="#item/${encodeURIComponent(i.id)}">In the tracker</a>`, `<button class="cv-link" id="cvOne">+ Add to my calendar</button>`].filter(Boolean).join('');
+  p.hidden = false;
+  p.innerHTML = `<button class="cv-x" id="cvX" aria-label="Close">×</button>${isKey(x) ? `<span class="cv-kd">KEY DATE · ${esc(dayLabel(d).toUpperCase())}</span>` : `<span class="small muted">${esc(dayLabel(d))}</span>`}
+    <h3>${esc(x.title)}</h3><p class="small">${esc([x.house, i.where, x.times.length ? x.times.map(hhmm).join(' & ') : ''].filter(Boolean).join(' · '))}</p>
+    ${area ? `<p class="small"><i class="dot" style="background:${issueCol((i.areas || [])[0])}"></i>${esc(area)}</p>` : ''}${i.why ? `<p class="small muted">${esc(i.why)}</p>` : ''}
+    ${ns.why.length ? `<p class="small muted">${esc(ns.why.join(' · '))}</p>` : ''}<div class="cv-links">${links}</div>`;
+  document.getElementById('cvX').onclick = () => { CAL.open = null; p.hidden = true; };
+  document.getElementById('cvOne').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsFor(x.all)], {type: 'text/calendar'})); a.download = 'date.ics'; a.click(); };
 }
 
 // ---------- router ----------
 function route() {
   const parts = (location.hash || '#home').slice(1).split('/').map(decodeURIComponent);
-  let view = ['home', 'tracker', 'watch', 'item', 'calendar'].includes(parts[0]) ? parts[0] : 'home';
+  // No watch list for now (Christopher, 25 October 2026).
+  let view = ['home', 'tracker', 'item', 'calendar'].includes(parts[0]) ? parts[0] : 'home';
   if (view === 'tracker') { F.type = parts[1] && (TYPES[parts[1]] || parts[1] === 'foreign') ? parts[1] : 'all'; F.area = parts[2] || ''; F.limit = 60; renderTracker(); }
   if (view === 'home') renderHome();
   if (view === 'watch') renderWatch();
@@ -445,9 +647,10 @@ document.addEventListener('click', e => {
 });
 const q = document.getElementById('q');
 q.addEventListener('input', () => { F.q = q.value.trim(); if (!location.hash.startsWith('#tracker')) location.hash = '#tracker/all'; else renderTracker(); });
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); } });
 document.getElementById('burger').onclick = () => document.getElementById('side').classList.toggle('open');
-document.getElementById('built').textContent = 'Partner edition, built ' + fmtD(TODAY, true);
+const builtEl = document.getElementById('built'); if (builtEl) builtEl.textContent = 'Built ' + fmtD(TODAY, true);
 window.addEventListener('hashchange', route);
 route();
 store.set('pm-last-built', TODAY);

@@ -1,12 +1,12 @@
 # USCATEGUI PASTRANA JOSÉ JAIME
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CENTRO DEMOCRÁTICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/uscategui pastrana jose jaime`
 
-## Bills and items on our ground they authored or introduced (6)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -16,6 +16,13 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
 | 30 Jul 2025 | PAZ OCCIDENTE DE BOYACA | camara/2025/133 | author | religious freedom |
 | 30 Jul 2025 | LEY INFANCIA SIN PORNOGRAFÍA | camara/2025/130 | author | free speech and civil liberties, prostitution and trafficking |
+|  | RUTA POR LA VIDA | camara/2026/473 | author | abortion |
+
+## Committees and groups (4)
+
+- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal de Derechos Humanos y Audiencias (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Primera (Presidente).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

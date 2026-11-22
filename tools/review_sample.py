@@ -58,7 +58,7 @@ def _load(name):
 
 
 SCORED_PROVS = ("ab", "sk", "bc", "mb", "on", "qc", "nb")
-EXEMPT_PROVS = ("nl", "ns", "pe")
+EXEMPT_PROVS = ("nl", "ns", "pe", "yt")
 PROV_NAMES = {"ab": "Alberta", "sk": "Saskatchewan", "bc": "British Columbia", "mb": "Manitoba",
               "on": "Ontario", "qc": "Quebec", "nb": "New Brunswick"}
 FEDERAL, PROVINCIAL, MIN_PER_PROV = 20, 30, 4

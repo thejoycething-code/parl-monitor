@@ -19,7 +19,10 @@ FROM THE STORE (--country, repeatable): a step in each country's weekly
 
 DAILY (--daily): ONE pass for every country whose source publishes votes
 the same day cheaply and openly (the Netherlands, Poland, Switzerland,
-Brazil, Italy, and from 16 October 2026 Germany's Bundestag), over the
+Brazil, Italy, from 16 October 2026 Germany's Bundestag and Canada's
+House, from 21 October 2026 France, Hungary, Croatia, Belgium,
+Argentina's Senate and Austria, and from 22 October 2026 the European
+Parliament's roll calls), over the
 last --days (default 3: late positions and a
 missed slot). Each reader fills one throwaway store in a temporary
 directory, never data/; it is deleted afterwards. A reader that fails is a
@@ -33,9 +36,21 @@ Poland, Switzerland, Brazil, Italy, Austria, France (its agenda and new
 dossiers, once a day), Spain (from 23 December 2026), Belgium, Portugal,
 Croatia, Slovakia, Argentina, Germany (DIP's Vorgänge and the Bundestag's
 agenda, from 16 October 2026) and eight Latam countries (through the Latam
-alerts' path and ledger) into the same scratch store, and the run
+alerts' path and ledger), and from 21 October 2026 Canada, the US,
+Ireland, Australia and Hungary, into the same scratch store, and the run
 sends ONE DM: the vote briefs, then the new items; nothing when nothing.
 --no-sweep leaves it out; --sweep-only skips the votes.
+
+AFTER THE WEEKLY REVIEW (--after-review, with --country eu; 22 October
+2026, src/country_vote_brief.run_judged): from the store, read-only, over
+the last --days (default 28), the voted items the EU judge scored 3 that
+nothing has briefed, at most --cap (6) a run, each marked "Briefed after the
+weekly review; vote held <date>". A step in jobs/europe-session-judge.sh,
+after the judge's scores land.
+
+    python3 tools/country_vote_briefs.py --country eu --after-review --send
+    python3 tools/country_vote_briefs.py --country eu --after-review --since 2026-06-01 \\
+        --no-seed --out /tmp/b --cap 99                               # what it would brief
 
 Without --send nothing is sent and the ledgers are not touched (briefs are
 still written, to --out). The DM goes to Chris alone (U05LJP0BT61).
@@ -162,6 +177,11 @@ def main(argv=None):
                     help="--daily: brief the votes only, no sweep of new items")
     ap.add_argument("--sweep-only", action="store_true",
                     help="--daily: the sweep of new items only, no vote readers")
+    ap.add_argument("--after-review", action="store_true",
+                    help="the votes the country's own judge scored 3 (eu), after its weekly "
+                         "review; from the store")
+    ap.add_argument("--cap", type=int, default=cvb.JUDGED_MAX,
+                    help="--after-review: briefs a run (default %(default)s)")
     args = ap.parse_args(argv)
     if bool(args.country) == bool(args.daily):
         ap.error("give --country (from the store) or --daily (direct), not both")
@@ -172,8 +192,11 @@ def main(argv=None):
     bad = [c for c in args.country or [] if c not in cvb.COUNTRIES]
     if bad:
         ap.error("no vote brief for: {0}".format(", ".join(bad)))
+    if args.after_review and (args.daily or any(c not in cvb.JUDGED for c in args.country)):
+        ap.error("--after-review goes with --country {0}".format(" / ".join(cvb.JUDGED)))
     today = args.date
-    days = args.days or (DAILY_DAYS if args.daily else STORE_DAYS)
+    days = args.days or (DAILY_DAYS if args.daily else
+                         cvb.JUDGED_DAYS if args.after_review else STORE_DAYS)
     since = args.since or cvb.window_start(today, days)
     ledger_dir = None
     if args.no_seed:
@@ -200,6 +223,12 @@ def main(argv=None):
         label = "Vote briefs after the {0} collection".format(
             ", ".join(cvb.country_name(c) for c in countries))
     try:
+        if args.after_review:
+            for cc in countries:
+                cvb.run_judged(conn, cc, since, today, today=today, out_dir=args.out,
+                               dm=args.send, directory=ledger_dir, sample=args.no_seed,
+                               cap=args.cap)
+            return 0
         if args.daily and not args.no_sweep:
             return daily_with_sweep(conn, client, countries, since, today, args, ledger_dir)
         cvb.run(conn, countries, since, today, today=today, out_dir=args.out, dm=args.send,

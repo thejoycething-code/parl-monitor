@@ -1,4 +1,74 @@
 {
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83069-9": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "fb5ea12d186f56d4c5e64b4308496721aa617002542b4059dcc6581feaa4e061",
+  "generated": "2026-10-24",
+  "key": "camara-83069-9",
+  "ready": false,
+  "sha": "a4a724b3b14862fc1ead268e549d22019a2b7edf03beb62e79b57367bab34a50",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83120-9": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "34e5804660768c14f9c9490516a9dedd7d0375501d8618e8614a8ecfd3674147",
+  "generated": "2026-10-29",
+  "key": "camara-83120-9",
+  "ready": false,
+  "sha": "0f64e739c99b4a5ebdf5279ea8e4a344b2c7abcae2a8ff2a4f805bc241f6e61f",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83181-13": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1031a57b6871938af8bb31dcb9531d0bc042d2d72f4eb04d6f248948e5f08a40",
+  "generated": "2026-11-07",
+  "key": "camara-83181-13",
+  "ready": false,
+  "sha": "e22f917fc325807db2d9f5d1b9f1d35da553b2fd7ae7e56d5230b5193bd9fa02",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83408-4": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "cd2b29509c63278ef89bb73dfcb4cec11027033421a11e6d2bc25949088a3df8",
+  "generated": "2026-11-21",
+  "key": "camara-83408-4",
+  "ready": false,
+  "sha": "e057366c3637a994413bdbd87804beab004e7d45a3d88748ae4a210393bb9503",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
+ "br-altera-a-lei-n-11-343-2006-lei-de-drogas-para-cr-camara-83054-2": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "4f918a59c47a7870c0df239a89512a8192a22bd62e3e53fed9b5aeb380a3d7b3",
+  "generated": "2026-10-29",
+  "key": "camara-83054-2",
+  "ready": false,
+  "sha": "81e6a1495e098c15a9051597db1f7780a3f54dc9e0b5a12782b637400830dccc",
+  "title": "Altera a Lei n. 11.343/2006, Lei de Drogas, para criar causa de aumento de pena, quando o delito é praticado por meio de fraude, dissimulação ou qualquer outro ardil, com o fim de atribuir a responsabilidade pelo delito a terceiro inocente, estabelecendo-se que, no concurso entre causas de aumento no dispositivo previstas, aplicar-se-ão estas conjuntamente."
+ },
+ "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-lei-camara-83131-3": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "275276acd987f7ad9847e1c44e5bddc133de1b27b95327118bd61174f560a0f0",
+  "generated": "2026-10-29",
+  "key": "camara-83131-3",
+  "ready": false,
+  "sha": "f136a4a3c1c29a4e4878c50bad5cc16cef034c3d76d91ba3f53e90874aa7a174",
+  "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte."
+ },
  "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-par-camara-83045-3": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell"
@@ -9,5 +79,28 @@
   "ready": false,
   "sha": "0dcc17266f0ffb6ca1ba977a1b282d999c319f3e989b86e59eb05a506a0bc630",
   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, para proibir o patrocínio de atividade esportiva e a propaganda em eventos esportivos de aplicações de internet que divulguem conteúdo pornográfico."
+ },
+ "br-inscreve-xica-manicongo-a-primeira-travesti-bras-camara-83167-8": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "05949effd40761fff840735fd48301c3564a8f27bc970db9c139a2dbb020172c",
+  "generated": "2026-11-07",
+  "key": "camara-83167-8",
+  "ready": false,
+  "sha": "47893f104f1f5f4aed0171fc9a764763745a3353202d90c6016daed9886a38d6",
+  "title": "Inscreve Xica Manicongo, a primeira travesti brasileira, no Livro dos Heróis e Heroínas da Pátria."
+ },
+ "br-institui-a-semana-nacional-de-combate-a-ludopati-camara-83069-4": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "827f3d96a71715af023fed3480aab496bbd4934450cbfd566e1ac18429144f61",
+  "generated": "2026-10-24",
+  "key": "camara-83069-4",
+  "ready": false,
+  "sha": "00b5024b887e2c5500a241efa970585997bcd5d720dabd25970551cde88639fc",
+  "title": "Institui a \"Semana Nacional de Combate à Ludopatia e Proteção de Crianças e Adolescentes contra os Perigos dos Jogos de Azar\" e dá outras providências."
  }
 }

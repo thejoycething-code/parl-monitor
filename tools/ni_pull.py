@@ -137,6 +137,8 @@ def main():
     try:
         members, source = niassembly.fetch_members(client, today=today)
         store_members(conn, members, today.isoformat())
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
         print("{0} sitting MLAs stored ({1}).".format(len(members), source))
         if not members:
             # AN EMPTY ROSTER IS A GAP, not a zero. It answered HTTP 200 with
@@ -233,6 +235,7 @@ def main():
             "answer_areas": a_areas, "answer_terms": a_terms,
             "answer_shape": a_shape},
             today.isoformat())
+        conn.commit()
 
     # -- motions ------------------------------------------------------------
     try:
@@ -289,6 +292,7 @@ def main():
             "tablers": m.tablers_raw, "parties": m.parties,
             "category": m.category, "areas": res.issue_areas,
             "matched_terms": res.matched_terms, "url": None}, today.isoformat())
+        conn.commit()
     print("{0} motion(s): {1} with text ({2} newly fetched), {3} matched on "
           "their wording.".format(len(motions), with_body, fetched,
                                   matched_motions))
@@ -334,6 +338,7 @@ def main():
             sponsor_rows += 1
             if t.proposer:
                 proposers += 1
+        conn.commit()
     conn.commit()
     total_sponsors = conn.execute(
         "SELECT COUNT(*) FROM ni_sponsors").fetchone()[0]
@@ -360,6 +365,7 @@ def main():
             "dated": d.starts.isoformat() if d.starts else None,
             "category": d.event_type, "areas": res.issue_areas,
             "matched_terms": res.matched_terms, "url": None}, today.isoformat())
+    conn.commit()
 
     # -- committee agendas ----------------------------------------------------
     # The diary above gives a committee NAME, so an OURS mark on it means the
@@ -396,6 +402,7 @@ def main():
                  existing["first_seen"] if existing else today.isoformat(),
                  today.isoformat()))
             agenda_rows += 1
+        conn.commit()
     conn.commit()
     print("{0} agenda item(s) across {1} meeting(s); {2} match our areas, "
           "{3} meeting(s) have no agenda published yet.".format(
@@ -422,6 +429,7 @@ def main():
             "dated": p.when.isoformat() if p.when else None,
             "category": p.kind, "areas": res.issue_areas,
             "matched_terms": res.matched_terms, "url": None}, today.isoformat())
+    conn.commit()
 
     # -- party as at the tabling date ---------------------------------------
     # Done AFTER the questions are stored, because the set of dates to resolve

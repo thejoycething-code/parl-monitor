@@ -1,15 +1,16 @@
 # SALLE PEREIRA, NICOLLE
 
-Uruguay, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Uruguay members](index.md).
+Uruguay, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Uruguay members](index.md).
 
 - **Party:** Identidad Soberana; as listed on the member roster
 - **Constituency or region:** Montevideo
 - **Source id:** `SALLE PEREIRA, NICOLLE`
 
-## Questions on our ground (19)
+## Questions on our ground (20)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 21 Oct 2026 | [BASE JURÍDICA, ESTRUCTURA Y POTESTADES CON QUE EL ESTADO URUGUAYO APLICA EL REGLAMENTO SANITARIO INTERNACIONAL](https://documentos.diputados.gub.uy/docs/L50/Oficio/08166.pdf) | L50/08166 | pedido de informes to MINISTERIO DE SALUD PÚBLICA | free speech and civil liberties |
 | 29 Sep 2026 | [FUNDAMENTOS CIENTÍFICOS, NORMATIVOS Y PROTOCOLOS RELATIVOS AL BLOQUEO PUBERAL Y A LA HORMONIZACIÓN EN PERSONAS MENORES DE EDAD](https://documentos.diputados.gub.uy/docs/L50/Oficio/07799.pdf) | L50/07799 | pedido de informes to MINISTERIO DE SALUD PÚBLICA | gender medicine and children |
 | 15 Sep 2026 | [INCLUSIÓN DE CONTENIDOS SOBRE IDEOLOGÍA DE GÉNERO O IDENTIDAD DE GÉNERO EN LA EDUCACIÓN PÚBLICA](https://documentos.diputados.gub.uy/docs/L50/Oficio/07664.pdf) | L50/07664 | pedido de informes to MINISTERIO DE EDUCACIÓN Y CULTURA | sex-based rights, parental rights and education |
 | 12 Aug 2026 | [HERRAMIENTA TECNOLÓGICA ANUNCIADA EN EL MARCO DE LA RENDICIÓN DE CUENTAS PARA LA GESTIÓN Y VALORACIÓN DEL RIESGO EN SITUACIONES DE VIOLENCI…](https://documentos.diputados.gub.uy/docs/L50/Oficio/07246.pdf) | L50/07246 | pedido de informes to MINISTERIO DEL INTERIOR | sex-based rights |

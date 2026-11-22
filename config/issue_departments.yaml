@@ -1,0 +1,18 @@
+# Lead departments set by hand for the ministers page (src/ministers_page.py,
+# 26 October 2026).
+#
+# The page finds each issue's lead department from the data: the department
+# that answered most of our written questions on that issue in the last six
+# months, with any that answered at least half as many. An entry here puts a
+# department first for an issue, marked "set by us" on the page, where we know
+# the brief sits elsewhere (or no question has been answered yet). Use the
+# department's name as Parliament gives it (e.g. "Department of Health and
+# Social Care"). Area numbers are config/taxonomy.yaml's.
+#
+# Only add an entry with a source for it (a GOV.UK responsibilities page, a
+# ministerial statement), noted on the line above.
+#
+# issues:
+#   2: Ministry of Justice
+#   10: [Department of Health and Social Care, Ministry of Justice]
+issues: {}

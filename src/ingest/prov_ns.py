@@ -67,7 +67,8 @@ Against, 11." The Clerk's count is the printed total the tally check needs.
     bill page dates to a day whose Hansard was read must be found in it,
     divided or on voice. A miss is a gap.
 
-Hansard speeches are not stored.
+Hansard speeches: src/ingest/prov_ns_hansard.py (tools/prov_speeches.py, from
+9 November 2026), from the same sitting pages.
 """
 
 from __future__ import annotations
@@ -654,8 +655,11 @@ def fetch_profiles(ctx, rows):
 # paragraph never runs over a table: 11 May 2015 leaves a page marker's <p>
 # open across the second half of a division list ("<p>[Page 5245]</td></tr>
 # <table class="vote">...</table><p>THE CLERK ...</p>").
-_BLOCK = re.compile(r"(?is)<table\b.*?</table>|<p\b[^>]*>(?:(?!<table\b|<p\b|</div>).)*?"
-                    r"(?:</p>|(?=<table\b|<p\b|</div>)|$)")
+# A <blockquote> is read as a paragraph: 6 April 2023 prints the header and
+# the paired lines of a division as blockquotes and the rest as paragraphs.
+_BLOCK = re.compile(r"(?is)<table\b.*?</table>|<(p|blockquote)\b[^>]*>"
+                    r"(?:(?!<table\b|<p\b|<blockquote\b|</div>).)*?"
+                    r"(?:</\1>|(?=<table\b|<p\b|<blockquote\b|</div>)|$)")
 _ROW_EDGE = re.compile(r"(?is)</tr\s*>|<tr\b[^>]*>")
 _TD = re.compile(r"(?is)<t[dh]\b[^>]*>(.*?)(?=<t[dh]\b|</tr>|$)")
 
@@ -700,7 +704,7 @@ def blocks(page):
                     rows.append(cells)
             out.append(("table", rows))
         else:
-            inner = re.sub(r"(?is)^<p\b[^>]*>|</p>$", "", frag)
+            inner = re.sub(r"(?is)^<(?:p|blockquote)\b[^>]*>|</(?:p|blockquote)>$", "", frag)
             out.append(("p", _para_text(inner)))
     return out
 
@@ -711,7 +715,9 @@ def flat(text):
 
 # -- the Hansard: divisions ---------------------------------------------------------
 
-_HEADER = re.compile(r"^\s*YEAS?\s+NAYS?(?:\s+ABSTENTIONS?)?\s*$", re.I)
+# A one-column list may print its column's head alone ("YEAS" over a 45-0
+# list, 15 October 2014).
+_HEADER = re.compile(r"^\s*(?:YEAS?(?:\s+NAYS?)?(?:\s+ABSTENTIONS?)?|NAYS?)\s*$", re.I)
 _FURNITURE = re.compile(r"^\s*(?:\[\s*Page\s*\d+\s*\]|\[\s*\d{1,2}:\d{2}\s*[ap]\.?\s*m\.?\]|)\s*$", re.I)
 # The Clerk's count, in every form met 2010-2026: "For, 39. Against, 11.",
 # "For, 28, Against 12." (2010), "For, 23. Against. 23. (Applause)" (2013),
@@ -916,6 +922,9 @@ def _name_lines(bl, j):
         if _FURNITURE.match(text):
             j += 1
             continue
+        if _HEADER.match(flat(text)):
+            j += 1      # the second column's head on its own line
+            continue
         if not _line_ok(text):
             break
         lines.append(text)
@@ -991,6 +1000,54 @@ def _clean_part(words):
     return _full_name(rest) and not any(_HON_TOKEN.match(w) for w in rest)
 
 
+def _name_key(name):
+    """A printed name folded for spotting the same member twice in a column:
+    the first bare word and the last part of the surname ('Elizabeth
+    McCrossin' is 'Elizabeth Smith-McCrossin')."""
+    b = _bare(flat(name).split())
+    return (pn.fold(b[0]), pn.fold(re.split(r"[-\s]", b[-1])[-1])) if b else None
+
+
+def _repeated_column(lines, y, n, vocab):
+    """The 24 October 2023 list prints its shorter column again, so more
+    lines hold two names than the Clerk's count pairs: 22 two-name lines for
+    a 28-14 list, eight NAYS printed twice. Pair every two-name line, drop
+    the repeats from the shorter column, and keep the reading only when both
+    columns then hold exactly the Clerk's count."""
+    pairs, k = [], 0
+    while k < len(lines):
+        segs = _segments(lines[k])
+        names = segs if len(segs) == 2 else _split_n(lines[k], 2, vocab)
+        if names is None:
+            break
+        pairs.append(names)
+        k += 1
+    rest = [x for l in lines[k:] for x in _segments(l)]
+    yeas, nays = [p[0] for p in pairs], [p[1] for p in pairs]
+    if y > n:
+        yeas += rest
+    else:
+        nays += rest
+    short = nays if y > n else yeas
+    seen, kept = set(), []
+    for name in short:
+        key = _name_key(name)
+        if key not in seen:
+            seen.add(key)
+            kept.append(name)
+    if len(kept) == len(short):
+        return None
+    if y > n:
+        nays = kept
+    else:
+        yeas = kept
+    if (len(yeas), len(nays)) != (y, n) or len({_name_key(x) for x in yeas + nays}) != y + n:
+        return None
+    note = "{0} name(s) printed twice in the {1} column left out (the count holds once each)".format(
+        len(short) - len(kept), "NAYS" if y > n else "YEAS")
+    return yeas, nays, [], note, None
+
+
 def _place_lines(lines, count, vocab=None):
     """(yeas, nays, abstentions, note, problem) from the printed lines of a
     paragraph-era list. The columns fill side by side and the shorter runs
@@ -1020,6 +1077,10 @@ def _place_lines(lines, count, vocab=None):
         nays.append(names[1])
         abst.extend(names[2:])
     rest = [x for l in lines[paired:] for x in _segments(l)]
+    if paired and len(rest) + paired != max(y, n):
+        repeated = _repeated_column(lines, y, n, vocab)
+        if repeated:
+            return repeated
     note = None
     if rest:
         if y > n:

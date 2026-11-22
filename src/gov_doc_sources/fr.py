@@ -19,7 +19,9 @@ made by the government, so it is filed as a regulation), and the opinions of
 the CNCDH and the CESE ('publication'). Nominations, collective agreements,
 competition notices and the independent authorities' decisions are left out.
 The reader asks for the increments of the last JORF_DAYS days: the weekly
-job keeps the table current, and a first run backfills three weeks.
+job keeps the table current. Once, on its first run, the reader reads back the
+whole gov docs window instead (src/gov_docs.py CATCH-UP, 21 October 2026:
+92 days found 4 acts on our ground where 21 found none).
 
 The PISTE Legifrance API is documented but needs an account and an OAuth
 key (not signed up for, by rule); www.legifrance.gouv.fr answers 403 to our
@@ -81,9 +83,11 @@ def _size(num, unit):
     return float(num) * {"": 1, "K": 1024, "M": 1024 ** 2, "G": 1024 ** 3}[unit]
 
 
-def parse_index(page, today, days=JORF_DAYS, max_bytes=JORF_MAX_BYTES):
-    """[(file name, ISO date)] of the day-edition increments in the last `days` days."""
-    start = G.window_start(today, days)
+def parse_index(page, today, days=None, max_bytes=JORF_MAX_BYTES):
+    """[(file name, ISO date)] of the day-edition increments in the last `days`
+    days (default JORF_DAYS, or the window on a catch-up run: src/gov_docs.py
+    CATCH-UP)."""
+    start = G.window_start(today, days or G.catch_up_days(JORF_DAYS))
     out = []
     for name, day, _time, num, unit in _INDEX_ROW.findall(page):
         iso = "{0}-{1}-{2}".format(day[:4], day[4:6], day[6:])
@@ -174,7 +178,7 @@ def fetch_jorf(client, today, log):
     files = parse_index(page, today)
     if not files:
         return G.fetched([], gaps=["no JORF increment of the last {0} days in the DILA index".format(
-            JORF_DAYS)])
+            G.catch_up_days(JORF_DAYS))])
     since = G.window_start(today)
     seen, out, gaps = set(), [], []
     for name, _day in files:
@@ -203,6 +207,9 @@ _DD_CARD = re.compile(
     r'<a href="([^"]+)" class="fr-card__link">(.*?)</a>.*?class="dateart"><p>\s*Consultation\s+du\s+'
     r'(\d{2}/\d{2}/\d{4})(?:\s+au\s+(\d{2}/\d{2}/\d{4}))?(.*?)</div>(.*?)(?=<div class="item-liste-articles|'
     r'<nav role="navigation"|$)', re.S)
+
+
+MAINTENANCE = re.compile(r"(?i)maintenance en cours|en cours de mise à jour")
 
 
 def dd_kind(title):
@@ -240,6 +247,11 @@ def fetch_dd(client, today, log):
     for n in range(DD_MAX_PAGES):
         url = DD_LIST if n == 0 else "{0}&debut_listearticles={1}".format(DD_LIST, n * DD_PAGE)
         page = client.get_text(url, "fr-govdocs-dd", "list-{0}".format(n), archive=n == 0)
+        if n == 0 and MAINTENANCE.search(page or "") and not _DD_CARD.search(page or ""):
+            # 21 October 2026: the site answered its maintenance page to every
+            # request on the 21st (the weekly's "layout changed?" gap was this)
+            return G.fetched([], gaps=["the consultations site answered its maintenance page "
+                                       "(\"Maintenance en cours\"); nothing listed this run"])
         got = parse_dd(page)
         out += got
         # the listing is ordered by last change, not strictly by opening date:
@@ -290,7 +302,7 @@ def fetch_solidarites(client, today, log):
 
 SOURCES = (
     G.Source(code="jorf", name="Journal officiel (DILA open data: lois, décrets, arrêtés)",
-             fetch=fetch_jorf, url=DILA),
+             fetch=fetch_jorf, url=DILA, catch_up=True),
     G.Source(code="dd", name="Consultations publiques du ministère de la Transition écologique",
              fetch=fetch_dd, url=DD_LIST),
     G.Source(code="solidarites", name="Ministères des solidarités (RSS)",

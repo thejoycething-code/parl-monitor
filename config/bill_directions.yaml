@@ -1,0 +1,110 @@
+# Bill directions and signed themes for the automatic vote verdicts' RULES
+# (src/vote_verdicts.py, 20 October 2026, branch `verdicts-faster`).
+#
+# Chris, 20 October 2026, wants the waiting votes judged faster: where a
+# bill's direction is on file, its whole-text votes, the motions to reject,
+# withdraw or restore it, and the same text in the other chamber should
+# follow by rule, not wait for the judge.
+#
+# NOTHING HERE IS NEW. Every line restates what the repo already records,
+# QUOTED with its source: a stance file's `bill_directions` entry, a signed
+# settled position (config/settled_positions.yaml), or Chris's decisions in
+# docs/country-decisions-2026-10-1*.md. Nothing is inferred from a party,
+# a member or a title alone. To change a direction, change it at its source
+# first and quote it here.
+#
+# THE ORDER the rules read a bill's direction in (src/vote_verdicts.py
+# `bill_directions`), first that applies:
+#   1. the stance file's CONFIRMED `bill_directions` entry (Chris's name on it);
+#   2. `bills:` below (signed through the settled position it cites);
+#   3. a direction read off the bill's own SIGNED readings: a confirmed
+#      reading of a whole-text vote (or of a motion to reject it, sides
+#      swapped) says which way passing the bill is, and every signed
+#      whole-text reading of that bill must agree;
+#   4. the stance file's DRAFT direction (medium confidence, as before).
+# When two signed sources (1 to 3) disagree, the bill has no direction and
+# its votes go to the judge. A `hold`, `needs_reading` or flagged stance
+# entry is never overridden from here.
+#
+# bills:  {cc, key (the bill as the stance file keys it), direction with |
+#          against (what PASSING it is), quote (the stance file's own why),
+#          position (the settled position applied, quoted; when absent,
+#          `bills_position` below), source}
+# themes: Chris's signed rulings on a KIND of measure, each with the words
+#          that find it (folded: accents off, lower case) and what ADOPTING
+#          such a measure is. They make no verdict. They stop a DRAFTED
+#          reading from importing a verdict that contradicts them (the
+#          Spanish age-verification point drafted "with us" against Chris's
+#          11 October French call): such a vote goes to the judge instead.
+
+bills:
+  # Assisted dying and euthanasia (area 2, settled `full`): each stance file
+  # already drafts passing the bill as AGAINST us; the signed position makes
+  # that a decision, not a guess. Only bills that legalise, extend or
+  # operate assisted dying or euthanasia; a palliative-care law, a
+  # referendum or a bill whose title says something else is not here.
+  - {cc: fr, key: "DLR5L17N51670", direction: against, quote: "Droit a l'aide a mourir (dossier 'Fin de vie').", source: "config/fr_stance.yaml bill_directions"}
+  - {cc: nl, key: "35534", direction: against, quote: "Wet toetsing levenseindebegeleiding van ouderen op verzoek: the 'voltooid leven' initiative bill (Podt).", source: "config/nl_stance.yaml bill_directions"}
+  - {cc: be, key: "56/183", direction: against, quote: "Euthanasia law of 28 May 2002: extends the advance euthanasia declaration (wilsverklaring) to people who have lost capacity, i.e. dementia.", source: "config/be_stance.yaml bill_directions"}
+  - {cc: ar, key: "dip/2721-D-2026", direction: against, quote: "Regulación de la eutanasia y la asistencia médica para morir: a euthanasia bill.", source: "config/ar_stance.yaml bill_directions"}
+  - {cc: mx, key: "66/6709", direction: against, quote: "Decriminalisation and regulation of euthanasia, Ley General de Salud and Código Penal Federal (Morena, García Hernández).", source: "config/mx_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/5", direction: against, quote: "BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida)", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/74", direction: against, quote: "PS euthanasia bill merged into Lei 22/2023.", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/83", direction: against, quote: "PAN euthanasia bill merged into Lei 22/2023.", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/111", direction: against, quote: "IL euthanasia bill merged into Lei 22/2023.", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: cl, key: "7736-11", direction: against, quote: "Euthanasia, the matrix bill: 'asistencia médica con el objeto de acelerar la muerte'", source: "config/cl_stance.yaml bill_directions"}
+  - {cc: cl, key: "9644-11", direction: against, quote: "Euthanasia, merged into 7736-11", source: "config/cl_stance.yaml bill_directions"}
+  - {cc: cl, key: "11745-11", direction: against, quote: "Euthanasia, merged into 7736-11", source: "config/cl_stance.yaml bill_directions"}
+
+  # Chris's own positions of 20 October 2026 (config/settled_positions.yaml
+  # version 2, docs/positions-2026-10-20.md). Only bills a stance file had
+  # ALREADY drafted the same way and whose direction follows from his words
+  # without a further step; each line carries the `position` it applies (its
+  # own, not the area 2 one below). Left out as needing a further step: the
+  # Brazilian same-sex civil-contract and Polish partnership bills (not
+  # marriage), France's universalising of medically assisted procreation, the
+  # Argentine declaration on an ecumenical statement, Portugal's plan to help
+  # women leave prostitution, and the surrogacy bills (not newly settled).
+  #   Conversion-practice bans (area 4): passing one is against us.
+  - {cc: nl, key: "36178", direction: against, quote: "Wet strafbaarstelling conversiehandelingen: criminalises conversion practices, explicitly including gender identity and expression.", position: "Conversion practice bans will harm parental rigts and free speech.", source: "config/nl_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/209", direction: against, quote: "Livre bill banning conversion practices; merged into the law published 29 January 2024.", position: "Conversion practice bans will harm parental rigts and free speech.", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/707", direction: against, quote: "PS bill banning 'conversion therapies'; merged into the law published 29 January 2024.", position: "Conversion practice bans will harm parental rigts and free speech.", source: "config/pt_stance.yaml bill_directions"}
+  #   Same-sex marriage (area 9).
+  - {cc: br, key: "PL 5167/2009", direction: with, quote: "Bars recognising same-sex unions as marriage", position: "We are against same-sex marriage.", source: "config/br_stance.yaml bill_directions"}
+  - {cc: it, key: "19/S.130", direction: against, quote: "Marriage and civil union for all, with parentage for same-sex couples (Maiorino and others).", position: "We are against same-sex marriage.", source: "config/it_stance.yaml bill_directions"}
+  #   Chat control (area 7): a resolution rejecting it is with us.
+  - {cc: be, key: "56/1071", direction: with, quote: "Resolution rejecting the EU 'Chat Control' (CSAM) regulation.", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/be_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/255", direction: with, quote: "Rejection of the EU Chat Control regulation (COM/2022/209)", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/260", direction: with, quote: "Opposition to Chat Control in the EU", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/282", direction: with, quote: "Rejection of the Chat Control regulation", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/287", direction: with, quote: "Rejection of COM/2022/209 (Chat Control)", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  #   Embryo research (area 10): lifting the ban on creating embryos for research is against us.
+  - {cc: nl, key: "36416", direction: against, quote: "Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research.", position: "against embryology and IVF", source: "config/nl_stance.yaml bill_directions"}
+
+# The settled position every `bills:` line above applies (area 2), unless
+# the line carries its own `position`.
+bills_position:
+  area: 2
+  quote: "CitizenGO opposes legalising assisted suicide"
+  source: "config/holyrood_votes.yaml:16-17; config/settled_positions.yaml area 2"
+  signed: "Christopher, 2026-08-29"
+
+themes:
+  - name: children online
+    adopting: against
+    quote: "Children online: same as France, against. Croatia's under-15 social media bill and its DSA act, and Spain's minors-online bill, follow France's DLR5L17N53187."
+    source: "docs/country-decisions-2026-10-12.md (and 2026-10-11.md: France DLR5L17N53187 (minors online), against us)"
+    signed: "Chris, 11 and 12 October 2026"
+    words: ["age verification", "age-verification", "age assurance", "verificacion de edad", "verification de l'age", "altersverifikation", "leeftijdsverificatie", "weryfikacj wieku", "minors online", "minors in the digital", "minors in digital", "children online", "menores en entornos digitales", "entornos digitales", "social media ban", "social media accounts under", "under-15", "under 15", "under-16", "under 16", "majorite numerique", "mayoria digital"]
+  - name: religious-symbol bans
+    adopting: with
+    quote: "Religious-symbol bans are all with us, veils included. This reverses his 11 October call on Belgium."
+    source: "docs/country-decisions-2026-10-12.md"
+    signed: "Chris, 12 October 2026"
+    words: ["religious symbol", "headscarf", "face veil", "face-veil", "face covering", "face-covering", "burqa", "burka", "niqab", "signes religieux", "voile integral", "kopftuch", "hoofddoek", "gezichtsbedekk"]
+  - name: smacking bans
+    adopting: against
+    quote: "Smacking bans: against (parental rights): Slovakia 9/673 and 9/1218."
+    source: "docs/country-decisions-2026-10-12.md"
+    signed: "Chris, 12 October 2026"
+    words: ["smacking", "corporal punishment", "physical punishment", "telesne trest", "fessee", "chatiment corporel", "castigo corporal", "castigo fisico"]

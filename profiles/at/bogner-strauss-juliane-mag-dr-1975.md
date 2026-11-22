@@ -1,6 +1,6 @@
 # Bogner-Strauß Juliane, Mag. Dr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: ÖVP (9 November 2017 to 22 January 2018); ÖVP (5 June 2019 to 18 December 2019); ÖVP (19 October 2023 to now).
 
-## Votes on our ground (77)
+## 5CA placement
 
-DERIVED positions (77, from the group's vote, X5; not recorded per member): “Dafür” 46, “Dagegen” 31.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 13, “Dafür” 10; parental rights and education: “Dafür” 1; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dagegen” 6, “Dafür” 5; marriage and family: “Dafür” 19, “Dagegen” 9; surrogacy and embryology: “Dafür” 4; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-02; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 11 rest on speech readings.
+
+## Votes on our ground (99)
+
+DERIVED positions (99, from the group's vote, X5; not recorded per member): “Dafür” 60, “Dagegen” 39.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dafür” 3, “Dagegen” 1; sex-based rights: “Dagegen” 19, “Dafür” 16; parental rights and education: “Dafür” 4; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dagegen” 6, “Dafür” 5; marriage and family: “Dafür” 21, “Dagegen” 11; surrogacy and embryology: “Dafür” 4; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,20 +59,64 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (SPÖ, ÖVP, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 | 19 Feb 2024 | [Volksbegehren "anti-gendern-Volksbegehren"](https://www.parlament.gv.at/gegenstand/XXVII/I/2435) | XXVII/I/2435 | named on the item (Ausschussbericht) | sex-based rights |
+| 13 Feb 2019 | ["Abtreibungsverbot in Österreich"](https://www.parlament.gv.at/gegenstand/XXVI/AUA/80) | XXVI/AUA/80 | named on the item (Ausschussbegutachtung) | abortion |
+| 13 Feb 2019 | ["Keine Ehe für Alle!"](https://www.parlament.gv.at/gegenstand/XXVI/AUA/79) | XXVI/AUA/79 | named on the item (Ausschussbegutachtung) | marriage and family |
+| 8 Oct 2018 | [Erhalt des Kinderbetreuungsgeldes für Krisenpflegeeltern (SPÖ, OF)](https://www.parlament.gv.at/gegenstand/BR/A-BR/252) | BR/A-BR/252 | named on the item (Selbständiger Entschließungsantrag - BR) | marriage and family |
+| 27 Jun 2018 | ["15a Vereinbarung zur institutionellen Kinderbetreuung muss bleiben!"](https://www.parlament.gv.at/gegenstand/XXVI/AUA/36) | XXVI/AUA/36 | named on the item (Ausschussbegutachtung) | marriage and family |
 
-## Committees and groups (13)
+## Questions on our ground (42)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 20 May 2019 | [Vorstudien zur Evaluierung des Kinderbetreuungsgeldes und Umsetzung des Rechtanspruchs auf den Papamonat](https://www.parlament.gv.at/gegenstand/XXVI/AB/3099) | XXVI/AB/3099 | named on the item (Anfragebeantwortung) | marriage and family |
+| 15 May 2019 | [Kinderbetreuungsgeld für alle Krisenpflegeeltern - beantwortet durch 3543/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVI/J/3559) | XXVI/J/3559 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 14 May 2019 | [Novellierung Gesetzestext zum Kinderbetreuungsgeld für Krisenpflegeeltern](https://www.parlament.gv.at/gegenstand/XXVI/AB/3071) | XXVI/AB/3071 | named on the item (Anfragebeantwortung) | marriage and family |
+| 18 Apr 2019 | [Auszahlungsmodalitäten des Familienbonus und Werbekosten](https://www.parlament.gv.at/gegenstand/XXVI/AB/2859) | XXVI/AB/2859 | named on the item (Anfragebeantwortung) | marriage and family |
+| 20 Mar 2019 | [Vorstudien zur Evaluierung des Kinderbetreuungsgeldes und Umsetzung des Rechtsanspruchs auf den Papamonat - beantwortet durch 3099/AB (JETZ…](https://www.parlament.gv.at/gegenstand/XXVI/J/3111) | XXVI/J/3111 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 14 Mar 2019 | [Novellierung Gesetzestext zum Kinderbetreuungsgeld für Krisenpflegeeltern - beantwortet durch 3071/AB (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/J/3086) | XXVI/J/3086 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 20 Feb 2019 | [Verwendung Bundeszuschussmittel Ausbau Kinderbetreuung 2017 sowie Tagesmütter und -väter](https://www.parlament.gv.at/gegenstand/XXVI/AB/2475) | XXVI/AB/2475 | named on the item (Anfragebeantwortung) | marriage and family |
+| 18 Feb 2019 | [Auszahlungsmodalitäten des Familienbonus und Werbekosten - beantwortet durch 2859/AB (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/J/2870) | XXVI/J/2870 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 15 Feb 2019 | [Sexualerziehung an österreichischen Schulen](https://www.parlament.gv.at/gegenstand/XXVI/AB/2462) | XXVI/AB/2462 | named on the item (Anfragebeantwortung) | parental rights and education |
+| 6 Feb 2019 | [Evaluierung des Kinderbetreuungsgeld-Kontos](https://www.parlament.gv.at/gegenstand/XXVI/AB/2386) | XXVI/AB/2386 | named on the item (Anfragebeantwortung) | marriage and family |
+| 28 Jan 2019 | [Kindergeldrückzahlungen selbstständig Erwerbstätiger](https://www.parlament.gv.at/gegenstand/XXVI/AB/2344) | XXVI/AB/2344 | named on the item (Anfragebeantwortung) | marriage and family |
+| 25 Jan 2019 | [Rückzahlungen des Kindergelds](https://www.parlament.gv.at/gegenstand/XXVI/AB/2342) | XXVI/AB/2342 | named on the item (Anfragebeantwortung) | marriage and family |
+| 7 Jan 2019 | [Nachzahlungen beim Kinderbetreuungsgeld für Selbstständige](https://www.parlament.gv.at/gegenstand/XXVI/AB/2202) | XXVI/AB/2202 | named on the item (Anfragebeantwortung) | marriage and family |
+| 19 Dec 2018 | [Verwendung Bundeszuschussmittel Ausbau Kinderbetreuung 2017 sowie Tagesmütter und -väter - beantwortet durch 2475/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/2483) | XXVI/J/2483 | named on the item (Schriftliche Anfrage) | religious freedom, marriage and family |
+| 17 Dec 2018 | [Sexualerziehung an österreichischen Schulen - beantwortet durch 2462/AB (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/J/2481) | XXVI/J/2481 | named on the item (Schriftliche Anfrage) | parental rights and education |
+| 6 Dec 2018 | [Evaluierung des Kinderbetreuungsgeld-Kontos - beantwortet durch 2386/AB (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/J/2394) | XXVI/J/2394 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 4 Dec 2018 | [Kürzung der Familienbeihilfe für Kinder im Ausland](https://www.parlament.gv.at/gegenstand/BR/AB-BR/3303) | BR/AB-BR/3303 | named on the item (Anfragebeantwortung - BR) | marriage and family |
+| 28 Nov 2018 | [Kindergeldrückzahlungen selbstständig Erwerbstätiger - beantwortet durch 2344/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/2364) | XXVI/J/2364 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 27 Nov 2018 | [Rückzahlungen des Kindergelds - beantwortet durch 2342/AB (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/J/2362) | XXVI/J/2362 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 7 Nov 2018 | [Nachzahlungen beim Kinderbetreuungsgeld für Selbstständige - beantwortet durch 2202/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVI/J/2229) | XXVI/J/2229 | named on the item (Schriftliche Anfrage) | marriage and family |
+
+22 earlier item(s) are in the store.
+
+## Committees and groups (16)
 
 - **Committees:** **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Obmannstellvertreterin, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Gleichbehandlungsausschuss (Schriftführerin, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Sportausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Ersatzmitglied, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP | Bundesleiterin der ÖVP Frauen | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP | Mitglied des Stadtparteivorstands der Stadt Graz | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP | Mitglied des Bundesparteivorstands der ÖVP | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 26 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

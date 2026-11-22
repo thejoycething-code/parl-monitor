@@ -1,6 +1,6 @@
 # BAYAS URIARTE JADIRA DEL ROSARIO
 
-Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Ecuador members](index.md).
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `BAYAS DEL JADIRA ROSARIO URIARTE`
@@ -17,6 +17,12 @@ Every vote:
 | 7 May 2026 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 10 Sep 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against reconsidering, so the archiving of the organ donation reform bill stands (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to shelve (archive) the bill reforming the organ, tissue and cell donation and transplant law, ending its progress (read by the free session judge) | organ donation, tier 1 |
+
+## Committees and groups (2)
+
+- **Cross-party groups:** Grupo Interparlamentario de Amistad Ecuador - EEUU Estados Unidos de América (Miembro); Grupo Interparlamentario de Amistad Ecuador - Israel (Secretario/a).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

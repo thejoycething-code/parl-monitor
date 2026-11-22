@@ -1,6 +1,6 @@
 # Bodo Ramelow
 
-Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Germany members](index.md).
+Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Germany members](index.md).
 
 - **Party:** Die Linke; the Fraktion at the member's latest recorded vote, X6
 - **Constituency or region:** 192 - Erfurt - Weimar - Weimarer Land II
@@ -9,25 +9,51 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68810`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “no” 2, “yes” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no” 1; surrogacy and embryology: “no” 1.
+Recorded positions (5): “yes” 4, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
-## Committees and groups (2)
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Sep 2025 | [Statistik zur Anwendung von Online-Durchsuchung und Quellen-Telekommunikationsüberwachung (Staatstrojanern)](https://dip.bundestag.de/vorgang/-/325625) | 325625 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
+
+## Committees and groups (3)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Wahlausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Tschechische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied des Beirates, ehrenamtlich (ab 01.07.2026), 3. Oktober - Deutschland singt und klingt e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (ab 01.01.2026), Aktion Sühnezeichen Friedensdienste e.V. |  |  |  |
+|  | Mitglied des Präsidiums, ehrenamtlich (ab 27.09.2025), Deutscher Evangelischer Kirchentag |  |  |  |
+|  | Mitglied des Stifterrates, Leo Baeck Foundation |  |  |  |
+|  | Mitglied des Thüringer Landtages (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Thüringer Landtag |  |  |  |
+|  | Mitglied im Bundeskuratorium, ehrenamtlich (ab 24.10.2025), Internationaler Bund (IB) Freier Träger der Jugend-, Sozial- und Bildungsarbeit e.V. |  |  |  |
+|  | Publizistische Tätigkeit, Verlag C.H. Beck |  |  |  |
+|  | Vorsitzender des Aufsichtsrates, Fair Train e.G. |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

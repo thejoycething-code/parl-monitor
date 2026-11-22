@@ -207,9 +207,29 @@ def fetch_roster(ctx, s):
     rows = terms_from_members(nodes, parl)
     if ctx.dry_run:
         return len(rows)
+    # SITTING IS THE NEWEST PARLIAMENT'S (22 October 2026). The API's
+    # `active` is per parliament: a member who served the whole 40th
+    # Parliament is "active" in it. The backfill reads every parliament's
+    # roster, and each read set sitting=1 for its own members, so the store
+    # held 227 sitting members for 93 seats (39th to 43rd). Only a read of
+    # the newest parliament the store holds decides who sits, and it decides
+    # for everyone: the rest are former. An older parliament's read leaves
+    # the flag alone, as an older Hansard cover does in Ontario.
+    newest = ctx.conn.execute("SELECT MAX(legislature) FROM prov_member_terms WHERE prov=? AND "
+                              "source='api'", (PROV,)).fetchone()[0]
+    is_newest = newest is None or parl["number"] >= newest
+    if is_newest:
+        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
+    held = {r[0] for r in ctx.conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
     for key, m, t in rows:
+        # riding and party are "latest seen": an older parliament's read
+        # fills them for a member the store does not hold yet, never over
+        # a later one's
+        latest = is_newest or key not in held
         ps.upsert_member(ctx.conn, PROV, key, name=m["name"], surname=m["surname"], given=m["given"],
-                         riding=m["riding"], party=m["party"], sitting=1 if m["active"] else 0)
+                         riding=m["riding"] if latest else None,
+                         party=m["party"] if latest else None,
+                         sitting=(1 if m["active"] else 0) if is_newest else (None if key in held else 0))
         # One parliament's roster replaces that parliament's terms only: the
         # Alberta fault (ffd13b9e) was a re-read deleting every legislature's.
         ps.replace_terms(ctx.conn, PROV, key, [t], "api", legislature=t["legislature"])

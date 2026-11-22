@@ -1,15 +1,8 @@
 name: Uruguay weekly
 on:
-  schedule:
-    # Sunday 08:00 UTC, retry 11:00 UTC (9 October 2026). The Cámara de
-    # Representantes sits on Tuesdays and Wednesdays; its open-data files are
-    # regenerated every evening (Last-Modified about 18:30 UTC), and IMPO
-    # publishes a law about a week after promulgation, so once a week is
-    # enough. Moved from Saturday 09:30/12:30 at the countries merge (10
-    # October 2026): Saturday had no free pair of slots left, and Sunday
-    # 08:00 and 11:00 were clear.
-    - cron: "0 8 * * 0"
-    - cron: "0 11 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh uy-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:
@@ -83,14 +76,18 @@ jobs:
     # The first run backfills the laws from Ley 20.380 at IMPO's ten-second
     # Crawl-delay, cut at 45 minutes by the collector's own budget and
     # resumed by the next run (docs/uruguay-scope.md). Later weeks read three
-    # files and a handful of laws.
-    timeout-minutes: 60
+    # files and a handful of laws. 80 since 20 October 2026: the laws' 45
+    # minutes plus the decrees step's ten (secondary legislation, IMPO).
+    timeout-minutes: 80
     env:
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -105,7 +102,10 @@ jobs:
       - name: Fetch the raw archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Deputies, pedidos de informes, Diario index (Cámara) and laws (IMPO); publish
         # jobs/uy-weekly.sh is shared with the Mac Mini runner. It publishes
         # the raw archive and then the store itself (tools/raw_state.py,

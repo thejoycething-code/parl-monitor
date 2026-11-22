@@ -1,6 +1,6 @@
 # Bruno Bilde
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** RN; latest seen in the member list
 - **Constituency or region:** Pas-de-Calais, circonscription 12
@@ -15,26 +15,34 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 14 October 2026).
+- Recorded at votes in the store: NI (first 4 July 2017, last 25 January 2022); RN (first 12 July 2022, last 4 June 2024); RN (first 9 October 2024, last 12 November 2026).
 
-## Votes on our ground (159)
+## Votes on our ground (189)
 
-Recorded positions (159): “pour” 95, “contre” 55, “abstention” 9.
-By area (every vote): assisted dying: “pour” 92, “contre” 22, “abstention” 7; sex-based rights: “abstention” 2; marriage and family: “contre” 33, “pour” 3.
+Recorded positions (189): “pour” 113, “contre” 64, “abstention” 12.
+By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “pour” 94, “contre” 24, “abstention” 7; conversion practices: “pour” 1; sex-based rights: “abstention” 2, “pour” 1; free speech and civil liberties: “pour” 6, “contre” 2; religious freedom: “pour” 4, “abstention” 2, “contre” 1; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 173, against it 1.
+With us or against us, on the 106 recorded vote(s) with a verdict: with us 105, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 2170 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5605) · **watched** · their vote meant: to adopt amendment 2170 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 280 de M. Bazin et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5604) · **watched** · their vote meant: to adopt amendment 280 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 279 de M. Bazin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5603) · **watched** · their vote meant: to adopt amendment 279 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 2170 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5605) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2170 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 280 de M. Bazin et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5604) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 280 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 279 de M. Bazin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5603) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 279 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2025 | pour | RN (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 20 de Mme Balage El Mariky à l'article 1er B de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2743) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | RN (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
@@ -49,11 +57,11 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 186 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2733) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 197 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2732) | marriage and family, tier 2 |
 
-139 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+169 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (7)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 18 June 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 18 June 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Président, since 27 October 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 28 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Conseil supérieur de l'Agence France-Presse (Membre titulaire, since 2 October 2024).
@@ -75,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 72 of 201 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des affaires culturelles et de l'éducation**: attended 75 of 211 sitting(s), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 0 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 7 sitting(s), 2025-02-19 to 2025-06-17.

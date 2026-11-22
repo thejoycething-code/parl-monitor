@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Modifica la ley N°19.638, sobre constitución jurídica de las iglesias y organizaciones religiosas, para simplificar la obtención de la personalidad jurídica de las entidades religiosas y garantizar su igualdad de trato ante los órganos del Estado. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso Nacional. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-08-03). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Modifica la ley N°19.638, sobre constitución jurídica de las iglesias y organizaciones religiosas, para simplificar la obtención de la personalidad jurídica de las entidades religiosas y garantizar su igualdad de trato ante los órganos del Estado. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputadas y Diputados. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-08-03). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 72 with us, 6 against, 314 undecided or with no record (Cámara de Diputadas y Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Modifica la ley N°19.638, sobre constitución jurídica de las iglesias y organizaciones religiosas, para simplificar la obtención de la personalidad jurídica de las entidades religiosas y garantizar su igualdad de trato ante los órganos del Estado. (18540-06)
-- Who: [CAMPAIGNER: who brought it]; Congreso Nacional
+- Who: [CAMPAIGNER: who brought it]; Cámara de Diputadas y Diputados
 - Stage: ? (2026-08-03)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputadas y Diputados: ? 86, PREP 28, IND 27, FA 15, PDG 14, UDI 13, RN 11, PS 10, PNL 8, PC 8, DC 7, PPD 4, EVOP 2, PCCH 2, PL 2, PAH 1, DEM 1, PR 1, FRVS 1. seats in the Senado: ? 20, Independiente 10, R.N. 8, P.S. 7, U.D.I. 5, P.P.D. 3, P.D.C. 3, P.C 3, Republicano 3, Evópoli 2, Frente Amplio 2, F.R.E.V.S. 1, Demócratas 1, Nacional Libertario 1, Liberal 1.
+- 5CA summary: 72 with us, 6 against, 314 undecided or with no record (Cámara de Diputadas y Diputados).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 Method:
 1. emails to the parlamentarios during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Congreso Nacional and a PDF of the total for every member
+3. a photographed handover at the Cámara de Diputadas y Diputados and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Congreso Nacional on 2026-11-04. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Cámara de Diputadas y Diputados on 2026-11-04. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own parlamentarios in the week before 2026-11-04. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Congreso Nacional. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Cámara de Diputadas y Diputados. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-04. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Congreso Nacional on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Cámara de Diputadas y Diputados on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,7 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Congreso Nacional (parlamentarios).
+All members of the Cámara de Diputadas y Diputados (parlamentarios).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 392; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Congreso Nacional (parlamentarios).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Cámara de Diputadas y Diputados: ? 86, PREP 28, IND 27, FA 15, PDG 14, UDI 13, RN 11, PS 10, PNL 8, PC 8, DC 7, PPD 4, EVOP 2, PCCH 2, PL 2, PAH 1, DEM 1, PR 1, FRVS 1. seats in the Senado: ? 20, Independiente 10, R.N. 8, P.S. 7, U.D.I. 5, P.P.D. 3, P.D.C. 3, P.C 3, Republicano 3, Evópoli 2, Frente Amplio 2, F.R.E.V.S. 1, Demócratas 1, Nacional Libertario 1, Liberal 1.
+1. **Vote arithmetic:** 72 with us, 6 against, 314 undecided or with no record (Cámara de Diputadas y Diputados).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -132,7 +133,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Congreso Nacional in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Cámara de Diputadas y Diputados in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -150,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Cámara de Diputadas y Diputados): ++ x0  + x72  0 x314  - x6  -- x0. Targets (Y): 392. The sheet is beside this file: cl-modifica-la-ley-n-19-638-sobre-constitucion-juri-18540-06-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -164,6 +165,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `18540-06`. Add a `bill_directions` line (direction with/against, why) to config/cl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc cl --confirm-direction 18540-06 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: camara religious freedom, from CONFIRMED readings only. NO SIGNED READINGS for area 8: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Chile).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -173,3 +175,6 @@ Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-15 tools/country_briefs.py refreshed by the builder
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-22 tools/country_briefs.py refreshed by the builder
+- 2026-11-05 tools/country_briefs.py refreshed by the builder

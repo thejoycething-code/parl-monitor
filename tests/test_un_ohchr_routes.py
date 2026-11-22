@@ -1,4 +1,4 @@
-"""OHCHR's alternative routes (13 October 2026).
+"""OHCHR's alternative routes (13 October 2026; HRC via Indico.UN 28 October).
 
 www.ohchr.org put the HRC sessions page and the calls-for-input listing behind
 a Cloudflare challenge. HRC sessions now come from the HRC's own portal
@@ -6,7 +6,9 @@ a Cloudflare challenge. HRC sessions now come from the HRC's own portal
 master calendar is not fetched while tbinternet's robots.txt disallows it (the
 request goes through src/robots_guard) and treaty body SESSIONS come from
 Indico.UN instead; calls for input have no legitimate alternative yet and say
-so. Fixtures only.
+so. On 28 October 2026 hrcportal.ohchr.org was challenged too, and HRC
+sessions moved to Indico.UN's category 885 export, the portal and www.ohchr.org
+kept as fallbacks. Fixtures only.
 """
 
 import datetime
@@ -28,8 +30,10 @@ from tests.un_fixtures import fixture_text, un_filter  # noqa: E402
 import un_forward  # noqa: E402
 
 PORTAL = fixture_text("hrcportal-sessions-all.html.gz")
+HRC_INDICO = fixture_text("indico-category-885.ics.gz")
 INDICO = {un_calendar.TB_INDICO_ICS.format(c): fixture_text("indico-category-{0}.ics".format(c))
           for _t, c, _n in un_calendar.TB_INDICO_CATEGORIES}
+INDICO[un_calendar.HRC_INDICO_ICS] = HRC_INDICO
 DISALLOW_ALL = "User-agent: *\nDisallow: /\n"
 CHALLENGE = "HTTP Error 403: Forbidden (cf-mitigated: challenge)"
 
@@ -63,9 +67,49 @@ class PortalParseTests(unittest.TestCase):
         self.assertEqual(un_calendar.parse_hrcportal_sessions("<html>Just a moment...</html>"), [])
 
 
+class IndicoHrcParseTests(unittest.TestCase):
+    """Category 885 as exported on 28 October 2026: 96 events across the
+    Council's sub-categories, four of them regular sessions."""
+
+    def setUp(self):
+        self.sessions = un_calendar.parse_indico_hrc_sessions(HRC_INDICO)
+
+    def test_only_the_regular_sessions(self):
+        self.assertEqual([(s.number, s.starts, s.ends) for s in self.sessions], [
+            (63, datetime.date(2026, 9, 7), datetime.date(2026, 10, 7)),
+            (64, datetime.date(2027, 2, 22), datetime.date(2027, 4, 2)),
+            (65, datetime.date(2027, 6, 14), datetime.date(2027, 7, 9)),
+            (66, datetime.date(2027, 9, 6), datetime.date(2027, 10, 8)),
+        ])
+
+    def test_names_and_links(self):
+        s64 = self.sessions[1]
+        self.assertEqual(s64.name, "64th session of the Human Rights Council")
+        self.assertEqual(s64.url, "https://indico.un.org/event/1025865/")
+
+    def test_same_numbered_sub_category_sessions_are_not_the_council(self):
+        # A 3-day "64th session" (26-28 April 2027), a 5-day "63rd session"
+        # (16-20 November 2026) and a CANCELLED "64th session" are in the export.
+        self.assertIn("SUMMARY:CANCELLED - 64th session", HRC_INDICO)
+        self.assertIn("DTSTART:20270426T080000Z", HRC_INDICO)
+        self.assertEqual(len(self.sessions), 4)
+
+    def test_informal_consultations_and_organisational_meetings_are_skipped(self):
+        ics = ("BEGIN:VCALENDAR\nBEGIN:VEVENT\nSUMMARY:63rd Session | Informal consultations\n"
+               "DTSTART:20260907T080000Z\nDTEND:20261007T160000Z\nEND:VEVENT\n"
+               "BEGIN:VEVENT\nSUMMARY:Organizational meeting for the 64th session of the Human"
+               " Rights Council\nDTSTART:20270208T080000Z\nDTEND:20270308T160000Z\nEND:VEVENT\n"
+               "END:VCALENDAR\n")
+        self.assertEqual(un_calendar.parse_indico_hrc_sessions(ics), [])
+
+    def test_a_challenge_page_parses_to_nothing(self):
+        self.assertEqual(un_calendar.parse_indico_hrc_sessions("<html>Just a moment...</html>"), [])
+
+
 class Client(Unreachable):
-    """hrcportal answers; www.ohchr.org is challenged; Indico.UN serves the
-    treaty body exports; tbinternet's robots.txt says Disallow: /. Every
+    """Indico.UN serves the HRC and treaty body exports; hrcportal answers
+    (the fallback); www.ohchr.org is challenged; tbinternet's robots.txt says
+    Disallow: /. Every
     request that is actually sent is recorded (robots.txt reads are served by
     tests/robots_fakes and recorded there)."""
 
@@ -97,31 +141,61 @@ def collect(client, robots=None):
 
 
 class CheckLogWiringTests(unittest.TestCase):
-    def test_hrc_sessions_read_ok_via_the_portal(self):
+    def test_hrc_sessions_read_ok_via_indico(self):
         client = Client()
-        by = {c.source: c for c in collect(client).checks.checks}
-        hrc = by["HRC sessions (OHCHR)"]
+        got = collect(client)
+        hrc = {c.source: c for c in got.checks.checks}[un_forward.HRC_SOURCE]
         self.assertEqual(hrc.status, un_checks.READ_OK)
-        self.assertEqual(hrc.count, 18)
-        self.assertEqual(hrc.newest_date, "2026-09-07")
-        self.assertIn("via hrcportal.ohchr.org", hrc.detail)
-        # The challenged page is the fallback only: not asked when the portal answers.
+        self.assertEqual(hrc.count, 4)
+        self.assertEqual(hrc.newest_date, "2027-09-06")
+        self.assertIn("via indico.un.org", hrc.detail)
+        # Both OHCHR hosts are fallbacks only: not asked when Indico answers.
+        self.assertNotIn(un_calendar.HRC_PORTAL_SESSIONS, client.asked)
         self.assertNotIn(un_calendar.HRC_SESSIONS, client.asked)
+        names = [r[2] for r in got.rows if r[1] == "SESSION"]
+        self.assertIn("64th session of the Human Rights Council", names)
+        self.assertNotIn("63rd session of the Human Rights Council", names)   # ended 7 Oct
 
-    def test_portal_down_falls_back_and_names_both(self):
+    def test_indico_down_falls_back_to_the_portal(self):
         class Down(Client):
             def get_text(self, url, feed, slug, *a, **k):
-                if url == un_calendar.HRC_PORTAL_SESSIONS:
+                if url == un_calendar.HRC_INDICO_ICS:
                     self.asked.append(url)
                     raise FetchError(url, feed, slug, 1, "HTTP Error 502")
                 return Client.get_text(self, url, feed, slug, *a, **k)
 
         client = Down()
-        hrc = {c.source: c for c in collect(client).checks.checks}["HRC sessions (OHCHR)"]
+        hrc = {c.source: c for c in collect(client).checks.checks}[un_forward.HRC_SOURCE]
+        self.assertEqual(hrc.status, un_checks.READ_OK)
+        self.assertEqual(hrc.count, 18)
+        self.assertIn("via hrcportal.ohchr.org", hrc.detail)
+        self.assertNotIn(un_calendar.HRC_SESSIONS, client.asked)
+
+    def test_every_route_down_names_all_three(self):
+        class Down(Client):
+            def get_text(self, url, feed, slug, *a, **k):
+                if url in (un_calendar.HRC_INDICO_ICS, un_calendar.HRC_PORTAL_SESSIONS):
+                    self.asked.append(url)
+                    raise FetchError(url, feed, slug, 1, CHALLENGE if "ohchr" in url
+                                     else "HTTP Error 502")
+                return Client.get_text(self, url, feed, slug, *a, **k)
+
+        client = Down()
+        hrc = {c.source: c for c in collect(client).checks.checks}[un_forward.HRC_SOURCE]
         self.assertEqual(hrc.status, un_checks.NOT_READ)
         self.assertIn(un_calendar.HRC_SESSIONS, client.asked)
-        self.assertIn("hrcportal.ohchr.org: HTTP Error 502", hrc.detail)
+        self.assertIn("indico.un.org: HTTP Error 502", hrc.detail)
+        self.assertIn("hrcportal.ohchr.org: HTTP Error 403", hrc.detail)
         self.assertIn("www.ohchr.org: HTTP Error 403", hrc.detail)
+
+    def test_indico_refused_by_robots_falls_back_without_asking_it(self):
+        client = Client()
+        got = collect(client, robots={"tbinternet.ohchr.org": DISALLOW_ALL,
+                                      "indico.un.org": DISALLOW_ALL})
+        hrc = {c.source: c for c in got.checks.checks}[un_forward.HRC_SOURCE]
+        self.assertEqual(hrc.status, un_checks.READ_OK)
+        self.assertIn("via hrcportal.ohchr.org", hrc.detail)
+        self.assertNotIn(un_calendar.HRC_INDICO_ICS, client.asked)
 
     def test_treaty_bodies_read_ok_via_indico_deadlines_refused_by_robots(self):
         client = Client()

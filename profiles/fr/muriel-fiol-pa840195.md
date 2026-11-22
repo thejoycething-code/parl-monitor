@@ -1,6 +1,6 @@
 # Muriel Fiol
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** RN; latest seen in the member list
 - **Constituency or region:** Var, circonscription 6
@@ -14,30 +14,26 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: RN (8 October 2026 to now).
 
+## 5CA placement
+
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 15 October 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 9 November 2026).
 
-## Votes on our ground (1)
+## Committees and groups (5)
 
-Recorded positions (1): “pour” 1.
-By area (every vote): free speech and civil liberties: “pour” 1.
-
-Every vote:
-
-| Date | Position | Party at the vote | Vote | Areas |
-|---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-
-## Committees and groups (1)
-
-- **Committees:** **Commission des affaires sociales (Membre, since 8 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 10 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Cross-party groups:** Cheval (Membre, since 3 November 2026); Déserts médicaux et accès aux soins (Membre, since 3 November 2026); Santé mentale (Membre, since 6 November 2026); Vigne, vin et œnologie (Membre, since 3 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 10 of 11 sitting(s), 2026-10-12 to 2026-10-16.
+- **Commission des affaires sociales**: attended 18 of 20 sitting(s), 2026-10-12 to 2026-11-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-11-09 to 2026-11-09.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

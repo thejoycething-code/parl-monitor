@@ -14,6 +14,9 @@ store holds both speeches (src/chamber_store.py, <cc>_speeches) and votes:
     sk  NR SR: the debate record; every member's vote           branch gaps-speeches;
     pl  Sejm: per-statement transcripts; every deputy's vote    additive, the five
     br  Câmara: plenary speeches; every deputy's vote           above unchanged)
+    ca  House of Commons and Senate: Hansard and committee evidence; every
+        member's and senator's vote (22 October 2026, through
+        src/ca_country_source.py: Canada is not in src/country5ca.SPECS)
 
     python3 tools/country_since_vote.py --cc be [--area 2] [--write]
 
@@ -51,6 +54,21 @@ vote (X5: the Netherlands' shows of hands, every Austrian vote) is the
 group's record, not the member's. It is listed, labelled, and never queued
 for a read.
 
+CANADA (22 October 2026). Canada reads through src/ca_country_source.py,
+never src/country5ca.SPECS (whose Sunday drafting would rewrite the hand-signed
+config/ca_stance.yaml); the small dispatch helpers below (spec_of,
+load_entries, store_positions, roster_of, ...) follow src/country_campaign.py.
+Its votes on our ground are the divisions the collector tagged with areas
+whose members' votes are stored, less the stance file's `placeable: false`
+entries, the kind read from the subject (src/ca_country_source.subject_kind:
+2nd and 3rd readings, concurrence at report stage, opposition motions and
+motions on Senate amendments are votes on the text; report stage and Senate
+amendments are amendments; a hoist or reasoned amendment rejects; time
+allocation, closure and adjournment are procedure, never used). A reading is
+CONFIRMED when the stance file gives it yea/nay values with no `draft:` line.
+A Canadian minister sits and votes in the chamber, so ministers' words are
+counted, not left out as government speeches.
+
 Read-only on the store. Nothing is posted or DMed; no AI API calls.
 """
 
@@ -60,6 +78,7 @@ import datetime
 import os
 import re
 
+from src import ca_country_source as cas
 from src import chamber_store as cs
 from src import country5ca as c5
 from src import country_debatepack as dp
@@ -71,8 +90,9 @@ STORE = os.path.join(ROOT, "data", "parl-monitor.db")
 BRIEFS = os.path.join(ROOT, "data", "briefs")
 
 # The countries with a speech collector AND votes in their store.
-COUNTRIES = tuple(cc for cc in ("nl", "ch", "at", "fr", "be", "hr", "sk", "pl", "br")
-                  if "speeches" in cs.COUNTRIES.get(cc, ()) and cc in c5.SPECS)
+COUNTRIES = tuple(cc for cc in ("nl", "ch", "at", "fr", "be", "hr", "sk", "pl", "br",
+                               "it", "pt", "ar", "hu")
+                  if "speeches" in cs.COUNTRIES.get(cc, ()) and cc in c5.SPECS) + (cas.CC,)
 
 AWAITING = cl.AWAITING
 OUR_WAY = "DRIFTING OUR WAY"
@@ -93,7 +113,70 @@ TOP = 40                # members shown per area
 # Slovak "predseda vlády" and the roles the HR, PL and BR collectors set).
 GOVERNMENT = re.compile(r"minist|federal councillor|bundesrät|government|regering|gouvernement"
                         r"|staatssecretaris|secr[ée]taire d|staatssekret|bundeskanzler|"
-                        r"vizekanzler|kanzler|vlád", re.I)
+                        r"vizekanzler|kanzler|vlád|"
+                        # 21 October 2026: the Italian, Portuguese and Hungarian
+                        # collectors' roles (tools/it_chamber.py, pt_chamber.py,
+                        # hu_chamber.py)
+                        r"sottosegretari|presidente del consiglio|secretári[oa] de estado|"
+                        r"miniszter|államtitkár", re.I)
+
+
+# --- Canada's dispatch (src/ca_country_source.py; the pattern of country_campaign) ----
+
+class _CaSpec:
+    cc, name, chambers, labels = cas.CC, cas.NAME, cas.CHAMBERS, cas.LABELS
+    derived, note = None, ""
+    side = staticmethod(cas.side)
+    refs = staticmethod(cas.refs)
+
+    @staticmethod
+    def hint(r):
+        return r.get("kind")
+
+
+CA_SIGNED = "the signed stance file (config/ca_stance.yaml)"
+
+
+def spec_of(cc):
+    return _CaSpec if cc == cas.CC else c5.SPECS[cc]
+
+
+def name_of(cc):
+    return cas.NAME if cc == cas.CC else dp.name_of(cc)
+
+
+def load_entries(cc, config_dir=None, conn=None):
+    return cas.load(config_dir, conn) if cc == cas.CC else c5.load(cc, config_dir)
+
+
+def store_positions(conn, cc, key):
+    return cas.positions(conn, key) if cc == cas.CC else c5.positions(conn, cc, key)
+
+
+def roster_of(conn, cc):
+    if cc == cas.CC:
+        return {str(m["member_id"]): m for m in cas.roster_rows(conn)}
+    return dp.roster(conn, cc)
+
+
+def qualifying_of(conn, cc, wl=None, config_dir=None):
+    if cc == cas.CC:
+        return cas.qualifying(conn, load_entries(cc, config_dir, conn)[0])
+    return c5.qualifying(conn, cc, wl)
+
+
+def vote_reading(cc, entries, spec, d, p, auto=None):
+    """src/country_live.vote_reading; for Canada, whose stance file signs in
+    its own comments rather than per entry, the signer is the file. `auto`:
+    the automatic verdicts (country_live.automatic_for), the fallback where
+    no reading is signed (23 October 2026: Chris, 'Just go for the Mac Mini
+    suggestions')."""
+    out = cl.vote_reading(entries, spec, d, p, auto)
+    if cc == cas.CC and out["by"] is not None and not out.get("automatic"):
+        e = entries.get(d["key"]) or {}
+        out["by"] = ("{0}, {1}".format(e["confirmed_by"], e.get("confirmed_on"))
+                     if e.get("confirmed_by") else CA_SIGNED)
+    return out
 
 
 def area_label(area):
@@ -108,6 +191,13 @@ def _areas(raw):
 
 def speeches(conn, cc, since=None, until=None):
     """Every stored speech on our ground (non-hidden areas), oldest first."""
+    if cc == cas.CC:
+        out = []
+        for r in cas.speeches(conn, since, until):
+            r["areas"] = _areas(r.get("areas"))
+            if r["areas"]:
+                out.append(r)
+        return out
     sql = ("SELECT speech_id, date, chamber, debate_id, debate, speaker, party, role, person_id, "
            "excerpt, url, areas FROM {0}_speeches WHERE 1=1".format(cc))
     params = []
@@ -132,12 +222,13 @@ def is_government(role):
 
 # --- the votes ---------------------------------------------------------------------------
 
-def area_divisions(conn, cc, wl=None, until=None):
+def area_divisions(conn, cc, wl=None, until=None, config_dir=None):
     """The watched or tier-1, non-procedural divisions with areas, newest first
-    (the live read's and debate packs' choice of vote, src/country_debatepack.py)."""
-    spec = c5.SPECS[cc]
+    (the live read's and debate packs' choice of vote, src/country_debatepack.py;
+    Canada's: src/ca_country_source.qualifying)."""
+    spec = spec_of(cc)
     out = []
-    for r in c5.qualifying(conn, cc, wl):
+    for r in qualifying_of(conn, cc, wl, config_dir):
         if until and (r.get("date") or "") > until:
             continue
         r["areas_shown"] = _areas(r.get("areas"))
@@ -156,7 +247,7 @@ def last_votes(conn, cc, need, divs):
     """{(area, member_id): (division, position)} for each wanted pair: the newest
     division on that area where the member's position is a cast vote (yes, no
     or abstain). Positions are read only for divisions that can still answer."""
-    spec = c5.SPECS[cc]
+    spec = spec_of(cc)
     left = set(need)
     by_area = {}
     for a, mid in left:
@@ -168,7 +259,7 @@ def last_votes(conn, cc, need, divs):
         wanted = [a for a in d["areas_shown"] if by_area.get(a)]
         if not wanted:
             continue
-        for p in c5.positions(conn, cc, d["key"]):
+        for p in store_positions(conn, cc, d["key"]):
             if spec.side(p.get("position")) not in ("yea", "nay", "abstain"):
                 continue
             mid = str(p["member_id"])
@@ -211,7 +302,7 @@ def state_of(reading, read):
     """The row's state from the last vote's reading and the read of the words."""
     if reading["derived"]:
         return DERIVED
-    if reading["state"] != "confirmed":
+    if reading["state"] not in ("confirmed", cl.AUTO_STATE):
         return AWAITING
     if reading["stance"] in (None, 0):
         return NO_VALUE
@@ -234,8 +325,8 @@ def gather(conn, cc, areas=None, since=None, until=None, config_dir=None, wl=Non
     that date (the UK's --since); `until`: speeches up to that date."""
     if cc not in COUNTRIES:
         raise ValueError("{0}: no speeches and member votes in one store".format(cc))
-    spec = c5.SPECS[cc]
-    roster = dp.roster(conn, cc)
+    spec = spec_of(cc)
+    roster = roster_of(conn, cc)
     want = set(areas) if areas else None
     words = {}
     unmatched = government = 0
@@ -252,9 +343,10 @@ def gather(conn, cc, areas=None, since=None, until=None, config_dir=None, wl=Non
         for a in s["areas"]:
             if want is None or a in want:
                 words.setdefault((a, mid), {"member": member, "rows": []})["rows"].append(s)
-    divs = area_divisions(conn, cc, wl, until=since or until)
+    divs = area_divisions(conn, cc, wl, until=since or until, config_dir=config_dir)
     last = last_votes(conn, cc, words, divs)
-    entries = c5.load(cc, config_dir)[0]
+    entries = load_entries(cc, config_dir, conn)[0]
+    auto = cl.automatic_for(conn, cc, config_dir)
     reads = reads or {}
     out, no_vote = {}, {}
     for (a, mid), got in words.items():
@@ -265,7 +357,7 @@ def gather(conn, cc, areas=None, since=None, until=None, config_dir=None, wl=Non
         after = [s for s in got["rows"] if (s.get("date") or "") > (d.get("date") or "")]
         if not after:
             continue
-        reading = cl.vote_reading(entries, spec, d, p)
+        reading = vote_reading(cc, entries, spec, d, p, auto)
         latest = max(s["date"] for s in after)
         key = read_key(a, mid, latest)
         read = None if reading["derived"] else reads.get(key)
@@ -309,7 +401,9 @@ def vote_text(r):
     bits = "{0}{1} on {2} ({3})".format(
         rd["word"], " (the group's vote, X5)" if rd["derived"] else "", dp.clip(what, 120),
         d.get("date") or "?")
-    if rd["stance"] not in (None, 0):
+    if rd["stance"] not in (None, 0) and rd.get("automatic"):
+        bits += ": {0}* ({1})".format("with us" if rd["stance"] > 0 else "against us", cl.AUTO_BY)
+    elif rd["stance"] not in (None, 0):
         bits += ": {0}, confirmed by {1}".format("with us" if rd["stance"] > 0 else "against us",
                                                 rd["by"])
     elif rd["state"] == "confirmed":
@@ -321,6 +415,9 @@ def vote_text(r):
 
 def state_line(r, read_by=None):
     s = r["state"]
+    if s in (OUR_WAY, AWAY, HOLDING) and r["reading"].get("automatic"):
+        return ("**{0}***: words since read \"{1}\" by {2}, against the vote's AUTOMATIC verdict "
+                "(not signed off).").format(s, r["read"], read_by or "a named reader")
     if s in (OUR_WAY, AWAY, HOLDING):
         return "**{0}**: words since read \"{1}\" by {2}, against the confirmed vote.".format(
             s, r["read"], read_by or "a named reader")
@@ -357,18 +454,20 @@ INTRO = ("What each member has said on an area since they last voted on it. Word
          "Drift is NAMED only where a signer has confirmed what that vote means for CitizenGO "
          "AND a person or the free session judge has read the words since; until then rows "
          "are labelled \"awaiting sign-off\" and ranked by recency and volume, never by an "
-         "inferred contradiction. A group's vote given to each member (X5) never names drift.")
+         "inferred contradiction. A group's vote given to each member (X5) never names drift. "
+         "Where no reading is signed, the Mac Mini's AUTOMATIC verdict from our settled positions "
+         "stands in, marked * and \"not signed off\" (23 October 2026).")
 
 
 def render(got, today=None, top=TOP, sample=False):
     cc = got["cc"]
     today = today or datetime.date.today().isoformat()
-    out = ["# Words since the last vote: {0} ({1}), {2}".format(dp.name_of(cc), cc, today), ""]
+    out = ["# Words since the last vote: {0} ({1}), {2}".format(name_of(cc), cc, today), ""]
     if sample:
         out += ["**SAMPLE**: built from a copy of the published store, never sent.", ""]
     out += [INTRO, ""]
     if got["derived_country"]:
-        out += [c5.SPECS[cc].note, ""]
+        out += [spec_of(cc).note, ""]
     total = sum(len(v) for v in got["areas"].values())
     named = sum(1 for v in got["areas"].values() for r in v if r["state"] in (OUR_WAY, AWAY))
     out.append("{0} member-area row(s); drift named on {1}. {2} speech(es) on our ground read, "
@@ -380,7 +479,7 @@ def render(got, today=None, top=TOP, sample=False):
     if not got["areas"]:
         out += ["Nobody has spoken on our ground since their last recorded vote on that area.", ""]
     for a, rows in got["areas"].items():
-        confirmed = any(r["reading"]["state"] == "confirmed" for r in rows)
+        confirmed = any(r["reading"]["state"] in ("confirmed", cl.AUTO_STATE) for r in rows)
         out += ["## Area {0}: {1} member(s)".format(area_label(a), len(rows)), ""]
         if not confirmed:
             out += ["*AWAITING SIGN-OFF: no reading of these votes is confirmed for CitizenGO, so "
@@ -412,7 +511,7 @@ def queue_text(got, include_all=False):
     Derived (X5) rows are never queued."""
     cc = got["cc"]
     want = (NOT_READ, AWAITING) if include_all else (NOT_READ,)
-    out = ["# Words since the last vote: {0} ({1})".format(dp.name_of(cc), cc),
+    out = ["# Words since the last vote: {0} ({1})".format(name_of(cc), cc),
            "# For each key write with, against or unclear: what the member's OWN WORDS below say",
            "# about CitizenGO's position on the area. Leave blank when unsure. Judge the words",
            "# only, never the party, the person or the vote. Name yourself in read_by.",

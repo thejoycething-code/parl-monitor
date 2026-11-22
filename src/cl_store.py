@@ -110,16 +110,43 @@ SCHEMA = (
         party        TEXT,               -- AT THE VOTE (Cámara); at collection (Senado)
         PRIMARY KEY (division_key, member_key)
     ) WITHOUT ROWID""",
+    # Proyectos de resolución of the Cámara (23 October 2026: RIS-IT Support /
+    # Cámara Unidad de Informática replies): from the Open Data's
+    # WSProyectosResolucion (tools/cl_resolutions.py), never www.camara.cl.
+    # A resolution's NUMBER is unique only within a legislative period, so
+    # the key is '<period>:<number>' ('2026-2030:76'); a Cámara vote on
+    # "Proyecto de Resolución N° 76" finds it by the period of its date
+    # (period_for). Every resolution listed is stored (a vote may name one
+    # off our ground); areas are matched on the materia.
+    """CREATE TABLE IF NOT EXISTS cl_resolutions (
+        res_key      TEXT PRIMARY KEY,   -- '2026-2030:76'
+        source_id    INTEGER NOT NULL,   -- the Cámara's Id (8875), what the detail call takes
+        number       INTEGER NOT NULL,   -- 76: unique within the period
+        period       TEXT NOT NULL,      -- '2026-2030', the Cámara's Periodo Nombre
+        period_id    INTEGER,            -- 11
+        date         TEXT,               -- FechaIngreso, ISO date
+        status       TEXT,               -- Estado: 'En trámite', 'Aprobado', 'Rechazado' ...
+        materia      TEXT,               -- what it asks, the Cámara's own words
+        authors      TEXT,               -- JSON [{"key": "D-1114", "name": ..., "order": 1}], from the detail
+        replies      TEXT,               -- JSON: the oficios answered (RespuestasRecibidas)
+        areas        TEXT,               -- JSON; taxonomy-es (cl) on the materia
+        matched_terms TEXT,
+        tier         INTEGER,
+        detail_read  TEXT,               -- when the detail (authors) was last read; NULL never
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS cl_resolutions_num ON cl_resolutions (period, number)",
     "CREATE INDEX IF NOT EXISTS cl_divisions_bill ON cl_divisions (boletin)",
     "CREATE INDEX IF NOT EXISTS cl_votes_member ON cl_votes (member_key)",
 )
 
-TABLES = ("cl_members", "cl_party_spells", "cl_bills", "cl_divisions", "cl_votes")
+TABLES = ("cl_members", "cl_party_spells", "cl_bills", "cl_divisions", "cl_votes", "cl_resolutions")
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     conn.commit()
     return conn
 
@@ -199,3 +226,40 @@ def add_vote_watch_areas(res, division_key, path=None):
 
 def dumps(values):
     return json.dumps(values or [], ensure_ascii=False)
+
+
+# --- resolutions: the legislative period of a date and of a vote ----------------
+#
+# The Cámara's periods run from 11 March every four years ('2022-2026' began
+# on 11 March 2022, '2026-2030' on 11 March 2026); a resolution's number is
+# unique only within one (23 October 2026: RIS-IT Support / Cámara Unidad de Informática
+# replies).
+
+import re as _re
+
+PERIOD_START_MD = "03-11"
+_RES = _re.compile(r"Proyecto\s+de\s+Resoluci[óo]n\s+N[°º]?\s*(?P<n>\d[\d.]*)", _re.I)
+
+
+def period_for(date):
+    """'2026-2030' for '2026-10-21'; '2022-2026' for '2026-03-10'."""
+    d = str(date or "")[:10]
+    if not _re.match(r"\d{4}-\d{2}-\d{2}$", d):
+        return None
+    y = int(d[:4])
+    start = 2002 + 4 * ((y - 2002) // 4)
+    if d < "{0}-{1}".format(start, PERIOD_START_MD):
+        start -= 4
+    return "{0}-{1}".format(start, start + 4)
+
+
+def resolution_number(text):
+    """76 for 'Proyecto de Resolución N° 76' (or 'N° 1.044'), else None."""
+    m = _RES.search(" ".join(str(text or "").split()))
+    return int(m.group("n").replace(".", "")) if m else None
+
+
+def resolution_key(date, text):
+    """'2026-2030:76' for a Cámara vote on a numbered resolution, else None."""
+    n, period = resolution_number(text), period_for(date)
+    return "{0}:{1}".format(period, n) if n is not None and period else None

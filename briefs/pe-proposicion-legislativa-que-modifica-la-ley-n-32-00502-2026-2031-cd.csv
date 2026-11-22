@@ -100,6 +100,7 @@ BUILDER TAB
 "Subject: WATCHED `00502-2026-2031-CD`, no link, areas 1 (abortion), 9 (marriage and family)."
 Topic runner-up: Family & Education.
 "Watchlist note: Amends Ley 32671, which made June the Month of Life and the Family, to fix a Day of the Family. Nothing in the title is a safe term: 'familia' alone would match every family-farming and police-family bill."
+"Session judge: This only fixes a commemorative Day of the Family within Peru's Month of Life and the Family. A symbolic, friendly measure with no policy change, so background only."
 Key dates: introduced 2026-10-02; last recorded event 2026-10-02; next none in the store (no Urgent proposed: news-only dates never trigger it).
 Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 "SIGN-OFF: bill direction `00502-2026-2031-CD` = with is a DRAFT (Amends Ley 32671, which made June the Month of Life and the Family, to fix a Day of the Family. Nothing in the title is a safe term: 'familia' alone would ma...). Confirm with `python3 tools/country_5ca.py --cc pe --confirm-direction 00502-2026-2031-CD --by NAME`; the ask, the storytelling line and the campaign name wait for it."
@@ -108,3 +109,4 @@ No watched or tier-1 vote on this bill in the store yet.
 "Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list."
 Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 Changelog: 2026-10-10 tools/country_briefs.py drafted every cell
+Changelog: 2026-10-21 tools/country_briefs.py refreshed by the builder

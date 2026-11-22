@@ -13,10 +13,17 @@
 #   cd ~ && AMENDTEXT_CC="nl fr" nohup ~/runner/parl-monitor/tools/mini_run.sh amendtext-backfill \
 #     >> ~/runner/logs/amendtext-backfill.log 2>&1 &
 #
-#     AMENDTEXT_CC="..."   the countries, in order (default: nl fr it de pt es)
+#     AMENDTEXT_CC="..."   the countries, in order (default: nl fr it de pt es ca
+#                          ie au us; the last four added 19 October 2026: Canada's
+#                          1,729 Commons and Senate votes at about 2 s each, an
+#                          hour; Ireland, Australia and the US minutes)
 #
 # Then the raw archive and the store are published, with every gated match
 # applied to its vote (the weekly's step does the same each week).
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weeklies' (tools/coverage.py ON_DEMAND).
@@ -24,7 +31,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Amendment text backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-for cc in ${AMENDTEXT_CC:-nl fr it de pt es}; do
+for cc in ${AMENDTEXT_CC:-nl fr it de pt es ca ie au us}; do
   r=0
   python3 tools/amendment_text.py --cc "$cc" \
     --budget-seconds "$(bash tools/collector_budget.sh 3300 "$SECONDS")" || r=$?

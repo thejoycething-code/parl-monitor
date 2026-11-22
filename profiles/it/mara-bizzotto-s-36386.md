@@ -1,25 +1,30 @@
 # Mara Bizzotto
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LSP-PSd'Az; latest seen in the member list
 - **Source id:** `S:36386`
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - LSP-PSd'Az: 18 October 2022 to 7 November 2022 (the Senate's group spells)
 - LSP-PSd'Az: 8 November 2022 to 29 June 2026 (the Senate's group spells)
 - LSP-PSd'Az: 30 June 2026 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 24 November 2022, last 15 October 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 24 November 2022, last 11 November 2026).
 
 ## Votes on our ground (77)
 
 Recorded positions (77): “mission” 40, “aye” 36, “no” 1.
 By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 34, “no” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 37, against it 0.
 
 The latest 20:
 
@@ -50,9 +55,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 223 of 582 recorded vote(s) (256 excused or on leave, 103 present, not voting), 2026-02-04 to 2026-10-15.
+- **Plenary votes** (derived): cast a vote in 257 of 696 recorded vote(s) (320 excused or on leave, 119 present, not voting), 2025-11-26 to 2026-11-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

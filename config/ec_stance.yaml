@@ -165,3 +165,372 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Conocer el Informe del Proceso de Fiscalización sobre las actuaciones institucionales y administrativas relacionadas con'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "ec-1005089"
+    status: needs_reading
+    title: "Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico ilícito de migrantes, Unificado / Aprobación del texto íntegro del Informe para"
+    "on": "Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico ilícito de migrantes, Unificado"
+    dated: "2026-10-20"
+    chamber: "asamblea"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 144, No 0"
+    lobbies: "Sí: Acción Democrática Nacional (ADN) 51, Revolución Ciudadana 48, ? 26, Pachakutik 7, 26 4, 15 3, Partido Social Cristiano 3, 16 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-10-24 by tools/country_5ca.py (rules, no AI) ---
+  - key: "ec-1001088"
+    status: needs_reading
+    title: "Proyecto de Resolución de respaldo a nuestros hermanos migrantes deportados desde Estados Unidos / Aprobación del Proyecto de Resolución de respaldo a nuestros hermanos migrantes deportados desde Estados Unidos"
+    "on": "Proyecto de Resolución de respaldo a nuestros hermanos migrantes deportados desde Estados Unidos"
+    dated: "2017-06-27"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 127, No 0"
+    lobbies: "Sí: ? 125, Revolución Ciudadana 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución de respaldo a nuestros hermanos migrantes deportados desde Estados Unidos / Aprobación del Proyec'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001171"
+    status: needs_reading
+    title: "Proyecto de Resolución de apoyo a Hermanos Migrantes en España perjudicados por Créditos Hipotecarios / Aprobación del Proyecto de Resolución de apoyo a Hermanos Migrantes en España perjudicados por Créditos Hipotecarios"
+    "on": "Proyecto de Resolución de apoyo a Hermanos Migrantes en España perjudicados por Créditos Hipotecarios"
+    dated: "2017-09-14"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 96, No 0"
+    lobbies: "Sí: ? 94, Revolución Ciudadana 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución de apoyo a Hermanos Migrantes en España perjudicados por Créditos Hipotecarios / Aprobación del P'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001323"
+    status: needs_reading
+    title: "Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción para sancionar con la censura y destitución al señor Licenciado Carlos Ochoa Hernández, Ex Superintendente de la Informaci"
+    "on": "Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández"
+    dated: "2018-03-12"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 119, No 0, Abstain 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio político al Ex Superintendente de la Información y Comunicación, Lcdo. Carlos Alberto Ochoa Hernández / Moción pa'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001356"
+    status: needs_reading
+    title: "Proyecto de Resolución para convocar la comparecencia de los Ministros del Interior, Defensa y Relaciones Exteriores y Movilidad Humana, a fin de que informen las acciones realizadas a partir del 27 de enero de 2018 en relación a los ataque"
+    "on": "Proyecto de Resolución para convocar la comparecencia de los Ministros del Interior, Defensa y Relaciones Exteriores y Movilidad Humana, a fin de que informen las acciones realizadas a partir del 27 d"
+    dated: "2018-04-17"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 111, No 0"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución para convocar la comparecencia de los Ministros del Interior, Defensa y Relaciones Exteriores y M'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001392"
+    status: needs_reading
+    title: "Proyecto de Resolución para que el Ministerio de Relaciones Exteriores y Movilidad Humana priorice atender el caso de la ciudadana ecuatoriana Mariella Aracelly Rea Fajardo / Aprobación del Proyecto de Resolución para que el Ministerio de R"
+    "on": "Proyecto de Resolución para que el Ministerio de Relaciones Exteriores y Movilidad Humana priorice atender el caso de la ciudadana ecuatoriana Mariella Aracelly Rea Fajardo"
+    dated: "2018-05-16"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 121, No 0"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución para que el Ministerio de Relaciones Exteriores y Movilidad Humana priorice atender el caso de la'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001418"
+    status: needs_reading
+    title: "Proyecto de Resolución por el Día Mundial del Refugiado y Comisión General para recibir a María Clara Martin, representante de ACNUR en Ecuador / Aprobación del Proyecto de Resolución por el Día Mundial del Refugiado"
+    "on": "Proyecto de Resolución por el Día Mundial del Refugiado y Comisión General para recibir a María Clara Martin, representante de ACNUR en Ecuador"
+    dated: "2018-06-19"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 119, No 0"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución por el Día Mundial del Refugiado y Comisión General para recibir a María Clara Martin, representa'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001498"
+    status: needs_reading
+    title: "Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la Santa Sede del Vaticano y otras instancias del Estado para que realicen las acciones correspondiente"
+    "on": "Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la Santa Sede del Vaticano y otras instancias del Estado para q"
+    dated: "2018-09-13"
+    chamber: "asamblea"
+    areas: [5, 8, 12]
+    tier: 1
+    result: "Sí 114, No 0"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescen'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 8 (religious freedom), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001610"
+    status: needs_reading
+    title: "Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación / Aprobación del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación"
+    "on": "Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comunicación"
+    dated: "2018-12-18"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 75, No 25, Abstain 7"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a Ley Orgánica de Comu'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001691"
+    status: needs_reading
+    title: "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada por el Asambleísta Jorge Corozo a fin de que se dé lectura al Informe presentado por la Comisión de"
+    "on": "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación"
+    dated: "2019-02-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 114, No 0"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001692"
+    status: needs_reading
+    title: "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada por el Asambleísta Jorge Corozo para realizar la votación en dos bloques, uno para la ratificación y"
+    "on": "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación"
+    dated: "2019-02-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 110, No 0, Abstain 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001693"
+    status: needs_reading
+    title: "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para la ratificación de Artículos de la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgá"
+    "on": "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación"
+    dated: "2019-02-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 109, No 2, Abstain 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001694"
+    status: needs_reading
+    title: "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el allanamiento a Artículos y Disposiciones de la Objeción Parcial al Proyecto de Ley Orgánica Reformatori"
+    "on": "Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación"
+    dated: "2019-02-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 75, No 25, Abstain 13"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001751"
+    status: needs_reading
+    title: "En el marco de la resolución aprobada por el Pleno de la Asamblea Nacional, el 28 de marzo de 2019, que en su artículo 2 señala el asilo político otorgado al señor Julian Assange, comparece el señor embajador José Valencia, Ministro de Rela"
+    "on": "En el marco de la resolución aprobada por el Pleno de la Asamblea Nacional, el 28 de marzo de 2019, que en su artículo 2 señala el asilo político otorgado al señor Julian Assange, comparece el señor e"
+    dated: "2019-04-11"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 32, No 34, Abstain 37"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('En el marco de la resolución aprobada por el Pleno de la Asamblea Nacional, el 28 de marzo de 2019, que en su artículo 2'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001752"
+    status: needs_reading
+    title: "En el marco de la resolución aprobada por el Pleno de la Asamblea Nacional, el 28 de marzo de 2019, que en su artículo 2 señala el asilo político otorgado al señor Julian Assange, comparece el señor embajador José Valencia, Ministro de Rela"
+    "on": "En el marco de la resolución aprobada por el Pleno de la Asamblea Nacional, el 28 de marzo de 2019, que en su artículo 2 señala el asilo político otorgado al señor Julian Assange, comparece el señor e"
+    dated: "2019-04-11"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 82, No 31, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('En el marco de la resolución aprobada por el Pleno de la Asamblea Nacional, el 28 de marzo de 2019, que en su artículo 2'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001829"
+    status: needs_reading
+    title: "Juicio Político a la ex Ministra de Relaciones Exteriores y Movilidad Humana, Dra. María Fernanda Espinosa / Moción de censura a la Dra. María Fernanda Espinosa, ex Ministra de Relaciones Exteriores y Movilidad Humana"
+    "on": "Juicio Político a la ex Ministra de Relaciones Exteriores y Movilidad Humana, Dra. María Fernanda Espinosa"
+    dated: "2019-06-05"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 87, No 2, Abstain 36"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político a la ex Ministra de Relaciones Exteriores y Movilidad Humana, Dra. María Fernanda Espinosa / Moción de c'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001885"
+    status: needs_reading
+    title: "Proyecto de Resolución de comparecencia al Canciller de la República del Ecuador, al Viceministro de Movilidad Humana, así como al Contralor General ante la Comisión Especializada Permanente de Soberanía, Integración y Relaciones Internacio"
+    "on": "Proyecto de Resolución de comparecencia al Canciller de la República del Ecuador, al Viceministro de Movilidad Humana, así como al Contralor General ante la Comisión Especializada Permanente de Sobera"
+    dated: "2019-06-27"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 36, No 0, Abstain 38"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución de comparecencia al Canciller de la República del Ecuador, al Viceministro de Movilidad Humana, a'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1001962"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34 y 35 que reforman el artículo 150 del COIP vigente, relativo al aborto punible"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal"
+    dated: "2019-09-17"
+    chamber: "asamblea"
+    areas: [1]
+    tier: 1
+    result: "Sí 65, No 59, Abstain 6"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de lo'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002125"
+    status: needs_reading
+    title: "Proyecto de solicitud al Señor Presidente de la República Lenin Moreno Garcés, para exigir la repatriación de ecuatorianos en estado de vulnerabilidad varados en el exterior, mediante vuelos humanitarios dispuestos por el Estado ecuatoriano"
+    "on": "Proyecto de solicitud al Señor Presidente de la República Lenin Moreno Garcés, para exigir la repatriación de ecuatorianos en estado de vulnerabilidad varados en el exterior, mediante vuelos humanitar"
+    dated: "2020-04-21"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 132, No 0"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de solicitud al Señor Presidente de la República Lenin Moreno Garcés, para exigir la repatriación de ecuatorian'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002208"
+    status: needs_reading
+    title: "Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias presentadas en contra del señor ingeniero Daniel Mendoza Arévalo / Moción planteada por el Asambleísta Héctor Yépez para apro"
+    "on": "Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias presentadas en contra del señor ingeniero Daniel Mendoza Arévalo"
+    dated: "2020-08-27"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 123, No 0, Abstain 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias prese'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002258"
+    status: needs_reading
+    title: "Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana (Unificado) / Aprobación del Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana (Unificado)"
+    "on": "Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana (Unificado)"
+    dated: "2020-12-03"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 87, No 1, Abstain 31"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana (Unificado)'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002259"
+    status: needs_reading
+    title: "Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Aprobación del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación"
+    "on": "Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación"
+    dated: "2020-12-10"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 126, No 0"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Aprobación del P'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002310"
+    status: needs_reading
+    title: "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación / Ratificación del texto aprobado por la Asamblea Nacional de los artículos 1 y 2 del Pr"
+    "on": "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación"
+    dated: "2021-01-26"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 126, No 0, Abstain 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002312"
+    status: needs_reading
+    title: "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana / Ratificación del texto aprobado por la Asamblea Nacional de los Artículos 3, 5, 22"
+    "on": "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana"
+    dated: "2021-01-28"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 129, No 0, Abstain 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002313"
+    status: needs_reading
+    title: "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana / Allanamiento a los Artículos 4, 34, 41, 50, 55, 78, 92, 95, 98, 100, 103 y Disposi"
+    "on": "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana"
+    dated: "2021-01-28"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 97, No 0, Abstain 30"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "ec-1002314"
+    status: needs_reading
+    title: "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana / Ratificación del texto aprobado por la Asamblea Nacional de los Artículos 87 y 90"
+    "on": "Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Movilidad Humana"
+    dated: "2021-01-28"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 83, No 2, Abstain 44"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"

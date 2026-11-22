@@ -1,0 +1,43 @@
+{
+ "totalElements": 3,
+ "number": 0,
+ "size": 50,
+ "pripomienkaList": [
+  {
+   "uuid": "6fdf90e1-8aac-4db8-98a2-45aeb21eb4f8",
+   "odoslana": null,
+   "stav": null,
+   "textPripomienky": "LP/2026/441 – návrh zákona o e-Governmente\n\nVýchodisko\n\nPredložené pripomienky vychádzajú z princípu, že elektronizácia výkonu verejnej moci nesmie znižovať rozsah ani praktickú uplatniteľnosť jazykových práv, ktoré osobám patriacim k národnostným menšinám priznávajú osobitné právne predpisy.\nPripomienky nevytvárajú nové jazykové práva ani nerozširujú ich osobný, vecný alebo územný rozsah. Ich cieľom je zabezpečiť technologickú neutralitu existujúcich práv, najmä práv podľa zákona č. 184/1999 Z. z. o používaní jazykov národnostných menšín v znení neskorších predpisov.\n\n1. Zachovanie jazykových práv v základných zásadách\n\nK ustanoveniu: § 4 (Zásady)\nNávrh: V § 4 sa za odsek 2 vkladá nový odsek 3, ktorý znie:\n„(3) Elektronizáciou konania, úradného postupu alebo elektronickej úradnej komunikácie nesmie dôjsť k obmedzeniu možnosti uplatniť právo používať jazyk národnostnej menšiny v rozsahu ustanovenom osobitným predpisom. Povinná osoba zabezpečí technické a organizačné podmienky na uplatnenie tohto práva aj v elektronickom prostredí.“\nDoterajšie odseky 3 až 6 sa označujú ako odseky 4 až 7.\n\nTúto pripomienku považujeme za zásadnú.\n\nOdôvodnenie:\nNávrh zákona ustanovuje elektronický výkon verejnej moci ako štandardný spôsob postupu a v § 4 ods. 2 výslovne chráni prístupnosť elektronických formátov a používateľských rozhraní. Rovnakú ochranu je potrebné výslovne zabezpečiť aj pre výkon jazykových práv priznaných osobitnými predpismi.\nPodľa čl. 34 ods. 2 písm. b) Ústavy Slovenskej republiky sa občanom patriacim k národnostným menšinám alebo etnickým skupinám za podmienok ustanovených zákonom zaručuje právo používať ich jazyk v úradnom styku. Zákon č. 184/1999 Z. z. toto právo konkretizuje. Prechod do elektronického prostredia preto nesmie spôsobiť, že jeho výkon bude technicky znemožnený alebo obmedzený.\nNavrhovaná úprava je technologicky neutrálna a viaže sa výlučne na rozsah práv ustanovený osobitným predpisom.\n\n2. Elektronické formuláre a používateľské rozhrania\n\nK ustanoveniu: § 40 ods. 6 (Elektronické formuláre)\nNávrh: V § 40 sa za odsek 6 vkladá nový odsek 7, ktorý znie:\n„(7) Ak osobitný predpis priznáva právo používať v úradnom styku jazyk národnostnej menšiny alebo právo na poskytnutie úradného formulára v jazyku národnostnej menšiny, elektronický formulár elektronického podania a rozhranie určené na jeho vypĺňanie musia umožniť uplatnenie tohto práva v rozsahu ustanovenom osobitným predpisom.“\nDoterajšie odseky 7 až 10 sa označujú ako odseky 8 až 11.\n\nTúto pripomienku považujeme za zásadnú.\n\nOdôvodnenie:\nPodľa § 2 ods. 7 zákona č. 184/1999 Z. z. orgán verejnej správy v obci spĺňajúcej zákonné podmienky poskytuje občanom na požiadanie úradné formuláre dvojjazyčne, v štátnom jazyku a v jazyku menšiny.\nNávrh zákona v § 40 ods. 6 vyžaduje, aby elektronický formulár elektronického podania umožnil riadne uplatniť právo alebo splniť povinnosť v konaní a v úradnom postupe. Ak elektronický formulár predstavuje digitálnu formu úradného formulára, jeho tec",
+   "pripomienkaK": "Celému materiálu",
+   "typPripomienky": "HROMADNA",
+   "datumPripomienky": "2026-09-21",
+   "pripomienkujuciSubjekt": "Verejnosť (Verejnosť)",
+   "priradeny": null,
+   "pocetPodporovatelov": 1
+  },
+  {
+   "uuid": "e77c6048-a0fb-41d6-8908-072e90fa893f",
+   "odoslana": null,
+   "stav": null,
+   "textPripomienky": "HROMADNÁ PRIPOMIENKA\nk návrhu zákona o e-Governmente (LP/2026/460)\n\nZabezpečenie dostupnosti ústredného portálu verejnej správy\na ochrana práv používateľov pri nedostupnosti\nelektronických služieb štátu\n\n\nPredkladateľ hromadnej pripomienky: verejnosť\nZástupca verejnosti: Mgr. A. B., JUDr. C. D.\n\nTáto pripomienka je zásadná.\n\nPripomienka sa predkladá v zmysle § 10 a násl. zákona č. 400/2015 Z. z. o tvorbe právnych predpisov a o Zbierke zákonov Slovenskej republiky a čl. 14 ods. 6 Legislatívnych pravidiel vlády Slovenskej republiky.\n\nDátum: 18. septembra 2026\n\nČASŤ I\nPRIPOMIENKY K DOSTUPNOSTI PORTÁLU A OCHRANE LEHÔT\n\nPripomienky smerujú k návrhu zákona o e-Governmente, ktorý má nahradiť zákon č. 305/2013 Z. z. s účinnosťou od 1. januára 2028. Požadujeme zapracovanie nasledujúcich ustanovení do návrhu zákona.\n\nPripomienka č. 1\nDoplnenie § 42 o nové odseky 8 až 13\nPripomienka je zásadná.\n\nPôvodné znenie § 42: Obsahuje povinnosť správcu bezodplatne umožniť používanie portálu (ods. 1), povinnosti povinných osôb (ods. 2), povinnosť správcu zabezpečiť dostupnosť a technickú realizáciu (ods. 3). Neobsahuje žiadne kvantitatívne kritérium dostupnosti, žiadnu povinnosť monitoringu, žiadny mechanizmus ochrany používateľov pri výpadku, žiadne obmedzenie doručovania počas odstávok.\n\nV § 42 sa za odsek 7 dopĺňajú nové odseky 8 až 13, ktoré znejú:\n\n„(8) Správca ústredného portálu je povinný zabezpečiť dostupnosť ústredného portálu a spoločného modulu podľa § 44 ods. 1 písm. c) druhého bodu najmenej v rozsahu 99,5 % času v každom kalendárnom mesiaci (ďalej len „garantovaná dostupnosť“).\n(9) Správca ústredného portálu je povinný plánované technické odstávky oznámiť najmenej 7 kalendárnych dní vopred spôsobom podľa odseku 11. Plánované odstávky sa nesmú plánovať v pracovných dňoch v čase od 7:00 do 20:00 hodín.\n(10) Správca ústredného portálu je povinný automatizovane evidovať a zverejňovať v reálnom čase na ústrednom portáli a na osobitnej internetovej stránke údaje o každej plánovanej a neplánovanej nedostupnosti portálu alebo jeho časti vrátane spoločného modulu podľa § 44 ods. 1 písm. c) druhého bodu, s uvedením presného času začiatku a konca, o každom čiastočnom obmedzení funkčnosti vrátane obmedzení prihlásenia, autorizácie, rýchlosti odozvy presahujúcej 30 sekúnd a obmedzení jednotlivých služieb a o mesačnej súhrnnej štatistike dostupnosti portálu a jeho častí.\n(11) Údaje podľa odseku 10 sú verejne prístupné, strojovo čitateľné a archivované najmenej 5 rokov. Oznámenie podľa odseku 9 sa zverejňuje na ústrednom portáli, na osobitnej internetovej stránke a súčasne sa automaticky doručí do elektronickej schránky každému, kto má aktivovanú elektronickú schránku.\n(12) Ak dostupnosť ústredného portálu klesne v kalendárnom mesiaci pod garantovanú dostupnosť podľa odseku 8, správca ústredného portálu je povinný do 15 dní zverejniť správu o príčinách a prijatých opatreniach a predložiť ju príslušnému výboru Národnej rady Slovenskej republiky.\n(13) Počas plánovanej tec",
+   "pripomienkaK": "Celému materiálu",
+   "typPripomienky": "HROMADNA",
+   "datumPripomienky": "2026-09-18",
+   "pripomienkujuciSubjekt": "Verejnosť (Verejnosť)",
+   "priradeny": null,
+   "pocetPodporovatelov": 4
+  },
+  {
+   "uuid": "95fbe30c-c677-4b92-a210-8e7b2bd74434",
+   "odoslana": null,
+   "stav": null,
+   "textPripomienky": "test",
+   "pripomienkaK": "Celému materiálu",
+   "typPripomienky": "HROMADNA",
+   "datumPripomienky": "2026-09-23",
+   "pripomienkujuciSubjekt": "Verejnosť (Verejnosť)",
+   "priradeny": null,
+   "pocetPodporovatelov": 2
+  }
+ ]
+}

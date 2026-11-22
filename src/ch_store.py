@@ -196,14 +196,104 @@ SCHEMA = (
                                          -- 'Präsident' / a named option ('Antrag GFK')
         PRIMARY KEY (vote_key, member)
     ) WITHOUT ROWID""",
+    # The committees' press releases (29 October 2026, tools/ch_committee_releases.py):
+    # committee meetings are confidential (Art. 47 ParlG); each committee
+    # publishes its decisions after a meeting. One row per release read
+    # (or queued, or 'missing'), one per decision: a section of the release,
+    # or one per business where a section cites several.
+    """CREATE TABLE IF NOT EXISTS ch_committee_releases (
+        release_key  TEXT PRIMARY KEY,   -- 'mm-sgk-n-2026-08-21'
+        url          TEXT NOT NULL,      -- the release on parlament.ch, cited on every item
+        committee    TEXT,               -- 'SGK-N', 'SiK-S', 'GPK-NS'
+        council      TEXT,               -- 'N' / 'S' / 'NS'
+        date         TEXT,               -- the release's date (its address)
+        title        TEXT,               -- as published, German
+        lang         TEXT,               -- 'de'
+        lastmod      TEXT,               -- the sitemap's, when it listed it
+        found_by     TEXT,               -- 'sitemap' / 'link' / 'archive' (the Wayback index, discovery only)
+        status       TEXT NOT NULL,      -- 'read' / 'queued' / 'missing' (404)
+        decisions    INTEGER,
+        areas        TEXT,               -- JSON: the union of its decisions'
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS ch_committee_decisions (
+        release_key  TEXT NOT NULL,
+        seq          INTEGER NOT NULL,   -- the section, in the release's order
+        short_number TEXT NOT NULL,      -- '25.082', or '' when the section cites none
+        business_id  INTEGER,            -- 20250082
+        heading      TEXT,               -- the section's heading, as published
+        text         TEXT,               -- the section (or the paragraphs citing the business)
+        areas        TEXT,               -- JSON: taxonomy-atch per passage + watchlist-ch
+        matched_terms TEXT,
+        tier         INTEGER,
+        PRIMARY KEY (release_key, seq, short_number)
+    ) WITHOUT ROWID""",
+    "CREATE INDEX IF NOT EXISTS ch_committee_decisions_business ON ch_committee_decisions (business_id)",
     "CREATE INDEX IF NOT EXISTS ch_canton_acts_canton ON ch_canton_acts (canton, presented)",
     "CREATE INDEX IF NOT EXISTS ch_canton_divisions_act ON ch_canton_divisions (act_key)",
     "CREATE INDEX IF NOT EXISTS ch_divisions_business ON ch_divisions (business_id)",
     "CREATE INDEX IF NOT EXISTS ch_votes_member ON ch_votes (person_number)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py ch.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("ch")
+
 TABLES = ("ch_members", "ch_sessions", "ch_businesses", "ch_divisions", "ch_votes",
-          "ch_canton_acts", "ch_canton_divisions", "ch_canton_votes")
+          "ch_canton_acts", "ch_canton_divisions", "ch_canton_votes",
+          "ch_rulings", "ch_committee_releases", "ch_committee_decisions")
+
+
+# The Constituencies page and its canton pages (29 October 2026,
+# tools/pull_ch_seat_results.py, src/ch_seat_results.py,
+# src/ch_constituencies.py): the BFS's election statistics by canton, the
+# canton being the Nationalrat's constituency. Written only by
+# tools/pull_ch_seat_results.py; a file's rows are replaced whole when it is
+# re-read. Only the name, party, list, votes and outcome are kept.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS ch_seat_parties (
+        year         INTEGER NOT NULL,   -- 1991 ... 2023
+        canton       TEXT NOT NULL,      -- 'ZH' ... ('CH': the whole country)
+        party_id     INTEGER NOT NULL,   -- the BFS's partei_id (35: the others together)
+        party        TEXT,               -- the BFS's short German name: 'SVP', 'Mitte', 'GRÜNE'
+        share        REAL,               -- party strength: per cent of the canton's Nationalrat vote
+        seats        INTEGER,            -- Nationalrat members elected
+        lists        INTEGER,
+        candidates   INTEGER,
+        largest      INTEGER,            -- 1: the BFS's strongest party there that year
+        last_seen    TEXT,
+        PRIMARY KEY (year, canton, party_id)
+    )""",
+    """CREATE TABLE IF NOT EXISTS ch_seat_results (
+        year         INTEGER NOT NULL,
+        council      TEXT NOT NULL,      -- 'NR' (the elected only) / 'SR' (every candidate)
+        round        INTEGER NOT NULL,   -- the Ständerat's Wahlgang: 1 or 2; the Nationalrat: 1
+        canton       TEXT NOT NULL,
+        name         TEXT NOT NULL,      -- 'Gregor Rutz'
+        last_name    TEXT,
+        party_id     INTEGER,
+        party        TEXT,
+        list_name    TEXT,               -- the Nationalrat list; 'tacit' for a Ständerat stille Wahl
+        votes        INTEGER,            -- NULL: a tacit election or the Landsgemeinde
+        share        REAL,               -- the Ständerat: per cent of the candidates' votes in the round
+        elected      INTEGER,
+        position     INTEGER,            -- rank by votes in the race
+        last_seen    TEXT,
+        PRIMARY KEY (year, council, round, canton, name, party_id)
+    )""",
+    """CREATE TABLE IF NOT EXISTS ch_seat_events (
+        kind         TEXT PRIMARY KEY,   -- src/ch_seat_results.FILES: 'nr-parties', 'sr-2023-1' ...
+        read_at      TEXT,               -- when the file was last read
+        generated    TEXT,               -- the file's own timestamp, where it has one
+        rows         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT                -- re-stamped every run the step completes
+    )""",
+)
+TABLES = TABLES + ("ch_seat_parties", "ch_seat_results", "ch_seat_events")
 
 # Columns added after a table was first shipped: (table, column, type).
 # CH6 (10 October 2026): the Italian pass.
@@ -225,8 +315,8 @@ ADDED_COLUMNS = (
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     for table, column, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if column not in have:
@@ -286,6 +376,30 @@ def canton_watch_areas(act_key, path=None):
     if not hit:
         return [], None
     return list(hit[0]), "watch:{0}".format(act_key)
+
+
+# The committees by the abbreviation their press releases use ('SGK-N'),
+# named as the Federal Assembly's committee list (MemberCommittee) names them.
+COMMITTEES = {
+    "APK": "Aussenpolitische Kommission", "FK": "Finanzkommission", "GPK": "Geschäftsprüfungskommission",
+    "IK": "Immunitätskommission", "KVF": "Kommission für Verkehr und Fernmeldewesen",
+    "LPK": "Legislaturplanungskommission", "RK": "Kommission für Rechtsfragen",
+    "SGK": "Kommission für soziale Sicherheit und Gesundheit", "SIK": "Sicherheitspolitische Kommission",
+    "SPK": "Staatspolitische Kommission", "UREK": "Kommission für Umwelt, Raumplanung und Energie",
+    "WAK": "Kommission für Wirtschaft und Abgaben", "WBK": "Kommission für Wissenschaft, Bildung und Kultur"}
+COMMITTEE_COUNCILS = {"N": "Nationalrat", "S": "Ständerat"}
+
+
+def committee_name(committee):
+    """'SGK-N' -> 'Kommission für soziale Sicherheit und Gesundheit Nationalrat';
+    'GPK-NS' -> 'Geschäftsprüfungskommissionen beider Räte'; unknown: as given."""
+    acr, _, council = (committee or "").upper().rpartition("-")
+    base = COMMITTEES.get(acr)
+    if not base:
+        return committee
+    if council in COMMITTEE_COUNCILS:
+        return "{0} {1}".format(base, COMMITTEE_COUNCILS[council])
+    return "{0}en beider Räte".format(base)
 
 
 def short_number(business_id):

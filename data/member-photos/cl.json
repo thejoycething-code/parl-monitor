@@ -1,0 +1,2420 @@
+{
+ "members": {
+  "S-1334": {
+   "name": "Alejandro Kusanovic Glusevic",
+   "route": "senado-wikimedia-commons",
+   "file": "b12395d70f91778c.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alejandro_Juan_Kusanovic_Glusevic.jpg/250px-Alejandro_Juan_Kusanovic_Glusevic.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Alejandro_Juan_Kusanovic_Glusevic.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 4189,
+   "sitting": true,
+   "credit": "Biblioteca del Congreso Nacional de Chile, CC BY-SA 3.0 cl, via Wikimedia Commons",
+   "licence": "CC BY-SA 3.0 cl",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/cl/deed.en",
+   "author": "Biblioteca del Congreso Nacional de Chile",
+   "source_file": "Alejandro Juan Kusanovic Glusevic.jpg",
+   "wikidata": "Q111288755"
+  },
+  "S-1337": {
+   "name": "Paulina Núñez Urrutia",
+   "route": "senado-wikimedia-commons",
+   "file": "62478ecb2329ad11.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Paulina_Andrea_N%C3%BA%C3%B1ez_Urrutia.jpg/250px-Paulina_Andrea_N%C3%BA%C3%B1ez_Urrutia.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paulina_Andrea_N%C3%BA%C3%B1ez_Urrutia.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 4501,
+   "sitting": true,
+   "credit": "Biblioteca del Congreso Nacional de Chile, CC BY 3.0 cl, via Wikimedia Commons",
+   "licence": "CC BY 3.0 cl",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/cl/deed.en",
+   "author": "Biblioteca del Congreso Nacional de Chile",
+   "source_file": "Paulina Andrea Núñez Urrutia.jpg",
+   "wikidata": "Q16301870"
+  },
+  "S-1338": {
+   "name": "Claudia Pascual Grau",
+   "route": "senado-wikimedia-commons",
+   "file": "596532bebee03a20.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Claudia_Pascual_Grau.jpg/250px-Claudia_Pascual_Grau.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Claudia_Pascual_Grau.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 4775,
+   "sitting": true,
+   "credit": "Biblioteca del Congreso Nacional de Chile, CC BY-SA 3.0 cl, via Wikimedia Commons",
+   "licence": "CC BY-SA 3.0 cl",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/cl/deed.en",
+   "author": "Biblioteca del Congreso Nacional de Chile",
+   "source_file": "Claudia Pascual Grau.jpg",
+   "wikidata": "Q16301718"
+  },
+  "S-1450": {
+   "name": "Paulina Vodanovic Rojas",
+   "route": "senado-wikimedia-commons",
+   "file": "070ae17b749590e5.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Paulina_Vodanovic_Rojas_%282016%29.jpg/250px-Paulina_Vodanovic_Rojas_%282016%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paulina_Vodanovic_Rojas_(2016).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5000,
+   "sitting": true,
+   "credit": "Gobierno de Chile, CC BY 3.0 cl, via Wikimedia Commons",
+   "licence": "CC BY 3.0 cl",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/cl/deed.en",
+   "author": "Gobierno de Chile",
+   "source_file": "Paulina Vodanovic Rojas (2016).jpg",
+   "wikidata": "Q108173736"
+  }
+ },
+ "missing": {
+  "D-1008": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1009": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1010": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1011": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1012": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1013": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1014": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1015": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1017": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1018": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1020": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1021": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1023": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1024": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1025": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1026": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1028": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1029": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1032": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1033": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1038": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1039": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1041": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1042": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1043": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1044": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1045": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1047": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1052": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1054": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1055": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1056": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1059": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1060": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1061": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1062": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1064": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1065": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1066": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1071": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1072": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1073": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1074": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1075": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1077": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1078": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1079": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1080": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1082": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1083": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1084": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1085": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1086": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1087": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1088": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1089": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1090": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-1099": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1100": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1102": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1104": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1105": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1107": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1108": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1110": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1114": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1116": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1117": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1119": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1122": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1127": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1128": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1131": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1132": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1133": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1140": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1141": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1142": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1143": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1146": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1148": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1150": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1152": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1153": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1157": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1159": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1165": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1166": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1170": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1171": {
+   "why": "no freely licensed photo listed now",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-15"
+   }
+  },
+  "D-1172": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1173": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1174": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1175": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1176": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1177": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1178": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1180": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1181": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1182": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1183": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1184": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1186": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1187": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1188": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1189": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1190": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1191": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1192": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1193": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1194": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1195": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1196": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1197": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1198": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1199": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1200": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1201": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1202": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1203": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1204": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1205": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1206": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1207": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1208": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1209": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1210": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1211": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1212": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1213": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1214": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1215": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1216": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1217": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1218": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1219": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1220": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1221": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1222": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1223": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1224": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1225": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1226": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1227": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1228": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1229": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1230": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1231": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1232": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1233": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1234": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1235": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1236": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1237": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1238": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1239": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1240": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1241": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1242": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1243": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1244": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1245": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1246": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1247": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1248": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1249": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1250": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1251": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1252": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1253": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1254": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1255": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1256": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1257": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1258": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1259": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1260": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1261": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1262": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1263": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-1264": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-172": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-11-17"
+   }
+  },
+  "D-800": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-801": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-802": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-803": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-804": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-805": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-807": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-808": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-809": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-810": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-811": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-812": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-813": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-814": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-815": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-816": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-818": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-819": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-820": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-821": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-822": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-824": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-825": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-826": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-827": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-828": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-829": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-830": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-831": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-832": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-833": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-834": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-836": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-837": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-838": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-839": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-840": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-841": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-842": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-843": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-844": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-845": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-846": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-847": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-848": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-849": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-850": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-851": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-852": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-853": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-854": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-855": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-856": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-857": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-858": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-859": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-860": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-861": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-862": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-863": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-864": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-865": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-866": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-867": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-868": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-869": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-870": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-871": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-872": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-873": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-874": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-875": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-876": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-877": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-878": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-879": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-880": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-881": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-883": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-884": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-885": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-886": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-887": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-888": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-889": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-890": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-891": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-892": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-893": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-894": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-895": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-896": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-897": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-898": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-899": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-900": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-901": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-902": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-904": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-905": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-906": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-907": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-908": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-909": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-910": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-911": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-912": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-913": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-914": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-915": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "D-916": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-918": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-919": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-920": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-921": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-922": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-923": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-924": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-925": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-926": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-927": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-928": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-929": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-930": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-931": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-932": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-933": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-934": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-935": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-936": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-937": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-938": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-939": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-940": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-941": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-942": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-943": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-944": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-945": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-946": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-947": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-949": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-950": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-951": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-952": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-954": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-955": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-956": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-957": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-958": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-959": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-960": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-961": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-962": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-963": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-964": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "D-986": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1110": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1115": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1117": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1120": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1215": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1222": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1224": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1320": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1324": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1325": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1326": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1327": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1328": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1329": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1330": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1331": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1332": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1333": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1335": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1336": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1339": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1340": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1341": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1342": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1343": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-1344": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-911": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?astudillo p., danisa": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?balladares l., andrea": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?becker a., miguel angel": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?calisto a., miguel angel": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?cariola o., karol": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?carter f., rodolfo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?celis a., ricardo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?cicardini m., daniella": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?flores o., camila": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?ibanez c., diego": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?kaiser b., vanessa": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?lee f., enrique": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?longton h., andres": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?mirosevic v., vlado": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?sanchez m., beatriz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?squella o., arturo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?trisotti m., renzo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?urrutia b., ignacio": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "S-?vial m., cristian": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-10-23"
+   }
+  }
+ },
+ "country": "cl",
+ "routes": [
+  {
+   "route": "camara-de-diputadas-y-diputados-and-senado",
+   "chamber": "Cámara de Diputadas y Diputados and Senado",
+   "legislature": "2026-2030",
+   "licence_class": "unclear_used",
+   "licence": "no terms on the sites; BCN's CC BY-SA 3.0 CL is second-hand",
+   "terms_url": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/",
+   "credit": "Camara de Diputadas y Diputados; Senado de Chile (official portrait)",
+   "fetched": false,
+   "hold": "camara.cl answers 403 to its photo service; senado.cl answers with a Cloudflare challenge; the open-data services carry no photo"
+  },
+  {
+   "route": "camara-de-diputadas-y-diputados-wikimedia-commons",
+   "chamber": "Cámara de Diputadas y Diputados (Wikimedia Commons)",
+   "legislature": "2026-2030",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
+  },
+  {
+   "route": "senado-wikimedia-commons",
+   "chamber": "Senado (Wikimedia Commons)",
+   "legislature": "2026-2030",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
+  }
+ ]
+}

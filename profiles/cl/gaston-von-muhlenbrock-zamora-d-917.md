@@ -1,18 +1,19 @@
 # Gastón Von Mühlenbrock Zamora
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `D-917`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (63)
+## Votes on our ground (78)
 
-Recorded positions (63): “En Contra” 43, “Afirmativo” 17, “Abstención” 3.
-By area (every vote): gender medicine and children: “Afirmativo” 5, “En Contra” 2; sex-based rights: “Afirmativo” 9, “Abstención” 3, “En Contra” 1; parental rights and education: “En Contra” 38, “Afirmativo” 1; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1; marriage and family: “Afirmativo” 3, “En Contra” 1; prostitution and trafficking: “Afirmativo” 3.
+Recorded positions (78): “En Contra” 46, “Afirmativo” 29, “Abstención” 3.
+By area (every vote): gender medicine and children: “Afirmativo” 5, “En Contra” 2; sex-based rights: “Afirmativo” 13, “Abstención” 3, “En Contra” 1; parental rights and education: “En Contra” 38, “Afirmativo” 2; free speech and civil liberties: “Afirmativo” 3, “En Contra” 2; religious freedom: “Afirmativo” 4; marriage and family: “Afirmativo” 6, “En Contra” 3; prostitution and trafficking: “Afirmativo” 4, “En Contra” 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,13 +40,23 @@ The latest 20:
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 16 Jun 2025 | Modifica la ley N° 21.430 para prohibir toda práctica, tratamiento o cirugía que atente contra el sano desarrollo físico y psíquico de niño… | 17636-18 | author | gender medicine and children, **watched** |
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: WIN & WINNER ASESORIAS LIMITADA; Cantidad / Porcentaje: 99; Giro registrado en SII: ACTIVIDADES DE ASESORAMIENTO EMPRESARIAL Y EN MATERIAS DE GESTIÓN; Fecha de adquisición: 28-11-2014; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 26 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1702601).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 

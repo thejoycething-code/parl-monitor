@@ -1,0 +1,300 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "itemLabel",
+   "districtLabel",
+   "start",
+   "end",
+   "image",
+   "lop"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q101"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ana Ames"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Alpha—Bay"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Ana%20Ames%202024%20%28cropped%29.jpg"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9001"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q102"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Steve Brook"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cedar River"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Brook%20portrait.jpg"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9002"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q103"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cy Cole"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Delta North"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Cy%20Cole.png"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9003"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q104"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dee Dunn"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Echo Lake"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9004"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Old Member"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fox Hills"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Old.jpg"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9005"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-09-01T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Eve Eads"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gulf Coast"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eve%20Eads.jpg"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9006"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q107"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Q107"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hill Top"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fay Fox"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Isle South"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Fay.jpg"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9008"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q109"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gil Grey"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Jade Bay"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Grey%20one.jpg"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9009"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q109"
+    },
+    "itemLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gil Grey"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-04-28T00:00:00Z"
+    },
+    "districtLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Jade Bay"
+    },
+    "image": {
+     "type": "uri",
+     "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Grey%20one.jpg"
+    },
+    "lop": {
+     "type": "literal",
+     "value": "9009"
+    }
+   }
+  ]
+ }
+}

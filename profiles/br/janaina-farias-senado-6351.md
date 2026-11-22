@@ -1,6 +1,6 @@
 # Janaína Farias
 
-Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PT; latest seen in the member list
 - **Constituency or region:** CE
@@ -10,6 +10,10 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 ## Length of service
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 

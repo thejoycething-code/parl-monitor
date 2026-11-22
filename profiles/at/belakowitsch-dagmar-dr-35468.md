@@ -1,6 +1,6 @@
 # Belakowitsch Dagmar, Dr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (30 October 2006 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 11 rest on speech readings.
+
+## Votes on our ground (395)
+
+DERIVED positions (395, from the group's vote, X5; not recorded per member): “Dafür” 209, “Dagegen” 186.
+By area (every vote): abortion: “Dafür” 8, “Dagegen” 8; assisted dying: “Dafür” 15, “Dagegen” 8; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 46, “Dafür” 36; parental rights and education: “Dafür” 13, “Dagegen” 9; free speech and civil liberties: “Dagegen” 10, “Dafür” 7; religious freedom: “Dafür” 33, “Dagegen” 19; marriage and family: “Dafür” 75, “Dagegen” 75; surrogacy and embryology: “Dafür” 6, “Dagegen” 4; prostitution and trafficking: “Dafür” 7, “Dagegen” 4; organ donation: “Dafür” 4, “Dagegen” 1.
 
 The latest 20:
 
@@ -43,42 +58,65 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+375 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 27 Mar 2025 | [Schutz der biologischen Geschlechter vor woker Genderideologie (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/26) | XXVIII/UEA/26 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights, **watched** |
-| 14 Jun 2023 | [Berücksichtigung des biologischen Geschlechts in Bädern](https://www.parlament.gv.at/gegenstand/XXVII/A/3460) | XXVII/A/3460 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 14 Jun 2023 | [Berücksichtigung des biologischen Geschlechts in Bädern](https://www.parlament.gv.at/gegenstand/XXVII/A/3453) | XXVII/A/3453 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 14 Jun 2023 | [Berücksichtigung des biologischen Geschlechts in Bädern (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3460) | XXVII/A/3460 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 14 Jun 2023 | [Berücksichtigung des biologischen Geschlechts in Bädern (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3453) | XXVII/A/3453 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 5 Jul 2013 | [erhöhten Anspruch auf Pflegefreistellung ohne Altersbeschränkung für jene Kinder, für die erhöhte Familienbeihilfe bezogen wird (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/A/2375) | XXIV/A/2375 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 8 Jul 2011 | [kostenlose FSME-Impfung für schulpflichtige Kinder (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/A/1651) | XXIV/A/1651 | named on the item (Selbständiger Entschließungsantrag) | parental rights and education |
+| 1 Mar 2011 | [Zulassung der Präimplantationsdiagnostik (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/A/1462) | XXIV/A/1462 | named on the item (Selbständiger Entschließungsantrag) | surrogacy and embryology |
+| 30 Nov 2010 | [zeitlich getrennte Durchführung von Beratung und Vornahme eines Schwangerschaftsabbruches (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/A/1364) | XXIV/A/1364 | named on the item (Selbständiger Entschließungsantrag) | abortion |
+| 21 Jan 2009 | [Schaffung klarer Strukturen für die Pränataldiagnostik (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/A/361) | XXIV/A/361 | named on the item (Selbständiger Entschließungsantrag) | abortion |
 
-## Questions on our ground (16)
+## Questions on our ground (24)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2198/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2666) | XXVIII/J/2666 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2252/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2665) | XXVIII/J/2665 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2220/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2664) | XXVIII/J/2664 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2228/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2663) | XXVIII/J/2663 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2164/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2662) | XXVIII/J/2662 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2240/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2661) | XXVIII/J/2661 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2210/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2660) | XXVIII/J/2660 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2212/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2659) | XXVIII/J/2659 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2225/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2658) | XXVIII/J/2658 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2249/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2657) | XXVIII/J/2657 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2208/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2656) | XXVIII/J/2656 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2217/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2655) | XXVIII/J/2655 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2215/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2654) | XXVIII/J/2654 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2200/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2653) | XXVIII/J/2653 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2198/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2666) | XXVIII/J/2666 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2252/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2665) | XXVIII/J/2665 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2220/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2664) | XXVIII/J/2664 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2228/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2663) | XXVIII/J/2663 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2164/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2662) | XXVIII/J/2662 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2240/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2661) | XXVIII/J/2661 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2210/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2660) | XXVIII/J/2660 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2212/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2659) | XXVIII/J/2659 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2225/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2658) | XXVIII/J/2658 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2249/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2657) | XXVIII/J/2657 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2208/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2656) | XXVIII/J/2656 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2217/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2655) | XXVIII/J/2655 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2215/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2654) | XXVIII/J/2654 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2200/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2653) | XXVIII/J/2653 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
 | 5 Jul 2023 | [Bäderhygienegesetz, Bäderhygieneverordnung und die Berücksichtigung des biologischen Geschlechts in den Badeordnungen - beantwortet durch 1…](https://www.parlament.gv.at/gegenstand/XXVII/J/15597) | XXVII/J/15597 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 14 Jun 2023 | [Berücksichtigung des biologischen Geschlechts in Bädern (zurückgezogen)](https://www.parlament.gv.at/gegenstand/XXVII/J/15324) | XXVII/J/15324 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 14 Jun 2023 | [Berücksichtigung des biologischen Geschlechts in Bädern (zurückgezogen) (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/15324) | XXVII/J/15324 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 2 Feb 2017 | [Fortpflanzungsmedizingesetz - Prüfbericht - beantwortet durch 11300/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/11800) | XXV/J/11800 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
+| 8 Jul 2015 | ["Tricksereien" für Familienbeihilfe - beantwortet durch 5730/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/6034) | XXV/J/6034 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 9 Apr 2015 | [Islamistische Symbole - beantwortet durch 4293/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/4513) | XXV/J/4513 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 4 Nov 2014 | [Gewalt-, Antisemitismus- und Dschihad-Postings - beantwortet durch 2843/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/2977) | XXV/J/2977 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (11)
+4 earlier item(s) are in the store.
+
+## Committees and groups (15)
 
 - **Committees:** **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Arbeit und Soziales (Mitglied, since 26 February 2025); Ausschuss für Arbeit und Soziales (Obmannstellvertreterin, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 24 October 2024); Hauptausschuss (Obmannstellvertreterin, since 19 March 2025); Ständiger Unterausschuss des Hauptausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Obmannstellvertreterin, since 24 October 2024); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Mitglied, since 24 October 2024); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Obmannstellvertreterin, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Brasilien, Guyana, Suriname (Mitglied); Parlamentarische Gruppe Österreich-Polen (Obfrau); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied); Parlamentarische Gruppe Österreich-Südkorea, Südostasien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ-Wien | Mitglied Landesparteileitung | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 22 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

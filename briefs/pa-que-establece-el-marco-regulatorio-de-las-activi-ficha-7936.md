@@ -33,13 +33,13 @@ Other
 
 ### 🔒 Background / Context
 
-What: QUE ESTABLECE EL MARCO REGULATORIO DE LAS ACTIVIDADES RELACIONADAS CON LA OBTENCION Y UTILIZACION CLINICA CON FINES TERAPEUTICOS DE COMPONENTES ANATOMICOS. Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Nacional. Where it stands: Regresado de analisis por subcomisión: REGRESADO A DEBATE DESPUES DE SU ANALISIS. (last recorded event: 2026-10-07). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: QUE ESTABLECE EL MARCO REGULATORIO DE LAS ACTIVIDADES RELACIONADAS CON LA OBTENCION Y UTILIZACION CLINICA CON FINES TERAPEUTICOS DE COMPONENTES ANATOMICOS. Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Nacional. Where it stands: Segundo Debate: PENDIENTE DE II DEBATE (last recorded event: 2026-10-20). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: QUE ESTABLECE EL MARCO REGULATORIO DE LAS ACTIVIDADES RELACIONADAS CON LA OBTENCION Y UTILIZACION CLINICA CON FINES TERAPEUTICOS DE COMPONENTES ANATOMICOS (Ficha 7936)
 - Who: [CAMPAIGNER: who brought it]; Asamblea Nacional
-- Stage: Regresado de analisis por subcomisión: REGRESADO A DEBATE DESPUES DE SU ANALISIS. (2026-10-07)
+- Stage: Segundo Debate: PENDIENTE DE II DEBATE (2026-10-20)
 - Next date: none published
 - 5CA summary: N/A: this parliament publishes no member votes, so there is no 5CA.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the Asamblea Nacional (diputados).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-07: QUE ESTABLECE EL MARCO REGULATORIO DE LAS ACTIVIDADES RELACIONADAS CON LA OBTENCION Y UTILIZACION CLINICA CON FINES T..., stage 'Regresado de analisis por subcomisión: REGRESADO A DEBATE DESPUES DE SU ANALISIS.'.
+2026-10-20: QUE ESTABLECE EL MARCO REGULATORIO DE LAS ACTIVIDADES RELACIONADAS CON LA OBTENCION Y UTILIZACION CLINICA CON FINES T..., stage 'Segundo Debate: PENDIENTE DE II DEBATE'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,7 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the PA store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `Ficha 7936`, https://sistemas.asamblea.gob.pa/segLegis/Documents/7936.pdf, areas 13 (organ donation).
 - Session judge: Panama's framework for the clinical use of human anatomical components passed first debate and returned after subcommittee review. Check consent rules and trafficking safeguards before the next debate.
-- Key dates: introduced 2026-10-07; last recorded event 2026-10-07; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-10-20; last recorded event 2026-10-20; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `Ficha 7936` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/pa_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pa --confirm-direction Ficha 7936 --by NAME`.
 - 5CA: none; the PA source publishes no member votes.
@@ -173,3 +173,4 @@ Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-11 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

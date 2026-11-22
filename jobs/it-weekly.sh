@@ -31,6 +31,10 @@
 # is a [gap] line and never costs the store.
 #
 # mini_run: commit editions profiles briefs reviews
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped by db_state.py --push) is keyed on the
@@ -42,6 +46,7 @@ if [ "${IT_RECLASSIFY:-}" = "true" ]; then
   python3 tools/country_gov_docs.py it --reclassify
   python3 tools/it_rollcalls.py --reclassify
   python3 tools/it_regions.py --reclassify || echo "  [gap] the regional reclassify failed"
+  python3 tools/it_chamber.py --reclassify
 fi
 rc=0
 # The collector's budget is what the job's limit leaves after the publish and
@@ -49,11 +54,11 @@ rc=0
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The third argument keeps the regional councils' 5 minutes and the Senate
 # amendment texts' 5 minutes (below) out of it.
-python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
+python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" || rc=$?
 # The regional councils (IT3, tools/it_regions.py, docs/italy-regions-scope.md):
-# Lombardia, Campania, Marche and the Provincia autonoma di Trento into
-# it_reg_acts, before the edition, which shows them in a section of their own.
-# About twenty requests. Its failure (exit other than 0 or 3) is a [gap] line,
+# Lombardia, Lazio, Campania, Toscana, Marche and the Provincia autonoma di
+# Trento into it_reg_acts, before the edition, which shows them in a section of
+# their own. About sixty requests. Its failure (exit other than 0 or 3) is a [gap] line,
 # never the run's.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   r=0
@@ -113,12 +118,40 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_petitions.py it || echo "  [gap] the petitions step failed"
 fi
+# What was said and asked in the Camera (tools/it_chamber.py, parity packages
+# 10 and 11, 21 October 2026): the stenografici of the sittings in the window
+# and the sindacato ispettivo from dati.camera.it, then the Government's
+# answers to the questions on our ground (src/pq_answers_it.py), before the
+# edition. Time-boxed to what is left of the hour (at most ten and five
+# minutes; the collector's budget above keeps 600 s back for it), never
+# fatal, skipped on GitHub (tools/chamber_step.sh).
+bash tools/chamber_step.sh it "$SECONDS"
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /it/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py it --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] it-ministers recorded gaps or failed; the Ministers page shows the last read"
+# Court rulings (tools/country_courts.py, src/court_sources/it.py; parity
+# package 6, 21 October 2026): the constitutional or supreme court's new
+# decisions into it_rulings, before the edition, which shows those on our
+# ground. At most five minutes of what the hour leaves
+# (tools/collector_budget.sh); robots.txt asked for every request; exit 3
+# is gaps recorded. Never fatal: a failure is a [gap] line.
+python3 tools/country_courts.py it --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] it-courts recorded gaps or failed; the next run retries"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh it
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh it
 # The edition, from the store just collected (not when the collector failed
 # outright: a half-read week is not worth a DM).
 export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
@@ -180,7 +213,27 @@ fi
 # failure is a [gap] line and never costs the store.
 python3 tools/country_briefs.py --cc it \
   || echo "  [gap] country-briefs failed for it; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, from the store as it stands; sends nothing, no social clips. A
+# failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc it \
+  || echo "  [gap] debate packs failed for it; last week's packs stand"
+# Results by collegio (tools/pull_it_seat_results.py, 29 October 2026) for the
+# Constituencies page and its collegio pages (src/it_constituencies.py): the
+# Ministero dell'Interno's 2022 open-data zips on dait.interno.gov.it (two
+# requests of 1.2 MB, 2.5 s apart, robots.txt asked at run time), read once;
+# later runs only re-stamp them (no request). A refused or unreadable zip is
+# a [gap] that keeps what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_it_seat_results.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] it-seat-results exited $r; the Constituencies pages show the last read"
+fi
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

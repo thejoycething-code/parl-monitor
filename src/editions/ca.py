@@ -21,6 +21,12 @@ caucus's majority; and the bills on our ground that were introduced, moved
 a stage or had Royal Assent in the window. On our ground is the store's own
 classification (the English taxonomy plus config/watchlist-ca.yaml, keyed
 '<parl>-<sess>/<number>') or a watched bill key, never a keyword here.
+Since 22 October 2026 (branch ca-debates-link) the items also carry the
+DEBATES on our ground, kind "speech": one per floor debate and day, House
+and Senate, and one per committee meeting, with who spoke and the link to
+the official record (DEBATES below), so the staff site's issue pages, the
+tracker and the debate packs see Canada's speeches as they see every other
+edition's speeches.
 
 A division's areas can be its bill's (a watched key, src/ca_store.
 add_bill_key_areas): `own` says whether the division's subject alone
@@ -49,10 +55,13 @@ Read-only on the store.
 
 from __future__ import annotations
 
+import json
 import os
 import re
 
 from src import agenda
+from src import ca_store
+from src.amendtext_ca import senate_journal_url
 from src import country_edition as ce
 
 CHAMBER = {"commons": "House of Commons", "senate": "Senate"}
@@ -75,10 +84,13 @@ def bill_url(parliament, session, number):
 
 
 def division_url(r):
+    journal = senate_journal_url(dict(r)) if r["chamber"] == "senate" else None
+    if journal:
+        return journal
     if r["chamber"] == "senate":
         return "https://sencanada.ca/en/in-the-chamber/votes/details/{0}/{1}-{2}".format(
             r["number"], r["parliament"], r["session"])
-    return "https://www.ourcommons.ca/members/en/votes/{0}/{1}/{2}".format(
+    return "https://www.ourcommons.ca/Members/en/votes/{0}/{1}/{2}".format(
         r["parliament"], r["session"], r["number"])
 
 
@@ -111,8 +123,12 @@ POSITIONS_SQL = ("SELECT v.person_id, COALESCE(m.name, s.name, v.person_id) AS n
 
 
 def positions(conn, key):
-    """[(name, caucus at the vote, position)] for one division, as stored."""
-    return [(r[1], r[2], r[3]) for r in ce.rows(conn, POSITIONS_SQL, (key,))]
+    """[(name, caucus at the vote, position)] for one division, as stored; a
+    senator's name as the Senate shows it ('Paula Simons', not the stored
+    'Simons, Paula': src/member_profiles.senator_display, display only)."""
+    from src.member_profiles import senator_display
+    return [(senator_display(r[1]) if str(r[0]).startswith("senator-") else r[1], r[2], r[3])
+            for r in ce.rows(conn, POSITIONS_SQL, (key,))]
 
 
 def _votes(conn, since, until, wl):
@@ -144,11 +160,13 @@ def _votes(conn, since, until, wl):
         else:
             lines.append("Member positions not read yet; the next Canada weekly run fetches "
                          "them.")
+        if ca_store.from_openparliament(r):
+            lines.append("Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT))
         if r["chamber"] == "senate":
-            take = "Senate recorded vote, {0} Parliament, {1} session".format(
+            take = "Senate standing vote, {0} Parliament, {1} session".format(
                 ordinal(r["parliament"]), ordinal(r["session"]))
         else:
-            take = "House of Commons division No. {0}, {1} Parliament, {2} session".format(
+            take = "House of Commons recorded division No. {0}, {1} Parliament, {2} session".format(
                 r["number"], ordinal(r["parliament"]), ordinal(r["session"]))
         if r["bill_number"]:
             take += ", on Bill {0}".format(r["bill_number"])
@@ -195,12 +213,269 @@ def _bills(conn, since, until, wl):
                            r["tier"], watched,
                            status="Royal Assent" if kind == "law" else r["status"],
                            url=bill_url(r["parliament"], r["session"], r["number"]),
-                           terms=r["matched_terms"], takeaway=_bill_takeaway(r, kind)))
+                           terms=r["matched_terms"], takeaway=_bill_takeaway(r, kind),
+                           lines=["Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT)]
+                           if ca_store.from_openparliament(r) else None))
     return out
 
 
 def items(conn, since, until, wl):
-    return _bills(conn, since, until, wl) + _votes(conn, since, until, wl)
+    """Bills and divisions, and (22 October 2026, branch ca-debates-link) the
+    debates on our ground: one item per floor debate and day, House and
+    Senate, and one per committee meeting (DEBATES below)."""
+    return (_bills(conn, since, until, wl) + _votes(conn, since, until, wl)
+            + _debates(conn, since, until, wl) + _committee_debates(conn, since, until, wl))
+
+
+# --- what the free session judge reads (22 October 2026, branch ca-judge-stance) ------
+#
+# The Canada federal edition (tools/ca_monitor.py) had its petitions and
+# Supreme Court judgments judged (tools/ca_triage.py) and everything else
+# unscored. judge_items() hands tools/edition_judge.py the rest of what the
+# edition shows: the divisions and bills above, one item per DEBATE AND DAY
+# (the edition's own line, debate_key), and each written question on our
+# ground. They are scored in edition_scores on the Sunday judge's shared cap
+# (jobs/editions-session-judge.sh), and ca_monitor shows the score and the
+# why-line beside each. Gazette items, testimony and committee reports stay
+# unscored: the edition shows them as matched.
+
+def debate_key(r):
+    """The edition's debate line, '<chamber>/<date>/<bill or subject>':
+    tools/ca_monitor.debate_section groups on exactly this."""
+    subject = " ".join((r["subject"] or "").split())[:80]
+    return "{0}/{1}/{2}".format(r["chamber"] or "commons", r["date"], r["bill_number"] or subject)
+
+
+# --- DEBATES: what the staff site's issue pages show (22 October 2026, branch ca-debates-link)
+#
+# Christopher, 22 October 2026, "build the Canadian debates link": the
+# Canadian issue pages said "Debates 0" over a store holding some 25,000
+# speeches on our ground, because this adapter gave the shared frameworks
+# bills and divisions only. Every other edition with a speech collector
+# reaches its issue pages through its items (src/chamber_store.
+# edition_items: one item per debate, kind "speech"); Canada's now do too:
+#
+#   * FLOOR: one item per debate and day, House of Commons (tools/
+#     ca_hansard.py) and Senate (tools/ca_senate_debates.py), keyed on
+#     debate_key, so the session judge's scores apply and a debate it
+#     scored 0 is held back on the site as in the edition.
+#   * COMMITTEES: one item per meeting, House (and joint) and Senate
+#     committees (tools/ca_committees.py, tools/ca_senate_committees.py):
+#     the members' interventions on our ground (ca_speeches, forum
+#     'committee') and the witnesses who testified on our ground
+#     (ca_testimony, named with the organisation as printed; a witness is
+#     never a member and never in a member's record). Not judged: the
+#     edition shows committee evidence as matched.
+#
+# On our ground is the store's own classification (each speech's areas),
+# never a keyword here. Each item carries, besides the shared shape, its
+# `chamber` in words and `speakers`: one dict per member who spoke, in
+# order, with the name the roster holds (the House's member list, the
+# Senate's), the party the record printed with the speech (nothing for a
+# senator, whose label prints none) and the store key (person_id), so a
+# page can link the member's profile; a speaker the collector could not
+# resolve is named as printed, with no key. The link is the official
+# record: the House's Hansard for the sitting (www.ourcommons.ca), the
+# Senate's Debates page for the sitting as its index gave it, a committee
+# meeting's evidence page.
+
+DEBATE_SPEAKERS = True          # the items name who spoke: src/member_cards.spoke reads them
+HANSARD = "https://www.ourcommons.ca/DocumentViewer/en/{0}-{1}/house/sitting-{2}/hansard"
+SENATE_DEBATES = "https://sencanada.ca/en/in-the-chamber/debates/"
+MAX_WITNESSES = 12
+
+
+def hansard_url(sitting_key):
+    """The House sitting's Hansard ('45-1-126'), as tools/ca_monitor.hansard_url."""
+    try:
+        parl, sess, number = str(sitting_key).split("-")
+    except ValueError:
+        return None
+    return HANSARD.format(parl, sess, number)
+
+
+def roster_names(conn):
+    """{person_id: (name to show, the roster's own name)}: the House's member
+    list and the Senate's ('Martin, Yonah' shown 'Yonah Martin'; the roster's
+    form is what a profile's file name is made from)."""
+    out = {}
+    for r in ce.rows(conn, "SELECT person_id, name FROM ca_members"):
+        if r["name"]:
+            out[str(r["person_id"])] = (ce.clean(r["name"]), r["name"])
+    for r in ce.rows(conn, "SELECT person_id, name FROM ca_senators"):
+        if r["name"]:
+            last, _, first = r["name"].partition(",")
+            shown = "{0} {1}".format(first.strip(), last.strip()) if first.strip() else last.strip()
+            out[str(r["person_id"])] = (ce.clean(shown), r["name"])
+    return out
+
+
+def speakers_of(group, names):
+    """[{name, party, key, roster, speeches, areas}] for a debate's speeches,
+    each member once, with how many of the debate's speeches on our ground
+    were theirs and the areas those speeches matched."""
+    out, seen = [], {}
+    for s in group:
+        pid = str(s["person_id"]) if s["person_id"] else None
+        printed = ce.clean((s["speaker"] or "").split(" (")[0]) or "an unnamed speaker"
+        ident = pid or "label:" + printed.lower()
+        if ident not in seen:
+            shown, roster = names.get(pid, (None, None)) if pid else (None, None)
+            seen[ident] = {"name": shown or printed, "party": ce.clean(s["party"]) or None,
+                           "key": pid if shown else None, "roster": roster, "speeches": 0, "areas": []}
+            out.append(seen[ident])
+        sp = seen[ident]
+        sp["speeches"] += 1
+        sp["areas"] = sorted(set(sp["areas"]) | set(ce.areas_of(s["areas"])))
+    return out
+
+
+def _speech_line(chamber, group, speakers):
+    names = [sp["name"] for sp in speakers]
+    return "{0}: {1} speech(es) by {2}.".format(
+        chamber, len(group), ", ".join(names[:6]) +
+        (" and {0} more".format(len(names) - 6) if len(names) > 6 else ""))
+
+
+def _debates(conn, since, until, wl):
+    """The floor: one item per debate and day, House and Senate."""
+    groups, order = {}, []
+    for r in ce.rows(conn, "SELECT * FROM ca_speeches WHERE COALESCE(forum, 'floor') = 'floor' "
+                           "AND " + ce.window_sql("date") + " ORDER BY date, time", (since, until)):
+        if not ce.areas_of(r["areas"]):
+            continue
+        k = debate_key(r)
+        if k not in groups:
+            groups[k] = []
+            order.append(k)
+        groups[k].append(r)
+    if not order:
+        return []
+    names = roster_names(conn)
+    senate = {r["sitting_key"]: r["url"] for r in ce.rows(conn, "SELECT sitting_key, url FROM "
+                                                                "ca_senate_sittings")}
+    out = []
+    for k in order:
+        g = groups[k]
+        r = g[0]
+        in_senate = (r["chamber"] or "commons") == "senate"
+        chamber = "Senate" if in_senate else "House of Commons"
+        title = " ".join((r["subject"] or "").split()) or "(untitled debate)"
+        if r["bill_number"]:
+            title = "{0} (Bill {1})".format(title, r["bill_number"])
+        terms = []
+        for s in g:
+            for t in ce.terms_of(s["matched_terms"]):
+                if t not in terms:
+                    terms.append(t)
+        excerpts = [ce.clip(ce.clean(s["excerpt"]), 240) for s in g if s["excerpt"]][:3]
+        speakers = speakers_of(g, names)
+        url = (senate.get(r["sitting_key"]) or SENATE_DEBATES) if in_senate else hansard_url(r["sitting_key"])
+        lines = [_speech_line(chamber, g, speakers)]
+        if any(ca_store.from_openparliament(s) for s in g):
+            lines.append("Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT))
+        it = ce.item("ca", "speech", k, r["date"], title,
+                     # A speech row carries no tier: 2, so the judge reads it in the
+                     # general band, after watched and tier-1 items.
+                     sorted({a for s in g for a in ce.areas_of(s["areas"])}), 2, False,
+                     url=url, lines=lines,
+                     terms=terms, body=" / ".join(excerpts),
+                     takeaway="Debate in the {0} on {1}".format(chamber, r["date"]))
+        it.update(chamber=chamber, speakers=speakers, record="Senate Debates" if in_senate else "Hansard")
+        out.append(it)
+    return out
+
+
+def _committee_debates(conn, since, until, wl):
+    """Committees: one item per meeting with a member's intervention or a
+    witness's testimony on our ground (never judged; see DEBATES)."""
+    speeches, testimony, order = {}, {}, []
+    for r in ce.rows(conn, "SELECT * FROM ca_speeches WHERE forum = 'committee' AND "
+                           + ce.window_sql("date") + " ORDER BY date, time", (since, until)):
+        if ce.areas_of(r["areas"]):
+            if r["sitting_key"] not in speeches and r["sitting_key"] not in testimony:
+                order.append(r["sitting_key"])
+            speeches.setdefault(r["sitting_key"], []).append(r)
+    for r in ce.rows(conn, "SELECT * FROM ca_testimony WHERE " + ce.window_sql("date")
+                     + " ORDER BY date, time", (since, until)):
+        if ce.areas_of(r["areas"]):
+            if r["meeting_key"] not in speeches and r["meeting_key"] not in testimony:
+                order.append(r["meeting_key"])
+            testimony.setdefault(r["meeting_key"], []).append(r)
+    if not order:
+        return []
+    names = roster_names(conn)
+    meetings = {}
+    for r in ce.rows(conn, "SELECT meeting_key, committee, chamber, number, date, studies, evidence_url "
+                           "FROM ca_committee_meetings"):
+        meetings[r["meeting_key"]] = r
+    out = []
+    for key in order:
+        g, t = speeches.get(key, []), testimony.get(key, [])
+        first = (g or t)[0]
+        m = meetings.get(key)
+        acr = (m["committee"] if m else None) or first["committee"] or key.split("-")[-2]
+        in_senate = ((m["chamber"] if m else None) or first["chamber"]) == "senate"
+        chamber = "{0} committee {1}".format("Senate" if in_senate else "House of Commons", acr)
+        try:
+            studies = [ce.clean(x) for x in json.loads(m["studies"] or "[]")] if m else []
+        except (TypeError, ValueError):
+            studies = []
+        title = "; ".join(x for x in studies if x) or ce.clean(first["subject"]) or "(study not named)"
+        number = (m["number"] if m else None) or key.split("-")[-1]
+        date = first["date"]
+        speakers = speakers_of(g, names)
+        lines = [_speech_line(chamber, g, speakers)] if g else []
+        witnesses = []
+        for w in t:
+            who = ce.clean(w["witness"]) or "a witness"
+            org = ce.clean(w["organisation"])
+            label = "{0} ({1})".format(who, org) if org else who
+            if label not in witnesses:
+                witnesses.append(label)
+        if witnesses:
+            lines.append("Witnesses on our ground: {0}{1}.".format(
+                "; ".join(witnesses[:MAX_WITNESSES]),
+                " and {0} more".format(len(witnesses) - MAX_WITNESSES) if len(witnesses) > MAX_WITNESSES else ""))
+        terms = []
+        for s in g + t:
+            for term in ce.terms_of(s["matched_terms"]):
+                if term not in terms:
+                    terms.append(term)
+        excerpts = [ce.clip(ce.clean(s["excerpt"]), 240) for s in g + t if s["excerpt"]][:3]
+        it = ce.item("ca", "speech", "committee/" + key, date, ce.clip(title, 300),
+                     sorted({a for s in g + t for a in ce.areas_of(s["areas"])}), 2, False,
+                     url=(m["evidence_url"] if m else None) or None, lines=lines, terms=terms,
+                     body=" / ".join(excerpts),
+                     takeaway="Meeting {0} of the {1} on {2}".format(number, chamber, date))
+        it.update(chamber=chamber, speakers=speakers, witnesses=witnesses, record="Evidence")
+        out.append(it)
+    return out
+
+
+def _questions(conn, since, until, wl):
+    out = []
+    for r in ce.rows(conn, "SELECT * FROM ca_questions WHERE " + ce.window_sql("date"),
+                     (since, until)):
+        if not ce.areas_of(r["areas"]):
+            continue
+        out.append(ce.item("ca", "question", r["question_id"], r["date"], r["title"],
+                           ce.areas_of(r["areas"]), r["tier"], False, url=r["url"],
+                           terms=r["matched_terms"], body=ce.clip(ce.clean(r["text"]), 600),
+                           takeaway="Written question asked by {0}".format(
+                               ce.clean(r["asker"]) or "a member"),
+                           lines=["Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT)]
+                           if ca_store.from_openparliament(r) else None))
+    return out
+
+
+def judge_items(conn, since, until, wl):
+    """Everything the federal edition shows that the session judge scores in
+    edition_scores (above): divisions, bills, floor debates and written
+    questions. Committee meetings, in items() since 22 October 2026, are not
+    judged (DEBATES)."""
+    return _bills(conn, since, until, wl) + _votes(conn, since, until, wl) + \
+        _debates(conn, since, until, wl) + _questions(conn, since, until, wl)
 
 
 # --- the vote pages' readings (src/country_votes.py) -------------------------------
@@ -259,22 +534,44 @@ READINGS = {
     "side": side,
     "labels": ("Yea", "Nay"),
     "chambers": dict(CHAMBER),
-    "note": ("House of Commons divisions record every member's position with the caucus "
-             "printed on the division; Senate votes every senator's, with the affiliation "
-             "the Senate's vote page names. Paired members place nobody. Positions are "
-             "fetched for divisions on our ground."),
+    "note": ("House of Commons recorded divisions record every member's position with the "
+             "caucus printed on the recorded division; Senate standing votes every senator's, "
+             "with the affiliation the Senate's vote page names. Paired members place nobody. "
+             "Positions are fetched for recorded divisions on our ground."),
     "signing": ("config/ca_stance.yaml, applied by tools/ca_5ca.py; a reading is signed by "
                 "deleting its draft line, as the file's header records"),
 }
 
 
+def comment_rows(conn, today, until, wl):
+    """The countdown's GOVT rows (src/country_countdown.forward_items'
+    timeline_extra hook, 19 October 2026): proposed regulations and notices
+    in the Canada Gazette, Part I, on our ground whose comment period closes
+    today to `until` (ca_gazette_items.comment_until, tools/ca_gazette.py)."""
+    from src import country_countdown as ccd
+    out = []
+    for r in ce.rows(conn, "SELECT * FROM ca_gazette_items WHERE comment_until >= ? AND "
+                           "comment_until <= ? ORDER BY comment_until", (today, until)):
+        areas = ce.areas_of(r["areas"])
+        if not areas:
+            continue
+        it = ce.item("ca", "agenda", "gazette:" + str(r["item_key"]), r["comment_until"][:10],
+                     r["title"], areas, r["tier"], False, url=r["url"] or None,
+                     terms=r["matched_terms"], body=r["excerpt"] or "")
+        it.update(where=ccd.govt_tag(r["department"]), detail="comment period closes (Canada Gazette)",
+                  deadline=True, keys=[], extra=ce.clean(r["department"]) or None)
+        out.append(it)
+    return out
+
+
 COUNTRY = ce.Country(
     cc="ca", name="Canada", chamber="House of Commons and Senate", language="English",
     taxonomies=(("taxonomy.yaml", None),),
-    items=items, flag=":flag-ca:",
+    items=items, flag=":flag-ca:", judge_items=judge_items,
     week_ahead=agenda.week_ahead_fn("ca"), ahead_note=agenda.ahead_note_fn("ca"),
     members_note=("The House records every member's position with the caucus at the vote; "
                   "the Senate every senator's, with the affiliation at the vote"),
     coverage=("A reader for the shared frameworks (profiles, vote pages, vote briefs, the week "
               "ahead): the Canada federal edition itself is tools/ca_monitor.py.",),
+    timeline_extra=comment_rows,
 )

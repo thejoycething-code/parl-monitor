@@ -731,7 +731,7 @@
   "date": "2026-07-13"
  },
  "alignment": {
-  "measured_at": "2026-09-17T17:18:11",
+  "measured_at": "2026-10-20T18:09:49",
   "ok": true,
   "tolerance_s": 45.0,
   "drift_s": 0.0,
@@ -750,5 +750,305 @@
    }
   ],
   "summary": "opener Mr Paul Foster at 0:14:23: not heard; closer Ben Goldsborough at 2:54:54: -10.7s"
+ },
+ "location": "Public Bill Committee",
+ "drive": {
+  "drive_id": "0AD06aVPwSAYYUk9PVA",
+  "folder_id": "1dPj8sJPHlw1AvmYqEYf_PGJADI8oB_dn",
+  "url": "https://drive.google.com/drive/folders/1dPj8sJPHlw1AvmYqEYf_PGJADI8oB_dn",
+  "root": "Parliamentary Monitor",
+  "files": [
+   {
+    "name": "social-cut-1080.mp4",
+    "id": "1rv4-bcfNbE1GzTuYUfjfmcnZRIgWxGNO",
+    "bytes": 11988968
+   },
+   {
+    "name": "social-cut-contact-sheet.jpg",
+    "id": "1ewM4rBDgvSYAkXs2KsgWalN_jgqkgf4a",
+    "bytes": 13057
+   },
+   {
+    "name": "social-cut-vertical-1080-captioned.mp4",
+    "id": "1up8Bmbq7aS6O82aqJiP9B6PMHxyow9CJ",
+    "bytes": 12444550
+   },
+   {
+    "name": "social-cut-vertical-1080.mp4",
+    "id": "1VEzboyZiAgS_KU5wmaEOtF6CYm1fgyK6",
+    "bytes": 12857056
+   },
+   {
+    "name": "speech-01-matt-vickers-144241.mp4",
+    "id": "1CgiRrM1uh-QxtD_FO4mGbhEEgfetNZO9",
+    "bytes": 25309710
+   },
+   {
+    "name": "speech-01-matt-vickers-144241.srt",
+    "id": "18sMdERB8iKMs1V2DyXXCpXcergCI8zUa",
+    "bytes": 2810
+   },
+   {
+    "name": "speech-02-matt-vickers-160727.mp4",
+    "id": "13qBVk4Y-Chxr_kmwhkX2qs1Il0fk7Rhp",
+    "bytes": 137363132
+   },
+   {
+    "name": "speech-02-matt-vickers-160727.srt",
+    "id": "1bcgkUjhd0U3Hom2p-5AWV8b6Sj4a7FEj",
+    "bytes": 2892
+   },
+   {
+    "name": "speech-03-matt-vickers-161728.mp4",
+    "id": "1l29r9CeG1AMHJ1Sip6ewef8kJASmtRAz",
+    "bytes": 94689526
+   },
+   {
+    "name": "speech-03-matt-vickers-161728.srt",
+    "id": "1RwwQ2N64abIgzviM6INXiEu6s0hbKpR8",
+    "bytes": 1668
+   },
+   {
+    "name": "speech-04-anna-turley-144851.mp4",
+    "id": "1XxD-hAikl0MHKg0QTDd5vPSOyqHvGD8h",
+    "bytes": 64475289
+   },
+   {
+    "name": "speech-04-anna-turley-144851.srt",
+    "id": "1ugPPmGcctMp_FCi7nSTy7-nlCOQEmeNG",
+    "bytes": 2916
+   },
+   {
+    "name": "speech-05-anna-turley-150945.mp4",
+    "id": "1A6YxDg7zkRTqUWRAax2dFbbQSFRS9FyF",
+    "bytes": 16611039
+   },
+   {
+    "name": "speech-05-anna-turley-150945.srt",
+    "id": "1LbA7RdtkkaX-hgJ7rDlKyIFljTHXPluN",
+    "bytes": 1574
+   },
+   {
+    "name": "speech-06-mr-paul-foster-141558.mp4",
+    "id": "1yMbQLDKfATtvg2Wcgp1zXCnOIX54iQAK",
+    "bytes": 14892941
+   },
+   {
+    "name": "speech-06-mr-paul-foster-141558.srt",
+    "id": "1aBHbdTgrPkabV3WQj4VHvAY_3u9ydr8d",
+    "bytes": 1163
+   },
+   {
+    "name": "speech-07-mr-paul-foster-151501.mp4",
+    "id": "1M-8mIOSezdIi1goDs8MQg2UmbVKdU_4P",
+    "bytes": 182203425
+   },
+   {
+    "name": "speech-07-mr-paul-foster-151501.srt",
+    "id": "1fl-fhHxR0DBRm9yWs7HcFRHW07S7Hzyf",
+    "bytes": 1931
+   },
+   {
+    "name": "speech-08-mr-paul-foster-153840.mp4",
+    "id": "1xtDIRy4QjPPksHBhxEJPFTcx43zCTcgx",
+    "bytes": 48960872
+   },
+   {
+    "name": "speech-08-mr-paul-foster-153840.srt",
+    "id": "1hbpOISybpBhxgk3yiQlCY53DYFFnF4p6",
+    "bytes": 2105
+   },
+   {
+    "name": "speech-09-blake-stephenson-145110.mp4",
+    "id": "1AldIM9g0osXZp421lV-QwAS4x1rmpQo2",
+    "bytes": 39017730
+   },
+   {
+    "name": "speech-09-blake-stephenson-145110.srt",
+    "id": "1l3vqrbmvqUBTcvXFCEfzJzGXYEMB01UU",
+    "bytes": 1271
+   },
+   {
+    "name": "speech-10-blake-stephenson-155446.mp4",
+    "id": "1TikAnnKK8Xrcvj6vxlQMgt7vSqegdK_1",
+    "bytes": 95541282
+   },
+   {
+    "name": "speech-10-blake-stephenson-155446.srt",
+    "id": "1GKW-LxbRkRzEPlRFP-V7SnX99fFf1S5D",
+    "bytes": 3011
+   },
+   {
+    "name": "speech-11-blake-stephenson-164207.mp4",
+    "id": "1pNdph_E8QE-DlwhrC3-nVHPa6ItOTVBz",
+    "bytes": 94614351
+   },
+   {
+    "name": "speech-11-blake-stephenson-164207.srt",
+    "id": "1VYPnhGSy0cx-W1p9LcBsWYJRxIi8o0VX",
+    "bytes": 2718
+   },
+   {
+    "name": "speech-12-dr-zubir-ahmed-142600.mp4",
+    "id": "1_-lTPQxbutqQx8bazgx384gQFAX4P31N",
+    "bytes": 123301514
+   },
+   {
+    "name": "speech-12-dr-zubir-ahmed-142600.srt",
+    "id": "11LhzrUpnEeVZEThEtbNVuOEsQKo7dM1n",
+    "bytes": 1771
+   },
+   {
+    "name": "speech-13-dr-zubir-ahmed-152921.mp4",
+    "id": "1dayQHQRWdx8A-NHHWYQasSoB-21yyUkg",
+    "bytes": 133783786
+   },
+   {
+    "name": "speech-13-dr-zubir-ahmed-152921.srt",
+    "id": "1jA4NNLcCmn-6VmJvijoHyEd-MzaDaUSm",
+    "bytes": 5012
+   },
+   {
+    "name": "speech-14-dr-zubir-ahmed-155918.mp4",
+    "id": "1VHI97DHLPyiEV8ZbvUALpczD5J8hkeMi",
+    "bytes": 18798502
+   },
+   {
+    "name": "speech-14-dr-zubir-ahmed-155918.srt",
+    "id": "1q8PQbfPERDALsLGw7UltoFiP3AE5PNDm",
+    "bytes": 1404
+   },
+   {
+    "name": "speech-15-dr-zubir-ahmed-162703.mp4",
+    "id": "1TO5dMd41LvPWbPS8HcoV3_I4LXoUOz4J",
+    "bytes": 63701160
+   },
+   {
+    "name": "speech-15-dr-zubir-ahmed-162703.srt",
+    "id": "1OpUORPldMq1W3haVV4VkL8RZpgpT1UrX",
+    "bytes": 1382
+   },
+   {
+    "name": "speech-16-joe-robertson-143549.mp4",
+    "id": "1ZYTRs847-lcSwvG91AB1ljHCNzVicMlW",
+    "bytes": 104378624
+   },
+   {
+    "name": "speech-16-joe-robertson-143549.srt",
+    "id": "19KDdfXGcB3k3MlyE9Qv-0O9fpqsNqcXo",
+    "bytes": 2064
+   },
+   {
+    "name": "speech-17-joe-robertson-151122.mp4",
+    "id": "1P_TvTtjd5tdb1qnj5ap_4jdBdfxZrJVg",
+    "bytes": 32764185
+   },
+   {
+    "name": "speech-17-joe-robertson-151122.srt",
+    "id": "1vIFSWSApDabzQrfrLCjDrS_gELwl8StH",
+    "bytes": 1433
+   },
+   {
+    "name": "speech-18-joe-robertson-163119.mp4",
+    "id": "1dp5p-pFfjO6uahIFDeQyLUAiK9Kxrqgr",
+    "bytes": 171983853
+   },
+   {
+    "name": "speech-18-joe-robertson-163119.srt",
+    "id": "16jUzYhQUZnbO14eG6nrYQ5ycaIz0gUEs",
+    "bytes": 2248
+   },
+   {
+    "name": "speech-19-ben-goldsborough-153549.mp4",
+    "id": "1ng36LGsAjKUzc64wXSu2RhmEx-6wIQPD",
+    "bytes": 28501049
+   },
+   {
+    "name": "speech-19-ben-goldsborough-153549.srt",
+    "id": "10YadRnm0-ZtmzOMB7jpLYJ34xrNkuH6p",
+    "bytes": 2341
+   },
+   {
+    "name": "speech-20-ben-goldsborough-160038.mp4",
+    "id": "1JvQC13Ge5RUz4P1--ryMfidh5j8YPMAp",
+    "bytes": 180345692
+   },
+   {
+    "name": "speech-20-ben-goldsborough-160038.srt",
+    "id": "16W96adgujuq9E4Fa64nCQ7XYd1qI3RMx",
+    "bytes": 2553
+   },
+   {
+    "name": "speech-21-ben-goldsborough-165629.mp4",
+    "id": "1-AoH5tKtyyN3NjyPNU9G4iX_dlmowrFb",
+    "bytes": 172887540
+   },
+   {
+    "name": "speech-21-ben-goldsborough-165629.srt",
+    "id": "1BuQ7I8IBNYWhwRvm3NWcVO8nYuHgWISl",
+    "bytes": 1994
+   },
+   {
+    "name": "speech-22-mr-jonathan-brash-153934.mp4",
+    "id": "1w_t1saRRPPpofraYNqBe5jc-io78J_T6",
+    "bytes": 51107100
+   },
+   {
+    "name": "speech-22-mr-jonathan-brash-153934.srt",
+    "id": "1LHxxUdal-OspiupOHX2lxgeCbSrUSsUL",
+    "bytes": 2120
+   },
+   {
+    "name": "speech-23-mr-jonathan-brash-153932.mp4",
+    "id": "1Y6zs743dmJbYxclOb8m8CVrVD9Nvm4YT",
+    "bytes": 28307775
+   },
+   {
+    "name": "speech-23-mr-jonathan-brash-153932.srt",
+    "id": "1tAuY9kZJm-xQXSn-g2yVkI8BH_i1eocO",
+    "bytes": 1030
+   },
+   {
+    "name": "report.md",
+    "id": "1Hv2mdU88YEMDtczsd4aflvPM8qNig4xR",
+    "bytes": 5702
+   },
+   {
+    "name": "social.md",
+    "id": "1mBQOM-P0sdm9CQ1UOlD0Un5Id04YGAUC",
+    "bytes": 2462
+   },
+   {
+    "name": "selection.md",
+    "id": "1okbKvz-i-HFPEgXa-Z4Bs1MNOuBUR14s",
+    "bytes": 5848
+   },
+   {
+    "name": "social-cut.md",
+    "id": "1auLOyux9JNxY5mc9XnSAQpDZ3YzBDsHV",
+    "bytes": 3211
+   },
+   {
+    "name": "speeches-cut.md",
+    "id": "13iurH-Odd-TF7gYjUUb7_vc5x906tpDl",
+    "bytes": 3384
+   },
+   {
+    "name": "sequence.md",
+    "id": "1sYoD9xenOWXoVsqPPhs0oqKgx1ON3IWJ",
+    "bytes": 2744
+   },
+   {
+    "name": "roundup.md",
+    "id": "1XEAJp49jN3IU1KJGCa9zjXeHcJIQwVaM",
+    "bytes": 4597
+   }
+  ],
+  "report_doc": {
+   "id": "1d2Z15LG-x15bVEu_KXE8ZE1pC-2tds-Fvgf-j_6vaAU",
+   "url": "https://docs.google.com/document/d/1d2Z15LG-x15bVEu_KXE8ZE1pC-2tds-Fvgf-j_6vaAU/edit",
+   "sha": "29e5f5ff966f",
+   "folder_id": "1dPj8sJPHlw1AvmYqEYf_PGJADI8oB_dn"
+  }
  }
 }

@@ -244,8 +244,8 @@ class CompanionPageTests(unittest.TestCase):
 
     def test_the_monday_publish_builds_it(self):
         src = open(os.path.join(ROOT, "run_monday.py"), encoding="utf-8").read()
-        self.assertIn("partner.build_petitions_page(", src)
-        self.assertLess(src.index("partner.build_petitions_page("), src.index("pq_conn.close()"))
+        self.assertIn("_petitions_page.build(", src)              # the restyled page (23 Oct 2026)
+        self.assertLess(src.index("_petitions_page.build("), src.index("pq_conn.close()"))
 
 
 class ExclusionTests(unittest.TestCase):

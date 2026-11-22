@@ -1,6 +1,6 @@
 # Hafenecker Christian, MA
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3D Niederösterreich Mitte (N)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (24 April 2013 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (305)
+
+DERIVED positions (305, from the group's vote, X5; not recorded per member): “Dafür” 161, “Dagegen” 144.
+By area (every vote): abortion: “Dafür” 8, “Dagegen” 7; assisted dying: “Dafür” 12, “Dagegen” 8; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 46, “Dafür” 27; parental rights and education: “Dafür” 10, “Dagegen” 4; free speech and civil liberties: “Dagegen” 6, “Dafür” 5; religious freedom: “Dafür” 27, “Dagegen” 15; marriage and family: “Dafür” 55, “Dagegen” 50; surrogacy and embryology: “Dafür” 5, “Dagegen” 3; prostitution and trafficking: “Dafür” 5, “Dagegen” 3; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,7 +59,7 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+285 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 
@@ -53,9 +68,9 @@ The latest 20:
 | 25 Mar 2026 | [Kein digitaler Käfig durch Social-Media-Verbot für Jugendliche - Eigenverantwortung und Meinungsfreiheit stärken (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/776) | XXVIII/A/776 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 20 Nov 2025 | [Nein zum EU-Wahrheitsministerium - Ja zur Meinungsfreiheit (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/618) | XXVIII/A/618 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 16 Oct 2025 | [Ja zu Datenschutz und Meinungsfreiheit - Nein zur EU-Chatkontrolle (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/552) | XXVIII/A/552 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
-| 22 Sep 2021 | [ORF ohne Genderideologie](https://www.parlament.gv.at/gegenstand/XXVII/A/1910) | XXVII/A/1910 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 22 Sep 2021 | [ORF ohne Genderideologie (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/1910) | XXVII/A/1910 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 
-## Questions on our ground (34)
+## Questions on our ground (35)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -75,19 +90,41 @@ The latest 20:
 | 20 Nov 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 120/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/102) | XXVIII/J/102 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 20 Nov 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 102/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/101) | XXVIII/J/101 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 20 Nov 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 79/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/100) | XXVIII/J/100 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - Frist für die Beantwortung 18.11.2024](https://www.parlament.gv.at/gegenstand/XXVII/J/19452) | XXVII/J/19452 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 18789/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/19451) | XXVII/J/19451 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - Frist für die Beantwortung 18.11.2024](https://www.parlament.gv.at/gegenstand/XXVII/J/19450) | XXVII/J/19450 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - Frist für die Beantwortung 18.11.2024](https://www.parlament.gv.at/gegenstand/XXVII/J/19449) | XXVII/J/19449 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - Frist für die Beantwortung 18.11.2024 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/19452) | XXVII/J/19452 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 18789/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/19451) | XXVII/J/19451 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - Frist für die Beantwortung 18.11.2024 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/19450) | XXVII/J/19450 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - Frist für die Beantwortung 18.11.2024 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/19449) | XXVII/J/19449 | named on the item (Schriftliche Anfrage) | sex-based rights |
 
-14 earlier item(s) are in the store.
+15 earlier item(s) are in the store.
 
-## Committees and groups (22)
+## Committees and groups (29)
 
 - **Committees:** Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Schriftführer, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Obmann, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 24 October 2024); Hauptausschuss (Schriftführer, since 24 October 2024); Immunitätsausschuss (Ersatzmitglied, since 24 October 2024); Landesverteidigungsausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss des Landesverteidigungsausschusses (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Schriftführer, since 26 February 2025); Ständiger Unterausschuss in ESM-Angelegenheiten (Ersatzmitglied, since 24 October 2024); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Mitglied, since 3 June 2026); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Afrika südlich der Sahara (Mitglied); Parlamentarische Gruppe Österreich-China (Mitglied); Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Serbien, Montenegro (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied); Parlamentarische Gruppe Österreich-Ungarn (Obmann); Parlamentarische Gruppe Österreich-Zentralamerika (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 19 November 2025); Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Schriftführer, since 20 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 voraussichtlich (von 4.001 bis 8.000 Euro) für 2024 |  | 3 voraussichtlich (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2025 |  | 5 (über 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bezirk Lilienfeld | Bezirksparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Kaumberg | Ortsparteiobmann (bis 18.06.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Niederösterreich | Landesparteiobmannstellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichischer Kameradschaftsbund Bezirk Lilienfeld | Bezirksobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichischer Kameradschaftsbund Ortsverband Kaumberg | Obmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Adleraugen | Geschäftsführer (ab 01.08.2025) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | BHS Holding | Geschäftsführer (ab 01.08.2025) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | BHS Immobilien | Geschäftsführer (ab 01.08.2025) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | FPÖ | Generalsekretär | Vermögensvorteile (lit. d) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Marktgemeinde Kaumberg | Gemeinderat (bis 03.06.2026) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 29 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

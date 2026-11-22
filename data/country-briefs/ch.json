@@ -1,113 +1,278 @@
 {
+ "ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-513": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "3d727eed41b1c9b2f1e434ff16fa1d1f915b4541d9aeb9827e446907b1daa8f6",
+  "generated": "2026-11-21",
+  "key": "21.513",
+  "ready": false,
+  "sha": "c70e9865ba362030a4fd6648fa265467da36f86c3a8c3d9aeedb166b006196e5",
+  "title": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden"
+ },
+ "ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-514": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a765197dde9b6be6e4cf32671b6b737b61f1fa2a082162391d2e752d9ea00c19",
+  "generated": "2026-11-21",
+  "key": "21.514",
+  "ready": false,
+  "sha": "0a5d9d6f3afc18727756e83781ece61c18aa60858875c62337cb451ea2d8eb49",
+  "title": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden"
+ },
+ "ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-515": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "9d172c8d882695977fb5b281ded972e37c43fc1171e21e76b587c2d0948f3311",
+  "generated": "2026-11-21",
+  "key": "21.515",
+  "ready": false,
+  "sha": "b30e780d26f549edabf105bc3fb1b3e6081380321e77541c7db157a9c4b14c45",
+  "title": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden"
+ },
+ "ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-516": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1b781a1466ad5fade9ca21d5aa9a961d9972da386fc50abd7856f600de4406ff",
+  "generated": "2026-11-21",
+  "key": "21.516",
+  "ready": false,
+  "sha": "b08d25df9691d7f1507be94f63633fecc2bfa2e9d8a9aab0462d68ce89a14448",
+  "title": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden"
+ },
+ "ch-aufrufe-zu-hass-und-gewalt-aufgrund-des-geschlec-21-527": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1cb87d68224b398bff0399942818c30cd55bb040c60365c0bc887889aaed998e",
+  "generated": "2026-11-21",
+  "key": "21.527",
+  "ready": false,
+  "sha": "a41a6f30e67401e44f74947a570eba9021b046392ad824eaea70ef66195f0c85",
+  "title": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden"
+ },
  "ch-ausgeburgert-durch-heirat-aufarbeitung-und-wiede-26-433": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4c0011cb4c462dd1cda830012c0c500f73f21f91565696ad37c2b655a9f51328",
+  "content": "4072fc8fff22e7bed2a8b7d9cdf8d22e6c24a0667c829134f417975de9397e89",
   "generated": "2026-10-11",
   "key": "26.433",
   "ready": false,
-  "sha": "fa68d7c84e7b359f57cb9e62f1f3671108b310dc647c89719d38e917c5b6f50d",
+  "sha": "3b2e72282d05f949501d530a2a01886787ea3e30dd2bc40ccdbc5b770f1bb92e",
   "title": "Ausgebürgert durch Heirat. Aufarbeitung und Wiedergutmachung für betroffene Schweizerinnen"
+ },
+ "ch-demografische-alterung-auswirkungen-auf-wohlstan-26-4184": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "7b65775c15a3bb362d21ae7d30ee7dd4d951214721d0af2183c5b4f335290fa4",
+  "generated": "2026-11-07",
+  "key": "26.4184",
+  "ready": false,
+  "sha": "9214fe33f716a009b98838931117f1ed9716c0e5e6cae159e265924434165ef6",
+  "title": "Demografische Alterung. Auswirkungen auf Wohlstand, Wettbewerbsfähigkeit und die langfristige Zukunftsfähigkeit der Schweiz"
  },
  "ch-familiennachzug-verlasslicher-nachweis-von-ident-26-3599": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "619a0e7993e410b4fcd42071b191980b04a5d29a98391dbda631ef8bdecac840",
+  "content": "690837fede56d8a7ce81e0916afc148ec421a18dc0655e3af5a111f853517847",
   "generated": "2026-10-12",
   "key": "26.3599",
   "ready": false,
-  "sha": "5cdb8029d488baa0c8d21de3bffd628545ca11523aa77c865e77093b025d13c6",
+  "sha": "acc1574241a5801aa5cdc448f0b2b40a936891682ff02087f1a4870fe4f8c44c",
   "title": "Familiennachzug. Verlässlicher Nachweis von Identität und Abstammung zur Verhinderung von Missbrauch"
  },
  "ch-gesetzliche-regelung-zur-verbindlichen-altersver-25-2046": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b2b84310b79bf34ff79f2a464d20f7ee2dc6dac6ec54aa59fb6552233632a467",
+  "content": "6e68a16181a222dcf6746e2022d1894c5908df694efb5dd48cc11dfa39e72d72",
   "generated": "2026-10-11",
   "key": "25.2046",
   "ready": false,
-  "sha": "da842609bcd268382345517728866cf8cd1961fab92d4e7346d696f91f732ca5",
+  "sha": "ecdebddc652cbfe7553764b6e67bf6acaa502b45ec31019b8138916316af8fea",
   "title": "Gesetzliche Regelung zur verbindlichen Altersverifikation im Internet"
  },
  "ch-hassreden-und-demokratische-teilhabe-26-3935": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d18f2f1a3824ad2d7a47ccd26f0f123ff5ed829c29b7779b05c30abe52e84bfc",
+  "content": "2115e3a920513ac57ee3c5a3d5fe967734b1be09eed0dd72d687661505a162bc",
   "generated": "2026-10-12",
   "key": "26.3935",
   "ready": false,
-  "sha": "c3b560302a2b4a9e0b156dc94a464afb8ceb2720a538d6976aa1775ecd2cebdc",
+  "sha": "47aac9ac0930244d86ba92e4550b01056dbf4c1a1eaae56060f2e5c8eb8661c9",
   "title": "Hassreden und demokratische Teilhabe"
+ },
+ "ch-ki-systeme-fur-die-erstellung-von-kinderpornogra-26-4507": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "b60f2c7317e0a69e8cd2773a8318ba780b54e8bd86a8e9fed73cd67f6be8661b",
+  "generated": "2026-10-24",
+  "key": "26.4507",
+  "ready": false,
+  "sha": "79b1bc1eb7b913cc83b5463eff18e20d6432e686805d6064facb95248acaf59f",
+  "title": "KI-Systeme für die Erstellung von Kinderpornografie. Keine Toleranz"
+ },
+ "ch-ki-systeme-zur-erstellung-von-kinderpornografie-26-4391": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "9c06180923eed8ad75ec3d1775e0eb3a97c6bb49ffe20fd0c61ade90cd765988",
+  "generated": "2026-10-24",
+  "key": "26.4391",
+  "ready": false,
+  "sha": "e0afb6db03ab8901bbf1d4c09041beb7a28f537537d32550054380e43df2b9f7",
+  "title": "KI-Systeme zur Erstellung von Kinderpornografie nicht tolerieren"
+ },
+ "ch-ki-systeme-zur-erstellung-von-kinderpornografie-26-4401": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "49a1ec48959b8849e34162c187a8e1505ada7d11fddfc165a73c1eeeae9324fa",
+  "generated": "2026-10-24",
+  "key": "26.4401",
+  "ready": false,
+  "sha": "94a3e4bda17b0ec5f9f122b10e2d2223d20c8924777c880bf7de5b82b7559967",
+  "title": "KI-Systeme zur Erstellung von Kinderpornografie nicht tolerieren"
  },
  "ch-klare-integrationspflichten-gegen-hausliche-gewa-25-4557": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "91d80a3bfb7b51a6db46dc6734e5683bd2e971e0d612e6f4f864512eecb769da",
+  "content": "de5f7ac6c24d2b30c3b05a5db58de7c389c83afa10f7a43dd717e83b21df9119",
   "generated": "2026-10-11",
   "key": "25.4557",
   "ready": false,
-  "sha": "1952ba8b165f52118e33603e9d996d12b8c57d310e6179a877be6ad0b5cd1bde",
+  "sha": "0f7e497976b9b2e64443703f1bc16a7a3dce934a65f7f79d18e9435a866c80ad",
   "title": "Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht"
  },
  "ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3652": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "83b0eccead682a491a1ac499c888b24ec53095df5c1614057d4be691d10de346",
+  "content": "d89e2f016faf66ab2cf1c38c6795d8436d8a2a5446751b43dd1b135cb8ab1494",
   "generated": "2026-10-12",
   "key": "26.3652",
   "ready": false,
-  "sha": "4bea6f33b02af10716cb22418f617a72d52ca8cfd6c8a1e96472eb48b8417fcc",
+  "sha": "25c9983e691760d2eba79f2667e7c88a5dbd2105557982bd529467672644e421",
   "title": "Lebensende. Geltendes Recht und mögliche Entwicklungen"
  },
  "ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3653": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8285122d5f9c2953e462e84a2b95530f1dbe57c2f545ea0934b2ef64f02c2c4e",
+  "content": "a2b88ec2453f8e373b70ca708370777eb7cb1bc61c3cfb71efba18e42e996eb3",
   "generated": "2026-10-12",
   "key": "26.3653",
   "ready": false,
-  "sha": "bd4c1cede0f4ecdd6cc3b7ec1dc0c50209052308776a3944c026c9ecdbb280f4",
+  "sha": "ff3b5cea659e242ac4702cf9d8ed404999f8709a5192db2a4d4ef3e73fb5c220",
   "title": "Lebensende. Geltendes Recht und mögliche Entwicklungen"
  },
  "ch-menschenhandel-effektiv-bekampfen-schweizer-mode-26-4624": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "00c9093326450b9379af1400775c5c3584f44d8b39b8e417d8b54ffa356473f6",
+  "content": "38d58ac9c9e24df56c74e22a99264909ea696fbece1a14431ba0a13ee04d6ee1",
   "generated": "2026-10-11",
   "key": "26.4624",
   "ready": false,
-  "sha": "a1c1a9cf632d69be55d1f9fa32fd63b951619011eef30fe8c46f7cc0067ed6aa",
-  "title": "Menschenhandel effektiv bekämpfen - Schweizer Modell zum Schutz vor sexueller Ausbeutung"
+  "sha": "8b340d4ec0c2b9b9cac5bb8fbc513fba401e79edb22377b44c62443902ea9178",
+  "title": "Menschenhandel effektiv bekämpfen. Schweizer Modell zum Schutz vor sexueller Ausbeutung"
+ },
+ "ch-menschenrechtslage-der-serbischen-gemeinschaft-u-26-4115": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "1148e63358f69233ea3a4a055eb170357cac66ba6a51ea3a7a3cf63220f089ae",
+  "generated": "2026-10-21",
+  "key": "26.4115",
+  "ready": false,
+  "sha": "3c4a6db67dd9d5d9bc915782b40b6375bb2f209b64901fee71bc25085170c56c",
+  "title": "Menschenrechtslage der serbischen Gemeinschaft und der anderen Minderheiten in Kosovo. Handlungsmöglichkeiten und Aktionsplan der Schweiz"
  },
  "ch-moderne-strafverfolgung-ermoglichen-klare-rechts-26-4288": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "babe51889e4bc373507b3de1a031660c07243c88169a1e65e7511393925086cb",
+  "content": "2f086d71d1e3eb94861a8734ae2612021a33b39461b0bfef8386bbfb808c1dde",
   "generated": "2026-10-11",
   "key": "26.4288",
   "ready": false,
-  "sha": "bc456aa76e4d099bc81664e90c6654730d19c92aff77051ca9f584e3a70f1890",
+  "sha": "cf37ed70911589cd04e333cb32d68fcc89a42b538446eccb03578c478373c208",
   "title": "Moderne Strafverfolgung ermöglichen. Klare Rechtsgrundlagen für KI und automatisierte Datenanalysen schaffen"
  },
  "ch-ne-pas-tolerer-les-systemes-d-ia-destines-a-la-c-26-4507": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "69351604b2bd2c157eea75f2bf1ba2cf03e50e954a904a9c38833760e51385b7",
+  "content": "2593e08670844234410a412d71a3b1dda8f4b2c04755b69b7afa0ff3901747b9",
   "generated": "2026-10-11",
   "key": "26.4507",
   "ready": false,
-  "sha": "d5f47e88b8b23fd998078265f595c228bcbf9149dcff0de8ced984c19ee38775",
+  "sha": "4673a858f769ab3881fd265b7414d5c616405a52253e1b3a7bb31542b1fa4bc8",
   "title": "Ne pas tolérer les systèmes d'IA destinés à la création de matériel pédopornographique"
+ },
+ "ch-schutz-der-demokratie-vor-den-risiken-kunstliche-26-4476": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "4001ce01ee8cf86ac6ae1956c10edc77f35f0190ee68ff26177accd97ad0aeb8",
+  "generated": "2026-10-21",
+  "key": "26.4476",
+  "ready": false,
+  "sha": "5edc66e4870c81aa80d7b4c4af48db6610c0bb294cfd829521da9d8a29ff58d5",
+  "title": "Schutz der Demokratie vor den Risiken künstlicher Intelligenz"
  },
  "ch-situation-des-droits-de-l-homme-de-la-communaute-26-4115": {
   "changelog": [
@@ -123,79 +288,100 @@
  "ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4432": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "803c9753eee5b23f09f445567fb9f227638457be8a0b48487b11b02908925a5d",
+  "content": "800428203290e43c1b9075f4d41f3058959f1c969ed08fbd00e43a4a7a864baa",
   "generated": "2026-10-10",
   "key": "24.4432",
   "ready": false,
-  "sha": "54113d779395ff54722e67a7f8423141870766fe109689b8bb18119d471f6ef3",
+  "sha": "c7e481c860e590907eb5b851f8224dd856a19a5da419d93e9ce0bed456cc2f9d",
   "title": "Strafbestimmung gegen Menschenhandel praxistauglicher definieren"
  },
  "ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4433": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "226741b30d3553b22cf67cc2295a0bad137d1f2af04b6c8b4a217b499f045d3b",
+  "content": "4fd99b936b2503dc0f3dd28251d6fed1b152d7b26620e8fc4f4b3b205924ecae",
   "generated": "2026-10-10",
   "key": "24.4433",
   "ready": false,
-  "sha": "4ec7534efd3d16de95bcc8fb30ad4543379984cf4ab433ea280b46c910d76147",
+  "sha": "3031a100b3666c7ea9dcd86186eacb13d1c28d7d57b35a36c46f524aa05095ba",
   "title": "Strafbestimmung gegen Menschenhandel praxistauglicher definieren"
  },
  "ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4434": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "98bee76e9db7a108cec4b56140078c2805ad8841c1b62bb402d41b8f817ab61f",
+  "content": "d25f8ffe4e13aaf647e92fc52bd38212f7eb328b024bc6705f43d82b5a59977a",
   "generated": "2026-10-10",
   "key": "24.4434",
   "ready": false,
-  "sha": "09090481613601d505e70ad6865e584b16d6e8fae0c0e649aa367d5057254e6b",
+  "sha": "8cae66a7a516231f486bf367e1d2bd6311170fbc5733346340a343b4db7fc9f8",
   "title": "Strafbestimmung gegen Menschenhandel praxistauglicher definieren"
  },
  "ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4435": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f2cef5e4feb4c5af2fe118667c318301d27ea0fd4226c4a9f07fe0f030014125",
+  "content": "8a1c2aeb4f4e6e45d83dbcb2c512a794aeaa50bca8228d9440162a6ead8d1fbd",
   "generated": "2026-10-10",
   "key": "24.4435",
   "ready": false,
-  "sha": "6db08e3df06fef35b4d73cfbb302fb8ee39144c0e3e528ea9dde8dd9f845b036",
+  "sha": "b140e73b763d0ffabdeac077439abe37089d6b4d1ae001d722b3fd1cf0e1e63d",
   "title": "Strafbestimmung gegen Menschenhandel praxistauglicher definieren"
  },
  "ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4436": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "16ab69eb8697c39efa9c0a88fe29f6437cdb12852e40e8b75934e2a316a155b1",
+  "content": "940e99df6c5d3ddd1878c257b60a57302f0ee638510899434183513b16d5a0dc",
   "generated": "2026-10-10",
   "key": "24.4436",
   "ready": false,
-  "sha": "8227f33ffc2cdc563b2b78e56b1e8d86a1681ec2f07c783664a4401b9ee70147",
+  "sha": "e91a76d98d5e006112c7b68f2fc649467010b7b0ca78eb495082b6c7737313f4",
   "title": "Strafbestimmung gegen Menschenhandel praxistauglicher definieren"
  },
  "ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4437": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "89d0353e848bf38c87077944c3c2f9b250985c61756f150691d78ca76ff0e18a",
+  "content": "85916aa43272699fe51b46eec6fa4bd957cc094e12ad7907af533a3251201011",
   "generated": "2026-10-10",
   "key": "24.4437",
   "ready": false,
-  "sha": "ee63a949e4e7d77b4709ba1d1a832d77603f162dcb443c5f993946e2329619b1",
+  "sha": "1af0ab617c98c79f75249492aa4a7678257f7a39b115b324e29e817d9537e168",
   "title": "Strafbestimmung gegen Menschenhandel praxistauglicher definieren"
  },
  "ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4438": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "92869f734226bf3a8e508a76dccedbd42edca2f10f8a5e095708d929c907059e",
+  "content": "cc11e710898b7a8cdcd9742338459c23d7dc2d3b174e0f6dbde59724a1ed666c",
   "generated": "2026-10-10",
   "key": "24.4438",
   "ready": false,
-  "sha": "6778a4f4f051b50de83d9a5c2a4176177385d414645509acf4b3f230bfb80876",
+  "sha": "99ed012a12148f5719983a8b4a81389b37166f5e694c2d7d10a45e80a40bf3bb",
   "title": "Strafbestimmung gegen Menschenhandel praxistauglicher definieren"
  },
  "ch-titre-suit-26-4115": {
@@ -211,36 +397,61 @@
  },
  "ch-ubergangsregelung-zur-verlangerung-der-lagerfris-25-405": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7014405ed4c7007e56f6aa3602422c3574fd2d2bef9863dba3312db0b33b1383",
+  "content": "c07778335d488eb41bbf0411d3c34cd6d55217433c36fd9c63a1e7d9a59c0c7a",
   "generated": "2026-10-17",
   "key": "25.405",
   "ready": false,
-  "sha": "424f353c0e536b3d1960bcec58b6bf5256ba09742338e22fc5c69401584320af",
+  "sha": "2c67f67a7238be27b542e1b766d684f4e2b612135d56b87d66c8818ff2c2c872",
   "title": "Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen"
+ },
+ "ch-uberprufung-der-verbreitung-sogenannter-konversi-21-4474": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "80212e391ea269b1c5f4b1abcadc734b86b2f5261c887fb6f9fac1c9fe4b2c75",
+  "generated": "2026-10-24",
+  "key": "21.4474",
+  "ready": false,
+  "sha": "c081714bef2d0a48d7e389d9aec85c8bdf4904c1425c8c88cebc2e040f237dc6",
+  "title": "Überprüfung der Verbreitung sogenannter Konversionstherapien in der Schweiz und der Notwendigkeit einer gesetzlichen Regelung"
  },
  "ch-verfahren-betreffend-kinder-unverheirateter-elte-26-4058": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "da7335895137608921a814cb2d2b917eea1eb98b3307675ab3d557ca01d942d6",
+  "content": "3a163e43b6872bf1bae8405861a764561b6215ee29532a1506304f586304dcbb",
   "generated": "2026-10-10",
   "key": "26.4058",
   "ready": false,
-  "sha": "c9e296a6d184947e18e09a48e1c1874ebd208642c6a0815db29695f7a8cce734",
+  "sha": "cad75ded0351242342b3fd34784bb8d0d5e5f077502f6f3378279962975d850c",
   "title": "Verfahren betreffend Kinder unverheirateter Eltern. Zugang für zivile Justizbehörden zu Steuerdaten"
  },
  "ch-von-danemark-und-schweden-lernen-familiennachzug-26-3811": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f60b8d4a2b70c345da3cdf49d34df5052a4e17b80ce93d91122542c0e6e1c5c1",
+  "content": "65bad48683aa6912335b277f401403521a73e34eae1a7bb8a485f1f727faa0d3",
   "generated": "2026-10-11",
   "key": "26.3811",
   "ready": false,
-  "sha": "050b57082e1b07f3dde29d0af18cb965196d4223b3eaeeea64e6ca4af84dcab9",
+  "sha": "6ea4f188caa95561c339a1e76fd0a505c8ba2cc10fc0f2cff42fe85d02b5010f",
   "title": "Von Dänemark und Schweden lernen. Familiennachzug auf die Interessen der Schweiz ausrichten"
  }
 }

@@ -1,6 +1,6 @@
 # ISAZA BUENAVENTURA DELCY ESPERANZA
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CONSERVADOR; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** TOLIMA
@@ -16,6 +16,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 1 Oct 2025 | REGULACIÓN Y USO DE LA IA | camara/2025/384 | author | parental rights and education, free speech and civil liberties |
 | 3 Sep 2025 | PARIDAD ELECTORAL | camara/2025/301 | author | sex-based rights |
 | 20 Aug 2025 | LEY GABRIEL ESTEBAN | camara/2025/254 | author | sex-based rights, marriage and family |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

@@ -13,7 +13,10 @@ Footage needs yt-dlp (pip install --user yt-dlp) and an ffmpeg (pip install
 parliamentlive.tv's archive search for the date (any day since December 2007);
 --event overrides it.
 Reading direction spends one API call per twenty speakers, cached in
-pack.json so a re-run never pays twice.
+pack.json so a re-run never pays twice -- only with DEBATE_PACK_PAID=1. The free
+route (10 November 2026): add --prompt-out q.md to the build, answer q.md in a
+Claude Code session as the JSON array it asks for, then run the same build with
+--reply-in reply.md.
 """
 
 import argparse
@@ -88,9 +91,29 @@ def build(args):
         return d is None or (d.get("words") is not None and s["words"] > d["words"] * 1.5 + 40)
     missing = [s for s in speaks if stale(s)]
     from src import paid_ai
-    if missing and not args.no_read and not paid_ai.allowed("debate-pack"):
+    prompt_out, reply_in = getattr(args, "prompt_out", None), getattr(args, "reply_in", None)
+    if missing and not args.no_read and reply_in:
+        # The session route (10 November 2026): a Claude Code session answered
+        # the --prompt-out file; read strictly, no API call.
+        got, problems = dp.read_direction_reply(open(reply_in, encoding="utf-8").read(), missing)
+        for s in missing:
+            key_ = str(s["member_id"] or s["name"])
+            if key_ in got:
+                got[key_]["words"] = s["words"]
+                got[key_]["by"] = "session"
+        directions.update(got)
+        print("direction read for {0} of {1} speaker(s) by the session (no API)".format(len(got), len(missing)))
+        for p in problems:
+            print("  [check] " + p)
+    elif missing and not args.no_read and prompt_out:
+        with open(prompt_out, "w", encoding="utf-8") as fh:
+            fh.write(dp.direction_prompt(missing, title, areas))
+        print("direction prompt for {0} speaker(s) written to {1}; answer it in a session, then re-run with "
+              "--reply-in <file>".format(len(missing), prompt_out))
+    elif missing and not args.no_read and not paid_ai.allowed("debate-pack"):
         # PAID AI OFF (16 October 2026): directions are not read by the API.
-        print(paid_ai.off_line("debate-pack", len(missing), "speaker(s)"))
+        print(paid_ai.off_line("debate-pack", len(missing), "speaker(s)") +
+              " Free route: --prompt-out <file>, then --reply-in <file>.")
     elif missing and not args.no_read:
         key = publish.load_secrets().get("anthropic_api_key") or os.environ.get("ANTHROPIC_API_KEY")
         if key:
@@ -142,7 +165,20 @@ def build(args):
     divisions = dp.divisions(payload, args.date)
     dp.write_pack(folder, {"title": title, "house": args.house, "date": args.date, "ext_id": ext, "divisions": divisions},
                   speaks, directions, confirmed, mins, patterns, guid=guid, event_start=event_start)
+    # Onside is scored, not checked by hand (Christopher, 20 October 2026):
+    # every blank ONSIDE: line gets the vote's or the stance pass's answer,
+    # and the pack is written again so its quotes and shot list follow.
+    scored = dp.score_checklist(os.path.join(folder, "checklist.md"), directions, dp.vote_sets(folder))
+    if scored:
+        confirmed = dp.parse_checklist(os.path.join(folder, "checklist.md"))
+        dp.write_pack(folder, {"title": title, "house": args.house, "date": args.date, "ext_id": ext, "divisions": divisions},
+                      speaks, directions, confirmed, mins, patterns, guid=guid, event_start=event_start)
+    # Where it sat (Westminster Hall, Grand Committee, the Chamber): the pack
+    # page names it (Christopher, 20 October 2026, debate packs item 9).
+    location = ((payload or {}).get("Overview") or {}).get("Location") or (
+        "Public Bill Committee" if "sitting" in (title or "").lower() else None)
     state.update({"title": title, "house": args.house, "date": args.date, "ext_id": ext, "event": guid, "divisions": divisions,
+                  "location": location,
                   "manifest": manifest, "directions": directions, "areas": areas,
                   "speakers": [{"key": str(s["member_id"] or s["name"]), "name": s["name"], "party": s["party"],
                                 "seat": s["seat"], "spans": [(a.isoformat(), b.isoformat()) for a, b in s["spans"]],
@@ -154,7 +190,7 @@ def build(args):
         mins["attributed"] if mins else "none found"))
     print("  footage: {0}".format("event {0}, manifest ready".format(guid) if manifest else
                                   ("event {0} (no manifest: yt-dlp missing?)".format(guid) if guid else "none (give --event)")))
-    print("  next: fill checklist.md, then --apply; then --download for the confirmed speakers")
+    print("  onside scored for {0} speaker(s) (vote, else stance pass); next: --download for the onside speakers".format(len(scored)))
     return 0
 
 
@@ -271,6 +307,8 @@ def main():
     ap.add_argument("--date"); ap.add_argument("--find"); ap.add_argument("--debate")
     ap.add_argument("--house", default="Commons"); ap.add_argument("--event"); ap.add_argument("--venue")
     ap.add_argument("--no-read", action="store_true")
+    ap.add_argument("--prompt-out", help="session route: write the direction prompt for the unread speakers to this file (no paid API)")
+    ap.add_argument("--reply-in", help="session route: read a session's reply to --prompt-out and store the directions")
     ap.add_argument("--pack"); ap.add_argument("--apply", action="store_true")
     ap.add_argument("--from-vote", help="with --apply: fill ONSIDE from this Commons division id (our side from vote_tracker.yaml, or --our-side)")
     ap.add_argument("--our-side", choices=["aye", "no"], help="with --from-vote: which lobby is ours when the division is not on the tracker")

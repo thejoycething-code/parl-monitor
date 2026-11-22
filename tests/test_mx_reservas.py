@@ -1,0 +1,117 @@
+"""Mexico's reservas from the Gaceta Parlamentaria's Proyecto de Acta
+(tools/mx_reservas.py, 20 October 2026). Fixture: the Gaceta issue of 25 June
+2025 as the Wayback Machine holds it (the Chamber's hosts do not answer UK
+addresses), which narrates the sitting of 24 June 2025: the Guardia
+Nacional law, 46 reservas, votes 349-132 and 351-124. No network."""
+import os
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, mx_store  # noqa: E402
+from src.http import FetchError  # noqa: E402
+import mx_reservas as mr  # noqa: E402
+
+PAGE = open(os.path.join(ROOT, "tests", "fixtures", "mx_reservas", "gaceta-20250625.html"),
+            encoding="utf-8", errors="replace").read()
+
+
+class ParseTests(unittest.TestCase):
+    def test_acta(self):
+        blocks = mr.parse_acta(PAGE)
+        b = [x for x in blocks if any((v["favor"], v["contra"]) == (351, 124) for v in x["votes"])][0]
+        self.assertEqual(len(b["reservas"]), 46)
+        fates = [r["fate"] for r in b["reservas"]]
+        self.assertEqual((fates.count("desechada"), fates.count("retirada"), fates.count("aceptada")),
+                         (30, 13, 3))
+
+    def test_tally_wordings(self):
+        cases = {"351 votos a favor y 124 votos en contra": (351, 124),
+                 "278 votos a favor, 25 en contra y 136 en abtención": (278, 25),
+                 "324 votos a favor, 119 en contra y una abstención": (324, 119),
+                 "368 votos a favor y 104 abstenciones": (368, 0),
+                 "unanimidad de 421 votos": (421, 0),
+                 "mayoría calificada de 335 votos a favor y 111 en contra": (335, 111),
+                 "449 votos a favor y uno en contra": (449, 1),
+                 "483 votos": (483, 0),
+                 "mayoría calificada de trescientos treinta y dos votos a favor, y ciento diecinueve en contra":
+                     (332, 119),
+                 "unanimidad de cuatrocientos dieciocho votos": (418, 0)}
+        for words, want in cases.items():
+            v = mr.tally_of(words, "")
+            self.assertEqual((v["favor"], v["contra"]), want, words)
+
+    def test_only_the_acta_of_the_day(self):
+        page = ("<p>Cámara de Diputados del Congreso de la Unión celebrada el martes 6 de octubre de 2026</p>"
+                "<p>En votación nominal, por 300 votos a favor y 100 en contra, se aprueba, en lo general y en lo "
+                "particular, lo no reservado. • Ana Pérez López, de Morena, quien solicita que su propuesta sea "
+                "retirada. la Presidencia, de conformidad. En votación nominal, por 299 votos a favor y 92 en "
+                "contra, se aprueba, en lo general y en lo particular, el dictamen.</p>"
+                "<p>Cámara de Diputados del Congreso de la Unión celebrada el miércoles 7 de octubre de 2026</p>"
+                "<p>En votación nominal, por 325 votos a favor y 114 en contra, se aprueba, en lo general y en lo "
+                "particular, lo no reservado. En votación nominal, por 310 votos a favor y 97 en contra, se "
+                "aprueba, el dictamen.</p>")
+        six = mr.parse_acta(page, "2026-10-06")
+        self.assertEqual([[(v["favor"], v["contra"]) for v in b["votes"]] for b in six], [[(300, 100), (299, 92)]])
+        self.assertEqual([r["fate"] for r in six[0]["reservas"]], ["retirada"])
+        self.assertEqual(len(mr.parse_acta(page, "2026-10-07")), 1)
+        self.assertEqual(mr.parse_acta(page, "2026-10-08"), [])
+
+    def test_near_tally_only_when_alone(self):
+        block = {"votes": [{"favor": 302, "contra": 112, "what": "el proyecto"}]}
+        self.assertEqual(mr.match(block, [{"division_key": "a", "favor": 302, "contra": 113}]), "a")
+        self.assertIsNone(mr.match(block, [{"division_key": "a", "favor": 302, "contra": 113},
+                                           {"division_key": "b", "favor": 303, "contra": 112}]))
+        self.assertEqual(mr.match(block, [{"division_key": "a", "favor": 302, "contra": 113},
+                                          {"division_key": "b", "favor": 302, "contra": 112}]), "b")
+
+    def test_url(self):
+        self.assertEqual(mr.day_url("2025-06-25"),
+                         "https://gaceta.diputados.gob.mx/Gaceta/66/2025/jun/20250625.html")
+
+
+class Client:
+    def __init__(self):
+        self.asked = []
+
+    def get_text(self, url, feed, slug, **kw):
+        self.asked.append(url)
+        if url.endswith("20250625.html"):
+            return PAGE
+        raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+
+
+class RunTests(unittest.TestCase):
+    def test_run_ties_the_reservas_to_the_vote(self):
+        conn = db.init_db(db.connect(":memory:"))
+        mx_store.ensure_schema(conn)
+        ins = ("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, title, favor, "
+               "contra) VALUES (?,?,?,?,?,?,?,?)")
+        conn.execute(ins, ("dip-66-118", "diputados", 66, 118, "2025-06-24", "LEY DE LA GUARDIA NACIONAL (EN LO "
+                           "GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)", 349, 132))
+        conn.execute(ins, ("dip-66-119", "diputados", 66, 119, "2025-06-24", "LEY DE LA GUARDIA NACIONAL (EN LO "
+                           "PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)", 351, 124))
+        conn.commit()
+        self.assertEqual([c["division_key"] for c in mr.candidates(conn)], ["dip-66-119"])
+        read, stored, gaps = mr.run(conn, Client(), "2026-10-26", None, log=lambda *a: None)
+        self.assertEqual((read, stored, gaps), (1, 46, 0))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_reservas WHERE division_key='dip-66-119'")
+                         .fetchone()[0], 46)
+        self.assertEqual(mr.candidates(conn), [])       # read once
+
+    def test_a_tally_that_matches_nothing_is_a_gap(self):
+        conn = db.init_db(db.connect(":memory:"))
+        mx_store.ensure_schema(conn)
+        conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, title, favor, "
+                     "contra) VALUES ('dip-66-9', 'diputados', 66, 9, '2025-06-24', 'X (EN LO PARTICULAR LOS "
+                     "ARTÍCULOS RESERVADOS)', 300, 100)")
+        conn.commit()
+        read, stored, gaps = mr.run(conn, Client(), "2026-10-26", None, log=lambda *a: None)
+        self.assertEqual((read, stored, gaps), (1, 0, 1))
+
+
+if __name__ == "__main__":
+    unittest.main()

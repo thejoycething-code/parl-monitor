@@ -1,6 +1,6 @@
 # Dr. Budai Gyula
 
-Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Hungary members](index.md).
+Hungary, Országgyűlés. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Hungary members](index.md).
 
 - **Party:** Fidesz; latest seen in the member list
 - **Status:** not on the source's current list
@@ -9,8 +9,20 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 ## Length of service
 
 - **Last period ended:** 3 August 2026
-- **Periods:** at least from 9 May 2026 to 3 August 2026 (Országgyűlés; Fidesz)
-- **What the source covers:** the current term's mandates only, from karzat (CC BY 4.0); earlier terms are not read (Wikidata's query service is closed to robots). Service outside it is not in it, and nothing here says whether this is a first term.
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 5 (term 39, 40, 41, 42, 43)
+- **Years of service:** 15.7 (the days of every mandate added up, to 14 November 2026)
+- **Periods:** 29 October 2018 to 3 August 2026 (Országgyűlés; term 41, 42, 43; Fidesz); 14 May 2010 to 7 May 2018 (Országgyűlés; term 39, 40; Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (14 May 2010 to 7 May 2018); Fidesz (29 October 2018 to 3 August 2026).
+
+## 5CA placement
+
+- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -20,6 +32,8 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 Recorded positions (36): “nem\_szavazott” 22, “nem” 12, “tartozkodott” 2.
 By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; parental rights and education: “nem” 2, “tartozkodott” 2, “nem\_szavazott” 1; free speech and civil liberties: “nem\_szavazott” 14, “nem” 3; religious freedom: “nem” 1; marriage and family: “nem” 2, “nem\_szavazott” 1; prostitution and trafficking: “nem\_szavazott” 1; watched only: “nem\_szavazott” 5, “nem” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,9 +48,9 @@ The latest 20:
 | 13 Jul 2026 | nem\_szavazott | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének tizenhetedik módosítása](https://www.parlament.hu/irom43/00324/00324.pdf) · **watched** | watched, tier 2 |
 | 13 Jul 2026 | nem\_szavazott | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének tizenhetedik módosítása](https://www.parlament.hu/irom43/00324/00324.pdf) · **watched** | watched, tier 2 |
 | 6 Jul 2026 | nem | Fidesz (at the vote) | [sürgősségi javaslat elfogadva; on: Magyarország Alaptörvényének tizenhetedik módosítása](https://www.parlament.hu/irom43/00324/00324.pdf) · **watched** · their vote meant: against speeding it up (by rule, from the vote's wording and the bill) | watched, tier 2 |
-| 30 Jun 2026 | nem | Fidesz (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséről](https://www.parlament.hu/irom43/00123/00123.pdf) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 30 Jun 2026 | nem | Fidesz (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséről](https://www.parlament.hu/irom43/00123/00123.pdf) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 30 Jun 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséről](https://www.parlament.hu/irom43/00123/00123.pdf) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Jun 2026 | nem | Fidesz (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséről](https://www.parlament.hu/irom43/00123/00123.pdf) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Jun 2026 | nem | Fidesz (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséről](https://www.parlament.hu/irom43/00123/00123.pdf) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 30 Jun 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséről](https://www.parlament.hu/irom43/00123/00123.pdf) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 23 Jun 2026 | nem\_szavazott | Fidesz (at the vote) | [önálló indítvány elfogadva; on: Az egyes felsőoktatási, családügyi és kulturális tárgyú törvények módosításáról szóló 2024. évi LXXVI. törv…](https://www.parlament.hu/irom43/00229/00229.pdf) | marriage and family, tier 2 |
 | 23 Jun 2026 | nem\_szavazott | Fidesz (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV.…](https://www.parlament.hu/irom43/00200/00200.pdf) | free speech and civil liberties, tier 2 |
 | 23 Jun 2026 | nem\_szavazott | Fidesz (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXX…](https://www.parlament.hu/irom43/00200/00200.pdf) | free speech and civil liberties, tier 2 |
@@ -52,10 +66,10 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 127 of 220 recorded vote(s) (89 absent, 4 present, not voting), 2026-05-09 to 2026-07-28.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the karzat records list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-08-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-11-03. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
-- Party: The faction the vote record names at each vote. Votes come from karzat (9 May to 28 August 2026) until the Parliament's own API opens.
+- Party: The faction the vote record names at each vote, from the Országgyűlés's own record (its W-API, since 20 October 2026; karzat's open data before it where the W-API has not replaced a row).
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).
-- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0.
+- Source attribution: Votes, papers and members before the parliament's own feed from karzat (github.com/abognar-git/karzat, open data under CC BY 4.0), derived from the Országgyűlés's record licence CC BY 4.0; From the Országgyűlés's own record, through its W-API (www.parlament.hu) licence Registered use of the Országgyűlés's W-API (access code issued by the Office of the National Assembly, 20 October 2026); the record is the House's own.

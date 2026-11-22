@@ -31,7 +31,14 @@ process (`.lock` in the pack folder; `PARL_FORCE_LOCK=1` only for a dead holder)
    offsets written to `pack.json`; a run stops if the two anchors drift apart by
    more than 20 seconds or either sits more than 45 seconds from Hansard's clock
    (Hansard's own times are ±30 s; on 11 Sept the opener read +27.7 s, the closer
-   +10.5 s, and the windows absorb that). A speech interrupted by interventions is one clip.
+   +10.5 s, and the windows absorb that). The two anchors come from ONE of Hansard's
+   clocks where speeches.md records which (`· clock (timecode)` for a contribution's own
+   Timecode, `· clock (printed)` for a printed Timestamp): on 17 Nov 2026 the timecodes ran
+   4-27 s ahead of the footage and the printed quarter-hours 35-42 s behind, so a mixed pair
+   drifted 73 s on a stream that kept time. Timecode pair first, then printed, then mixed
+   (packs written before 22 Nov 2026 say only `· clock`). Hansard timecodes that are
+   midnight placeholders, copied onto several items or out of order with the printed
+   Timestamps are not clocks at all (`debatepack._trusted_clocks`). A speech interrupted by interventions is one clip.
 6. **Report** — `tools/debate_report.py --pack F` (the vote is in, so no
    `--provisional`), then `--preview` to see the canvas alone.
 7. **Publish** — `tools/debate_report.py --pack F --publish --with-clips`: puts the
@@ -441,7 +448,7 @@ Manual commands; the only scheduled use is a step in the existing 16:45 net task
 
     python3 tools/country_debate_today.py --list            # which countries qualify, and why not
     python3 tools/country_debate_today.py nl                # today's key debate on our ground
-    python3 tools/country_debate_today.py --all --quiet     # all four (the net task's step)
+    python3 tools/country_debate_today.py --all --quiet     # all six (the net task's step)
     python3 tools/country_live_debate.py nl --debate <id>   # words next to votes
     python3 tools/country_live_debate.py nl --debate <id> --queue-out /tmp/reads.yaml
     python3 tools/country_live_debate.py nl --debate <id> --reads /tmp/reads.yaml --dm
@@ -458,7 +465,53 @@ from a source that publishes them the same day, measured on the live sources on
 | BE | Integraal Verslag (lachambre.be) | the Thursday plenary's record the same evening (8 Oct stamped 18:54, 1 Oct 19:05, 24 Sep 18:24; 17 Sep reissued 23 Sep) | yes, after the plenary |
 | AT | provisional protocol, speech by speech | the next day or later (NR 28 Sep: sampled speeches all stamped 29 Sep; BR 8 Oct: two of six sampled still unpublished on 10 Oct) | no |
 | PL, BR, PT | questions only | no speech source | no |
+| US (23 Oct 2026) | the Clerk's House Floor Proceedings, clerk.house.gov/floor/<YYYYMMDD>.xml (src/us_live.py) | kept during the sitting, each action within minutes; the record of business and movers, not the words | yes, read for the previous weekday |
+| AU (23 Oct 2026) | Votes and Proceedings proof via HouseLive, live.reps.gov.au/docs/vp/<date> (src/au_live.py) | the evening of the sitting in Canberra, before the 16:45 London read; hour to confirm on 26 Oct | yes, after the sitting; the Senate (aph.gov.au, 403) not read |
+| MX (23 Oct 2026) | none reachable | both chambers' hosts refuse the UK | no |
+| BR Senate (29 Oct 2026) | shorthand notes, legis.senado.leg.br/dadosabertos/taquigrafia/notas/sessao/<id> (and /reuniao/<id> for committees; sittings from /plenario/agenda/dia/<YYYYMMDD>.json), in 4-minute quartos with a stage (etapa) and each speaker's bloc, party and state (src/br_live.py) | **not yet measured**: 28 Oct's sitting (16:24 to 18:52 Brasília) was complete, 37 quartos all etapa 3, by the next afternoon; the Senate did not sit on 29 Oct. Measure at the next sitting | yes, read for the previous weekday; each passage carries its time and stage, and one not at etapa 3 is printed NOT YET REVISED; the Câmara (summaries days later) stays out |
 | IT, ES, HR, SK, HU, Latam | no speech collector | | no |
+
+**More countries (21 October 2026, UK-parity package 10).** Re-measured on the
+evening of Wednesday 21 October 2026, a sitting day, by asking each source for
+that day's record between 23:35 and 00:00 London time. Two more qualify:
+
+| Country | Source | Measured on 21 Oct 2026 | Qualifies |
+|---|---|---|---|
+| IE | the Dáil and Seanad record file on data.oireachtas.ie (src/ie_live.py; the weekly reads the same through the API, tools/ie_debates.py) | the day's Dáil record online with 320 speeches, Last-Modified 19:56 Irish time, last recordedTime 16:50: unrevised, about 3 h behind, re-issued through the day; 20 Oct's revised at 14:30 the next day | yes, during the day (feed only: no live read, as src/country5ca.py has no Irish spec) |
+| IT | Camera stenografico (tools/it_chamber.py) | sitting 730 (09:35 to 20:20) complete, 442 turns, by 00:44 Rome time; 19 and 20 Oct too. Parts during the sitting not yet measured | yes, after the sitting |
+| PL | Sejm API transcripts | 20 Oct's 353 statements listed; none of 21 Oct's by 00:45 Warsaw time | no |
+| EU | EP Open Data speeches | 19 and 20 Oct there, none of 21 Oct by 00:47 Brussels time; the CRE verbatim pages answer an AWS WAF challenge (not worked around) | no |
+| DE | DIP Plenarprotokolle | the next morning at the earliest (14 Oct's PDF stamped 15 Oct 06:22; 15 and 16 Oct's on the 20th and 19th); no sitting this week | no |
+| CA | Commons Hansard XML | the edited Debates, the next day; the same-day "blues" are not published on any public route (ourcommons.ca also answered this laptop 403) | no |
+| PT | Diário da Assembleia | about three weeks behind | no |
+| AT | provisional protocol | unchanged (the Nationalrat did not sit this week) | no |
+
+**Canada on its Senate (22 October 2026, branch `ca-live`).** Re-measured on
+the evening of Wednesday 21 October 2026 (20:00 to 21:30 Ottawa time), every
+route asked through src/robots_guard:
+
+| Source | Measured | Same day? |
+|---|---|---|
+| Journals of the Senate, unrevised (sencanada.ca) | issue 94, 21 Oct, linked from the index by 20:06 Ottawa time; the Senate rose at 15:25. Every item of business, whether debated, the senators who moved in it, every question put and division. Not the words | yes, the same evening |
+| Debates of the Senate (sencanada.ca) | 21 Oct's not in the index at 21:30 Ottawa time; 20 Oct's was | no; read instead of the Journals once out |
+| House Hansard XML, Journals, Status of House Business (www.ourcommons.ca, www.parl.ca) | 403 from the Azure Application Gateway to the laptop and the Mini alike since 21 Oct, robots.txt included; the "blues" are never public | no |
+| ParlVu captions (parlvu.parl.gc.ca) | robots.txt `Disallow: /` | not read |
+| openparliament.ca | a mirror of the edited Hansard; its API's robots.txt disallows us | no |
+
+So Canada qualifies on the Senate alone, through `src/ca_live.py`: the day's
+Debates when they are out, else the Journals (each item of business on our
+ground that was debated or moved, its non-procedural movers as the named
+speakers: a floor, not every speaker). The Senate sits after the 16:45 London
+read (11:45 in Ottawa), so `--all` reads Canada for the previous weekday
+(`country_live.read_date`); `--date` reads any day by hand. No live read:
+src/country5ca.py has no Canadian spec. A House debate never reaches the feed.
+
+Italy's walk (tools/it_chamber.walk_start) used to need a recorded vote in the
+window, and dati.camera.it lists votes days late, so an empty scratch store
+found no sitting at all: it now starts from the newest voted sitting in the
+three weeks before the window and steps forward to the empty pages. The 16:45
+read sees Italy's sitting only once it has ended (as France's); read the day
+again in the evening with `--date`.
 
 **How the day is read.** The country's own collector (`tools/<cc>_chamber.py`)
 fetches and parses, unchanged, into a throwaway in-memory store with the real

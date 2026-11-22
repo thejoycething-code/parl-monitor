@@ -1,0 +1,50 @@
+# Gorete Pereira
+
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
+
+- **Party:** MDB; latest seen in the member list
+- **Constituency or region:** CE
+- **Status:** not on the source's current list
+- **Source id:** `camara-129618`
+
+## Length of service
+
+- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PR (first 8 December 2010, last 12 December 2018); PL (first 22 December 2020, last 20 April 2021); MDB (first 2 February 2026, last 28 April 2026).
+
+## Votes on our ground (7)
+
+Recorded positions (7): “Sim” 7.
+By area (every vote): abortion: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 7.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 21 Oct 2015 | Sim | PR (at the vote) | [Aprovado o Parecer, com Complementação de Voto, mantidos os textos destacados pelas Bancadas do PT (1 de 2), do PSOL, do PSDB, do PT (2 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565882) · bill's areas · party line: Sim | abortion, tier 2 |
+| 20 Oct 2015 | Sim | PR (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 12 Aug 2015 | Sim | PR (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 28 Apr 2015 | Sim | PR (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
+| 25 Mar 2015 | Sim | PR (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
+| 14 Dec 2010 | Sim | PR (at the vote) | [Rejeitada a Subemenda Aglutinativa Global adotada pela Comissão de Finanças e Tributação. Sim: 144; não: 212; abstenção: 5; total: 361.; on…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 8 Dec 2010 | Sim | PR (at the vote) | [Aprovado o Requerimento de Urgência. Sim: 258; não: 98; abstenção: 3; total: 359.; on: PL 2944/2004: Institui normas sobre jogos de bingo e…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+
+## Attendance
+
+- **Plenary**: present at 25 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 1 sitting(s) (not a member), 2026-03-11 to 2026-03-11.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
+## Notes
+
+- Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

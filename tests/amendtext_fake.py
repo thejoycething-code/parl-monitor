@@ -16,6 +16,10 @@ _KEY = re.compile(r"([?&])apikey=[^&]*&?")
 
 
 def norm(url):
+    # The Commons fixtures were captured at /members/ (19 October 2026); the
+    # House's paths became case-sensitive by 8 November and the reader now asks
+    # /Members/, so that segment is matched without regard to case.
+    url = url.replace("ourcommons.ca/Members/", "ourcommons.ca/members/")
     return _KEY.sub(r"\1", url).rstrip("?&")
 
 

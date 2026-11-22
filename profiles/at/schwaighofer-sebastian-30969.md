@@ -1,6 +1,6 @@
 # Schwaighofer Sebastian
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (the group used for derived positions)
 - **Constituency or region:** 5C Lungau/Pinzgau/Pongau (S)
@@ -8,12 +8,27 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 ## Length of service
 
-- Not in the service source read (at-biografien, 17 October 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list): nothing is said about this member's service.
+- Not in the service source read (at-biografien, 14 November 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list): nothing is said about this member's service.
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (395)
+
+DERIVED positions (395, from the group's vote, X5; not recorded per member): “Dafür” 209, “Dagegen” 186.
+By area (every vote): abortion: “Dafür” 8, “Dagegen” 8; assisted dying: “Dafür” 15, “Dagegen” 8; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 46, “Dafür” 36; parental rights and education: “Dafür” 13, “Dagegen” 9; free speech and civil liberties: “Dagegen” 10, “Dafür” 7; religious freedom: “Dafür” 33, “Dagegen” 19; marriage and family: “Dafür” 75, “Dagegen” 75; surrogacy and embryology: “Dafür” 6, “Dagegen” 4; prostitution and trafficking: “Dafür” 7, “Dagegen” 4; organ donation: “Dafür” 4, “Dagegen” 1.
 
 The latest 20:
 
@@ -40,7 +55,7 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+375 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (6)
 
@@ -48,16 +63,30 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Jun 2026 | [Sexuelle Ausbeutung minderjähriger Mädchen durch organisierte Drogenkriminalität - Strafverfolgung, Strafrahmen und aufenthaltsbeendende Ma…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6278) | XXVIII/J/6278 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 24 Apr 2026 | [Sexuelle Ausbeutung minderjähriger Mädchen durch organisierte Drogenkriminalität - Ermittlungsstand, Täterprofil und Schutzmaßnahmen - bean…](https://www.parlament.gv.at/gegenstand/XXVIII/J/5960) | XXVIII/J/5960 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4585) | XXVIII/J/4585 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4584) | XXVIII/J/4584 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4583) | XXVIII/J/4583 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4585) | XXVIII/J/4585 | named on the item (Schriftliche Anfrage) | sex-based rights, marriage and family |
+| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4584) | XXVIII/J/4584 | named on the item (Schriftliche Anfrage) | sex-based rights, marriage and family |
+| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4583) | XXVIII/J/4583 | named on the item (Schriftliche Anfrage) | sex-based rights, marriage and family |
 | 25 Apr 2025 | [gesetzliche Verankerung der Obsorge für unbegleitete Minderjährige (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/M/20) | XXVIII/M/20 | named on the item (Mündliche Anfrage) | marriage and family |
 
-## Committees and groups (8)
+## Committees and groups (11)
 
 - **Committees:** Ausschuss für Arbeit und Soziales (Ersatzmitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Mitglied, since 26 February 2025); Ausschuss für Land- und Forstwirtschaft (Ersatzmitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 26 February 2025); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 24 September 2025); Tourismusausschuss (Mitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Israel (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2024 |  | 1 (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Jugend | Geschäftsführender Bundesobmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | FPÖ Salzburg | Landesparteisekretär | Vermögensvorteile (lit. d) |  |
+
+From the declaration lodged with the the register on 29 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

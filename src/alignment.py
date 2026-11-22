@@ -68,6 +68,39 @@ def anchor_candidates(state, speeches, per_end=CANDIDATES):
     return {"opener": openers, "closer": closers}
 
 
+CLOCKS = ("timecode", "printed")
+
+
+def anchor_groups(state, speeches, per_end=CANDIDATES):
+    """[(clock, {"opener": [...], "closer": [...]})]: anchors that share one of
+    Hansard's clocks first, then the mixed candidates of anchor_candidates().
+
+    22 November 2026, Immigration and Asylum Bill (Report, 17 Nov): Hansard's two
+    clocks disagreed by about 50 s in one sitting -- the contributions' own
+    Timecodes ran 4-27 s ahead of the footage, the printed quarter-hour
+    Timestamps 35-42 s behind. An opener read on one and a closer on the other
+    drifted 73 s apart on a stream that kept perfect time, and the check stopped
+    the cut. Each clock is consistent with itself, so a pair is taken from one
+    clock where the pack records which (" · clock (timecode)" / "(printed)");
+    the DRIFT_S bound then measures the stream, not Hansard."""
+    from src import speechcut
+    groups = []
+    for clock in CLOCKS:
+        rows = sorted(((speechcut._clock_seconds(state, c.get("at")), s["name"], c.get("text") or "")
+                       for s in speeches if not _CHAIR.search(s["name"] or "")
+                       for c in (s.get("contributions") or [])
+                       if c.get("clock") == clock and (c.get("words") or 0) >= 60), key=lambda r: (r[0] is None, r[0] or 0))
+        rows = [r for r in rows if r[0] is not None]
+        if len(rows) < 2:
+            continue
+        head = rows[:per_end]
+        tail = [r for r in reversed(rows[-per_end:]) if r not in head] or [rows[-1]]
+        cand = lambda end, pool: [("%s %s at %s" % (end, r[1], _hms(r[0])), r[0], " ".join(r[2].split()[:25])) for r in pool]
+        groups.append((clock, {"opener": cand("opener", head), "closer": cand("closer", tail)}))
+    groups.append(("mixed", anchor_candidates(state, speeches, per_end)))
+    return groups
+
+
 def anchors(state, speeches):
     """[(label, sitting_seconds, first_25_words)]: the preferred opener and closer."""
     c = anchor_candidates(state, speeches)
@@ -79,7 +112,7 @@ def _hms(s):
 
 
 def measure(pack_dir, ff, whisper_model="small.en", probe=None, log=print):
-    """Probe each anchor and return [(label, expected_s, heard_s or None, offset_s or None)].
+    """Probe each anchor and return [(label, expected_s, heard_s or None, offset_s or None, clock)].
 
     `probe(manifest, start_s, end_s, out_path) -> [(word, start, end)]` with times in
     sitting seconds; the default fetches 180p by HLS segment and transcribes.
@@ -95,26 +128,49 @@ def measure(pack_dir, ff, whisper_model="small.en", probe=None, log=print):
         words = alignclip.transcribe(out, out + ".wav", ff, model_size=whisper_model, words_json=out + ".words.json", log=lambda *_a: None)
         return [(w, s + file_start, e + file_start) for w, s, e in words]
     probe = probe or default_probe
-    results = []
-    for end, cands in anchor_candidates(state, speeches).items():
-        found = None
-        for label, at, head in cands:
+    heard_at = {}
+
+    def hear(label, at, head):
+        """(heard_s or None); each position is probed once however many groups offer it."""
+        if at not in heard_at:
             out = os.path.join(hd, "probe-%d.mp4" % int(at))
             try:
-                words = probe(state.get("manifest"), max(0.0, at - 30.0), at + PROBE_S, out)
-                span = sc.word_span(words, head, min_ratio=0.5) if words else None
+                heard_at[at] = probe(state.get("manifest"), max(0.0, at - 30.0), at + PROBE_S, out) or []
             except Exception as exc:                                    # noqa: BLE001
-                log("  [align] %s: probe failed: %s" % (label, exc)); words, span = [], None
-            if span:
-                heard = words[span[0]][1]
-                found = (label, at, heard, heard - at)
-                log("  [align] %s: heard %+.1fs from Hansard's clock (match %.2f)" % (label, heard - at, span[2]))
-                break
-            log("  [align] %s: first words not heard within the probe%s" % (label, "; trying the next" if label != cands[-1][0] else ""))
+                log("  [align] %s: probe failed: %s" % (label, exc)); heard_at[at] = []
+        words = heard_at[at]
+        span = sc.word_span(words, head, min_ratio=0.5) if words else None
+        got = (words[span[0]][1], span[2]) if span else None
+        if got:
+            log("  [align] %s: heard %+.1fs from Hansard's clock (match %.2f)" % (label, got[0] - at, got[1]))
+        else:
+            log("  [align] %s: first words not heard within the probe" % label)
+        return got[0] if got else None
+
+    def first_heard(cands):
+        for label, at, head in cands:
+            heard = hear(label, at, head)
+            if heard is not None:
+                return (label, at, heard, heard - at)
+        return None
+
+    groups = anchor_groups(state, speeches)
+    for clock, cands in groups:
+        if clock == "mixed":
+            break
+        log("  [align] anchors on Hansard's %s clock" % clock)
+        pair = [first_heard(cands["opener"]), first_heard(cands["closer"])]
+        if all(pair):
+            return [r + (clock,) for r in pair]
+        log("  [align] no %s pair heard at both ends; trying the next" % clock)
+    log("  [align] anchors on either clock (mixed)")
+    results = []
+    for end, cands in groups[-1][1].items():
+        found = first_heard(cands)
         if found:
-            results.append(found)
+            results.append(found + ("mixed",))
         elif cands:
-            results.append((cands[0][0], cands[0][1], None, None))
+            results.append((cands[0][0], cands[0][1], None, None, "mixed"))
     return results
 
 
@@ -139,7 +195,8 @@ def check(pack_dir, ff, whisper_model="small.en", probe=None, log=print, toleran
     if len(offsets) > 1:
         summary += "; drift %.1fs" % drift
     rec = {"measured_at": datetime.datetime.now().isoformat(timespec="seconds"), "ok": ok, "tolerance_s": tolerance, "drift_s": drift,
-           "anchors": [{"label": r[0], "expected_s": r[1], "heard_s": r[2], "offset_s": r[3]} for r in results], "summary": summary}
+           "anchors": [{"label": r[0], "expected_s": r[1], "heard_s": r[2], "offset_s": r[3],
+                        "clock": r[4] if len(r) > 4 else None} for r in results], "summary": summary}
     state["alignment"] = rec
     json.dump(state, open(path, "w"), indent=1)
     if not ok:

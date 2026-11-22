@@ -1,29 +1,37 @@
 # Marco Meloni
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** PD-IDP; latest seen in the member list
 - **Source id:** `S:29490`
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+
+## 5CA placement
+
+- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 15 October 2026).
+- Recorded at votes in the store: PD-IDP (first 24 November 2022, last 11 November 2026).
 
 ## Votes on our ground (59)
 
 Recorded positions (59): “aye” 27, “mission” 21, “abstain” 4, “present” 4, “no” 3.
 By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 23, “mission” 8, “abstain” 1; surrogacy and embryology: “mission” 13, “present” 4, “aye” 3, “abstain” 2, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Jun 2026 | no | PD-IDP (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying |
+| 3 Jun 2026 | no | PD-IDP (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying |
 | 23 Jul 2025 | aye | PD-IDP (at the vote) | [Votazione finale; on: Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti de…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54411.htm) · bill's areas | sex-based rights |
 | 12 Feb 2025 | aye | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (disp.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
@@ -34,9 +42,9 @@ The latest 20:
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Em. 1.9, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Em. 1.8, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Em. 1.7, Lopreiato e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
-| 16 Oct 2024 | no | PD-IDP (at the vote) | [Votazione finale; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · their vote meant: against passing that bill (read by the free session judge) | surrogacy and embryology |
+| 16 Oct 2024 | no | PD-IDP (at the vote) | [Votazione finale; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against passing that bill (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | present | PD-IDP (at the vote) | [Em. 1.0.1, Scalfarotto; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'este…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
-| 16 Oct 2024 | no | PD-IDP (at the vote) | [Articolo 1; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · their vote meant: against approving article 1 of that bill (read by the free session judge) | surrogacy and embryology |
+| 16 Oct 2024 | no | PD-IDP (at the vote) | [Articolo 1; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against approving article 1 of that bill (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | abstain | PD-IDP (at the vote) | [ODG G1.109, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | present | PD-IDP (at the vote) | [ODG G1.108, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Emm. 1.1, 1.2, 1.3, 1.4 e 1.100; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
@@ -48,9 +56,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 349 of 501 recorded vote(s) (103 excused or on leave, 49 present, not voting), 2026-02-04 to 2026-10-15.
+- **Plenary votes** (derived): cast a vote in 428 of 615 recorded vote(s) (135 excused or on leave, 52 present, not voting), 2025-11-26 to 2026-11-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

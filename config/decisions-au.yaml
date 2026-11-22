@@ -1,0 +1,310 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the AUSTRALIA monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Australian campaigner or channel get the Australian edition, or does it stay a DM to Chris alone?"
+    about: "Australian Parliament"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/australia-scope.md:15-16 (\"goes to Christopher alone until it is good\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: five-ca-readings
+    decision: "Are the 11 drafted Australian 5CA readings signed, after the flagged ones (Baby Priya's amendment, uncertain direction; the hate package) are settled?"
+    about: "Baby Priya"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "sign as drafted" on the decisions page, 28 October
+      2026.
+    options:
+      - "sign as drafted"
+      - "amend the flagged ones, then sign"
+      - "strike the uncertain ones"
+    recommended: "amend the flagged ones, then sign"
+    reason: "no automatic sign-off covers Australia; nothing places anyone until then"
+    source: "config/au_stance.yaml:8-13; docs/5ca-au-readings.md:3-7, 69, 78, 86"
+
+  - id: hate-package-area8
+    decision: "Does area 8 (religious freedom) apply to the Combatting Antisemitism, Hate and Extremism package as well as area 7?"
+    about: "Combatting Antisemitism"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "area 7 only" on the decisions page, 28 October
+      2026.
+    options:
+      - "add area 8"
+      - "area 7 only"
+    recommended: "add area 8"
+    reason: "the draft notes offences aimed at preachers"
+    source: "docs/australia-scope.md:734-737; docs/5ca-au-readings.md:78"
+
+  - id: adult-online-safety
+    decision: "Are the adult Online Safety bills (s1487, s1491, s1471) ours, or only the children's?"
+    about: "Online Safety"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "all ours" on the decisions page, 28 October 2026.
+    options:
+      - "all ours"
+      - "children's only"
+    recommended: "all ours"
+    reason: "area 7: privacy and free speech"
+    source: "docs/australia-scope.md:738-739"
+
+  - id: human-rights-bill
+    decision: "Is the Human Rights Bill (r7488, watched for areas 7 and 8) ours?"
+    about: "Human Rights Bill"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "keep" on the decisions page, 28 October 2026.
+    options:
+      - "keep"
+      - "drop"
+    recommended: "keep"
+    reason: "a federal charter bears directly on religious freedom and speech"
+    source: "docs/australia-scope.md:725-730, 740-741"
+
+  - id: watchlist-acts
+    decision: "Are the federal watchlist and its principal Acts list accepted as drafted?"
+    about: "principal Acts"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept" on the decisions page, 28 October 2026.
+    options:
+      - "accept"
+      - "amend by Register ID"
+    recommended: "accept"
+    reason: "it has run since 9 October without a reported miss"
+    source: "docs/australia-scope.md:746-748; config/watchlist-au.yaml:1-2 (\"GROUNDWORK DRAFT\")"
+
+  - id: aph-probe-mini
+    decision: "Is the aph.gov.au probe run from the Mac Mini (steps written, never run)?"
+    about: "aph.gov.au"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it" on the decisions page, 28 October 2026.
+    options:
+      - "run it"
+      - "drop it; the APH email covers it"
+    recommended: "run it"
+    reason: "it is the last untried network"
+    source: "docs/australia-scope.md:73, 486-487; docs/mac-mini.md:108-140"
+
+  - id: api-keys
+    decision: "Are free TheyVoteForYou and OpenAustralia API keys requested?"
+    about: "TheyVoteForYou"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "not now" on the decisions page, 28 October 2026.
+    options:
+      - "request them"
+      - "not now"
+    recommended: "not now"
+    reason: "the record says \"Not needed now\""
+    source: "docs/australia-scope.md:373-378, 744-745"
+
+  - id: reclassify-run
+    decision: "Is AU_RECLASSIFY run once (federal and states) for taxonomy v1.21-v1.30?"
+    about: "reclassif"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
+    options:
+      - "run it once"
+      - "wait"
+    recommended: "run it once"
+    reason: "no run is recorded since v1.20"
+    source: "jobs/au-weekly.sh:14-17, 55-57; docs/australia-scope.md:217"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Australian (English) term list as a native speaker, using the review pack of 20 October?"
+    about: "word list"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/au.md:7; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: edition-dm-only
+    decision: "Who reads the Australia edition?"
+    about: "Australia edition"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-09
+    outcome: "Chris alone: \"Proposed on the US pattern and confirmed by Christopher on 9 October 2026.\""
+    source: "docs/australia-scope.md:11-16"
+
+  - id: aph-request
+    decision: "Is the Parliament's web manager asked for access?"
+    about: "Web Manager"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-09
+    outcome: "Asked: webmanager@aph.gov.au emailed 9 October; still unanswered on 20 October."
+    source: "docs/country-parity-handover.md:1203, 2190"
+
+  - id: states-emails
+    decision: "Are the blocked state parliaments asked for access?"
+    about: "Western Australia"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "\"Email all and explore external ways too\": WA and NT emailed 13 October; Queensland not, a document-host route was found."
+    source: "docs/country-parity-handover.md:1687-1690, 1717-1720"
+
+  - id: states-watchlist
+    decision: "Are the state watchlists and terms accepted?"
+    about: "state watchlist"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "\"Accept the watchlists, apply the terms after measuring\" (v1.23)."
+    source: "docs/australia-states-scope.md:145, 345"
+
+  - id: photos
+    decision: "Are MP photos used though the licence is unclear?"
+    about: "portrait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"use the photos anyway where possible\"."
+    source: "docs/portraits-logos-licences.md:185-188"
+
+  - id: settled-positions-verdicts
+    decision: "Are Australian votes with no signed reading given an automatic verdict?"
+    about: "automatic verdict"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-20
+    outcome: "Yes: \"Apply scores for me based on our settled positions. No human check needed.\""
+    source: "config/settled_positions.yaml:4-5; src/vote_verdicts.py"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

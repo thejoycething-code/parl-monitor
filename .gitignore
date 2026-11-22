@@ -26,6 +26,12 @@ data/parl-monitor.db.download
 data/parl-monitor.db.download.gz
 # A push's VACUUM INTO copy, swapped in before the sha (tools/db_state.py).
 data/parl-monitor.db.vacuum
+# The shard form (tools/store_shards.py): a push's export, a pull's
+# downloads, and the record of what this copy's file hashes to.
+data/parl-monitor.db.shards/
+data/parl-monitor.db.shards-in/
+data/.shard-cache/
+data/.store-local.json
 config/secrets.yaml
 data/pull-logs/
 __pycache__/
@@ -38,8 +44,14 @@ partner_site/.env.local
 # Google service account key: never commit
 config/google-service-account.json
 data/.store-pulled
+# A collect lane's start mark (tools/collect_stage.py, 14 November 2026).
+data/.collect-began
 data/raw/
 data/.raw-pulled
+# What this copy published per raw folder (tools/raw_state.py add-ons).
+data/.raw-index.json
+data/.raw-partial.json
+data/.raw-stat.json*
 # Debate pack footage: large, licensed, local
 data/packs/*/clips/
 # Speech clips, new countries (tools/country_clips.py): source windows and
@@ -59,3 +71,53 @@ data/portraits/*/
 
 # robots.txt last good copies (src/prov_fetch.read_robots): per machine, 24 h max
 data/robots-cache/
+
+# Member profile pages on the staff site (src/country_pages.py, 21 October
+# 2026): ~9,300 pages derived from the committed profiles/<cc>/ Markdown and
+# rebuilt by both deploys (the Monday publish and the Deploy tracker), so the
+# Monday commit of partner_site/ does not carry a second copy of them.
+partner_site/*/members/
+# Politician Profiles (src/politicians.py, 23 October 2026): ~1,600 pages, ~86 MB,
+# built by every deploy and never committed.
+partner_site/politicians/
+# Canada's (src/country_politicians.py, 8 November 2026), built in the deploy the same way.
+partner_site/*/politicians/
+partner_site/*/politicians.html
+# Their shared styles and scripts (tools/wrap_site.py externalise, 10 November 2026), built with them.
+partner_site/assets/
+partner_site/profile-pages.css
+
+# Member photos for the cards (src/member_photos.py, 22 October 2026): the
+# thumbnails live in the raw archive (data/raw/member-photos/, ignored with
+# data/raw/) and the deploy packs them into one file per country, plus the
+# credits page; the manifests data/member-photos/<cc>.json are committed.
+partner_site/member-photos/
+partner_site/photo-credits.html
+
+# Built every deploy (25 Oct 2026): seat pages, prep sheets, pack thumbnails copied from data/packs
+partner_site/constituencies/
+partner_site/constituencies.html
+partner_site/ministers.html
+partner_site/site-index.html
+partner_site/consultations.html
+partner_site/debate-packs/prep/
+partner_site/debate-packs/*.jpg
+partner_site/geo/
+partner_site/councils/
+partner_site/coverage.html
+partner_site/sittings.html
+
+# Built every deploy (26 Oct 2026): the Elections page (tools/make_elections_page.py)
+partner_site/elections.html
+# Early day motions page (src/edms_page.py, 26 Oct 2026): built every deploy
+partner_site/edms.html
+# The Bills section (src/bills_page.py, 26 October 2026), built in every deploy.
+partner_site/bills.html
+partner_site/bills/
+partner_site/statements.html
+partner_site/courts.html
+# The Committees page (src/committees_page.py, 26 Oct 2026): built every deploy
+partner_site/committees.html
+# The MCP's UK, devolved, US, Irish and Australian profiles, rebuilt before each
+# sync by tools/mcp_profiles.py (src/mcp_profiles.py). Never committed.
+data/mcp-profiles/

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:us-119-s-5289-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Senate Judiciary: Business meeting to consider S.5289\, to pr: Right to Worship Act
+CATEGORIES:Freedom of religion
+DESCRIPTION:Read twice and referred to the Committee on the Judiciary.
+URL:https://www.congress.gov/bill/119th-congress/senate-bill/5289
+END:VEVENT
+BEGIN:VEVENT
+UID:us-row-83f4047586-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Business meeting to consider S.5289\, to protect the right to the free exercise of religion\, and the nominations of Lee Philip Rudofsky\, of Arkansas\, to be United States Circuit Judge for the Eighth Circuit
+CATEGORIES:Freedom of religion
+DESCRIPTION:Senate judiciary
+URL:https://www.senate.gov/committees/hearings_meetings.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:us-row-2e2f9e4236-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Business meeting to consider S.69\, to amend the Communications Act of 1934 to address governmental interference in content moderation decisions by providers of interactive computer services\, S.2586
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Senate commerce\, science\, and transportation
+URL:https://www.senate.gov/committees/hearings_meetings.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:us-row-37cdd6654c-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: Legislative Hearing on: H.R. 10307\, "Anaktuvuk Pass Food Security Access Act"\, H.R. 10458\, "Grand Ronde Land Transfer Act of 2026"\, H.R. 10751\, "Tribal Oral Health Sovereignty Act"\, and H.R. 10956
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:House subcommittee on indian and insular affairs
+URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119604
+END:VEVENT
+BEGIN:VEVENT
+UID:us-row-9ddbe50046-20261201@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Federal Scholarship Tax Credit
+CATEGORIES:Parental rights education
+DESCRIPTION:Proposed federal rules on the school scholarship tax credit close for comment on 1 December. They shape how far families can fund school choice\, so parental rights groups should consider responding.
+URL:http://www.regulations.gov/commenton/IRS-2026-1354-0001
+END:VEVENT
+END:VCALENDAR

@@ -1,24 +1,140 @@
 {
+ "ar-codigo-civil-y-comercial-de-la-nacion-ley-26994-dip-4642-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "9bdade5ffe2e7bdd962403e30752f6c59a0462a26ec1b92ff719ac158db5d524",
+  "generated": "2026-10-29",
+  "key": "dip/4642-D-2026",
+  "ready": false,
+  "sha": "3bb9ce055c2c251ec912993d13ba7027c9a66c3cbdba3235fa0dc3d9c86d62db",
+  "title": "CODIGO CIVIL Y COMERCIAL DE LA NACION - LEY 26994 -. MODIFICACIONES SOBRE EMANCIPACION, NULIDAD MATRIMONIAL Y RESPONSABILIDAD PARENTAL."
+ },
+ "ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "68c265990b946dd927cf87ef1f0480ebb13baed14f404543567f27b5e3c81592",
+  "generated": "2026-10-29",
+  "key": "dip/3943-D-2026",
+  "ready": false,
+  "sha": "09a5214cd903545e73158c1bbfe24c60fb489916d52b96f9b446bc660f1b7ab1",
+  "title": "CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE TIPIFICACION DE LA COMPRAVENTA DE NIÑAS Y NIÑOS COMO DELITO AUTONOMO Y COMO MODALIDAD DEL DELITO DE TRATA DE PERSONAS. MODIFICACION DE LA LEY 27146, DE ORGANIZACION Y COMPETENCIA DE LA JUSTICIA FEDERAL Y NACIONAL PENAL."
+ },
+ "ar-establecese-un-marco-normativo-nacional-que-proh-dip-4948-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "78e175d2acaebe79b5b9fdd9d4a548dae416c2f65f87beda1589dd5254a48a44",
+  "generated": "2026-10-29",
+  "key": "dip/4948-D-2026",
+  "ready": false,
+  "sha": "dcc4bbb49a775a1f2492b87bc07601d9ccf25e1540f6481275548af2359ddff9",
+  "title": "ESTABLECESE UN MARCO NORMATIVO NACIONAL QUE PROHIBA EN JURISDICCION FEDERAL LOS ESTABLECIMIENTOS DE EXPLOTACION SEXUAL EN TODAS SUS MODALIDADES."
+ },
  "ar-expresar-beneplacito-por-el-20-aniversario-de-la-dip-5270-d-2026": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f384f21418b4225b543c9fe9e4e0bca909091ace80ce85b569cffffec12dd955",
+  "content": "7b967ceb1a8774e5b7abbad78fc94c3c65097a4e6dc128902f3ceac60395fe59",
   "generated": "2026-10-10",
   "key": "dip/5270-D-2026",
   "ready": false,
-  "sha": "b221aea8f286eb2f428cd64d4bb46888d5aeff1524449fc381bc0d38e0a45735",
+  "sha": "3889162d0d811f2e86b9ea4507980a51eb8963a2ba62b4d3a6d4d9fe30ab1283",
   "title": "EXPRESAR BENEPLACITO POR EL 20° ANIVERSARIO DE LA LEY 26150 DE EDUCACION SEXUAL INTEGRAL (ESI), SANCIONADA EL 4 DE OCTUBRE DE 2006."
+ },
+ "ar-expresar-beneplacito-por-el-comunicado-del-colec-dip-4772-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "bba4d63e06120d080f738812644037e9f53b61cebf90af1a9b0d6dca8ce813a7",
+  "generated": "2026-10-29",
+  "key": "dip/4772-D-2026",
+  "ready": false,
+  "sha": "832a69388f079028c05e8c32a18af192311562f287013ac9e3534e7a7fd2d13f",
+  "title": "EXPRESAR BENEPLACITO POR EL COMUNICADO DEL COLECTIVO ECUMENICO \"SORORIDAD Y FE\" MENIFESTANDO SU RECHAZO A LAS LLAMADAS \"TERAPIAS DE CONVERSION\"."
  },
  "ar-expresar-beneplacito-por-el-vigesimo-aniversario-dip-5342-d-2026": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8d01c42b40162f79ea3b3e6f400540b0e4b813caf42ce9ff4404fc288b55cb4d",
+  "content": "2be2fe7494511ce06fb8662ac5eef6749c0353cbad2220377568b6359d4a744d",
   "generated": "2026-10-10",
   "key": "dip/5342-D-2026",
   "ready": false,
-  "sha": "88ed1da82d8d961ab16c63f5bef00667fa39355ebf93e0a4dcc4a7aa086d7b6f",
+  "sha": "23bd0b18b9ef383e1656db5e60e4b6ca5f98cc557dff48ccdd35e33cddc6a3d2",
   "title": "EXPRESAR BENEPLÁCITO POR EL VIGÉSIMO ANIVERSARIO DE LA SANCIÓN DE LA LEY 26150, DE EDUCACIÓN SEXUAL INTEGRAL, Y EXHORTAR AL PODER EJECUTIVO NACIONAL A GARANTIZAR SU EFECTIVO CUMPLIMIENTO."
+ },
+ "ar-expresar-beneplacito-por-la-adhesion-de-la-repub-dip-4139-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "40e69f15314f4025f97abf75b3faccc9cd0df8f62d75dc9156cac0543c846274",
+  "generated": "2026-10-29",
+  "key": "dip/4139-D-2026",
+  "ready": false,
+  "sha": "906694a9dd60f0a16cda608c6dd9bdc2c40a4f4586780ef7f9417b3509e10cf6",
+  "title": "EXPRESAR BENEPLACITO POR LA ADHESION DE LA REPUBLICA ARGENTINA A LA \"DECLARACION DEL CONSENSO DE GINEBRA SOBRE LA PROMOCION DE LA SALUD DE LA MUJER Y EL FORTALECIMIENTO DE LA FAMILIA\"."
+ },
+ "ar-pedido-de-informes-al-poder-ejecutivo-sobre-dive-dip-4645-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "570f3a6a0b6b7ddc56e515162c78d8f55477f7e942bfd3ea5d4ba34784590142",
+  "generated": "2026-10-29",
+  "key": "dip/4645-D-2026",
+  "ready": false,
+  "sha": "5c2791b20b2acc4a49d024f5b2c2703117e731dbedc972cce9d3c94942cace55",
+  "title": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA INCORPORACION DE LA REPUBLICA ARGENTINA A LA DECLARACION DEL CONSENSO DE GINEBRA SOBRE LA PROMOCION DE LA SALUD DE LA MUJER Y EL FORTALECIMIENTO DE LA FAMILIA."
+ },
+ "ar-regulacion-del-acceso-de-los-ninos-ninas-y-adole-dip-4477-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "fbab1d9eee644b6dc9708ced7554b13905af0f68f2a58e3b768455959afc399a",
+  "generated": "2026-10-29",
+  "key": "dip/4477-D-2026",
+  "ready": false,
+  "sha": "bb5256c8f90f4d08fbed6986d7a767fbd53658bac2cdf1b6decb73de0d5de419",
+  "title": "REGULACION DEL ACCESO DE LOS NIÑOS, NIÑAS Y ADOLESCENTES A LAS REDES SOCIALES. ESTABLECER LA MAYORIA DIGITAL A LOS QUINCE AÑOS."
+ },
+ "ar-reunion-conjunta-hcdn-2026-11-12-9ced7b0155": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "cbd7a5008394694f04220c73a638ac880005e04d44ac2924736e21a0fdd12d7f",
+  "generated": "2026-11-07",
+  "key": "hcdn/2026-11-12/9ced7b0155",
+  "ready": false,
+  "sha": "a418ad75c950cc73e83210cbe09b458ed389d7e9ef500afbaf79cd9e1fc68b7a",
+  "title": "REUNIÓN CONJUNTA"
+ },
+ "ar-reunion-de-la-comision-de-relaciones-exteriores-34551": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "bcc4b610d98f8920c6acac105673266035a500792995f034b231b6201e59b9fd",
+  "generated": "2026-10-21",
+  "key": "34551",
+  "ready": false,
+  "sha": "c371b4cf8b8f6407db6a25ea780b5cb7537d97d1ef2165ad1e998ef8dfdb0dee",
+  "title": "Reunión de la Comisión de Relaciones Exteriores y Culto"
  }
 }

@@ -1,1 +1,49 @@
-{ "version": 2, "public": false, "github": { "enabled": false } }
+{
+  "version": 2,
+  "public": false,
+  "github": {
+    "enabled": false
+  },
+  "redirects": [
+    {
+      "source": "/issues.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/issue-:area.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/de-issues.html",
+      "destination": "/de/",
+      "permanent": false
+    },
+    {
+      "source": "/de-issue-:area.html",
+      "destination": "/de/",
+      "permanent": false
+    },
+    {
+      "source": "/:code/issues.html",
+      "destination": "/:code/",
+      "permanent": false
+    },
+    {
+      "source": "/:code/issue-:area.html",
+      "destination": "/:code/",
+      "permanent": false
+    },
+    {
+      "source": "/uk",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/uk/:path*",
+      "destination": "/:path*",
+      "permanent": false
+    }
+  ]
+}

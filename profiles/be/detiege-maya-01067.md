@@ -1,0 +1,53 @@
+# Detiège Maya
+
+Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Belgium members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `01067`
+
+## Length of service
+
+- **Terms in the source:** legislature 51; legislature 52; legislature 53; legislature 54 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (99)
+
+Recorded positions (99): “yes” 75, “no” 18, “abstain” 6.
+By area (every vote): abortion: “yes” 6, “abstain” 4, “no” 1; assisted dying: “no” 14, “yes” 10, “abstain” 1; gender medicine and children: “yes” 6; sex-based rights: “yes” 11; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 2; religious freedom: “yes” 8, “abstain” 1; marriage and family: “yes” 31, “no” 2, “abstain” 1; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 8; organ donation: “yes” 4.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel betreffende de handel in menselijke organen en betreffende het niet-bestraffingbeginsel voor slachtoffers van mensenhandel (ni…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | prostitution and trafficking, organ donation |
+| 25 Apr 2019 | abstain | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijziging van de wet van 28 mei 2002 be…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 4 Apr 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel betreffende de verandering van de vermelding "uit de echt gescheiden" en "weduwnaar/ weduwe" in de administratieve akten (nieu…](https://www.lachambre.be/doc/PCRI/html/54/ip281x.html) | marriage and family |
+| 14 Nov 2018 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot instemming met het samenwerkingsakkoord van 23 augustus 2018 tussen de Federale Staat, de Vlaamse Gemeenschap, de Franse Ge…](https://www.lachambre.be/doc/PCRI/html/54/ip254x.html) | marriage and family |
+| 4 Oct 2018 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikelen 350 en 351 van het Strafwetbo…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

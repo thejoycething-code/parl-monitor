@@ -1,6 +1,6 @@
 # Denise Loop
 
-Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Germany members](index.md).
+Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Germany members](index.md).
 
 - **Party:** BÜNDNIS 90/DIE GRÜNEN; the Fraktion at the member's latest recorded vote, X6
 - **Constituency or region:** 2 - Nordfriesland - Dithmarschen Nord
@@ -9,25 +9,54 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68710`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “no” 2, “abstain” 1, “yes” 1.
-By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1; marriage and family: “no” 1; surrogacy and embryology: “no” 1.
+Recorded positions (5): “yes” 2, “abstain” 1, “no” 1, “no\_show” 1.
+By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | abstain | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Jul 2026 | [Selbstbestimmung und Versorgungssicherheit bei Geschlechtsinkongruenz gewährleisten](https://dip.bundestag.de/vorgang/-/337917) | 337917 | Antrag: named on the cover with the Fraktion | gender medicine and children, **watched** |
+| 9 Jun 2026 | [Betroffene besser schützen - Menschenhandel und Zwangsprostitution bekämpfen](https://dip.bundestag.de/vorgang/-/336173) | 336173 | Antrag: named on the cover with the Fraktion | prostitution and trafficking, **watched** |
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Aug 2026 | [Verurteilungen seit Verschärfung der Freierbestrafung gemäß § 232a Absatz 6 StGB](https://dip.bundestag.de/vorgang/-/338576) | 338576 | Schriftliche Frage: named by DIP | prostitution and trafficking |
+| 29 Aug 2025 | [Kürzungen im Haushaltsentwurf 2026 im Bereich Menschenhandel](https://dip.bundestag.de/vorgang/-/325621) | 325621 | Schriftliche Frage: named by DIP | prostitution and trafficking |
+| 29 Aug 2025 | [Umsetzung der aktualisierten EU-Richtlinie gegen Menschenhandel](https://dip.bundestag.de/vorgang/-/325618) | 325618 | Schriftliche Frage: named by DIP | prostitution and trafficking |
 
 ## Committees and groups (2)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Tourismus (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied der Ratsversammlung, Stadt Heide |  |  |  |
+|  | Mitglied des Kuratoriums (ab 23.03.2026), Stiftung Lesen |  |  |  |
+|  | Sozialarbeiterin, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Kreis Dithmarschen, Heide |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 24 June 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

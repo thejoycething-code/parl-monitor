@@ -1,0 +1,58 @@
+# François-Michel Lambert
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA605518`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 20 June 2012 to 21 June 2022 (Assemblée nationale; legislature 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); SRC (20 May 2016 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 17 October 2018); LT (18 October 2018 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: ECOLO (first 26 February 2013, last 16 March 2016); SER (first 18 October 2016, last 18 October 2016); LAREM (first 4 July 2017, last 16 October 2018); LT (first 18 October 2018, last 24 February 2022).
+
+## Votes on our ground (19)
+
+Recorded positions (19): “contre” 10, “pour” 8, “abstention” 1.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “abstention” 1, “contre” 1, “pour” 1; sex-based rights: “pour” 3; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 1; religious freedom: “contre” 1; surrogacy and embryology: “pour” 1; organ donation: “contre” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 6 de M. Mbaye à l'article 6 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4368) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 5 de M. Mbaye à l'article 5 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4367) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 4 de M. Mbaye à l'article 4 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4366) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 3 de M. Mbaye à l'article 3 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4365) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 2 de M. Mbaye à l'article 2 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4364) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 1 de M. Mbaye à l'article premier de la proposition de loi visant à garantir le respect éthique du don d'org…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4363) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 8 Apr 2021 | pour | LT (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LT (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 16 Feb 2021 | contre | LT (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 8 Oct 2020 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/2952) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | contre | LT (at the vote) | [l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi visant à renforcer le droit à l'avortement (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2951) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2020 | contre | LT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 28 Jan 2020 | pour | LT (at the vote) | [la proposition de résolution relative à la prise en compte des droits de l'enfant dans les travaux de l'Assemblée nationale (art. 34-1 de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2422) | parental rights and education, tier 2 |
+| 11 Dec 2019 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (texte de la commission mixte paritaire).; on:…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2348) · bill's areas | sex-based rights |
+| 11 Dec 2019 | pour | LT (at the vote) | [l'amendement n° 1 de M. Pradié à l'article 2 quinquies de la proposition de loi visant à agir contre les violences au sein de la famille (t…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2347) · bill's areas | sex-based rights |
+| 15 Oct 2019 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | pour | LT (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 29 Nov 2018 | pour | LT (at the vote) | [l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives ordinaires (première lecture).](https://www.assemblee-nationale.fr/dyn/15/scrutins/1516) · their vote meant: to pass the text “l'ensemble de la proposition de loi relative à l'interdiction des violences éducatives…” as a whole (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 17 Mar 2015 | abstention | ECOLO (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -60,13 +60,17 @@ GP = "XXVIII"
 
 
 def sittings(run):
-    """[(chamber, path, date, title)] of plenary sittings after --since, newest first."""
-    body = json.dumps({"GP_CODE": [GP]})
-    reply = run.client.post_json(PROTOCOLS, body, FEED, "protokolle-" + GP)
+    """[(chamber, path, date, title)] of plenary sittings after --since, newest first.
+    --term (the history backfill, 23 October 2026: Chris, "backfill everyone
+    back to 2010") names an earlier GP in roman numerals (XXIV ...)."""
+    gp = (getattr(run, "term", None) or GP).upper()
+    body = json.dumps({"GP_CODE": [gp]})
+    reply = run.client.post_json(PROTOCOLS, body, FEED, "protokolle-" + gp)
     out = []
     for r in reply.get("rows") or []:
         kind, path, date = r[3], r[1], (r[9] or "")[:10]
-        if kind in CHAMBERS and date > run.since:
+        if kind in CHAMBERS and date > run.since and date <= (getattr(run, "until", None)
+                                                               or "9999"):
             out.append((CHAMBERS[kind], path, date, r[5]))
     return sorted(out, key=lambda s: (s[2], s[1]), reverse=True)
 

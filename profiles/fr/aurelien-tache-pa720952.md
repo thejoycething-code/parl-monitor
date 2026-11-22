@@ -1,6 +1,6 @@
 # Aurélien Taché
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** LFI-NFP; latest seen in the member list
 - **Constituency or region:** Val-d'Oise, circonscription 10
@@ -15,21 +15,30 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 19 May 2020); EDS (20 May 2020 to 16 October 2020); NI (17 October 2020 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 14 October 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 May 2020); EDS (first 26 May 2020, last 16 October 2020); NI (first 20 October 2020, last 23 February 2022); ECOLO (first 12 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 4 November 2026).
 
-## Votes on our ground (21)
+## Votes on our ground (47)
 
-Recorded positions (21): “pour” 18, “contre” 2, “abstention” 1.
-By area (every vote): assisted dying: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 1; marriage and family: “pour” 17, “contre” 1.
+Recorded positions (47): “pour” 33, “contre” 12, “abstention” 2.
+By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “abstention” 1, “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “contre” 1; marriage and family: “pour” 17, “contre” 1; surrogacy and embryology: “pour” 4, “contre” 1; organ donation: “contre” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 37, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Jul 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Jul 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** | assisted dying, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | LFI-NFP (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
@@ -49,11 +58,11 @@ The latest 20:
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [le sous-amendement n° 183 de M. Piquemal à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2725) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 15 de Mme Balage El Mariky et les amendements identiques suivants à l'article 1er A de la proposition de loi visant à renfo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2724) | marriage and family, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 23 September 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 10 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 8 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 8 January 2025)** (on our ground: the study group on racial and religious discrimination); Francophonie (Membre, since 8 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 3 February 2025); Kurdes (Membre, since 8 January 2025); Logement et écoconstruction (Membre, since 8 January 2025); Logement et écoconstruction (Secrétaire, since 4 March 2025); Villes et banlieues (Membre, since 8 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Secrétaire du Bureau, since 6 March 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil supérieur des archives (Membre titulaire, since 6 November 2024).
@@ -73,19 +82,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 66 of 170 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 68 of 175 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 5 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 2 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.
+- **Délégation aux outre-mer**: attended 2 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 8 sitting(s), 2024-10-31 to 2026-10-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2026-06-10.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-06-03 to 2026-11-09.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2025-06-03 to 2025-10-20.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2024-10-31 to 2025-11-07.
 - **Commission des affaires économiques**: attended 4 of 4 sitting(s), 2025-01-13 to 2026-09-22.
-- 9 more body(ies) in the store.
+- 10 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc es --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/es_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 6 proposed, 13 procedural (evidence only), 6 need reading, 26 confirmed (25 automatically). 37 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 6 proposed, 13 procedural (evidence only), 11 need reading, 26 confirmed (25 automatically). 42 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -163,12 +163,22 @@ Counts: 6 proposed, 13 procedural (evidence only), 6 need reading, 26 confirmed 
   - Meaning: **Sí** = to replace the bill reforming the Criminal Code to protect freedom of expression with the alternative text tabled by Vox; **No** = against replacing the bill with Vox's alternative text. _(read by the free session judge)_
 - `congreso-15-185-3` 2026-06-11 Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueb [amendment]: An amendment, an article or one point ('Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto'): which side is ours depends on its text, which the store 
   - Meaning: **Sí** = to adopt amendment 1 to the text “Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `congreso-15-175-2` 2026-04-28 Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los me [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 15/122/000209: CitizenGO's position on 'Toma en consideración de Proposiciones de Ley.' needs a human reading. Add a `bill_directions` l
+  - Meaning: **Sí** = to pass the text “Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la…” as a whole; **No** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `congreso-15-173-2` 2026-04-21 Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la regulación sobre la crioconservac [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 15/122/000267: CitizenGO's position on 'Toma en consideración de Proposiciones de Ley.' needs a human reading. Add a `bill_directions` l
+  - Meaning: **Sí** = to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la regulación…” as a whole; **No** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `congreso-15-171-1` 2026-04-14 Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica sobre la regulación del uso de velos  [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 15/122/000256: CitizenGO's position on 'Toma en consideración de Proposiciones de Ley.' needs a human reading. Add a `bill_directions` l
+  - Meaning: **Sí** = to pass the text “Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica sobre la…” as a whole; **No** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `congreso-15-106-3` 2025-04-10 Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de marzo, reguladora del dere [amendment]: An amendment, an article or one point ('Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de marzo, reguladora del derecho de aso'): which side is ours depends on its text, which the store 
+  - Meaning: **Sí** = to adopt amendment 3 to the text “Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `congreso-15-85-9` 2024-12-12 Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de [amendment]: An amendment, an article or one point ('Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de texto alt'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Vox alternative text keeps the 2015 citizen-security law instead of the reform; effect on assembly and protest freedoms pulls both ways and I could not read the text.
   - Meaning: **Sí** = voted to replace the organic bill on protecting freedoms and citizen security with the alternative text put forward by VOX; **No** = voted against replacing the bill with the VOX alternative text. _(read by the free session judge)_
 - `congreso-15-85-8` 2024-12-12 Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de [amendment]: An amendment, an article or one point ('Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de texto alt'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** PP alternative text keeps the 2015 citizen-security law instead of the reform; effect on assembly and protest freedoms pulls both ways and I could not read the text.
   - Meaning: **Sí** = voted to replace the organic bill on protecting freedoms and citizen security with the alternative text put forward by the People's Party; **No** = voted against replacing the bill with the People's Party alternative text. _(read by the free session judge)_
+- `congreso-15-56-42` 2024-07-23 Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo Parlamentario Popular en el  [amendment]: An amendment, an article or one point ('Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso E'): which side is ours depends on its text, which the store 
+  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas…”) on the text “Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
 
@@ -306,6 +316,7 @@ Counts: 6 proposed, 13 procedural (evidence only), 6 need reading, 26 confirmed 
 
 - `congreso-15-202-1` 2026-09-30 Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para garantizar la correcta implementaci
 - `congreso-15-198-1` 2026-09-16 Proposición no de Ley del Grupo Parlamentario VOX, relativa al cumplimiento del Acuerdo entre el Reino de Espa
+- `congreso-15-197-1` 2026-09-15 Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 5/2005, de 17 de n
 - `congreso-15-196-3` 2026-09-10 Votación del dictamen de la Proposición de Ley sobre concesión de nacionalidad española a las y los saharauis 
 - `congreso-15-196-2` 2026-09-10 Proposición de Ley sobre concesión de nacionalidad española a las y los saharauis nacidos bajo la administraci
 - `congreso-15-196-1` 2026-09-10 Proposición de Ley sobre concesión de nacionalidad española a las y los saharauis nacidos bajo la administraci
@@ -336,16 +347,20 @@ Counts: 6 proposed, 13 procedural (evidence only), 6 need reading, 26 confirmed 
 - `congreso-15-92-2` 2025-02-18 Proposición de Ley del Grupo Parlamentario VOX, de modificación de la Ley 7/1985, de 2 de abril, Reguladora de
 - `congreso-15-91-3` 2025-02-12 Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (Sra. Valido García), sobre la aten
 - `congreso-15-85-6` 2024-12-12 Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre la política que va a desarroll
+- `congreso-15-85-12` 2024-12-12 Proposición de Ley para la mejora de la protección de las personas donantes en vivo de órganos o tejidos para 
 - `congreso-15-67-2` 2024-10-15 Proposición de Ley del Grupo Parlamentario VOX, Orgánica relativa a la modificación del régimen jurídico de la
 - `congreso-15-57-2` 2024-09-10 Proposición de Ley del Grupo Parlamentario VOX, por la que se modifica el artículo 274 del texto refundido de 
+- `congreso-15-56-63` 2024-07-23 Proposición de Ley de los Grupos Parlamentarios Socialista, Plurinacional SUMAR y Mixto, de modificación de la
 - `congreso-15-46-21` 2024-06-13 Votación de la enmienda a la totalidad de texto alternativo a la Proposición de Ley para una regularización ex
+- `congreso-15-41-2` 2024-05-28 Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donante
 - `congreso-15-40-56` 2024-05-23 Acuerdo entre el Reino de España y la República de Guatemala relativo a la regulación y ordenación de los fluj
 - `congreso-15-34-1` 2024-04-09 Proposición de Ley para una regularización extraordinaria para personas extranjeras en España (corresponde al 
+- `congreso-15-21-2` 2024-02-20 Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, Orgánica de reforma de la Ley Orgánica 6/1985,
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 
 - `15/102/000001` against: Proyecto de reforma del artículo 43 de la Constitución: the Government's bill to write abortion into the Constitution. Its title names only the article, so no abortion term can see it. The PP and VOX  (draft)
-- `15/122/000006` with: SUMAR bill reforming the Penal Code for free expression, expected to repeal offences such as offending religious sentiments; it widens speech but strips a protection Spanish Christian groups use. (draft)
+- `15/122/000006` with: SUMAR bill reforming the Penal Code for free expression, expected to repeal offences such as offending religious sentiments; it widens speech but strips a protection Spanish Christian groups use. (confirmed)
 - `15/122/000077` with: PSOE bill amending the Penal Code to criminalise pimping in all its forms, an abolitionist measure against the prostitution trade that CitizenGO supports. (confirmed)
 - `15/162/000252` against: Non-binding PSOE motion for a national pact against hate speech, a framework likely to justify restricting lawful speech, including Christian views on sexuality and family. (confirmed)
 - `15/122/000164` with: VOX bill toughening Penal Code penalties for forced marriage, protecting free consent to marriage and fighting a form of trafficking. (confirmed)

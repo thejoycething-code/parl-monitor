@@ -1,0 +1,22 @@
+# Test fixture for tests/test_vote_briefs.py: the draft readings as
+# config/ie_stance.yaml held them before they were signed on 28 October
+# 2026 (#491), copied from 459109e4b^. The live file is signed and keeps
+# changing; these stay drafts so the tests can check a draft is never
+# rendered, only its status. Do not sign them.
+
+divisions:
+- key: dail/34/2026-06-17/vote_149
+  title: 'Health (Abolition of Three Day Wait Rule) (Amendment) Bill 2026: Second Stage (Resumed) [Private Members]: Question put:'
+  dated: '2026-06-17'
+  result: Carried (Tá 86, Níl 70, Staon 0)
+  lobbies: 'Tá: Sinn Féin 35, Social Democrats 12, Fianna Fáil 12, Fine Gael 11, Labour Party 10, People Before Profit-Solidarity 3, Independent 2, Green Party 1. Níl: Fianna Fáil 30, Fine Gael 23, Independent 12, Independent Ireland 3, Aontú 2.'
+  tellers: 'Tellers: Tá, Deputies Pádraig Mac Lochlainn and David Cullinane; Níl, Deputies Peadar Tóibín and Carol Nolan.'
+  motion: 'Second Stage of the Health (Abolition of Three Day Wait Rule) (Amendment) Bill 2026 (David Cullinane, Sinn Fein): "That the Bill be now read a Second Time." The Bill amends the Health (Regulation of Termination of Pregnancy) Act 2018 to abolish the mandatory three-day wait for an abortion. Deferred division of 16 June, taken 17 June.'
+  aye_means: 'For giving the Bill a Second Reading: abolishing the three-day wait before an abortion.'
+  yea: -2
+  why_yea: Voted to give a Second Reading to the Bill abolishing the three-day wait before an abortion.
+  nay: 2
+  why_nay: Voted against the Bill abolishing the three-day wait before an abortion.
+  flag: 'Carried 86-70 with Fianna Fail (12 Ta, 30 Nil) and Fine Gael (11 Ta, 23 Nil) split: the members this sheet exists to find. Tellers confirm the sides: Ta Mac Lochlainn and Cullinane (SF), Nil Toibin and Nolan.'
+  draft: true
+  drafted: Claude, 9 October 2026

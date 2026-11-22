@@ -67,6 +67,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import db, intel, prov_noise  # noqa: E402
+from src import prov_store as ps  # noqa: E402
 import prov_5ca as p5  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
@@ -92,7 +93,10 @@ PROVINCES = (("ab", "Alberta", "Legislative Assembly of Alberta"),
              ("qc", "Quebec", "Assemblée nationale du Québec"),
              ("nb", "New Brunswick", "Legislative Assembly of New Brunswick"),
              ("nl", "Newfoundland and Labrador", "House of Assembly of Newfoundland and Labrador"),
-             ("ns", "Nova Scotia", "Nova Scotia House of Assembly"))
+             ("ns", "Nova Scotia", "Nova Scotia House of Assembly"),
+             ("yt", "Yukon", "Yukon Legislative Assembly"),
+             ("nt", "Northwest Territories", "Legislative Assembly of the Northwest Territories"),
+             ("nu", "Nunavut", "Legislative Assembly of Nunavut"))
 NAMES = {p: n for p, n, _ in PROVINCES}
 CHAMBER = {p: c for p, _, c in PROVINCES}
 
@@ -175,7 +179,7 @@ def taxonomy_version():
 
 
 def _has_table(conn, name):
-    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                              (name,)).fetchone())
 
 
@@ -365,6 +369,27 @@ def sheet_totals(path):
     return None
 
 
+def automatic_line(verdict):
+    """The Mac Mini's AUTOMATIC verdict on one division, labelled, or None
+    (23 October 2026: Chris, 'Just go for the Mac Mini suggestions'). A
+    signed reading's line (signed_line) always comes first and wins."""
+    if not verdict or verdict.get("side") not in ("yes", "no"):
+        return None
+    return "AUTOMATIC VERDICT, NOT SIGNED OFF ({0}{1}): our side {2}*. {3}".format(
+        verdict.get("basis") or "?", ", " + verdict["confidence"] if verdict.get("confidence") else "",
+        "Yea" if verdict["side"] == "yes" else "Nay",
+        clip(oneline(verdict.get("reason") or ""), 200)).rstrip(". ") + "."
+
+
+def automatic_verdicts(conn):
+    """{division key: verdict}, the provinces' automatic verdicts; {} on any failure."""
+    try:
+        from src import vote_verdicts as vv
+        return vv.automatic(conn, "prov")
+    except Exception:                                   # noqa: BLE001 - the edition stands without
+        return {}
+
+
 def fiveca_headline(prov, entries, bill_entries, names, sheet_dir=None):
     """The province's 5CA in a few lines, from the sheets tools/prov_5ca.py
     has just written (the weekly runs it before this edition): for each area,
@@ -376,9 +401,6 @@ def fiveca_headline(prov, entries, bill_entries, names, sheet_dir=None):
     mine_bills = [e for k, e in bill_entries.items() if k.startswith(prov + "-")]
     confirmed = sum(p5.status(e) == "confirmed" for e in mine)
     confirmed_bills = sum(p5.status(e) == "confirmed" for e in mine_bills)
-    if not confirmed and not confirmed_bills:
-        return ["**5CA:** no signed reading for {0} yet, so nobody is placed; the sheets "
-                "(data/5ca/prov-5ca-{1}-*.csv) are evidence lists.".format(NAMES[prov], prov)]
     parts = []
     for area in sorted(names):
         got = sheet_totals(os.path.join(sheet_dir, "prov-5ca-{0}-{1}.csv".format(
@@ -391,6 +413,16 @@ def fiveca_headline(prov, entries, bill_entries, names, sheet_dir=None):
         parts.append("{0}: {1} (of {2} sitting)".format(names[area], " · ".join(
             "{0} {1}".format("0 (not placed)" if c == "0" else c, tally[c])
             for c in p5.stance.COLUMNS), sitting))
+    if not confirmed and not confirmed_bills:
+        if not parts:
+            return ["**5CA:** no signed reading for {0} yet, so nobody is placed; the sheets "
+                    "(data/5ca/prov-5ca-{1}-*.csv) are evidence lists.".format(NAMES[prov], prov)]
+        # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. The
+        # sheets (tools/prov_5ca.py) place by the automatic verdicts too.
+        return ["**5CA, AUTOMATIC VERDICTS, NOT SIGNED OFF:** no signed reading for {0} yet; "
+                "members are placed only by the Mac Mini's automatic verdicts, at + or - only "
+                "(rows marked [AUTOMATIC] in data/5ca/prov-5ca-{1}-*.csv).".format(
+                    NAMES[prov], prov)] + ["- " + p for p in parts]
     head = "**5CA, signed readings only:** {0} confirmed division reading(s){1}.".format(
         confirmed, ", {0} bill reading(s)".format(confirmed_bills) if confirmed_bills else "")
     if not parts:
@@ -594,7 +626,7 @@ def _rank(score, tier, date):
 
 # --- rendering -----------------------------------------------------------------------
 
-def division_lines(conn, prov, divs, scores, titles, entries, names, mutes=None):
+def division_lines(conn, prov, divs, scores, titles, entries, names, mutes=None, automatic=None):
     ranked = sorted(divs, key=lambda wd: _rank(div_score(wd[1], scores, titles)[0],
                                               wd[1]["tier"], wd[1]["date"]))
     out = []
@@ -618,13 +650,19 @@ def division_lines(conn, prov, divs, scores, titles, entries, names, mutes=None)
             split = party_split(conn, d["division_key"])
             if split:
                 out.append("  Party split (Yea-Nay): {0}.{1}".format(
-                    split, "" if d["positions_ok"] == 1 else
+                    split, (" \\* _One member's vote unknown (the names fall one short of the printed "
+                            "totals); the printed names are trusted._" if ps.is_partial(d["tally_note"]) else "")
+                    if d["positions_ok"] == 1 else
                     " _Names did not account for the printed totals: not trusted, places nobody._"))
         if d["question"] and not bills:
             out.append("  Question: “{0}”".format(clip(d["question"], 220)))
         sl = signed_line(entries.get(d["division_key"]))
         if sl:
             out.append("  " + sl)
+        elif p5.status(entries.get(d["division_key"])) in ("none", "draft", "unread"):
+            al = automatic_line((automatic or {}).get(d["division_key"]))
+            if al:
+                out.append("  " + al)
         if why:
             out.append("  _{0}_".format(oneline(why)))
         out.append("  Areas: {0}.{1}".format(
@@ -744,6 +782,7 @@ def render_edition(conn, today, since=None, stance_path=None, sheet_dir=None, no
     scores = load_scores(conn)
     titles = bill_titles(conn)
     entries, bill_entries = load_signed(stance_path)
+    automatic = automatic_verdicts(conn)   # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'
     mutes = Mutes(conn, stance_path, noise_dir, enabled=mute)
     got = {p: gather(conn, p, since, until, scores, mutes) for p, _, _ in PROVINCES}
     act = [p for p, _, _ in PROVINCES if active(got[p])]
@@ -813,7 +852,7 @@ def render_edition(conn, today, since=None, stance_path=None, sheet_dir=None, no
         if g["divisions"]:
             out += ["**Divisions on our ground ({0})**".format(len(g["divisions"])), ""]
             out += division_lines(conn, p, g["divisions"], scores, titles, entries, names,
-                                  mutes) + [""]
+                                  mutes, automatic) + [""]
         if g["bills"]:
             out += ["**Bills ({0})**".format(len(g["bills"])), ""]
             out += bill_lines(g["bills"], scores, names, mutes) + [""]
@@ -841,15 +880,15 @@ def render_edition(conn, today, since=None, stance_path=None, sheet_dir=None, no
         div, day = latest(conn, p)
         out.append("- **{0}:** store last read {1}; latest division {2}, latest Hansard day {3}.".format(
             NAMES[p], long_date(seen) if seen else "never", long_date(div) if div else "none",
-            long_date(day) if day else "none (no Hansard reader)" if p == "ns" else
             long_date(day) if day else "none"))
     n_scored = len(scores)
     out += ["- **Prince Edward Island:** not collected (Radware CAPTCHA on every inner page, from "
-            "CI too). Yukon, the Northwest Territories and Nunavut are not collected.",
+            "CI too). The Northwest Territories and Nunavut are not collected.",
             "- **Bill stages:** Manitoba, Ontario and Saskatchewan bill pages give the store no "
             "dated stages, so their bills show here only through a division; Nova Scotia's are "
             "dated for the bills read since its build.",
-            "- **Nova Scotia** has divisions and bills but no Hansard speeches reader.",
+            "- **Yukon** (from 9 November 2026) has its roster and divisions; no bills or "
+            "Hansard speeches yet.",
             "- **Fallen bills** are shown the week a province's next session first appears in "
             "the store; a dissolution with no new session yet (Quebec's, for the 5 October 2026 "
             "election) shows when the new legislature's first session is collected.",

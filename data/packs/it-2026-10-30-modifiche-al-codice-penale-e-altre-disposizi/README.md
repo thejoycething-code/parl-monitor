@@ -1,9 +1,7 @@
 # Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso
 
-Debate pack for Italy, debate date 2026-10-30, built 2026-10-10 by
+Debate pack for Italy, debate date 2026-10-30, built 2026-10-24 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
-
-SAMPLE: built from a scoping store; never send.
 
   pack.md       for campaigners, in Italian: the item and its bill, the
                 agenda slot, the votes on the bill and on the topic, likely
@@ -14,7 +12,7 @@ SAMPLE: built from a scoping store; never send.
   members.csv   the members table as a spreadsheet
   pack.json     what was used, for comparing a rebuild
 
-PLACEMENTS: none confirmed on this topic, so nobody is placed (awaiting sign-off in config/it_stance.yaml).
+PLACEMENTS: none confirmed on this topic; members are placed only by AUTOMATIC verdicts from our settled positions, not signed off, at + or - only, marked [AUTOMATIC] (sign-off in config/it_stance.yaml).
 
 Positions are the record's own words. "Broke with their group" is
 arithmetic on the record (a group of three or more voting one way by 60% or

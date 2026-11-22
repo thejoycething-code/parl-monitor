@@ -1,6 +1,6 @@
 # Isabel Fernandes
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PSD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Viseu
@@ -13,17 +13,23 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 5 April 2024 to 4 June 2025 (legislature XVI, XVII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (23 October 2015 to 28 March 2022); PSD (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: PSD (23 October 2015 to 28 March 2022); PSD (26 March 2024 to 13 November 2026).
 
-## Votes on our ground (71)
+## 5CA placement
 
-DERIVED positions (71, from the group's vote, X5; not recorded per member): “Contra” 33, “Abstenção” 20, “A Favor” 18.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 10, “Contra” 2, “A Favor” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “Abstenção” 6, “Contra” 4; free speech and civil liberties: “Contra” 6, “A Favor” 4; religious freedom: “A Favor” 4, “Contra” 3, “Abstenção” 1; marriage and family: “Contra” 12, “A Favor” 3, “Abstenção” 1; prostitution and trafficking: “A Favor” 3, “Abstenção” 2, “Contra” 2.
+Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+
+## Votes on our ground (142)
+
+DERIVED positions (142, from the group's vote, X5; not recorded per member): “Contra” 74, “A Favor” 35, “Abstenção” 33.
+By area (every vote): abortion: “Contra” 17, “A Favor” 2; assisted dying: “Abstenção” 16, “Contra” 6, “A Favor” 3; gender medicine and children: “A Favor” 1; sex-based rights: “A Favor” 3, “Contra” 3, “Abstenção” 1; parental rights and education: “Contra” 8, “Abstenção” 6, “A Favor” 4; free speech and civil liberties: “Contra” 7, “A Favor” 4; religious freedom: “Contra” 7, “A Favor” 4, “Abstenção” 1; marriage and family: “Contra” 24, “A Favor” 6, “Abstenção” 2; surrogacy and embryology: “A Favor” 6, “Contra” 4, “Abstenção” 3; prostitution and trafficking: “Contra” 5, “A Favor” 4, “Abstenção” 4.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Oct 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em ca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) · **watched** · bill's areas · their vote meant: to approve XVII/J/623 (Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006) on the general principle (first stage) (by rule, from the vote's wording and the bill) | surrogacy and embryology |
 | 30 Sep 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pel…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Reforço dos direitos dos docentes do Ensino Particular e Cooperativo (2.º alteração ao Decreto-Lei n.º 152/201…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377229) · bill's areas | parental rights and education |
@@ -42,22 +48,30 @@ The latest 20:
 | 25 Jun 2026 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
-| 19 Jun 2026 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Caminho para a Flexissegurança alterando o Código do Trabalho e o Regime jurídico de proteção social na parent…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356913) · bill's areas | marriage and family |
-| 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Reforça os direitos laborais em matéria de parentalidade, saúde, bem-estar e conciliação da vida profissional,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356911) · bill's areas | marriage and family |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+122 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Oct 2026 | [Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377345) | XVII/J/804 | author | marriage and family |
 | 22 May 2026 | [Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) | XVII/J/623 | author | surrogacy and embryology, **watched** |
 | 6 Mar 2026 | [Altera o regime jurídico de mudança de sexo e de nome próprio no registo civil](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356298) | XVII/J/486 | author | sex-based rights, **watched** |
+| 10 Jul 2024 | [Recomenda ao Governo o reforço da acessibilidade das pessoas com diagnóstico de infertilidade às técnicas de procriação medicamente assisti…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273918) | XVI/R/207 | author | surrogacy and embryology |
+| 10 Jul 2024 | [Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e altera a Lei n.º 32/2006, de 26 de julho](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273917) | XVI/J/206 | author | surrogacy and embryology |
+
+## Committees and groups (6)
+
+- **Committees:** Comissão de Agricultura e Pescas (Suplente, since 26 June 2025); Comissão de Ambiente e Energia (Suplente, since 5 March 2026); Comissão de Saúde (Efetivo, since 26 June 2025).
+- **Inquiries:** Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. (Efetivo, since 19 November 2025).
+- **Other bodies:** Grupo de Trabalho - Audiências (Efetivo, since 2 July 2025); Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Efetivo, since 21 October 2026).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 39 of 40 sitting(s) (1 excused or with a reason given), 2026-05-06 to 2026-10-15.
+- **Plenary**: present at 119 of 128 sitting(s) (9 excused or with a reason given), 2025-06-03 to 2026-10-28.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

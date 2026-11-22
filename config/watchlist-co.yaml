@@ -37,7 +37,15 @@ bills:
       why: "Conscience objection for health professionals (abortion and euthanasia are the live cases since C-055/2022 and C-233/2021). Awaiting first-debate report."}
   "camara/2026/361": {areas: [8],
       why: "Special utility tariff for recognised religious entities. In committee. Its twin 058/2026C was withdrawn."}
+  # --- area 9: marriage and family -------------------------------------------
+  # Added 30 October 2026 for the Colombian 5CA (the Senate's recorded votes,
+  # 2017-2024): the bill's own Senate plenary vote is the only contested one
+  # on our ground in the store.
+  "senado/2023/64": {areas: [9],
+      why: "Divorce by the sole will of either spouse. Passed the Senate plenary 59-11 on 22 November 2023. A measure that weakens marriage in law is against us (config/settled_positions.yaml, area 9)."}
   # --- area 10: surrogacy -----------------------------------------------------
+  "senado/2016/123": {areas: [10],
+      why: "Recognises infertility as a disease and brings its treatment into the health benefits plan (082/2015C in the Cámara). Passed the Senate plenary 75-16 on 20 March 2018. Funding IVF is against us (config/settled_positions.yaml, area 10). Added 30 October 2026."}
   "camara/2026/215": {areas: [10],
       why: "Prohibits surrogacy ('explotación reproductiva mediante maternidad subrogada'). In committee. The Constitutional Court ordered Congress to regulate surrogacy (T-968 of 2009, T-127 of 2024)."}
   "camara/2026/52": {areas: [10, 12],

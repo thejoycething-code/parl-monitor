@@ -33,15 +33,15 @@ Life
 
 ### 🔒 Background / Context
 
-What: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de centros de PMA. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Anúncio (last recorded event: 2026-09-25). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de centros de PMA. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Votação na generalidade (last recorded event: 2026-10-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 75 with us, 110 against, 526 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de centros de PMA (XVII/R/1294)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
-- Stage: Anúncio (2026-09-25)
+- Stage: Votação na generalidade (2026-10-16)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+- 5CA summary: 75 with us, 110 against, 526 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assembleia da República (deputados).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 711; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,13 +91,13 @@ All members of the Assembleia da República (deputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+1. **Vote arithmetic:** 75 with us, 110 against, 526 undecided or with no record (Assembleia da República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-09-25: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de e..., stage 'Anúncio'.
+2026-10-16: the Assembleia da República voted on 'Votação na generalidade:' (?).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Assembleia da República): ++ x0  + x75  0 x526  - x110  -- x0. Targets (Y): 711. The sheet is beside this file: pt-recomenda-ao-governo-o-reforco-das-competencias-xvii-r-1294-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -162,10 +163,13 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the PT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XVII/R/1294`, https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312, areas 10 (surrogacy and embryology).
 - Store takeaway: Projeto de Resolução 1294/XVII; by L
-- Key dates: introduced 2026-09-25; last recorded event 2026-09-25; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-09-25; last recorded event 2026-10-16; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XVII/R/1294`. Add a `bill_directions` line (direction with/against, why) to config/pt_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/1294 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: ar surrogacy and embryology, from CONFIRMED readings only. NO SIGNED READINGS for area 10: 3 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- Recorded votes on the bill (1), newest last:
+  - 2026-10-16 ar 'Votação na generalidade:'  Rejeitado
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Portuguese (Portugal).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -173,3 +177,6 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

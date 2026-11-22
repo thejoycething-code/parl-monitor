@@ -1,6 +1,6 @@
 # Hajko, Jozef
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -12,14 +12,26 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 9, Kresťanskodemokratické hnutie (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: KDH (first 8 December 2023, last 14 April 2026).
+- Recorded at votes in the store: KDH (first 14 November 2023, last 15 April 2026).
 
 ## Votes on our ground (717)
 
 Recorded positions (717): “Z (za)” 244, “0 (neprítomný)” 234, “? (zdržal sa)” 146, “P (proti)” 70, “N (nehlasoval)” 23.
-By area (every vote): abortion: “? (zdržal sa)” 13, “Z (za)” 13, “0 (neprítomný)” 11; gender medicine and children: “Z (za)” 16, “? (zdržal sa)” 9, “P (proti)” 4, “0 (neprítomný)” 2; sex-based rights: “? (zdržal sa)” 13, “0 (neprítomný)” 12, “Z (za)” 12, “P (proti)” 5; parental rights and education: “Z (za)” 73, “? (zdržal sa)” 48, “P (proti)” 13, “0 (neprítomný)” 8; free speech and civil liberties: “P (proti)” 47, “Z (za)” 9, “? (zdržal sa)” 7, “0 (neprítomný)” 2; religious freedom: “Z (za)” 30, “? (zdržal sa)” 17, “P (proti)” 3, “0 (neprítomný)” 2; marriage and family: “0 (neprítomný)” 218, “Z (za)” 183, “? (zdržal sa)” 105, “N (nehlasoval)” 23, “P (proti)” 18; surrogacy and embryology: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “Z (za)” 1; organ donation: “? (zdržal sa)” 11, “Z (za)” 6, “0 (neprítomný)” 1.
+By area (every vote): abortion: “? (zdržal sa)” 13, “Z (za)” 13, “0 (neprítomný)” 11; sex-based rights: “? (zdržal sa)” 13, “0 (neprítomný)” 12, “Z (za)” 12, “P (proti)” 5; parental rights and education: “Z (za)” 73, “? (zdržal sa)” 48, “P (proti)” 13, “0 (neprítomný)” 8; free speech and civil liberties: “P (proti)” 47, “Z (za)” 9, “? (zdržal sa)” 7, “0 (neprítomný)” 2; religious freedom: “Z (za)” 30, “? (zdržal sa)” 17, “P (proti)” 3, “0 (neprítomný)” 2; marriage and family: “0 (neprítomný)” 218, “Z (za)” 183, “? (zdržal sa)” 105, “N (nehlasoval)” 23, “P (proti)” 18; surrogacy and embryology: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “Z (za)” 1; organ donation: “? (zdržal sa)” 11, “Z (za)” 6, “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 319 vote(s): with their party's majority 319, against it 0.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1.
 
 The latest 20:
 

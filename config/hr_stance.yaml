@@ -187,12 +187,13 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "hr-11-214147"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 11/213 (Možemo! bill banning social media accounts under 15 without parental consent with mandator): for rejecting it, with CitizenGO's position."
     why_nay: "Voted Protiv on 11/213 (Možemo! bill banning social media accounts under 15 without parental consent with mandator): against rejecting it, against CitizenGO's position."
-    flag: "The record says a Yes here REJECTS the text; check the question put."
     title: "PRIJEDLOG ZAKONA O DIGITALNOJ ZAŠTITI DJECE, prvo čitanje, P.Z. br. 213 - predlagatelj: Klub zastupnika Možemo!"
     dated: "2026-03-06"
     chamber: "sabor"
@@ -202,6 +203,7 @@ divisions:
     result: "Na 9. sjednici, 6. ožujka 2026. donesen je zaključak da se ne prihvaća Prijedlog zakona (76 glasova \"za\", 44 \"protiv\", 4; Za 76, Protiv 44, Abstain 4"
     lobbies: "Za: HDZ 55, NZ 8, DP 7, HSLS 2, HSU 1, stranka Nezavisni 1, HNS 1, HDS 1. Protiv: SDP 28, Možemo! 10, Centar 2, NPS 1, GLAS 1, DO i SIP 1, Drito 1. Abstain: DOMINO 3, Hrvatski suverenisti 1"
     vote_kind: "inverted"
+    # Checked 28 October 2026: the record's question was the conclusion "da se ne prihvaća Prijedlog zakona" (not to accept the bill), and the sponsors' clubs (SDP, Možemo!) voted Protiv, so Za rejects the text.
     reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). Bill direction on file for 11/213 (CONFIRMED): passing it is AGAINST us -- Možemo! bill banning social media accounts under 15 without parental consent with mandatory age verification, and phones in classes; follows the French minors-online decision as against us. This vote is a vote whose Yes rejects the text (the record says so), so Za is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
@@ -224,7 +226,11 @@ divisions:
     note: "watch: wider Media Agency ownership powers"
 
   - key: "hr-11-214240"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
+    placeable: false
+    reason: "An inquiry into institutional failures on femicide: no CitizenGO stake. Not placeable (Chris, decisions page, 28 October 2026)."
     title: "PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI REZULTIRAJU VELIKIM BROJEM FEMICIDA - predlagatelji: 16 zastupnika u Hrvatskome saboru"
     dated: "2026-03-27"
     chamber: "sabor"
@@ -234,17 +240,17 @@ divisions:
     result: "Odluka nije donesena na 9. sjednici, 27. ožujka 2026. (44 glasa \"za\", 81 \"protiv\").; Za 44, Protiv 81"
     lobbies: "Za: SDP 28, Možemo! 10, Centar 1, NPS 1, GLAS 1, DO i SIP 1, IDS 1, SDSS 1. Protiv: HDZ 55, NZ 8, DP 7, DOMINO 3, HSLS 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, HNS 1, HDS 1, Dario Zurovec - NL 1"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJ'): read the question put, then write yea/nay."
     reasoning: "Area 5 (sex-based rights). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "hr-11-214348"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 11/244 (SDP amendment letting social services order parents of violent under-14s into parenting pr): for rejecting it, with CitizenGO's position."
     why_nay: "Voted Protiv on 11/244 (SDP amendment letting social services order parents of violent under-14s into parenting pr): against rejecting it, against CitizenGO's position."
-    flag: "The record says a Yes here REJECTS the text; check the question put."
     title: "PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a"
     dated: "2026-04-30"
     chamber: "sabor"
@@ -254,6 +260,7 @@ divisions:
     result: "Na 10. sjednici, 30. travnja 2026. donesen je zaključak da se ne prihvaća Prijedlog zakona (78 glasova \"za\", 42 \"protiv\"; Za 78, Protiv 42, Abstain 2"
     lobbies: "Za: HDZ 55, NZ 8, DP 7, HSLS 2, HSU 1, stranka Nezavisni 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1. Protiv: SDP 26, Možemo! 10, Centar 2, IDS 2, GLAS 1, DO i SIP 1. Abstain: Most 2"
     vote_kind: "inverted"
+    # Checked 28 October 2026: the record's question was the conclusion "da se ne prihvaća Prijedlog zakona" (not to accept the bill), and the sponsors' clubs (SDP, Možemo!) voted Protiv, so Za rejects the text.
     reasoning: "Area 9 (marriage and family). Bill direction on file for 11/244 (CONFIRMED): passing it is AGAINST us -- SDP amendment letting social services order parents of violent under-14s into parenting programmes, with fines up to 2,000 euros or partial limits on parental care for refusal; expands state power ove. This vote is a vote whose Yes rejects the text (the record says so), so Za is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 

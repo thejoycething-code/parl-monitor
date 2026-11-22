@@ -1,6 +1,6 @@
 # Del Moral Leal, María Luisa
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Popular en el Congreso; latest seen in the member list
 - **Constituency or region:** Jaén
@@ -16,6 +16,11 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular (30 May 2019 to 24 September 2019); Grupo Parlamentario Popular en el Congreso (18 August 2023 to 28 December 2023).
 
+## 5CA placement
+
+- free speech and civil liberties (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 19 December 2023).
@@ -24,12 +29,14 @@ Group spells, as the source dates them: Grupo Parlamentario Popular (30 May 2019
 
 Recorded positions (2): “No” 2.
 By area (every vote): free speech and civil liberties: “No” 1; prostitution and trafficking: “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 19 Dec 2023 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2023) · their vote meant: to reject taking into consideration the Sumar bill reforming the Criminal Code to protect freedom of expression (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 19 Dec 2023 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2023) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to reject taking into consideration the Sumar bill reforming the Criminal Code to protect freedom of expression (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2023 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Pe…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2023) | prostitution and trafficking, tier 2 |
 
 ## Notes

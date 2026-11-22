@@ -1,14 +1,8 @@
 name: Peru weekly
 on:
-  schedule:
-    # Saturday 17:00 UTC, retry 20:00 UTC (9 October 2026). Lima (UTC-5, no
-    # summer time) sits in plenary Tuesday to Thursday, often past midnight
-    # UTC, and the chambers upload the provisional vote records a day or two
-    # later: Saturday 12:00 in Lima reads the whole week. Clear of every
-    # other workflow's cron: Saturday holds 03:00, 05:00, 05:30, 06:00,
-    # 07:00, 08:00, 09:00, 10:00, 11:00, 14:00, 18:00 and 23:00 only.
-    - cron: "0 17 * * 6"
-    - cron: "0 20 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh pe-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:
@@ -85,13 +79,16 @@ jobs:
     # and every vote record PDF in the two media libraries (55 files, most
     # of them scans with nothing to read). Measured from the laptop: see
     # docs/peru-scope.md. Later weeks read only the files that are new.
-    timeout-minutes: 60
+    timeout-minutes: 70
     env:
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -106,7 +103,10 @@ jobs:
       - name: Fetch the raw archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Members, proyectos and plenary votes (2026-2031)
         # jobs/pe-weekly.sh is shared with the Mac Mini runner. Here it only
         # collects (PE_PUBLISH=false); the two publish steps below run under

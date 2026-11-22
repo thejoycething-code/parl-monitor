@@ -1,0 +1,37 @@
+{
+ "cc": "be",
+ "date": "2026-11-04",
+ "built": "2026-10-31",
+ "sample": false,
+ "subject": "56/1520",
+ "title": "Voorstel tot herziening van de Grondwet, teneinde er de academische vrijheid als grondrecht in te verankeren via de invoeging van een artikel 25bis.",
+ "ids": [
+  "56/1520",
+  "agenda:160015120-6",
+  "agenda:272095083-8"
+ ],
+ "areas": [
+  7
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "160015120-6",
+  "272095083-8"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "CHAMBER",
+  "matched_by": "56/1520"
+ }
+}

@@ -1,12 +1,12 @@
 # CARRASCAL ROJAS MARIA FERNANDA
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** PACTO HISTÓRICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/carrascal rojas maria fernanda`
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -19,6 +19,13 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 19 Aug 2025 | AMPLIACIÓN LICENCIA DE PATERNIDAD | camara/2025/237 | author | abortion, marriage and family |
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 30 Jul 2025 | LEY MUJERES EN JUNTAS DIRECTIVAS | camara/2025/117 | author | sex-based rights |
+|  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Séptima (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

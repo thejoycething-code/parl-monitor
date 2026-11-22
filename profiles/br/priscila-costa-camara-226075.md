@@ -1,6 +1,6 @@
 # Priscila Costa
 
-Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PL; latest seen in the member list
 - **Constituency or region:** CE
@@ -13,9 +13,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Periods:** 30 June 2023 to 27 October 2023 (Câmara dos Deputados; legislature 57; PL)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PL (first 5 July 2023, last 12 August 2026).
+- Recorded at votes in the store: PL (first 5 July 2023, last 14 October 2026).
 
 ## Votes on our ground (5)
 
@@ -29,9 +33,29 @@ Every vote:
 |---|---|---|---|---|
 | 10 Oct 2023 | Sim | PL (at the vote) | [Aprovado o Parecer com Complementação de Voto, com Substitutivo, com o seguinte resultado: 12 votos "Sim", 5 votos "Não". Quórum de votação…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=346155) · **watched** · bill's areas · party line: Sim · their vote meant: to approve the committee's opinion, with a substitute text, on a bill amending the Civil Code to provide for a civil contract of same-sex union (read by the free session judge) | marriage and family, tier 2 |
 | 19 Sep 2023 | Não | PL (at the vote) | [Rejeitado o Requerimento de Retirada de Pauta. Resultado: 1 voto "Sim", 39 votos "Não". Quórum de votação: 40 votos.; on: PEC 5/2023: Acres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 13 Sep 2023 | Sim | PL (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apost…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 13 Sep 2023 | Não | PL (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apostas d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
+| 13 Sep 2023 | Sim | PL (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.”) on the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
+| 13 Sep 2023 | Não | PL (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 1 Aug 2023 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas · party line: Sim | abortion, tier 2 |
+
+## Committees and groups (10)
+
+- **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 12 August 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 17 August 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Cultura (Titular, since 4 November 2026); Comissão de Educação (Suplente, since 12 August 2026); Comissão de Finanças e Tributação (Suplente, since 12 August 2026); Comissão de Saúde (Titular, since 12 August 2026).
+- **Cross-party groups:** Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 6 August 2026); SECRETARIA DA MULHER (Titular, since 6 August 2026).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary**: present at 15 of 16 sitting(s), 2026-08-11 to 2026-11-05.
+- **Comissão de Educação**: attended 1 of 11 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Comissão de Finanças e Tributação**: attended 0 of 6 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-11-04.
+- **Comissão de Saúde**: attended 3 of 4 sitting(s), 2026-08-12 to 2026-11-04.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 0 of 3 sitting(s), 2026-08-12 to 2026-11-04.
+- **Comissão de Cultura**: attended 2 of 2 sitting(s), 2026-11-04 to 2026-11-04.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

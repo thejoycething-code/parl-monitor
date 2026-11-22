@@ -78,6 +78,13 @@ class Unreachable:
     def set_host_throttle(self, host, seconds):
         pass
 
+    def _sleep(self, seconds):
+        """No real waits (20 October 2026): a robots.txt read that answers
+        503 is retried once after ROBOTS_5XX_WAIT (src/prov_fetch.read_robots,
+        which takes the client's own `_sleep` when it has one). Slept for
+        real, that was 10 s of wall time per test for nothing the test
+        asserts; the retry itself, and its verdict, are unchanged."""
+
 
 def quiet_guard(client):
     """The robots-guarded client the treaty body sources use (13 October
@@ -100,7 +107,7 @@ class ForwardLookFailsLoudTests(unittest.TestCase):
 
     def test_every_source_is_could_not_read(self):
         statuses = {c.source: c.status for c in self.got.checks.checks}
-        for source in ("HRC sessions (OHCHR)", "CSW sessions (UN Women)",
+        for source in (un_forward.HRC_SOURCE, "CSW sessions (UN Women)",
                        "UN Journal: Third Committee", "UN Journal: GA plenaries",
                        "PGA letters (un.org/pga)", "docs.un.org GA plenary drafts",
                        "docs.un.org Third Committee drafts", "UPR sessions (UPR Info)",

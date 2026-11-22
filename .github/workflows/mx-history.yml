@@ -1,0 +1,141 @@
+name: Mexico history
+# The Chamber of Deputies' earlier legislatures (13 November 2026: Chris,
+# "Let's do an extra two history runs"): jobs/mx-history-collect.sh, the LXV
+# then the LXIV, each run carrying on where the last stopped. On GitHub
+# because diputados.gob.mx refuses UK addresses, the Mac Mini's too, so the
+# Mini's nightly history drain cannot read Mexico.
+#
+# No schedule. The Mini dispatches it (tools/mini_run.sh mx-history-backfill ->
+# jobs/mx-history-backfill.sh) and holds its lock until this run has published. Up to
+# about an hour of Actions minutes a run: only when Chris asks.
+on:
+  workflow_dispatch:
+    inputs:
+      stage_only:
+        # The Mini's lane asking (tools/github_half.sh, 15 November 2026:
+        # Chris, "Switch both to save-only locking"): collect on a copy with
+        # change capture on and hand the change back as the artifact
+        # "half-stage"; publish and commit nothing. The Mini's save merges it
+        # under its lock. Never by hand.
+        description: "Stage the change for the Mini's save; publish nothing"
+        type: boolean
+        default: false
+      seconds:
+        description: "The collector's clock, all legislatures together"
+        type: string
+        default: "2700"
+      legislatures:
+        description: "Legislatures to read, in order"
+        type: string
+        default: "65 64"
+      shard:
+        # Side by side (15 November 2026: Chris, "Can we run these side by
+        # side"): K/N reads only the votes whose number is K mod N.
+        description: "K/N: this run's share of the votes (empty: all)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash -eo pipefail {0}
+
+# Same group as everything that commits data/: one writer at a time. A
+# stage_only run commits and publishes nothing (the Mini's save does, under
+# its lock), so shards asked by the Mini's lanes run side by side, each in a
+# group of its own.
+concurrency:
+  group: ${{ inputs.stage_only == true && format('mx-history-stage-{0}', inputs.shard) || 'parl-monitor-state' }}
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: ./.github/actions/free-disk
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pyyaml
+      - name: Fetch the store
+        id: fetch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/db_state.py --pull
+      - name: Fetch the raw archive
+        # Today's folder and member-photos (the shared pull rule).
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
+      - name: Change capture (the Mini's lane asked)
+        if: inputs.stage_only == true && steps.fetch.outcome == 'success'
+        run: python3 tools/collect_stage.py begin
+      - name: Earlier legislatures (deputies, iniciativas, votes, positions)
+        if: steps.fetch.outcome == 'success'
+        env:
+          MX_HISTORY_SECONDS: ${{ inputs.seconds }}
+          MX_HISTORY_LEGS: ${{ inputs.legislatures }}
+          MX_HISTORY_SHARD: ${{ inputs.shard }}
+          COLLECT_PHASE: ${{ inputs.stage_only == true && 'collect' || '' }}
+        run: bash jobs/mx-history-collect.sh | tee /tmp/mx-history.log
+      - name: Stage the change for the Mini's save
+        if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'
+        run: python3 tools/collect_stage.py stage --job mx-history-backfill --stage "$RUNNER_TEMP/half-stage"
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'
+        with:
+          name: half-stage
+          path: ${{ runner.temp }}/half-stage
+          retention-days: 3
+          include-hidden-files: true
+      - name: Health summary
+        if: always()
+        run: |
+          {
+            echo "## Mexico history"
+            echo '```'
+            grep -hE "mx-history:|mx-rollcalls:|store:|\[gap\]" /tmp/mx-history.log 2>/dev/null | head -60 || echo "(no summary lines)"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish the raw archive
+        # Before the store: a store that cites payloads the archive lacks is
+        # the worse of the two failures. Merges, never clobbers.
+        if: always() && steps.fetch.outcome == 'success' && inputs.stage_only != true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/raw_state.py --push
+      - name: Publish the store
+        if: always() && steps.fetch.outcome == 'success' && inputs.stage_only != true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/db_state.py --push
+      - name: Commit state
+        if: always() && steps.fetch.outcome == 'success' && inputs.stage_only != true
+        run: |
+          git config user.name "parl-monitor bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Mexico history: $(date -u +%Y-%m-%dT%H:%M)Z"
+          for attempt in 1 2 3 4 5 6; do
+            if git pull --rebase --autostash origin "$(git rev-parse --abbrev-ref HEAD)"; then
+              git push && break
+            else
+              git rebase --abort || true
+              echo "rebase conflict (attempt $attempt)"
+            fi
+            echo "push not landed (attempt $attempt); retrying"
+            sleep $(( attempt * 10 + RANDOM % 10 ))
+          done
+          git fetch -q origin "$(git rev-parse --abbrev-ref HEAD)"
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+            echo "the sidecar commit never reached origin"; exit 1
+          fi

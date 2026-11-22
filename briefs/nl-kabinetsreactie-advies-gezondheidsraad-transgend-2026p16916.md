@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren. Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-10-28). What's next: on the agenda of the Tweede Kamer on 2026-10-28. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 40 with us, 116 against, 257 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren (2026P16916)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
 - Stage: Gepland (2026-10-28)
 - Next date: 2026-10-28
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Tweede Kamer: VVD 85, D66 60, PVV 47, CDA 41, NSC 28, PRO 20, SP 17, GroenLinks-PvdA 12, JA21 11, FVD 11, ChristenUnie 10, BBB 10, GroenLinks 10, PvdA 9, PvdD 8, Groep Markuszower 7, DENK 6, SGP 5, 50PLUS 4, Volt 3, Groep Van Haga 3, Lid Keijzer 1, Fractie Den Haan 1, BIJ1 1, Gündoğan 1, Van Kooten-Arissen 1, Krol 1.
+- 5CA summary: 40 with us, 116 against, 257 undecided or with no record (Tweede Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Tweede Kamer (Kamerleden).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 257; allies (++): 40; firm opponents (--): 116, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Tweede Kamer (Kamerleden).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Tweede Kamer: VVD 85, D66 60, PVV 47, CDA 41, NSC 28, PRO 20, SP 17, GroenLinks-PvdA 12, JA21 11, FVD 11, ChristenUnie 10, BBB 10, GroenLinks 10, PvdA 9, PvdD 8, Groep Markuszower 7, DENK 6, SGP 5, 50PLUS 4, Volt 3, Groep Van Haga 3, Lid Keijzer 1, Fractie Den Haan 1, BIJ1 1, Gündoğan 1, Van Kooten-Arissen 1, Krol 1.
+1. **Vote arithmetic:** 40 with us, 116 against, 257 undecided or with no record (Tweede Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -154,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Tweede Kamer): ++ x40  + x0  0 x257  - x0  -- x116. Targets (Y): 257. The sheet is beside this file: nl-kabinetsreactie-advies-gezondheidsraad-transgend-2026p16916-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -169,6 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-20, latest 2026-10-12; delivery 2026-10-26. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `2026P16916`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P16916 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: tk gender medicine and children, from CONFIRMED readings only. Readings for area 3: 2 signed, 20 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -176,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-15 tools/country_briefs.py drafted every cell
+- 2026-10-19 tools/country_briefs.py refreshed by the builder

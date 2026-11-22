@@ -1,45 +1,53 @@
 # Dijkstra, P.A. (Pia)
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
-- **Party:** D66; latest seen in the member list (the group used for derived positions)
+- **Party:** D66; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `07de26f3-a939-4ae4-b7a5-43f868a665d1`
 
 ## Length of service
 
-- Not in the service source read (nl-fractiezetels, 11 October 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
+- **Last period ended:** 30 March 2021
+- **Periods:** 17 June 2010 to 30 March 2021 (Tweede Kamer; D66)
+- **What the source covers:** every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977). Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (691)
+Group spells, as the source dates them: D66 (17 June 2010 to 30 March 2021).
 
-DERIVED positions (691, from the group's vote, X5; not recorded per member): “Voor” 417, “Tegen” 274.
-By area (every vote): abortion: “Voor” 36, “Tegen” 31; assisted dying: “Voor” 23, “Tegen” 16; gender medicine and children: “Voor” 12, “Tegen” 8; conversion practices: “Voor” 5, “Tegen” 1; sex-based rights: “Voor” 62, “Tegen” 23; parental rights and education: “Voor” 48, “Tegen” 32; free speech and civil liberties: “Voor” 54, “Tegen” 44; religious freedom: “Voor” 53, “Tegen” 35; marriage and family: “Voor” 52, “Tegen” 32; surrogacy and embryology: “Voor” 22, “Tegen” 17; prostitution and trafficking: “Voor” 70, “Tegen” 48; organ donation: “Voor” 7, “Tegen” 2.
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
+## Votes on our ground (38)
+
+DERIVED positions (38, from the group's vote, X5; not recorded per member): “Voor” 25, “Tegen” 13.
+By area (every vote): abortion: “Voor” 8, “Tegen” 4; gender medicine and children: “Voor” 3, “Tegen” 1; conversion practices: “Voor” 1; sex-based rights: “Voor” 3, “Tegen” 1; parental rights and education: “Voor” 3; religious freedom: “Tegen” 6, “Voor” 3; marriage and family: “Voor” 6, “Tegen” 3; organ donation: “Voor” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Gewijzigde motie van het lid Martens-America over gezichtsbedekkende kleding bij demonstraties vaker niet toestaan (t.v.v. 34324-47)](https://www.tweedekamer.nl/zoeken?qry=2026Z22012) | free speech and civil liberties, religious freedom, tier 2 |
-| 13 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Van Baarle over het verbranden van de koran en andere heilige boeken strafbaar stellen](https://www.tweedekamer.nl/zoeken?qry=2026Z21303) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Van Baarle over pro-Palestinademonstraties niet beknotten](https://www.tweedekamer.nl/zoeken?qry=2026Z21301) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Clemminck over een protocol voor het identificeren van personen die worden verdacht van strafbare feiten en het veiligste…](https://www.tweedekamer.nl/zoeken?qry=2026Z21298) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Clemminck over het identificeren en strafrechtelijk aanpakken van alle deelnemers aan snelwegblokkades die aantoonbaar st…](https://www.tweedekamer.nl/zoeken?qry=2026Z21297) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Clemminck over een uitvoeringsplan voor het ondersteunen van benadeelden bij het verhalen van schade door geweld en verni…](https://www.tweedekamer.nl/zoeken?qry=2026Z21296) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Sneller over zorgen voor een verbeterde incidentregistratie](https://www.tweedekamer.nl/zoeken?qry=2026Z21294) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Martens-America over de wijziging van de Wet openbare manifestaties versneld naar de Kamer sturen](https://www.tweedekamer.nl/zoeken?qry=2026Z21292) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Abdi over onderzoeken hoe de veiligheid van journalisten op demonstraties beter beschermd kan worden](https://www.tweedekamer.nl/zoeken?qry=2026Z21290) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Van der Plas over waarborgen dat de bevoegdheid tot bestuurlijke verplaatsing geen vervanging wordt voor strafrechtelijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z21289) · bill's areas | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Van der Plas over bij vernielingen tijdens demonstraties de schade op de veroorzakers verhalen](https://www.tweedekamer.nl/zoeken?qry=2026Z21288) · bill's areas | free speech and civil liberties, tier 2 |
-| 6 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van…](https://www.tweedekamer.nl/zoeken?qry=2026Z21153) · their vote meant: to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 6 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 27 over het schrappen van 'oogmerk' als bestandde…](https://www.tweedekamer.nl/zoeken?qry=2026Z21007) · their vote meant: against adopting that amendment, leaving the definition as the bill had it (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 6 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 24 over het trapsgewijs verhogen van de leeftijd…](https://www.tweedekamer.nl/zoeken?qry=2026Z21006) · their vote meant: against adopting that amendment, leaving the minimum age as the bill had it (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 6 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van de leden Kröger en Vliegenthart over de beschikbaarheid van abortuszorg en noodanticonceptie waarborgen in conflictgebieden](https://www.tweedekamer.nl/zoeken?qry=2026Z20841) · their vote meant: to adopt a motion asking the government to guarantee access to abortion care and emergency contraception in conflict zones, under the foreign trade and aid strategy (read by the free session judge) | abortion, tier 1 |
-| 6 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
-| 6 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: against adopting that motion (read by the free session judge) | parental rights and education, tier 1 |
-| 6 Oct 2026 | Voor (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Clemminck over een representatief vervolgonderzoek naar de samenhang tussen religieuze achtergrond en lhbti-opvattingen o…](https://www.tweedekamer.nl/zoeken?qry=2026Z20616) | sex-based rights, tier 2 |
-| 6 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Motie van het lid Ergin over bij de aanpak van lhbti-discriminatie geen religie of bevolkingsgroep als oorzaak, risicogroep of afzonderlijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z20614) | sex-based rights, tier 2 |
-| 6 Oct 2026 | Tegen (DERIVED) | D66 (group's vote, X5) | [Gewijzigd amendement van het lid Faber ter vervanging van nr. 13 over het behulpzaam zijn bij mensenhandel ongeacht het motief strafbaar st…](https://www.tweedekamer.nl/zoeken?qry=2026Z20581) · their vote meant: against adopting that amendment, leaving the bill's text as it stood (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 10 Mar 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Kuzu en Azarkan over Nederlandse moslims gedurende de Ramadan in staat stellen het gebed te verrichten in de moskee als…](https://www.tweedekamer.nl/zoeken?qry=2021Z04435) | religious freedom, tier 2 |
+| 10 Mar 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Dik-Faber over informeren van wensouders over de consequenties van het gebruik van buitenlandse donoren (t.v.v…](https://www.tweedekamer.nl/zoeken?qry=2021Z04417) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van den Hul en Bergkamp over nader onderzoek naar factoren, risicogroepen, daderkenmerken en verhalen van slachtoffers v…](https://www.tweedekamer.nl/zoeken?qry=2021Z03884) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Van den Hul en Bergkamp over nader onderzoek naar factoren…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Laan-Geselschap over ruimte die bestaat voor experimenten met andere vormen van bekostiging onder…](https://www.tweedekamer.nl/zoeken?qry=2021Z03851) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Stoffer en Van der Graaf over de lessen uit het onderzoek naar misstanden rond adoptie ook ter harte te nemen bij nieuwe…](https://www.tweedekamer.nl/zoeken?qry=2021Z03822) | abortion, marriage and family, tier 2 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Laan-Geselschap en Tellegen over onderzoeken of prenatale screening aangemerkt kan worden als reguliere medische zorg](https://www.tweedekamer.nl/zoeken?qry=2021Z03820) | abortion, tier 2 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van den Berg en Bergkamp over onderzoeken wat de voor- en nadelen zijn van extra kraamzorg bij (zeer) kwetsbare gezinnen](https://www.tweedekamer.nl/zoeken?qry=2021Z03818) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van den Berg en Bergkamp over de integrale geboortezorg nauwgezet monitoren](https://www.tweedekamer.nl/zoeken?qry=2021Z03817) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Ellemeet en Ploumen over afschaffen van de beraadtermijn van 5 dagen voor abortus](https://www.tweedekamer.nl/zoeken?qry=2021Z03816) · their vote meant: to adopt the motion “Motie: Motie van de leden Ellemeet en Ploumen over afschaffen van de beraadtermijn van 5…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van Gerven en Bergkamp over het experiment bekostiging integrale geboortezorg verlengen tot 2023](https://www.tweedekamer.nl/zoeken?qry=2021Z03814) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Gerven over de onderhandelingen omtrent de toeslag voor eerstelijnsverpleegkundigen](https://www.tweedekamer.nl/zoeken?qry=2021Z03813) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Kuiken en Ellemeet over een regeling voor een inkomensgrens voor de eigen bijdrage kraamzorg](https://www.tweedekamer.nl/zoeken?qry=2021Z03812) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Kuiken en Agema over afschaffen van de eigen bijdrage voor de poliklinische bevalling zonder medische indicatie](https://www.tweedekamer.nl/zoeken?qry=2021Z03811) · bill's areas | abortion, tier 2 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Kuiken over anticonceptie opnemen in het basispakket](https://www.tweedekamer.nl/zoeken?qry=2021Z03810) | abortion, tier 2 |
+| 25 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Gerven over per direct een actieteam inschakelen voor het probleem van de wachttijden in de transgenderzorg](https://www.tweedekamer.nl/zoeken?qry=2021Z03809) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Gerven over met kinderartsen in gesprek gaan over de wachttijden in de transgenderzorg](https://www.tweedekamer.nl/zoeken?qry=2021Z03808) · their vote meant: to adopt the motion “Motie: Motie van het lid Van Gerven over met kinderartsen in gesprek gaan over de…” (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bergkamp over in gesprek gaan met de VNG over jongeren met genderissues](https://www.tweedekamer.nl/zoeken?qry=2021Z03806) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Bergkamp over in gesprek gaan met de VNG over jongeren met…” (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bergkamp over evaluatie van de Kwaliteitsstandaard Transgenderzorg Somatisch](https://www.tweedekamer.nl/zoeken?qry=2021Z03804) · their vote meant: to adopt the motion “Motie: Motie van het lid Bergkamp over evaluatie van de Kwaliteitsstandaard…” (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
+| 11 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-671 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

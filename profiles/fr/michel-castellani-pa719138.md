@@ -1,6 +1,6 @@
 # Michel Castellani
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** LIOT; latest seen in the member list
 - **Constituency or region:** Haute-Corse, circonscription 1
@@ -15,31 +15,53 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 17 October 2018); LT (18 October 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LIOT (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LIOT (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 16 October 2026).
+- Recorded at votes in the store: NI (first 4 July 2017, last 3 October 2018); LT (first 18 October 2018, last 24 February 2022); LIOT (first 12 July 2022, last 29 May 2024); LIOT (first 22 October 2024, last 12 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (34)
 
-Recorded positions (8): “abstention” 5, “pour” 2, “contre” 1.
-By area (every vote): assisted dying: “abstention” 4, “pour” 2; free speech and civil liberties: “abstention” 1, “contre” 1.
+Recorded positions (34): “pour” 14, “contre” 11, “abstention” 9.
+By area (every vote): abortion: “pour” 4; assisted dying: “abstention” 4, “pour” 3, “contre” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “contre” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “abstention” 3, “pour” 3; organ donation: “contre” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LIOT (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** | assisted dying, tier 1 |
 | 30 Jun 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 25 Feb 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 27 May 2025 | abstention | LIOT (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** | assisted dying, tier 1 |
-| 27 May 2025 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 27 May 2025 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 30 Jan 2024 | pour | LIOT (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Jun 2023 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 24 Nov 2022 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Feb 2022 | pour | LT (at the vote) | [l'ensemble de la proposition de loi relative au choix du nom issu de la filiation (lecture définitive).; on: Garantir l’égalité et la liber…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4419) · their vote meant: to pass the text “Garantir l’égalité et la liberté dans l’attribution et le choix du nom” as a whole (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 23 Feb 2022 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 6 de M. Mbaye à l'article 6 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4368) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 5 de M. Mbaye à l'article 5 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4367) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 4 de M. Mbaye à l'article 4 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4366) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 3 de M. Mbaye à l'article 3 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4365) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 2 de M. Mbaye à l'article 2 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4364) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | contre | LT (at the vote) | [l'amendement de suppression n° 1 de M. Mbaye à l'article premier de la proposition de loi visant à garantir le respect éthique du don d'org…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4363) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 30 Nov 2021 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4204) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 5 Oct 2021 | pour | LT (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3979) | conversion practices, tier 2 |
+
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 June 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 November 2026).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 31 March 2026); Langues et cultures régionales (Membre, since 24 January 2025); Langues et cultures régionales (Secrétaire, since 12 February 2025); Littoral (Membre, since 28 January 2025); Logement et écoconstruction (Co-Président, since 28 January 2025); Logement et écoconstruction (Membre, since 24 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 5 October 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -59,14 +81,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 116 of 296 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 120 of 319 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-12.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s), 2024-11-06 to 2026-10-13.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 9 sitting(s), 2024-12-02 to 2026-06-03.
 - **Commission des affaires étrangères**: attended 5 of 5 sitting(s), 2025-02-19 to 2026-09-29.
+- **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2026-04-08 to 2026-11-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
-- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-12-03 to 2025-12-03.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 1 of 1 sitting(s), 2026-05-19 to 2026-05-19.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser la gestion du patrimoine immobilier de l’État**: attended 0 of 1 sitting(s), 2026-07-01 to 2026-07-01.

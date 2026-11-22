@@ -1,28 +1,209 @@
 # Brazil 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 8 readings waiting in `config/br_stance.yaml` (0 proposed, 6 procedural, 2 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-08, by rules, no AI call. **This list confirms nothing.** It ranks the 35 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 24 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc br --confirm camara-2351506-95 camara-2310837-8 camara-543252-45 camara-2351506-102 camara-346155-136 camara-2351506-34 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc br --confirm camara-2310837-8 camara-2351506-95 camara-2482078-49 --by 'Christopher Joyce'
 
-## Top 8
+## Top 20
 
-### 1. `camara-543252-60` Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Depu
+### 1. `camara-2482078-57` Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.
 
-- **Why first (44 points):** watched bill PEC 164/2012; split MDB, PSD, PT, UNIÃO (4 against their group); meaning line ready.
-- **When / result:** 2024-11-27; Câmara; approved; Sim 35, Não 15
-- **On:** Dá nova redação ao caput do art. 5º da Constituição Federal.
+- **Why first (95 points):** a vote on the whole text; the last such vote on its bill; watched bill PDL 3/2025; split AVANTE, MDB, PDT, PP and 7 more (22 against their group); meaning line ready.
+- **When / result:** 2025-11-05; Câmara; approved; Sim 317, Não 111, Abstain 2
+- **On:** Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA).
 - **Area:** abortion
-- **Lobbies:** Sim: PL 12, UNIÃO 8, REPUBLICANOS 4, PSD 4, MDB 3, PODE 2, NOVO 1, PT 1. Não: PT 6, PCdoB 2, PSOL 2, UNIÃO 1, PV 1, MDB 1, PSD 1, AVANTE 1
-- Meaning: **Sim** = to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception; **Não** = to reject that committee opinion on the constitutional amendment, so the committee would not adopt the opinion as its position. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou vot'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-543252-60` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-543252-60 --by 'Christopher Joyce'`
+- **Lobbies:** Sim: PL 74, UNIÃO 46, PSD 39, PP 38, REPUBLICANOS 38, MDB 32, PODE 15, PSDB 9, AVANTE 5, NOVO 4, PSB 4, PDT 4, PRD 3, SOLIDARIEDADE 2, PT 2, PV 1, CIDADANIA 1. Não: PT 60, PSOL 13, PSB 9, PCdoB 9, UNIÃO 4, PDT 3, PV 3, PSDB 2, REDE 2, AVANTE 2, REPUBLICANOS 1, PP 1, SOLIDARIEDADE 1, MDB 1. Abstain: 
+- Meaning: **Sim** = to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole; **Não** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for PDL 3/2025, PDL 3/2025: CitizenGO's position on 'Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente 
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for PDL 3/2025, PDL 3/2025: CitizenGO's position on 'Susta o))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-2482078-57` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-2482078-57 --by 'Christopher Joyce'`
 
-### 2. `camara-2351506-95` Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.
+### 2. `camara-2310837-8` Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.
+
+- **Why first (48 points):** amendment-level (lower); watched bill PL 2630/2020; contested: 238-192; split AVANTE, MDB, PATRIOTA, PDT and 9 more (89 against their group); meaning line ready.
+- **When / result:** 2023-04-25; Câmara; approved; Sim 238, Não 192, Abstain 1
+- **On:** Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet.
+- **Area:** free speech and civil liberties
+- Meaning: **Sim** = to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster; **Não** = against granting urgency, so the bill would follow the normal, slower timetable. _(read by the free session judge)_
+- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Vote is an urgency request for the internet regulation bill, not an amendment.)
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2310837-8 --by 'Christopher Joyce'`
+
+### 3. `senado-6147` Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.
+
+- **Why first (46 points):** amendment-level (lower); watched bill PL 2630/2020; contested: 44-32; split CIDADANIA, MDB, PL, PODE and 5 more (16 against their group); meaning line ready.
+- **When / result:** 2020-06-30; Senado; A; Sim 44, Não 32, Abstain 5
+- **On:** Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet.
+- **Area:** free speech and civil liberties
+- **Lobbies:** Sim: PSD 9, MDB 8, PT 6, DEM 5, PP 3, PDT 3, REDE 2, CIDADANIA 2, PL 1, PODE 1, PSDB 1, PROS 1, PSB 1, REPUBLICANOS 1. Não: PODE 9, MDB 4, PSDB 4, PP 3, PSD 3, PROS 2, PSL 2, PSC 1, PL 1, S/Partido 1, CIDADANIA 1, PSB 1. Abstain: MDB 1, PSDB 1
+- Meaning: **Sim** = to adopt amendment 153 to PL 2630/2020 (platform regulation); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados o))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senado-6147` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm senado-6147 --by 'Christopher Joyce'`
+
+### 4. `senado-6148` Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.
+
+- **Why first (46 points):** amendment-level (lower); watched bill PL 2630/2020; contested: 28-41; split CIDADANIA, DEM, MDB, PDT and 5 more (16 against their group); meaning line ready.
+- **When / result:** 2020-06-30; Senado; R; Sim 28, Não 41, Abstain 12
+- **On:** Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet.
+- **Area:** free speech and civil liberties
+- **Lobbies:** Sim: PODE 8, PP 3, MDB 3, PSD 3, PSDB 2, REDE 2, PSL 2, DEM 1, PDT 1, PROS 1, S/Partido 1, CIDADANIA 1. Não: PSD 8, MDB 7, PT 6, DEM 4, PP 3, PL 2, PSDB 2, CIDADANIA 2, PSB 2, PSC 1, PDT 1, PODE 1, PROS 1, REPUBLICANOS 1. Abstain: PSDB 1
+- Meaning: **Sim** = to adopt amendment 142 to PL 2630/2020 (platform regulation); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.'): which side is our))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senado-6148` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm senado-6148 --by 'Christopher Joyce'`
+
+### 5. `camara-534328-180` Mantido o texto. Sim: 227; não: 105; total: 332.
+
+- **Why first (40 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PDT and 7 more (26 against their group); meaning line ready.
+- **When / result:** 2022-05-19; Câmara; Sim 227, Não 105, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted; **Não** = to strike the challenged part out. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Mantido o texto. Sim: 227; não: 105; total: 332.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Mantido o texto. Sim: 227; não: 105; total: 332.'): which side is ours depends on its text, which th))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-180` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-180 --by 'Christopher Joyce'`
+
+### 6. `camara-534328-197` Mantido o texto. Sim: 206; não: 89; total: 295.
+
+- **Why first (39 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PL, PSD and 2 more (19 against their group); meaning line ready.
+- **When / result:** 2022-05-19; Câmara; Sim 206, Não 89, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted; **Não** = to strike the challenged part out. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Mantido o texto. Sim: 206; não: 89; total: 295.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Mantido o texto. Sim: 206; não: 89; total: 295.'): which side is ours depends on its text, which the))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-197` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-197 --by 'Christopher Joyce'`
+
+### 7. `senado-6149` Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.
+
+- **Why first (39 points):** amendment-level (lower); watched bill PL 2630/2020; contested: 40-32; split CIDADANIA, DEM, MDB, PL and 6 more (16 against their group); meaning line quotes the source.
+- **When / result:** 2020-06-30; Senado; A; Sim 40, Não 32, Abstain 9
+- **On:** Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet.
+- **Area:** free speech and civil liberties
+- **Lobbies:** Sim: PSD 9, MDB 8, PT 6, PP 3, DEM 3, PODE 2, PDT 2, CIDADANIA 2, PL 1, PROS 1, PSB 1, REDE 1, REPUBLICANOS 1. Não: PODE 8, PSDB 6, PP 3, MDB 3, PSL 2, PSD 2, PSC 1, DEM 1, REDE 1, PL 1, PROS 1, S/Partido 1, CIDADANIA 1, PSB 1
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de…”) on PL 2630/2020 (platform regulation); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.'): which side is ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senado-6149` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm senado-6149 --by 'Christopher Joyce'`
+
+### 8. `camara-2553457-17` Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.
+
+- **Why first (36 points):** amendment-level (lower); watched bill PDL 3/2025; split AVANTE, PDT, PODE, PP and 5 more (16 against their group); meaning line quotes the source.
+- **When / result:** 2025-11-05; Câmara; approved; Sim 313, Não 119, Abstain 1
+- **On:** Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA).
+- **Area:** abortion
+- **Lobbies:** Sim: PL 75, UNIÃO 45, REPUBLICANOS 41, PSD 41, PP 36, MDB 32, PODE 13, PSDB 9, NOVO 5, AVANTE 5, PRD 4, CIDADANIA 2, SOLIDARIEDADE 2, PSB 2, PDT 1. Não: PT 60, PSOL 13, PSB 12, PCdoB 9, PDT 6, UNIÃO 4, PV 4, PP 3, REDE 2, AVANTE 2, PSDB 1, PRD 1, PODE 1, SOLIDARIEDADE 1. Abstain: PSDB 1
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-2553457-17` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-2553457-17 --by 'Christopher Joyce'`
+
+### 9. `camara-534328-184` Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.
+
+- **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PL, PSC and 4 more (34 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-19; Câmara; rejected; Sim 54, Não 271, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.'): which side is ours depends on))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-184` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-184 --by 'Christopher Joyce'`
+
+### 10. `camara-534328-187` Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.
+
+- **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PDT and 8 more (30 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-19; Câmara; rejected; Sim 111, Não 252, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.'): which side is ours depends o))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-187` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-187 --by 'Christopher Joyce'`
+
+### 11. `camara-534328-190` Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.
+
+- **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PATRIOTA and 6 more (29 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-19; Câmara; rejected; Sim 123, Não 220, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.'): which side is ours depends ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-190` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-190 --by 'Christopher Joyce'`
+
+### 12. `camara-534328-194` Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.
+
+- **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PL, PP and 6 more (40 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-19; Câmara; rejected; Sim 47, Não 283, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.'): which side is ours depends on))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-194` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-194 --by 'Christopher Joyce'`
+
+### 13. `camara-534328-200` Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.
+
+- **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PDT, PL and 4 more (25 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-19; Câmara; rejected; Sim 96, Não 197, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.'): which side is ours depends o))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-200` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-200 --by 'Christopher Joyce'`
+
+### 14. `camara-534328-203` Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.
+
+- **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PDT, PL and 4 more (23 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-19; Câmara; rejected; Sim 99, Não 229, Abstain 1
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.'): which side is ours depends on))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-203` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-203 --by 'Christopher Joyce'`
+
+### 15. `camara-534328-167` Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os des
+
+- **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PL and 8 more (44 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-18; Câmara; approved; Sim 264, Não 144, Abstain 3
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-167` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-167 --by 'Christopher Joyce'`
+
+### 16. `camara-2374400-58` Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.
+
+- **Why first (31 points):** amendment-level (lower); tier 1; contested: 203-164; split CIDADANIA, MDB, PATRIOTA, PDT and 8 more (38 against their group); meaning line quotes the source.
+- **When / result:** 2023-09-13; Câmara; approved; Sim 203, Não 164, Abstain 1
+- **On:** Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric
+- **Area:** gambling and betting
+- **Lobbies:** Sim: PL 69, REPUBLICANOS 34, MDB 29, PSD 26, UNIÃO 14, PSDB 10, PP 7, NOVO 3, PT 3, PODE 3, CIDADANIA 2, SOLIDARIEDADE 1, PDT 1, PATRIOTA 1. Não: PT 44, UNIÃO 33, PP 29, PDT 11, PSB 10, PODE 8, PSOL 7, PCdoB 6, PL 4, AVANTE 4, REDE 1, REPUBLICANOS 1, MDB 1, PATRIOTA 1, SOLIDARIEDADE 1, PSD 1, CIDADA
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.”) on the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…”; **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.'): which side is ours depends o))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-2374400-58` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-2374400-58 --by 'Christopher Joyce'`
+
+### 17. `camara-534328-177` Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.
+
+- **Why first (31 points):** amendment-level (lower); watched bill PL 1338/2022; split CIDADANIA, MDB, PDT, PL and 4 more (16 against their group); meaning line quotes the source.
+- **When / result:** 2022-05-19; Câmara; rejected; Sim 42, Não 231, Abstain 47
+- **On:** Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as
+- **Area:** parental rights and education
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção…”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.'): which side is ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-177` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-177 --by 'Christopher Joyce'`
+
+### 18. `camara-2351506-95` Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.
 
 - **Why first (27 points):** procedural (lower); watched bill PEC 5/2023; split MDB, PDT, PL, PP and 3 more (15 against their group); meaning line ready; this year.
 - **When / result:** 2026-05-28; Câmara; rejected; Sim 102, Não 322, Abstain 2
@@ -34,83 +215,39 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2351506-95 --by 'Christopher Joyce'`
 
-### 3. `camara-346155-112` Aprovado o Parecer com Complementação de Voto, com Substitutivo, com o seguinte resultado: 12 votos "Sim", 5 votos "Não". Quórum de votação:
+### 19. `senado-6797` Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.
 
-- **Why first (25 points):** watched bill PL 580/2007; meaning line ready.
-- **When / result:** 2023-10-10; Câmara; approved; Sim 12, Não 5
-- **On:** Altera a Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, para dispor sobre o contrato civil de união homoafetiva.
-- **Area:** marriage and family
-- **Lobbies:** Sim: PL 7, REPUBLICANOS 2, AVANTE 1, UNIÃO 1, PP 1. Não: PT 2, PSOL 2, PSD 1
-- Meaning: **Sim** = to approve the committee's opinion, with a substitute text, on a bill amending the Civil Code to provide for a civil contract of same-sex union; **Não** = to reject that committee opinion and substitute text on the bill creating a civil contract of same-sex union. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Aprovado o Parecer com Complementação de Voto, com Substitutivo, com o seguinte resultado: 12 votos "Sim", 5 votos "Não"'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Aprovado o Parecer com Complementação de Voto, com Substitutivo, com o seguinte result))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-346155-112` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-346155-112 --by 'Christopher Joyce'`
+- **Why first (27 points):** amendment-level (lower); tier 1; contested: 37-27; split MDB, PODE, PP, PSB and 3 more (13 against their group); meaning line quotes the source.
+- **When / result:** 2023-12-12; Senado; A; Sim 37, Não 27, Abstain 17
+- **On:** Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric
+- **Area:** gambling and betting
+- **Lobbies:** Sim: PL 11, PODE 5, REPUBLICANOS 4, UNIÃO 3, PSD 3, PP 2, PSB 2, PSDB 2, PT 2, NOVO 1, PDT 1, MDB 1. Não: MDB 6, PSD 6, PT 6, PP 3, UNIÃO 2, PSB 2, REDE 1, PODE 1
+- Meaning: **Sim** = to adopt amendment 139 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…”; **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ou))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senado-6797` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm senado-6797 --by 'Christopher Joyce'`
 
-### 4. `camara-2310837-8` Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.
+### 20. `camara-2482078-49` Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.
 
-- **Why first (23 points):** amendment-level (lower); watched bill PL 2630/2020; contested: 238-192; meaning line ready.
-- **When / result:** 2023-04-25; Câmara; approved; Sim 238, Não 192, Abstain 1
-- **On:** Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet.
-- **Area:** free speech and civil liberties
-- Meaning: **Sim** = to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster; **Não** = against granting urgency, so the bill would follow the normal, slower timetable. _(read by the free session judge)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Vote is an urgency request for the internet regulation bill, not an amendment.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2310837-8 --by 'Christopher Joyce'`
-
-### 5. `camara-543252-45` Rejeitado o Requerimento de Retirada de Pauta. Resultado: 13 votos "Sim", 34 votos "Não". Quórum de votação: 47 votos e 1 obstrução.
-
-- **Why first (7 points):** procedural (lower); watched bill PEC 164/2012; split MDB, UNIÃO (2 against their group); meaning line ready.
-- **When / result:** 2024-11-13; Câmara; rejected; Sim 13, Não 34
-- **On:** Dá nova redação ao caput do art. 5º da Constituição Federal.
+- **Why first (25 points):** procedural (lower); watched bill PDL 3/2025; split AVANTE, MDB, PDT, PL and 7 more (24 against their group); meaning line ready.
+- **When / result:** 2025-11-05; Câmara; rejected; Sim 124, Não 297, Abstain 1
+- **On:** Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA).
 - **Area:** abortion
-- **Lobbies:** Sim: PT 5, PCdoB 2, PSOL 2, UNIÃO 1, PV 1, MDB 1, AVANTE 1. Não: PL 13, UNIÃO 7, REPUBLICANOS 4, PP 4, MDB 2, PODE 2, PSD 2
-- Meaning: **Sim** = to approve a procedural request (requerimento) on PEC 164/2012 (inviolability of the right to life from conception, in the head of art. 5); **Não** = against the request. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Procedural (Rejeitado o Requerimento de Retirada de Pauta. Resultado: 13 votos "Sim", 34 votos "Não". Quórum de votação: 47 votos e ): it decides the timetable )
+- **Lobbies:** Sim: PT 61, PSOL 13, PSB 11, PCdoB 9, PP 5, PDT 5, UNIÃO 5, PV 4, PSDB 2, PL 2, REDE 2, PSD 1, PRD 1, MDB 1, SOLIDARIEDADE 1, AVANTE 1. Não: PL 68, UNIÃO 45, REPUBLICANOS 38, PSD 36, MDB 34, PP 30, PODE 15, PSDB 9, NOVO 5, AVANTE 5, PRD 3, PDT 3, CIDADANIA 2, SOLIDARIEDADE 2, PSB 2
+- Meaning: **Sim** = to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape); **Não** = against the request. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** procedural: evidence only, places nobody (Procedural (Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.): it decides the timetable or the handling, not the substance, so neither lobby tells memb)
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-543252-45 --by 'Christopher Joyce'`
-
-### 6. `camara-2351506-102` Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.
-
-- **Why first (0 points):** procedural (lower); watched bill PEC 5/2023; near-unanimous (467-4, lower); split PCdoB, PDT, PSB (3 against their group); meaning line ready; this year.
-- **When / result:** 2026-05-28; Câmara; approved; Sim 467, Não 4, Abstain 2
-- **On:** Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.
-- **Area:** religious freedom
-- **Lobbies:** Sim: PL 96, PT 56, PSD 46, UNIÃO 44, REPUBLICANOS 40, PP 37, MDB 32, PODE 26, PSDB 18, PSB 15, PSOL 12, PCdoB 10, PDT 7, SOLIDARIEDADE 6, PV 6, AVANTE 5, NOVO 4, REDE 3, CIDADANIA 2, PRD 2. Não: MISSÃO 1, PCdoB 1, PDT 1, PSB 1. Abstain: PSB 1
-- Meaning: **Sim** = to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance; **Não** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Procedural (Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.): it decides the timetable or the handling, not the substance, so neither lobby )
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2351506-102 --by 'Christopher Joyce'`
-
-### 7. `camara-346155-136` Rejeitado o Requerimento de Retirada de Pauta. Resultado: 2 votos "Sim", 9 votos "Não". Quórum de votação: 11 votos.
-
-- **Why first (-5 points):** procedural (lower); watched bill PL 580/2007; meaning line ready.
-- **When / result:** 2024-08-13; Câmara; rejected; Sim 2, Não 9
-- **On:** Altera a Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, para dispor sobre o contrato civil de união homoafetiva.
-- **Area:** marriage and family
-- **Lobbies:** Sim: PL 2. Não: PT 4, PSOL 4, PCdoB 1
-- Meaning: **Sim** = to approve a procedural request (requerimento) on PL 580/2007 (Civil contract of 'união homoafetiva'; PL 5167/2009 was attached to it); **Não** = against the request. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Procedural (Rejeitado o Requerimento de Retirada de Pauta. Resultado: 2 votos "Sim", 9 votos "Não". Quórum de votação: 11 votos.): it decides the timetable or t)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-346155-136 --by 'Christopher Joyce'`
-
-### 8. `camara-2351506-34` Rejeitado o Requerimento de Retirada de Pauta. Resultado: 1 voto "Sim", 39 votos "Não". Quórum de votação: 40 votos.
-
-- **Why first (-17 points):** procedural (lower); watched bill PEC 5/2023; near-unanimous (1-39, lower); split PSOL (1 against their group); meaning line ready.
-- **When / result:** 2023-09-19; Câmara; rejected; Sim 1, Não 39
-- **On:** Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.
-- **Area:** religious freedom
-- **Lobbies:** Sim: PSOL 1. Não: PL 12, PT 6, UNIÃO 4, REPUBLICANOS 4, MDB 3, PSD 3, NOVO 2, PP 1, PSB 1, PODE 1, PSOL 1, AVANTE 1
-- Meaning: **Sim** = to approve a procedural request (requerimento) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)); **Não** = against the request. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Procedural (Rejeitado o Requerimento de Retirada de Pauta. Resultado: 1 voto "Sim", 39 votos "Não". Quórum de votação: 40 votos.): it decides the timetable or t)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2351506-34 --by 'Christopher Joyce'`
+- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2482078-49 --by 'Christopher Joyce'`
 
 ## By area (rank in the whole list)
 
-- **abortion** (2 waiting): #1 `camara-543252-60` 2024-11-27, 44 pts; #5 `camara-543252-45` 2024-11-13, 7 pts
-- **free speech and civil liberties** (1 waiting): #4 `camara-2310837-8` 2023-04-25, 23 pts
-- **religious freedom** (3 waiting): #2 `camara-2351506-95` 2026-05-28, 27 pts; #6 `camara-2351506-102` 2026-05-28, 0 pts; #8 `camara-2351506-34` 2023-09-19, -17 pts
-- **marriage and family** (2 waiting): #3 `camara-346155-112` 2023-10-10, 25 pts; #7 `camara-346155-136` 2024-08-13, -5 pts
+- **abortion** (6 waiting): #1 `camara-2482078-57` 2025-11-05, 95 pts; #8 `camara-2553457-17` 2025-11-05, 36 pts; #20 `camara-2482078-49` 2025-11-05, 25 pts
+- **parental rights and education** (12 waiting): #5 `camara-534328-180` 2022-05-19, 40 pts; #6 `camara-534328-197` 2022-05-19, 39 pts; #9 `camara-534328-184` 2022-05-19, 33 pts
+- **free speech and civil liberties** (4 waiting): #2 `camara-2310837-8` 2023-04-25, 48 pts; #3 `senado-6147` 2020-06-30, 46 pts; #4 `senado-6148` 2020-06-30, 46 pts
+- **religious freedom** (4 waiting): #18 `camara-2351506-95` 2026-05-28, 27 pts; #30 `camara-2351506-102` 2026-05-28, 0 pts; #34 `camara-2351506-34` 2023-09-19, -17 pts
+- **marriage and family** (4 waiting): #22 `camara-346155-112` 2023-10-10, 25 pts; #27 `senado-4758` 2010-07-07, 12 pts; #28 `camara-597005-101` 2015-09-24, 8 pts
+- **prostitution and trafficking** (1 waiting): #33 `senado-5692` 2017-04-19, -10 pts
+- **gambling and betting** (4 waiting): #16 `camara-2374400-58` 2023-09-13, 31 pts; #19 `senado-6797` 2023-12-12, 27 pts; #23 `camara-15460-176` 2022-02-24, 23 pts
 
 ## How the points work
 

@@ -1,6 +1,6 @@
 # Félix Bugueño Sotelo
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** FA; latest seen in the member list
 - **Source id:** `D-1114`
@@ -17,15 +17,22 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - FA (Frente Amplio): 3 July 2024 to 10 March 2026 (the Cámara's militancias)
 - FA (Frente Amplio): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (99)
+## Votes on our ground (106)
 
-Recorded positions (99): “Afirmativo” 85, “En Contra” 8, “Abstención” 4, “No Vota” 2.
-By area (every vote): gender medicine and children: “Abstención” 2, “Afirmativo” 2, “En Contra” 2, “No Vota” 1; sex-based rights: “Afirmativo” 10, “En Contra” 4; parental rights and education: “Afirmativo” 57, “En Contra” 3; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1, “No Vota” 1; marriage and family: “Afirmativo” 4, “Abstención” 1, “En Contra” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 11, “Abstención” 1, “En Contra” 1.
+Recorded positions (106): “Afirmativo” 91, “En Contra” 8, “Abstención” 5, “No Vota” 2.
+By area (every vote): gender medicine and children: “Abstención” 2, “Afirmativo” 2, “En Contra” 2, “No Vota” 1; sex-based rights: “Afirmativo” 12, “En Contra” 4; parental rights and education: “Afirmativo” 57, “En Contra” 3; free speech and civil liberties: “Afirmativo” 2, “Abstención” 1, “En Contra” 1, “No Vota” 1; religious freedom: “Afirmativo” 1; marriage and family: “Afirmativo” 6, “Abstención” 1, “En Contra” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 11, “Abstención” 1, “En Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 99 vote(s): with their party's majority 98, against it 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Nov 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al t… | marriage and family, tier 1 |
+| 10 Nov 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 07 - Cap 02 - Prog 01 Indicación Para incorporar una glosa X nueva a la Partida 0… | sex-based rights, tier 2 |
+| 10 Nov 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 03 - Cap 01 - Prog 01 - Sub 21 Para incorporar una glosa X nueva a la Partida 03,… | sex-based rights, tier 2 |
+| 27 Oct 2026 | Abstención | FA (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
+| 20 Oct 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | Abstención | FA (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | No Vota | FA (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
@@ -41,17 +48,12 @@ The latest 20:
 | 16 Jun 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 16857-07 Indicación de la diputada Urrutia y del diputado Salinas que reemplaza íntegramente los artículos 1 y 2 del proyecto. | prostitution and trafficking |
 | 16 Jun 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 16857-07 | prostitution and trafficking |
 | 21 Apr 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18156-04 Artículo transitorio nuevo propuesto por la indicación renovada, del siguiente tenor: “Artículo transitorio.- Dentro de… | parental rights and education, tier 2 |
-| 21 Apr 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
-| 21 Apr 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… | parental rights and education, tier 2 |
-| 21 Apr 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
-| 26 Jan 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 94 of 98 sitting(s) (3 excused or with a reason given), 2026-01-05 to 2026-10-07.
+- **Plenary**: present at 108 of 112 sitting(s) (3 excused or with a reason given), 2026-01-05 to 2026-11-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

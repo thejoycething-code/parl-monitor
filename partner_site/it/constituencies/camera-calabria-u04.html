@@ -1,0 +1,288 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vibo Valentia · Italy · Constituencies</title><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+
+.cs-bar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; background:#fff; border-radius:14px; box-shadow:0 1px 3px #2B2F3314; padding:.55rem .7rem; margin-bottom:.75rem; }
+.cs-bar input, .cs-bar select { font:500 .86rem Roboto, sans-serif; border:1.5px solid #D6E4FD; border-radius:999px; padding:.45rem .9rem; background:#fff; }
+.cs-qw { position:relative; flex:1; min-width:14rem; display:flex; } .cs-qw input { flex:1; width:100%; }
+.cs-sug { position:absolute; top:calc(100% + 4px); left:0; right:0; background:#fff; border-radius:12px; box-shadow:0 8px 24px #0002; z-index:1000; overflow:hidden; }
+.cs-sug button { display:grid; width:100%; text-align:left; border:0; background:none; padding:.5rem .8rem; cursor:pointer; font:500 .86rem Roboto, sans-serif; color:#20242a; }
+.cs-sug button:hover, .cs-sug button:first-child { background:#F4F7FC; } .cs-sug small { color:#8A9097; font-size:.74rem; }
+.cs-seg { display:inline-flex; background:#EEF1F6; border-radius:999px; padding:3px; gap:2px; }
+.cs-seg button { border:0; background:none; font:700 .8rem Roboto, sans-serif; color:#5F6670; padding:.42rem .75rem; border-radius:999px; cursor:pointer; }
+.cs-seg button.on { background:#fff; color:#4285f4; box-shadow:0 1px 2px #0002; }
+.cs-tot { background:#fff; border-radius:14px; box-shadow:0 1px 3px #2B2F3314; padding:.65rem .8rem; margin-bottom:.75rem; display:grid; gap:.45rem; }
+.cs-tot .h { display:flex; gap:.6rem; align-items:baseline; flex-wrap:wrap; } .cs-tot .h b { font:900 1rem Roboto, sans-serif; } .cs-tot .h span { color:#8A9097; font-size:.8rem; }
+.cs-hemiw { display:grid; grid-template-columns:15rem minmax(0,1fr); gap:1rem; align-items:center; } .cs-hemi { width:100%; display:block; }
+@media (max-width: 700px) { .cs-hemiw { grid-template-columns:1fr; } .cs-hemi { max-width:15rem; } }
+.cs-chips { display:flex; flex-wrap:wrap; gap:.4rem; } .cs-chips span { display:inline-flex; gap:.4rem; align-items:center; padding:.25rem .6rem; border-radius:999px; background:#F4F7FC; font-size:.82rem; }
+.cs-chips i { width:.6rem; height:.6rem; border-radius:2px; display:inline-block; }
+.cs-mapwrap { display:grid; grid-template-columns:minmax(0,1fr) 19rem; gap:.75rem; margin-bottom:1rem; }
+#cs-map { height:38rem; border-radius:14px; background:#dbe7f3; }
+.cs-leg { display:flex; flex-wrap:wrap; gap:.75rem; font-size:.76rem; color:#5F6670; margin-top:.4rem; } .cs-leg i { display:inline-block; width:.62rem; height:.62rem; border-radius:2px; margin-right:.3rem; vertical-align:-1px; }
+.cs-panel { background:#fff; border-radius:14px; box-shadow:0 1px 3px #2B2F3314; padding:.85rem; display:grid; gap:.5rem; align-content:start; font-size:.84rem; max-height:38rem; overflow:auto; }
+.cs-panel h3 { margin:0; font:900 1.05rem Roboto, sans-serif; } .cs-mu { color:#8A9097; } .cs-panel a { color:#2F6FE0; font-weight:700; text-decoration:none; }
+.cs-lvl { font:700 .64rem Roboto, sans-serif; letter-spacing:.1em; color:#8A9097; text-transform:uppercase; margin-top:.25rem; }
+.cs-who { display:grid; grid-template-columns:2.4rem minmax(0,1fr) auto; gap:.6rem; align-items:center; }
+.cs-av { width:2.4rem; height:2.4rem; border-radius:50%; display:grid; place-items:center; color:#fff; font:900 .8rem Roboto, sans-serif; text-shadow:0 0 2px #0006; }
+.cs-av { overflow:hidden; } .cs-av img, .cs-av2 img { width:100%; height:100%; object-fit:cover; display:block; }
+.cs-av2 { width:1.7rem; height:1.7rem; border-radius:50%; display:grid; place-items:center; color:#fff; font:900 .62rem Roboto, sans-serif; overflow:hidden; text-shadow:0 0 2px #0006; flex:none; }
+.cs-rp2 { display:grid; grid-template-columns:1.7rem minmax(0,1fr); gap:.5rem; align-items:center; }
+.cs-rp { display:grid; grid-template-columns:.62rem minmax(0,1fr); gap:.45rem; align-items:start; } .cs-rp > i { width:.62rem; height:.62rem; border-radius:2px; margin-top:.3rem; }
+.cs-bar2 { display:flex; height:.75rem; border-radius:4px; overflow:hidden; gap:2px; } .cs-bar2 i { display:block; height:100%; }
+.cs-hist { display:flex; gap:2px; } .cs-hist i { flex:1; height:.85rem; border-radius:2px; }
+.cs-btns { display:flex; gap:.4rem; } .cs-btns a { flex:1; text-align:center; padding:.45rem; border-radius:8px; background:#EEF1F6; font-size:.78rem; }
+.cs-badge { display:inline-block; font:700 .68rem Roboto, sans-serif; padding:.12rem .45rem; border-radius:999px; background:#FFF3CD; color:#6b5300; }
+.cs-wrap { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; overflow-x:auto; }
+table.cs { border-collapse:collapse; width:100%; font-size:.88rem; min-width:42rem; }
+.cs th { font:700 .66rem Roboto, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; text-align:left; padding:.65rem .8rem; border-bottom:1px solid #E3E8F0; cursor:pointer; white-space:nowrap; }
+.cs td { padding:.6rem .8rem; border-bottom:1px solid #EEF1F6; }
+.cs td a { color:#20242a; font-weight:700; text-decoration:none; } .cs td a:hover { color:#2F6FE0; }
+.cs td.n, .cs th.n { font-variant-numeric:tabular-nums; text-align:right; } .cs .mg { color:#B80000; font-weight:700; }
+.cs-sw { display:inline-block; width:.6rem; height:.6rem; border-radius:2px; margin-right:.35rem; }
+.cs-chip { font:700 .72rem Roboto, sans-serif; padding:.2rem .45rem; border-radius:5px; background:#EEF1F6; color:#5F6670; }
+.cs-chip.s2, .cs-chip.s1 { background:#E9F6EA; color:#2E7D32; } .cs-chip.sm1, .cs-chip.sm2 { background:#FCEBEA; color:#B23A35; }
+.cs-note, .cs-foot { color:#8A9097; font-size:.8rem; } .cs-foot a { color:#2F6FE0; }
+.sp-card { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; padding:1rem 1.15rem; display:grid; gap:.5rem; align-content:start; min-width:0; }
+.sp-card a { color:#2F6FE0; font-weight:700; text-decoration:none; }
+.sp-card h3 { margin:0; font:900 1rem Roboto, sans-serif; display:flex; justify-content:space-between; align-items:center; gap:.5rem; flex-wrap:wrap; }
+.sp-row3 { display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:.85rem; margin:.85rem 0; }
+.sp-two { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:.85rem; align-items:start; }
+.sp-kv { width:100%; border-collapse:collapse; font-size:.86rem; } .sp-kv td { padding:.4rem .3rem; border-bottom:1px solid #EEF1F6; vertical-align:top; } .sp-kv td:first-child { color:#8A9097; width:6.5rem; }
+#sp-mini { height:15rem; border-radius:10px; background:#dbe7f3; }
+.sp-chart { position:relative; } .sp-chart svg { width:100%; height:auto; display:block; overflow:visible; }
+.sp-tip { position:absolute; pointer-events:none; background:#fff; border:1px solid #E3E8F0; box-shadow:0 4px 14px #0002; border-radius:8px; padding:.5rem .65rem; font-size:.78rem; min-width:11rem; display:none; z-index:5; }
+.sp-tip b { display:block; margin-bottom:.25rem; } .sp-tip div { display:flex; justify-content:space-between; gap:.75rem; } .sp-tip i { display:inline-block; width:.5rem; height:.5rem; border-radius:2px; margin-right:.3rem; }
+details.sp-el { border-top:1px solid #EEF1F6; padding:.4rem 0; } details.sp-el summary { cursor:pointer; font-size:.84rem; }
+.sp-gain { font:700 .64rem Roboto, sans-serif; background:#FFF3CD; color:#6b5300; border-radius:4px; padding:.05rem .35rem; margin-left:.25rem; }
+.sp-card .cs { min-width:0; } .sp-tw { overflow-x:auto; } .sp-tw .cs td, .sp-tw .cs th { padding:.45rem .5rem; }
+.sp-card { overflow:hidden; } details.sp-el[open] summary { margin-bottom:.35rem; }
+.cs tr.won td { font-weight:700; } .cs tr.sum td { color:#8A9097; }
+@media (max-width: 900px) { .cs-mapwrap, .sp-two, .sp-row3 { grid-template-columns:1fr; } #cs-map { height:26rem; } }
+</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/it/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇮🇹</span><span><b>Italy</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="cur" aria-current="page">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/it/" class=""><span class="nic">◉</span>Home</a><a href="/it/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/it-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/it/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/it/constituencies.html" class="on"><span class="nic">⌂</span>Constituencies</a><a href="/it/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-it" class=""><span class="nic">◐</span>5CA tracker</a><a href="/it/5ca-sheets-camera.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/it/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/it/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/it/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/it/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/it/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#it" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/it/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/it/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/it/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/it/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/it/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/it/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/it/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + (p.speakers ? p.speakers + ' speakers &middot; pack ready' : 'Prep pack ready before the debate') + '</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/it/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/it/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt">' + (e.url ? '<a class="b1" href="' + esc(e.url) + '" target="_blank" rel="noopener">The agenda</a>' : '') + '<a class="b2" href="/it/debate-packs.html">Debate packs</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/it/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/it\/(index\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/it/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page"><header class="b-head"><div class="b-ey">Collegio uninominale · Camera dei Deputati</div><h1 class="b-h1">Vibo Valentia</h1></header><p class="cs-note" style="margin:0 0 .75rem">Italy elects Parliament under the Rosatellum (Law 165/2017): in each chamber about three eighths of the seats are single-member collegi uninominali, won by the candidate with the most votes (147 of the Camera&#x27;s 400, 74 of the Senato&#x27;s 200); about five eighths go to party lists by proportional representation in larger collegi plurinominali (245 and 122); 8 deputies and 4 senators are elected abroad. The voter marks one ballot: a vote for a list also counts for the single-member candidate it backs, so each candidate is shown with the lists behind them.</p><div class="sp-row3"><div class="sp-card"><h3>At a glance</h3><table class="sp-kv"><tr><td>Chamber</td><td>Camera dei Deputati</td></tr><tr><td>Collegio</td><td>Calabria – U04 (Calabria - U04)</td></tr><tr><td>Region</td><td>Calabria</td></tr><tr><td>Electors</td><td>240.018; turnout 49,3%</td></tr><tr><td>Elected</td><td>Giovanni Arruzzolo (Centre-right), 25 September 2022</td></tr><tr><td>Margin</td><td>29.938 votes (26,9 points) over Riccardo Tucci (Movimento 5 Stelle)</td></tr><tr><td>Collegio plurinominale</td><td>P01 (7 list seats; its collegi uninominali: Catanzaro, Corigliano-Rossano, Cosenza, Reggio Di Calabria, Vibo Valentia)</td></tr><tr><td>On record</td><td>the 2022 general election only: these collegi were drawn in 2020</td></tr></table></div><div class="sp-card"><h3>Where it is</h3><div id="sp-mini"></div></div><div class="sp-card"><h3>Who represents it</h3><div class="cs-rp"><i style="background:#1F4E9A"></i><span><b><a href="/it/members/giovanni-arruzzolo-c-220.html">Giovanni Arruzzolo</a></b><br><small class="cs-mu">Centre-right · elected 25 September 2022</small></span></div><span class="cs-note">The profile is linked where a member of the Camera dei Deputati has the same name.</span></div></div><div class="sp-card" style="margin:.85rem 0"><h3>Candidates, 25 September 2022</h3><div class="sp-tw"><table class="cs"><tr><th></th><th>Candidate</th><th>Coalition</th><th>Lists backing them</th><th class="n">Votes</th><th class="n">%</th></tr><tr class="won"><td><i class="cs-sw" style="background:#1F4E9A"></i></td><td>Giovanni Arruzzolo</td><td>Centre-right</td><td>FdI, Lega, FI, Noi Moderati</td><td class="n">54.433</td><td class="n">48,8</td></tr><tr><td><i class="cs-sw" style="background:#E8B500"></i></td><td>Riccardo Tucci</td><td>Movimento 5 Stelle</td><td>M5S</td><td class="n">24.495</td><td class="n">22,0</td></tr><tr><td><i class="cs-sw" style="background:#D7263D"></i></td><td>Dalila Nesci</td><td>Centre-left</td><td>PD, AVS, +Europa, Impegno Civico</td><td class="n">17.245</td><td class="n">15,5</td></tr><tr><td><i class="cs-sw" style="background:#9C1C1C"></i></td><td>Michele Conia</td><td>Unione Popolare</td><td>Unione Popolare</td><td class="n">4.749</td><td class="n">4,3</td></tr><tr><td><i class="cs-sw" style="background:#C2185B"></i></td><td>Maria Soccorsa Galati</td><td>Azione – Italia Viva</td><td>Azione–IV</td><td class="n">4.639</td><td class="n">4,2</td></tr><tr><td><i class="cs-sw" style="background:#455A64"></i></td><td>Domenico Antonio Greco</td><td>Italexit</td><td>Italexit</td><td class="n">1.480</td><td class="n">1,3</td></tr><tr><td><i class="cs-sw" style="background:#8D6E63"></i></td><td>Adriano Renda</td><td>Italia Sovrana e Popolare</td><td>ISP</td><td class="n">1.322</td><td class="n">1,2</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i></td><td>Ugo Moro</td><td>Partito Comunista Italiano</td><td>Partito Comunista Italiano</td><td class="n">1.155</td><td class="n">1,0</td></tr><tr><td><i class="cs-sw" style="background:#00897B"></i></td><td>Immacolata Ceriello</td><td>Sud chiama Nord</td><td>Sud chiama Nord</td><td class="n">922</td><td class="n">0,8</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i></td><td>Antonio Giuseppe Noe&#x27;</td><td>Partito Animalista - Ucdl - 10 Volte Meglio</td><td>Partito Animalista - Ucdl - 10 Volte Meglio</td><td class="n">302</td><td class="n">0,3</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i></td><td>Carlo Maria Romeo</td><td>Alternativa Per L&#x27;Italia - No Green Pass</td><td>Alternativa Per L&#x27;Italia - No Green Pass</td><td class="n">286</td><td class="n">0,3</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i></td><td>Maria Concetta Valotta</td><td>Mastella Noi Di Centro Europeisti</td><td>Mastella Noi Di Centro Europeisti</td><td class="n">242</td><td class="n">0,2</td></tr><tr><td><i class="cs-sw" style="background:#9E9D24"></i></td><td>Raffaele Musella</td><td>Vita</td><td>Vita</td><td class="n">197</td><td class="n">0,2</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i></td><td>Alessandra Filice</td><td>Forza Del Popolo</td><td>Forza Del Popolo</td><td class="n">61</td><td class="n">0,1</td></tr><tr class="sum"><td></td><td colspan="3">Valid votes for the candidates</td><td class="n">111.528</td><td></td></tr></table><span class="cs-note">The most-voted candidate takes the seat. A candidate's votes include those cast for the lists backing them; a vote for the candidate alone is shared among those lists.</span></div></div><div class="sp-two"><div class="sp-card"><h3>List votes in this collegio</h3><div class="sp-tw"><table class="cs"><tr><th>List</th><th class="n">Votes</th><th class="n">%</th></tr><tr><td><i class="cs-sw" style="background:#2E86DE"></i>FI</td><td class="n">24.141</td><td class="n">22,1</td></tr><tr><td><i class="cs-sw" style="background:#E8B500"></i>M5S</td><td class="n">23.965</td><td class="n">21,9</td></tr><tr><td><i class="cs-sw" style="background:#14306B"></i>FdI</td><td class="n">20.273</td><td class="n">18,6</td></tr><tr><td><i class="cs-sw" style="background:#D7263D"></i>PD</td><td class="n">12.784</td><td class="n">11,7</td></tr><tr><td><i class="cs-sw" style="background:#2E8B3E"></i>Lega</td><td class="n">6.949</td><td class="n">6,4</td></tr><tr><td><i class="cs-sw" style="background:#9C1C1C"></i>Unione Popolare</td><td class="n">4.557</td><td class="n">4,2</td></tr><tr><td><i class="cs-sw" style="background:#C2185B"></i>Azione–IV</td><td class="n">4.530</td><td class="n">4,2</td></tr><tr><td><i class="cs-sw" style="background:#7FB3E8"></i>Noi Moderati</td><td class="n">2.268</td><td class="n">2,1</td></tr><tr><td><i class="cs-sw" style="background:#5FA04E"></i>AVS</td><td class="n">1.465</td><td class="n">1,3</td></tr><tr><td><i class="cs-sw" style="background:#455A64"></i>Italexit</td><td class="n">1.444</td><td class="n">1,3</td></tr><tr><td><i class="cs-sw" style="background:#F08A5D"></i>Impegno Civico</td><td class="n">1.423</td><td class="n">1,3</td></tr><tr><td><i class="cs-sw" style="background:#8D6E63"></i>ISP</td><td class="n">1.300</td><td class="n">1,2</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Partito Comunista Italiano</td><td class="n">1.140</td><td class="n">1,0</td></tr><tr><td><i class="cs-sw" style="background:#8E5CC9"></i>+Europa</td><td class="n">1.095</td><td class="n">1,0</td></tr><tr><td><i class="cs-sw" style="background:#00897B"></i>Sud chiama Nord</td><td class="n">908</td><td class="n">0,8</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Partito Animalista - Ucdl - 10 Volte Meglio</td><td class="n">288</td><td class="n">0,3</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Alternativa Per L&#x27;Italia - No Green Pass</td><td class="n">277</td><td class="n">0,2</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Mastella Noi Di Centro Europeisti</td><td class="n">224</td><td class="n">0,2</td></tr><tr><td><i class="cs-sw" style="background:#9E9D24"></i>Vita</td><td class="n">194</td><td class="n">0,2</td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Forza Del Popolo</td><td class="n">60</td><td class="n">0,1</td></tr></table></div></div><div class="sp-card"><h3>Its collegio plurinominale, by list</h3><div class="sp-tw"><table class="cs"><tr><th>List</th><th class="n">Votes</th><th class="n">%</th><th class="n">Seats</th></tr><tr class="won"><td><i class="cs-sw" style="background:#E8B500"></i>M5S</td><td class="n">205.323</td><td class="n">29,4</td><td class="n">2</td></tr><tr class="won"><td><i class="cs-sw" style="background:#14306B"></i>FdI</td><td class="n">133.451</td><td class="n">19,1</td><td class="n">2</td></tr><tr class="won"><td><i class="cs-sw" style="background:#2E86DE"></i>FI</td><td class="n">109.912</td><td class="n">15,8</td><td class="n">1</td></tr><tr class="won"><td><i class="cs-sw" style="background:#D7263D"></i>PD</td><td class="n">97.734</td><td class="n">14,0</td><td class="n">1</td></tr><tr class="won"><td><i class="cs-sw" style="background:#2E8B3E"></i>Lega</td><td class="n">40.793</td><td class="n">5,8</td><td class="n">1</td></tr><tr><td><i class="cs-sw" style="background:#C2185B"></i>Azione–IV</td><td class="n">28.621</td><td class="n">4,1</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#9C1C1C"></i>Unione Popolare</td><td class="n">15.634</td><td class="n">2,2</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#5FA04E"></i>AVS</td><td class="n">12.357</td><td class="n">1,8</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#455A64"></i>Italexit</td><td class="n">9.792</td><td class="n">1,4</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#8D6E63"></i>ISP</td><td class="n">8.373</td><td class="n">1,2</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#8E5CC9"></i>+Europa</td><td class="n">7.426</td><td class="n">1,1</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#7FB3E8"></i>Noi Moderati</td><td class="n">7.025</td><td class="n">1,0</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#F08A5D"></i>Impegno Civico</td><td class="n">6.110</td><td class="n">0,9</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Partito Comunista Italiano</td><td class="n">4.540</td><td class="n">0,7</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#00897B"></i>Sud chiama Nord</td><td class="n">2.355</td><td class="n">0,3</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Partito Animalista - Ucdl - 10 Volte Meglio</td><td class="n">2.116</td><td class="n">0,3</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Alternativa Per L&#x27;Italia - No Green Pass</td><td class="n">1.857</td><td class="n">0,3</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Mastella Noi Di Centro Europeisti</td><td class="n">1.584</td><td class="n">0,2</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#9E9D24"></i>Vita</td><td class="n">1.429</td><td class="n">0,2</td><td class="n"></td></tr><tr><td><i class="cs-sw" style="background:#5B6770"></i>Forza Del Popolo</td><td class="n">763</td><td class="n">0,1</td><td class="n"></td></tr></table><span class="cs-note">The list votes of every collegio uninominale in this collegio plurinominale, and the list candidates the files mark elected here. Seats are shared nationally first (lists over 3%, coalitions over 10%), then down to the circoscrizioni and collegi, so a list's seats here do not follow from its votes here alone.</span></div></div></div><p class="cs-foot"><a href="/it/constituencies.html">← All collegi</a> · These collegi were drawn in 2020 for the smaller Parliament (Legislative Decree 177/2020): 25 September 2022 is the only election held on them, so there is no seat history yet. The 2018 collegi were different and are not matched to these. Results: the Ministero dell'Interno's files, summed over every comune of the collegio. Results: Ministero dell&#x27;Interno, DAIT, open data (no licence is printed with them; data a public body publishes without one are open data under the Codice dell&#x27;amministrazione digitale, art. 52). Boundaries: ISTAT, Basi geografiche dei collegi elettorali 2020, CC BY 4.0. Built 16 November 2026.</p><script>
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function getJSON(u){ return fetch(u).then(function(r){ return r.json(); }); }
+var LAND = {color:'#b9c1cc', weight:.6, fillColor:'#E3E7EC', fillOpacity:1};
+var NOTE = {'Ireland':'Ireland · a separate state', 'Isle of Man':'Isle of Man · Crown Dependency, governed by Tynwald'};
+window.SP = {"cd":"calabria-u04","geo":"it-camera"};
+(function(){
+  var CD = window.SP.cd, GEO = window.SP.geo;
+  if (!window.L || !document.getElementById('sp-mini')) return;
+  var mini = L.map('sp-mini', {zoomControl:false, attributionControl:false, dragging:false, scrollWheelZoom:false, doubleClickZoom:false, boxZoom:false, keyboard:false});
+  getJSON('/geo/' + GEO + '.geojson').then(function(g){
+    L.geoJSON(g, {filter:function(f){ return f.properties.cd !== CD; }, style:{color:'#fff', weight:.6, fillColor:'#C9CED6', fillOpacity:1}}).addTo(mini);
+    var me = L.geoJSON(g.features.filter(function(f){ return f.properties.cd === CD; }), {style:{color:'#20242a', weight:2, fillColor:'#2F6FE0', fillOpacity:.55}}).addTo(mini);
+    if (me.getLayers().length) { mini.invalidateSize(); mini.fitBounds(me.getBounds().pad(1.2)); }
+  });
+})();
+</script></div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

@@ -70,6 +70,49 @@ nl:
   retention_days: 30
   language: nl
 
+ca:
+  status: manual
+  source: "House of Commons video: ParlVU (parlvu.parl.gc.ca) and the House's own player (ourcommons.ca/embed); Senate: SenVU (senparlvu.parl.gc.ca)"
+  how: >-
+    ParlVU's robots.txt disallows every path (#351), and ourcommons.ca and
+    parl.ca refuse our IP since 21 October 2026 (#354), so the tool fetches no
+    video and asks for none. `pick` writes, beside each chosen speech, a
+    `watch:` link and the chamber's clock time: a floor speech opens Hansard at
+    the intervention (#Int-<id>, where the House prints its video timestamp), a
+    House committee speech opens the House's own embedded player
+    (/embed/en/m/<meeting id>), a Senate speech opens the sitting's debates.
+    A person watches there, downloads the speech, and runs
+    `cut --pack ... --video FILE`; the tool finds the passage in that file by
+    its words. Automated access (and an end to the 403) was asked of the Office
+    of the Speaker on 22 October 2026: sent by Christopher to info@parl.gc.ca
+    (General Information, to pass on; the Office publishes no direct address),
+    copy infonet@parl.gc.ca (Technical Support), Gmail thread 1a1642351e99c696.
+    If granted, record it here and move to `allowed`.
+  how_to_get: >-
+    Open each `watch:` link in sequence.md, go to the time shown, and save the
+    speech (the player's own clip or download, or a few minutes around the
+    time). Keep one file per speech and pass it with --video.
+  terms: >-
+    The Speaker's Permission printed on the House's publications: proceedings
+    may be reproduced in any medium, in whole or in part, if the reproduction is
+    accurate and not presented as official; not for reproduction, distribution
+    or use for commercial purposes of financial gain. The video licence grants
+    use in schools and for private study, research, criticism or review; any
+    other commercial use or rebroadcast needs the Speaker's prior written
+    approval; the House keeps its privilege and copyright. Christopher, 22
+    October 2026: CitizenGO's use is research, criticism and review, not for
+    financial gain. Committee proceedings: in 2007 the Law Clerk warned that
+    rebroadcasting them without permission could be raised as a breach of
+    privilege; prefer floor speeches, and keep committee clips to review.
+  terms_url: "https://ourcommons.ca/procedure/procedure-and-practice-3/ch_24_2-e.html"
+  credit: "Video: House of Commons of Canada"
+  post_credit: >-
+    Video: House of Commons of Canada (excerpt, captioned). Reproduced under the
+    Speaker's Permission; not an official version.
+  logo: true
+  retention_days: 30
+  language: en
+
 ch:
   status: open
   source: "Parlament video archive (par-pcache.simplex.tv), linked from the Amtliches Bulletin"
@@ -223,8 +266,9 @@ it:
   terms: >-
     The Camera's legal notice reserves its multimedia under Law 633/1941
     (original content reproducible with the source credited, video not
-    clearly covered); and no Italian speeches in the store (the Senate's
-    SPARQL refuses us, the Camera's debates not collected).
+    clearly covered). The Camera's speeches are collected from 21 October
+    2026 (tools/it_chamber.py, branch speeches-questions); the clip step is
+    not built while the video terms are unclear.
 
 es:
   status: not-built
@@ -232,3 +276,53 @@ es:
   terms: >-
     No video reuse terms found on 11 October 2026; the Cortes are dissolved
     until 23 December and there is no Spanish speech collector.
+
+# Speeches collected from 21 October 2026 (branch speeches-questions); no
+# clip tool for any of them, and their video terms were not looked for.
+pt:
+  status: not-built
+  source: "ARTV / Canal Parlamento (canal.parlamento.pt)"
+  terms: >-
+    Speeches are collected from 21 October 2026 from the Diário da
+    Assembleia (tools/pt_chamber.py); the video's reuse terms were not looked
+    for. Not built.
+
+ar:
+  status: not-built
+  source: "Senado TV (senado.gob.ar)"
+  terms: >-
+    Senate speeches are collected from 21 October 2026 from the versiones
+    taquigráficas (tools/ar_chamber.py); the video's reuse terms were not
+    looked for. Not built.
+
+hu:
+  status: not-built
+  source: "Országgyűlés video archive (parlament.hu)"
+  terms: >-
+    Speeches are collected from 21 October 2026 through the W-API
+    (tools/hu_chamber.py); www.parlament.hu sits behind a CAPTCHA for anyone
+    but the Mac Mini, and the video's reuse terms were not looked for. Not
+    built.
+
+mx:
+  status: not-built
+  source: "Canal del Congreso (canaldelcongreso.gob.mx)"
+  terms: >-
+    Cámara de Diputados speeches are collected from 29 October 2026 from the
+    Crónica's versiones estenográficas and the Diario de los Debates
+    (tools/mx_chamber.py, on GitHub's runners); the video's reuse terms were
+    not looked for. Not built.
+do:
+  status: not-built
+  source: "Cámara de Diputados de la República Dominicana (its plenary broadcast)"
+  terms: >-
+    Cámara de Diputados speeches are collected from 13 November 2026 from the
+    SIL's Debates and Actas (tools/do_chamber.py); the video's reuse terms
+    were not looked for. Not built.
+gt:
+  status: not-built
+  source: "Congreso de la República de Guatemala (its plenary broadcast)"
+  terms: >-
+    Congreso plenary speeches are read from the Diario de Sesiones PDFs the
+    Congreso sent under information request 727-2026 (tools/gt_chamber.py,
+    19 November 2026); the video's reuse terms were not looked for. Not built.

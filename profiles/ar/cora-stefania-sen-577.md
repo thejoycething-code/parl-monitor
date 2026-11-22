@@ -1,0 +1,37 @@
+# CORA, STEFANIA
+
+Argentina, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** UNIDAD CIUDADANA; latest seen in the member list
+- **Constituency or region:** ENTRE RÍOS
+- **Status:** not on the source's current list
+- **Source id:** `sen/577`
+
+## Length of service
+
+- Not in the service source read (ar-roster, 14 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UNIDAD CIUDADANA (first 20 February 2025, last 2 October 2025).
+
+## Votes on our ground (1)
+
+Recorded positions (1): “NEGATIVO” 1.
+By area (every vote): free speech and civil liberties: “NEGATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 21 Aug 2025 | NEGATIVO | UNIDAD CIUDADANA (at the vote) | [Decreto de Necesidad de Urgencia Nº 340/25 del Poder Ejecutivo Nacional, en los términos de la ley 26.122.; on: JEFATURA DE GABINETE: REMIT…](https://www.senado.gob.ar/votaciones/detalleActa/2568) · bill's areas | free speech and civil liberties |
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

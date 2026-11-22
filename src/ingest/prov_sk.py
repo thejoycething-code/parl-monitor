@@ -31,24 +31,58 @@ no rules. No WAF.
   * VOICE. "it was agreed to and the said bill was accordingly read a second
     time" is a decision without a recorded division; stored as kind='voice'.
 
-Bills: no per-bill page exists (progress-of-bills is a session PDF), so a
-bill row is made from the Minutes' own "Bill No. 137 -- <title>" lines and
-classified on its title, the watchlist key and the division's text. Bill
-text and the progress PDF are not read yet (scope "Built" notes).
+Bills (28 October 2026). No per-bill page exists. Three sources, in order:
+
+  * THE MINUTES' OWN LINES ("Bill No. 137 -- <title>") make a bill row
+    wherever a sitting is read, classified on its title, the watchlist key
+    and the division's text (read_sitting).
+  * THE PROGRESS OF BILLS PDF of the current session: the link labelled
+    "Progress of Bills" on /legislative-business/bills/. Its /media/<id>/
+    path changes with every upload, so it is read from the page, never
+    built. The PDF names its own session ("30th Legislature", "2nd
+    Session"). Read with prov_fetch.pdf_rows (plain position reading
+    dropped fragments on page 2): the columns come from each page's header
+    row (the row holding "Member" and "Force On"), every fragment goes to
+    the header whose centre is nearest, the title is everything left of
+    Member, and a row starts at a bill number. One fragment can run across
+    three columns ("Mar 10, 2026 Mar 11, 2026 Mar 12, ": amendment date,
+    third reading, assent; Bills 42 and 43 of 30-2), so a fragment holding
+    several dates is cut at each date first. It gives stages, sponsor,
+    government or private member, and royal assent; each bill's page_url
+    is the PDF. After the sittings are read, every reading's date is
+    checked against the Minutes' own readings already in the store, and a
+    disagreement is a gap (check_stages).
+  * THE TEXT, from Publications Saskatchewan (publications.saskatchewan.ca,
+    the King's Printer), through the public JSON API its own site's script
+    uses, no key. The "First Reading Bills" tree (category 1560) has a node
+    per year ("2026") holding "Government Bills 2026", "Private Members'
+    Public Bills 2026"...; each lists "Bill 49 - The Income Tax Amendment
+    Act, 2026" with a productId; a product names its PDF format, fetched at
+    /api/v1/products/<id>/formats/<formatId>/download. The year nodes are
+    found by walking the tree, never typed in. Bill numbers run on across a
+    Legislature (30-2 starts at 24), so a bill is matched by number AND the
+    year of its first reading. No amended reprints are published: the final
+    text is the chapter in "Acts (Separate Chapters)" (category 1595) for
+    the year of assent ("Chapter 15 - The Defamation Act"), joined to the
+    bill by its exact English title. Where a chapter is found it is the
+    text read, otherwise the first-reading bill. A text appears weeks to
+    months after first reading: a bill with none yet is not a gap, it is
+    looked for again next run. robots.txt there answers 404 (no rules).
 """
 
 from __future__ import annotations
 
 import datetime
 import html as _html
+import json
 import re
 from urllib.parse import urljoin
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
-from src.prov_fetch import Unreadable, html_text, pdf_text, slug
+from src.prov_fetch import Unreadable, html_text, pdf_rows, pdf_text, slug
 
 PROV = "sk"
-CURRENT_SESSION = "30-2"
+CURRENT_SESSION = "30-3"
 BASE = "https://www.legassembly.sk.ca"
 ARCHIVE = BASE + "/legislative-business/archive/?Start={0}&End={1}&Committee=280140000"
 DEFAULT_WINDOW_DAYS = 60
@@ -56,6 +90,15 @@ LISTING_PAGE_CAP = 60          # per calendar-year window of the archive listing
 # The archive lists records by DATE across every session, so a window needs
 # no session list: tools/prov_collect.py --all-sessions passes the window on.
 DATE_DRIVEN = True
+
+BILLS_PAGE = BASE + "/legislative-business/bills/"
+PUB_API = "https://publications.saskatchewan.ca/api/v1"
+FIRST_READING_ROOT = (1560, "First Reading Bills")      # the tree roots; their
+ACTS_ROOT = (1595, "Acts (Separate Chapters)")          # year nodes are walked
+# Every host the module reads, spaced at least 2 s apart (none asks for a
+# Crawl-delay; robots.txt answers 404 on all three: no rules).
+HOSTS = ("www.legassembly.sk.ca", "docs.legassembly.sk.ca", "publications.saskatchewan.ca")
+HOST_INTERVAL = 2.0
 
 
 def year_windows(since, until):
@@ -487,9 +530,16 @@ def resolver_for(conn, base=None, aliases=None):
     return pn.Aliased(base, pn.load_aliases(PROV) if aliases is None else aliases, base=base)
 
 
-def resolve_division(raw, resolver, date, legislature, document=None):
+def resolve_division(raw, resolver, date, legislature, document=None, reviewed=None, division_key=None):
+    """Votes resolved and the tally verdict. With `reviewed` and the
+    division's key, a name the Minutes print over their own count that the
+    Hansard roll does not read is struck (struck_labels,
+    config/prov_record.yaml) before the tally runs."""
+    lists, notes = {"Yea": raw["yea_labels"], "Nay": raw["nay_labels"]}, []
+    if reviewed is not None and division_key:
+        lists, notes = reviewed.strike(division_key, lists, {"Yea": raw["yeas"], "Nay": raw["nays"]})
     votes = []
-    for position, labels in (("Yea", raw["yea_labels"]), ("Nay", raw["nay_labels"])):
+    for position, labels in (("Yea", lists["Yea"]), ("Nay", lists["Nay"])):
         for k, label in enumerate(labels, 1):
             key, how = resolver.resolve(label, date, legislature, document=document)
             votes.append({"position": position, "ordinal": k, "raw_label": label, "member_key": key,
@@ -498,6 +548,7 @@ def resolve_division(raw, resolver, date, legislature, document=None):
     ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
     if raw.get("problem"):
         ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
+    note = "; ".join(x for x in [note] + notes if x) or None
     return votes, ok, note
 
 
@@ -571,14 +622,18 @@ def read_sitting(ctx, rec, wl):
                                  "matched_terms": res.terms, "tier": res.tier, "excerpt": res.excerpt})
     gaps = 0
     kept = set()
+    reviewed = getattr(ctx, "sk_reviewed", None)
+    if reviewed is None:
+        reviewed = ctx.sk_reviewed = pn.ReviewedDivisions.load(PROV)
     for d in divisions:
-        votes, ok, note = resolve_division(d, resolver, date, leg, document=url)
+        seq = "{0}.{1}".format(part, d["seq"]) if part else d["seq"]
+        dkey = ps.division_key(PROV, leg, sess, date, seq)
+        votes, ok, note = resolve_division(d, resolver, date, leg, document=url, reviewed=reviewed,
+                                           division_key=dkey)
         bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
         b_areas, b_terms, b_tier = ps.bill_areas(ctx.conn, bkey)
         res = pc.classify(ctx.tax, wl, PROV, texts=[d["question"]], bill_key=bkey,
                           inherit=pc.Result(b_areas, b_terms, b_tier) if b_areas else None)
-        seq = "{0}.{1}".format(part, d["seq"]) if part else d["seq"]
-        dkey = ps.division_key(PROV, leg, sess, date, seq)
         kept.add(dkey)
         if not ok:
             gaps += 1
@@ -608,6 +663,473 @@ def read_sitting(ctx, rec, wl):
     return len(divisions), gaps
 
 
+# -- bills: the Progress of Bills PDF -----------------------------------------
+
+_PROGRESS_LINK = re.compile(r'<a\s[^>]*href="([^"]+)"[^>]*>\s*Progress of Bills\s*</a>', re.I)
+
+
+def progress_link(html):
+    """The current session's Progress of Bills PDF, from the link the bills
+    page labels exactly "Progress of Bills" (the older sessions' charts are
+    labelled by session). None when the page has no such link."""
+    m = _PROGRESS_LINK.search(html or "")
+    return urljoin(BASE, _html.unescape(m.group(1))) if m else None
+
+
+# The header row's cells, left to right (the "Title" cell is left out: the
+# title is everything between "*" and "Member"). Measured on 30-2 (5 October
+# 2026): No., EN, *, Member, 1st Reading, Royal Rec., Comm. (a referral
+# before second reading), 2nd Reading, Comm. (the committee and the date it
+# reported), Amend Date, 3rd Reading, Royal Assent, Comes Into Force On.
+COLUMNS = ("no", "en", "spec", "member", "first", "royal_rec", "comm_pre", "second",
+           "committee", "amend", "third", "assent", "force")
+_DATE = re.compile(r"\b([A-Z][a-z]{2}) (\d{1,2}), ?(\d{4})\b")
+_DATE_START = re.compile(r"[A-Z][a-z]{2} \d{1,2},")
+_MONTHS = {m: i for i, m in enumerate(
+    "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+_HEADINGS = {"government bills": "Government Bill",
+             "private members' public bills": "Private Members' Public Bill",
+             "private bills": "Private Bill"}
+_FOOTER = re.compile(r"Page \d+ of \d+|Please visit Publications")
+_ORDINAL = r"(\d+)(?:st|nd|rd|th)"
+_COMMITTEE = re.compile(r"\b[A-Z]{2,3}(?:/[A-Z]{2,3})*\b")
+
+
+def iso_dates(text):
+    """['2026-03-10', ...] from 'Mar 10, 2026 Mar 11, 2026'."""
+    out = []
+    for mon, day, year in _DATE.findall(re.sub(r",\s+", ", ", text or "")):
+        if mon in _MONTHS:
+            out.append("{0}-{1:02d}-{2:02d}".format(year, _MONTHS[mon], int(day)))
+    return out
+
+
+def split_dates(frag):
+    """A fragment holding several dates, cut at each date, each piece placed
+    in proportion along the fragment: 'Mar 10, 2026 Mar 11, 2026 Mar 12, '
+    drawn from x=548 to 694 is three pieces centred near 575, 629 and 675,
+    the Amend Date, 3rd Reading and Assent columns."""
+    x0, x1, text = frag
+    starts = [m.start() for m in _DATE_START.finditer(text)]
+    if len(starts) < 2:
+        return [frag]
+    n = float(len(text))
+    if text[:starts[0]].strip():
+        starts = [0] + starts
+    out = []
+    for i, s in enumerate(starts):
+        e = starts[i + 1] if i + 1 < len(starts) else len(text)
+        out.append((x0 + (x1 - x0) * s / n, x0 + (x1 - x0) * e / n, text[s:e]))
+    return out
+
+
+def _header(frags):
+    texts = [t.strip() for _a, _b, t in frags]
+    if "Member" in texts and any("Force" in t for t in texts):
+        cells = sorted((a, b, t.strip()) for a, b, t in frags if t.strip() != "Title")
+        if len(cells) != len(COLUMNS):
+            return None
+        return {"centres": [(a + b) / 2 for a, b, _t in cells],
+                "spec_right": cells[COLUMNS.index("spec")][1],
+                "member_left": cells[COLUMNS.index("member")][0]}
+    return False
+
+
+def parse_progress(pages):
+    """(session_code, bills, problems) from prov_fetch.pdf_rows output.
+    bills: [{number, kind, en_notes, specified, title, member, cells}] with
+    `cells` {column: text}. problems: what could not be read, for the gaps."""
+    session, problems, bills = None, [], []
+    first_lines = " ".join(" ".join(t for _a, _b, t in fr) for y, fr in (pages[0] if pages else [])[:6])
+    leg = re.search(_ORDINAL + r" Legislature", first_lines)
+    sess = re.search(_ORDINAL + r" Session", first_lines)
+    if leg and sess:
+        session = "{0}-{1}".format(leg.group(1), sess.group(1))
+    kind = None
+    for pno, page in enumerate(pages, 1):
+        hdr, cur = None, None
+        for _y, frags in page:
+            line = " ".join(t.strip() for _a, _b, t in frags).strip()
+            h = _header(frags)
+            if h is None:
+                problems.append("page {0}: a header row whose cells are not the {1} expected: "
+                                "{2}".format(pno, len(COLUMNS), line[:120]))
+                hdr, cur = None, None
+                continue
+            if h:
+                hdr, cur = h, None
+                continue
+            low = line.lower().replace("’", "'")
+            if low in _HEADINGS:
+                kind, cur = _HEADINGS[low], None
+                continue
+            if _FOOTER.search(line):
+                cur = None
+                continue
+            if not hdr:
+                continue
+            centres = hdr["centres"]
+            first = frags[0]
+            if re.fullmatch(r"\d{1,4}", first[2].strip()) and (first[0] + first[1]) / 2 < centres[1]:
+                cur = {"number": first[2].strip(), "kind": kind, "cells": {}}
+                bills.append(cur)
+                frags = frags[1:]
+            if cur is None:
+                continue
+            for frag in frags:
+                for a, b, t in split_dates(frag):
+                    c = (a + b) / 2
+                    if a >= hdr["spec_right"] - 2 and c < hdr["member_left"] - 4:
+                        col = "title"
+                    else:
+                        col = COLUMNS[min(range(len(centres)), key=lambda i: abs(centres[i] - c))]
+                    cur["cells"].setdefault(col, []).append(t.strip())
+    out = []
+    for b in bills:
+        cells = {k: re.sub(r"\s+", " ", " ".join(v)).strip() for k, v in b["cells"].items()}
+        title = re.sub(r"\s*’\s*", "’", cells.get("title", ""))
+        out.append({"number": b["number"], "kind": b["kind"], "cells": cells,
+                    "en_notes": "EN" in cells.get("en", ""), "specified": "*" in cells.get("spec", ""),
+                    "title": title, "member": cells.get("member", "")})
+    if pages and not out:
+        problems.append("no bills parsed")
+    return session, out, problems
+
+
+def english_title(title):
+    """'The Tailgating Act / Loi sur les rassemblements...' -> 'The
+    Tailgating Act'; the bilingual titles on Publications Saskatchewan have
+    no spaces round the slash ('...Act, 2026/Loi modificative...')."""
+    parts = re.split(r"\s*/\s*(?=Loi\b)", title or "", maxsplit=1)
+    return parts[0].strip(), (parts[1].strip() if len(parts) > 1 else None)
+
+
+def title_match_key(title):
+    """Exact title, with only the typography folded: curly quotes and runs
+    of white space."""
+    t = (title or "").replace("’", "'").replace("‘", "'")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+_STAGE_COLUMNS = (("first", "First Reading"), ("second", "Second Reading"),
+                  ("committee", "Committee Report"), ("amend", "Amended in Committee"),
+                  ("third", "Third Reading"), ("assent", "Royal Assent"))
+READINGS = ("First Reading", "Second Reading", "Third Reading")
+
+
+def bill_record(item, legislature, session, page_url):
+    """(record, problems) for prov_store.store_bill from one parsed row."""
+    problems = []
+    stages = []
+    committee = _COMMITTEE.findall(item["cells"].get("committee", ""))
+    for col, name in _STAGE_COLUMNS:
+        dates = iso_dates(item["cells"].get(col, ""))
+        if name in READINGS + ("Royal Assent",) and len(dates) > 1:
+            problems.append("{0} {1} dates printed ({2})".format(len(dates), name, ", ".join(dates)))
+        for d in dates:
+            s = {"stage": name, "date": d, "status": "passed", "division": None}
+            if name == "Committee Report" and committee:
+                s["committee"] = committee[0]
+            stages.append(s)
+    if not any(s["stage"] == "First Reading" for s in stages):
+        problems.append("no first reading date")
+    title_en, title_fr = english_title(item["title"])
+    member = item["member"]
+    sponsor = None
+    if "," in member:
+        sur, given = [p.strip() for p in member.split(",", 1)]
+        sponsor = (given + " " + sur).strip()
+    elif member:
+        sponsor = member
+    dated = sorted((s for s in stages), key=lambda s: s["date"])
+    key = ps.bill_key(PROV, legislature, session, item["number"])
+    record = {"bill_key": key, "prov": PROV, "legislature": legislature, "session": session,
+              "number": item["number"], "title_en": title_en or None, "title_fr": title_fr,
+              "sponsor": sponsor, "is_government": 1 if item["kind"] == "Government Bill" else 0
+              if item["kind"] else None, "bill_type": item["kind"], "stages": stages,
+              "latest_stage": dated[-1]["stage"] if dated else None,
+              "royal_assent": next((s["date"] for s in stages if s["stage"] == "Royal Assent"), None),
+              "page_url": page_url}
+    return record, problems
+
+
+# -- bills: the texts on Publications Saskatchewan ----------------------------
+
+def _pub_json(ctx, path, slug_):
+    raw = ctx.text(PUB_API + path, slug_)
+    if raw is None:
+        return None
+    try:
+        return json.loads(raw)
+    except ValueError as exc:
+        ctx.gap("sk publications {0}: not JSON ({1})".format(path, exc))
+        return None
+
+
+def year_nodes(tree, year):
+    """The child categories of a tree for one year: under First Reading
+    Bills the year node ("2026") and its children; under Acts (Separate
+    Chapters) the nodes named "2026 New Public Acts", "2026 Amending...". """
+    out = []
+    for c in (tree or {}).get("childCategories") or []:
+        name = (c.get("nameEnglish") or "").strip()
+        if name == str(year):
+            out.extend(c.get("childCategories") or [])
+        elif name.startswith("{0} ".format(year)):
+            out.append(c)
+    return [c for c in out if c.get("active", True)]
+
+
+# "Bill 49 - The Income Tax..." (government bills) but "Bill 612 \u2013 The
+# Lower Power Bills..." with an en dash (private members' bills, 2026):
+# measured 28 October 2026, when the hyphen alone missed all 24 30-2 PMBs.
+_PRODUCT = re.compile(r"^\s*(Bill|Chapter)\s+(\d+)\s*[-\u2013\u2014]\s*(.+?)\s*$")
+
+
+def parse_products(items):
+    """[{product_id, kind, number, title_en, title_fr}] from a product list."""
+    out = []
+    for p in items or []:
+        m = _PRODUCT.match(p.get("name") or "")
+        if not m or not p.get("productId"):
+            continue
+        en, fr = english_title(m.group(3))
+        out.append({"product_id": p["productId"], "kind": m.group(1), "number": m.group(2),
+                    "title_en": en, "title_fr": fr})
+    return out
+
+
+def pdf_format_url(product):
+    """The download URL of a product's PDF (the primary English one first)."""
+    formats = [f for f in (product or {}).get("productFormats") or []
+               if (f.get("productFormatType") or "").upper() == "PDF" and f.get("productFormatId")]
+    if not formats:
+        return None
+    formats.sort(key=lambda f: (not f.get("isPrimary"), (f.get("language") or "English") != "English"))
+    return "{0}/products/{1}/formats/{2}/download".format(
+        PUB_API, product.get("productId"), formats[0]["productFormatId"])
+
+
+class Publications:
+    """The two trees and the per-year product lists, each fetched once a run."""
+
+    def __init__(self, ctx):
+        self.ctx = ctx
+        self.trees = {}
+        self.lists = {}
+
+    def tree(self, root):
+        cid, name = root
+        if cid not in self.trees:
+            got = _pub_json(self.ctx, "/categories/{0}".format(cid), "pubsk-category-{0}".format(cid))
+            if got is not None and (got.get("nameEnglish") or "").strip() != name:
+                self.ctx.gap("sk publications: category {0} is now {1!r}, not {2!r}; its texts were "
+                             "not read".format(cid, got.get("nameEnglish"), name))
+                got = None
+            self.trees[cid] = got
+        return self.trees[cid]
+
+    def products(self, root, year, kind):
+        """{number: [product]} for one year of one tree."""
+        key = (root[0], year)
+        if key not in self.lists:
+            found = {}
+            nodes = year_nodes(self.tree(root), year)
+            for node in nodes:
+                cid = node.get("categoryId")
+                items = _pub_json(self.ctx, "/products?active=true&categoryId={0}".format(cid),
+                                  "pubsk-products-{0}".format(cid))
+                if items is None:
+                    continue
+                want = node.get("productCount")
+                if isinstance(want, int) and len(items) < want:
+                    self.ctx.gap("sk publications category {0} ({1}): {2} product(s) listed, the tree "
+                                 "says {3}".format(cid, node.get("nameEnglish"), len(items), want))
+                for p in parse_products(items):
+                    if p["kind"] == kind:
+                        found.setdefault(p["number"], []).append(p)
+            self.lists[key] = (found, bool(nodes))
+        return self.lists[key][0]
+
+    def bill(self, number, year):
+        got = self.products(FIRST_READING_ROOT, year, "Bill").get(str(number)) or []
+        return got
+
+    def chapter(self, title_en, year):
+        want = title_match_key(title_en)
+        out = []
+        for ps_ in self.products(ACTS_ROOT, year, "Chapter").values():
+            out.extend(p for p in ps_ if title_match_key(p["title_en"]) == want)
+        return out
+
+
+def text_source(ctx, pubs, record):
+    """(product_id, kind, label) of the text to read for a bill, or None when
+    none is published yet: the chapter of the year of assent when its title
+    matches, else the first-reading bill of the year of first reading."""
+    first = next((s["date"] for s in record["stages"] if s["stage"] == "First Reading"), None)
+    if record.get("royal_assent") and record.get("title_en"):
+        ch = pubs.chapter(record["title_en"], record["royal_assent"][:4])
+        if len(ch) > 1:
+            ctx.gap("{0}: {1} chapters titled {2!r} in {3}; none chosen".format(
+                record["bill_key"], len(ch), record["title_en"], record["royal_assent"][:4]))
+        elif ch:
+            return ch[0]["product_id"], "chapter", "Chapter {0}".format(ch[0]["number"])
+    if not first:
+        return None
+    bills = pubs.bill(record["number"], first[:4])
+    if len(bills) > 1:
+        same = [b for b in bills if title_match_key(b["title_en"]) == title_match_key(record["title_en"])]
+        bills = same if len(same) == 1 else bills
+    if len(bills) > 1:
+        ctx.gap("{0}: {1} first-reading bills numbered {2} in {3}; none chosen".format(
+            record["bill_key"], len(bills), record["number"], first[:4]))
+        return None
+    if bills:
+        return bills[0]["product_id"], "bill", "Bill {0} ({1})".format(record["number"], first[:4])
+    return None
+
+
+def read_text(ctx, product_id, label):
+    """(text_url, text) of a product's PDF, or (url_or_None, None)."""
+    product = _pub_json(ctx, "/products/{0}".format(product_id), "pubsk-product-{0}".format(product_id))
+    if product is None:
+        return None, None
+    url = pdf_format_url(product)
+    if not url:
+        ctx.gap("sk publications product {0} ({1}): no PDF format listed".format(product_id, label))
+        return None, None
+    raw = ctx.bytes(url, "pubsk-pdf-{0}".format(product_id))
+    if raw is None:
+        return url, None
+    try:
+        body = pdf_text(raw)
+    except Unreadable as exc:
+        ctx.gap("sk publications {0} ({1}): {2}".format(url, label, exc))
+        return url, None
+    return url, (body or "").strip() or None
+
+
+def fetch_bills(ctx, wl):
+    """The Progress of Bills, then each bill's text. Returns (stats, records)."""
+    page = ctx.text(BILLS_PAGE, "bills-page")
+    if page is None:
+        return {"bills": 0}, []
+    url = progress_link(page)
+    if not url:
+        ctx.gap("sk bills page {0}: no link labelled 'Progress of Bills'".format(BILLS_PAGE))
+        return {"bills": 0}, []
+    raw = ctx.bytes(url, "progress-of-bills")
+    if raw is None:
+        return {"bills": 0}, []
+    try:
+        pages = pdf_rows(raw)
+    except Unreadable as exc:
+        ctx.gap("sk Progress of Bills {0}: {1}".format(url, exc))
+        return {"bills": 0}, []
+    code, items, problems = parse_progress(pages)
+    for p in problems:
+        ctx.gap("sk Progress of Bills {0}: {1}".format(url, p))
+    if not code:
+        ctx.gap("sk Progress of Bills {0}: its session is not printed on page 1; nothing "
+                "stored".format(url))
+        return {"bills": len(items)}, []
+    if code != CURRENT_SESSION:
+        ctx.gap("sk Progress of Bills {0} is for session {1}, newer than CURRENT_SESSION {2}: "
+                "set CURRENT_SESSION in src/ingest/prov_sk.py".format(url, code, CURRENT_SESSION)
+                if parse_session(code) > parse_session(CURRENT_SESSION) else
+                "sk Progress of Bills {0} is for session {1}, not CURRENT_SESSION {2}".format(
+                    url, code, CURRENT_SESSION))
+    leg, sess = parse_session(code)
+    ctx.log("  sk Progress of Bills ({0}, {1}): {2} bill(s)".format(code, url, len(items)))
+    if ctx.dry_run:
+        return {"bills": len(items)}, []
+    pubs = Publications(ctx)
+    records, texts, pending, chapters = [], 0, 0, 0
+    out_of_time = False
+    for it in items:
+        record, issues = bill_record(it, leg, sess, url)
+        for p in issues:
+            ctx.gap("{0} (Progress of Bills {1}): {2}".format(record["bill_key"], url, p))
+        if record["sponsor"]:
+            sk_key = slug(record["sponsor"])
+            if ctx.conn.execute("SELECT 1 FROM prov_members WHERE prov=? AND member_key=?",
+                                (PROV, sk_key)).fetchone():
+                record["sponsor_key"] = sk_key
+        records.append(record)
+        if not out_of_time and ctx.budget is not None and ctx.budget.exhausted():
+            ctx.log(ctx.budget.disclose("bill texts", texts))
+            out_of_time = True
+        source = None if out_of_time else text_source(ctx, pubs, record)
+        have = ctx.conn.execute("SELECT text_read, text_url FROM prov_bills WHERE bill_key=?",
+                                (record["bill_key"],)).fetchone()
+        done = bool(source and have and have[0] and have[1]
+                    and "/products/{0}/formats/".format(source[0]) in have[1])
+        if source is None and not out_of_time:
+            pending += 1
+        if source is None or (done and not ctx.refresh):
+            if have and have[0]:
+                ps.store_bill(ctx.conn, dict(record, text_read=0, areas=None))
+            else:
+                res = pc.classify(ctx.tax, wl, PROV, title=record["title_en"], bill_key=record["bill_key"])
+                ps.store_bill(ctx.conn, dict(record, text_read=0, areas=res.areas, matched_terms=res.terms,
+                                             tier=res.tier, excerpt=res.excerpt))
+            continue
+        text_url, body = read_text(ctx, source[0], source[2])
+        texts += 1 if body else 0
+        chapters += 1 if body and source[1] == "chapter" else 0
+        res = pc.classify(ctx.tax, wl, PROV, title=record["title_en"], texts=[body] if body else [],
+                          bill_key=record["bill_key"])
+        ps.store_bill(ctx.conn, dict(record, text_url=text_url if body else None,
+                                     text_read=1 if body else 0, areas=res.areas,
+                                     matched_terms=res.terms, tier=res.tier, excerpt=res.excerpt))
+    ctx.conn.commit()
+    ctx.log("  sk bills {0}: {1} on the Progress of Bills, {2} text(s) read ({3} final chapter(s)), "
+            "{4} with no text published yet".format(code, len(items), texts, chapters, pending))
+    return {"bills": len(items), "bill_texts": texts, "bill_chapters": chapters,
+            "bills_no_text_yet": pending}, records
+
+
+def minutes_readings(conn, bill_key):
+    """{stage: {dates}} of the readings the Minutes record for a bill: a
+    voice decision ("accordingly read a second time"), or a recorded
+    division on the main motion that was agreed to."""
+    out = {}
+    for stage, date in conn.execute(
+            "SELECT stage, date FROM prov_divisions WHERE prov=? AND bill_key=? AND stage IN (?,?,?) "
+            "AND (kind='voice' OR (kind='recorded' AND vote_on='motion' AND result LIKE '%agreed%'))",
+            (PROV, bill_key) + READINGS):
+        out.setdefault(stage, set()).add(date)
+    return out
+
+
+def check_stages(ctx, records):
+    """Each reading the Progress of Bills dates, against the Minutes' own
+    readings in the store. A reading the Minutes date otherwise is a gap,
+    and the stage is stored marked so ("status": "disagrees with the
+    Minutes", with the Minutes' dates). A reading the Minutes have not
+    recorded (not read yet, or outside every window read) is not checked."""
+    disagree = 0
+    for record in records:
+        minutes = minutes_readings(ctx.conn, record["bill_key"])
+        changed = False
+        for s in record["stages"]:
+            have = minutes.get(s["stage"])
+            if not have or s["date"] in have:
+                continue
+            disagree += 1
+            changed = True
+            s["status"] = "disagrees with the Minutes"
+            s["minutes_dates"] = sorted(have)
+            ctx.gap("{0}: the Progress of Bills dates {1} {2}, the Minutes {3} ({4})".format(
+                record["bill_key"], s["stage"], s["date"], ", ".join(sorted(have)), record["page_url"]))
+        if changed:
+            ctx.conn.execute("UPDATE prov_bills SET stages=? WHERE bill_key=?",
+                             (json.dumps(record["stages"]), record["bill_key"]))
+    ctx.conn.commit()
+    return disagree
+
+
 def collect(ctx, session=None, roster=True, bills=True):
     """--session narrows the records to one legislature-session; the window
     is --since/--until (default: the last 60 days, said out loud)."""
@@ -619,6 +1141,15 @@ def collect(ctx, session=None, roster=True, bills=True):
                           - datetime.timedelta(days=DEFAULT_WINDOW_DAYS)).isoformat()
     if not ctx.since:
         ctx.log("  sk: no --since; reading the {0} days to {1}".format(DEFAULT_WINDOW_DAYS, until))
+    if hasattr(ctx.client, "set_host_throttle"):
+        for host in HOSTS:
+            ctx.client.set_host_throttle(host, HOST_INTERVAL)
+    # The bills first (their text classification is what the divisions read
+    # later inherit), for the current session only: the Progress of Bills
+    # on the bills page is always the current session's.
+    bill_stats, bill_records = {}, []
+    if bills and session in (None, CURRENT_SESSION):
+        bill_stats, bill_records = fetch_bills(ctx, wl)
     records, pages = [], 0
     # The archive is asked one calendar year at a time, each with its own
     # page cap, so a backfill to 2010 (some 115 listing pages) is never cut
@@ -641,7 +1172,7 @@ def collect(ctx, session=None, roster=True, bills=True):
     if want:
         records = [r for r in records if (r["legislature"], r["session"]) == want]
     records.sort(key=lambda r: (r["date"], r["label"]))
-    stats = {"records_listed": len(records), "listing_pages": pages}
+    stats = dict(bill_stats, records_listed=len(records), listing_pages=pages)
     if ctx.dry_run:
         return stats
     read = divs = gaps = 0
@@ -657,4 +1188,6 @@ def collect(ctx, session=None, roster=True, bills=True):
         divs += n
         gaps += g
     stats.update({"records_read": read, "divisions": divs, "tally_gaps": gaps})
+    if bill_records:
+        stats["bill_stage_disagreements"] = check_stages(ctx, bill_records)
     return stats

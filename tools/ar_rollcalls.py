@@ -25,6 +25,9 @@ tables yet. Every source is open and keyless:
   * datos.hcdn.gob.ar (CKAN) -- the Diputados register of expedientes
     ("Proyectos Parlamentarios", updated daily) and the diputados with their
     bloc spells, both through CKAN's datastore SQL endpoint.
+  * es.wikipedia.org/wiki/Anexo:Diputados_nacionales_de_Argentina_(...) --
+    the sitting Cámara, only when datos.hcdn.gob.ar refuses the roster (a
+    gap all the same; "THE ROSTER'S SECOND ROUTE" below).
 
 DIPUTADOS ROLL CALLS ARE NOT COLLECTED. votaciones.hcdn.gob.ar, the only
 place HCDN publishes them since 2019, never completed a TLS handshake from
@@ -32,6 +35,37 @@ the laptop (London) or from a GitHub runner on 9 October 2026. Each run asks
 it once, briefly, and says what it got; a refusal is the known state and is
 NOT a gap (it would turn every weekly red for a block we already know of).
 If it ever answers, the log says so loudly.
+
+  Re-tried 21 October 2026 (branch ar-co-votes), every route we could find:
+  votaciones.hcdn.gob.ar timed out in the TLS handshake from the laptop
+  (London) and from the Mac Mini (three patient robots.txt attempts each,
+  150 s), and from GitHub's runner in the 17 October weekly's log; the CKAN
+  portal's own search (package_search?q=votaciones, one request) lists only
+  "Votaciones Nominales", whose resources stop at período 137 (last modified
+  3 February 2020); the one third-party dataset found (the legislAr R
+  package, La Década Votada) was last pushed in January 2022. HCDN's own
+  "actas de votación" are linked from www.hcdn.gob.ar, which AR4 keeps away
+  from Claude sessions, so they were not explored. The 12 October request
+  to HCDN's open-data office (dtl.dgis@hcdn.gob.ar) is unanswered; a
+  follow-up is drafted in docs/argentina-scope.md. Diputados votes stay a
+  known gap, reported, never routed around.
+
+  Since 21 October 2026 the scheduled weekly on the Mac Mini also probes
+  HCDN's own actas on www.hcdn.gob.ar (tools/ar_hcdn_actas.py, Chris's
+  agreement under AR4), and stores Diputados roll calls only if they carry
+  member-by-member votes. This collector's knock is unchanged.
+
+SENATE BACKFILL AND BILL LINKAGE (21 October 2026). The weekly reads the
+current year's listing, and then each earlier year back to
+SENATE_FIRST_YEAR (2023: the period that began on 10 December 2023) until
+every acta on that year's listing is stored (ar_reads 'senate-year/<y>'),
+newest first, within the run's budget. An acta that names no expediente but
+an Orden del Día (54 of the 139 stored 2026 actas did: the Banco Central
+charter, biofuels, judicial nominations) is linked through the Orden del
+Día's own page (/parlamentario/parlamentaria/ordenDelDiaResultadoLink/
+<year>/<n>), which lists its expedientes; the page is read once per Orden
+(ar_reads 'od/<year>/<n>'), and stored actas still unlinked are repaired a
+few Ordenes a run (OD_REPAIR_LIMIT).
 
 DATOS.HCDN.GOB.AR TURNS CLIENTS AWAY. On 9 October 2026 it stopped
 accepting connections from the laptop five times, for ten to sixty minutes,
@@ -45,7 +79,68 @@ at most DATOS_MAX_REQUESTS a run, one every DATOS_THROTTLE_S seconds, and
 the first refusal ends the pull for the run (a gap; the next run starts
 again). The weekly re-reads the last 45 days (three months) and then walks
 the backfill one month further back per spare request, newest first, until
-FIRST_PROYECTOS_DATE.
+FIRST_PROYECTOS_DATE. The watched expedientes (config/watchlist-ar.yaml) are
+asked for by key in one request of their own (21 October 2026, pull_watched),
+so they reach the store and the bill timelines without waiting for the
+backfill, while one is missing (after the roster: see below).
+
+ONE datos.hcdn.gob.ar REQUEST A RUN (21 October 2026). From the Mac Mini the
+portal has answered exactly one request a run (the 10 and 17 October
+weeklies each read October and were refused September), so the run now
+makes one, never more, with no retry (its own HttpClient, max_retries=0),
+and a refusal is one gap. The request goes to the first of, in order:
+
+  1. the Diputados roster (pull_diputados), whenever it is due (roster_due):
+     fewer than ROSTER_MIN_SITTING sitting diputados stored, the newest
+     reading older than ROSTER_MAX_AGE_DAYS, or a new chamber since it was
+     read (the Cámara renews half its seats on 10 December of odd years);
+  2. the watched expedientes, while one is missing from ar_bills;
+  3. the register, one calendar month: this run's turn of the rotation
+     (register_turn, below).
+
+Until 21 October the roster came last and was skipped whenever the register
+was refused, which on the Mini was every run: the store held 72 senators and
+no diputado, and tools/ar_hcdn_actas.py can store an HCDN acta only once 100
+of its names resolve against that roster. The roster is one resource
+("Legisladores" / "Diputados", one row per bloc spell, about 2,200 rows, the
+sitting chamber filtered by the mandate's end date), so it fits the ration.
+The cost is the register: one month a run, and in a week the roster or a
+watched key takes the request the register gets nothing.
+
+THE REGISTER'S TURN ROTATES (21 October 2026, approved by Chris). Read
+newest-window-first, the one register month a run was always the current
+month: the last days of each month were never read again once it closed,
+and the backfill never moved. Now each register turn takes, in order: the
+month just ended, once, one to two weeks after it closed (late filings; the
+window runs to LATE_UNTIL_DAYS so a turn lost to the roster is made up);
+every BACKFILL_EVERY-th turn, one older month, a cursor walking back to
+FIRST_PROYECTOS_DATE (March 2024, about thirty months, so the backfill takes
+the better part of two years at one month in three); otherwise the current
+month. The rotation is kept in ar_reads ('register/rotation' and
+'register/month/YYYY-MM'); a refused turn moves nothing. `--since` still
+forces the old windowed re-read (register_windows), one month of it a run.
+
+THE ROSTER'S SECOND ROUTE (21 October 2026, branch ar-roster-alt). That
+morning's weekly gave the roster its request and the portal refused it
+outright, so a refused roster is still a gap and then the sitting chamber
+is read from Spanish Wikipedia's list of the current Cámara
+(pull_diputados_fallback: es.wikipedia.org/wiki/Anexo:Diputados_nacionales_
+de_Argentina_(<start>-<end>), one page, robots.txt asked through
+robots_guard). No official source outside HCDN publishes the roster: the
+national portal datos.gob.ar holds no HCDN dataset (and its robots.txt
+disallows /api/), the Cámara Nacional Electoral publishes candidacy
+statistics and not who sits, and Wikidata's P39 statements for the Cámara
+mostly carry no dates (2 of the 760 open ones start on 10 December 2025),
+so it cannot say who sits today. The page (CC BY-SA 4.0) names all 257,
+and 256 of them match the HCDN roster the Mini read the same day (district
+and mandate end agreeing for every one); its blocs carry the page's own
+"actualizada al" date (14 May 2026 when built: it still printed Innovación
+Federal for the nine HCDN lists as Argentina Federal). A member already on
+the store under an HCDN key keeps it, and HCDN's spelling and bloc; the
+rest are stored as 'dip/wp-<name>' and handed to their HCDN key
+(retire_fallback_keys, votes included) the next time HCDN answers.
+datos.hcdn.gob.ar stays the preferred route: it is asked first whenever
+the roster is due.
 
 CLASSIFICATION. The English taxonomy is blind to Spanish (docs/germany-scope.md
 made the same finding for German). Until Christopher approves a Spanish term
@@ -55,6 +150,21 @@ it is used automatically, and `--reclassify` re-derives every stored row.
 Text is folded (accents and n-tilde removed) before matching, because HCDN
 prints older titles in capitals without accents; the Spanish terms are
 therefore written unaccented.
+
+  Why 138 of the 139 stored 2026 Senate actas carry no area (measured 21
+  October 2026): they are not on our ground. Read one by one, the 2026 roll
+  calls are the labour reform (26 titles), the Banco Central charter (20),
+  biofuels (10), Inocencia Fiscal II, property rights, the juvenile penal
+  regime, trade and tax treaties, glaciers, and judicial, diplomatic and
+  military nominations. The one that matched was a false hit: the
+  diplomats' promotions name the "Ministerio de Relaciones Exteriores,
+  Comercio Internacional y Culto", and "culto*" (taxonomy-es area 8, tier 2)
+  read the ministry's name as worship. NEUTRAL_PHRASES strips that
+  ministry's name (and, found in the 2023-2025 backfill, its older name
+  "Relaciones Exteriores y Culto" on 34 consular expedientes, and Ley
+  27.743's "Medidas Fiscales Paliativas", 16 actas read as palliative care)
+  before matching: the collector's text, not the shared taxonomy, so the
+  Secretaría de Culto and any "libertad de culto" still match.
 
 Separation guarantee: writes ar_* tables and the shared gaps table only.
 ONE WRITER AT A TIME on the store.
@@ -98,7 +208,9 @@ PROYECTOS_RES = "22b2d52c-7a0e-426b-ac0a-a3326c388ba6"   # Proyectos Parlamentar
 DIPUTADOS_RES = "169de2eb-465f-4007-a4c2-39a5ba4c0df3"   # Diputados, one row per bloc spell
 DATOS_WINDOW_CAP = 5000     # rows; a month is about 650, so hitting this is a gap
 DATOS_THROTTLE_S = 20.0
-DATOS_MAX_REQUESTS = 8      # per run, members included; see the docstring
+DATOS_MAX_REQUESTS = 1      # per run, everything included; see the docstring (21 October 2026)
+ROSTER_MAX_AGE_DAYS = 30    # the Diputados roster is asked again once it is this old
+ROSTER_MIN_SITTING = 200    # fewer sitting diputados stored than this reads as no roster
 SENADO_THROTTLE_S = 1.0
 VOTACIONES_HCDN = "https://votaciones.hcdn.gob.ar/"
 
@@ -111,6 +223,19 @@ FIRST_PROYECTOS_DATE = "2024-03-01"     # period 142, the start of phase 1's win
 BUDGET_S = drain.DEFAULT_S
 GAPS_EXIT = 3          # stored what it could, recorded gaps: jobs/ar-weekly.sh publishes
 EXP_REPAIR_LIMIT = 25  # Senate expediente pages re-asked per run after a refusal
+ORDEN_DIA = SENADO + "/parlamentario/parlamentaria/ordenDelDiaResultadoLink/{0}/{1}"
+OD_REPAIR_LIMIT = 40   # Ordenes del Día read per run for actas stored before the link
+SENATE_FIRST_YEAR = 2023   # the backfill floor: the period that began 10 December 2023
+# Phrases removed from the folded text before matching (see the docstring):
+# the foreign ministry's name carries "Culto", which is not worship (now
+# "... Comercio Internacional y Culto", until 2023 "Relaciones Exteriores y
+# Culto"), and Ley 27.743's name carries "Paliativas", which is not palliative
+# care (taxonomy-es area 2 notes it was measured and dropped for Argentina, but
+# the generated file still carries the shared "paliativ*").
+NEUTRAL_PHRASES = (
+    re.compile(r"relaciones\s+exteriores,?\s+(?:comercio\s+internacional\s+)?y\s+culto", re.I),
+    re.compile(r"medidas\s+fiscales\s+paliativas", re.I),
+)
 HIDDEN_AREAS = (11,)   # migration is collated, never campaigned (src/partner.py)
 
 COUNT_WORDS = {"AFIRMATIVOS": "ayes", "NEGATIVOS": "noes", "ABSTENCIONES": "abstentions",
@@ -270,15 +395,23 @@ def empty_watchlist():
     return filt.Watchlist(entities=[], bill_titles=[], act_shorts=[])
 
 
-def classify_bill(tax, wl, exp_key, title, wl_path=None):
+def match_text(title):
+    """The folded text the terms are matched on, with NEUTRAL_PHRASES removed."""
     text = ar_store.fold(title or "")
+    for pattern in NEUTRAL_PHRASES:
+        text = pattern.sub(" ", text)
+    return text
+
+
+def classify_bill(tax, wl, exp_key, title, wl_path=None):
+    text = match_text(title)
     res = filt.filter_item(tax, wl, text, title=text)
     return ar_store.add_watch_areas(res, exp_key, wl_path)
 
 
 def classify_division(tax, wl, title, bill_areas):
     """(own FilterResult, combined areas)."""
-    text = ar_store.fold(title or "")
+    text = match_text(title)
     own = filt.filter_item(tax, wl, text, title=text)
     combined = set(own.issue_areas or [])
     for areas in bill_areas:
@@ -468,15 +601,119 @@ def fetch_senate_expediente(conn, client, today, tax, wl, exp_key, number, origi
     return ok
 
 
+# --- Senate: the Orden del Día an acta names (21 October 2026) -----------------
+
+def parse_orden_dia(page):
+    """An Orden del Día page -> its expedientes, as parse_ver_exp_href tuples,
+    in page order, without repeats. Only the listing table's links count (the
+    search form above it has none, but be strict)."""
+    table = page.split('summary="Listado de Ordenes', 1)
+    body = table[1] if len(table) == 2 else ""
+    out, seen = [], set()
+    for href in re.findall(r"href=\"(/parlamentario/comisiones/verExp/[^\"]+)\"", body):
+        parsed = parse_ver_exp_href(href)
+        if parsed and parsed[0] not in seen:
+            seen.add(parsed[0])
+            out.append(parsed)
+    return out
+
+
+def _od_parts(order):
+    """'OD-367/2026' -> (2026, 367), else None."""
+    hit = re.match(r"^OD-(\d+)/(\d{4})$", order or "")
+    return (int(hit.group(2)), int(hit.group(1))) if hit else None
+
+
+def orden_expedientes(conn, client, today, orders, log=print):
+    """The expedientes behind an acta's Ordenes del Día: each page read once
+    (ar_reads), a refusal a gap and an empty answer this run. Returns (list of
+    parse_ver_exp_href tuples, pages read, gaps)."""
+    out, seen, read, gaps = [], set(), 0, 0
+    for order in orders or []:
+        parts = _od_parts(order)
+        if not parts:
+            continue
+        key = "od/{0}/{1}".format(*parts)
+        row = conn.execute("SELECT payload FROM ar_reads WHERE read_key=?", (key,)).fetchone()
+        if row:
+            exps = [tuple(e) for e in json.loads(row[0] or "[]")]
+        else:
+            try:
+                exps = parse_orden_dia(client.get_text(ORDEN_DIA.format(*parts), FEED,
+                                                       "senado-od-{0}-{1}".format(*parts)))
+            except FetchError as exc:
+                _gap(conn, today, "senado orden del dia {0}: {1}".format(order, exc))
+                log("  [gap] orden del dia {0}: {1}".format(order, str(exc)[:70]))
+                gaps += 1
+                continue
+            read += 1
+            conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) "
+                         "VALUES (?,?,?,?)", (key, "od", json.dumps(exps), today))
+        for e in exps:
+            if e[0] not in seen:
+                seen.add(e[0])
+                out.append(e)
+    return out, read, gaps
+
+
+# --- Senate: which years' listings to read (21 October 2026) -------------------
+
+def senate_years(conn, today, first=SENATE_FIRST_YEAR):
+    """The weekly's years: the current one (and the last in January and
+    February), then every earlier year back to `first` whose listing is not
+    yet wholly stored, newest first."""
+    current = default_years(today)
+    done = {int(k.split("/")[1]) for (k,) in conn.execute(
+        "SELECT read_key FROM ar_reads WHERE kind='senate-year'")}
+    back = [y for y in range(min(current) - 1, first - 1, -1) if y not in done]
+    return sorted(current, reverse=True) + back
+
+
+def _mark_year(conn, today, year, actas):
+    """Record a past year whose every listed acta is stored: the backfill then
+    stops asking for its listing. The current year is never marked."""
+    if year >= int(today[:4]) or not actas:
+        return False
+    stored = {k for (k,) in conn.execute("SELECT division_key FROM ar_divisions")}
+    have = sum(1 for a in actas if a["key"] in stored)
+    if have < len(actas):
+        return False
+    conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) "
+                 "VALUES (?,?,?,?)", ("senate-year/{0}".format(year), "senate-year",
+                                      json.dumps({"listed": len(actas), "stored": have}), today))
+    conn.commit()
+    return True
+
+
 def pull_senate(conn, client, today, years, tax, wl, log=print, budget=None, wl_path=None,
                 limit=None):
     stats = {"listed": 0, "new": 0, "ours": 0, "gaps": 0, "votes": 0, "dropped": 0,
-             "expedientes": 0}
+             "expedientes": 0, "ordenes": 0, "relinked": 0}
     resolve = HistoricRoster(client)
     have = {k: d for k, d in conn.execute("SELECT division_key, has_detail FROM ar_divisions "
                                           "WHERE chamber='senado'")}
     fetched_exps = set()
     done = 0
+
+    def fetch_exps(exps):
+        for exp_key, number, origin, eyear, tipo in exps:
+            if exp_key in fetched_exps:
+                continue
+            row = conn.execute("SELECT title FROM ar_bills WHERE exp_key=?", (exp_key,)).fetchone()
+            if row and row[0]:
+                continue
+            fetched_exps.add(exp_key)
+            if not fetch_senate_expediente(conn, client, today, tax, wl, exp_key, number, origin,
+                                           eyear, tipo, log, wl_path):
+                stats["gaps"] += 1
+            stats["expedientes"] += 1
+
+    def ordenes(orders):
+        exps, read, gaps = orden_expedientes(conn, client, today, orders, log=log)
+        stats["ordenes"] += read
+        stats["gaps"] += gaps
+        return exps
+
     # Repair first: an expediente whose page was refused on an earlier run is
     # stored with no title, and no new acta may ever name it again.
     for exp_key, number, origin, eyear, tipo in conn.execute(
@@ -487,6 +724,24 @@ def pull_senate(conn, client, today, years, tax, wl, log=print, budget=None, wl_
                                        eyear, tipo, log, wl_path):
             stats["gaps"] += 1
         stats["expedientes"] += 1
+    # Then the actas stored before the Orden del Día link (or whose Orden was
+    # refused): a few Ordenes a run, the acta's exp_keys filled from them.
+    asked = 0
+    for dkey, orders in conn.execute(
+            "SELECT division_key, orders FROM ar_divisions WHERE chamber='senado' AND "
+            "COALESCE(exp_keys, '[]') = '[]' AND COALESCE(orders, '[]') != '[]' "
+            "ORDER BY date DESC").fetchall():
+        if asked >= OD_REPAIR_LIMIT or (budget is not None and budget.exhausted()):
+            break
+        before = stats["ordenes"]
+        exps = ordenes(json.loads(orders))
+        asked += stats["ordenes"] - before
+        if exps:
+            fetch_exps(exps)
+            conn.execute("UPDATE ar_divisions SET exp_keys=? WHERE division_key=?",
+                         (ar_store.dumps([e[0] for e in exps]), dkey))
+            stats["relinked"] += 1
+        conn.commit()
     for year in years:
         try:
             page = client.post_form(ACTAS, {"busqueda_actas[anio]": str(year),
@@ -511,17 +766,9 @@ def pull_senate(conn, client, today, years, tax, wl, log=print, budget=None, wl_
                 return stats
             if limit is not None and done >= limit:
                 return stats
-            for exp_key, number, origin, eyear, tipo in a["exps"]:
-                if exp_key in fetched_exps:
-                    continue
-                row = conn.execute("SELECT title FROM ar_bills WHERE exp_key=?", (exp_key,)).fetchone()
-                if row and row[0]:
-                    continue
-                fetched_exps.add(exp_key)
-                if not fetch_senate_expediente(conn, client, today, tax, wl, exp_key, number, origin,
-                                               eyear, tipo, log, wl_path):
-                    stats["gaps"] += 1
-                stats["expedientes"] += 1
+            if not a["exps"] and a["orders"]:
+                a = dict(a, exps=ordenes(a["orders"]))
+            fetch_exps(a["exps"])
             detail = None
             if a["has_detail"]:
                 try:
@@ -549,6 +796,9 @@ def pull_senate(conn, client, today, years, tax, wl, log=print, budget=None, wl_
             stats["votes"] += len((detail or {}).get("votes") or []) - len(dropped)
             done += 1
             conn.commit()
+        if _mark_year(conn, today, year, actas):
+            log("ar-rollcalls: Senate {0}: every listed acta stored; the backfill will not ask "
+                "for that year again".format(year))
     if resolve.failed:
         log("  historic roster unavailable: {0}".format(resolve.failed[:80]))
     return stats
@@ -627,19 +877,104 @@ def proyecto_record(r):
             "exp_other": sen_key(*hit.groups()) if hit else None}
 
 
+# --- the register's turn: which month (21 October 2026) ---------------------------
+#
+# Why. With one datos.hcdn.gob.ar request a run (above), the register's turn
+# went to the newest window of register_windows, which is always the current
+# month: a filing that lands in the last days of a month (HCDN publishes a
+# Trámite Parlamentario a few days after entry and back-dates corrections)
+# was never read once the month turned, and the backfill to
+# FIRST_PROYECTOS_DATE never moved. Chris approved a rotation on 21 October.
+#
+# What. Each register turn reads one calendar month, the first that applies:
+#
+#   1. LATE: the month just ended, once, LATE_FROM_DAYS to LATE_UNTIL_DAYS
+#      after it closed (one to two weeks; the extra week lets a turn taken by
+#      the roster or the watched keys be made up), for the late filings;
+#   2. BACKFILL: after BACKFILL_EVERY - 1 other register turns, one older
+#      month, walking back from the month before last to FIRST_PROYECTOS_DATE
+#      (the cursor, ar_reads 'register/rotation'); none once the floor is read;
+#   3. CURRENT: otherwise, the month containing today.
+#
+# State lives in ar_reads: 'register/rotation' ({"since_backfill": n,
+# "cursor": "YYYY-MM-01"}, the oldest month the backfill has read) and
+# 'register/month/YYYY-MM' (what each read stored, and on which day). A
+# refused turn changes nothing, so the same month is asked next time; still
+# one request a run, no retry. `--since` keeps the old windowed re-read.
+
+LATE_FROM_DAYS = 7      # after the month closes (its last day + 1 = day 0)
+LATE_UNTIL_DAYS = 20
+BACKFILL_EVERY = 3      # every third register turn goes to the backfill
+ROTATION_KEY = "register/rotation"
+
+
+def _read_payload(conn, key):
+    row = conn.execute("SELECT payload, read_on FROM ar_reads WHERE read_key=?", (key,)).fetchone()
+    if not row:
+        return None, None
+    try:
+        return json.loads(row[0] or "{}"), row[1]
+    except ValueError:
+        return {}, row[1]
+
+
+def _month_key(start):
+    return "register/month/" + start[:7]
+
+
+def register_turn(conn, today, first=FIRST_PROYECTOS_DATE):
+    """This run's register month: (kind, start, end), kind 'late', 'backfill'
+    or 'current' (see above). Reads ar_reads, writes nothing."""
+    t = datetime.date.fromisoformat(today)
+    this = _month_start(t)
+    last = _month_start(this - datetime.timedelta(days=1))
+    floor = _month_start(datetime.date.fromisoformat(first))
+    since_close = (t - this).days
+    if LATE_FROM_DAYS <= since_close <= LATE_UNTIL_DAYS and last >= floor:
+        _, read_on = _read_payload(conn, _month_key(last.isoformat()))
+        late_from = (this + datetime.timedelta(days=LATE_FROM_DAYS)).isoformat()
+        if not read_on or read_on[:10] < late_from:
+            return "late", last.isoformat(), this.isoformat()
+    state, _ = _read_payload(conn, ROTATION_KEY)
+    state = state or {}
+    cursor = datetime.date.fromisoformat(state.get("cursor") or last.isoformat())
+    nxt = _month_start(min(cursor, last) - datetime.timedelta(days=1))
+    if state.get("since_backfill", 0) >= BACKFILL_EVERY - 1 and nxt >= floor:
+        return "backfill", nxt.isoformat(), _next_month(nxt).isoformat()
+    return "current", this.isoformat(), _next_month(this).isoformat()
+
+
+def record_turn(conn, today, kind, start, rows):
+    """After a register month was read: remember it and move the rotation."""
+    conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) "
+                 "VALUES (?, 'register-month', ?, ?)",
+                 (_month_key(start), json.dumps({"rows": rows, "turn": kind}), today))
+    state, _ = _read_payload(conn, ROTATION_KEY)
+    state = state or {}
+    if kind == "backfill":
+        state["since_backfill"] = 0
+        state["cursor"] = start
+    else:
+        state["since_backfill"] = state.get("since_backfill", 0) + 1
+    conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) "
+                 "VALUES (?, 'register', ?, ?)", (ROTATION_KEY, json.dumps(state), today))
+
+
 def pull_proyectos(conn, client, today, tax, wl, since=None, log=print, wl_path=None,
                    budget=None, max_requests=DATOS_MAX_REQUESTS):
-    """The register, a calendar month per request (register_windows). Stops
+    """The register, a calendar month per request. Without `since` the month
+    is this run's turn (register_turn: late, backfill or current); `since`
+    forces the old windowed re-read from that date (register_windows). Stops
     at the first refusal (one gap) or quietly at `max_requests`, saying so.
-    `since` forces a re-read from that date instead. Returns (rows, on our
-    ground, gaps)."""
+    Returns (rows, on our ground, gaps)."""
+    turn = None
     if since:
         windows = register_windows(today, newest=today, oldest=FIRST_PROYECTOS_DATE, lookback=(
             datetime.date.fromisoformat(today) - datetime.date.fromisoformat(since)).days)
     else:
-        newest, oldest = conn.execute("SELECT MAX(published), MIN(published) FROM ar_bills "
-                                      "WHERE chamber='diputados'").fetchone()
-        windows = register_windows(today, newest=newest, oldest=oldest)
+        turn = register_turn(conn, today)
+        windows = [turn[1:]]
+        log("  register: this run's month {0} ({1})".format(turn[1][:7], turn[0]))
     rows, ours = 0, 0
     for asked, (start, end) in enumerate(windows):
         if asked >= max_requests or (budget is not None and budget.exhausted()):
@@ -667,8 +1002,151 @@ def pull_proyectos(conn, client, today, tax, wl, since=None, log=print, wl_path=
             res = store_bill(conn, tax, wl, rec, today, wl_path)
             rows += 1
             ours += on_our_ground(res.issue_areas)
+        if turn:
+            record_turn(conn, today, turn[0], start, len(recs))
         conn.commit()
     return rows, ours, 0
+
+
+# --- the watched expedientes, by key (21 October 2026) ---------------------------
+#
+# Why. config/watchlist-ar.yaml names Diputados expedientes from June to
+# October 2026, but the register reaches them only through the month-by-month
+# backfill, and on the Mini datos.hcdn.gob.ar has answered one request a run:
+# the 10 and 17 October weeklies each read October and were refused September
+# (gaps table, "hcdn proyectos 2026-09-01 to 2026-10-01"). So on 20 October
+# the store held none of the 14 watched Diputados expedientes, the bill
+# timelines (src/country_votes.timelines) had nothing to draw for Argentina,
+# and its tracker's bills board fell back to the edition's own table.
+#
+# What. One small datastore SQL request for exactly the watched keys
+# ('"EXP_DIPUTADOS" IN (...)', no ORDER BY, no OFFSET: the shape the host
+# answers), each row stored through store_bill as the register would store it.
+# It is asked only while a watched key is missing from ar_bills, and since
+# 21 October 2026 only when the Diputados roster is not due (pull_datos: one
+# datos.hcdn.gob.ar request a run, the roster first). Measured from the
+# laptop on 20 October 2026: three keys in 1.3 seconds.
+
+def watched_dip_numbers(wl_path=None):
+    """{'4139-D-2026': 'dip/4139-D-2026'} for every watched Diputados key."""
+    return {key[4:]: key for key in ar_store.watchlist(wl_path) if key.startswith("dip/")}
+
+
+def watched_sql(numbers):
+    quoted = ",".join("'{0}'".format(n.replace("'", "")) for n in sorted(numbers))
+    return ('SELECT "PROYECTO_ID","TITULO","PUBLICACION_FECHA","PUBLICACION_ID","CAMARA_ORIGEN",'
+            '"EXP_DIPUTADOS","EXP_SENADO","TIPO","AUTOR" FROM "{0}" WHERE "EXP_DIPUTADOS" IN ({1}) '
+            "LIMIT {2}".format(PROYECTOS_RES, quoted, DATOS_WINDOW_CAP))
+
+
+def watched_missing(conn, wl_path=None):
+    have = {r[0] for r in conn.execute("SELECT exp_key FROM ar_bills WHERE chamber='diputados'")}
+    return sorted(k for k in watched_dip_numbers(wl_path).values() if k not in have)
+
+
+def pull_watched(conn, client, today, tax, wl, log=print, wl_path=None):
+    """The watched Diputados expedientes, by key, in one request. Returns
+    (stored, still missing, gaps)."""
+    numbers = watched_dip_numbers(wl_path)
+    if not numbers:
+        return 0, [], 0
+    try:
+        payload = client.get_json(_sql_url(watched_sql(numbers)), FEED, "hcdn-proyectos-watched")
+        recs = payload["result"]["records"]
+    except (FetchError, KeyError, TypeError, ValueError) as exc:
+        _gap(conn, today, "hcdn proyectos (watched expedientes): {0}".format(exc))
+        conn.commit()
+        log("  [gap] hcdn watched expedientes: {0}".format(str(exc)[:80]))
+        return 0, watched_missing(conn, wl_path), 1
+    stored = 0
+    for r in recs:
+        rec = proyecto_record(r)
+        if not rec or rec["exp_key"] not in numbers.values():
+            continue
+        store_bill(conn, tax, wl, rec, today, wl_path)
+        stored += 1
+    conn.commit()
+    missing = watched_missing(conn, wl_path)
+    if missing:
+        # Not a gap: the register may simply not print the number (a key
+        # mistyped in the watchlist, or an item of another kind).
+        log("  watched expedientes not in the register: {0}".format(", ".join(missing)))
+    return stored, missing, 0
+
+
+# --- the decrees' expedientes (23 October 2026) -----------------------------------
+#
+# Chris, 23 October 2026: "Do whatever else is possible for parity". The
+# secondary legislation step (src/secondary_leg_sources/ar.py, Ley 26.122)
+# reads the Comisión Bicameral's dictámenes from HCDN's open data, and a
+# dictamen names its expediente by HCDN's PROYECTO_ID alone: 125 of the 127
+# since October 2023 could not be joined to their decree, because the
+# register (above) had not reached their months. The Senate's open data has
+# no expedientes dataset and its pages carry no PROYECTO_ID, so the join
+# needs HCDN's register: the step leaves the unjoined ids in ar_reads
+# (DNU_UNJOINED_KEY), and this turn of the run's one datos.hcdn.gob.ar
+# request (after the roster and the watched keys, before the month of the
+# register) asks for those expedientes BY ID, in one query, and stores them
+# as the register does. Once they are in ar_bills the step joins them, and
+# the turn is not taken again (AR4: only the scheduled monitor asks HCDN).
+
+DNU_UNJOINED_KEY = "secleg/dnu-unjoined"
+DNU_IDS_MAX = 200
+
+
+def dnu_unjoined(conn):
+    """The dictámenes' PROYECTO_IDs the secondary legislation step could not
+    join, less those ar_bills now holds; [] when none is recorded."""
+    try:
+        row = conn.execute("SELECT payload FROM ar_reads WHERE read_key=?", (DNU_UNJOINED_KEY,)).fetchone()
+    except Exception:                                   # noqa: BLE001 - an old store
+        return []
+    if not row or not row[0]:
+        return []
+    try:
+        ids = json.loads(row[0]).get("ids") or []
+    except (TypeError, ValueError, AttributeError):
+        return []
+    have = {r[0] for r in conn.execute("SELECT proyecto_id FROM ar_bills WHERE proyecto_id IS NOT NULL")}
+    return sorted({str(i) for i in ids if re.match(r"^HCDN\d+$", str(i))} - have)
+
+
+def proyecto_ids_sql(ids):
+    quoted = ",".join("'{0}'".format(i) for i in sorted(ids)[:DNU_IDS_MAX])
+    return ('SELECT "PROYECTO_ID","TITULO","PUBLICACION_FECHA","PUBLICACION_ID","CAMARA_ORIGEN",'
+            '"EXP_DIPUTADOS","EXP_SENADO","TIPO","AUTOR" FROM "{0}" WHERE "PROYECTO_ID" IN ({1}) '
+            "LIMIT {2}".format(PROYECTOS_RES, quoted, DATOS_WINDOW_CAP))
+
+
+def pull_dnu_expedientes(conn, client, today, tax, wl, log=print, wl_path=None):
+    """The decrees' expedientes the Bicameral's dictámenes name, by
+    PROYECTO_ID, in one request. Returns (stored, still unjoined, gaps)."""
+    ids = dnu_unjoined(conn)
+    if not ids:
+        return 0, [], 0
+    try:
+        payload = client.get_json(_sql_url(proyecto_ids_sql(ids)), FEED, "hcdn-proyectos-dnu")
+        recs = payload["result"]["records"]
+    except (FetchError, KeyError, TypeError, ValueError) as exc:
+        _gap(conn, today, "hcdn proyectos (the decrees' expedientes): {0}".format(exc))
+        conn.commit()
+        log("  [gap] hcdn the decrees' expedientes: {0}".format(str(exc)[:80]))
+        return 0, ids, 1
+    stored = 0
+    wanted = set(ids)
+    for r in recs:
+        rec = proyecto_record(r)
+        if not rec or rec.get("proyecto_id") not in wanted:
+            continue
+        store_bill(conn, tax, wl, rec, today, wl_path)
+        stored += 1
+    conn.commit()
+    left = dnu_unjoined(conn)
+    if left:
+        # Not a gap: an id the register does not print (none expected).
+        log("  decrees' expedientes not in the register: {0}{1}".format(
+            ", ".join(left[:10]), " and {0} more".format(len(left) - 10) if len(left) > 10 else ""))
+    return stored, left, 0
 
 
 def diputados_sql(today):
@@ -694,8 +1172,305 @@ def pull_diputados(conn, client, today):
                      bloc=_squash(r.get("BLOQUE")), province=_squash(r.get("DISTRITO")),
                      term_start=(r.get("INICIO") or "")[:10] or None,
                      term_end=(r.get("FIN") or "")[:10] or None, current=1)
+    retire_fallback_keys(conn)
     conn.commit()
     return len(current)
+
+
+# --- Diputados: the roster's fallback (21 October 2026) ------------------------
+#
+# When datos.hcdn.gob.ar refuses the roster, the sitting chamber is read from
+# Spanish Wikipedia's list of the current Cámara ("Anexo:Diputados nacionales
+# de Argentina (2025-2027)"), one page through robots_guard. Why that and not
+# an official source: the module docstring and docs/argentina-scope.md, "The
+# Diputados roster: a second route". The page gives every sitting diputado's
+# name (a Sortname template: surname, given names), district, bloc, legal
+# mandate and the date they actually took the seat.
+#
+# Keys. Wikipedia carries no HCDN ID, so a member is first matched to a
+# diputado the HCDN roster already gave the store (same_diputado: the same
+# folded name, else the same district with compatible surnames and a given
+# name in common, and only when exactly one matches) and refreshed under
+# that key, keeping HCDN's spelling and bloc. Anyone else is stored under
+# 'dip/wp-<folded name>'. When the HCDN roster next answers,
+# retire_fallback_keys moves each such member's votes to their HCDN key and
+# drops the stand-in row, so the two routes never leave one person twice.
+
+WIKI_ROSTER = "https://es.wikipedia.org/wiki/Anexo:Diputados_nacionales_de_Argentina_({0}-{1})"
+WIKI_LICENCE = "CC BY-SA 4.0, Wikipedia contributors"
+_NAME_PARTICLES = {"DE", "DEL", "LA", "LAS", "LOS", "Y"}
+_FOOTNOTE = re.compile(r"\[\s*[a-z0-9]{1,3}\s*\]")
+
+
+def chamber_period(today):
+    """(2025, 2027) for any day from 10 December 2025 to 9 December 2027: a
+    Cámara sits from 10 December of an odd year for two years."""
+    d = datetime.date.fromisoformat(today)
+    y = d.year if d.year % 2 else d.year - 1
+    if d < datetime.date(y, 12, 10):
+        y -= 2
+    return y, y + 2
+
+
+def diputado_name(name):
+    """'Martínez , Germán Pedro' -> 'MARTINEZ, GERMAN PEDRO': in capitals with
+    the vowel accents folded, HCDN's own printing. Ñ and Ü are KEPT
+    ('IBAÑEZ, MARIA CECILIA'): HCDN's datastore drops them ('IBAEZ'), and
+    tools/ar_hcdn_actas.py folds a stored Ñ to N and also reads an acta's
+    line with them dropped, so either acta spelling still finds the member."""
+    t = (htmllib.unescape(name or "").upper().replace("\u00d1", "\x00N").replace("\u00dc", "\x00U"))
+    t = ar_store.fold(t).replace("\x00N", "\u00d1").replace("\x00U", "\u00dc")
+    t = re.sub(r"\s*,\s*", ", ", t)
+    return _squash(t)
+
+
+def _variants(name):
+    """The printings a diputado's name can match under: as given, Ñ/Ü
+    folded to N/U, and Ñ/Ü dropped (HCDN's datastore)."""
+    t = diputado_name(name) or ""
+    return {t, _squash(ar_store.fold(t)), _squash(_lossy(t))} - {None, ""}
+
+
+def _district(name):
+    t = _squash(ar_store.fold(name or "").upper())
+    if not t:
+        return None
+    if t.startswith("CIUDAD") or t == "CABA":
+        return "CIUDAD DE BUENOS AIRES"
+    if t.startswith("TIERRA DEL FUEGO"):
+        return "TIERRA DEL FUEGO"
+    return t.replace("PROVINCIA DE ", "")
+
+
+def _dmy(text):
+    hit = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", text or "")
+    return "{2}-{1:0>2}-{0:0>2}".format(*hit.groups()) if hit else None
+
+
+def parse_wikipedia_roster(page, today):
+    """-> (members, the page's 'actualizada al' date for its blocs). Every row
+    of the members table (the wikitable with "Mandato real") whose real
+    mandate is open today."""
+    def bare(fragment):
+        return _squash(htmllib.unescape(re.sub(r"<[^>]+>", "", fragment or ""))) or ""
+
+    stamp = re.search(r"actualizada al (\d{1,2}/\d{1,2}/\d{4})", page or "")
+    out = []
+    for table in re.findall(r"<table[^>]*wikitable.*?</table>", page or "", re.S):
+        if "Mandato real" not in table:
+            continue
+        district = None
+        for row in re.findall(r"<tr.*?</tr>", table, re.S):
+            cells = re.findall(r"<td([^>]*)>(.*?)</td>", row, re.S)
+            if len(cells) == 9:            # a district's first row carries it (rowspan)
+                district = _text(cells[0][1])
+                cells = cells[1:]
+            if len(cells) != 8:
+                continue
+            raw = cells[1][1]
+            hidden = re.search(r'<span style="display:none;?"[^>]*>(.*?)</span>', raw, re.S)
+            name = diputado_name(bare(hidden.group(1) if hidden else raw))
+            legal_start, legal_end = _dmy(_text(cells[4][1])), _dmy(_text(cells[5][1]))
+            real_start = _dmy(_FOOTNOTE.sub("", _text(cells[6][1])))
+            real_end = _text(cells[7][1])
+            open_ = "en el cargo" in real_end.lower() or (_dmy(real_end) or "") >= today
+            # The seat on THIS Cámara: from the later of the legal start and
+            # the day taken (a substitute's); a re-elected member's real start
+            # is their first term's.
+            start = max([d for d in (legal_start, real_start) if d], default=None)
+            if not name or not open_ or (start or "") > today:
+                continue
+            out.append({"name": name, "district": _district(district),
+                        "bloc": _squash(ar_store.fold(_text(cells[3][1])).upper()),
+                        "term_start": start, "term_end": legal_end})
+    return out, (_dmy(stamp.group(1)) if stamp else None)
+
+
+def _name_parts(name):
+    """'SANTILLAN Y JUAREZ BRAHIM, JULIANA' -> ({SANTILLAN, JUAREZ, BRAHIM},
+    {JULIANA}); a quoted nickname, initials and particles are left out."""
+    t = re.sub(r'"[^"]*"|“[^”]*”', " ", ar_store.fold(name or "").upper())
+    surname, _, given = t.partition(",")
+
+    def words(s):
+        return {w for w in re.findall(r"[A-Z]+", s) if w not in _NAME_PARTICLES and len(w) > 1}
+    return words(surname), words(given)
+
+
+def _lossy(name):
+    """HCDN's datastore drops Ñ and Ü ('IBAEZ'): the same name, so dropped."""
+    return re.sub("[ÑñÜü]", "", name or "")
+
+
+def same_diputado(name, district, other, other_district):
+    """True when two printings name the same diputado: the same folded name
+    (with or without Ñ/Ü), or, in the same district, one surname's words
+    within the other's and a given name in common ('LEMOINE, LILIA' and
+    'BOLUKALO LEMOINE, LILIA ADELA'; 'VELAZQUEZ, M. ELENA' and 'VELAZQUEZ,
+    MARIA ELENA')."""
+    if _variants(name) & _variants(other):
+        return True
+    if not district or _district(district) != _district(other_district):
+        return False
+    for x in _variants(name):
+        for y in _variants(other):
+            (s1, g1), (s2, g2) = _name_parts(x), _name_parts(y)
+            if s1 and s2 and (s1 <= s2 or s2 <= s1) and g1 & g2:
+                return True
+    return False
+
+
+def _match_one(name, district, rows):
+    """The one key in rows (key, name, district) naming this diputado: an
+    exact folded name first, else the looser same_diputado; never a guess
+    between two."""
+    mine = _variants(name)
+    exact = {k for k, n, _d in rows if mine & _variants(n)}
+    keys = exact or {k for k, n, d in rows if same_diputado(name, district, n, d)}
+    return keys.pop() if len(keys) == 1 else None
+
+
+def _wp_key(name, taken):
+    slug = re.sub(r"[^a-z0-9]+", "-", ar_store.fold(name).lower()).strip("-")
+    key, n = "dip/wp-" + slug, 2
+    while key in taken:
+        key, n = "dip/wp-{0}-{1}".format(slug, n), n + 1
+    return key
+
+
+def pull_diputados_fallback(conn, client, today, log=print):
+    """The sitting chamber from Spanish Wikipedia (see above), one request.
+    Returns (sitting diputados stored, of which matched to an HCDN key)."""
+    start, end = chamber_period(today)
+    page = client.get_bytes(WIKI_ROSTER.format(start, end), FEED,
+                            "wp-diputados-{0}-{1}".format(start, end)).decode("utf-8")
+    members, blocs_as_of = parse_wikipedia_roster(page, today)
+    if len(members) < ROSTER_MIN_SITTING:
+        raise ValueError("Wikipedia listed {0} sitting diputados, expected 257".format(len(members)))
+    hcdn = conn.execute("SELECT member_key, name, province FROM ar_members WHERE "
+                        "chamber='diputados' AND member_key LIKE 'dip/HCDN%'").fetchall()
+    conn.execute("UPDATE ar_members SET current=0 WHERE chamber='diputados'")
+    taken, matched = set(), 0
+    for m in members:
+        key = _match_one(m["name"], m["district"], hcdn)
+        if key:
+            matched += 1
+            # HCDN's own spelling and bloc stand; the page confirms the seat.
+            store_member(conn, key, "diputados", today, province=m["district"],
+                         term_start=m["term_start"], term_end=m["term_end"], current=1)
+        else:
+            key = _wp_key(m["name"], taken)
+            store_member(conn, key, "diputados", today, name=m["name"], bloc=m["bloc"],
+                         province=m["district"], term_start=m["term_start"],
+                         term_end=m["term_end"], current=1)
+        taken.add(key)
+    conn.commit()
+    log("ar-rollcalls: {0} sitting diputados from es.wikipedia.org, the fallback for the HCDN "
+        "roster ({1}; blocs as of {2} by the page; {3} matched to an HCDN key)".format(
+            len(members), WIKI_LICENCE, blocs_as_of or "an undated note", matched))
+    return len(members), matched
+
+
+def retire_fallback_keys(conn):
+    """After an HCDN roster read: each 'dip/wp-' member who is one HCDN
+    diputado hands their votes to the HCDN key and the stand-in row goes.
+    Returns how many were retired; an unmatched one stays, not current."""
+    hcdn = conn.execute("SELECT member_key, name, province FROM ar_members WHERE "
+                        "chamber='diputados' AND member_key LIKE 'dip/HCDN%'").fetchall()
+    retired = 0
+    for key, name, district in conn.execute(
+            "SELECT member_key, name, province FROM ar_members "
+            "WHERE member_key LIKE 'dip/wp-%'").fetchall():
+        target = _match_one(name, district, hcdn)
+        if not target:
+            continue
+        conn.execute("UPDATE OR IGNORE ar_votes SET member_key=? WHERE member_key=?", (target, key))
+        conn.execute("DELETE FROM ar_votes WHERE member_key=?", (key,))
+        conn.execute("DELETE FROM ar_members WHERE member_key=?", (key,))
+        retired += 1
+    return retired
+
+
+def term_changes_between(after, upto):
+    """The 10 Decembers of odd years in (after, upto]: the days a new Cámara
+    (half the seats renewed) takes office. ISO dates in, ISO dates out."""
+    a, b = datetime.date.fromisoformat(after), datetime.date.fromisoformat(upto)
+    return [datetime.date(y, 12, 10).isoformat() for y in range(a.year, b.year + 1)
+            if y % 2 == 1 and a < datetime.date(y, 12, 10) <= b]
+
+
+def roster_due(conn, today, max_age=ROSTER_MAX_AGE_DAYS):
+    """Why the Diputados roster should take this run's datos.hcdn.gob.ar
+    request, or None when the stored one is fresh. Its age is the newest
+    last_seen of a sitting diputado (store_member sets it on every read)."""
+    n, last = conn.execute("SELECT COUNT(*), MAX(last_seen) FROM ar_members "
+                           "WHERE chamber='diputados' AND current=1").fetchone()
+    if n < ROSTER_MIN_SITTING:
+        return "empty ({0} sitting diputados stored)".format(n) if not n else \
+            "short ({0} sitting diputados stored)".format(n)
+    last = (last or "")[:10]
+    if not last:
+        return "undated"
+    age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(last)).days
+    if age > max_age:
+        return "stale (read {0}, {1} days ago)".format(last, age)
+    changes = term_changes_between(last, today)
+    if changes:
+        return "a new chamber took office on {0} (read {1})".format(changes[-1], last)
+    return None
+
+
+def pull_datos(conn, client, today, tax, wl, members=True, proyectos=True, since=None,
+               log=print, wl_path=None, budget=None, fallback_client=None):
+    """This run's one datos.hcdn.gob.ar request (see the docstring): the
+    roster when due, else the watched expedientes while one is missing, else
+    the decrees' expedientes the Bicameral's dictámenes name while one is
+    unjoined (23 October 2026), else one month of the register. A refused roster is a gap, and then (with a
+    fallback_client) the roster is read from Spanish Wikipedia instead.
+    Returns (what was asked, gaps)."""
+    due = roster_due(conn, today) if members else None
+    if due:
+        log("ar-rollcalls: datos.hcdn.gob.ar request: the Diputados roster ({0}); the "
+            "register and the watched expedientes wait for a later run".format(due))
+        try:
+            n = pull_diputados(conn, client, today)
+        except (FetchError, ValueError, KeyError, TypeError) as exc:
+            _gap(conn, today, "members diputados: {0}".format(exc))
+            conn.commit()
+            log("  [gap] members diputados: {0}".format(str(exc)[:300]))
+            if fallback_client is None:
+                return "roster", 1
+            try:
+                pull_diputados_fallback(conn, fallback_client, today, log=log)
+            except (FetchError, ValueError, KeyError, TypeError, UnicodeDecodeError) as exc2:
+                _gap(conn, today, "members diputados (Wikipedia fallback): {0}".format(exc2))
+                conn.commit()
+                log("  [gap] members diputados (Wikipedia fallback): {0}".format(str(exc2)[:300]))
+                return "roster", 2
+            return "roster", 1
+        log("ar-rollcalls: {0} sitting diputados".format(n))
+        return "roster", 0
+    if members:
+        log("ar-rollcalls: Diputados roster fresh, not asked")
+    if not proyectos:
+        return None, 0
+    if not since and watched_missing(conn, wl_path):
+        n, missing, g = pull_watched(conn, client, today, tax, wl, log=log, wl_path=wl_path)
+        log("ar-rollcalls: datos.hcdn.gob.ar request: the watched expedientes: {0} stored, {1} "
+            "still missing; {2} gap(s); the register waits for a later run".format(
+                n, len(missing), g))
+        return "watched", g
+    if not since and dnu_unjoined(conn):
+        n, left, g = pull_dnu_expedientes(conn, client, today, tax, wl, log=log, wl_path=wl_path)
+        log("ar-rollcalls: datos.hcdn.gob.ar request: the decrees' expedientes the Bicameral's "
+            "dictámenes name: {0} stored, {1} still unjoined; {2} gap(s); the register waits for a "
+            "later run".format(n, len(left), g))
+        return "decrees", g
+    rows, ours, g = pull_proyectos(conn, client, today, tax, wl, since=since, log=log,
+                                   wl_path=wl_path, budget=budget, max_requests=DATOS_MAX_REQUESTS)
+    log("ar-rollcalls: datos.hcdn.gob.ar request: the register: {0} Diputados expediente(s) "
+        "read, {1} on our ground; {2} gap(s)".format(rows, ours, g))
+    return "register", g
 
 
 def knock_votaciones(client, log=print):
@@ -764,8 +1539,10 @@ def summary(conn, log=print):
             n("SELECT COUNT(*) FROM ar_votes")))
 
 
-def make_client(raw_dir=None):
-    client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=1), FEED)
+def make_client(raw_dir=None, retries=1):
+    """retries=0 for datos.hcdn.gob.ar: a retry would be a second request."""
+    client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"),
+                              max_retries=retries), FEED)
     client.set_host_throttle("datos.hcdn.gob.ar", DATOS_THROTTLE_S)
     client.set_host_throttle("www.senado.gob.ar", SENADO_THROTTLE_S)
     return client
@@ -785,7 +1562,8 @@ def main():
     ap.add_argument("--raw-dir", help="archive raw payloads here instead of data/raw "
                     "(for a scratch run beside --db)")
     ap.add_argument("--years", type=int, nargs="+",
-                    help="Senate listing years to read (default: the current one)")
+                    help="Senate listing years to read (default: the current one, then the backfill "
+                    "back to SENATE_FIRST_YEAR until each earlier year is wholly stored)")
     ap.add_argument("--since", help="read the Diputados register from this date (YYYY-MM-DD)")
     ap.add_argument("--no-members", action="store_true")
     ap.add_argument("--no-senate", action="store_true")
@@ -831,31 +1609,22 @@ def main():
 
     if not args.no_members:
         gaps += members("senadores", pull_senators)
-    # The register before the Diputados roster: both ask datos.hcdn.gob.ar,
-    # which turns a client away after very few requests on a bad day, and the
-    # register is the one that matters. A refused register skips the roster
-    # rather than knock on a door already closed.
-    register_refused = False
-    if not args.no_proyectos:
-        rows, ours, g = pull_proyectos(conn, client, today, tax, wl, since=args.since, budget=budget,
-                                       max_requests=DATOS_MAX_REQUESTS - (0 if args.no_members else 1))
-        gaps += g
-        register_refused = bool(g)
-        print("ar-rollcalls: {0} Diputados expediente(s) read, {1} on our ground; {2} gap(s)".format(
-            rows, ours, g))
-    if not args.no_members:
-        if register_refused:
-            print("ar-rollcalls: Diputados roster not asked (datos.hcdn.gob.ar refused the register)")
-        else:
-            gaps += members("diputados", pull_diputados)
+    # ONE datos.hcdn.gob.ar request a run, no retry: the roster when due,
+    # else the watched expedientes while one is missing, else a month of the
+    # register (the docstring, 21 October 2026).
+    _, g = pull_datos(conn, make_client(args.raw_dir, retries=0), today, tax, wl,
+                      members=not args.no_members, proyectos=not args.no_proyectos,
+                      since=args.since, budget=budget, fallback_client=client)
+    gaps += g
     if not args.no_senate:
-        s = pull_senate(conn, client, today, args.years or default_years(today), tax, wl,
+        s = pull_senate(conn, client, today, args.years or senate_years(conn, today), tax, wl,
                         budget=budget, limit=args.limit)
         gaps += s["gaps"]
         print("ar-rollcalls: Senate: {0} acta(s) listed, {1} new, {2} on our ground; {3} "
-              "position(s), {4} dropped as unidentified; {5} expediente(s) read; {6} gap(s)".format(
+              "position(s), {4} dropped as unidentified; {5} expediente(s) and {6} Orden(es) del Dia "
+              "read, {7} stored acta(s) linked to their bills; {8} gap(s)".format(
                   s["listed"], s["new"], s["ours"], s["votes"], s["dropped"], s["expedientes"],
-                  s["gaps"]))
+                  s["ordenes"], s["relinked"], s["gaps"]))
     knock_votaciones(client)
     # Divisions inherit from expedientes, and an expediente can gain an area
     # after its division was stored (a watchlist entry): settle both.

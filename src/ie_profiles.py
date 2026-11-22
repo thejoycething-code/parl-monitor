@@ -5,8 +5,9 @@
 
 Christopher (9 October 2026) asked for member profiles and public vote pages
 for Ireland and Australia once the US version was merged. This is the US
-build (src/us_profiles.py) on the Oireachtas store. tools/make_ie_votes.py
-renders it into partner_site/ie-votes.html; nothing here fetches, posts or
+build (src/us_profiles.py) on the Oireachtas store. src/older_vote_pages.py
+gives it to the shared template, partner_site/ie-votes.html (tools/make_ie_votes.py
+rendered it on its own template until then) (23 October 2026: Chris, 'Move them onto the shared template'); nothing here fetches, posts or
 writes.
 
 WHAT A PROFILE HOLDS: identity (memberCode, party, constituency or Seanad
@@ -46,9 +47,34 @@ an unsigned division is emitted with NO direction fields at all (the
 EU/US tracker's gate). Every entry was drafted on 9 October 2026 and none is
 signed, so today the page labels nobody.
 
+AUTOMATIC VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher:
+"Apply scores for me based on our settled positions. No human check
+needed."). The hard rule above still holds for `direction`. A division with
+no signed reading may instead carry `automatic` ({ours, basis, conf, why}):
+which lobby was with us, read from config/settled_positions.yaml by rules
+or the free session judge, NEVER signed off. The page labels it
+"AUTOMATIC VERDICT, NOT SIGNED OFF" on the card and "WITH US*" / "AGAINST
+US*" (automatic, not signed off) on a member's vote; the drafted entry's
+own wording is still never shown.
+
 COMPACT VOTES. Positions are one string per division, one character per member
 in `members` order: Y Ta, N Nil, A Staon (a recorded abstention), O any other
 recorded answer, '.' not on that division.
+
+LENGTH OF SERVICE (23 October 2026: Chris, "Do whatever else is possible for
+parity"): `service` carries each member's lines from src/member_service.py:
+every Dáil and Seanad membership, first elected, terms and years served,
+dated party spells, offices and committee seats, from the Oireachtas members
+API (tools/member_service.py ie), where the page had only ie_members' latest
+start and end.
+
+DECLARED INTERESTS AND THE PARTY LINE (additive, 19 October 2026, branch
+country-member-records): `interests` carries each member's entries in the
+Register of Members' Interests (src/member_registers.py, mi_interests source
+'ie-register': own entries only, any naming a relative never stored), and
+each division's `against` lists the members whose Tá or Níl went against
+their party's majority on it, DERIVED from the roll call by
+src/party_line.py (no whip is published).
 """
 
 from __future__ import annotations
@@ -121,7 +147,7 @@ def listed_areas(d, entries, bill_entries):
 
 
 def _table(conn, name):
-    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                         (name,)).fetchone() is not None
 
 
@@ -129,6 +155,8 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
     """The page's data (module docstring). `placements` is
     {member_code: {area: {"column", "based_on", "chamber", ...}}} from SIGNED
     readings only (tools/make_ie_votes.py builds it with tools/ie_5ca.build_rows)."""
+    from src import vote_verdicts as vv
+    automatic = vv.page_automatic(conn, "ie")
     today = today or datetime.date.today().isoformat()
     members = {r["member_code"]: dict(r) for r in conn.execute("SELECT * FROM ie_members")}
     sitting = {k for k, m in members.items() if not m["end_date"]}
@@ -174,8 +202,11 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         vs = votes[d["division_key"]]
         codes = ["."] * len(listed)
         parties = {}
+        line_rows = []
         for pid, (position, party) in vs.items():
             code = POS_CODE.get(position or "", "O")
+            if pid in index:
+                line_rows.append((index[pid], party, code))
             if pid in index:
                 codes[index[pid]] = code
             p = parties.setdefault(party or "?", {"Y": 0, "N": 0, "A": 0, "O": 0})
@@ -198,10 +229,15 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
             "outcome": d["outcome"], "ta": d["ta"], "nil": d["nil"], "staon": d["staon"],
             "areas": d["_areas"], "parties": parties, "url": division_url(d),
             "pos": "".join(codes), "reading": reading,
+            "against": derived_against(line_rows),
         }
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
             item["direction"] = direction
+        elif reading != "signed: evidence only" and d["division_key"] in automatic:
+            # AUTOMATIC verdicts (20 October 2026, src/vote_verdicts.py): from our
+            # settled positions, never signed off, and the page labels them so.
+            item["automatic"] = automatic[d["division_key"]]
         out_divs.append(item)
 
     # --- Private Members' bills on our ground, by sponsor ----------------------
@@ -273,6 +309,8 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
                     "where": s["committee"] or HOUSE.get(s["chamber"], s["chamber"]),
                     "title": _clip(s["section_title"], 140), "url": s["url"]})
 
+    interests = member_interests(conn, index)
+
     out_place = {}
     for pid, per in (placements or {}).items():
         if pid in index and per:
@@ -288,8 +326,56 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         "questions": questions,
         "speeches": speeches,
         "placements": out_place,
+        "interests": interests,
+        "service": member_service(conn, index, today),
         "readings": {"divisions_signed": sum(1 for d in out_divs if d["reading"] == "signed"),
                      "divisions_awaiting": sum(1 for d in out_divs
                                                if d["reading"] == "awaiting sign-off"),
                      "file": r5.file_counts(entries, bill_entries)},
     }
+
+
+def derived_against(rows):
+    """Member indexes whose Y or N went against their party's majority on the
+    division, DERIVED from the roll call (src/party_line.py: parties of three
+    or more Yes/No votes, ties and members with no group line left out). The
+    party is the one the vote record names."""
+    from src import party_line as pl
+    return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))
+
+
+def member_service(conn, index, today):
+    """{memberCode: [line]} of each member's service (23 October 2026: Chris,
+    'Do whatever else is possible for parity'): src/member_service.lines over
+    every Dáil and Seanad membership the Oireachtas members API gives
+    (tools/member_service.py ie), and spell_lines for the dated party spells,
+    offices and committee seats, Markdown bold kept for the page to render.
+    {} when the store has no Irish service rows yet."""
+    from src import member_service as ms
+    try:
+        svc = ms.load(conn, "ie")
+    except Exception:                                   # noqa: BLE001 - an old store
+        return {}
+    if not svc:
+        return {}
+    return {k: ms.lines("ie", s, svc["covers"], today) + ms.spell_lines(s, today)
+            for k, s in svc["by_key"].items() if k in index}
+
+
+def member_interests(conn, index):
+    """{memberCode: {"declared", "url", "period", "items": [[category, text, note]]}}
+    from the Register of Members' Interests (src/member_registers.py, source
+    'ie-register' in mi_interests): the member's own items only (family
+    items are never stored), matched to a memberCode at collection."""
+    if not _table(conn, "mi_interests"):
+        return {}
+    out = {}
+    for r in conn.execute("SELECT member_key, category, text, role, start, end, declared, url "
+                          "FROM mi_interests WHERE cc='ie' AND source='ie-register' AND "
+                          "member_key IS NOT NULL ORDER BY rowid"):
+        if r["member_key"] not in index:
+            continue
+        rec = out.setdefault(r["member_key"], {"declared": r["declared"], "url": r["url"],
+                                               "period": [r["start"], r["end"]], "items": []})
+        rec["items"].append([r["category"], _clip(r["text"], 300), _clip(r["role"], 200)])
+    return out

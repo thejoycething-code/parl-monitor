@@ -1,6 +1,6 @@
 # Fuchs Hubert, MMag. DDr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9 Wien (W)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (29 October 2013 to 19 December 2017); FPÖ (24 May 2019 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (271)
+
+DERIVED positions (271, from the group's vote, X5; not recorded per member): “Dafür” 142, “Dagegen” 129.
+By area (every vote): abortion: “Dafür” 7, “Dagegen” 6; assisted dying: “Dafür” 8, “Dagegen” 6; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 45, “Dafür” 27; parental rights and education: “Dafür” 8, “Dagegen” 4; free speech and civil liberties: “Dagegen” 6, “Dafür” 5; religious freedom: “Dafür” 23, “Dagegen” 14; marriage and family: “Dafür” 49, “Dagegen” 41; surrogacy and embryology: “Dafür” 5, “Dagegen” 3; prostitution and trafficking: “Dafür” 3, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,13 +59,35 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+251 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (25)
 
 - **Committees:** Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Mitglied, since 24 October 2024); Budgetausschuss (Obmannstellvertreter, since 24 October 2024); Finanzausschuss (Mitglied, since 26 February 2025); Finanzausschuss (Schriftführer, since 26 February 2025); Hauptausschuss (Mitglied, since 25 February 2025); Landesverteidigungsausschuss (Mitglied, since 26 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 19 March 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Obmannstellvertreter, since 26 February 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 19 March 2025); Ständiger Unterausschuss in ESM-Angelegenheiten (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss in ESM-Angelegenheiten (Mitglied, since 25 February 2025); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 21 January 2026); Unterausschuss des Budgetausschusses: Budgetvollzug (Obmannstellvertreter, since 26 January 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Griechenland, Zypern, Malta (Obmann); Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Italien (Mitglied); Parlamentarische Gruppe Österreich-Japan (Mitglied); Parlamentarische Gruppe Österreich-Kasachstan, Kirgisistan, Mongolei, Tadschikistan, Turkmenistan, Usbekistan (Mitglied); Parlamentarische Gruppe Österreich-Kroatien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2024 |  | 4 (von 8.001 bis 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied des Bundesparteipräsidiums | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied des Bundesparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichische Gesellschaft der Steuerberater und Wirtschaftsprüfer (ÖGSW) | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichische Gesellschaft der Steuerberater und Wirtschaftsprüfer (ÖGSW) | Vizepräsident | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | FH Campus Wien | Lektor | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | FPÖ | Bundes-Finanzreferent | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Steuerberater | Steuerberater | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Verlag Österreich GmbH - Zeitschrift AFS | Herausgeber/Schriftleiter | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Wiener Städtische wechselseitiger Versicherungsverein - Vermögensverwaltung - Vienna Insurance Group | Mitgliedervertreter | Vermögensvorteile (lit. e) |  |
+
+From the declaration lodged with the the register on 8 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

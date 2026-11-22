@@ -1,0 +1,70 @@
+# ROMERO, JUAN CARLOS
+
+Argentina, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** CAMBIO FEDERAL; latest seen in the member list
+- **Constituency or region:** SALTA
+- **Status:** not on the source's current list
+- **Source id:** `sen/35`
+
+## Length of service
+
+- Not in the service source read (ar-roster, 14 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+- prostitution and trafficking (Senado): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: CAMBIO FEDERAL (first 13 April 2023, last 2 October 2025).
+
+## Votes on our ground (8)
+
+Recorded positions (8): “AFIRMATIVO” 4, “AUSENTE” 2, “ABSTENCIÓN” 1, “NEGATIVO” 1.
+By area (every vote): abortion: “AUSENTE” 1; sex-based rights: “AUSENTE” 1; free speech and civil liberties: “ABSTENCIÓN” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “NEGATIVO” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 21 Aug 2025 | ABSTENCIÓN | CAMBIO FEDERAL (at the vote) | [Decreto de Necesidad de Urgencia Nº 340/25 del Poder Ejecutivo Nacional, en los términos de la ley 26.122.; on: JEFATURA DE GABINETE: REMIT…](https://www.senado.gob.ar/votaciones/detalleActa/2568) · bill's areas | free speech and civil liberties |
+| 26 Sep 2024 | AFIRMATIVO | CAMBIO FEDERAL (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2517) · bill's areas | prostitution and trafficking |
+| 26 Sep 2024 | NEGATIVO | CAMBIO FEDERAL (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2516) · bill's areas | prostitution and trafficking |
+| 22 Aug 2024 | AFIRMATIVO | CAMBIO FEDERAL (at the vote) | [Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PROYECTO…](https://www.senado.gob.ar/votaciones/detalleActa/2486) · **with us** (confirmed reading) · their vote meant: to approve the text “Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 4 Jul 2024 | AFIRMATIVO | CAMBIO FEDERAL (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 18 Apr 2024 | AFIRMATIVO | CAMBIO FEDERAL (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
+| 28 Sep 2023 | AUSENTE | CAMBIO FEDERAL (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
+| 28 Sep 2023 | AUSENTE | CAMBIO FEDERAL (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+
+## Declared interests (16)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Acciones -cuotas -participaciones sociales sin cotizacion en el pais | ACCIONES ADELINA S.A. | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 2.038.474,51 |  |
+| Acciones -cuotas -participaciones sociales sin cotizacion en el pais | ACCIONES AGROPECUARIA LAS ESQUINAS S.A. | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 4.068.877,69 |  |
+| Acciones -cuotas -participaciones sociales sin cotizacion en el pais | ACCIONES HORIZONTES ON LINE S.A | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 1.626.951,60 |  |
+| Acciones -cuotas -participaciones sociales sin cotizacion en el pais | ACCIONES HORIZONTES S.A. | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 2.335.392.444,50 |  |
+| Acciones -cuotas -participaciones sociales sin cotizacion en el pais | ACCIONES JUCARO S.A. | origen: HERENCIA; titularidad: 100.00% | ARS 73.048.366,43 |  |
+| Acciones -cuotas -participaciones sociales sin cotizacion en el pais | ACCIONES LOMA BALCON S.A. | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 28.377.121,88 |  |
+| Acciones -cuotas -participaciones sociales sin cotizacion en el pais | ACIONES EDITORA S.A. | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 60.117.904,95 |  |
+| Bienes del hogar | BIENES DEL HOGAR | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 58.354.110,69 |  |
+| Creditos en el pais | AFIP PERCEPCIONES IMP. GANANCIAS | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 4.044.286,09 |  |
+| Creditos en el pais | AFIP RETENCIONES IMP. GANANCIAS | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 13.010.252,99 |  |
+| Declaración jurada patrimonial integral 2024 (Anual) | Bienes al cierre: ARS 4.361.757.385,77; deudas al cierre: ARS 177.090.344,00; ingresos netos: ARS 97.352.221,52 | SENADOR NACIONAL |  |  |
+| Deposito de dinero en el pais | CAJA DE AHORRO EN MONEDA LOCAL | origen: INGRESOS PROPIOS | ARS 7.781.150,00 |  |
+| Dinero efectivo en el pais | DINERO EFECTIVO | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 500.000,00 |  |
+| Inmuebles en el exterior | Tipo: CASA -Destino: RECREO O VERANEO -Localidad: PUNTA DEL ESTE -Fecha de ingreso al patrimonio: 05/08/2002 | origen: INGRESOS PROPIOS; titularidad: 50.00% | ARS 1.164.375.000,00 |  |
+| Inmuebles en el pais | Tipo: CASA -Destino: OTROS -Localidad: SALTA CAPITAL -Fecha de ingreso al patrimonio: 14/11/2014 | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 2.207.213,90 |  |
+| Inmuebles en el pais | Tipo: DEPARTAMENTO CON COCHERA -Destino: CASA HABITACION -Localidad: CAPITAL FEDERAL -Fecha de ingreso al patrimonio: 05/10/1996 | origen: INGRESOS PROPIOS; titularidad: 100.00% | ARS 598.863.840,35 |  |
+
+From the public part of the member's 2024 Declaración Jurada Patrimonial Integral (Ley 25.188), published by the Oficina Anticorrupción as open data; the family group's file is never read.
+
+The register's own words; nothing here is a judgement of the interest.
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

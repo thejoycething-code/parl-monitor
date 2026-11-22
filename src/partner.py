@@ -7,8 +7,10 @@ including priority tags and why-lines, with the internal layer removed:
     those names inside prose ("Campaign live under Zuzana" -> "the team");
   * section 11 (MP intelligence notes) dropped entirely: it references the
     internal profiling machinery and is not partner material;
-  * a partner banner replaces nothing else -- gaps footer stays (honesty
-    travels well).
+  * a short note goes under the title -- gaps footer stays (honesty
+    travels well). Since 19 October 2026 the site is CitizenGO's own staff
+    site (a partner layer comes later), so the note is a staff note
+    (STAFF_NOTE), in line with home_page and make_5ca_tracker's BANNER_STAFF.
 
 The site is static HTML behind a shared passphrase (Vercel edge middleware,
 PARTNER_PASSPHRASE env var, fail-closed).
@@ -17,6 +19,7 @@ PARTNER_PASSPHRASE env var, fail-closed).
 from __future__ import annotations
 
 import html as html_lib
+import json
 import os
 import shutil
 import re
@@ -26,9 +29,9 @@ MP_SECTION = re.compile(r"\n## (?:\d+\. )?(?:MP intelligence notes|Parliamentari
                         r".*?(?=\n## |\n---)", re.S)
 EMPTY_PARENS = re.compile(r" \(\s*\)")
 
-BANNER = ("> **Coalition partner edition**, prepared by CitizenGO UK from Parliament's "
-          "open data feeds. Priority tags reflect CitizenGO's own campaign assessment. "
-          "Please do not circulate beyond your organisation.\n")
+STAFF_NOTE = ("> **CitizenGO staff edition**, prepared from Parliament's open data feeds. "
+              "Priority tags reflect CitizenGO's own campaign assessment. "
+              "Please do not circulate.\n")
 
 
 def owner_names(markdown):
@@ -66,10 +69,10 @@ def redact(markdown, extra_names=()):
                 continue
             out = re.sub(r"\bunder %s\b" % re.escape(token), "under the team", out)
             out = re.sub(r"\b%s\b" % re.escape(token), "the team", out)
-    # Banner goes after the H1 + subtitle.
+    # The staff note goes after the H1 + subtitle.
     lines = out.splitlines()
     lines.insert(2, "")
-    lines.insert(3, BANNER.rstrip())
+    lines.insert(3, STAFF_NOTE.rstrip())
     return "\n".join(lines) + ("\n" if not out.endswith("\n") else "")
 
 
@@ -80,12 +83,19 @@ def redact(markdown, extra_names=()):
 _INLINE_LINK = re.compile(
     r"\[((?:[^\[\]]|\[[^\]]*\])+)\]\(((?:https?://|/|[\w.-]+\.html)[^)\s]*)\)")
 _BOLD = re.compile(r"\*\*([^*]+)\*\*")
+# Single-star italics, as home_page.md: "*Sitting this week:*", "*Context:*".
+_ITALIC = re.compile(r"(?<![*\w])\*([^*\n]+)\*(?![*\w])")
+_KEY_LINE = re.compile(r"^\*([^*]+)\*$")
 
 
 def _inline(text):
     text = html_lib.escape(text, quote=False)
     text = _BOLD.sub(r"<strong>\1</strong>", text)
-    text = _INLINE_LINK.sub(r'<a href="\2">\1</a>', text)
+    # The destination is quoted in the attribute: a '"' or "'" in it (source
+    # text such as a Hansard excerpt reaching a profile) must not close the
+    # attribute and open another (Vercel review on #586, 10 November 2026).
+    text = _INLINE_LINK.sub(lambda m: '<a href="{0}">{1}</a>'.format(
+        m.group(2).replace('"', "&quot;").replace("'", "&#x27;"), m.group(1)), text)
     for tag, cls in (("ACT", "act"), ("WATCH", "watch"), ("NOTE", "note")):
         text = text.replace("<strong>[%s]</strong>" % tag,
                             '<span class="tag %s">%s</span>' % (cls, tag))
@@ -96,6 +106,11 @@ def _inline(text):
         text = text.replace("<strong>%s</strong>" % kind,
                             '<span class="kind %s">%s</span>' % (cls, kind.upper()))
     return text
+
+
+def _inline_em(text):
+    """_inline plus single-star italics (the Edition 10 markdown)."""
+    return _ITALIC.sub(r"<em>\1</em>", _inline(text))
 
 
 _DAYS = re.compile(r"(\d+) days")
@@ -130,13 +145,27 @@ def _due_chip(cell_html):
 
 
 def to_html(markdown, title):
-    body, table, in_list = [], [], False
+    body, table, quote, in_list = [], [], [], False
 
     def close_list():
         nonlocal in_list
         if in_list:
             body.append("</ul>")
             in_list = False
+
+    def flush_quote():
+        """A run of "> " lines is one box; a bare ">" separates its paragraphs
+        (the Big dates boxes). A one-line quote is the staff note."""
+        paras, cur = [], []
+        for text in quote + [""]:
+            if text:
+                cur.append(text)
+            elif cur:
+                paras.append(" ".join(cur)); cur = []
+        if paras:
+            body.append('<blockquote class="banner">%s</blockquote>' % "".join(
+                "<p>%s</p>" % _inline_em(p) for p in paras))
+        quote.clear()
 
     def flush_table():
         if not table:
@@ -145,9 +174,9 @@ def to_html(markdown, title):
         headers = table[0]
         is_deadline_table = headers and headers[-1].strip().lower() == "closes"
         is_si_table = headers and headers[0].strip().lower() == "instrument"
-        body.append("<tr>" + "".join("<th>%s</th>" % _inline(c) for c in headers) + "</tr>")
+        body.append("<tr>" + "".join("<th>%s</th>" % _inline_em(c) for c in headers) + "</tr>")
         for row in table[2:]:  # skip separator row
-            cells = [_inline(c) for c in row]
+            cells = [_inline_em(c) for c in row]
             if is_deadline_table and cells:
                 cells[-1] = _due_chip(cells[-1])
             if is_si_table and len(cells) >= 2:
@@ -158,6 +187,11 @@ def to_html(markdown, title):
 
     for line in markdown.splitlines():
         stripped = line.strip()
+        if stripped == ">" or stripped.startswith("> "):
+            close_list(); flush_table()
+            quote.append(stripped[2:].strip())
+            continue
+        flush_quote()
         if stripped.startswith("|"):
             close_list()
             table.append([c.strip() for c in stripped.strip("|").split("|")])
@@ -167,23 +201,22 @@ def to_html(markdown, title):
             close_list()
             continue
         if stripped.startswith("### "):
-            close_list(); body.append("<h3>%s</h3>" % _inline(stripped[4:]))
+            close_list(); body.append("<h3>%s</h3>" % _inline_em(stripped[4:]))
         elif stripped.startswith("## "):
-            close_list(); body.append("<h2>%s</h2>" % _inline(stripped[3:]))
+            close_list(); body.append("<h2>%s</h2>" % _inline_em(stripped[3:]))
         elif stripped.startswith("# "):
-            close_list(); body.append("<h1>%s</h1>" % _inline(stripped[2:]))
-        elif stripped.startswith("> "):
-            close_list(); body.append('<p class="banner">%s</p>' % _inline(stripped[2:]))
+            close_list(); body.append("<h1>%s</h1>" % _inline_em(stripped[2:]))
         elif stripped.startswith("- "):
             if not in_list:
                 body.append("<ul>"); in_list = True
-            body.append("<li>%s</li>" % _inline(stripped[2:]))
+            body.append("<li>%s</li>" % _inline_em(stripped[2:]))
         elif stripped == "---":
             close_list(); body.append("<hr>")
-        elif stripped.startswith("*") and stripped.endswith("*") and not stripped.startswith("**"):
-            close_list(); body.append('<p class="key">%s</p>' % _inline(stripped.strip("*")))
+        elif _KEY_LINE.match(stripped):
+            close_list(); body.append('<p class="key">%s</p>' % _inline(stripped[1:-1]))
         else:
-            close_list(); body.append("<p>%s</p>" % _inline(stripped))
+            close_list(); body.append("<p>%s</p>" % _inline_em(stripped))
+    flush_quote()
     flush_table()
     close_list()
 
@@ -210,7 +243,8 @@ h1 {{ font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4re
 h2 {{ font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }}
 h3 {{ font-weight: 500; color: #52575C; }}
 .banner {{ background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
-           border-radius: 0 4px 4px 0; }}
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }}
+.banner p {{ margin: .35rem 0; }}
 .key {{ font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }}
 .tag {{ display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
         padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }}
@@ -405,6 +439,39 @@ def build_petitions_page(site_dir, conn, area_labels=None):
     return path
 
 
+# Question topics in the Breakfast Briefing's order (Christopher, 19 October
+# 2026: "always place in the same order as my breakfast briefing with
+# migration bottom"). The briefing's sections (breakfast-briefing compose.py
+# ORDER) mapped onto areas by its action_desk.SECTION_AREAS: Religious
+# Freedom, Free Speech, Marriage, Family & Education, Gender, Identity &
+# Sexuality, Life. Prostitution has no briefing section and sits last but
+# one; Migration is always last. Keyed on normalised area names, so
+# "Gender medicine (children)" and "Gender medicine children" match.
+TOPIC_ORDER = (8, 7, 9, 6, 3, 4, 5, 1, 2, 10, 13, 12, 11)
+_TOPIC_NAMES = {
+    8: "freedom of religion", 7: "free speech privacy and civil liberties", 9: "marriage family",
+    6: "parental rights education", 3: "gender medicine children", 4: "conversion practices",
+    5: "sex based rights", 1: "abortion", 2: "assisted dying", 10: "surrogacy embryology",
+    13: "organ donation and transplant ethics", 12: "prostitution trafficking and sexual exploitation",
+    11: "migration",
+}
+
+
+def _norm_topic(label):
+    return " ".join(re.sub(r"[^a-z]+", " ", (label or "").lower().replace("&", " and ")).split())
+
+
+def topic_rank(label):
+    """Sort key for a question-topic heading: the briefing's order, an
+    unknown topic just above Migration, Migration last."""
+    n = _norm_topic(label)
+    for i, area in enumerate(TOPIC_ORDER):
+        name = _TOPIC_NAMES[area]
+        if n and (n == name or n.startswith(name) or name.startswith(n)):
+            return i if area != 11 else len(TOPIC_ORDER) + 1
+    return len(TOPIC_ORDER)
+
+
 def _question_row(r):
     """One row of the questions table. Shared by the digest rows and the
     background rows, which built it twice identically and could drift.
@@ -451,7 +518,7 @@ def build_questions_page(site_dir, week, pq_rows, area_labels=None, background=N
               "The question as asked | The answer given |",
               "|---|---|---|---|---|---|---|")
     blocks = []
-    for label in sorted(grouped, key=lambda k: (-len(grouped[k]), k)):
+    for label in sorted(grouped, key=lambda k: (topic_rank(k), k)):
         rows = grouped[label]
         blocks.append("## {0} ({1})\n".format(label, len(rows)))
         blocks.extend(header)       # every table repeats its header
@@ -478,10 +545,17 @@ def build_questions_page(site_dir, week, pq_rows, area_labels=None, background=N
 # new vote pages from the partner index"). Each is built by its weekly and
 # committed under partner_site/, so a page is linked only once it exists:
 # never a link to a page the site does not have yet.
+#
+# The old partner vote trackers (msp-, ms-, mla-votes.html and the old EU
+# tracker) were removed on 23 October 2026 (Chris, "Remove the partner vote
+# trackers. The old pages should fall away."): Holyrood, the Senedd and the
+# Assembly have pages on the shared template (src/uk_vote_pages.py), and the
+# EU's eu-votes.html is the shared template's. No redirects: the old
+# addresses 404.
 VOTE_PAGES = (
-    ("msp-votes.html", "Scotland (MSPs)"),
-    ("ms-votes.html", "Wales (MSs)"),
-    ("mla-votes.html", "Northern Ireland (MLAs)"),
+    ("sp-votes.html", "Scottish Parliament"),
+    ("sd-votes.html", "Senedd"),
+    ("ni-votes.html", "Northern Ireland Assembly"),
     ("eu-votes.html", "European Parliament"),
     ("de-votes.html", "Germany"),
     ("ie-votes.html", "Ireland"),
@@ -519,12 +593,13 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
     """Write edition.html (latest) + archive/<week>.html + auth middleware,
     then the home page (write_home)."""
     os.makedirs(os.path.join(site_dir, "archive"), exist_ok=True)
-    build_questions_page(site_dir, week, pq_rows or [], background=pq_background)
-    title = "Parliamentary Monitor (partner edition) - w/c {0}".format(week)
+    # questions.html is src/questions_page.py's since 24 October 2026 (run
+    # before this by run_monday, and every deploy): not rewritten here.
+    title = "Parliamentary Monitor - w/c {0}".format(week)
     page = to_html(partner_markdown, title)
 
     nav = ('<nav><a href="/"><strong>Tracker: everything we follow</strong></a> | '
-           '<a href="/mp-votes.html">How did my MP vote?</a> | '
+           '<a href="/uk-votes.html">How did they vote? (Westminster)</a> | '
            '<a href="/5ca-sheets.html">5CA sheets</a> | '
            '<a href="/5ca-peers.html">5CA peers</a> | '
            '<a href="/5ca-matrix.html">Cross-issue matrix</a> | '
@@ -533,8 +608,7 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
            countries_5ca_nav(site_dir) +
            '<a href="/questions.html">Questions and answers</a> | '
            '<a href="/petitions.html">E-petitions on our ground</a> | '
-           '<a href="/issues.html">Issue pages</a> | '
-           '<a href="/de-issues.html">Germany issue pages</a><br>' +
+           '<br>' +
            vote_pages_nav(site_dir) + 'Archive: ' +
            " | ".join('<a href="/archive/{0}.html">{0}</a>'.format(w)
                       for w in sorted(archive_weeks, reverse=True)) + "</nav>")
@@ -544,9 +618,20 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
         handle.write(index)
     with open(os.path.join(site_dir, "archive", "{0}.html".format(week)), "w", encoding="utf-8") as handle:
         handle.write(page)
+    write_archive_index(site_dir, archive_weeks)
     _write_scaffold(site_dir)
     write_home(site_dir)
     return os.path.join(site_dir, "edition.html")
+
+
+def write_archive_index(site_dir, archive_weeks):
+    """archive/index.html: every edition, newest first (the sidebar's Archive link)."""
+    os.makedirs(os.path.join(site_dir, "archive"), exist_ok=True)
+    with open(os.path.join(site_dir, "archive", "index.html"), "w", encoding="utf-8") as handle:
+        handle.write(to_html("# Edition archive\n\n" + "\n".join(
+            "- [Week commencing {0}](/archive/{0}.html)".format(w) for w in sorted(archive_weeks, reverse=True)),
+            "Edition archive").replace("</h1>", '</h1>\n<nav><a href="/">Home</a> | '
+                                       '<a href="/edition.html">This week\'s edition</a></nav>', 1))
 
 
 def write_home(site_dir):
@@ -554,9 +639,12 @@ def write_home(site_dir):
     "It should be the home of the parliamentary monitor"); the week's
     edition is /edition.html. When the tracker was not built, the edition is
     the home page instead, so the site never loses its front page."""
-    tracker = os.path.join(site_dir, "tracker", "index.html")
-    source = tracker if os.path.exists(tracker) else os.path.join(site_dir, "edition.html")
-    if os.path.exists(source):
+    # Since 19 October 2026 the home page is the week's edition as a dashboard
+    # (src/home_page.py, home.html); then the tracker app; then the edition.
+    source = next((p for p in (os.path.join(site_dir, "home.html"),
+                               os.path.join(site_dir, "tracker", "index.html"),
+                               os.path.join(site_dir, "edition.html")) if os.path.exists(p)), None)
+    if source:
         shutil.copyfile(source, os.path.join(site_dir, "index.html"))
     return source
 
@@ -587,15 +675,25 @@ button { margin-top:.7rem; width:100%; padding:.6rem; font:inherit; font-weight:
 </style></head><body>
 <div class="card">
 <h1>Parliamentary Monitor</h1>
-<p>Coalition partner edition, prepared by CitizenGO UK. Please enter the password you were given.</p>
+<p>CitizenGO staff edition. Please enter the password you were given.</p>
 ${retry ? '<p class="err">That password was not recognised.</p>' : ''}
 <form method="POST">
 <input type="password" name="password" placeholder="Password" autofocus autocomplete="current-password">
-<button type="submit">Open the briefing</button>
+<button type="submit">Open the monitor</button>
 </form>
 </div></body></html>`;
 
+// The site's address since 19 October 2026; the old one forwards here,
+// path and query kept, before the password box.
+const HOME = "parliamentary-monitor.vercel.app";
+const OLD = ["parl-monitor-partner.vercel.app"];
+
 export default async function middleware(request) {
+  const url = new URL(request.url);
+  if (OLD.includes(url.hostname)) {
+    url.hostname = HOME;
+    return Response.redirect(url.toString(), 308);
+  }
   const phrase = process.env.PARTNER_PASSPHRASE;
   if (!phrase) {
     return new Response("Access is not configured.", { status: 503 });
@@ -626,4 +724,37 @@ export default async function middleware(request) {
 }
 ''')
     with open(os.path.join(site_dir, "vercel.json"), "w", encoding="utf-8") as handle:
-        handle.write('{ "version": 2, "public": false, "github": { "enabled": false } }\n')
+        handle.write(vercel_json())
+
+
+# Issue pages were removed from the UK and every country edition on 23
+# October 2026 (Christopher). Their old addresses, and the German ones retired
+# on 20 October before them, go to the edition's home, so a link in an old
+# edition, an email or a bookmark still lands somewhere. Not permanent, in
+# case the pages come back in another form.
+ISSUE_REDIRECTS = (
+    ("/issues.html", "/"),
+    ("/issue-:area.html", "/"),
+    ("/de-issues.html", "/de/"),
+    ("/de-issue-:area.html", "/de/"),
+    ("/:code/issues.html", "/:code/"),
+    ("/:code/issue-:area.html", "/:code/"),
+)
+
+
+def vercel_json():
+    """partner_site/vercel.json: the deploy settings, and the permanent
+    redirects from retired addresses (ISSUE_REDIRECTS). The page a
+    redirect lands on sits behind the passphrase gate (middleware.js) like
+    every other page."""
+    conf = {"version": 2, "public": False, "github": {"enabled": False},
+            "redirects": [{"source": a, "destination": b, "permanent": False} for a, b in ISSUE_REDIRECTS]}
+    # /uk/ is the United Kingdom edition, which is the site's root (23 October
+    # 2026: Chris, the UK dashboard as the template): every country edition
+    # lives at /<code>/, so the UK answers at /uk/ too. Not permanent, so the
+    # UK can move under /uk/ one day without browsers holding the old answer.
+    conf["redirects"] += [{"source": a, "destination": b, "permanent": False} for a, b in UK_ALIAS]
+    return json.dumps(conf, indent=2) + "\n"
+
+
+UK_ALIAS = (("/uk", "/"), ("/uk/:path*", "/:path*"))

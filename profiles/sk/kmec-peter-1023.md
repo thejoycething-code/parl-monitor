@@ -1,6 +1,6 @@
 # Kmec, Peter
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -12,14 +12,21 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 8, SMER – sociálna demokracia; term 9, HLAS – sociálna demokracia (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HLAS - SD (first 25 November 2025, last 10 June 2026).
+- Recorded at votes in the store: SMER - SD (first 24 March 2020, last 7 July 2020); HLAS - SD (first 25 November 2025, last 18 June 2026).
 
-## Votes on our ground (71)
+## Votes on our ground (218)
 
-Recorded positions (71): “Z (za)” 43, “P (proti)” 18, “? (zdržal sa)” 10.
-By area (every vote): abortion: “Z (za)” 11, “P (proti)” 6, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 7, “P (proti)” 4, “? (zdržal sa)” 2; parental rights and education: “Z (za)” 15, “? (zdržal sa)” 5, “P (proti)” 5; free speech and civil liberties: “Z (za)” 9, “P (proti)” 6, “? (zdržal sa)” 1; religious freedom: “? (zdržal sa)” 1; marriage and family: “Z (za)” 31, “P (proti)” 15, “? (zdržal sa)” 5; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 5, “P (proti)” 1.
+Recorded positions (218): “Z (za)” 100, “? (zdržal sa)” 60, “0 (neprítomný)” 33, “P (proti)” 25.
+By area (every vote): abortion: “Z (za)” 31, “? (zdržal sa)” 19, “P (proti)” 11, “0 (neprítomný)” 3; sex-based rights: “Z (za)” 10, “? (zdržal sa)” 7, “P (proti)” 4, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 38, “? (zdržal sa)” 25, “0 (neprítomný)” 21, “P (proti)” 7; free speech and civil liberties: “Z (za)” 11, “P (proti)” 6, “0 (neprítomný)” 1, “? (zdržal sa)” 1; religious freedom: “0 (neprítomný)” 2, “Z (za)” 2, “? (zdržal sa)” 1; marriage and family: “Z (za)” 37, “P (proti)” 15, “? (zdržal sa)” 11, “0 (neprítomný)” 9; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 8, “? (zdržal sa)” 1, “P (proti)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 63, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 The latest 20:
 
@@ -46,7 +53,7 @@ The latest 20:
 | 2 Jun 2026 | P (proti) | HLAS - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Jakab. Návrh poslancov Národnej rady Slovenskej republiky Milana GARA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58024) · their vote meant: to reject MP Jakab's amendments, leaving the bill amending the Slovak Family Act as it stood (read by the free session judge) | marriage and family, tier 1 |
 | 2 Jun 2026 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Milana GARAJA, Dagmar KRAMPLOVEJ, Andreja DANKA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58027) · their vote meant: to pass the bill amending the Slovak Family Act as a whole at third reading (read by the free session judge) | marriage and family, tier 1 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+198 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

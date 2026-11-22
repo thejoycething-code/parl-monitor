@@ -299,18 +299,13 @@ class OwnIdSpaceTests(unittest.TestCase):
 
 
 class TrackerPageTests(unittest.TestCase):
-    def _module(self):
-        import importlib.util
-        spec = importlib.util.spec_from_file_location(
-            "make_vote_tracker", os.path.join(ROOT, "tools", "make_vote_tracker.py"))
-        mod = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(mod)
-        return mod
-
     def test_payload_keys_keep_the_id_spaces_apart(self):
-        mvt = self._module()
-        self.assertEqual(mvt.payload_key({"id": 1591, "source": "hansard"}), "h1591")
-        self.assertEqual(mvt.payload_key({"id": 1591}), 1591)
+        # Westminster's page on the shared template (src/uk_vote_pages.py) since
+        # 23 October 2026: Chris, "Remove the partner vote trackers": the ledger keys keep Hansard's id space apart.
+        from src import uk_vote_pages as uvp
+        self.assertEqual(uvp.uk_key({"id": 1591, "source": "hansard"}), "h1591")
+        self.assertEqual(uvp.uk_key({"id": 1591}), "c1591")
+        self.assertEqual(uvp.uk_key({"id": 2390, "house": "lords"}), "l2390")
 
     def test_the_page_shape_matches_the_votes_api(self):
         shaped = hd.to_votes_api_shape(DIVISION)

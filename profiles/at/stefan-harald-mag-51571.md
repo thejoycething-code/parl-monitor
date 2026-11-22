@@ -1,6 +1,6 @@
 # Stefan Harald, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9D Wien Süd (W)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (28 October 2008 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (395)
+
+DERIVED positions (395, from the group's vote, X5; not recorded per member): “Dafür” 209, “Dagegen” 186.
+By area (every vote): abortion: “Dafür” 8, “Dagegen” 8; assisted dying: “Dafür” 15, “Dagegen” 8; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 46, “Dafür” 36; parental rights and education: “Dafür” 13, “Dagegen” 9; free speech and civil liberties: “Dagegen” 10, “Dafür” 7; religious freedom: “Dafür” 33, “Dagegen” 19; marriage and family: “Dafür” 75, “Dagegen” 75; surrogacy and embryology: “Dafür” 6, “Dagegen” 4; prostitution and trafficking: “Dafür” 7, “Dagegen” 4; organ donation: “Dafür” 4, “Dagegen” 1.
 
 The latest 20:
 
@@ -43,19 +58,25 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+375 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 28 Sep 2026 | [Anti-Gesichtsverhüllungsgesetz- und Strafgesetzbuch-Novelle 2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/1054) | XXVIII/A/1054 | named on the item (Selbständiger Antrag) | religious freedom, **watched** |
 | 23 Sep 2026 | [Verbesserung der Sterbeverfügung (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/1026) | XXVIII/A/1026 | named on the item (Selbständiger Entschließungsantrag) | assisted dying, **watched** |
-| 18 Oct 2023 | [Strafbarkeit der Eltern, Erziehungsberechtigten oder gesetzlichen Vormunde bei Beschneidung von Mädchen und jungen Frauen](https://www.parlament.gv.at/gegenstand/XXVII/A/3644) | XXVII/A/3644 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
-| 18 Oct 2023 | [Strafbarkeit der Eltern, Erziehungsberechtigten oder gesetzlichen Vormunde bei Beschneidung von Mädchen und jungen Frauen](https://www.parlament.gv.at/gegenstand/XXVII/A/3643) | XXVII/A/3643 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
-| 24 Mar 2021 | [Bekämpfung der islamistischen Praxis der "Jungfräulichkeitszertifikate"](https://www.parlament.gv.at/gegenstand/XXVII/A/1442) | XXVII/A/1442 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
+| 18 Oct 2023 | [Strafbarkeit der Eltern, Erziehungsberechtigten oder gesetzlichen Vormunde bei Beschneidung von Mädchen und jungen Frauen (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3644) | XXVII/A/3644 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
+| 18 Oct 2023 | [Strafbarkeit der Eltern, Erziehungsberechtigten oder gesetzlichen Vormunde bei Beschneidung von Mädchen und jungen Frauen (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3643) | XXVII/A/3643 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
+| 24 Mar 2021 | [Bekämpfung der islamistischen Praxis der "Jungfräulichkeitszertifikate" (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/1442) | XXVII/A/1442 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
+| 25 Sep 2019 | [Gewaltschutzgesetz 2019 (ÖVP, FPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/AA/150) | XXVI/AA/150 | named on the item (Abänderungsantrag im Plenum) | sex-based rights |
+| 3 Jul 2019 | [Gewaltschutzgesetz 2019 (ÖVP, FPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/A/970) | XXVI/A/970 | named on the item (Selbständiger Antrag) | sex-based rights |
+| 24 Feb 2016 | [Bericht über die Umsetzung des "Islamgesetzes" (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/A/1575) | XXV/A/1575 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
+| 18 Mar 2015 | [Trennungsopfer - gemeinsame Obsorge beider Elternteile (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/A/986) | XXV/A/986 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 18 Mar 2015 | [Valorisierungsbericht über die Umsetzung des "Islamgesetzes" (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/A/983) | XXV/A/983 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
+| 11 Mar 2009 | [Zweites Gewaltschutzgesetz - 2. GeSchG (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/AA/15) | XXIV/AA/15 | named on the item (Abänderungsantrag im Plenum) | sex-based rights |
 
-## Questions on our ground (8)
+## Questions on our ground (16)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -63,16 +84,41 @@ The latest 20:
 | 22 Jul 2026 | [Dokumentations- und Beratungsstelle Islamfeindlichkeit & antimuslimischer Rassismus - beantwortet durch 6091/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6710) | XXVIII/J/6710 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 21 May 2026 | [Folgeanfrage zu 3479/J "Einstellung der Ermittlungen gegen 'Jüdische österreichische Hochschüler:innen (JöH)' wegen des Verdachts der Verhe…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6122) | XXVIII/J/6122 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 30 Sep 2025 | [Einstellung der Ermittlungen gegen "Jüdische österreichische Hochschüler:innen (JöH)" wegen des Verdachts der Verhetzung im Vorfeld des Wie…](https://www.parlament.gv.at/gegenstand/XXVIII/J/3479) | XXVIII/J/3479 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
-| 29 Jun 2023 | [Rituelle Gewalt und organisierte sexuelle Ausbeutung an Kindern - beantwortet durch 14939/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/15438) | XXVII/J/15438 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 16 Mar 2022 | [Schutz vor Menschenhandel und Zuhälterei - beantwortet durch 9949/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/10200) | XXVII/J/10200 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 10 Dec 2020 | [Verfolgung von Hass im Netz mit islamistischem Bezug und in Fremdsprachen - beantwortet durch 4495/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/4496) | XXVII/J/4496 | named on the item (Schriftliche Anfrage) | free speech and civil liberties, religious freedom |
-| 10 Dec 2020 | [Qualifikation der zensierenden "juristischen Laien" gem. KoPl-G - beantwortet durch 4524/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/4487) | XXVII/J/4487 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 29 Jun 2023 | [Rituelle Gewalt und organisierte sexuelle Ausbeutung an Kindern - beantwortet durch 14939/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/15438) | XXVII/J/15438 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 16 Mar 2022 | [Schutz vor Menschenhandel und Zuhälterei - beantwortet durch 9949/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/10200) | XXVII/J/10200 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 10 Dec 2020 | [Verfolgung von Hass im Netz mit islamistischem Bezug und in Fremdsprachen - beantwortet durch 4495/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/4496) | XXVII/J/4496 | named on the item (Schriftliche Anfrage) | free speech and civil liberties, religious freedom |
+| 10 Dec 2020 | [Qualifikation der zensierenden "juristischen Laien" gem. KoPl-G - beantwortet durch 4524/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/4487) | XXVII/J/4487 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 30 Mar 2017 | [Verhinderung islamistischer Radikalisierung in Justizanstalten (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/M/287) | XXV/M/287 | named on the item (Mündliche Anfrage) | religious freedom |
+| 31 Jan 2017 | [Sachwalterschafts-, Obsorge- und Kontaktrechtsverfahren - beantwortet durch 11171/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/11538) | XXV/J/11538 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 15 Mar 2016 | [Islamgesetz 2015 - beantwortet durch 8260/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/8618) | XXV/J/8618 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 11 Mar 2016 | [Islamgesetz 2015 - beantwortet durch 8242/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/8600) | XXV/J/8600 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 22 Apr 2015 | [Zwangsverheiratung in Österreich - beantwortet durch 4489/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/4649) | XXV/J/4649 | named on the item (Schriftliche Anfrage) | marriage and family, prostitution and trafficking |
+| 22 Apr 2015 | [Zwangsverheiratung in Österreich - beantwortet durch 4402/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/4648) | XXV/J/4648 | named on the item (Schriftliche Anfrage) | marriage and family, prostitution and trafficking |
+| 15 Dec 2014 | [Verhandlungen zum Islamgesetz - beantwortet durch 3176/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/3326) | XXV/J/3326 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 15 Mar 2013 | [Vorratsdatenspeicherung - beantwortet durch 13963/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/J/14246) | XXIV/J/14246 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); **Justizausschuss (Obmannstellvertreter, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Mitglied, since 26 February 2025); Ausschuss für Bauten und Wohnen (Obfraustellvertreter, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 25 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Obmannstellvertreter, since 24 October 2024); Verfassungsausschuss (Mitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Japan (Mitglied); Parlamentarische Gruppe Österreich-Serbien, Montenegro (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2024 |  | 5 (über 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2025 |  | 5 (über 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Stellvertretender Bundesvorsitzender | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Wien | Stellvertretender Landesvorsitzender | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Wien/Simmering | Bezirksparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliches Bildungsinstitut | Vizepräsident | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Notar (im Rahmen der Öffentlicher Notar Mag. Harald STEFAN & Partner Kommandit-Partnerschaft) | Notar (im Rahmen der Öffentlicher Notar Mag. Harald STEFAN & Partner Kommandit-Partnerschaft) | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 5 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

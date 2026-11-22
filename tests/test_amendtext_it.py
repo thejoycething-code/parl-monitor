@@ -38,6 +38,12 @@ commitments sat past the old 3,000-character purpose clip:
   camera-vs19_414_032  resolution 6-00159 (sitting 414): "suicidio" (area 2,
                        tier 1) only in its premises (prison suicides) -> review
                        only
+
+GAPS CLOSED ON 13 NOVEMBER 2026: sittings 499, 503, 527, 625 and 668,
+captured live that day and trimmed to the amendments the tests read: an
+Allegato A with no eme.* ids (527), a title that drops a trailing zero
+("EM 1.100" for 1.1000), an amendment printed under the other act of the
+sitting (625), and added articles read whole (499, 503).
 """
 
 import os
@@ -76,6 +82,61 @@ class ItalyReaderTests(unittest.TestCase):
                          ["seduta 600", "risoluzione 6-00285"])
         self.assertEqual(it.refs_of("Articolo 1 - Votazione Articolo 1 DDL n. 2345", "camera-vs19_600_002"), [])
 
+    def test_refs_the_reader_used_to_skip(self):
+        """Titles the store holds that linked to nothing before 13 November 2026."""
+        cases = [
+            # the short order of the day numbered on its own, the act before it
+            (("DDL 2809-A - ODG 9/2 - Votazione Ordine del giorno 9/2", "camera-vs19_637_001"), "odg 9/2809/2"),
+            (("DDL 2420 - ODG N 2 - Votazione Ordine del giorno", "camera-vs19_489_001"), "odg 9/2420/2"),
+            (("DDL 2128 - ODG N. 1 - Votazione Ordine del giorno", "camera-vs19_381_025"), "odg 9/2128/1"),
+            (("DDL 2384-A - ODG 2 - Votazione Ordine del giorno", "camera-vs19_512_012"), "odg 9/2384/2"),
+            (("ODG /2225-A E ABB/1 - Votazione Ordine del giorno", "camera-vs19_714_007"), "odg 9/2225/1"),
+            (("ODG 9/1928 E ABB-A/R/11 - Votazione Ordine del giorno 9/1928 E ABB-A-R/11", "camera-vs19_621_027"),
+             "odg 9/1928/11"),
+            (("ODG 9/DOC VIII, N 6/19 - Votazione Ordine del giorno 9/DOC VIII, N 6/19", "camera-vs19_516_009"),
+             "odgdoc 8/6/19"),
+            # a bill sent back ("R") and a consolidated text ("T.U.")
+            (("Ordine del giorno n. 9/1060/R/46 APPENDINO CHIARA (M5S) - Votazione Ordine del giorno 9/1060/R/46 "
+              "DDL n. 1060", "camera-vs19_105_013"), "odg 9/1060/46"),
+            (("Ordine del giorno n. 9/T.U.384/1 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/T.U.384/1 "
+              "PDL n. 0384", "camera-vs19_134_068"), "odg 9/384/1"),
+            # added articles numbered with a dash, preliminary amendments, "E AB"
+            (("Articolo aggiuntivo 1-ter-01 PAVANELLI EMMA (M5S) - Votazione Emendamento 1-ter-01 DDL n. 2285",
+              "camera-vs19_449_049"), "eme 1-ter.01 ac 2285"),
+            (("Emendamento premissivo 01.01 PAGANO UBALDO (PD-IDP) - Votazione Emendamento premissivo DDL n. 2285",
+              "camera-vs19_449_001"), "eme 01.01 ac 2285"),
+            (("DDL 2423-A E AB - EM 1.134 - Votazione", "camera-vs19_564_001"), "eme 1.134 ac 2423"),
+            # the long title without its act: the recorded bill gives it
+            (("Emendamento 1.1 CASO ANTONIO (M5S)", "camera-vs19_336_002", "19/C.1415"), "eme 1.1 ac 1415"),
+        ]
+        for args, want in cases:
+            self.assertEqual(it.refs_of(*args), ["seduta {0}".format(int(args[1].split("_")[1])), want], args[0])
+        # never guessed: an order numbered on its own with no act anywhere, an amendment to a document
+        self.assertEqual(it.refs_of("ODG 9/2 - Votazione", "camera-vs19_600_001"), [])
+        self.assertEqual(it.refs_of("Emendamento 1.10 QUARTINI ANDREA (M5S) (Doc. XXII, n. 23)",
+                                    "camera-vs19_337_080", None, "23"), [])
+
+    def test_the_sittings_bill_beats_the_recorded_one(self):
+        # Sitting 714 (23 September 2026): EM 1.7 is recorded under 2628 but put on
+        # 2225, whose own amendment and orders of the day surround it.
+        rows = [("camera-vs19_714_001", "PDL 2225-A E ABB - EM 1.6 - Votazione"),
+                ("camera-vs19_714_002", "EM 1.7 - Votazione"),
+                ("camera-vs19_714_007", "ODG /2225-A E ABB/1 - Votazione Ordine del giorno"),
+                ("camera-vs19_714_008", "Istituzione del Museo per la memoria del disastro ferroviario di Viareggio"),
+                ("camera-vs19_714_009", "DDL 2628-A E ABB - ARTICOLO 1 - Votazione Articolo 1"),
+                ("camera-vs19_714_010", "ART AGG 1.01 - Votazione"),
+                ("camera-vs19_714_020", "Final vote on a bill"),
+                ("camera-vs19_714_021", "EM 3.1 - Votazione")]
+        ctx = it.context_acts(reversed(rows))
+        self.assertEqual(ctx, {"camera-vs19_714_001": "2225", "camera-vs19_714_002": "2225",
+                               "camera-vs19_714_007": "2225", "camera-vs19_714_009": "2628",
+                               "camera-vs19_714_010": "2628"})
+        self.assertEqual(it.refs_of("EM 1.7 - Votazione", "camera-vs19_714_002", "19/C.2628", ctx["camera-vs19_714_002"]),
+                         ["seduta 714", "eme 1.7 ac 2225"])
+        # after a final vote the sitting names no bill: the recorded one is used
+        self.assertEqual(it.refs_of("EM 3.1 - Votazione", "camera-vs19_714_021", "19/C.3000",
+                                    ctx.get("camera-vs19_714_021")), ["seduta 714", "eme 3.1 ac 3000"])
+
     def test_vote_parts(self):
         self.assertEqual(it.vote_part("Mozione n. 1-00245, sul capoverso settimo della parte dispositiva X"),
                          ("items", [7]))
@@ -101,6 +162,50 @@ class ItalyReaderTests(unittest.TestCase):
         lk = self.reader.fetch(row, self.reader.refs(row))
         self.assertEqual(lk.status, "unreadable")
         self.assertIn("eme 9.999 ac 977 not printed in the Allegato A", lk.gap)
+
+
+class StoreTests(unittest.TestCase):
+    def test_candidates_carry_the_sittings_bill(self):
+        from src import db
+        conn = db.init_db(db.connect(":memory:"))
+        ins = ("INSERT INTO it_divisions (division_key, chamber, legislature, sitting, number, date, title, bill_key) "
+               "VALUES (?,?,19,714,?,?,?,?)")
+        for key, title, bill in [
+                ("camera-vs19_714_001", "PDL 2225-A E ABB - EM 1.6 - Votazione", "19/C.2225"),
+                ("camera-vs19_714_002", "EM 1.7 - Votazione", "19/C.2628"),
+                ("camera-vs19_714_008", "Istituzione del Museo per la memoria del disastro ferroviario di Viareggio",
+                 "19/C.2225"),
+                ("camera-vs19_714_010", "EM 2.1 - Votazione", None)]:
+            conn.execute(ins, (key, "camera", int(key[-3:]), "2026-09-23", title, bill))
+        reader = it.ItalyReader(None)
+        got = {r["key"]: reader.refs(r) for r in reader.candidates(conn)}
+        self.assertEqual(got, {"camera-vs19_714_001": ["seduta 714", "eme 1.6 ac 2225"],
+                               "camera-vs19_714_002": ["seduta 714", "eme 1.7 ac 2225"],
+                               "camera-vs19_714_010": []})
+
+
+class DroppedZeroTests(unittest.TestCase):
+    """"EM 1.100" is the Commission's 1.1000 (sitting 625, probed 13 November 2026)."""
+
+    def reader(self):
+        r = it.ItalyReader(None)
+        text = "Al comma 1, sostituire le parole: X con le seguenti: Y.\n1. 1000. La Commissione."
+        r._pages = {s: {} for s in range(600, 626)}
+        r._pages[625] = {"eme 1.1000 ac 2713": text}
+        return r
+
+    def test_the_longer_number_on_the_votes_own_sitting(self):
+        r = self.reader()
+        row = {"key": "camera-vs19_625_003", "title": "EM 1.100 - Votazione", "bill_key": "19/C.2713"}
+        lk = r.fetch(row, r.refs(row))
+        self.assertEqual(lk.status, "ok", lk.gap)
+        self.assertIn("printed as 1.1000", lk.texts[0]["label"])
+
+    def test_only_numbers_ending_in_00(self):
+        r = self.reader()
+        r._pages[625] = {"eme 1.10 ac 2713": "x"}
+        row = {"key": "camera-vs19_625_003", "title": "EM 1.1 - Votazione", "bill_key": "19/C.2713"}
+        self.assertEqual(r.fetch(row, r.refs(row)).status, "unreadable")
 
 
 class OperativePartTests(unittest.TestCase):
@@ -221,9 +326,102 @@ class OperativePartTests(unittest.TestCase):
                 ("items", [14, 20, 27]),
             "Risoluzione n. 6-00070, ad eccezione dell'impegno n. 20, BRUNO RAFFAELE": ("except", [20]),
             "Mozione n. 1-00244, sul primo capoverso delle premesse X": ("premise", []),
+            # premise paragraphs by number (13 November 2026: the last 8 Italian gaps)
+            "Risoluzione n. 6-00012, limitatemente alla premessa, ad eccezione del capoverso tredicesimo, "
+            "SERRACCHIANI DEBORA (PD-IDP) ed altri - Votazione Risoluzione 6_00012": ("premise", []),
+            "Mozione n. 1-00122, congiuntemente, sui capoversi diciottesimo, ventiaquattresimo, ventisettesimo e "
+            "trentatreesimo della premessa, DI SANZO CHRISTIAN DIEGO (PD-IDP) ed altri": ("premise", []),
+            "Mozione n. 1-00144, sulla premessa, ad eccezione dei capoversi 20) e 21) e sul capoverso 2) della "
+            "parte dispositiva, DE MARIA ANDREA (PD-IDP) ed altri": ("items", [2]),
+            "Mozione n. 1-00144, sui capoversi 20) e 21) della premessa e sul capoverso 1) della parte "
+            "dispositiva, DE MARIA ANDREA (PD-IDP) ed altri": ("items", [1]),
+            "Mozione n. 1-00226 (Nuova formulazione), sulla premessa, ad eccezione dei capoversi diciassettesimo, "
+            "ventesimo e ventitreesimo, RICCIARDI MARIANNA (M5S) ed altri": ("premise", []),
+            "Mozione n. 1-00226 (Nuova formulazione), sulla premessa, sui capoversi diciassettesimo, ventesimo e "
+            "ventitreesimo, RICCIARDI MARIANNA (M5S) ed altri": ("premise", []),
+            "Risoluzione n. 6-00091 BRAGA CHIARA (PD-IDP) ed altri, sulle premesse, ad eccezione del capoverso "
+            "diciottesimo relativo all'Agenzia delle Nazioni Unite (Doc. XVI, n. 2)": ("premise", []),
+            "MOZ 1-344 PREMESSA RIF, NO CPV 13 - Votazione": ("premise", []),
         }
         for title, want in cases.items():
             self.assertEqual(it.vote_part(title), want, title)
+
+    def fetch_title(self, key, title, context_act=None):
+        row = {"key": key, "date": "", "title": title, "areas": "[]", "context_act": context_act}
+        return self.reader.fetch(row, self.reader.refs(row))
+
+    def test_amendments_printed_without_an_id(self):
+        """Sitting 527 prints no eme.* id: the art. 86 c.4-bis amendments are cut
+        at their bold numbers in their article's PROPOSTE EMENDATIVE section."""
+        for key, title, ident, words in (
+                ("camera-vs19_527_009", "Emendamento 3.201 da votare ai sensi dell'articolo 86, comma 4-bis, "
+                 "del Regolamento - Votazione Emendamento 3.201 DDL n. 1451", "eme 3.201 ac 1451",
+                 "Sopprimere il comma 2."),
+                ("camera-vs19_527_008", "Emendamento 3.200 da votare ai sensi dell'articolo 86, comma 4-bis, "
+                 "del Regolamento - Votazione Emendamento 3.200 DDL n. 1451", "eme 3.200 ac 1451",
+                 "Sostituire il comma 1 con il seguente:"),
+                ("camera-vs19_527_025", "Emendamento 4.201, da votare ai sensi dell'articolo 86, comma 4-bis, "
+                 "del Regolamento - Votazione Emendamento 4.201 DDL n. 1502", "eme 4.201 ac 1502",
+                 "Sopprimere il comma 4.")):
+            lk = self.fetch_title(key, title)
+            self.assertEqual(lk.status, "ok", key)
+            self.assertEqual(lk.texts[0]["label"], ident)
+            self.assertTrue(lk.texts[0]["text"].startswith(words), lk.texts[0]["text"][:80])
+            self.assertNotIn("Approvato", lk.texts[0]["text"])
+        page = self.client.get_bytes(it.ALLEGATO.format(leg=19, sed=527)).decode()
+        self.assertNotIn("Agli oneri", it.parse_allegato(page)["eme 3.201 ac 1451"])   # 3.200's text stays 3.200's
+
+    def test_title_drops_a_trailing_zero(self):
+        for key, title, act, printed in (("camera-vs19_625_003", "EM 1.100 - Votazione", "2713", "1.1000"),
+                                         ("camera-vs19_668_091", "EM 5.100 - Votazione", "2669", "5.1000")):
+            lk = self.fetch_title(key, title, act)
+            self.assertEqual(lk.status, "ok", key)
+            self.assertIn("(printed as {0}: the vote's title drops its last zero)".format(printed), lk.texts[0]["label"])
+            self.assertIn("eme {0} ac {1}".format(printed, act), lk.refs)
+
+    def test_amendment_printed_under_the_other_act(self):
+        """Sitting 625: EM 2.1 to 2.5 and ART AGG 2.01 are recorded under A.C.
+        2067 and printed under A.C. 2304, the only act on the page with them."""
+        for key, title in (("camera-vs19_625_016", "EM 2.1 - Votazione"),
+                           ("camera-vs19_625_022", "ART AGG 2.01 - Votazione")):
+            lk = self.fetch_title(key, title, "2067")
+            self.assertEqual(lk.status, "ok", key)
+            self.assertIn("(printed under A.C. 2304)", lk.texts[0]["label"])
+        # 1.1 is printed under two other acts (2713 and 2304): never guessed
+        lk = self.fetch_title("camera-vs19_625_099", "EM 1.1 - Votazione", "2067")
+        self.assertEqual(lk.status, "unreadable")
+        self.assertIn("eme 1.1 ac 2067 not printed", lk.gap)
+        # never another sitting's page, nor another act when the exact one is there
+        self.assertIsNone(it.near_miss("eme 2.1 ac 2304", {"eme 2.1 ac 2304": "x", "eme 2.1 ac 2067": "y"}))
+
+    def test_added_article_title_drops_the_leading_zero(self):
+        lk = self.fetch_title("camera-vs19_503_110", "Articolo aggiuntivo 13-bis.1 SIMIANI MARCO (PD-IDP) - "
+                                                     "Votazione Emendamento 13-bis.1 DDL n. 2482")
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("(printed as 13-bis.01: the added article's title drops its leading zero)", lk.texts[0]["label"])
+        self.assertIn("Simiani", lk.texts[0]["text"])
+        # an ordinary amendment's number is never read as an added article's
+        self.assertIsNone(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}))
+        self.assertEqual(it.near_miss("eme 13-bis.1 ac 2482", {"eme 13-bis.01 ac 2482": "x"}, added=True)[0],
+                         "eme 13-bis.01 ac 2482")
+
+    def test_added_article_is_read_whole(self):
+        """An added article is printed under a centred heading of its own inside
+        the amendment; its text runs to the bold number, not to the heading."""
+        lk = self.fetch_title("camera-vs19_503_110", "Articolo aggiuntivo 13-bis.01 SIMIANI MARCO (PD-IDP) - "
+                                                     "Votazione Emendamento 13-bis.01 DDL n. 2482")
+        self.assertEqual(lk.status, "ok")
+        text = lk.texts[0]["text"]
+        self.assertIn("Art. 13-bis.1.", text)
+        self.assertIn("rischio bradisismico", text)
+        self.assertIn("13-bis.01. Simiani", text)
+        page = self.client.get_bytes(it.ALLEGATO.format(leg=19, sed=499)).decode()
+        body = it.parse_allegato(page)["eme 17.09 ac 2126"]            # "**17.06." ... "**17.09.": identicals
+        self.assertIn("Art. 17-bis.", body)
+        self.assertIn("**17.09. Faraone", body)
+        page = self.client.get_bytes(it.ALLEGATO.format(leg=19, sed=503)).decode()
+        body = it.parse_allegato(page)["eme 3.2 ac 2482"]              # the next article's heading stays out
+        self.assertTrue(body.rstrip().endswith("*3.3. Simiani, Curti."), body[-80:])
 
     def test_false_friends(self):
         self.assertNotIn("cittadinanza", it.mask("favorire il pieno sviluppo della persona, la cittadinanza, "

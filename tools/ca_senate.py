@@ -305,7 +305,7 @@ def main():
         n("SELECT COUNT(*) FROM ca_divisions WHERE chamber='senate' AND positions_fetched=1"),
         n("SELECT COUNT(*) FROM ca_senators")))
     conn.close()
-    return 1 if gaps else 0
+    return 3 if gaps else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":

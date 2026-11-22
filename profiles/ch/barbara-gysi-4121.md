@@ -1,6 +1,6 @@
 # Barbara Gysi
 
-Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SP; latest seen in the member list
 - **Constituency or region:** St. Gallen
@@ -17,14 +17,30 @@ Group spells, as the source dates them: S (12 December 2011 to now).
 
 Party spells, as the source dates them: SP (12 December 2011 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 14 years ago; consistent (2 items)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
+
 ## Party history
 
-- Recorded at votes in the store: S (first 4 December 2023, last 2 October 2026).
+- Recorded at votes in the store: S (first 2 December 2019, last 2 October 2026).
 
-## Votes on our ground (197)
+## Votes on our ground (502)
 
-Recorded positions (197): “Ja” 142, “Nein” 53, “Enthaltung” 1, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Ja” 14, “Nein” 5; assisted dying: “Ja” 5, “Nein” 2; gender medicine and children: “Ja” 1, “Nein” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 29, “Nein” 3, “Enthaltung” 1; parental rights and education: “Ja” 14, “Nein” 2; free speech and civil liberties: “Ja” 16, “Nein” 3; religious freedom: “Ja” 10, “Nein” 4; marriage and family: “Ja” 77, “Nein” 36, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 12, “Nein” 1; organ donation: “Nein” 1.
+Recorded positions (502): “Ja” 347, “Nein” 146, “Nicht teilgenommen” 5, “Enthaltung” 4.
+By area (every vote): abortion: “Ja” 19, “Nein” 7; assisted dying: “Ja” 8, “Nein” 2; gender medicine and children: “Ja” 10, “Nein” 2; conversion practices: “Ja” 7, “Nein” 1; sex-based rights: “Ja” 53, “Nein” 13, “Enthaltung” 1; parental rights and education: “Ja” 32, “Nein” 2; free speech and civil liberties: “Ja” 27, “Nein” 5, “Enthaltung” 1; religious freedom: “Ja” 17, “Nein” 12, “Enthaltung” 1; marriage and family: “Ja” 194, “Nein” 104, “Nicht teilgenommen” 5, “Enthaltung” 2; surrogacy and embryology: “Ja” 4; prostitution and trafficking: “Ja” 21, “Nein” 4; organ donation: “Ja” 16, “Nein” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 493 vote(s): with their party's majority 489, against it 4.
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 9, against us 31 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,8 +48,8 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Nein | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
-| 22 Sep 2026 | Enthaltung | S (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas | sex-based rights |
+| 24 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 22 Sep 2026 | Enthaltung | S (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | S (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Ja | S (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
 | 21 Sep 2026 | Ja | S (at the vote) | [Adopter la motion; on: Aufnahme hormoneller Verhütungsmittel, die für die Behandlung einer Krankheit eingesetzt werden, in den Leistungskat…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244625) · bill's areas | abortion |
@@ -41,19 +57,19 @@ The latest 20:
 | 17 Sep 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Anerkennung und Schutz von Frauen im Asylwesen, die sexuelle oder geschlechtsspezifische Gewalt erfahren haben](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254616) · bill's areas | sex-based rights |
 | 17 Sep 2026 | Ja | S (at the vote) | [Adopter la motion; on: Asyl. Rückführung gesundheitlich beeinträchtigter Kinder stoppen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253058) · bill's areas | parental rights and education |
 | 14 Sep 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Zusammenspiel von Invalidenversicherung und Bildungssystem bei der Unterstützung von Kindern mit Behinderungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263136) · bill's areas | parental rights and education |
-| 19 Jun 2026 | Ja | S (at the vote) | [Vote final; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
-| 19 Jun 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer l'initiative); on: Starke Familien durch angepasste Zulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230406) · bill's areas | marriage and family |
+| 19 Jun 2026 | Ja | S (at the vote) | [Vote final; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 19 Jun 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer l'initiative); on: Starke Familien durch angepasste Zulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230406) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 16 Jun 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254226) · bill's areas | sex-based rights, parental rights and education, marriage and family |
-| 11 Jun 2026 | Nein | S (at the vote) | [Proposition de la majorité (adopter la motion); on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas | marriage and family |
-| 9 Jun 2026 | Ja | S (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas | surrogacy and embryology |
+| 11 Jun 2026 | Nein | S (at the vote) | [Proposition de la majorité (adopter la motion); on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas · their vote meant: for the committee minority's proposal (to reject) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 9 Jun 2026 | Ja | S (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 4 Jun 2026 | Ja | S (at the vote) | [Adopter la motion; on: Eine Strategie zur Bekämpfung von Desinformation](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519) · bill's areas | free speech and civil liberties |
 | 4 Jun 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Reform der Militärjustiz im Bereich sexueller Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244119) · bill's areas | prostitution and trafficking |
 | 30 Apr 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
-| 29 Apr 2026 | Ja | S (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas | abortion |
+| 29 Apr 2026 | Ja | S (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 
-177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (9)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -61,10 +77,16 @@ The latest 20:
 | 11 Mar 2026 | [Samenspende. Problematik der Herkunftssuche bei Samenspenden vor 2001. Aufarbeitung nötig](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263095) | 26.3095 | submitted by | surrogacy and embryology |
 | 18 Jun 2025 | [Shared Decision Making als Mittel zur Stärkung der Interprofessionalität, einer höheren Versorgungsqualität und einer bedarfsgerechten Beha…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253667) | 25.3667 | submitted by | assisted dying |
 | 25 Sep 2024 | [Revision Witwen- und Witwerrente. Schliessen von Lücken für Hinterbliebene mit Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244021) | 24.4021 | submitted by | marriage and family |
+| 29 Sep 2022 | [Sanktionen bei Verstössen gegen die Lohngleichheit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220473) | 22.473 | submitted by | sex-based rights |
+| 7 Jun 2021 | [Bereitstellen von zusätzlichen Ressourcen während der Mutterschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20213643) | 21.3643 | submitted by | sex-based rights |
+| 8 Mar 2021 | [Verbesserung der Datenlage in Sachen Gleichstellung in der Bundesverwaltung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20213092) | 21.3092 | submitted by | sex-based rights |
+| 18 Jun 2020 | [Umfassende Aufarbeitung von Auslandsadoptionen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203722) | 20.3722 | submitted by | parental rights and education, marriage and family |
+| 18 Jun 2020 | [Alters- und Pflegeheime und Wohnheime für Menschen mit Beeinträchtigungen. Aufarbeitung der Corona-Krise](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203721) | 20.3721 | submitted by | assisted dying |
 
-## Committees and groups (5)
+## Committees and groups (38)
 
 - **Committees:** **Kommission für soziale Sicherheit und Gesundheit Nationalrat (Mitglied)** (on our ground: the social security and health committee (SGK)); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der deutschen Sprache (Mitglied); SGK-N Subkommission Cannabisregulierung (Präsident/in); SGK-N Subkommission Finanzierung Palliative Pflege (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Altersfragen (Mitglied); Arbeit (Mitglied); Auslandschweizer (Mitglied); Behindertengleichstellung (Mitglied); Biodiversität und Artenschutz (Mitglied); Care Leaving - ehemalige Heim- und Pflegekinder (Mitglied); Dialog Flüchtlingssession (Mitglied); Film (Mitglied); Förderung der wirtschaftlichen Nutzung von Cannabis (Präsident/in); Frauen (Mitglied); Globale Gesundheit (Mitglied); Inlandbanken (PGI) (Mitglied); Internationale Zusammenarbeit (Mitglied); Kinder- und Jugendmedizin (Mitglied); Kindes- und Erwachsenenschutz (Mitglied); Koloniale Schweiz (Mitglied); Kultur (Mitglied); lingua e cultura rumantscha (Mitglied); Nichtübertragbare Krankheiten NCD (Mitglied); Pflege (Co-Präsident/in); Psychische Gesundheit und Psychiatrie (Mitglied); Schweiz - Demokratisches Belarus (Mitglied); Schweiz - Grönland / Kalaallit Nunaat (Mitglied); Schweiz - Indien (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Palästina (Mitglied); Schweiz - Sri Lanka (Mitglied); Schweiz - Tibet (Mitglied); Sport (Mitglied); Wandern (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

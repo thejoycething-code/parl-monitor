@@ -84,7 +84,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt, us_states_store as uss  # noqa: E402
+from src import db, drain, us_states_store as uss  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 from tools import us_states as ust  # noqa: E402
@@ -670,12 +670,85 @@ def read_arkansas(conn, client, tax, wl, today, budget, days=AR_DAYS, max_bills=
     return c
 
 
+def ar_code(session):
+    """Open States' session -> arkleg's ddBienniumSession: '2025' -> '2025/2025R',
+    '2026F' -> '2025/2026F', '2026S1' -> '2025/2026S1' (bienniums start in odd years)."""
+    year = int(session[:4])
+    biennium = year if year % 2 else year - 1
+    part = session if session[4:] else session + "R"
+    return "{0}/{1}".format(biennium, part)
+
+
+AR_BACKFILL_SESSIONS = ("2025", "2026F", "2026S1")
+
+
+def ar_backfill(conn, client, tax, wl, today, budget, sessions=AR_BACKFILL_SESSIONS, log=print):
+    """Every roll call of the Arkansas bills on our ground already stored for
+    these sessions (19 November 2026: Open States gives Arkansas no votes,
+    and the daily read takes roll calls only for bills that moved in the last
+    LIVE_DAYS). A bill's page, then each roll call not yet held; a bill done
+    is noted ('votes:<bill_id>') and not asked again. Same robots guard and
+    pace as the daily read."""
+    c = Counts("Arkansas roll-call backfill (arkleg)")
+    rows = conn.execute(
+        "SELECT bill_id, session, identifier FROM uss_bills WHERE state='ar' AND session IN "
+        "({0}) AND areas IS NOT NULL AND areas NOT IN ('', '[]') ORDER BY session DESC, "
+        "identifier".format(",".join("?" * len(sessions))), tuple(sessions)).fetchall()
+    todo = [r for r in rows if not file_seen(conn, "ar-arkleg", "votes:" + r[0])]
+    c.read = len(rows)
+    people = done = 0
+    for bill_id, session, ident in todo:
+        if budget.exhausted():
+            c.note = "stopped at {0} of {1} bill(s); the rest next run".format(done, len(todo))
+            break
+        code, bid = ar_code(session), ident.replace(" ", "")
+        url = "{0}/Bills/Detail?id={1}&ddBienniumSession={2}".format(AR_BASE, bid,
+                                                                      code.replace("/", "%2F"))
+        try:
+            b, vote_links = ar_detail(client.get_text(url, FEED, "ar-" + bid, archive=False),
+                                      session, code)
+        except FetchError as exc:
+            _gap(conn, today, "Arkansas {0} {1}: {2}".format(code, bid, _why(exc)))
+            continue
+        if not b["title"]:
+            _gap(conn, today, "Arkansas {0} {1}: no bill on its page".format(code, bid))
+            continue
+        complete = True
+        for vurl, act in vote_links:
+            vid = "ar-arkleg:{0}".format(re.sub(r"^.*\?", "", vurl))
+            if conn.execute("SELECT 1 FROM uss_votes WHERE vote_id=?", (vid,)).fetchone():
+                continue
+            if budget.exhausted():
+                complete = False
+                break
+            try:
+                b["votes"].append(ar_vote(client.get_text(vurl, FEED, "ar-vote-" + bid,
+                                                          archive=False), vurl, act))
+            except FetchError as exc:
+                complete = False
+                _gap(conn, today, "Arkansas vote {0}: {1}".format(vurl, _why(exc)))
+        what, _bid, _res = ust.merge_foreign(conn, tax, wl, "ar-arkleg",
+                                             "{0}/{1}".format(code, bid), b, today,
+                                             change_hash=_hash(b["actions"], b["title"]), url=url)
+        c.add(what)
+        if what != "skipped":
+            c.votes += len(b["votes"])
+            people += sum(len(v["people"]) for v in b["votes"])
+        if complete:
+            note_file(conn, "ar-arkleg", "votes:" + bill_id, "read", "ar", today)
+            done += 1
+        conn.commit()
+    if not c.note:
+        c.note = "{0} of {1} bill(s) done ({2}); {3} position(s)".format(
+            done, len(todo), ", ".join(sessions), people)
+    return c
+
+
 # --- the run ----------------------------------------------------------------------
 
 def stamp_heartbeat(conn, today):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/us_states_routes.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/us_states_routes.py")
     conn.commit()
 
 
@@ -689,6 +762,9 @@ def main(argv=None):
     ap.add_argument("--mo-max-files", type=int, default=MO_MAX_FILES)
     ap.add_argument("--ar-days", type=int, default=AR_DAYS)
     ap.add_argument("--ar-max-bills", type=int, default=AR_MAX_BILLS)
+    ap.add_argument("--ar-backfill", nargs="?", const=",".join(AR_BACKFILL_SESSIONS),
+                    help="instead of the daily read: every roll call of the AR bills on our "
+                         "ground stored for these sessions (default 2025,2026F,2026S1)")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     only = {s.strip().lower() for s in args.only.split(",") if s.strip()}
@@ -700,7 +776,7 @@ def main(argv=None):
     # No exemptions: robots.txt is asked for every host, every run, and a
     # Crawl-delay (Missouri's 20 s, palegis.us none) raises that host's throttle.
     client = GuardedClient(http, FEED, budget=budget)
-    tax = filt.load_taxonomy(ust.TAXONOMY)
+    tax = ust.load_taxonomy()
     wl = ust.empty_watchlist()
     print("us-states-routes: {0}".format(", ".join(sorted(only))))
     if "pa" in only:
@@ -708,7 +784,10 @@ def main(argv=None):
     if "mo" in only:
         print("  " + read_missouri(conn, client, tax, wl, today, budget,
                                    max_files=args.mo_max_files).line())
-    if "ar" in only:
+    if args.ar_backfill:
+        sessions = tuple(x.strip() for x in args.ar_backfill.split(",") if x.strip())
+        print("  " + ar_backfill(conn, client, tax, wl, today, budget, sessions).line())
+    elif "ar" in only:
         print("  " + read_arkansas(conn, client, tax, wl, today, budget, days=args.ar_days,
                                    max_bills=args.ar_max_bills).line())
     stamp_heartbeat(conn, today)

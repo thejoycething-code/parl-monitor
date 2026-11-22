@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:ca-45-1-S-240-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Senate (Order Paper): Second reading of Bill S-240\, An Act t: An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material of
+CATEGORIES:Parental rights education
+DESCRIPTION:First reading in the Senate
+URL:https://www.parl.ca/legisinfo/en/bill/45-1/s-240
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-45-1-S-231-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Senate (Order Paper): Resuming debate on the motion of the H: An Act to amend the Criminal Code (medical assistance in dying)
+CATEGORIES:Assisted dying
+DESCRIPTION:First reading in the Senate
+URL:https://www.parl.ca/legisinfo/en/bill/45-1/s-231
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-row-ac06100c24-20261116@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Date: Second Reading: Bill 132\, An Act to provide for the development of a provincial paediatric hospice palliative care strategy
+CATEGORIES:Assisted dying\,Free speech\, privacy and civil liberties
+DESCRIPTION:Bill stage\, legislative assembly\; also on the agenda: second reading: bill 137\, an act to create a committee respecting the online safety of\; second reading: bill 15\, an act to proclaim the month of october as kids’ online safety
+URL:https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-16/orders-notices
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-row-64c852cfb6-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Resuming debate on the motion of the Honourable Senator Wallin\, seconded by the Honourable Senator Quinn\, for the second reading of Bill S-231\, An Act to amend the Criminal Code. -
+CATEGORIES:Assisted dying\,Parental rights education\,Free speech\, privacy and civil liberties
+DESCRIPTION:Watched: Senate MAID bill.
+URL:https://sencanada.ca/en/content/sen/chamber/451/orderpaper/102op_2026-11-17-e
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-row-81119b651e-20261206@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Share your thoughts: Proposed amendments to the Migratory Birds Regulations\, 2022 (MBR 2022)
+CATEGORIES:Assisted dying
+DESCRIPTION:Consultation closes
+URL:https://gazette.gc.ca/rp-pr/p1/2026/2026-11-07/html/notice-avis-eng.html#ne3
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-doc-9d012d976c-20261206@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Share your thoughts: Proposed amendments to the Migratory Birds Regulations\, 2022 (MBR 2022)
+CATEGORIES:Assisted dying
+DESCRIPTION:Open
+URL:https://gazette.gc.ca/rp-pr/p1/2026/2026-11-07/html/notice-avis-eng.html#ne3
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-doc-aab6e05877-20261218@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Closes: Public Consultation on Sustainable Development Goals for Canada's 2027 Voluntary National Review
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Open
+URL:https://www.canada.ca/en/employment-social-development/programs/sustainable-development-goals/2026-vnr-consultation.html
+END:VEVENT
+END:VCALENDAR

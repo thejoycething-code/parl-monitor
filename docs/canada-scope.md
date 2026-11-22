@@ -110,8 +110,11 @@ scraper.
 ### Third party: api.openparliament.ca, keyless JSON
 
 Votes, bills, debates and speeches, current to 25 September 2026 (sitting
-144). This is useful as a cross-check and as a fallback. **Do not build on
-it**: it is one volunteer's service, its documentation page sits behind a
+144). This is useful as a cross-check and as a fallback (built as the
+House's fallback on 22 October 2026, and extended the same day to bills,
+written questions, MP contacts and committee meetings: see "openparliament.ca
+as the House's fallback" and "More of the House from openparliament.ca"
+below). **Do not build on it**: it is one volunteer's service, its documentation page sits behind a
 Cloudflare challenge, and the House's own feeds already cover everything it
 serves.
 
@@ -744,9 +747,18 @@ treats it as unread.
   LEGISinfo's detail record: the bill *list* leaves every sponsor field
   blank, which I measured for all 187 bills of 45-1.
 
+**What places a member below them, unsigned (22 October 2026):**
+
+- a **speech or written-question reading** by the free session judge's stance
+  pass (tools/ca_stance.py), by Germany's rule (tools/de_5ca.py), only where
+  no confirmed vote or sponsorship reading places the member: a signed reading
+  always wins. Such rows say [SPEECH READING] on the sheet and the profile.
+  An automatic verdict places only where neither does. tools/ca_5ca.py's
+  docstring has the rule.
+
 **What never places anyone:**
 
-- **speeches**: activity, not direction;
+- **speeches and questions not yet read**: activity, not direction;
 - **petitions**: the House says presenting one doesn't imply endorsement;
 - **paired votes and Senate abstentions**: no direction is recorded.
 
@@ -1064,6 +1076,472 @@ second reading on 7 October, negatived 141-187 (Lib 2-166, CPC 133-0, BQ
 speeches in 6 debates; 17 petitions in 8 texts, 7 shown (six C-218 MAID
 texts and e-7005); 2 Gazette items; one leave granted (Alberta v. Wirring).
 
+## The free judge and the stance pass for federal items, 22 October 2026 (branch `ca-judge-stance`)
+
+UK parity for 'judge' and 'stance'. Until now the federal edition scored
+only petitions and Supreme Court judgments (`tools/ca_triage.py`), and the
+5CA read votes alone.
+
+- **Judge.** `src/editions/ca.judge_items` hands the Sunday free session
+  judge (`tools/edition_judge.py`, `jobs/editions-session-judge.sh`) the
+  divisions, bills, debates (one item per debate and day, the edition's own
+  line) and written questions of the edition's window. They share the job's
+  cap (SESSION_JUDGE_MAX, 100) in its fair order. Measured on store
+  6abe55149797: 8, 0, 14, 8 and 2 items in the Sundays 27 September to 25
+  October 2026, about 8 a week. `tools/ca_monitor.py` shows "Judge n/3: why"
+  under each; a debate or question scored 0 is held back and counted; a
+  division or bill never is. The Sunday job rewrites the latest Canada
+  edition when it scored any (`edition_judge.py --scored-today ca`).
+- **Stance.** `tools/ca_stance.py` reads members' and senators' speeches
+  (floor and committee, attributed) and written questions on our ground onto
+  the -2..+2 gradient, with Westminster's frame adapted for Canada, through
+  the same session judge (`uk_stance_judge.STANCE_PROMPT`), stored in the
+  `stance` table as 'ca-speech:<id>' and 'ca-question:<id>'. It runs after
+  the why-lines on what they leave of COUNTRY_WHYLINES_MAX, at most
+  CA_STANCE_MAX (40) a week, newest first: a sitting week brings about 30
+  (27 speeches in each of the weeks of 14 September and 5 October). The
+  24,780 older speeches are not reached this way. The 5CA sheets show each
+  reading on the speech or question line and still place nobody: whether a
+  speech reading may place a Canadian member, as Germany's does, is
+  Christopher's decision.
+
+## Same-day debate feed, 22 October 2026 (branch `ca-live`)
+
+Canada's debate-today feed reads the **Senate**: `src/ca_live.py`, through
+`src/country_live.py` and the 16:45 task's `tools/country_debate_today.py
+--all --write`. The Senate's unrevised Journals are out the same evening in
+Ottawa (21 October's, for a sitting that rose at 15:25, were linked by 20:06),
+and its Debates once published replace them. Nothing of the House qualifies:
+the same-day "blues" are not public, ParlVu disallows every robot, and since
+21 October 2026 www.ourcommons.ca and www.parl.ca answer 403 (Azure
+Application Gateway) to the laptop and the Mini alike, robots.txt included.
+That 403 also stops the weekly's House readers (divisions, Hansard, written
+questions, petitions, committees, LEGISinfo) until it lifts; the daily vote
+reader logged it first at 21:51 London time on 21 October. Because the 16:45
+read is at 11:45 in Ottawa, before the Senate sits, Canada is read for the
+previous weekday. docs/debate-pack-social.md has the measurements.
+
+## openparliament.ca as the House's fallback, 22 October 2026 (branch `ca-openparl`)
+
+Chris approved (22 October 2026) reading openparliament.ca as a FALLBACK for
+House of Commons data while the House's hosts refuse us. `tools/ca_openparliament.py`
+reads its JSON API (https://openparliament.ca/api/) into the tables the
+House's own collectors write, so the 5CA, the judge and the vote pages work
+unchanged:
+
+| Part | Endpoint | Into | Mapping |
+|---|---|---|---|
+| Roster | `/politicians/` (current MPs, `limit=500`); `/politicians/<slug>/` only for an MP who does not match | `ca_members`, `ca_openparl_politicians` | matched to a stored member by name AND riding, else a unique name (a riding alone never: a by-election winner sits in a departed member's riding); an unmatched MP is keyed by `other_info.parl_mp_id`, the House's own PersonId, else `openparliament:<slug>`. Stored sitting members not listed are marked departed (`sitting=0`), only when the list holds at least 300 MPs |
+| Divisions | `/votes/?session=45-1&number__gt=<last stored>` | `ca_divisions` | `number`, `date`, `description.en` (subject), `yea_total`/`nay_total`/`paired_total`, bill from `bill_url`; `result` Passed/Failed/Tie relabelled back to the House's own Agreed To/Negatived/Tie (one to one, never from the tallies); no document type |
+| Ballots | `/votes/ballots/?vote=/votes/45-1/<n>/`, on our ground only (as `tools/ca_rollcalls.py`) | `ca_votes` | Yes/No/Paired to Yea/Nay/Paired ("Didn't vote" is not a participant); party = the caucus of the membership the ballot was cast in (`politician_membership_url`, from the politician's detail record when we hold it), else the current party |
+| Speeches | `/debates/?session=45-1&date__gt=<last sitting read>`, `/speeches/?document=/debates/Y/M/D/` | `ca_sittings`, `ca_speeches` via `tools/ca_hansard.store_sitting` | sitting number = `number`; `source_id` is the House's Intervention id, so the speech row is the one the House's XML would write; `h1` rubric, `h2 — h3` subject, `attribution.en` label (the House's own), `content.en` text, `time` HH:MM; the person from `politician_url` |
+
+Every row it writes carries `source='openparliament'` (new column on
+`ca_divisions`, `ca_members`, `ca_sittings`, `ca_speeches`; NULL is the
+House's own), and the edition (`tools/ca_monitor.py`) and the shared edition
+adapter (`src/editions/ca.py`) credit "openparliament.ca (republishing House
+of Commons data)" on such a division or debate.
+
+**When it runs.** `jobs/ca-weekly.sh` (and the workflow's backup) runs it after
+`tools/ca_hansard.py` with `--if-refused`: each part reads only if the House
+refused its own collector TODAY, a House host closed in the job's breaker
+file (`PM_HOST_BREAKER`) or a 401/403/429 gap from `ca-rollcalls` (divisions)
+or `ca-hansard` (speeches; either for the roster). It never asks the House.
+When the House answers again, the official collectors resume after the last
+division and sitting stored, whichever source wrote them.
+
+**Its terms.** The shared HttpClient and its User-Agent as they are (the
+project's contact address, Chris, 22 October 2026); `?version=v1` on every
+request; one request at a time, a second apart on the API host; a 429 is a
+refusal to the breaker; never `/search`.
+
+**A DOCUMENTED API, BY CHRIS'S DECISION.** `api.openparliament.ca/robots.txt`
+is `User-agent: * / Disallow: /` (read 22 October 2026; the main site's
+`openparliament.ca/robots.txt` disallows only `/search`), but the API's page
+invites programs on the terms above. Offered a written permission request or
+a documented-API listing, Chris chose the listing (22 October 2026: "Treat it
+as a documented API"): the API host is in `src/robots_guard.DOCUMENTED_APIS`
+and fetched without a robots.txt read. openparliament.ca has NOT been contacted, and the API's
+low-traffic mailing list for breaking changes has NOT been joined, pending
+Chris's OK. The site also offers a full database download for bulk use, an
+alternative route not taken here. The fixtures
+(`tests/fixtures/ca_openparliament/`) are the API's shapes built from its
+published source code, not captured responses.
+
+### More of the House from openparliament.ca, 22 October 2026 (branch `ca-openparl-more`)
+
+Chris approved (22 October 2026) extending the fallback to what else the
+House's block took away. Same tool (`tools/ca_openparliament.py`, parts 4 to
+7), same terms, same `--if-refused` trigger, each part only when its own
+House source refused us that day:
+
+| Part | Trigger (refused today) | Endpoint | Into | Mapping |
+|---|---|---|---|---|
+| Bills | `www.parl.ca` (LEGISinfo) in a `ca-rollcalls` gap or the breaker file; ourcommons.ca alone does not | `/bills/?session=45-1` (one request, 194 bills on 22 October); `/bills/45-1/<number>/` for every bill on our ground and every bill new to us | `ca_bills` | a new bill: `name.en` long title, `short_title.en`, `introduced` (introduced_at), `legisinfo_id`, classified on both titles; status: `status_code` mapped to LEGISinfo's own words where the pair was seen beside a stored LEGISinfo row (RoyalAssentGiven, HouseAt2ndReading, SenateAt2ndReading, SenateInCommittee, OutsideOrderPrecedence, BillDefeated; `STATUSES`), else `status.en` verbatim; type from `home_chamber` + `private_member_bill` (a Senate non-government bill gets none: public or private is not said); sponsor from `sponsor_politician_url`, the MP's House PersonId through `ca_openparl_politicians`, never a name; `vote_urls` give a stored division with no bill its bill. LEGISinfo's short title, type and dates are never overwritten. C-1 and S-1 (pro forma) are skipped |
+| Written questions | rides on the speeches part (no extra request) | the sitting's `/speeches/` already read | `ca_questions`, `pq_answers` | h2 "Questions on the Order Paper" / "Questions Passed as Orders for Returns", h3 "Question No.NNNN—": first statement = the asker (`attribution`, politician link to PersonId) and the question text; later statements = the answerer (`attribution`) and the answer; "(Return tabled)" = a return. Kept when on our ground (classified on the question's own words as `tools/ca_chamber.py` does), key `<parl>-<sess>/q-<n>` (the House's), dated the sitting, `source='openparliament'`; pq_answers `reader_version='openparliament-1'`. The Parliamentary Secretary's lists ("answered today: Nos. …", "Questions Nos. … could be made orders for returns") mark a STORED question of ours answered that day, nothing else; a row the House's own pages wrote keeps its words, date and NULL source |
+| MP contacts | an ourcommons.ca refusal (`ca-rollcalls` or `ca-hansard`) | `/politicians/<slug>/` | `mi_contacts`, source `ca-openparliament-contacts`; `mi_runs` | `email`, `voice` (phone), the ourcommons.ca page from `links` (web); sitting MPs only, one a second, each at most every 7 days (`ca_openparl_politicians.contacts_read_at`); a member with none keeps no row. Constituency offices, social accounts and the photo are not read (photos: licence question with Chris). Never credited to openparliament.ca (Chris, 22 October 2026) |
+| House committees | an ourcommons.ca refusal | `/committees/?limit=100` (31 committees), `/committees/<slug>/` once for its acronyms (monthly at most), `/committees/meetings/?date__gte=<14 days back>` (65 meetings on 22 October, 27 ahead) | `ca_openparl_committees`, `ca_openparl_meetings` | meeting key `<session>-<ACR>-<n>` as the House keys it; `in_camera`, `has_evidence` as listed. The week ahead (`src/agendas/ca.fill_from_store`) adds the meetings ahead, read this week, when the House's own notices refuse us: "Meeting <n>", House committee: <name>, in camera as listed, linked to the House's notice. The API gives no study titles, so such a point is never on our ground by its own words; the Coverage line credits openparliament.ca |
+
+**What the written questions give, measured (22 October 2026).** The House's
+Hansard XML history in the store holds NO written questions: `ca_speeches`
+keeps only Interventions on our ground, and the House prints written answers
+outside Interventions, so none was ever stored (one query over 10,077 House
+floor speeches, 2010 to 2026: no subject "Questions on the Order Paper" or
+"Questions Passed as Orders for Returns"). There is nothing to backfill
+offline. In the 45th Parliament the Hansard prints no questions or answers
+("For text of questions and responses, see Written Questions website"):
+the sittings of 9, 20 and 21 October 2026 on openparliament.ca hold only "I
+would ask that all questions be allowed to stand", so in 45-1 the reader can
+at most mark stored questions answered from the Parliamentary Secretary's
+lists. Older Hansard is rich: the 18 September 2023 sitting's first 500
+statements held 129 questions printed with their answers or returns, 18 on
+our ground (two on MAID statistics). Backfilling 44-1 and earlier would cost
+about one request per sitting and is NOT done; a decision for Chris. (Chris
+decided the same day: backfill it; see "Written-question backfill" below.)
+
+**Not built.** Bill stages and their dates (the API gives none, so "moved
+this week" still comes from LEGISinfo's stage dates); Royal Assent's date
+(only `law: true`); committee evidence (openparliament.ca had evidence for 5
+of the 65 meetings since 8 October; `/speeches/?document=<meeting>` could
+feed `tools/ca_committees.store_meeting`); MP photos, associations and the
+Projected Order of Business (out of scope).
+
+**Live requests while building:** 58, paced a second apart through the
+shared client, to confirm the shapes: the bill list and 18 bill records,
+the committee list (twice) and 27 committee records, the meeting list
+(three filters) and one meeting record, one politician, five sittings'
+speeches. The fixtures follow those shapes with invented names and words.
+
+### Written-question backfill, contacts credit, committee subjects, 22 October 2026 (branch `ca-openparl-3`)
+
+Chris's decisions of 22 October 2026:
+
+**A. Written questions and answers from earlier Parliaments.**
+`tools/ca_openparliament.py --backfill-questions --since 2010-01-01 --minutes 300`
+(part 8; the Mini job `jobs/ca-questions-backfill.sh`, by hand, no plist,
+rerun until it says every sitting is done; exit 3 on gaps; publishes the
+store at the end). It lists each session before 45-1 from 44-1 back to 40-3
+(`/debates/?session=&date__gte=`, one request a session) and, newest sitting
+first, reads each sitting's statements (`/speeches/?document=`, 500 a page).
+The API has no heading filter for speeches (its filters are `document`,
+`procedural`, `politician`, `time`, `mentioned_*`, `bill_debated`: checked
+in openparliament's `parliament/hansards/views.py`), so the reader pages in
+the Hansard's order and stops at the end of the rubric (Routine Proceedings)
+that holds "Questions on the Order Paper" and "Questions Passed as Orders for
+Returns"; a sitting with none is read to its end. Storage is the weekly's
+(`store_written`): `ca_questions` source `openparliament`, `pq_answers`
+reader_version `openparliament-1`, on our ground only; a question the
+House's own pages stored, whose answer the House's reader holds, keeps that
+answer (only 45-1 has House rows today, 12 of them). Each finished sitting is
+a row of `ca_openparl_qbackfill` (sitting_date, session, url, done_at, found,
+ours, pages); `ca_openparl_qsessions` says how many sittings a session
+listed, so a finished session is never listed again. The clock is checked
+between sittings.
+
+Measured on a scratch copy of the store (66 live requests: 44-1's list and
+the 61 newest sittings, 65 pages, in 91 seconds): 1.07 pages a sitting,
+about 1.4 s a request, 563 questions printed, 44 on our ground. Our store's
+House Hansard holds 1,654 sittings from 40-3 to 44-1, so the whole backfill
+is about 1,780 requests (7 lists and some 1,770 pages of up to 1.5 MB), about
+45 minutes at that pace and well inside one 300-minute run; budget two runs
+in case older sittings run longer.
+
+**B. MP contact details are never credited to openparliament.ca.** They are
+freely available official information. The `mi_runs` note no longer names
+openparliament.ca; no page or DM shows a source for contacts
+(`src/member_cards.contacts` never did). The source key
+`ca-openparliament-contacts` stays as internal provenance.
+
+**C. Committee meetings' subjects: none to be had.** openparliament's model
+links a meeting to its studies (`CommitteeMeeting.activities` ->
+`CommitteeActivity.name_en`), but the API never serialises them:
+`CommitteeMeeting.to_api_dict` gives date, number, in camera, evidence,
+times, the House's notice/minutes links and session; `Committee.to_api_dict`
+gives names, acronyms by session and subcommittees; the activity pages
+(`/committees/activities/<id>/`) are HTML views of the main site, which we
+never request. Read live on 22 October: the 27 meetings ahead and one meeting
+record carry no subject. So none of the 27 got a title and none is on our
+ground; nothing is guessed (never the committee's name). The week ahead
+keeps "Meeting <n>" until the House's notices answer again.
+
+## Four more alternatives to the refused House hosts, 22 October 2026 (branch `ca-alt-sources`)
+
+Chris approved (22 October 2026, "Build all 4") four more sources for what the
+House of Commons' block (www.ourcommons.ca, www.noscommunes.ca, www.parl.ca,
+since 21 October) took away. None of them asks those hosts, and none works
+round a refusal.
+
+| # | Source | Tool | Into | Status |
+|---|---|---|---|---|
+| 1 | Library of Parliament, ParlInfo (lop.parl.ca) | `tools/ca_parlinfo.py` (ca-weekly, before member intel and service) | `ca_parlinfo_ids` (each MP's ParlInfo person ID, from Wikidata P6616) | **Blocked by a bot check.** robots.txt answers 200 and allows `/sites/ParlInfo/default/en_CA/People/Profile?*`, but the profile page and the web API behind it (`/ParlinfoWebAPI/Person/GetPersonWebProfile/<id>`) answer 403 with Cloudflare's "Just a moment..." challenge (`cf-mitigated: challenge`), as on 21 October. One profile request a run (3 s pace), recorded as a gap; nothing parsed, no parser built (its shape has never been seen). The day it answers, the page is archived and the gap says to build the parser from it, into `ms_periods` / `mi_groups` with source `parlinfo` and the credit "Library of Parliament, ParlInfo". The ParlInfo sitting calendar is on the same host: not read |
+| 2 | openparliament.ca's main site, House committee meeting pages | `tools/ca_openparliament.py` part 9 (`studies`) | `ca_openparl_meeting_studies`, `ca_openparl_meetings.studies_read_at`, `.time` | Built. robots.txt read at run time (disallows only `/search`). Each meeting ahead (14 days) has a page (`/committees/<committee>/<session>/<n>/`) whose "On the agenda" names its studies, linked to `/committees/activities/<id>/`, and "scheduled for 3:30 p.m."; read once a day at most, 2 s apart, 40 a run. The committee pages' "Recent studies" are not needed (the meeting page names its own). The week ahead titles each meeting with its studies and classifies them; a bill named in a study is a ref |
+| 3 | The Thursday "Business of the House" (the Hansard, via openparliament.ca's API) | `tools/ca_openparliament.py` part 10 (`business`), `src/agendas/ca.py` (`business_points`) | `ca_house_business`, `ca_house_business_read` | Built. The speeches part already reads every statement of a sitting (it stores only those on our ground in `ca_speeches`), so the h2 "Business of the House" exchange is stored from there with no extra request; part 10 reads `/speeches/?document=` once for a Thursday of the last fortnight read before. The Government House Leader's answer (attribution "Leader of the Government in the House", or the parliamentary secretary's) is parsed while the Projected Order of Business refuses us: each bill named for a day ("tomorrow", "Monday", "Thursday, October 22"), for "next week" or for when the House returns (the Monday after, a week later after a constituency week; the point says the day was not given), each allotted day with its date, each Ways and Means motion; "has now passed" is not business ahead; a bill linked to an earlier Parliament is left out. While the sitting calendar refuses us, the sitting days are the days the statement names and the sittings held (`ca_sittings`, from `/debates/`) |
+| 4 | Wikimedia Commons photos via Wikidata | `src/member_photos.py` (the House of Commons route), `src/ca_wikidata.py`; the weekly member-photos job | `data/member-photos/ca.json` (manifest), `data/raw/member-photos/ca/` | Built. Wikidata has no property for the House's PersonId (checked 22 October), so the MPs are the items with P39 Q15964890 (member of the House of Commons of Canada) qualified P2937 Q134270611 (45th Canadian Parliament) and no end time, matched by riding and name (or the same surname in the same riding; a unique name otherwise; never a riding alone). Each P18 file's licence, author and 240 px thumbnail from the Commons API's imageinfo/extmetadata (50 files a request, `maxlag=5`); only CC0, public domain, CC BY and CC BY-SA (any version), no restriction other than personality rights, an author where attribution is required. Each photo carries its own credit ("<author>, <licence>, via Wikimedia Commons"): on the card (`phc`), in the pack (`photo_credits`) and on photo-credits.html with the licence and file links. A file that loses its free licence loses the photo at the next run. Never openparliament.ca's or the House's portraits |
+
+**Measured on a copy of the store (22 October 2026, sha e322f1a06547, the
+Mini's latest publish; nothing published).**
+
+* ParlInfo: Wikidata lists 342 open 45th-Parliament statements; 331 matched to
+  a sitting MP, 329 of them with a ParlInfo id (`ca_parlinfo_ids`). The one
+  profile asked answered Cloudflare's challenge (403): **0 MPs with ParlInfo
+  service history or associations**.
+* Committees: 35 House committee meetings ahead to 5 November; 24 meeting
+  pages read in the dry run (capped to keep within the 30 requests allowed
+  for building; the weekly reads up to 40), all 24 titled (32 study titles).
+  **0 of the 24 titled meetings is on our ground** this fortnight (the bills
+  studied, C-223, C-226, C-236, C-266, C-267 and C-37, carry no area of ours;
+  the rest are trade, defence, AI, fisheries and committee business).
+* Business of the House: the latest Thursday sitting read is 8 October (the
+  House rose for Thanksgiving week; the 22 October statement is not yet
+  published). Its answer gives **5 points**: Bill C-37 second reading on 9
+  October, Bills C-40, C-38 and C-34 for when the House returns (19 October),
+  and an allotted day on 22 October; C-34 (the safe social media act) is on our
+  ground (watched). As of 22 October none is ahead (the statement is 14 days
+  old, past the 10-day freshness), so the week ahead says so.
+* Photos: of 331 matched MPs, 194 name a Commons image and **192 are freely
+  licensed: 192 MPs gain a photo** over the next member-photos runs (400 a
+  country a run). Two thumbnails were fetched in the dry run.
+
+**Live requests while building:** lop.parl.ca 6 (robots.txt, two profile
+reads, the web API, a headers check, robots.txt in the dry run); openparliament.ca's main
+site 29 (robots.txt twice, the health committee page, 26 meeting pages); its
+API 8; Wikidata and Commons 21 (7 SPARQL, Commons robots.txt, 9 imageinfo
+batches, upload/thumb robots.txt and 2 thumbnails). All through the shared
+client, paced.
+
+**Open questions for Chris.** (a) The Commons API sits under
+`commons.wikimedia.org/w/`, which its robots.txt disallows to crawlers; it is
+listed as a documented API on his instruction to read extmetadata (only that
+path). (b) ParlInfo: ask the Library of Parliament for access (the challenge
+is not ours to pass), or accept Wikidata's P39 terms as a service-history
+source instead (not built). (c) The 5CA page shows the Commons photos without
+a per-photo line; the sidebar's "Photo credits" page carries every credit.
+
+## Ministers and departments page, 28 October 2026 (branch `ca-ministers`)
+
+`/ca/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, linked in the sidebar's Parliament & Government group
+between Statements & publications and Courts & judgments, as in the UK.
+The UK page's shell is split out as `ministers_page.page_html` (the UK page
+is byte for byte unchanged, checked against the 27 October store).
+
+**Collector** `tools/pull_ca_ministers.py` (logic in `src/ca_ministers.py`),
+a step of the Canada weekly (`jobs/ca-weekly.sh` and its workflow, after the
+Gazette). Six requests a run, robots.txt asked at run time, the project's
+User-Agent, at least 2 s apart per host:
+
+| Source | What | Table |
+|---|---|---|
+| www.ourcommons.ca/members/en/ministry/xml | the Ministry (38: Cabinet and Secretaries of State), PersonId, precedence, title, province, the House's From/To dates | `ca_gov_posts` kind `ministry` |
+| www.ourcommons.ca/Members/en/parliamentary-secretaries/xml | 39 parliamentary secretaries, PersonId, title, riding, caucus; no dates | `ca_gov_posts` kind `parliamentary_secretary` |
+| www.pm.gc.ca/en/cabinet, /en/secretaries-state, /en/parliamentary-secretaries | fuller titles, who sits in Cabinet (Crown copyright, non-commercial reproduction); matched to PersonIds by name | `ca_gov_pm_roles` |
+| www.conservative.ca/team/shadow-cabinet/ | the Official Opposition's shadow cabinet (86 entries), approved by Chris on 28 October 2026; the riding is read from the page's commented-out markup, its doubly encoded UTF-8 undone | `ca_shadow_posts` |
+
+The Ministry XML is `/members/en/ministry/xml` (the link on the Ministries
+page), not `/ministries/xml`, which redirects to a 404 page.
+
+**Rules.** A refused, challenged or unparseable list is a `[gap]` (feed
+`ca-ministers`) that keeps its stored rows and marks nobody gone; exit 3.
+A list shorter than half of what was last listed marks nobody gone either.
+Shadow cabinet entries are matched to `ca_members` with
+`src/ca_wikidata.match` (riding and name, unique or nothing); an unmatched
+entry is a gap and is not stored. Dates: the Ministry's are the House's;
+parliamentary secretaries and the shadow cabinet have none, so their changes
+are the weekly read's first_seen / gone_seen (the first read is the
+baseline, not a change). Data health watches the three tables (7 days plus
+a week's grace).
+
+**The page.** Tabs: Cabinet (precedence order; the PMO's fuller title with
+the House's beside it where they differ; province; date of appointment; the
+parliamentary secretaries whose title names the minister), Secretaries of
+State, Parliamentary secretaries, Recent changes (120 days), Official
+Opposition (the shadow cabinet, credited to the party). The one mandate
+letter (21 May 2025) and the Cabinet committees page are linked. A holder
+only the PMO lists is shown as "listed by the Prime Minister's Office".
+
+**Scratch run on the Mini, 28 October 2026** (scratch store holding only
+`ca_members` from the laptop's 27 October store): every source answered;
+38 Ministry posts, 39 parliamentary secretaries, 77 PMO roles (all 77
+matched), 86 shadow cabinet roles (all 86 matched), exit 0.
+
+**Not built.** A "By issue" tab like the UK's: the store has no responding
+institution for Canada's written questions in the 45th Parliament
+(`pq_answers.ministry` is empty for `ca`), so there is nothing to count yet.
+
+## Constituencies: riding map and seat histories, 28 October 2026 (branch `ca-constituencies`)
+
+`/ca/constituencies.html` and `/ca/constituencies/<name>-<number>.html`, the
+UK's Constituencies page (src/constituencies.py) for the federal edition
+(`src/ca_constituencies.py`, built by `country_site.build_edition`), linked
+in the sidebar's Tools group after Member profiles, as the UK's sits after
+Politician Profiles. It reuses the UK page's styles, hemicycle, panel, table
+and seat-page chart.
+
+**The index.** Region tabs (All Canada, Atlantic, Quebec, Ontario, Prairies,
+Alberta, British Columbia, North) zoom the map and filter the table; Party
+or Majority colouring (majorities under 1,000 in red); the sitting House by
+party as dots (a riding with no sitting MP in `ca_members` is shown Vacant,
+never as its last winner's); a side panel per riding (MP and photo, the
+latest result, majority and turnout, a by-election or a 2025 gain on the
+2021 notional result, who won the last elections); search by riding (English
+or French name) or MP; the sortable table. No postal-code lookup: there is
+no free open one.
+
+**A riding's page.** The vote-share chart of general elections (2015-2025
+where the riding kept its name, else the 2021 notional result and 2025),
+At a glance (province, district number, French name, former names, electors,
+turnout, majority, held by, what is on record), Where it is (a small map),
+Who represents it (the sitting MP, profile link; earlier MPs for a riding of
+that name in `ca_members`, from 2010, labelled as our records, not the
+House's), every result by decade with each one's source and how it was
+linked, and the MPs elected.
+
+**Boundaries.** `python3 tools/fetch_boundaries.py --ca` reads Elections
+Canada's Federal Electoral Districts 2023 shapefile (open.canada.ca dataset
+18bf3ea7, OGL-Canada) in pure Python (no GDAL/pyproj/shapely on the Mini):
+the .prj's Lambert conformal conic inverted, holes assigned, a
+topology-aware simplification (arcs cut at every node and simplified once,
+so neighbours share one border and no slivers open; 350 m), rounded to 4
+places and cut at 84 N (the Nunavut district runs to the Pole, which Web
+Mercator cannot draw). `data/geo/ca-fed.geojson`: 343 districts, 777 KB
+(westminster.geojson is 759 KB), properties `cd` (district number), `n`,
+`nf`, `x`/`y` (a label point: the centroid of the district's most detailed
+ring, as an offshore box such as Sable Island in Halifax can be the largest).
+The districts reach out over the water, as Elections Canada draws them. Run
+by hand at a redistribution; the zip is not kept. www12.statcan.gc.ca is not
+used (Cloudflare challenge).
+
+**Results.** `tools/pull_ca_seat_results.py` -> `ca_seat_results` (in
+`src/ca_store.py`; one row per candidate, keyed on the 2023 district
+number). Elections Canada's Official Voting Results only: each general
+election's Table 12 (candidates) and Table 11 (electors, valid ballots) for
+2025, 2021, 2019 and 2015; the Transposition of the 44th General Election to
+the 2023 Representation Order (stored as `2021 notional`, one row per party);
+and every by-election since 2016, found on the results index
+(`content.aspx?section=res&dir=rep/off&document=index`), dated by the
+heading over its link. Linking: by number for 2025, the notional result and
+by-elections since 28 April 2025; for the 2013 order, the riding of the same
+name in the same province (today's English or French name, or the name it had
+at the 2025 election: 17 were renamed after it). An older riding whose name
+matches no district (or two) is listed by the run and left out, never
+guessed: 238 of the 338 ridings of 2015-2021 carry over; renamed and redrawn
+ones show 2021 notional and 2025 only. Party labels are read from the
+candidate cell ("Name ** Party/Parti"; `**` is the sitting member); a label
+not in `PARTY_EN` is split by word count and reported. `change` is points on
+the same party at the previous general election on the same boundaries (the
+notional result before 2025). Robots: elections.ca allows us; open.canada.ca
+asks a 20 s Crawl-delay, honoured (one request). 2.5 s between requests.
+
+**Schedule.** A Canada weekly step (`jobs/ca-weekly.sh` and its workflow,
+after the Ministers step): a full read when the table is empty (about 45
+requests, 90 s), then one index read a week, reading everything again only
+when a by-election newer than any held is listed. The deploy runs it with
+`--if-empty` before the country pages. Data health lists the table
+(`tools/coverage.py` ONCE_EVER: quiet between elections).
+
+**Scratch run on the Mini, 28 October 2026** (scratch store with only
+`ca_members` from the laptop's 27 October store): 9,094 rows for 343
+ridings: 2025 343, 2021 notional 343, 2021/2019/2015 238 each, 18
+by-elections; exit 0; the second run read the index only. Halifax: Shannon
+Miedema (Liberal) 32,886, 63.0%, majority 22,947; 2021 notional Liberal
+20,087, NDP 19,160. Malpeque: Heath MacDonald (Liberal) 15,485, 57.6%.
+Terrebonne: won by one vote in 2025, then by Tatiana Auguste (Liberal) by 668
+at the 13 April 2026 by-election. 337 ridings joined to a sitting MP, all 337 with a profile
+link; 6 shown Vacant because `ca_members` has nobody sitting for them
+(Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton,
+Brantford—Brant South, Scarborough North, Yorkton—Melville): worth checking
+against the roster.
+
+**Results before 2004 from Wikipedia** (approved by Chris on 28 October
+2026; branch `ca-constituencies-wiki`). `tools/pull_ca_wiki_history.py`
+reads each 2023 riding's English article through the MediaWiki Action API
+only (action=query, prop=revisions: wikitext and revision ids; maxlag=5,
+waiting and asking again when lagged; the project's User-Agent; one request
+at a time, 2 s apart; `en.wikipedia.org/w/api.php` joins the documented APIs
+in `src/robots_guard.py`, as the Dutch Wikipedia's and Commons' did).
+Found under "<name> (federal electoral district)", then "<name> (electoral
+district)", then the bare name, and used only when its Canada electoral
+district infobox names the riding's province and its short description says
+federal (a provincial riding of the same name is not taken). Most general elections sit in transcluded templates
+(`{{1997 Canadian federal election/Halifax}}`), read 50 to a request.
+Parsed: `{{Canadian election result/top}}` / `{{CANelec/top}}` (year or
+polling day; `by=yes`), `{{CANelec|CA|party|candidate|votes|%|change}}`
+("acclaimed"), the valid-votes and eligible-voters totals. The same-name
+rule of the official linking: a section headed by another riding's name (a
+predecessor's results, "Grand Falls—White Bay—Labrador" in Labrador's
+article), a top template naming another riding, and Student Vote Canada's
+mock results (by section or by their source line) are left out. A general
+election's templates rarely mark winners: the most votes won, or, before
+1968, the top two where two parties each ran two candidates (the two-member
+ridings, Halifax until 1968). Stored: elections before 2004 only, source `wikipedia`, `rev` the
+revision id, `url` the page at that revision, `INSERT OR IGNORE` so an
+official row is never overwritten. Where the article also gives 2015-2025
+results we hold officially, winner and votes are compared; a disagreement
+is a gap (feed `ca-seat-wiki`). A riding with no federal article under its
+name is listed and one gap row records them; it has no earlier history.
+Run once (`--if-empty`) by the Canada weekly. The chart now runs back
+through the riding's unbroken run of single-member general elections (the
+ladder of every general election held, as the UK's); Conservative includes
+the Progressive Conservatives and the historical Conservatives, NDP the
+CCF, Reform / Alliance its own family. Pages with these rows say "Results
+before 2004: Wikipedia, CC BY-SA 4.0." and link each result to its page and
+revision.
+
+Scratch run on the Mini, 28 October 2026 (the scratch store above): 343
+ridings asked, 341 articles found (no federal article under the name:
+Carleton, a disambiguation page, and Swift Current—Grasslands—Kindersley), 70
+ridings with results before 2004 (the rest have names new since 2004), 3,391
+rows, back to 1867. 30 disagreements with Elections Canada's 2015-2025 figures
+recorded as gaps, nearly all a few votes (Wikipedia's preliminary counts:
+Housefather 2021, 23,292 against 23,284), one a candidate name the parser
+could not read (Saint-Maurice—Champlain 2015). Halifax now runs from 1867:
+two members each until 1968 (McCleave and Morris, PC, 1962), the chart from
+1968.
+
+**General elections 2004-2011 and by-elections 2005-2014** (28 October 2026,
+branch `ca-results-0411`; `tools/pull_ca_seat_results.py`). Elections
+Canada's official results again, from the 38th-41st general elections' "raw
+data" pages: Table 12 and Table 11 under `/scripts/OVR2004/23/data/`,
+`/scripts/OVR2006/25/data_donnees/`, `/scripts/OVR2008/31/data/` and
+`/scripts/OVR2011/34/data_donnees/` (Latin-1; read by header, not position).
+All four were fought on the 2003 Representation Order (308 districts). The
+2004 and 2006 files carry no district number: each district is numbered by
+its name and province in the 2008/2011 files, else by its place among its
+province's districts (the files run in number order; the 36 ridings the
+2004 Act renamed, e.g. Bonavista—Exploits is 10002). Checked: of the
+linked ridings, every 2004 winner who stood again is the 2006 file's
+sitting member under the same number (8 differ only in spelling, and
+Labrador's 2005 by-election). By-elections 2005-2014: each report's "List
+of candidates and individual results" (2005-2012, three page layouts), else
+its poll-by-poll pages' Totals with each candidate's party (2012-2014, three
+layouts). The May 2013 Labrador by-election is published only as a
+poll-by-poll CSV without parties: a gap, not read. Elections Canada
+publishes no transposition of 2004-2011 to later boundaries, so they link to
+2023 districts by the same name in the same province (as 2015-2021 do), and
+`change` is computed within one representation order only.
+
+The pull reads everything again when a store lacks any of 2004, 2006, 2008
+or 2011, and otherwise reads only the index weekly, as before. The pages'
+chart, "held since" and gains now run continuously from 2004 wherever the
+chain links; the 2004-2011 caveat shows only for a store without them.
+
+Scratch run on the Mini, 28 October 2026: 12,205 official rows for 343
+ridings. Linked rows: 2004 743 (131 ridings), 2006 769 (142), 2008 750
+(142), 2011 744 (142); by-elections May 2005 to June 2014, 10 read, 18
+ridings linked; 997 older results (all orders) name no 2023 riding and are
+left out. 127 ridings have an unbroken general-election chain 2004-2025.
+Halifax: McDonough (NDP) 2004 18,341, 2006; Leslie (NDP) 2008, 2011 23,746.
+Malpeque: Wayne Easter (Liberal) 2004-2011, held by the Liberals since 1988.
+North York (York Centre at the 2025 election): Dryden 2004-2008, Adler
+(Conservative) 2011, Levitt 2015-2019, Saks 2020-2021, Baber 2025.
+The Wikipedia pass run again on the same store: still no Wikipedia row
+from 2004 on; its 2004-2011 figures, now comparable with official ones, add
+10 disagreement gaps (a few votes each, e.g. Rob Moore, Fundy Royal 2008:
+17,220 against Elections Canada's 17,211).
+
+Contains information licensed under the Open Government Licence – Canada
+(said on both pages).
+
 ## Proposed phasing
 
 1. **Phase 1 (done, scheduled): House divisions, positions, bills.**
@@ -1097,12 +1575,29 @@ texts and e-7005); 2 Gazette items; one leave granted (Alberta v. Wirring).
   acts again. This is the dominant federal date on our ground for the next
   six months. C-218, C-260 and S-231 are all live MAID bills now.
 - **C-34 (Digital Safety Act)** has been at second reading since June 2026.
-- **The charitable-status question.** It has been *reported*, and not
-  verified here, that the Finance Committee's pre-budget report of December
-  2025 recommended ending "advancement of religion" as a charitable purpose
-  and denying charitable status to pro-life organisations. The watchlist
-  carries the phrase so that any division or bill using it is caught. Verify
-  against the committee report before anyone campaigns on it.
+- **The charitable-status question.** VERIFIED 28 October 2026 (Chris asked
+  that it be checked before anyone campaigns on it). The report is real but
+  the date in the record was wrong: it is the Finance Committee's *Report on
+  the Pre-Budget Consultations in Advance of the 2025 Budget*, tabled 13
+  December 2024 (44th Parliament), not December 2025. Recommendation 429:
+  "no longer provide charitable status to anti-abortion organizations".
+  Recommendation 430: amend the Income Tax Act to "remove the privileged
+  status of 'advancement of religion' as a charitable purpose". Parliament was
+  prorogued on 6 January 2025 and dissolved for the April 2025 election, so
+  the report's committee is gone. Budget 2025 (4 November 2025) left both
+  untouched, and the Department of Finance said the government was "not
+  considering amending the Income Tax Act to remove the advancement of
+  religion as a qualifying charitable purpose". Recommendation 429 has had
+  no government answer (Christian Legal Fellowship, 1 June 2026). Live
+  ground: the committee's 2026 pre-budget consultation (briefs closed 30
+  April 2026) has not reported yet, and could repeat either recommendation;
+  and Québec, where a 2025 National Assembly committee report recommended
+  dropping advancement of religion provincially. Sources: Carters
+  (carters.ca, "Pre-Budget Report Recommends Removal of Advancement of
+  Religion as a Charitable Purpose"); Diocese of Saskatoon news, 7 November
+  2025; Evangelical Fellowship of Canada, 20 October 2025; Christian Legal
+  Fellowship, 2026 charity update. The watchlist keeps the phrase so any
+  division or bill using it is caught.
 
 ## Open questions for Christopher
 
@@ -1119,6 +1614,18 @@ texts and e-7005); 2 Gazette items; one leave granted (Alberta v. Wirring).
 5. **The Senate and petitions are scrapers**, not feeds. Are they worth the
    upkeep for a section, or should they wait until the House coverage has
    earned it?
+
+**The decisions log (22 October 2026, Chris: "draft the decisions log").**
+`config/decisions-ca.yaml`, Germany's schema (`config/decisions-de.yaml`,
+`src/decisions.py`), is where these questions and Chris's answers now live:
+7 open (6 awaiting Chris, 1 unassigned) and 15 decided, each citing its
+source. It is a DRAFT for Chris to confirm. The federal edition renders it as
+"Decisions needed" (under Top lines in the classic layout; just before
+Reference in the countdown layout, as Germany's), and the staff site shows it
+on the Canada edition page; no home page carries the card (Christopher, 20
+October 2026). Question 5 above is not logged: both have been collected
+weekly since 26 September and Chris asked for more Senate coverage on 12
+October ("Build both"), so it reads as overtaken rather than open.
 
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
@@ -1197,3 +1704,88 @@ gender-based violence, human trafficking) and none at tier 1, so the
 precision gate keeps none. Of the 157 consultations in the window only one
 is on our ground: the register is mostly regulatory, environmental and
 Indigenous engagement.
+
+## Parity for the leaders: the secondary legislation block, REGS never asked, the questions page (23 October 2026, branch `leaders-pq-secleg-ca`)
+
+Chris, 23 October 2026: bring Canada to the UK's "Written questions and government answers" (and its Q&A page) and "Secondary legislation with scrutiny stages" (and the edition's block), per the UK Parity audit of 21 October. The House of Commons' hosts (www.ourcommons.ca, www.parl.ca) refuse our address and are never asked.
+
+- **The edition's block.** `tools/ca_monitor.render_edition` passes `secondary_leg_blocks()` to the countdown assembly, so the edition prints the UK-style "Secondary legislation" table from `sec_leg` (Gazette Part I proposals with their comment period, Part II registrations). Measured on store f71c0c8b0384: 2 rows (SOR/2026-195, registered 7 October; the IRPR proposal whose comment period closed 14 September).
+- **The Scrutiny of Regulations committee: never asked.** `src/secondary_leg_sources/ca.py` read the REGS meetings and minutes from www.parl.ca; with `REGS_BLOCKED` set it no longer asks at all and records the missing committee steps as a gap in so many words. The procedure now names the permanent referral itself (Statutory Instruments Act, s. 19). The Gazette prints no committee step and Part II's text (registration date, coming into force) is kept only for the PDF-era issues (799 of 6,535 Part II items), so nothing more can come from it.
+- **The questions page.** `src/country_pages.questions_page` adds "Answered earlier": the 100 most recent answered questions on our ground before the six months (`earlier_rows`), so Canada's page shows the earlier Parliaments' answers read from openparliament.ca's Hansard (PRs #374/#376) under the 45th Parliament's four unanswered questions. Every country with older answers gets the same section (Germany 100, the Netherlands 5).
+- **Still a gap: the 45th Parliament's answers.** Since the 45th Parliament the Hansard prints no written questions or answers ("see Written Questions website"), and that site is the House's own (refused). openparliament.ca republishes the Hansard, so it has none either; the Parliamentary Secretary's lists can only mark a stored question answered. No other official route publishes them (the sessional papers are listed on the same refused hosts). Recorded, not worked round.
+
+## The Elections page, 28 October 2026 (branch `ca-elections`)
+
+`/ca/elections.html` (src/country_elections_page.py), in the UK Elections
+page's layout and CSS (src/elections_page.py, unchanged). Canada has no
+council layer, so the three sections are **Coming up** (federal vacancies and
+by-elections, the federal and every provincial and territorial general
+election, provincial by-elections), **Recent results** (federal by-elections
+since the 28 April 2025 general election, with hold or gain; provincial
+general elections of the last 12 months, dates only) and **Provinces and
+territories at a glance** (last and next general election, statute, whether
+the date was found on the agency's page). Sidebar: "Elections", in the UK's
+place before 5CA (src/country_site.edition).
+
+**Collector**: tools/ca_elections.py, a step of the Canada weekly (Mini job and
+workflow), into `ca_elections` and `ca_election_results` (src/ca_store.py).
+About 13 requests a week once the first run has read the results:
+
+| Source | What | Read |
+|---|---|---|
+| elections.ca news releases index (+ last year's archive January to June) | "A federal seat is vacant in X" (seat, notice date, call window, earliest polling day); "by-elections now under way" (polling day) | each vacancy release once; under-way releases of the last 120 days |
+| elections.ca elections index (`section=ele`) | by-elections called or just held, by district number | weekly |
+| elections.ca Official Voting Results index, results home pages, table 12 CSV | every candidate's votes: the 45th general election (each seat's last result, the defending party) and each by-election day since | each table once |
+| config/ca_elections.yaml (by hand) | federal and provincial fixed dates with rule and statute; provincial by-elections | weekly, each date looked for on its agency's page |
+
+robots.txt is asked at run time (elections.ca disallows only
+/pol/can/sof/efr/); Crawl-delay is honoured (Élections Québec and Elections
+NWT ask 10 s); two seconds a host at least. Results are Open Government
+Licence - Canada, credited on the page. parl.ca and lop.parl.ca are not used.
+
+**Defending party**: the seat's last winner in `ca_election_results` before
+the vacancy. Where `ca_members` (the House's own record, caucus as of the
+member's last vote) has the departed member in another caucus, the card says
+so ("sat as Independent in the House's last record of them (17 Jun 2026)").
+
+**Rules verified, 28 October 2026** (each read from the Mac Mini, robots.txt
+obeyed, two seconds a host at least; config/ca_elections.yaml carries the
+URLs, `statute_note` where a statute could not be read and `shift` where the
+statute moves the date). Every jurisdiction keeps the Crown's power to
+dissolve early, so every date is "on or before".
+
+| Jurisdiction | Act and section | Rule | Last GE | Next GE | Verified from | Status |
+|---|---|---|---|---|---|---|
+| Canada | Canada Elections Act s. 56.1(2); s. 56.2 alternate day | 3rd Monday of October, 4th calendar year | 2025-04-28 | 2029-10-15 | laws-lois.justice.gc.ca/eng/acts/E-2.01/section-56.1.html | statute read |
+| Alberta | Election Act s. 38.1(2) | 3rd Monday in October, 4th calendar year | 2023-05-29 | 2027-10-18 | elections.ab.ca/elections/albertas-next-election/ (quotes s. 38.1) | statute (as quoted) + agency |
+| Saskatchewan | Legislative Assembly Act, 2007 s. 8.1(2); 8.1(3) federal clash -> 1st Monday of April next year | last Monday of October, 4th calendar year | 2024-10-28 | 2028-10-30 | publications.saskatchewan.ca (L-11.3 PDF); elections.sk.ca maps page | statute + agency |
+| Manitoba | Elections Act s. 49.1(2)(b); 49.1(3) federal clash -> 3rd Tuesday of April next year | 1st Tuesday in October, 4th calendar year | 2023-10-03 | 2027-10-05 | web2.gov.mb.ca/laws/statutes/ccsm/e030.php | statute read |
+| Newfoundland and Labrador | House of Assembly Act s. 3(2); 3(4)-(5) federal overlap -> last Monday in November; 3.1 new Premier | 2nd Tuesday in October, 4th calendar year | 2025-10-14 | 2029-10-09 (or 2029-11-26: the federal date is 2029-10-15) | assembly.nl.ca/legislation/sr/statutes/h10.htm | statute read |
+| Northwest Territories | Elections and Plebiscites Act | 1st Tuesday in October (2027-10-05) | 2023-11-14 | 2027-10-05 | electionsnwt.ca (countdown "October 5th, 2027") | agency only; statute not reached (justice.gov.nt.ca robots.txt 504, Act not in its search) |
+| British Columbia | Election Act s. 23 | 3rd Saturday in October, 4th calendar year (not read) | **2026-10-24** (snap: dissolved 22 Sep 2026) | 2030-10-19 | leg.bc.ca (the dissolution and polling day) | check by hand: BC Laws and Elections BC disallow all crawling |
+| Ontario | Election Act s. 9 | 1st Thursday in June (not read) | 2025-02-27 | 2029-06-07 | none | check by hand: e-Laws is a JavaScript app; Elections Ontario prints no next date |
+| Quebec | Election Act s. 129 | 1st Monday of October (not read) | 2026-10-05 | 2030-10-07 | electionsquebec.qc.ca (2026 results news, 6 Oct 2026) for the last GE | check by hand: LégisQuébec answers 403 |
+| New Brunswick | Legislative Assembly Act s. 2 | 3rd Monday in October (not read) | 2024-10-21 | 2028-10-16 | none | check by hand: laws.gnb.ca and electionsnb.ca answer 403 |
+| Nova Scotia | Elections Act | 3rd Tuesday in July (not read) | 2024-11-26 | 2028-07-18 | none | check by hand: nslegislature.ca robots.txt timed out three times |
+| Prince Edward Island | Election Act | 1st Monday in October (not read) | 2023-04-03 | 2027-10-04 | none | check by hand: bot checks on princeedwardisland.ca and electionspei.ca |
+| Yukon | Elections Act | 1st Monday in November (not read) | 2025-11-03 | 2029-11-05 | none | check by hand: Cloudflare on laws.yukon.ca, 403 elsewhere |
+| Nunavut | Nunavut Elections Act | last Monday in October (not read) | 2025-10-27 | 2029-10-29 | none | check by hand: nunavutlegislation.ca answers 403 |
+
+Changed by the check: British Columbia's last general election is 24 October
+2026, not 19 October 2024, so its next is 2030-10-19 (was 2028-10-21); the
+Northwest Territories' next is 5 October 2027 (was 4 October); section numbers
+not read are dropped from the Nova Scotia, PEI, Yukon, NWT and Nunavut
+citations. Wikidata agrees with every last-election date it holds; it has no
+2026 British Columbia or 2025 Nunavut election. The British Columbia result is
+not published by any source we may read yet (certified results 18 November
+2026, per the Legislative Assembly).
+
+**Provincial by-elections, 28 October 2026**: only the Northwest Territories'
+Inuvik Twin Lakes (24 November 2026, Elections NWT's notice) is to come on
+the pages we may read. Past: Manitoba's The Pas-Kameesak (21 July), Ontario's
+of 3 September, Nunavut's Hudson Bay (28 September). Elections Alberta's menu
+links a "2026 By-election" page that answers 404. Not readable: New
+Brunswick, PEI, Yukon, BC.
+
+Tests: tests/test_ca_elections.py, tests/test_country_elections_page.py
+(fixtures in tests/fixtures/ca_elections/, read on the Mini on 28 October 2026).

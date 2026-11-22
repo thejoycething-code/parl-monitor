@@ -1,6 +1,6 @@
 # Paulo Abi-Ackel
 
-Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PSDB; latest seen in the member list
 - **Constituency or region:** MG
@@ -12,39 +12,82 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2007 (Câmara dos Deputados; legislature 53, 54, 55, 56, 57; PSDB; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-10; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 14 June 2023, last 3 September 2026).
+- Recorded at votes in the store: PSDB (first 7 December 2010, last 14 October 2026).
 
-## Votes on our ground (20)
+## Votes on our ground (73)
 
-Recorded positions (20): “Sim” 12, “Não” 8.
-By area (every vote): abortion: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 5, “Não” 2; marriage and family: “Não” 1; gambling and betting: “Sim” 5, “Não” 3; drug decriminalisation: “Não” 1.
+Recorded positions (73): “Sim” 50, “Não” 23.
+By area (every vote): abortion: “Sim” 13, “Não” 2; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 7, “Não” 1; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 13, “Não” 7; marriage and family: “Não” 5, “Sim” 4; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 3; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 35 vote(s): followed 31, differed 4.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jul 2026 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Jul 2026 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 28 May 2026 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 99; Não: 277; Total: 376.; on: PL 1822/2024: Garante aos pais ou responsáveis a imediata internação de joven…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433663) · bill's areas | drug decriminalisation, tier 2 |
 | 28 May 2026 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Fede…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PSDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 5, de 2023. Sim: 368; Não: 96; Abstenção: 7; Total: 471.; on: PEC 5/2023…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the second and final round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 335; Não: 117; Abstenção: 5; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 342; Não: 113; Abstenção: 5; Total: 460.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PSDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PSDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 5, de 2023. Sim: 368; Não: 96; Abstenção: 7; Total: 471.; on: PEC 5/2023…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the second and final round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 335; Não: 117; Abstenção: 5; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 342; Não: 113; Abstenção: 5; Total: 460.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PSDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 28 May 2026 | Sim | PSDB (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Mar 2026 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 97; Não: 258; Abstenção: 3; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repressão ao “golpe do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 16 Dec 2025 | Sim | PSDB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolviment…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 16 Dec 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concessão de incentivos…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 16 Dec 2025 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concess…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
+| 16 Mar 2026 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
+| 5 Nov 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | PSDB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
-| 21 Dec 2023 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Dispõe sobre a mod…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 21 Dec 2023 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apostas de quota…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Sim | PSDB (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apost…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Sim | PSDB (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apostas d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Não | PSDB (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 1 Aug 2023 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
+| 27 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
+| 8 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
+| 28 May 2025 | Não | PSDB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
+| 28 May 2025 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
+
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (6)
+
+- **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Minas e Energia (Titular, since 10 March 2026).
+- **Cross-party groups:** Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | Casa |  | R$ 696.780,00 |  |
+| Depósito bancário em conta corrente no país | Saldo bancário em agosto de 2022 |  | R$ 585.000,00 |  |
+| Outros bens imóveis | Vaga de garagem |  | R$ 10.000,00 |  |
+| Quotas ou quinhões de capital | Quotas de capital em três empresas |  | R$ 1.824.000,00 |  |
+| Sala ou conjunto | Salas diversas |  | R$ 1.465.552,49 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Fusca |  | R$ 5.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Jeep Compass 2022 |  | R$ 150.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
+## Attendance
+
+- **Plenary**: present at 75 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 3 of 45 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 1 of 28 sitting(s), 2026-03-11 to 2026-11-04.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

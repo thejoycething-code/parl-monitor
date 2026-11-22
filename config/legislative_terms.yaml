@@ -1,0 +1,47 @@
+# The CURRENT legislature or term of each country with recorded votes, for
+# the automatic vote verdicts' judge queue (src/vote_verdicts.py, 20 October
+# 2026): Chris wants the votes of each parliament's current term judged
+# first, then newer before older.
+#
+# `start` is the day the current chamber was elected (or, where its term
+# opens on a fixed later day, the day it opened): a vote on or after it
+# belongs to the current term. These are public facts of record, not
+# CitizenGO positions, and they decide ORDER only, never a verdict. A
+# country missing here has no current term on file: its votes are judged
+# after every country's current-term votes, newest first. Germany's store
+# also holds the Landtage (abgeordnetenwatch), whose terms differ; the date
+# is the Bundestag's, so a Landtag vote is ordered by the Bundestag's term.
+#
+# When a parliament is re-elected, change its date here (the queue
+# reorders at once; nothing stored changes).
+
+terms:
+  at: {start: 2024-09-29, what: "XXVIII. Gesetzgebungsperiode (Nationalrat elected 29 September 2024)"}
+  ar: {start: 2025-12-10, what: "Congreso, the chambers renewed on 10 December 2025"}
+  au: {start: 2025-05-03, what: "48th Parliament (elected 3 May 2025)"}
+  be: {start: 2024-06-09, what: "56th legislature (elected 9 June 2024)"}
+  br: {start: 2023-02-01, what: "57th legislature (from 1 February 2023)"}
+  ca: {start: 2025-04-28, what: "45th Parliament (elected 28 April 2025)"}
+  ch: {start: 2023-10-22, what: "52nd legislature (elected 22 October 2023)"}
+  cl: {start: 2026-03-11, what: "Congreso Nacional, the term from 11 March 2026"}
+  de: {start: 2025-02-23, what: "21st Bundestag (elected 23 February 2025)"}
+  do: {start: 2024-08-16, what: "Congreso Nacional 2024-2028 (from 16 August 2024)"}
+  ec: {start: 2025-05-14, what: "Asamblea Nacional 2025-2029 (from 14 May 2025)"}
+  eu: {start: 2024-06-09, what: "10th European Parliament (elected 6 to 9 June 2024); added 23 October 2026"}
+  es: {start: 2023-07-23, what: "XV legislatura (elected 23 July 2023)"}
+  fr: {start: 2024-07-07, what: "XVIIe législature (elected 30 June and 7 July 2024)"}
+  gt: {start: 2024-01-14, what: "Congreso, legislatura 2024-2028 (from 14 January 2024)"}
+  hr: {start: 2024-04-17, what: "11th Sabor (elected 17 April 2024)"}
+  hu: {start: 2026-04-12, what: "Országgyűlés elected 12 April 2026"}
+  ie: {start: 2024-11-29, what: "34th Dáil (elected 29 November 2024)"}
+  it: {start: 2022-09-25, what: "XIX legislatura (elected 25 September 2022)"}
+  mx: {start: 2024-09-01, what: "LXVI Legislatura (from 1 September 2024)"}
+  ni: {start: 2022-05-05, what: "Northern Ireland Assembly elected 5 May 2022; added 23 October 2026"}
+  nl: {start: 2025-10-29, what: "Tweede Kamer elected 29 October 2025 (src/attendance.py NL_TERM_START: sworn in 12 November 2025)"}
+  pl: {start: 2023-10-15, what: "10th Sejm (elected 15 October 2023)"}
+  pt: {start: 2025-05-18, what: "XVII legislatura (elected 18 May 2025)"}
+  sd: {start: 2026-05-07, what: "Seventh Senedd (elected 7 May 2026); added 23 October 2026"}
+  sk: {start: 2023-09-30, what: "9th Národná rada (elected 30 September 2023)"}
+  sp: {start: 2026-05-07, what: "Scottish Parliament, session 7 (elected 7 May 2026); added 23 October 2026"}
+  sv: {start: 2024-05-01, what: "Asamblea Legislativa 2024-2027 (from 1 May 2024)"}
+  us: {start: 2025-01-03, what: "119th Congress (from 3 January 2025)"}

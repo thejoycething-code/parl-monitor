@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>5CA chamber · Országgyűlés · Parliamentary Monitor</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Built by tools/make_5ca_web.py (the Chamber tab). Agreed mockup:
+   docs/cgo-5ca-chamber-controls.html, control style 1, with the party
+   tiles of docs/cgo-5ca-chamber-tab-options.html (Christopher, 19 Oct 2026). */
+:root { --blue:#4285f4; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --line:#EEF1F6; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+.wrapc { max-width:62rem; margin:0 auto; padding:1.2rem 1.5rem 3rem; }
+.banner { font-size:.8rem; background:#FFF6D6; border:1px solid #F1DE9B; color:#6b5300; border-radius:10px; padding:.5rem .8rem; margin:0 0 1rem; }
+.cbar { display:flex; align-items:center; gap:.7rem; flex-wrap:wrap; background:#fff; border-radius:999px;
+  padding:.35rem .45rem .35rem .5rem; box-shadow:0 2px 10px #2B2F3314; margin-bottom:.9rem; width:max-content; max-width:100%; }
+.dd { position:relative; }
+.dd select { appearance:none; -webkit-appearance:none; border:0; background:#EEF4FF; color:var(--blue); font:900 .9rem Roboto, sans-serif;
+  border-radius:999px; padding:.42rem 2rem .42rem .95rem; cursor:pointer; width:auto; max-width:20rem; margin:0; }
+.dd::after { content:"▾"; position:absolute; right:.8rem; top:50%; transform:translateY(-50%); color:var(--blue); font-size:.75rem; pointer-events:none; }
+.vs { width:1px; height:1.4rem; background:#E3E8F0; }
+.lbi { font-size:.62rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; padding:0 .4rem; }
+.sg2 { display:inline-flex; align-items:center; gap:.15rem; background:#F4F7FC; border-radius:999px; padding:3px; }
+.sg2 button { border:0; background:none; border-radius:999px; padding:.32rem .85rem; font:700 .8rem Roboto, sans-serif; color:#52575C; cursor:pointer; }
+.sg2 button.on { background:#fff; color:var(--blue); box-shadow:0 1px 4px #2B2F3326; }
+.sh { display:flex; gap:.3rem; position:relative; }
+.sh > button { border:1px solid #D6E4FD; background:#fff; color:var(--blue); border-radius:999px; padding:.4rem .9rem; font:700 .8rem Roboto, sans-serif; cursor:pointer; }
+.sh > .pres { background:var(--blue); color:#fff; border-color:var(--blue); }
+.menu { display:none; position:absolute; right:0; top:calc(100% + .4rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px;
+  box-shadow:0 12px 30px #2B2F3326; padding:.35rem; min-width:13.5rem; z-index:50; }
+.sh.open .menu { display:block; }
+.menu button { display:block; width:100%; text-align:left; border:0; background:none; padding:.45rem .6rem; border-radius:8px; color:#2B2F33; font:500 .86rem Roboto, sans-serif; cursor:pointer; }
+.menu button:hover { background:#F4F7FC; }
+.toast { position:fixed; bottom:1.2rem; left:50%; transform:translateX(-50%); background:#2B2F33; color:#fff; border-radius:999px; padding:.5rem 1rem; font-size:.85rem; display:none; z-index:999; }
+.card { background:#fff; border-radius:16px; padding:1.3rem 1.4rem 1.2rem; box-shadow:0 1px 3px #2B2F3314; text-align:center; }
+.pt { font:900 1.9rem Roboto, sans-serif; color:var(--head); margin-bottom:.2rem; }
+#hemi { width:100%; max-width:38rem; height:auto; display:block; margin:.4rem auto .2rem; }
+#hemi circle { stroke:#fff; stroke-width:1; }
+.b3 { display:flex; justify-content:center; gap:2.2rem; font:900 1.3rem Roboto, sans-serif; margin:.3rem 0 1rem; flex-wrap:wrap; }
+.tiles { display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:.5rem; margin-top:.8rem; }
+.tl { border:1px solid #E3E8F0; border-radius:12px; overflow:hidden; background:#fff; }
+.th { padding:.6rem .3rem .55rem; }
+.th b { display:block; font:900 1.2rem Roboto, sans-serif; line-height:1; }
+.th small { display:block; font-size:.62rem; font-weight:900; letter-spacing:.1em; margin:.3rem 0 .2rem; }
+.th strong { display:block; font:900 1.7rem Roboto, sans-serif; line-height:1.1; }
+.th em { font-style:normal; font-size:.72rem; opacity:.85; }
+.pb { display:flex; height:.45rem; border-radius:99px; overflow:hidden; margin:.55rem .6rem .3rem; background:var(--line); }
+.pn { font-size:.7rem; color:#8A9097; padding:0 .5rem .55rem; line-height:1.35; }
+.pk { display:none; justify-content:center; flex-wrap:wrap; gap:.3rem 1rem; font-size:.78rem; margin-top:.8rem; }
+.pk.on { display:flex; }
+.pk b { display:inline-block; width:.75rem; height:.75rem; border-radius:50%; margin-right:.3rem; vertical-align:-.08rem; }
+.foot { margin-top:.9rem; font-size:.74rem; color:#8A9097; }
+#tip { position:fixed; pointer-events:none; background:#2B2F33; color:#fff; font-size:.8rem; border-radius:8px; padding:.4rem .6rem; display:none; z-index:60; text-align:left; }
+#tip b { display:block; }
+#show { position:fixed; inset:0; z-index:900; background:#fff; display:none; flex-direction:column; align-items:center; justify-content:center; padding:2rem; text-align:center; }
+#show.on { display:flex; }
+#show .pt { font-size:2.6rem; }
+#show svg { width:min(80vw, 110vh); max-height:62vh; }
+#show .b3 { font-size:1.7rem; }
+#show .x { position:absolute; top:1rem; right:1.2rem; border:0; background:var(--line); border-radius:999px; padding:.4rem .9rem; font:700 .85rem Roboto, sans-serif; cursor:pointer; }
+.ptag{display:inline-block;font:900 .62rem/1.35 Roboto,-apple-system,sans-serif;letter-spacing:.01em;border-radius:5px;padding:.05rem .32rem;margin-right:.35rem;vertical-align:.08em;white-space:nowrap}
+@media (max-width:760px) { .tiles { grid-template-columns:repeat(2, 1fr); } .pt { font-size:1.4rem; } .cbar { border-radius:16px; } }
+
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+
+</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head>
+<body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/hu/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇭🇺</span><span><b>Hungary</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="cur" aria-current="page">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/hu/" class=""><span class="nic">◉</span>Home</a><a href="/hu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/hu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/hu/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/hu/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-hu" class=""><span class="nic">◐</span>5CA tracker</a><a href="/hu/5ca-sheets-ogy.html" class="on"><span class="nic">◐</span>5CA sheets and matrix</a><a href="/hu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/hu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/hu/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/hu/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#hu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/hu/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/hu/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/hu/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/hu/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/hu/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/hu/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><!--fca-bar--><style>
+.fca-bar { position:sticky; top:0; z-index:40; display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap;
+  padding:.6rem 2rem; background:#fffffff2; backdrop-filter:blur(6px); border-bottom:1px solid #E3E8F0;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.fca-bar a { text-decoration:none; }
+.fca-bar .t { font-size:1.05rem; font-weight:900; color:#2B2F33; }
+.fca-bar .tabs { display:flex; gap:.3rem; }
+.fca-bar .tabs a { border-radius:9px; padding:.4rem .8rem; font-weight:700; font-size:.86rem; color:#52575C; }
+.fca-bar .tabs a:hover { background:#F4F7FC; }
+.fca-bar .tabs a.on { background:#EEF4FF; color:#4285f4; }
+.fca-bar .seg { margin-left:auto; display:inline-flex; background:#fff; border:1px solid #D6E4FD; border-radius:999px; padding:3px; }
+.fca-bar .seg a { border-radius:999px; padding:.3rem 1rem; font-weight:700; font-size:.82rem; color:#4285f4; }
+.fca-bar .seg a.on { background:#4285f4; color:#fff; }
+@media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }</style><div class="fca-bar" role="navigation" aria-label="5CA views"><span class="t">5CA</span><div class="tabs"><a href="/hu/5ca-sheets-ogy.html" class="">▥ By issue</a><a href="/hu/5ca-matrix-ogy.html" class="">▦ Matrix</a><a href="/hu/5ca-chamber-ogy.html" class="on">◠ Chamber</a></div><div class="seg"><a href="/hu/5ca-chamber-ogy.html" class="on">Országgyűlés</a></div></div><!--/fca-bar--><div class="cgo-page">
+<div class="wrapc">
+  <header class="b-head"><div class="b-ey">Five Column Analysis · Országgyűlés · Chamber</div>
+  <h1 class="b-h1">The chamber</h1></header>
+  <div class="cbar" role="toolbar" aria-label="Chamber options">
+    <div class="dd"><select id="area" aria-label="Issue"><option value="1">Abortion</option><option value="7">Free speech, privacy and civil liberties</option><option value="8">Freedom of religion</option><option value="3">Gender medicine children</option><option value="9">Marriage family</option><option value="6">Parental rights education</option><option value="12">Prostitution, trafficking and sexual exploitation</option><option value="5">Sex based rights</option></select></div>
+    <span class="vs"></span>
+    <div class="sg2"><span class="lbi">Colour by</span><button class="on" data-arr="stance">Placement</button><button data-arr="party">Party</button></div>
+    <span class="vs"></span>
+    <div class="sh" id="sh"><button class="pres" id="present">⛶ Present</button><button id="sharebtn" aria-haspopup="true" aria-expanded="false">Share ▾</button>
+      <div class="menu" role="menu">
+        <button data-act="present">⛶ Present full screen</button>
+        <button data-act="png">⇩ Download PNG</button>
+        <button data-act="svg">⇩ Download SVG</button>
+        <button data-act="copy">⧉ Copy image</button>
+        <button data-act="link">🔗 Copy link to this view</button>
+      </div></div>
+  </div>
+  <div class="card" id="chart">
+    <div class="pt" id="title"></div>
+    <svg id="hemi" viewBox="0 0 1000 560" role="img" aria-label="Every member as a seat"></svg>
+    <div class="b3" id="b3"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="pk" id="pk"></div>
+    <div class="foot">CitizenGO · Parliamentary Monitor · 5CA, week of 16 November 2026</div>
+  </div>
+</div>
+<div id="tip"></div>
+<div id="show" aria-hidden="true"><button class="x" id="close">Esc ✕</button><div id="showin"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const DATA = {"members":[{"i":1,"n":"Dr. Juhász Hajnalka","p":"KDNP","s":"-"},{"i":2,"n":"Dr. Máthé Zsuzsa","p":"KDNP","s":"-"},{"i":3,"n":"Dúró Dóra","p":"Mi Hazánk","s":"-"},{"i":4,"n":"Rétvári Bence","p":"KDNP","s":"-"},{"i":5,"n":"Balla György","p":"Fidesz","s":"-"},{"i":6,"n":"Bencsik János","p":"Fidesz","s":"-"},{"i":7,"n":"Czirbus Gábor","p":"Fidesz","s":"-"},{"i":8,"n":"Dr. Apáti István","p":"Mi Hazánk","s":"-"},{"i":9,"n":"Dr. Bóka János","p":"Fidesz","s":"-"},{"i":10,"n":"Dr. Csuzda Gábor","p":"Fidesz","s":"-"},{"i":11,"n":"Dr. Hankó Balázs","p":"Fidesz","s":"-"},{"i":12,"n":"Dr. Hargitai János","p":"KDNP","s":"-"},{"i":13,"n":"Dr. Koncz Zsófia","p":"Fidesz","s":"-"},{"i":14,"n":"Dr. Latorcai Csaba","p":"KDNP","s":"-"},{"i":15,"n":"Dr. Seszták Miklós","p":"KDNP","s":"-"},{"i":16,"n":"Dr. Simicskó István","p":"KDNP","s":"-"},{"i":17,"n":"Dr. Tilki Attila","p":"Fidesz","s":"-"},{"i":18,"n":"Dr. Vitányi István József","p":"Fidesz","s":"-"},{"i":19,"n":"Dócs Dávid","p":"Mi Hazánk","s":"-"},{"i":20,"n":"F. Kovács Sándor","p":"Fidesz","s":"-"},{"i":21,"n":"Gulyás Gergely","p":"Fidesz","s":"-"},{"i":22,"n":"Gyopáros Alpár","p":"Fidesz","s":"-"},{"i":23,"n":"Horváth László","p":"Fidesz","s":"-"},{"i":24,"n":"Héjj Dávid","p":"Fidesz","s":"-"},{"i":25,"n":"Kocsis Máté","p":"Fidesz","s":"-"},{"i":26,"n":"Kovács Sándor","p":"Fidesz","s":"-"},{"i":27,"n":"Molnárné Dr. Lezsák Anna","p":"Fidesz","s":"-"},{"i":28,"n":"Nagy Bálint","p":"Fidesz","s":"-"},{"i":29,"n":"Novák Előd","p":"Mi Hazánk","s":"-"},{"i":30,"n":"Németh Balázs Lajos","p":"Fidesz","s":"-"},{"i":31,"n":"Papp Zsolt","p":"Fidesz","s":"-"},{"i":32,"n":"Szabadi István","p":"Mi Hazánk","s":"-"},{"i":33,"n":"Szalai Piroska","p":"Fidesz","s":"-"},{"i":34,"n":"Szentkirályi Alexandra","p":"Fidesz","s":"-"},{"i":35,"n":"Szűcs Gábor","p":"Fidesz","s":"-"},{"i":36,"n":"Takács Péter","p":"Fidesz","s":"-"},{"i":37,"n":"Tuzson Bence","p":"Fidesz","s":"-"},{"i":38,"n":"V. Németh Zsolt","p":"Fidesz","s":"-"},{"i":39,"n":"Varga Gábor","p":"Fidesz","s":"-"},{"i":40,"n":"Vitályos Eszter","p":"Fidesz","s":"-"},{"i":41,"n":"Witzmann Mihály","p":"Fidesz","s":"-"},{"i":42,"n":"Zsigó Róbert","p":"Fidesz","s":"-"},{"i":43,"n":"Ágh Péter","p":"Fidesz","s":"-"},{"i":44,"n":"Balla Mihály","p":"Fidesz","s":"-"},{"i":45,"n":"Bicskei László","p":"TISZA","s":"-"},{"i":46,"n":"Csatári Ernő","p":"TISZA","s":"-"},{"i":47,"n":"Cseh Tamás","p":"TISZA","s":"-"},{"i":48,"n":"Dr. Barna-Szabó Tímea","p":"TISZA","s":"-"},{"i":49,"n":"Dr. Bóka Zsolt","p":"TISZA","s":"-"},{"i":50,"n":"Dr. Csibi Krisztina","p":"Fidesz","s":"-"},{"i":51,"n":"Dr. Czipa András","p":"TISZA","s":"-"},{"i":52,"n":"Dr. Hantosi István","p":"TISZA","s":"-"},{"i":53,"n":"Dr. Hegedűs Barbara","p":"Fidesz","s":"-"},{"i":54,"n":"Dr. Kátai-Németh Vilmos","p":"TISZA","s":"-"},{"i":55,"n":"Dr. Orbán Anita","p":"TISZA","s":"-"},{"i":56,"n":"Dr. Panyi Miklós","p":"Fidesz","s":"-"},{"i":57,"n":"Dr. Sopov Ildikó Éva","p":"TISZA","s":"-"},{"i":58,"n":"Dr. Takács Árpád","p":"Fidesz","s":"-"},{"i":59,"n":"Gombár Dávid","p":"TISZA","s":"-"},{"i":60,"n":"Hajdu Márton","p":"TISZA","s":"-"},{"i":61,"n":"Havasi Balázs","p":"TISZA","s":"-"},{"i":62,"n":"Hidvéghi Balázs","p":"Fidesz","s":"-"},{"i":63,"n":"Kapitány István","p":"TISZA","s":"-"},{"i":64,"n":"Kármán András","p":"TISZA","s":"-"},{"i":65,"n":"Lontay László","p":"TISZA","s":"-"},{"i":66,"n":"Magyar Péter","p":"TISZA","s":"-"},{"i":67,"n":"Melléthei-Barna Márton","p":"TISZA","s":"-"},{"i":68,"n":"Molnár Zoltán","p":"TISZA","s":"-"},{"i":69,"n":"Nacsa Lőrinc","p":"KDNP","s":"-"},{"i":70,"n":"Németh Zsolt","p":"Fidesz","s":"-"},{"i":71,"n":"Pócs János","p":"Fidesz","s":"-"},{"i":72,"n":"Radics Béla","p":"Fidesz","s":"-"},{"i":73,"n":"Radnai Márk","p":"TISZA","s":"-"},{"i":74,"n":"Tarr Zoltán","p":"TISZA","s":"-"},{"i":75,"n":"Toroczkai László","p":"Mi Hazánk","s":"-"},{"i":76,"n":"Trentin Balázs","p":"TISZA","s":"-"},{"i":77,"n":"Tárkányi Zsolt","p":"TISZA","s":"-"},{"i":78,"n":"Tóth Norbert","p":"TISZA","s":"-"},{"i":79,"n":"Tóth Tamás","p":"TISZA","s":"-"},{"i":80,"n":"Varga Balázs","p":"TISZA","s":"-"},{"i":81,"n":"Hortay Olivér","p":"Fidesz","s":"-"},{"i":82,"n":"Kardosné Gyurkó Kata","p":"Fidesz","s":"-"},{"i":83,"n":"Palóc André","p":"Fidesz","s":"-"},{"i":84,"n":"Szekeres Pál","p":"Fidesz","s":"-"},{"i":85,"n":"Bakos Csaba Attila","p":"TISZA","s":"-"},{"i":86,"n":"Balajti István","p":"TISZA","s":"-"},{"i":87,"n":"Balogh Mihály","p":"TISZA","s":"-"},{"i":88,"n":"Benke József","p":"TISZA","s":"-"},{"i":89,"n":"Berki Ákos","p":"TISZA","s":"-"},{"i":90,"n":"Boda Nikoletta","p":"TISZA","s":"-"},{"i":91,"n":"Bodóczi István","p":"TISZA","s":"-"},{"i":92,"n":"Borics Mihály","p":"TISZA","s":"-"},{"i":93,"n":"Borsós Gabriella","p":"TISZA","s":"-"},{"i":94,"n":"Bujdosó Andrea Anna","p":"TISZA","s":"-"},{"i":95,"n":"Bárkányi Bence","p":"TISZA","s":"-"},{"i":96,"n":"Bódis Kriszta","p":"TISZA","s":"-"},{"i":97,"n":"Csiszár Béla","p":"TISZA","s":"-"},{"i":98,"n":"Csontos Bence","p":"TISZA","s":"-"},{"i":99,"n":"Csák László","p":"TISZA","s":"-"},{"i":100,"n":"Császár Martin","p":"TISZA","s":"-"},{"i":101,"n":"Csézy Erzsébet","p":"TISZA","s":"-"},{"i":102,"n":"Csőszi Attila","p":"TISZA","s":"-"},{"i":103,"n":"Czakó Czirbus Pál","p":"TISZA","s":"-"},{"i":104,"n":"Diószegi Judit","p":"TISZA","s":"-"},{"i":105,"n":"Dr. Balatincz Péter","p":"TISZA","s":"-"},{"i":106,"n":"Dr. Bihari Zoltán","p":"TISZA","s":"-"},{"i":107,"n":"Dr. Bilisics Zita","p":"TISZA","s":"-"},{"i":108,"n":"Dr. Bugya László","p":"TISZA","s":"-"},{"i":109,"n":"Dr. Bódis Péter","p":"TISZA","s":"-"},{"i":110,"n":"Dr. Bögi Viktória","p":"TISZA","s":"-"},{"i":111,"n":"Dr. Dicső Viktória","p":"TISZA","s":"-"},{"i":112,"n":"Dr. Farkas Csongor","p":"TISZA","s":"-"},{"i":113,"n":"Dr. Gurzó Mária","p":"TISZA","s":"-"},{"i":114,"n":"Dr. Gáspár Levente","p":"TISZA","s":"-"},{"i":115,"n":"Dr. Hallerné Dr. Nagy Anikó","p":"TISZA","s":"-"},{"i":116,"n":"Dr. Hegedűs Zsolt Csaba","p":"TISZA","s":"-"},{"i":117,"n":"Dr. Jakab Zsuzsanna","p":"TISZA","s":"-"},{"i":118,"n":"Dr. Juhász Áron","p":"TISZA","s":"-"},{"i":119,"n":"Dr. Kincse Csongor","p":"TISZA","s":"-"},{"i":120,"n":"Dr. Kiss Máté Zsolt","p":"TISZA","s":"-"},{"i":121,"n":"Dr. Koncz Áron","p":"TISZA","s":"-"},{"i":122,"n":"Dr. Kovács Gyula","p":"TISZA","s":"-"},{"i":123,"n":"Dr. Kovács Áron","p":"TISZA","s":"-"},{"i":124,"n":"Dr. Lőrincz Viktória","p":"TISZA","s":"-"},{"i":125,"n":"Dr. Miskolczi Orsolya","p":"TISZA","s":"-"},{"i":126,"n":"Dr. Nagy Márta","p":"TISZA","s":"-"},{"i":127,"n":"Dr. Németh Csilla","p":"TISZA","s":"-"},{"i":128,"n":"Dr. Porpáczy Krisztina","p":"TISZA","s":"-"},{"i":129,"n":"Dr. Ruszin-Szendi Romulusz","p":"TISZA","s":"-"},{"i":130,"n":"Dr. Ruzsa Diána","p":"TISZA","s":"-"},{"i":131,"n":"Dr. Rák Richárd","p":"TISZA","s":"-"},{"i":132,"n":"Dr. Sasi-Nagy Edit","p":"TISZA","s":"-"},{"i":133,"n":"Dr. Simon Krisztián Márk","p":"TISZA","s":"-"},{"i":134,"n":"Dr. Simon Zsuzsánna","p":"TISZA","s":"-"},{"i":135,"n":"Dr. Stumpf Péter","p":"TISZA","s":"-"},{"i":136,"n":"Dr. Szabó Alexandra","p":"TISZA","s":"-"},{"i":137,"n":"Dr. Szijjártó Gábor","p":"TISZA","s":"-"},{"i":138,"n":"Dr. Sárosi József","p":"TISZA","s":"-"},{"i":139,"n":"Dr. Virágh Gabriella Mária","p":"TISZA","s":"-"},{"i":140,"n":"Dr. Árvay Nikolett","p":"TISZA","s":"-"},{"i":141,"n":"Ferenczi Gábor","p":"TISZA","s":"-"},{"i":142,"n":"Forsthoffer Ágnes","p":"TISZA","s":"-"},{"i":143,"n":"Gajda Attila","p":"TISZA","s":"-"},{"i":144,"n":"Gajdos László","p":"TISZA","s":"-"},{"i":145,"n":"Gyuk Zsolt","p":"TISZA","s":"-"},{"i":146,"n":"Gyömbér Dávid","p":"TISZA","s":"-"},{"i":147,"n":"Gyöngyösi István","p":"TISZA","s":"-"},{"i":148,"n":"Göröghné Bocskai Éva","p":"TISZA","s":"-"},{"i":149,"n":"Halmai Ferenc","p":"TISZA","s":"-"},{"i":150,"n":"Hatala-Orosz Csaba","p":"TISZA","s":"-"},{"i":151,"n":"Hende Máté","p":"TISZA","s":"-"},{"i":152,"n":"Horváth Nándor Zsolt","p":"TISZA","s":"-"},{"i":153,"n":"Jelencsik József","p":"TISZA","s":"-"},{"i":154,"n":"Judák Zsolt","p":"TISZA","s":"-"},{"i":155,"n":"Juhász Roland Csongor","p":"TISZA","s":"-"},{"i":156,"n":"Járosi Péter","p":"TISZA","s":"-"},{"i":157,"n":"Jójárt Erika","p":"TISZA","s":"-"},{"i":158,"n":"Kalázdi-Kerekes Kinga","p":"TISZA","s":"-"},{"i":159,"n":"Kaprinyák Tibor","p":"TISZA","s":"-"},{"i":160,"n":"Kapronczai Balázs","p":"TISZA","s":"-"},{"i":161,"n":"Karsai-Juhász Katalin","p":"TISZA","s":"-"},{"i":162,"n":"Kiss János","p":"TISZA","s":"-"},{"i":163,"n":"Kovács Petra Judit","p":"TISZA","s":"-"},{"i":164,"n":"Kulcsár Krisztián","p":"TISZA","s":"-"},{"i":165,"n":"Kőszegi Krisztián","p":"TISZA","s":"-"},{"i":166,"n":"Lovkó Csaba","p":"TISZA","s":"-"},{"i":167,"n":"Lukács Gábor","p":"TISZA","s":"-"},{"i":168,"n":"László Endre Márton","p":"TISZA","s":"-"},{"i":169,"n":"Molnár János","p":"TISZA","s":"-"},{"i":170,"n":"Muhari Gergely","p":"TISZA","s":"-"},{"i":171,"n":"Müller Anna","p":"TISZA","s":"-"},{"i":172,"n":"Nagy Ervin","p":"TISZA","s":"-"},{"i":173,"n":"Néher András","p":"TISZA","s":"-"},{"i":174,"n":"Perticsné Kácsor Andrea","p":"TISZA","s":"-"},{"i":175,"n":"Polgár György","p":"TISZA","s":"-"},{"i":176,"n":"Porcher Áron","p":"TISZA","s":"-"},{"i":177,"n":"Pásztor Anett","p":"TISZA","s":"-"},{"i":178,"n":"Pósfai Gábor","p":"TISZA","s":"-"},{"i":179,"n":"Rost Andrea","p":"TISZA","s":"-"},{"i":180,"n":"Ráki Zsolt","p":"TISZA","s":"-"},{"i":181,"n":"Rápli Róbert","p":"TISZA","s":"-"},{"i":182,"n":"Rózsahegyi Áron","p":"TISZA","s":"-"},{"i":183,"n":"Schummer Orsolya","p":"TISZA","s":"-"},{"i":184,"n":"Strompová Viktória","p":"TISZA","s":"-"},{"i":185,"n":"Szabó Tibor","p":"TISZA","s":"-"},{"i":186,"n":"Szafkó Zoltán Péter","p":"TISZA","s":"-"},{"i":187,"n":"Szakács Péter Lajos","p":"TISZA","s":"-"},{"i":188,"n":"Szimon Renáta","p":"TISZA","s":"-"},{"i":189,"n":"Szűcs Dóra","p":"TISZA","s":"-"},{"i":190,"n":"Sóti Anikó Zsuzsanna","p":"TISZA","s":"-"},{"i":191,"n":"Tanács Zoltán","p":"TISZA","s":"-"},{"i":192,"n":"Tompa Enikő","p":"TISZA","s":"-"},{"i":193,"n":"Trompler Ildikó","p":"TISZA","s":"-"},{"i":194,"n":"Tóthmajor Balázs","p":"TISZA","s":"-"},{"i":195,"n":"Ujvári Szilvia","p":"TISZA","s":"-"},{"i":196,"n":"Varga Lőrinc Mihály","p":"TISZA","s":"-"},{"i":197,"n":"Velkey György László","p":"TISZA","s":"-"},{"i":198,"n":"Veres Ádám","p":"TISZA","s":"-"},{"i":199,"n":"Weigand István","p":"TISZA","s":"-"},{"i":200,"n":"Hajdu Márton","p":"TISZA","s":"-"},{"i":201,"n":"Dr. Simicskó István","p":"KDNP","s":"-"},{"i":202,"n":"Németh Zsolt","p":"Fidesz","s":"-"},{"i":203,"n":"Pócs János","p":"Fidesz","s":"-"},{"i":204,"n":"Hortay Olivér","p":"Fidesz","s":"-"},{"i":205,"n":"Palóc André","p":"Fidesz","s":"-"},{"i":206,"n":"Szekeres Pál","p":"Fidesz","s":"-"},{"i":207,"n":"Dúró Dóra","p":"Mi Hazánk","s":"-"},{"i":208,"n":"Dr. Hantosi István","p":"TISZA","s":"-"},{"i":209,"n":"Dr. Máthé Zsuzsa","p":"KDNP","s":"-"},{"i":210,"n":"Dr. Hegedűs Barbara","p":"Fidesz","s":"-"},{"i":211,"n":"Zsigó Róbert","p":"Fidesz","s":"-"},{"i":212,"n":"Dr. Juhász Hajnalka","p":"KDNP","s":"-"},{"i":213,"n":"Toroczkai László","p":"Mi Hazánk","s":"-"},{"i":214,"n":"Szűcs Gábor","p":"Fidesz","s":"-"},{"i":215,"n":"Dr. Panyi Miklós","p":"Fidesz","s":"-"},{"i":216,"n":"Dr. Takács Árpád","p":"Fidesz","s":"-"},{"i":217,"n":"Hidvéghi Balázs","p":"Fidesz","s":"-"},{"i":218,"n":"Radics Béla","p":"Fidesz","s":"-"},{"i":219,"n":"Dr. Latorcai Csaba","p":"KDNP","s":"-"},{"i":220,"n":"Németh Balázs Lajos","p":"Fidesz","s":"-"}],"placements":{"1":{"1":[1,2,-1,-1],"2":[1,2,-1,-1],"3":[1,2,-1,-1],"4":[1,2,-1,-1],"5":[1,1,-1,-1],"6":[1,1,-1,-1],"7":[1,1,-1,-1],"8":[1,1,-1,-1],"9":[1,1,-1,-1],"10":[1,1,-1,-1],"11":[1,1,-1,-1],"12":[1,1,-1,-1],"13":[1,1,-1,-1],"14":[1,1,-1,-1],"15":[1,1,-1,-1],"16":[1,1,-1,-1],"17":[1,1,-1,-1],"18":[1,1,-1,-1],"19":[1,1,-1,-1],"20":[1,1,-1,-1],"21":[1,1,-1,-1],"22":[1,1,-1,-1],"23":[1,1,-1,-1],"24":[1,1,-1,-1],"25":[1,1,-1,-1],"26":[1,1,-1,-1],"27":[1,1,-1,-1],"28":[1,1,-1,-1],"29":[1,1,-1,-1],"30":[1,1,-1,-1],"31":[1,1,-1,-1],"32":[1,1,-1,-1],"33":[1,1,-1,-1],"34":[1,1,-1,-1],"35":[1,1,-1,-1],"36":[1,1,-1,-1],"37":[1,1,-1,-1],"38":[1,1,-1,-1],"39":[1,1,-1,-1],"40":[1,1,-1,-1],"41":[1,1,-1,-1],"42":[1,1,-1,-1],"43":[1,1,-1,-1],"44":[2,1,-1,-1],"45":[2,1,-1,-1],"46":[2,1,-1,-1],"47":[2,1,-1,-1],"48":[2,1,-1,-1],"49":[2,1,-1,-1],"50":[2,1,-1,-1],"51":[2,1,-1,-1],"52":[2,1,-1,-1],"53":[2,1,-1,-1],"54":[2,1,-1,-1],"55":[2,1,-1,-1],"56":[2,1,-1,-1],"57":[2,1,-1,-1],"58":[2,1,-1,-1],"59":[2,1,-1,-1],"60":[2,1,-1,-1],"61":[2,1,-1,-1],"62":[2,1,-1,-1],"63":[2,1,-1,-1],"64":[2,1,-1,-1],"65":[2,1,-1,-1],"66":[2,1,-1,-1],"67":[2,1,-1,-1],"68":[2,1,-1,-1],"69":[2,1,-1,-1],"70":[2,1,-1,-1],"71":[2,1,-1,-1],"72":[2,1,-1,-1],"73":[2,1,-1,-1],"74":[2,1,-1,-1],"75":[2,1,-1,-1],"76":[2,1,-1,-1],"77":[2,1,-1,-1],"78":[2,1,-1,-1],"79":[2,1,-1,-1],"80":[2,1,-1,-1],"81":[2,0,-1,-1],"82":[2,0,-1,-1],"83":[2,0,-1,-1],"84":[2,0,-1,-1],"85":[3,1,-1,-1],"86":[3,1,-1,-1],"87":[3,1,-1,-1],"88":[3,1,-1,-1],"89":[3,1,-1,-1],"90":[3,1,-1,-1],"91":[3,1,-1,-1],"92":[3,1,-1,-1],"93":[3,1,-1,-1],"94":[3,1,-1,-1],"95":[3,1,-1,-1],"96":[3,1,-1,-1],"97":[3,1,-1,-1],"98":[3,1,-1,-1],"99":[3,1,-1,-1],"100":[3,1,-1,-1],"101":[3,1,-1,-1],"102":[3,1,-1,-1],"103":[3,1,-1,-1],"104":[3,1,-1,-1],"105":[3,1,-1,-1],"106":[3,1,-1,-1],"107":[3,1,-1,-1],"108":[3,1,-1,-1],"109":[3,1,-1,-1],"110":[3,1,-1,-1],"111":[3,1,-1,-1],"112":[3,1,-1,-1],"113":[3,1,-1,-1],"114":[3,1,-1,-1],"115":[3,1,-1,-1],"116":[3,1,-1,-1],"117":[3,1,-1,-1],"118":[3,1,-1,-1],"119":[3,1,-1,-1],"120":[3,1,-1,-1],"121":[3,1,-1,-1],"122":[3,1,-1,-1],"123":[3,1,-1,-1],"124":[3,1,-1,-1],"125":[3,1,-1,-1],"126":[3,1,-1,-1],"127":[3,1,-1,-1],"128":[3,1,-1,-1],"129":[3,1,-1,-1],"130":[3,1,-1,-1],"131":[3,1,-1,-1],"132":[3,1,-1,-1],"133":[3,1,-1,-1],"134":[3,1,-1,-1],"135":[3,1,-1,-1],"136":[3,1,-1,-1],"137":[3,1,-1,-1],"138":[3,1,-1,-1],"139":[3,1,-1,-1],"140":[3,1,-1,-1],"141":[3,1,-1,-1],"142":[3,1,-1,-1],"143":[3,1,-1,-1],"144":[3,1,-1,-1],"145":[3,1,-1,-1],"146":[3,1,-1,-1],"147":[3,1,-1,-1],"148":[3,1,-1,-1],"149":[3,1,-1,-1],"150":[3,1,-1,-1],"151":[3,1,-1,-1],"152":[3,1,-1,-1],"153":[3,1,-1,-1],"154":[3,1,-1,-1],"155":[3,1,-1,-1],"156":[3,1,-1,-1],"157":[3,1,-1,-1],"158":[3,1,-1,-1],"159":[3,1,-1,-1],"160":[3,1,-1,-1],"161":[3,1,-1,-1],"162":[3,1,-1,-1],"163":[3,1,-1,-1],"164":[3,1,-1,-1],"165":[3,1,-1,-1],"166":[3,1,-1,-1],"167":[3,1,-1,-1],"168":[3,1,-1,-1],"169":[3,1,-1,-1],"170":[3,1,-1,-1],"171":[3,1,-1,-1],"172":[3,1,-1,-1],"173":[3,1,-1,-1],"174":[3,1,-1,-1],"175":[3,1,-1,-1],"176":[3,1,-1,-1],"177":[3,1,-1,-1],"178":[3,1,-1,-1],"179":[3,1,-1,-1],"180":[3,1,-1,-1],"181":[3,1,-1,-1],"182":[3,1,-1,-1],"183":[3,1,-1,-1],"184":[3,1,-1,-1],"185":[3,1,-1,-1],"186":[3,1,-1,-1],"187":[3,1,-1,-1],"188":[3,1,-1,-1],"189":[3,1,-1,-1],"190":[3,1,-1,-1],"191":[3,1,-1,-1],"192":[3,1,-1,-1],"193":[3,1,-1,-1],"194":[3,1,-1,-1],"195":[3,1,-1,-1],"196":[3,1,-1,-1],"197":[3,1,-1,-1],"198":[3,1,-1,-1],"199":[3,1,-1,-1]},"7":{"89":[0,15,-1,-1],"52":[0,15,-1,-1],"165":[0,15,-1,-1],"167":[0,15,-1,-1],"184":[0,15,-1,-1],"195":[0,15,-1,-1],"85":[0,14,-1,-1],"86":[0,14,-1,-1],"87":[0,14,-1,-1],"88":[0,14,-1,-1],"45":[0,14,-1,-1],"90":[0,14,-1,-1],"91":[0,14,-1,-1],"92":[0,14,-1,-1],"93":[0,14,-1,-1],"94":[0,14,-1,-1],"95":[0,14,-1,-1],"96":[0,14,-1,-1],"46":[0,14,-1,-1],"47":[0,14,-1,-1],"97":[0,14,-1,-1],"98":[0,14,-1,-1],"99":[0,14,-1,-1],"100":[0,14,-1,-1],"101":[0,14,-1,-1],"102":[0,14,-1,-1],"103":[0,14,-1,-1],"104":[0,14,-1,-1],"48":[0,14,-1,-1],"106":[0,14,-1,-1],"107":[0,14,-1,-1],"108":[0,14,-1,-1],"109":[0,14,-1,-1],"49":[0,14,-1,-1],"110":[0,14,-1,-1],"51":[0,14,-1,-1],"111":[0,14,-1,-1],"112":[0,14,-1,-1],"113":[0,14,-1,-1],"114":[0,14,-1,-1],"115":[0,14,-1,-1],"117":[0,14,-1,-1],"118":[0,14,-1,-1],"119":[0,14,-1,-1],"120":[0,14,-1,-1],"121":[0,14,-1,-1],"122":[0,14,-1,-1],"123":[0,14,-1,-1],"54":[0,14,-1,-1],"124":[0,14,-1,-1],"125":[0,14,-1,-1],"126":[0,14,-1,-1],"127":[0,14,-1,-1],"55":[0,14,-1,-1],"128":[0,14,-1,-1],"129":[0,14,-1,-1],"130":[0,14,-1,-1],"131":[0,14,-1,-1],"132":[0,14,-1,-1],"133":[0,14,-1,-1],"134":[0,14,-1,-1],"135":[0,14,-1,-1],"136":[0,14,-1,-1],"137":[0,14,-1,-1],"138":[0,14,-1,-1],"139":[0,14,-1,-1],"141":[0,14,-1,-1],"142":[0,14,-1,-1],"143":[0,14,-1,-1],"144":[0,14,-1,-1],"59":[0,14,-1,-1],"145":[0,14,-1,-1],"146":[0,14,-1,-1],"147":[0,14,-1,-1],"148":[0,14,-1,-1],"150":[0,14,-1,-1],"61":[0,14,-1,-1],"151":[0,14,-1,-1],"152":[0,14,-1,-1],"153":[0,14,-1,-1],"154":[0,14,-1,-1],"155":[0,14,-1,-1],"156":[0,14,-1,-1],"157":[0,14,-1,-1],"158":[0,14,-1,-1],"63":[0,14,-1,-1],"159":[0,14,-1,-1],"160":[0,14,-1,-1],"161":[0,14,-1,-1],"162":[0,14,-1,-1],"163":[0,14,-1,-1],"164":[0,14,-1,-1],"64":[0,14,-1,-1],"65":[0,14,-1,-1],"166":[0,14,-1,-1],"168":[0,14,-1,-1],"66":[0,14,-1,-1],"67":[0,14,-1,-1],"169":[0,14,-1,-1],"68":[0,14,-1,-1],"170":[0,14,-1,-1],"171":[0,14,-1,-1],"172":[0,14,-1,-1],"173":[0,14,-1,-1],"174":[0,14,-1,-1],"175":[0,14,-1,-1],"176":[0,14,-1,-1],"177":[0,14,-1,-1],"178":[0,14,-1,-1],"73":[0,14,-1,-1],"179":[0,14,-1,-1],"180":[0,14,-1,-1],"181":[0,14,-1,-1],"182":[0,14,-1,-1],"183":[0,14,-1,-1],"185":[0,14,-1,-1],"186":[0,14,-1,-1],"187":[0,14,-1,-1],"188":[0,14,-1,-1],"189":[0,14,-1,-1],"190":[0,14,-1,-1],"191":[0,14,-1,-1],"74":[0,14,-1,-1],"192":[0,14,-1,-1],"76":[0,14,-1,-1],"193":[0,14,-1,-1],"77":[0,14,-1,-1],"78":[0,14,-1,-1],"79":[0,14,-1,-1],"194":[0,14,-1,-1],"80":[0,14,-1,-1],"196":[0,14,-1,-1],"197":[0,14,-1,-1],"198":[0,14,-1,-1],"199":[0,14,-1,-1],"18":[1,14,-1,-1],"21":[1,14,-1,-1],"200":[1,14,-1,-1],"31":[1,14,-1,-1],"11":[2,14,-1,-1],"82":[2,0,-1,-1],"201":[3,14,-1,-1],"202":[3,14,-1,-1],"203":[3,14,-1,-1],"204":[3,3,-1,-1],"205":[3,3,-1,-1],"206":[3,3,-1,-1],"53":[4,16,-1,-1],"2":[4,16,-1,-1],"56":[4,16,-1,-1],"3":[4,16,-1,-1],"75":[4,16,-1,-1],"1":[4,15,-1,-1],"14":[4,15,-1,-1],"29":[4,15,-1,-1],"30":[4,15,-1,-1],"35":[4,15,-1,-1],"5":[4,14,-1,-1],"44":[4,14,-1,-1],"6":[4,14,-1,-1],"7":[4,14,-1,-1],"8":[4,14,-1,-1],"105":[4,14,-1,-1],"9":[4,14,-1,-1],"50":[4,14,-1,-1],"10":[4,14,-1,-1],"12":[4,14,-1,-1],"116":[4,14,-1,-1],"13":[4,14,-1,-1],"15":[4,14,-1,-1],"57":[4,14,-1,-1],"58":[4,14,-1,-1],"17":[4,14,-1,-1],"140":[4,14,-1,-1],"19":[4,14,-1,-1],"20":[4,14,-1,-1],"22":[4,14,-1,-1],"149":[4,14,-1,-1],"62":[4,14,-1,-1],"23":[4,14,-1,-1],"24":[4,14,-1,-1],"25":[4,14,-1,-1],"26":[4,14,-1,-1],"27":[4,14,-1,-1],"69":[4,14,-1,-1],"28":[4,14,-1,-1],"72":[4,14,-1,-1],"4":[4,14,-1,-1],"32":[4,14,-1,-1],"33":[4,14,-1,-1],"34":[4,14,-1,-1],"36":[4,14,-1,-1],"37":[4,14,-1,-1],"38":[4,14,-1,-1],"39":[4,14,-1,-1],"40":[4,14,-1,-1],"41":[4,14,-1,-1],"42":[4,14,-1,-1],"43":[4,14,-1,-1]},"8":{"207":[0,1,-1,-1],"208":[1,1,-1,-1],"85":[2,0,-1,-1],"86":[2,0,-1,-1],"5":[2,0,-1,-1],"44":[2,0,-1,-1],"87":[2,0,-1,-1],"6":[2,0,-1,-1],"88":[2,0,-1,-1],"89":[2,0,-1,-1],"45":[2,0,-1,-1],"90":[2,0,-1,-1],"91":[2,0,-1,-1],"92":[2,0,-1,-1],"93":[2,0,-1,-1],"94":[2,0,-1,-1],"95":[2,0,-1,-1],"96":[2,0,-1,-1],"46":[2,0,-1,-1],"47":[2,0,-1,-1],"97":[2,0,-1,-1],"98":[2,0,-1,-1],"99":[2,0,-1,-1],"100":[2,0,-1,-1],"101":[2,0,-1,-1],"102":[2,0,-1,-1],"103":[2,0,-1,-1],"7":[2,0,-1,-1],"104":[2,0,-1,-1],"8":[2,0,-1,-1],"105":[2,0,-1,-1],"48":[2,0,-1,-1],"106":[2,0,-1,-1],"107":[2,0,-1,-1],"108":[2,0,-1,-1],"109":[2,0,-1,-1],"9":[2,0,-1,-1],"49":[2,0,-1,-1],"110":[2,0,-1,-1],"50":[2,0,-1,-1],"10":[2,0,-1,-1],"51":[2,0,-1,-1],"111":[2,0,-1,-1],"112":[2,0,-1,-1],"113":[2,0,-1,-1],"114":[2,0,-1,-1],"115":[2,0,-1,-1],"11":[2,0,-1,-1],"12":[2,0,-1,-1],"53":[2,0,-1,-1],"116":[2,0,-1,-1],"117":[2,0,-1,-1],"1":[2,0,-1,-1],"118":[2,0,-1,-1],"119":[2,0,-1,-1],"120":[2,0,-1,-1],"13":[2,0,-1,-1],"121":[2,0,-1,-1],"122":[2,0,-1,-1],"123":[2,0,-1,-1],"54":[2,0,-1,-1],"14":[2,0,-1,-1],"124":[2,0,-1,-1],"125":[2,0,-1,-1],"2":[2,0,-1,-1],"126":[2,0,-1,-1],"127":[2,0,-1,-1],"55":[2,0,-1,-1],"56":[2,0,-1,-1],"128":[2,0,-1,-1],"129":[2,0,-1,-1],"130":[2,0,-1,-1],"131":[2,0,-1,-1],"132":[2,0,-1,-1],"15":[2,0,-1,-1],"16":[2,0,-1,-1],"133":[2,0,-1,-1],"134":[2,0,-1,-1],"57":[2,0,-1,-1],"135":[2,0,-1,-1],"136":[2,0,-1,-1],"137":[2,0,-1,-1],"138":[2,0,-1,-1],"58":[2,0,-1,-1],"17":[2,0,-1,-1],"139":[2,0,-1,-1],"18":[2,0,-1,-1],"140":[2,0,-1,-1],"19":[2,0,-1,-1],"20":[2,0,-1,-1],"141":[2,0,-1,-1],"142":[2,0,-1,-1],"143":[2,0,-1,-1],"144":[2,0,-1,-1],"59":[2,0,-1,-1],"21":[2,0,-1,-1],"22":[2,0,-1,-1],"145":[2,0,-1,-1],"146":[2,0,-1,-1],"147":[2,0,-1,-1],"148":[2,0,-1,-1],"60":[2,0,-1,-1],"149":[2,0,-1,-1],"150":[2,0,-1,-1],"61":[2,0,-1,-1],"151":[2,0,-1,-1],"62":[2,0,-1,-1],"81":[2,0,-1,-1],"23":[2,0,-1,-1],"152":[2,0,-1,-1],"24":[2,0,-1,-1],"153":[2,0,-1,-1],"154":[2,0,-1,-1],"155":[2,0,-1,-1],"156":[2,0,-1,-1],"157":[2,0,-1,-1],"158":[2,0,-1,-1],"63":[2,0,-1,-1],"159":[2,0,-1,-1],"160":[2,0,-1,-1],"82":[2,0,-1,-1],"161":[2,0,-1,-1],"162":[2,0,-1,-1],"25":[2,0,-1,-1],"163":[2,0,-1,-1],"26":[2,0,-1,-1],"164":[2,0,-1,-1],"64":[2,0,-1,-1],"165":[2,0,-1,-1],"65":[2,0,-1,-1],"166":[2,0,-1,-1],"167":[2,0,-1,-1],"168":[2,0,-1,-1],"66":[2,0,-1,-1],"67":[2,0,-1,-1],"169":[2,0,-1,-1],"68":[2,0,-1,-1],"27":[2,0,-1,-1],"170":[2,0,-1,-1],"171":[2,0,-1,-1],"69":[2,0,-1,-1],"28":[2,0,-1,-1],"172":[2,0,-1,-1],"29":[2,0,-1,-1],"173":[2,0,-1,-1],"30":[2,0,-1,-1],"70":[2,0,-1,-1],"83":[2,0,-1,-1],"31":[2,0,-1,-1],"174":[2,0,-1,-1],"175":[2,0,-1,-1],"176":[2,0,-1,-1],"177":[2,0,-1,-1],"71":[2,0,-1,-1],"178":[2,0,-1,-1],"72":[2,0,-1,-1],"73":[2,0,-1,-1],"179":[2,0,-1,-1],"180":[2,0,-1,-1],"181":[2,0,-1,-1],"4":[2,0,-1,-1],"182":[2,0,-1,-1],"183":[2,0,-1,-1],"184":[2,0,-1,-1],"32":[2,0,-1,-1],"185":[2,0,-1,-1],"186":[2,0,-1,-1],"187":[2,0,-1,-1],"33":[2,0,-1,-1],"84":[2,0,-1,-1],"34":[2,0,-1,-1],"188":[2,0,-1,-1],"189":[2,0,-1,-1],"35":[2,0,-1,-1],"190":[2,0,-1,-1],"36":[2,0,-1,-1],"191":[2,0,-1,-1],"74":[2,0,-1,-1],"192":[2,0,-1,-1],"75":[2,0,-1,-1],"76":[2,0,-1,-1],"193":[2,0,-1,-1],"37":[2,0,-1,-1],"77":[2,0,-1,-1],"78":[2,0,-1,-1],"79":[2,0,-1,-1],"194":[2,0,-1,-1],"195":[2,0,-1,-1],"38":[2,0,-1,-1],"80":[2,0,-1,-1],"39":[2,0,-1,-1],"196":[2,0,-1,-1],"197":[2,0,-1,-1],"198":[2,0,-1,-1],"40":[2,0,-1,-1],"199":[2,0,-1,-1],"41":[2,0,-1,-1],"42":[2,0,-1,-1],"43":[2,0,-1,-1]},"3":{"209":[0,1,-1,-1],"207":[0,1,-1,-1],"210":[1,1,-1,-1],"85":[2,0,-1,-1],"86":[2,0,-1,-1],"5":[2,0,-1,-1],"44":[2,0,-1,-1],"87":[2,0,-1,-1],"6":[2,0,-1,-1],"88":[2,0,-1,-1],"89":[2,0,-1,-1],"45":[2,0,-1,-1],"90":[2,0,-1,-1],"91":[2,0,-1,-1],"92":[2,0,-1,-1],"93":[2,0,-1,-1],"94":[2,0,-1,-1],"95":[2,0,-1,-1],"96":[2,0,-1,-1],"46":[2,0,-1,-1],"47":[2,0,-1,-1],"97":[2,0,-1,-1],"98":[2,0,-1,-1],"99":[2,0,-1,-1],"100":[2,0,-1,-1],"101":[2,0,-1,-1],"102":[2,0,-1,-1],"103":[2,0,-1,-1],"7":[2,0,-1,-1],"104":[2,0,-1,-1],"8":[2,0,-1,-1],"105":[2,0,-1,-1],"48":[2,0,-1,-1],"106":[2,0,-1,-1],"107":[2,0,-1,-1],"108":[2,0,-1,-1],"109":[2,0,-1,-1],"9":[2,0,-1,-1],"49":[2,0,-1,-1],"110":[2,0,-1,-1],"50":[2,0,-1,-1],"10":[2,0,-1,-1],"51":[2,0,-1,-1],"111":[2,0,-1,-1],"112":[2,0,-1,-1],"113":[2,0,-1,-1],"114":[2,0,-1,-1],"115":[2,0,-1,-1],"11":[2,0,-1,-1],"52":[2,0,-1,-1],"12":[2,0,-1,-1],"116":[2,0,-1,-1],"117":[2,0,-1,-1],"1":[2,0,-1,-1],"118":[2,0,-1,-1],"119":[2,0,-1,-1],"120":[2,0,-1,-1],"13":[2,0,-1,-1],"121":[2,0,-1,-1],"122":[2,0,-1,-1],"123":[2,0,-1,-1],"54":[2,0,-1,-1],"14":[2,0,-1,-1],"124":[2,0,-1,-1],"125":[2,0,-1,-1],"126":[2,0,-1,-1],"127":[2,0,-1,-1],"55":[2,0,-1,-1],"56":[2,0,-1,-1],"128":[2,0,-1,-1],"129":[2,0,-1,-1],"130":[2,0,-1,-1],"131":[2,0,-1,-1],"132":[2,0,-1,-1],"15":[2,0,-1,-1],"16":[2,0,-1,-1],"133":[2,0,-1,-1],"134":[2,0,-1,-1],"57":[2,0,-1,-1],"135":[2,0,-1,-1],"136":[2,0,-1,-1],"137":[2,0,-1,-1],"138":[2,0,-1,-1],"58":[2,0,-1,-1],"17":[2,0,-1,-1],"139":[2,0,-1,-1],"18":[2,0,-1,-1],"140":[2,0,-1,-1],"19":[2,0,-1,-1],"20":[2,0,-1,-1],"141":[2,0,-1,-1],"142":[2,0,-1,-1],"143":[2,0,-1,-1],"144":[2,0,-1,-1],"59":[2,0,-1,-1],"21":[2,0,-1,-1],"22":[2,0,-1,-1],"145":[2,0,-1,-1],"146":[2,0,-1,-1],"147":[2,0,-1,-1],"148":[2,0,-1,-1],"60":[2,0,-1,-1],"149":[2,0,-1,-1],"150":[2,0,-1,-1],"61":[2,0,-1,-1],"151":[2,0,-1,-1],"62":[2,0,-1,-1],"81":[2,0,-1,-1],"23":[2,0,-1,-1],"152":[2,0,-1,-1],"24":[2,0,-1,-1],"153":[2,0,-1,-1],"154":[2,0,-1,-1],"155":[2,0,-1,-1],"156":[2,0,-1,-1],"157":[2,0,-1,-1],"158":[2,0,-1,-1],"63":[2,0,-1,-1],"159":[2,0,-1,-1],"160":[2,0,-1,-1],"82":[2,0,-1,-1],"161":[2,0,-1,-1],"162":[2,0,-1,-1],"25":[2,0,-1,-1],"163":[2,0,-1,-1],"26":[2,0,-1,-1],"164":[2,0,-1,-1],"64":[2,0,-1,-1],"165":[2,0,-1,-1],"65":[2,0,-1,-1],"166":[2,0,-1,-1],"167":[2,0,-1,-1],"168":[2,0,-1,-1],"66":[2,0,-1,-1],"67":[2,0,-1,-1],"169":[2,0,-1,-1],"68":[2,0,-1,-1],"27":[2,0,-1,-1],"170":[2,0,-1,-1],"171":[2,0,-1,-1],"69":[2,0,-1,-1],"28":[2,0,-1,-1],"172":[2,0,-1,-1],"29":[2,0,-1,-1],"173":[2,0,-1,-1],"30":[2,0,-1,-1],"70":[2,0,-1,-1],"83":[2,0,-1,-1],"31":[2,0,-1,-1],"174":[2,0,-1,-1],"175":[2,0,-1,-1],"176":[2,0,-1,-1],"177":[2,0,-1,-1],"71":[2,0,-1,-1],"178":[2,0,-1,-1],"72":[2,0,-1,-1],"73":[2,0,-1,-1],"179":[2,0,-1,-1],"180":[2,0,-1,-1],"181":[2,0,-1,-1],"4":[2,0,-1,-1],"182":[2,0,-1,-1],"183":[2,0,-1,-1],"184":[2,0,-1,-1],"32":[2,0,-1,-1],"185":[2,0,-1,-1],"186":[2,0,-1,-1],"187":[2,0,-1,-1],"33":[2,0,-1,-1],"84":[2,0,-1,-1],"34":[2,0,-1,-1],"188":[2,0,-1,-1],"189":[2,0,-1,-1],"35":[2,0,-1,-1],"190":[2,0,-1,-1],"36":[2,0,-1,-1],"191":[2,0,-1,-1],"74":[2,0,-1,-1],"192":[2,0,-1,-1],"75":[2,0,-1,-1],"76":[2,0,-1,-1],"193":[2,0,-1,-1],"37":[2,0,-1,-1],"77":[2,0,-1,-1],"78":[2,0,-1,-1],"79":[2,0,-1,-1],"194":[2,0,-1,-1],"195":[2,0,-1,-1],"38":[2,0,-1,-1],"80":[2,0,-1,-1],"39":[2,0,-1,-1],"196":[2,0,-1,-1],"197":[2,0,-1,-1],"198":[2,0,-1,-1],"40":[2,0,-1,-1],"199":[2,0,-1,-1],"41":[2,0,-1,-1],"42":[2,0,-1,-1],"43":[2,0,-1,-1]},"9":{"207":[0,5,-1,-1],"1":[1,8,-1,-1],"4":[1,7,-1,-1],"35":[1,6,-1,-1],"6":[1,5,-1,-1],"8":[1,5,-1,-1],"13":[1,5,-1,-1],"14":[1,5,-1,-1],"16":[1,5,-1,-1],"69":[1,5,-1,-1],"30":[1,5,-1,-1],"71":[1,5,-1,-1],"32":[1,5,-1,-1],"5":[1,4,-1,-1],"44":[1,4,-1,-1],"9":[1,4,-1,-1],"50":[1,4,-1,-1],"10":[1,4,-1,-1],"12":[1,4,-1,-1],"53":[1,4,-1,-1],"2":[1,4,-1,-1],"56":[1,4,-1,-1],"15":[1,4,-1,-1],"58":[1,4,-1,-1],"17":[1,4,-1,-1],"18":[1,4,-1,-1],"19":[1,4,-1,-1],"20":[1,4,-1,-1],"21":[1,4,-1,-1],"22":[1,4,-1,-1],"62":[1,4,-1,-1],"23":[1,4,-1,-1],"24":[1,4,-1,-1],"26":[1,4,-1,-1],"27":[1,4,-1,-1],"28":[1,4,-1,-1],"29":[1,4,-1,-1],"33":[1,4,-1,-1],"34":[1,4,-1,-1],"36":[1,4,-1,-1],"75":[1,4,-1,-1],"37":[1,4,-1,-1],"38":[1,4,-1,-1],"39":[1,4,-1,-1],"40":[1,4,-1,-1],"41":[1,4,-1,-1],"43":[1,4,-1,-1],"208":[2,5,-1,-1],"211":[2,5,-1,-1],"7":[2,4,-1,-1],"51":[2,4,-1,-1],"11":[2,4,-1,-1],"127":[2,4,-1,-1],"129":[2,4,-1,-1],"131":[2,4,-1,-1],"25":[2,4,-1,-1],"67":[2,4,-1,-1],"70":[2,4,-1,-1],"31":[2,4,-1,-1],"72":[2,4,-1,-1],"77":[2,4,-1,-1],"198":[2,4,-1,-1],"199":[2,4,-1,-1],"81":[2,3,-1,-1],"83":[2,3,-1,-1],"82":[2,0,-1,-1],"84":[2,0,-1,-1],"100":[3,5,-1,-1],"134":[3,5,-1,-1],"195":[3,5,-1,-1],"85":[3,4,-1,-1],"86":[3,4,-1,-1],"87":[3,4,-1,-1],"88":[3,4,-1,-1],"89":[3,4,-1,-1],"45":[3,4,-1,-1],"90":[3,4,-1,-1],"91":[3,4,-1,-1],"92":[3,4,-1,-1],"93":[3,4,-1,-1],"94":[3,4,-1,-1],"95":[3,4,-1,-1],"96":[3,4,-1,-1],"46":[3,4,-1,-1],"47":[3,4,-1,-1],"97":[3,4,-1,-1],"98":[3,4,-1,-1],"99":[3,4,-1,-1],"101":[3,4,-1,-1],"102":[3,4,-1,-1],"103":[3,4,-1,-1],"104":[3,4,-1,-1],"105":[3,4,-1,-1],"48":[3,4,-1,-1],"106":[3,4,-1,-1],"107":[3,4,-1,-1],"108":[3,4,-1,-1],"109":[3,4,-1,-1],"49":[3,4,-1,-1],"110":[3,4,-1,-1],"111":[3,4,-1,-1],"112":[3,4,-1,-1],"113":[3,4,-1,-1],"114":[3,4,-1,-1],"115":[3,4,-1,-1],"116":[3,4,-1,-1],"117":[3,4,-1,-1],"118":[3,4,-1,-1],"119":[3,4,-1,-1],"120":[3,4,-1,-1],"121":[3,4,-1,-1],"122":[3,4,-1,-1],"123":[3,4,-1,-1],"54":[3,4,-1,-1],"124":[3,4,-1,-1],"125":[3,4,-1,-1],"126":[3,4,-1,-1],"55":[3,4,-1,-1],"128":[3,4,-1,-1],"130":[3,4,-1,-1],"132":[3,4,-1,-1],"133":[3,4,-1,-1],"57":[3,4,-1,-1],"135":[3,4,-1,-1],"136":[3,4,-1,-1],"137":[3,4,-1,-1],"138":[3,4,-1,-1],"139":[3,4,-1,-1],"140":[3,4,-1,-1],"141":[3,4,-1,-1],"142":[3,4,-1,-1],"143":[3,4,-1,-1],"144":[3,4,-1,-1],"59":[3,4,-1,-1],"145":[3,4,-1,-1],"146":[3,4,-1,-1],"147":[3,4,-1,-1],"148":[3,4,-1,-1],"60":[3,4,-1,-1],"149":[3,4,-1,-1],"150":[3,4,-1,-1],"61":[3,4,-1,-1],"151":[3,4,-1,-1],"152":[3,4,-1,-1],"153":[3,4,-1,-1],"154":[3,4,-1,-1],"155":[3,4,-1,-1],"156":[3,4,-1,-1],"157":[3,4,-1,-1],"158":[3,4,-1,-1],"63":[3,4,-1,-1],"159":[3,4,-1,-1],"160":[3,4,-1,-1],"161":[3,4,-1,-1],"162":[3,4,-1,-1],"163":[3,4,-1,-1],"164":[3,4,-1,-1],"64":[3,4,-1,-1],"165":[3,4,-1,-1],"65":[3,4,-1,-1],"166":[3,4,-1,-1],"167":[3,4,-1,-1],"168":[3,4,-1,-1],"66":[3,4,-1,-1],"169":[3,4,-1,-1],"68":[3,4,-1,-1],"170":[3,4,-1,-1],"171":[3,4,-1,-1],"172":[3,4,-1,-1],"173":[3,4,-1,-1],"174":[3,4,-1,-1],"175":[3,4,-1,-1],"176":[3,4,-1,-1],"177":[3,4,-1,-1],"178":[3,4,-1,-1],"73":[3,4,-1,-1],"179":[3,4,-1,-1],"180":[3,4,-1,-1],"181":[3,4,-1,-1],"182":[3,4,-1,-1],"183":[3,4,-1,-1],"184":[3,4,-1,-1],"185":[3,4,-1,-1],"186":[3,4,-1,-1],"187":[3,4,-1,-1],"188":[3,4,-1,-1],"189":[3,4,-1,-1],"190":[3,4,-1,-1],"191":[3,4,-1,-1],"74":[3,4,-1,-1],"192":[3,4,-1,-1],"76":[3,4,-1,-1],"193":[3,4,-1,-1],"78":[3,4,-1,-1],"79":[3,4,-1,-1],"194":[3,4,-1,-1],"80":[3,4,-1,-1],"196":[3,4,-1,-1],"197":[3,4,-1,-1]},"6":{"212":[0,5,-1,-1],"211":[0,4,-1,-1],"53":[1,4,-1,-1],"3":[1,4,-1,-1],"2":[1,3,-1,-1],"56":[1,3,-1,-1],"35":[1,3,-1,-1],"213":[1,3,-1,-1],"6":[1,2,-1,-1],"9":[1,2,-1,-1],"14":[1,2,-1,-1],"19":[1,2,-1,-1],"30":[1,2,-1,-1],"5":[1,1,-1,-1],"44":[1,1,-1,-1],"7":[1,1,-1,-1],"8":[1,1,-1,-1],"10":[1,1,-1,-1],"11":[1,1,-1,-1],"12":[1,1,-1,-1],"13":[1,1,-1,-1],"16":[1,1,-1,-1],"58":[1,1,-1,-1],"17":[1,1,-1,-1],"20":[1,1,-1,-1],"23":[1,1,-1,-1],"24":[1,1,-1,-1],"26":[1,1,-1,-1],"27":[1,1,-1,-1],"69":[1,1,-1,-1],"28":[1,1,-1,-1],"29":[1,1,-1,-1],"70":[1,1,-1,-1],"31":[1,1,-1,-1],"71":[1,1,-1,-1],"72":[1,1,-1,-1],"4":[1,1,-1,-1],"32":[1,1,-1,-1],"33":[1,1,-1,-1],"34":[1,1,-1,-1],"36":[1,1,-1,-1],"37":[1,1,-1,-1],"38":[1,1,-1,-1],"39":[1,1,-1,-1],"40":[1,1,-1,-1],"43":[1,1,-1,-1],"86":[2,1,-1,-1],"87":[2,1,-1,-1],"46":[2,1,-1,-1],"100":[2,1,-1,-1],"105":[2,1,-1,-1],"50":[2,1,-1,-1],"51":[2,1,-1,-1],"111":[2,1,-1,-1],"118":[2,1,-1,-1],"55":[2,1,-1,-1],"15":[2,1,-1,-1],"18":[2,1,-1,-1],"142":[2,1,-1,-1],"144":[2,1,-1,-1],"21":[2,1,-1,-1],"22":[2,1,-1,-1],"147":[2,1,-1,-1],"62":[2,1,-1,-1],"63":[2,1,-1,-1],"161":[2,1,-1,-1],"25":[2,1,-1,-1],"163":[2,1,-1,-1],"64":[2,1,-1,-1],"65":[2,1,-1,-1],"66":[2,1,-1,-1],"169":[2,1,-1,-1],"172":[2,1,-1,-1],"179":[2,1,-1,-1],"182":[2,1,-1,-1],"186":[2,1,-1,-1],"192":[2,1,-1,-1],"77":[2,1,-1,-1],"41":[2,1,-1,-1],"81":[2,0,-1,-1],"82":[2,0,-1,-1],"83":[2,0,-1,-1],"84":[2,0,-1,-1],"134":[3,2,-1,-1],"170":[3,2,-1,-1],"85":[3,1,-1,-1],"88":[3,1,-1,-1],"89":[3,1,-1,-1],"45":[3,1,-1,-1],"90":[3,1,-1,-1],"91":[3,1,-1,-1],"92":[3,1,-1,-1],"93":[3,1,-1,-1],"94":[3,1,-1,-1],"95":[3,1,-1,-1],"96":[3,1,-1,-1],"47":[3,1,-1,-1],"97":[3,1,-1,-1],"98":[3,1,-1,-1],"99":[3,1,-1,-1],"101":[3,1,-1,-1],"102":[3,1,-1,-1],"103":[3,1,-1,-1],"104":[3,1,-1,-1],"48":[3,1,-1,-1],"106":[3,1,-1,-1],"107":[3,1,-1,-1],"108":[3,1,-1,-1],"109":[3,1,-1,-1],"49":[3,1,-1,-1],"110":[3,1,-1,-1],"112":[3,1,-1,-1],"113":[3,1,-1,-1],"114":[3,1,-1,-1],"115":[3,1,-1,-1],"52":[3,1,-1,-1],"116":[3,1,-1,-1],"117":[3,1,-1,-1],"119":[3,1,-1,-1],"120":[3,1,-1,-1],"121":[3,1,-1,-1],"122":[3,1,-1,-1],"123":[3,1,-1,-1],"54":[3,1,-1,-1],"124":[3,1,-1,-1],"125":[3,1,-1,-1],"126":[3,1,-1,-1],"127":[3,1,-1,-1],"128":[3,1,-1,-1],"129":[3,1,-1,-1],"130":[3,1,-1,-1],"131":[3,1,-1,-1],"132":[3,1,-1,-1],"133":[3,1,-1,-1],"57":[3,1,-1,-1],"135":[3,1,-1,-1],"136":[3,1,-1,-1],"137":[3,1,-1,-1],"138":[3,1,-1,-1],"139":[3,1,-1,-1],"140":[3,1,-1,-1],"141":[3,1,-1,-1],"143":[3,1,-1,-1],"59":[3,1,-1,-1],"145":[3,1,-1,-1],"146":[3,1,-1,-1],"148":[3,1,-1,-1],"60":[3,1,-1,-1],"149":[3,1,-1,-1],"150":[3,1,-1,-1],"61":[3,1,-1,-1],"151":[3,1,-1,-1],"152":[3,1,-1,-1],"153":[3,1,-1,-1],"154":[3,1,-1,-1],"155":[3,1,-1,-1],"156":[3,1,-1,-1],"157":[3,1,-1,-1],"158":[3,1,-1,-1],"159":[3,1,-1,-1],"160":[3,1,-1,-1],"162":[3,1,-1,-1],"164":[3,1,-1,-1],"165":[3,1,-1,-1],"166":[3,1,-1,-1],"167":[3,1,-1,-1],"168":[3,1,-1,-1],"67":[3,1,-1,-1],"68":[3,1,-1,-1],"171":[3,1,-1,-1],"173":[3,1,-1,-1],"174":[3,1,-1,-1],"175":[3,1,-1,-1],"176":[3,1,-1,-1],"177":[3,1,-1,-1],"178":[3,1,-1,-1],"73":[3,1,-1,-1],"180":[3,1,-1,-1],"181":[3,1,-1,-1],"183":[3,1,-1,-1],"184":[3,1,-1,-1],"185":[3,1,-1,-1],"187":[3,1,-1,-1],"188":[3,1,-1,-1],"189":[3,1,-1,-1],"190":[3,1,-1,-1],"191":[3,1,-1,-1],"74":[3,1,-1,-1],"76":[3,1,-1,-1],"193":[3,1,-1,-1],"78":[3,1,-1,-1],"79":[3,1,-1,-1],"194":[3,1,-1,-1],"195":[3,1,-1,-1],"80":[3,1,-1,-1],"196":[3,1,-1,-1],"197":[3,1,-1,-1],"198":[3,1,-1,-1],"199":[3,1,-1,-1]},"12":{"53":[1,9,-1,-1],"3":[1,7,-1,-1],"9":[1,6,-1,-1],"212":[1,6,-1,-1],"56":[1,6,-1,-1],"35":[1,6,-1,-1],"5":[1,5,-1,-1],"44":[1,5,-1,-1],"6":[1,5,-1,-1],"7":[1,5,-1,-1],"8":[1,5,-1,-1],"10":[1,5,-1,-1],"11":[1,5,-1,-1],"12":[1,5,-1,-1],"13":[1,5,-1,-1],"14":[1,5,-1,-1],"2":[1,5,-1,-1],"16":[1,5,-1,-1],"58":[1,5,-1,-1],"17":[1,5,-1,-1],"19":[1,5,-1,-1],"20":[1,5,-1,-1],"23":[1,5,-1,-1],"24":[1,5,-1,-1],"26":[1,5,-1,-1],"27":[1,5,-1,-1],"69":[1,5,-1,-1],"28":[1,5,-1,-1],"29":[1,5,-1,-1],"30":[1,5,-1,-1],"70":[1,5,-1,-1],"31":[1,5,-1,-1],"71":[1,5,-1,-1],"72":[1,5,-1,-1],"4":[1,5,-1,-1],"32":[1,5,-1,-1],"33":[1,5,-1,-1],"34":[1,5,-1,-1],"36":[1,5,-1,-1],"37":[1,5,-1,-1],"38":[1,5,-1,-1],"39":[1,5,-1,-1],"40":[1,5,-1,-1],"43":[1,5,-1,-1],"211":[2,6,-1,-1],"86":[2,5,-1,-1],"87":[2,5,-1,-1],"46":[2,5,-1,-1],"100":[2,5,-1,-1],"105":[2,5,-1,-1],"50":[2,5,-1,-1],"51":[2,5,-1,-1],"111":[2,5,-1,-1],"118":[2,5,-1,-1],"55":[2,5,-1,-1],"15":[2,5,-1,-1],"18":[2,5,-1,-1],"142":[2,5,-1,-1],"144":[2,5,-1,-1],"21":[2,5,-1,-1],"22":[2,5,-1,-1],"147":[2,5,-1,-1],"62":[2,5,-1,-1],"63":[2,5,-1,-1],"161":[2,5,-1,-1],"25":[2,5,-1,-1],"163":[2,5,-1,-1],"64":[2,5,-1,-1],"65":[2,5,-1,-1],"66":[2,5,-1,-1],"169":[2,5,-1,-1],"172":[2,5,-1,-1],"179":[2,5,-1,-1],"182":[2,5,-1,-1],"186":[2,5,-1,-1],"192":[2,5,-1,-1],"75":[2,5,-1,-1],"77":[2,5,-1,-1],"41":[2,5,-1,-1],"81":[2,4,-1,-1],"83":[2,4,-1,-1],"84":[2,4,-1,-1],"82":[2,0,-1,-1],"117":[3,6,-1,-1],"127":[3,6,-1,-1],"85":[3,5,-1,-1],"88":[3,5,-1,-1],"89":[3,5,-1,-1],"45":[3,5,-1,-1],"90":[3,5,-1,-1],"91":[3,5,-1,-1],"92":[3,5,-1,-1],"93":[3,5,-1,-1],"94":[3,5,-1,-1],"95":[3,5,-1,-1],"96":[3,5,-1,-1],"47":[3,5,-1,-1],"97":[3,5,-1,-1],"98":[3,5,-1,-1],"99":[3,5,-1,-1],"101":[3,5,-1,-1],"102":[3,5,-1,-1],"103":[3,5,-1,-1],"104":[3,5,-1,-1],"48":[3,5,-1,-1],"106":[3,5,-1,-1],"107":[3,5,-1,-1],"108":[3,5,-1,-1],"109":[3,5,-1,-1],"49":[3,5,-1,-1],"110":[3,5,-1,-1],"112":[3,5,-1,-1],"113":[3,5,-1,-1],"114":[3,5,-1,-1],"115":[3,5,-1,-1],"52":[3,5,-1,-1],"116":[3,5,-1,-1],"119":[3,5,-1,-1],"120":[3,5,-1,-1],"121":[3,5,-1,-1],"122":[3,5,-1,-1],"123":[3,5,-1,-1],"54":[3,5,-1,-1],"124":[3,5,-1,-1],"125":[3,5,-1,-1],"126":[3,5,-1,-1],"128":[3,5,-1,-1],"129":[3,5,-1,-1],"130":[3,5,-1,-1],"131":[3,5,-1,-1],"132":[3,5,-1,-1],"133":[3,5,-1,-1],"134":[3,5,-1,-1],"57":[3,5,-1,-1],"135":[3,5,-1,-1],"136":[3,5,-1,-1],"137":[3,5,-1,-1],"138":[3,5,-1,-1],"139":[3,5,-1,-1],"140":[3,5,-1,-1],"141":[3,5,-1,-1],"143":[3,5,-1,-1],"59":[3,5,-1,-1],"145":[3,5,-1,-1],"146":[3,5,-1,-1],"148":[3,5,-1,-1],"60":[3,5,-1,-1],"149":[3,5,-1,-1],"150":[3,5,-1,-1],"61":[3,5,-1,-1],"151":[3,5,-1,-1],"152":[3,5,-1,-1],"153":[3,5,-1,-1],"154":[3,5,-1,-1],"155":[3,5,-1,-1],"156":[3,5,-1,-1],"157":[3,5,-1,-1],"158":[3,5,-1,-1],"159":[3,5,-1,-1],"160":[3,5,-1,-1],"162":[3,5,-1,-1],"164":[3,5,-1,-1],"165":[3,5,-1,-1],"166":[3,5,-1,-1],"167":[3,5,-1,-1],"168":[3,5,-1,-1],"67":[3,5,-1,-1],"68":[3,5,-1,-1],"170":[3,5,-1,-1],"171":[3,5,-1,-1],"173":[3,5,-1,-1],"174":[3,5,-1,-1],"175":[3,5,-1,-1],"176":[3,5,-1,-1],"177":[3,5,-1,-1],"178":[3,5,-1,-1],"73":[3,5,-1,-1],"180":[3,5,-1,-1],"181":[3,5,-1,-1],"183":[3,5,-1,-1],"184":[3,5,-1,-1],"185":[3,5,-1,-1],"187":[3,5,-1,-1],"188":[3,5,-1,-1],"189":[3,5,-1,-1],"190":[3,5,-1,-1],"191":[3,5,-1,-1],"74":[3,5,-1,-1],"76":[3,5,-1,-1],"193":[3,5,-1,-1],"78":[3,5,-1,-1],"79":[3,5,-1,-1],"194":[3,5,-1,-1],"195":[3,5,-1,-1],"80":[3,5,-1,-1],"196":[3,5,-1,-1],"197":[3,5,-1,-1],"198":[3,5,-1,-1],"199":[3,5,-1,-1]},"5":{"210":[0,4,-1,-1],"212":[0,4,-1,-1],"207":[0,4,-1,-1],"209":[0,2,-1,-1],"211":[0,2,-1,-1],"214":[0,1,-1,-1],"215":[1,2,-1,-1],"216":[1,1,-1,-1],"217":[1,1,-1,-1],"218":[1,1,-1,-1],"213":[1,1,-1,-1],"219":[2,1,-1,-1],"220":[2,1,-1,-1],"85":[2,0,-1,-1],"86":[2,0,-1,-1],"5":[2,0,-1,-1],"44":[2,0,-1,-1],"87":[2,0,-1,-1],"6":[2,0,-1,-1],"88":[2,0,-1,-1],"89":[2,0,-1,-1],"45":[2,0,-1,-1],"90":[2,0,-1,-1],"91":[2,0,-1,-1],"92":[2,0,-1,-1],"93":[2,0,-1,-1],"94":[2,0,-1,-1],"95":[2,0,-1,-1],"96":[2,0,-1,-1],"46":[2,0,-1,-1],"47":[2,0,-1,-1],"97":[2,0,-1,-1],"98":[2,0,-1,-1],"99":[2,0,-1,-1],"100":[2,0,-1,-1],"101":[2,0,-1,-1],"102":[2,0,-1,-1],"103":[2,0,-1,-1],"7":[2,0,-1,-1],"104":[2,0,-1,-1],"8":[2,0,-1,-1],"105":[2,0,-1,-1],"48":[2,0,-1,-1],"106":[2,0,-1,-1],"107":[2,0,-1,-1],"108":[2,0,-1,-1],"109":[2,0,-1,-1],"9":[2,0,-1,-1],"49":[2,0,-1,-1],"110":[2,0,-1,-1],"50":[2,0,-1,-1],"10":[2,0,-1,-1],"51":[2,0,-1,-1],"111":[2,0,-1,-1],"112":[2,0,-1,-1],"113":[2,0,-1,-1],"114":[2,0,-1,-1],"115":[2,0,-1,-1],"11":[2,0,-1,-1],"52":[2,0,-1,-1],"12":[2,0,-1,-1],"116":[2,0,-1,-1],"117":[2,0,-1,-1],"118":[2,0,-1,-1],"119":[2,0,-1,-1],"120":[2,0,-1,-1],"13":[2,0,-1,-1],"121":[2,0,-1,-1],"122":[2,0,-1,-1],"123":[2,0,-1,-1],"54":[2,0,-1,-1],"124":[2,0,-1,-1],"125":[2,0,-1,-1],"126":[2,0,-1,-1],"127":[2,0,-1,-1],"55":[2,0,-1,-1],"128":[2,0,-1,-1],"129":[2,0,-1,-1],"130":[2,0,-1,-1],"131":[2,0,-1,-1],"132":[2,0,-1,-1],"15":[2,0,-1,-1],"16":[2,0,-1,-1],"133":[2,0,-1,-1],"134":[2,0,-1,-1],"57":[2,0,-1,-1],"135":[2,0,-1,-1],"136":[2,0,-1,-1],"137":[2,0,-1,-1],"138":[2,0,-1,-1],"17":[2,0,-1,-1],"139":[2,0,-1,-1],"18":[2,0,-1,-1],"140":[2,0,-1,-1],"19":[2,0,-1,-1],"20":[2,0,-1,-1],"141":[2,0,-1,-1],"142":[2,0,-1,-1],"143":[2,0,-1,-1],"144":[2,0,-1,-1],"59":[2,0,-1,-1],"21":[2,0,-1,-1],"22":[2,0,-1,-1],"145":[2,0,-1,-1],"146":[2,0,-1,-1],"147":[2,0,-1,-1],"148":[2,0,-1,-1],"60":[2,0,-1,-1],"149":[2,0,-1,-1],"150":[2,0,-1,-1],"61":[2,0,-1,-1],"151":[2,0,-1,-1],"81":[2,0,-1,-1],"23":[2,0,-1,-1],"152":[2,0,-1,-1],"24":[2,0,-1,-1],"153":[2,0,-1,-1],"154":[2,0,-1,-1],"155":[2,0,-1,-1],"156":[2,0,-1,-1],"157":[2,0,-1,-1],"158":[2,0,-1,-1],"63":[2,0,-1,-1],"159":[2,0,-1,-1],"160":[2,0,-1,-1],"82":[2,0,-1,-1],"161":[2,0,-1,-1],"162":[2,0,-1,-1],"25":[2,0,-1,-1],"163":[2,0,-1,-1],"26":[2,0,-1,-1],"164":[2,0,-1,-1],"64":[2,0,-1,-1],"165":[2,0,-1,-1],"65":[2,0,-1,-1],"166":[2,0,-1,-1],"167":[2,0,-1,-1],"168":[2,0,-1,-1],"66":[2,0,-1,-1],"67":[2,0,-1,-1],"169":[2,0,-1,-1],"68":[2,0,-1,-1],"27":[2,0,-1,-1],"170":[2,0,-1,-1],"171":[2,0,-1,-1],"69":[2,0,-1,-1],"28":[2,0,-1,-1],"172":[2,0,-1,-1],"29":[2,0,-1,-1],"173":[2,0,-1,-1],"70":[2,0,-1,-1],"83":[2,0,-1,-1],"31":[2,0,-1,-1],"174":[2,0,-1,-1],"175":[2,0,-1,-1],"176":[2,0,-1,-1],"177":[2,0,-1,-1],"71":[2,0,-1,-1],"178":[2,0,-1,-1],"73":[2,0,-1,-1],"179":[2,0,-1,-1],"180":[2,0,-1,-1],"181":[2,0,-1,-1],"4":[2,0,-1,-1],"182":[2,0,-1,-1],"183":[2,0,-1,-1],"184":[2,0,-1,-1],"32":[2,0,-1,-1],"185":[2,0,-1,-1],"186":[2,0,-1,-1],"187":[2,0,-1,-1],"33":[2,0,-1,-1],"84":[2,0,-1,-1],"34":[2,0,-1,-1],"188":[2,0,-1,-1],"189":[2,0,-1,-1],"190":[2,0,-1,-1],"36":[2,0,-1,-1],"191":[2,0,-1,-1],"74":[2,0,-1,-1],"192":[2,0,-1,-1],"76":[2,0,-1,-1],"193":[2,0,-1,-1],"37":[2,0,-1,-1],"77":[2,0,-1,-1],"78":[2,0,-1,-1],"79":[2,0,-1,-1],"194":[2,0,-1,-1],"195":[2,0,-1,-1],"38":[2,0,-1,-1],"80":[2,0,-1,-1],"39":[2,0,-1,-1],"196":[2,0,-1,-1],"197":[2,0,-1,-1],"198":[2,0,-1,-1],"40":[2,0,-1,-1],"199":[2,0,-1,-1],"41":[2,0,-1,-1],"43":[2,0,-1,-1]}},"reasons":[],"moves":{},"since":null};
+const HOUSE = "Commons";
+const WHO = "members";
+const COLS = ["++","+","0","−","−−"];
+const NAMES = ["STRONG ALLY","LEANS OUR WAY","NO POSITION","LEANS AGAINST","STRONG OPPONENT"];
+const CCOL = ["#1B7F3B","#7BC47F","#C3C8CF","#E58A86","#B80000"];
+const TXT = ["#fff","#1F3B22","#52575C","#5A1E1B","#fff"];
+const PARTY = {"Labour":["#E41C3E","Lab","L","#FFFFFF"],"Labour (Co-op)":["#E41C3E","Lab","L","#FFFFFF"],"Conservative":["#0087DC","Con","C","#FFFFFF"],"Liberal Democrat":["#FAA61A","LD","LD","#2B2F33"],"Scottish National Party":["#FDF38E","SNP","SNP","#2B2F33"],"Green Party":["#02A95B","Green","G","#FFFFFF"],"Reform UK":["#1EB8D0","Reform","R","#2B2F33"],"Plaid Cymru":["#008672","PC","PC","#FFFFFF"],"Democratic Unionist Party":["#D46A4C","DUP","DUP","#FFFFFF"],"Sinn Féin":["#326760","SF","SF","#FFFFFF"],"Social Democratic & Labour Party":["#2AA82C","SDLP","SDLP","#FFFFFF"],"Alliance":["#F6CB2F","Alliance","APNI","#2B2F33"],"Ulster Unionist Party":["#48A5EE","UUP","UUP","#2B2F33"],"Traditional Unionist Voice":["#201863","TUV","TUV","#FFFFFF"],"Your Party":["#FF3131","Your Party","YP","#FFFFFF"],"Restore Britain":["#051D3F","Restore","RB","#FFFFFF"],"Alba Party":["#005EB8","Alba","A","#FFFFFF"],"Workers Party of Britain":["#B90000","Workers","WP","#FFFFFF"],"Independent":["#DCDCDC","Ind","I","#2B2F33"],"Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Crossbench":["#8B8B8B","XB","XB","#FFFFFF"],"Non-affiliated":["#B9BEC4","Non-aff","NA","#2B2F33"],"Bishops":["#8B008B","Bishop","B","#FFFFFF"],"Lord Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Independent Ulster Unionist":["#7BA7C7","Ind UU","IUU","#2B2F33"]};
+const pinfo = p => PARTY[p] || ["#5B6770", p || "?", (p || "?").slice(0, 2), "#FFFFFF"];
+const pcol = p => pinfo(p)[0];
+const pshort = p => pinfo(p)[1];
+const ptag = p => { const x = pinfo(p), e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  return '<span class="ptag" style="background:' + x[0] + ';color:' + x[3] + '" title="' + e(p || "") + '">' + e(x[1]) + '</span>'; };
+
+const PORDER = ["Labour","Labour (Co-op)","Conservative","Liberal Democrat","Reform UK","Scottish National Party",
+  "Crossbench","Independent","Non-affiliated","Green Party","Democratic Unionist Party","Sinn Féin","Plaid Cymru","Bishops"];
+const byId = {}; DATA.members.forEach(m => byId[m.i] = m);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const areaSel = document.getElementById("area");
+let arrange = "stance";
+
+function rows(){ const p = DATA.placements[areaSel.value] || {};
+  return Object.keys(p).map(id => ({m: byId[id], ci: p[id][0]})).filter(r => r.m); }
+function areaName(){ return areaSel.options[areaSel.selectedIndex].text; }
+let seatCache = {};
+function seats(total){
+  if (seatCache[total]) return seatCache[total];
+  const R = Math.max(6, Math.ceil(total / 59)), r0 = 150, r1 = 470, cx = 500, cy = 520, pts = [];
+  const radii = []; for (let i = 0; i < R; i++) radii.push(r0 + (r1 - r0) * i / (R - 1));
+  const sum = radii.reduce((a, b) => a + b, 0);
+  const alloc = radii.map(r => Math.floor(total * r / sum));
+  let rem = total - alloc.reduce((a, b) => a + b, 0);
+  for (let i = R - 1; rem > 0; i = (i - 1 + R) % R) { alloc[i]++; rem--; }
+  radii.forEach((r, i) => { const n = alloc[i]; for (let k = 0; k < n; k++) {
+    const a = Math.PI - (n === 1 ? Math.PI / 2 : Math.PI * k / (n - 1));
+    pts.push({x: cx + r * Math.cos(a), y: cy - r * Math.sin(a), a: a}); } });
+  pts.sort((p, q) => q.a - p.a);
+  pts.r = Math.min(11, ((r1 - r0) / (R - 1)) * 0.42);
+  return seatCache[total] = pts;
+}
+const po = p => { const i = PORDER.indexOf(p); return i < 0 ? 99 : i; };
+function render(){
+  const rs = rows().sort((a, b) => a.ci - b.ci || po(a.m.p) - po(b.m.p) || a.m.n.localeCompare(b.m.n)), S = seats(rs.length);
+  const counts = [0, 0, 0, 0, 0], split = [{}, {}, {}, {}, {}];
+  rs.forEach(r => { counts[r.ci]++; split[r.ci][r.m.p] = (split[r.ci][r.m.p] || 0) + 1; });
+  const name = areaName();
+  document.getElementById("title").textContent = "Where " + WHO + " stand on " + name.charAt(0).toLowerCase() + name.slice(1);
+  document.getElementById("hemi").innerHTML = rs.map((r, i) => { const s = S[i]; if (!s) return "";
+    return '<circle data-id="' + r.m.i + '" cx="' + s.x.toFixed(1) + '" cy="' + s.y.toFixed(1) + '" r="' + S.r.toFixed(1) + '" fill="' +
+      (arrange === "party" ? pcol(r.m.p) : CCOL[r.ci]) + '"></circle>'; }).join("") +
+    '<text x="500" y="535" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" fill="#2B2F33">' + rs.length + " " + WHO + '</text>';
+  document.getElementById("b3").innerHTML = '<span style="color:' + CCOL[0] + '">' + (counts[0] + counts[1]) + ' with us</span>' +
+    '<span style="color:#8A9097">' + counts[2] + ' no position</span><span style="color:' + CCOL[4] + '">' + (counts[3] + counts[4]) + ' against</span>';
+  const total = rs.length || 1;
+  document.getElementById("tiles").innerHTML = counts.map((n, i) => {
+    const parts = Object.entries(split[i]).sort((a, b) => b[1] - a[1]);
+    return '<div class="tl"><div class="th" style="background:' + CCOL[i] + ';color:' + TXT[i] + '"><b>' + COLS[i] + '</b><small>' + NAMES[i] + '</small><strong>' + n +
+      '</strong><em>' + Math.round(100 * n / total) + '%</em></div><div class="pb">' +
+      parts.map(([p, v]) => '<i style="flex:' + v + ';background:' + pcol(p) + '"></i>').join("") + '</div><div class="pn">' +
+      (parts.length ? parts.slice(0, 5).map(([p, v]) => ptag(p) + v).join(" ") + (parts.length > 5 ? " · other " + parts.slice(5).reduce((a, b) => a + b[1], 0) : "") : "none") +
+      '</div></div>'; }).join("");
+  const seen = [...new Set(rs.map(r => r.m.p))].sort((a, b) => po(a) - po(b));
+  const pk = document.getElementById("pk");
+  pk.innerHTML = seen.map(p => '<span>' + ptag(p) + esc(p) + '</span>').join("");
+  pk.classList.toggle("on", arrange === "party");
+  history.replaceState(null, "", "#" + areaSel.value + (arrange === "party" ? "-party" : ""));
+}
+document.querySelectorAll(".sg2 button").forEach(b => b.onclick = () => {
+  arrange = b.dataset.arr; document.querySelectorAll(".sg2 button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+areaSel.onchange = render;
+const tip = document.getElementById("tip"), hemi = document.getElementById("hemi");
+hemi.addEventListener("mousemove", e => { const id = e.target.dataset && e.target.dataset.id; if (!id) { tip.style.display = "none"; return; }
+  const m = byId[id], ci = (DATA.placements[areaSel.value] || {})[id][0];
+  tip.innerHTML = '<b>' + esc(m.n) + '</b>' + esc(m.p) + ' · ' + esc(m.s) + '<br>' + COLS[ci] + ' ' + NAMES[ci].toLowerCase();
+  tip.style.display = "block"; tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px"; });
+hemi.addEventListener("mouseleave", () => tip.style.display = "none");
+
+/* Share: present, download, copy (the card is what gets shared) */
+const sh = document.getElementById("sh"), shareBtn = document.getElementById("sharebtn");
+shareBtn.onclick = e => { e.stopPropagation(); sh.classList.toggle("open"); shareBtn.setAttribute("aria-expanded", sh.classList.contains("open")); };
+document.addEventListener("click", e => { if (!sh.contains(e.target)) sh.classList.remove("open"); });
+function toast(t){ const el = document.getElementById("toast"); el.textContent = t; el.style.display = "block"; setTimeout(() => el.style.display = "none", 1800); }
+function fname(ext){ return "5ca-chamber-" + WHO.toLowerCase() + "-" + areaName().toLowerCase().replace(/[^a-z0-9]+/g, "-") + "." + ext; }
+function svgSource(){
+  /* A standalone picture: title, chamber, headline numbers, five columns. */
+  const counts = [0, 0, 0, 0, 0]; rows().forEach(r => counts[r.ci]++);
+  const t = esc(document.getElementById("title").textContent);
+  const body = hemi.innerHTML;
+  let tiles = "";
+  counts.forEach((n, i) => { const x = 40 + i * 188;
+    tiles += '<rect x="' + x + '" y="760" width="176" height="96" rx="12" fill="' + CCOL[i] + '"/>' +
+      '<text x="' + (x + 88) + '" y="792" text-anchor="middle" font-size="22" font-weight="900" fill="' + TXT[i] + '">' + COLS[i] + '</text>' +
+      '<text x="' + (x + 88) + '" y="840" text-anchor="middle" font-size="34" font-weight="900" fill="' + TXT[i] + '">' + n + '</text>'; });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900" font-family="Roboto, Arial, sans-serif">' +
+    '<rect width="1000" height="900" fill="#fff"/><text x="500" y="70" text-anchor="middle" font-size="44" font-weight="900" fill="#2B2F33">' + t + '</text>' +
+    '<g transform="translate(0,110)" stroke="#fff" stroke-width="1">' + body + '</g>' +
+    '<text x="500" y="725" text-anchor="middle" font-size="30" font-weight="900"><tspan fill="' + CCOL[0] + '">' + (counts[0] + counts[1]) + ' with us</tspan>' +
+    '<tspan fill="#8A9097" dx="40">' + counts[2] + ' no position</tspan><tspan fill="' + CCOL[4] + '" dx="40">' + (counts[3] + counts[4]) + ' against</tspan></text>' + tiles +
+    '<text x="500" y="885" text-anchor="middle" font-size="16" fill="#8A9097">CitizenGO · Parliamentary Monitor · 5CA, week of 16 November 2026</text></svg>';
+}
+function pngBlob(){ return new Promise(ok => { const img = new Image(); img.onload = () => {
+    const c = document.createElement("canvas"); c.width = 2000; c.height = 1800; const x = c.getContext("2d");
+    x.drawImage(img, 0, 0, 2000, 1800); c.toBlob(ok, "image/png"); };
+  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgSource()); }); }
+function save(blob, name){ const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
+function present(){
+  const box = document.getElementById("showin"), card = document.getElementById("chart");
+  box.innerHTML = '<div class="pt">' + esc(document.getElementById("title").textContent) + '</div>' + hemi.outerHTML.replace('id="hemi"', '') +
+    '<div class="b3">' + document.getElementById("b3").innerHTML + '</div>';
+  const s = document.getElementById("show"); s.classList.add("on"); s.setAttribute("aria-hidden", "false");
+  if (s.requestFullscreen) s.requestFullscreen().catch(() => {});
+}
+function closeShow(){ const s = document.getElementById("show"); s.classList.remove("on"); s.setAttribute("aria-hidden", "true");
+  if (document.fullscreenElement) document.exitFullscreen(); }
+document.getElementById("present").onclick = present;
+document.getElementById("close").onclick = closeShow;
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeShow(); });
+document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) closeShow(); });
+document.querySelectorAll(".menu button").forEach(b => b.onclick = async () => {
+  sh.classList.remove("open");
+  const act = b.dataset.act;
+  if (act === "present") return present();
+  if (act === "svg") return save(new Blob([svgSource()], {type: "image/svg+xml"}), fname("svg"));
+  if (act === "png") return save(await pngBlob(), fname("png"));
+  if (act === "copy") { try { await navigator.clipboard.write([new ClipboardItem({"image/png": pngBlob()})]); toast("Image copied"); }
+    catch (err) { save(await pngBlob(), fname("png")); toast("Copying images is blocked here, so it was downloaded"); } return; }
+  if (act === "link") { try { await navigator.clipboard.writeText(location.href); toast("Link copied"); } catch (err) { toast(location.href); } }
+});
+/* #<area>[-party] opens a view directly (Copy link). */
+(function(){ const h = location.hash.slice(1); if (!h) return; const [a, p] = h.split("-");
+  if ([...areaSel.options].some(o => o.value === a)) areaSel.value = a;
+  if (p === "party") { arrange = "party"; document.querySelectorAll(".sg2 button").forEach(x => x.classList.toggle("on", x.dataset.arr === "party")); } })();
+render();
+</script>
+</div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

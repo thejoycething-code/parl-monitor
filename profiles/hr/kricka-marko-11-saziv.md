@@ -1,6 +1,6 @@
 # Krička, Marko
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** SDP; as listed, not party at the vote, X6
 - **Constituency or region:** V. izborna jedinica
@@ -9,12 +9,18 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 22 September 2026 (Sabor; saziv 11; SDP; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** at least from 16 May 2024 to 20 June 2024 (saziv 11; SDP)
 - **Terms in the source:** saziv 11, SDP (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDP: 24 September 2026 to 30 September 2026 (the Sabor's transcripts, seen in debate 4 time(s))
+- SDP: 16 May 2024 to 28 October 2026 (the Sabor's transcripts, seen in debate 11 time(s))
 
 ## Votes on our ground (3)
 
@@ -26,8 +32,14 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Sep 2026 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
-| 21 Jun 2024 | for | SDP (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
-| 24 May 2024 | for | SDP (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
+| 21 Jun 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
+| 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
+
+## Committees and groups (2)
+
+- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za ljudska prava i prava nacionalnih manjina (Potpredsjednik).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

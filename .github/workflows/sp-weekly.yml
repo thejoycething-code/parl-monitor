@@ -1,15 +1,9 @@
 name: Holyrood weekly
 
 on:
-  schedule:
-    # Friday 06:00 UTC, retry 14:00. Holyrood sits Tuesday-Thursday, so
-    # Friday morning catches the week's questions, motions and divisions.
-    # Clear of the NI slots (Sat 06:00/14:00), the Sunday pull (01:00-15:00
-    # Sun) and the Monday publish (02:00-07:00 Mon). Two slots because the
-    # Actions scheduler drops slots (it lost a Sunday on 9-10 Aug); a pull
-    # with nothing attached needs no DST guard pair.
-    - cron: "0 6 * * 5"
-    - cron: "0 14 * * 5"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh sp-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
 
 # The same group as every workflow that commits state: two bots pushing the
@@ -101,6 +95,9 @@ jobs:
       # the right thing to act on.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -118,7 +115,10 @@ jobs:
         # One tar per day folder, only the folders whose content moved.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Pull roster, questions and motions
         run: python3 tools/sp_pull.py | tee /tmp/sp-pull.log
       - name: Harvest divisions and member votes
@@ -158,14 +158,18 @@ jobs:
         # not published state. Offline, no API calls; a sheet that places
         # nobody is deleted and the run says so.
         run: python3 tools/devolved_5ca.py --nation scotland | tee /tmp/sp-5ca.log
-      - name: Rebuild the MSP votes page with each member's record
+      - name: Rebuild Holyrood's vote page on the shared template
         if: always()
-        # Member profiles on our ground (Christopher, 2026-10-09: parity
-        # with Westminster): divisions with the signed 5CA reading, questions,
-        # motions, speeches and 5CA placement per area, offline from the store
-        # this run just refreshed (src/devolved_intel.py). Deployed with the
-        # partner site; committed below so the deploy finds it.
-        run: python3 tools/make_msp_votes.py | tee /tmp/sp-profiles.log
+        # sp-votes.html (src/uk_vote_pages.py), offline from the store this run
+        # just refreshed; the old msp-votes.html is gone (23 October 2026: Chris, 'Remove the partner vote trackers').
+        # Deployed with the partner site; committed below so the deploy finds it.
+        run: python3 tools/make_country_votes.py --country sp | tee /tmp/sp-profiles.log
+      - name: Secondary legislation (SSI on legislation.gov.uk)
+        # 23 October 2026 (Chris, "source the data where we are short"): the
+        # Scottish Statutory Instruments on our ground, with their making, laying and coming
+        # into force (src/secondary_leg_sources/sp.py). Never fatal.
+        if: always()
+        run: bash tools/secondary_leg_step.sh sp | tee /tmp/sp-secleg.log
       - name: Health summary
         # Gap lines lifted into the run summary so the Actions page answers
         # "did this week work" at a glance -- same reasoning as ni-weekly.
@@ -211,7 +215,7 @@ jobs:
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "bot@parl-monitor.invalid"
-          git add data/parl-monitor.db.json data/raw.json partner_site/msp-votes.html docs/msp-votes.html
+          git add data/parl-monitor.db.json data/raw.json partner_site/sp-votes.html
           git diff --cached --quiet || git commit -m "Holyrood weekly refresh $(date -u +%F)"
           # Retry: the rebase closes most of the race, but a push can
           # still lose one, and the store was ALREADY published above --

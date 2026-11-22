@@ -1,18 +1,19 @@
 # Tomás De Rementería Venegas
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `D-1124`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (29)
+## Votes on our ground (30)
 
-Recorded positions (29): “Afirmativo” 25, “En Contra” 2, “Abstención” 1, “No Vota” 1.
-By area (every vote): gender medicine and children: “Afirmativo” 2, “En Contra” 1; sex-based rights: “Afirmativo” 5, “Abstención” 1; parental rights and education: “Afirmativo” 17; marriage and family: “No Vota” 1; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+Recorded positions (30): “Afirmativo” 26, “En Contra” 2, “Abstención” 1, “No Vota” 1.
+By area (every vote): gender medicine and children: “Afirmativo” 2, “En Contra” 1; sex-based rights: “Afirmativo” 5, “Abstención” 1; parental rights and education: “Afirmativo” 17; free speech and civil liberties: “Afirmativo” 1; marriage and family: “No Vota” 1; prostitution and trafficking: “Afirmativo” 1, “En Contra” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -25,7 +26,7 @@ The latest 20:
 | 15 Nov 2024 | Abstención | not known (no militancia covers the day) | Boletín N° 17142-05 Indicación N° 8 de la diputada Ossandón Ximena Part 27 - Cap 02 - Prog 03 - Sub 24 - Item 03 Para incorporar un párrafo… | sex-based rights, tier 2 |
 | 15 Nov 2024 | Afirmativo | not known (no militancia covers the day) | Boletín N° 17142-05 Indicación N° 7 de la diputada González Marta Part 27 - Cap 02 - Prog 02 - Sub 24 - Item 08 Para incorporar en la asign… | sex-based rights, tier 2 |
 | 15 Nov 2024 | En Contra | not known (no militancia covers the day) | Boletín N° 17142-05 Indicación N° 19 del diputado Longton Andrés Part 50 - Cap 01 - Prog 03 - Sub 24 - Item 03 Con cargo a estos recursos,… | prostitution and trafficking, tier 2 |
-| 14 Nov 2024 | En Contra | not known (no militancia covers the day) | Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la partida 16, Ministerio de Salud… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
+| 14 Nov 2024 | En Contra | not known (no militancia covers the day) | Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la partida 16, Ministerio de Salud… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
 | 16 Oct 2024 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Artículo séptimo transitorio del texto propuesto por la Comisión de Educación, cuya votación separada ha sido solicitad… | parental rights and education |
 | 16 Oct 2024 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Artículo quinto transitorio del texto propuesto por la Comisión de Educación, cuya votación separada ha sido solicitada… | parental rights and education |
 | 16 Oct 2024 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Artículo tercero transitorio del texto propuesto por la Comisión de Educación, cuya votación separada ha sido solicitad… | parental rights and education |
@@ -39,7 +40,13 @@ The latest 20:
 | 16 Oct 2024 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Numeral 9) del artículo 1° del texto propuesto por la Comisión de Educación, cuya votación separada ha sido solicitada… | parental rights and education |
 | 16 Oct 2024 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Numeral 8) del artículo 1° del texto propuesto por la Comisión de Educación, cuya votación separada ha sido solicitada… | parental rights and education |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

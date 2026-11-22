@@ -1,6 +1,6 @@
 # De la Rosa García Juan Hugo
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `66/141`
@@ -8,7 +8,11 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 ## Length of service
 
 - **Terms in the source:** legislature 66 (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the legislatures the store has read from SITL only; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
@@ -18,6 +22,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 Recorded positions (8): “A favor” 8.
 By area (every vote): sex-based rights: “A favor” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 Every vote:
 

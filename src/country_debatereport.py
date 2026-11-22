@@ -41,6 +41,21 @@ WHAT IS DIFFERENT FROM THE UK, AND WHY
   an approval of the files as they are now (a sha256 of report.md and
   social.md): edit or regenerate after approving and the approval lapses.
 
+CANADA (22 October 2026, branch ca-debate-report). Canada's speeches are
+ca_speeches (tools/ca_hansard.py, tools/ca_senate_debates.py, committee
+evidence), not a chamber_store `<cc>_speeches` table, and Canada is NOT in
+src/country5ca.SPECS (its Sunday drafting would rewrite the hand-signed
+config/ca_stance.yaml). So Canada reads through src/ca_country_source.py:
+its speeches in the shared row shape, its divisions, positions and roster,
+and its stance entries, read-only. Bill numbers restart every session, so a
+Canadian bill is always '<parl>-<session>/<bill>' ('45-1/C-218', the form
+the Canadian debate packs use), never a bare 'C-218' (the 43rd Parliament's
+C-218 was sports betting). The record is Hansard's English edition (a member
+who spoke French is quoted in its official translation), so nothing waits
+for a translation. Its vote meanings come from src/ca_vote_meanings.py through
+src/vote_meanings.lookup_many, as every country's do. Its entries carry no
+per-entry signer; a confirmed one reads "signed in config/ca_stance.yaml".
+
 THE FOLDER, data/debate-reports/<cc>-<date>-<slug>/ (never inside a debate
 pack, so the Sunday Drive step never uploads an unapproved report):
 
@@ -61,6 +76,7 @@ import json
 import os
 import re
 
+from src import ca_country_source as cas
 from src import chamber_store as cs
 from src import country5ca as c5
 from src import country_clips as clips
@@ -80,8 +96,11 @@ X_LIMIT = 280
 X_LINK = 23                             # X counts any link as 23 characters
 SKIP_ROLES = ("interjection", "chair", "president", "voorzitter", "président")
 
-# Every country whose chamber collector stores speeches.
-COUNTRIES = tuple(cc for cc, feeds in cs.COUNTRIES.items() if "speeches" in feeds)
+# Every country whose chamber collector stores speeches, and Canada (its own
+# ca_speeches, read through src/ca_country_source.py).
+COUNTRIES = tuple(cc for cc, feeds in cs.COUNTRIES.items() if "speeches" in feeds) + (cas.CC,)
+# Countries whose record is already English: nothing to translate.
+ENGLISH_RECORD = (cas.CC,)
 
 SOURCES = {
     "nl": "Handelingen (Tweede Kamer open data)",
@@ -94,14 +113,30 @@ SOURCES = {
     "sk": "Textový prepis rozpravy (nrsr.sk)",
     "pl": "Sejm transcripts (api.sejm.gov.pl)",
     "br": "Câmara plenary speeches (camara.leg.br)",
+    # Parity package 11 (21 October 2026, branch speeches-questions).
+    "it": "Camera resoconti stenografici (camera.it)",
+    "pt": "Diário da Assembleia da República, I Série (debates.parlamento.pt)",
+    "ar": "Senate versiones taquigráficas (senado.gob.ar)",
+    "hu": "Országgyűlés speeches (the W-API's felszólalások)",
+    # Canada (22 October 2026, branch ca-debate-report).
+    "ca": "Hansard (ourcommons.ca), the Senate Debates (sencanada.ca) and committee evidence",
+    # Dominican Republic (13 November 2026, tools/do_chamber.py).
+    "do": "Cámara de Diputados Debates and Actas (diputadosrd.gob.do SIL)",
+    # Guatemala (19 November 2026, tools/gt_chamber.py).
+    "gt": "Diario de Sesiones of the Congreso (PDFs sent under LAIP request 727-2026)",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
-             "br": "Portuguese"}
+             "br": "Portuguese", "it": "Italian", "pt": "Portuguese", "ar": "Spanish",
+             "hu": "Hungarian", "ca": "English or French", "do": "Spanish",
+             "gt": "Spanish"}
 CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "fr": "Assemblée nationale", "be": "Chamber of Representatives",
             "hr": "Hrvatski sabor", "sk": "Národná rada", "pl": "Sejm",
-            "br": "Câmara dos Deputados"}
+            "br": "Câmara dos Deputados", "it": "Camera dei deputati",
+            "pt": "Assembleia da República", "ar": "Senado de la Nación", "hu": "Országgyűlés",
+            "ca": "House of Commons", "do": "Cámara de Diputados",
+            "gt": "Congreso de la República"}
 
 QUEUE_MARKER = "<!-- country-debate-report-translations v1 -->"
 PENDING = "[translation pending]"
@@ -124,6 +159,34 @@ _VERDICT_EXTRA = re.compile(r"\b(with us|onside|our ground's (?:friends|foes)|al
 
 
 # --- small helpers ---------------------------------------------------------------------
+
+class _CaSpec:
+    """Canada's answers to the Spec questions this module asks (the lobby
+    labels, the chambers, a position's side, a division's keys), from
+    src/ca_country_source.py: never a country5ca.SPECS entry."""
+    cc, name, chambers, labels = cas.CC, cas.NAME, cas.CHAMBERS, cas.LABELS
+    side = staticmethod(cas.side)
+    refs = staticmethod(cas.session_refs)
+
+
+def spec_of(cc):
+    """The country's Spec (src/country5ca.SPECS), Canada's own, or None."""
+    if cc == cas.CC:
+        return _CaSpec
+    return c5.SPECS.get(cc)
+
+
+def load_entries(cc, config_dir=None, conn=None):
+    """The stance entries {key: entry}: config/<cc>_stance.yaml through
+    src/country5ca, Canada's through its own source."""
+    if cc == cas.CC:
+        return cas.load(config_dir, conn)[0]
+    return c5.load(cc, config_dir)[0]
+
+
+def english_record(cc):
+    return cc in ENGLISH_RECORD
+
 
 def _loads(v):
     return clips._loads(v)
@@ -183,6 +246,8 @@ def normalise(rows):
 
 
 def from_store(conn, cc, date):
+    if cc == cas.CC:
+        return normalise(cas.speech_rows(conn, date=date))
     return normalise(clips.store_rows(conn, cc, date=date))
 
 
@@ -291,7 +356,7 @@ def verbatim(passage, source):
 # --- the votes ---------------------------------------------------------------------------
 
 def chamber_key(cc, label):
-    spec = c5.SPECS.get(cc)
+    spec = spec_of(cc)
     if not spec or not label:
         return None
     for k, v in spec.chambers.items():
@@ -354,6 +419,9 @@ def gather_votes(conn, cc, speakers, areas, date, item_ids=(), chamber=None, wl=
     speaker's member match ({speaker: (member_id or None, how)})."""
     from src import country_live as cl
     from src import vote_meanings as vm
+    if cc == cas.CC and conn is not None:
+        return ca_gather_votes(conn, speakers, areas, date, item_ids, chamber, limit,
+                               config_dir, title)
     if cc not in c5.SPECS or conn is None:
         return [], {}
     spec = c5.SPECS[cc]
@@ -400,6 +468,115 @@ def gather_votes(conn, cc, speakers, areas, date, item_ids=(), chamber=None, wl=
     return out, matches
 
 
+# --- Canada's votes (src/ca_country_source.py) ------------------------------------------------
+
+def ca_bill_divisions(conn, ids, divs=None):
+    """Every Canadian division on the bill: its key, or its session-qualified
+    bill ('45-1/C-218'), named in ids. A bare 'C-218' matches nothing."""
+    ids = {str(i) for i in ids if i}
+    out = []
+    for r in divs if divs is not None else cas.divisions(conn):
+        if r["key"] in ids or set(cas.session_refs(r)) & ids:
+            out.append(dict(r, kind=cas.vote_kind(r.get("question"))))
+    return out
+
+
+def ca_topic_divisions(conn, entries, areas, date, exclude, chamber=None, limit=TOPIC_VOTES, divs=None):
+    """The latest votes on the same areas, on or before the debate date, that
+    the stance file reads or the store marks tier 1: decisive first, never
+    procedure, never an entry marked as never placing (unanimous, procedural)."""
+    if not areas:
+        return []
+    got = []
+    for r in divs if divs is not None else cas.divisions(conn):
+        if r["key"] in exclude or (r.get("date") or "") > date:
+            continue
+        if chamber and str(r.get("chamber")) != str(chamber):
+            continue
+        e = entries.get(r["key"])
+        if e is None and r.get("tier") != 1:
+            continue
+        if e is not None and e.get("placeable") is False:
+            continue
+        own = c5.areas_of((e or {}).get("areas")) or c5.areas_of(r.get("areas"))
+        if not set(own) & set(areas):
+            continue
+        kind = cas.vote_kind(r.get("question"))
+        if kind == "procedural":
+            continue
+        got.append(dict(r, kind=kind))
+    got.sort(key=lambda r: (r["kind"] in dp.DECISIVE, r.get("date") or "", r["key"]), reverse=True)
+    picked = got[:limit]
+    picked.sort(key=lambda r: (r.get("date") or "", r["key"]), reverse=True)
+    return picked
+
+
+def ca_bill_ids(conn, title, areas, date, chamber, session=None, limit=TOPIC_VOTES, divs=None,
+                entries=None):
+    """The debated bill's session-qualified keys when the speeches did not name
+    one: a division of the same session whose bill title the debate's title
+    repeats (60% of its words)."""
+    ids = []
+    for d in ca_topic_divisions(conn, entries or {}, areas, date, set(), chamber, limit, divs):
+        if session and d.get("session") != session:
+            continue
+        if words_match(d, title):
+            ids += [x for x in cas.session_refs(d) if x not in ids]
+    return ids
+
+
+def ca_gather_votes(conn, speakers, areas, date, item_ids=(), chamber=None, limit=TOPIC_VOTES,
+                    config_dir=None, title=None):
+    """gather_votes for Canada: the same shape, from Canada's own tables."""
+    from src import country_live as cl
+    entries = load_entries(cas.CC, config_dir, conn)
+    roster = cas.roster(conn)
+    matches = {}
+    for s in speakers:
+        m, how = cl.match_member(roster, s["speaker"], s.get("party"), s.get("person_id"))
+        matches[s["speaker"]] = (str(m["member_id"]) if m else None, how, (m or {}).get("name"))
+    every = cas.divisions(conn)
+    ids = list(item_ids)
+    if not ids and title:
+        ids = ca_bill_ids(conn, title, areas, date, chamber, None, limit, every, entries)
+    bill = ca_bill_divisions(conn, ids, every) if ids else []
+    if len(bill) > MAX_BILL_VOTES:
+        bill.sort(key=lambda r: (r.get("kind") in dp.DECISIVE, r.get("date") or "", r["key"]), reverse=True)
+        bill = sorted(bill[:MAX_BILL_VOTES], key=lambda r: (r.get("date") or "", r["key"]))
+    bill_keys = {d["key"] for d in bill}
+    topic = ca_topic_divisions(conn, entries, areas, date, bill_keys, chamber, limit, every)
+    divs = [dict(d, on_bill=True) for d in bill] + [dict(d, on_bill=False) for d in topic]
+    wanted = {mid for mid, _, _ in matches.values() if mid}
+    from src import vote_meanings as vm
+    meanings = vm.lookup_many(conn, cas.CC, [d["key"] for d in divs], config_dir) if divs else {}
+    out = []
+    for d in divs:
+        pos = cas.positions(conn, d["key"])
+        out.append({
+            "key": d["key"], "date": d.get("date"), "chamber": d.get("chamber"),
+            "question": d.get("question") or "", "subject": d.get("subject") or "",
+            "result": d.get("result"), "kind": d["kind"], "on_bill": d["on_bill"],
+            "tally": dp.tally(_CaSpec, "en", d, pos), "split": dp.group_split(_CaSpec, "en", pos),
+            "meaning": meanings.get(d["key"]),   # src/ca_vote_meanings.py through vote_meanings
+            "in_scope": True,                # no sign-off scope rule: every vote shown is read
+            "derived": False,
+            "positions": {str(p["member_id"]): {"position": p["position"], "derived": False}
+                          for p in pos if str(p["member_id"]) in wanted},
+        })
+    return out, matches
+
+
+def ca_debate_ids(debate):
+    """The debated bill as the speeches name it, session-qualified
+    ('45-1/C-218'): Hansard prints the bill with each intervention."""
+    out = []
+    for r in debate.get("rows") or []:
+        ref = cas.bill_ref(r.get("session") or cas.session_of(r.get("doc_id")), r.get("bill_number"))
+        if ref and ref not in out:
+            out.append(ref)
+    return out
+
+
 # --- gathering -----------------------------------------------------------------------------
 
 def gather(cc, debate, date, conn=None, item_ids=(), pack=None, clip_folder=None, source="store",
@@ -409,6 +586,8 @@ def gather(cc, debate, date, conn=None, item_ids=(), pack=None, clip_folder=None
     areas = list(debate.get("areas") or [])
     ck = chamber_key(cc, debate.get("chamber"))
     ids = list(item_ids) + [i for i in (pack or {}).get("ids") or [] if i not in item_ids]
+    if cc == cas.CC:
+        ids += [i for i in ca_debate_ids(debate) if i not in ids]
     divs, matches = gather_votes(conn, cc, speakers, areas, date, ids, ck, wl,
                                  config_dir=config_dir, title=debate.get("title"))
     for s in speakers:
@@ -421,6 +600,7 @@ def gather(cc, debate, date, conn=None, item_ids=(), pack=None, clip_folder=None
         "urls": sorted({u for s in speakers for u in s["urls"]}),
         "speakers_on_ground": len(debate.get("speakers") or []),
         "speakers": speakers, "divisions": divs, "item_ids": ids,
+        "automatic": automatic_of(conn, cc, divs, config_dir),
         "pack": ({"folder": os.path.relpath(pack["_folder"], ROOT), "title": pack.get("title"),
                   "subject": pack.get("subject")} if pack else None),
         "clips": clip_info(cc, clip_folder),
@@ -467,7 +647,10 @@ def find_clip_pack(cc, date, debate_id, root=None):
 
 def translation_items(inp):
     """[(id, kind, who, original)]: the title, each speaker's passage and each
-    vote's question, in the order the report shows them."""
+    vote's question, in the order the report shows them. None for a record
+    already in English (Canada's Hansard)."""
+    if english_record(inp.get("cc")):
+        return []
     out = [(tid("title", inp["title"]), "title", "", inp["title"])]
     for s in inp["speakers"]:
         out.append((tid("passage", s["passage"]), "passage",
@@ -596,10 +779,37 @@ def read_queue(path, inp, translations, by="the free session judge"):
 
 # --- readings and placements ----------------------------------------------------------------
 
+AUTO_STATE = "automatic"
+AUTO_BY = "automatic verdict, not signed off"
+
+
+def automatic_of(conn, cc, divs, config_dir=None):
+    """{division key: {'side', 'basis', 'confidence', 'reason'}} of the Mac
+    Mini's AUTOMATIC verdicts for the divisions shown ({} on any failure or
+    without a store), kept in inputs.json so rendering needs no store.
+    (23 October 2026: Chris, 'Just go for the Mac Mini suggestions')"""
+    if conn is None:
+        return {}
+    try:
+        from src import vote_verdicts as vv
+        got = vv.automatic(conn, cc, config_dir) or {}
+    except Exception:                                   # noqa: BLE001
+        return {}
+    keys = {str(d["key"]) for d in divs}
+    return {k: {"side": v["side"], "basis": v.get("basis"), "confidence": v.get("confidence"),
+                "reason": v.get("reason")} for k, v in got.items() if k in keys}
+
+
 def readings(inp, entries):
-    """{key: {'state', 'yea', 'nay', 'by'}} for the divisions shown, and
-    whether the report may use placement words: every in-scope division
-    confirmed, and at least one."""
+    """{key: {'state', 'yea', 'nay', 'by', 'automatic'}} for the divisions
+    shown, and whether the report may use placement words: every in-scope
+    division confirmed or carrying an AUTOMATIC verdict, and at least one.
+    A division with no signed reading (none, a draft, unread, or never
+    drafted) takes the Mac Mini's automatic verdict (inputs' `automatic`) at
+    +1 / -1, labelled; a signed reading, or one signed as evidence only,
+    always wins (23 October 2026: Chris, 'Just go for the Mac Mini
+    suggestions')."""
+    auto = inp.get("automatic") or {}
     out = {}
     for d in inp["divisions"]:
         e = entries.get(d["key"])
@@ -609,24 +819,43 @@ def readings(inp, entries):
             # record on the same ground, shown, never read, never blocking.
             # The debated bill's own votes always need their reading.
             st = "not drafted"
-        rec = {"state": st, "yea": None, "nay": None, "by": None}
-        if st == "confirmed":
+        rec = {"state": st, "yea": None, "nay": None, "by": None, "automatic": False}
+        v = auto.get(str(d["key"]))
+        if st in r5.UNSIGNED + ("not drafted",) and v and v.get("side") in ("yes", "no"):
+            ours = 1 if v["side"] == "yes" else -1
+            rec.update({"state": AUTO_STATE, "yea": ours * r5.AUTO_VALUE, "nay": -ours * r5.AUTO_VALUE,
+                        "by": "{0} ({1}{2})".format(AUTO_BY, v.get("basis") or "?",
+                                                    ", " + v["confidence"] if v.get("confidence") else ""),
+                        "automatic": True})
+        elif st == "confirmed":
             rec["yea"], _ = r5.value(e, "yea")
             rec["nay"], _ = r5.value(e, "nay")
-            rec["by"] = "{0}, {1}".format(e.get("confirmed_by"), long_date(e.get("confirmed_on")))
+            rec["by"] = ("{0}, {1}".format(e.get("confirmed_by"), long_date(e.get("confirmed_on")))
+                         if e.get("confirmed_by") else
+                         # Canada's stance file signs in its own comments, not per entry.
+                         "the signer of config/{0}_stance.yaml".format(inp["cc"]))
         out[d["key"]] = rec
     scoped = [r for k, r in out.items() if r["state"] not in ("out of scope", "not drafted")]
-    signed = bool(scoped) and all(r["state"] == "confirmed" for r in scoped)
+    signed = bool(scoped) and all(r["state"] in ("confirmed", AUTO_STATE) for r in scoped)
     return out, signed
 
 
+def _read(r):
+    """Whether a reading carries values: confirmed, or automatic."""
+    return r.get("state") in ("confirmed", AUTO_STATE)
+
+
+def _star(r):
+    return "*" if r.get("automatic") else ""
+
+
 def side_of(cc, position):
-    spec = c5.SPECS.get(cc)
+    spec = spec_of(cc)
     return spec.side(position) if spec else None
 
 
 def position_word(cc, position):
-    spec = c5.SPECS.get(cc)
+    spec = spec_of(cc)
     return dp.position_word(spec, "en", position) if spec else (position or "?")
 
 
@@ -656,7 +885,7 @@ def contradiction(cc, votes, reading_of, read):
         if derived:
             continue
         r = reading_of.get(d["key"]) or {}
-        if r.get("state") != "confirmed":
+        if not _read(r):
             continue
         side = side_of(cc, pos)
         v = r.get(side) if side in ("yea", "nay") else None
@@ -725,6 +954,7 @@ def render_report(inp, entries, translations, reads=None):
     reads = {dp.fold(k): v for k, v in (reads or {}).items()}
     reading_of, signed = readings(inp, entries)
     n_conf = sum(1 for r in reading_of.values() if r["state"] == "confirmed")
+    n_auto = sum(1 for r in reading_of.values() if r.get("automatic"))
     n_scope = sum(1 for r in reading_of.values() if r["state"] not in ("out of scope", "not drafted"))
     country = dp.name_of(cc)
     chamber = chamber_label(inp)
@@ -749,6 +979,11 @@ def render_report(inp, entries, translations, reads=None):
                   "{0} of the {1} readings of the votes below are confirmed.".format(n_conf, n_scope),
                   cc, "none of the votes shown has one" if not n_scope else
                   "{0} of {1} still wait".format(n_scope - n_conf, n_scope)), ""]
+    elif n_auto:
+        L += ["> **{0} reading(s) confirmed, {1} AUTOMATIC.** Where no reading of a vote is "
+              "signed, the Mac Mini's automatic verdict from our settled positions stands in: "
+              "{2}, marked * (with us* / against us*), never signed off. A signed reading always "
+              "wins.".format(n_conf, n_auto, AUTO_BY), ""]
     else:
         L += ["> **Readings confirmed.** Every reading of the votes shown is signed by a named "
               "person; the placements below come from those readings only.", ""]
@@ -761,6 +996,9 @@ def render_report(inp, entries, translations, reads=None):
                                          if inp["urls"] else ""))
     if inp.get("pack"):
         L.append("**Debate pack:** {0}".format(inp["pack"]["folder"]))
+    if english_record(cc):
+        L.append("**Quotations:** from the record's English edition; a member who spoke in French "
+                 "is quoted in its official translation.")
     L.append("")
 
     # The lead: facts only, from the record.
@@ -796,8 +1034,9 @@ def render_report(inp, entries, translations, reads=None):
         L.append("")
         L.append("> {0}".format(s["passage"]))
         L.append("")
-        L.append(_tr_line(translations, "passage", s["passage"]))
-        L.append("")
+        if not english_record(cc):
+            L.append(_tr_line(translations, "passage", s["passage"]))
+            L.append("")
         if s.get("passage_url"):
             L.append("[The speech in the record]({0}) ({1} words{2}).".format(
                 s["passage_url"], s["words"], ", {0} turns".format(len(s["speech_ids"]))
@@ -814,7 +1053,10 @@ def render_report(inp, entries, translations, reads=None):
                     subject_bit(d), long_date(d.get("date")))
                 r = reading_of.get(d["key"]) or {}
                 side = side_of(cc, pos)
-                if signed and not derived and r.get("state") == "confirmed" and side in ("yea", "nay") \
+                if signed and not derived and r.get("automatic") and side in ("yea", "nay") \
+                        and stance_word(r.get(side)):
+                    line += ": {0}* ({1})".format(stance_word(r.get(side)), r["by"])
+                elif signed and not derived and r.get("state") == "confirmed" and side in ("yea", "nay") \
                         and stance_word(r.get(side)):
                     line += ": {0} (CitizenGO's reading, confirmed by {1})".format(
                         stance_word(r.get(side)), r["by"])
@@ -826,7 +1068,11 @@ def render_report(inp, entries, translations, reads=None):
         if signed:
             read = reads.get(dp.fold(s["speaker"]))
             kind, d, v = contradiction(cc, votes, reading_of, read) if read else (None, None, None)
-            if kind:
+            if kind and (reading_of.get(d["key"]) or {}).get("automatic"):
+                L.append("- Their words here were read as \"{0}\"; their vote on \"{1}\" was {2}* "
+                         "({3}): they sounded unlike their vote ({4}*).".format(
+                             read, dp.clip(d["question"], 80), stance_word(v), AUTO_BY, kind))
+            elif kind:
                 L.append("- Their words here were read as \"{0}\"; their confirmed vote on \"{1}\" "
                          "was {2}: they sounded unlike their vote ({3}).".format(
                              read, dp.clip(d["question"], 80), stance_word(v), kind))
@@ -841,8 +1087,9 @@ def render_report(inp, entries, translations, reads=None):
             L.append("")
             L.append("> {0}".format(d["question"]))
             L.append("")
-            L.append(_tr_line(translations, "vote", d["question"]))
-            L.append("")
+            if not english_record(cc):
+                L.append(_tr_line(translations, "vote", d["question"]))
+                L.append("")
             if subject_bit(d):
                 L.append("- On: {0}.".format(dp.clip(d["subject"], 200)))
             if d.get("tally") or d.get("result"):
@@ -851,15 +1098,22 @@ def render_report(inp, entries, translations, reads=None):
                 L.append("- By group: {0}.".format(d["split"]))
             m = d.get("meaning")
             if m and m.get("yes"):
-                yes_l, no_l = c5.SPECS[cc].labels if cc in c5.SPECS else ("Yes", "No")
+                yes_l, no_l = spec_of(cc).labels if spec_of(cc) else ("Yes", "No")
                 from src import vote_meanings as vm
                 L.append("- What the vote meant: **{0}** = {1}; **{2}** = {3} ({4}).".format(
                     yes_l, vm.lower_first(m["yes"]).rstrip("."), no_l,
                     vm.lower_first(m["no"]).rstrip("."), vm.source_text(m)))
             r = reading_of.get(d["key"]) or {}
-            if r.get("state") == "confirmed" and signed:
+            if r.get("automatic") and signed:
                 parts = []
-                for side, label in (("yea", c5.SPECS[cc].labels[0]), ("nay", c5.SPECS[cc].labels[1])):
+                for side, label in (("yea", spec_of(cc).labels[0]), ("nay", spec_of(cc).labels[1])):
+                    if stance_word(r.get(side)):
+                        parts.append("{0} was {1}*".format(label, stance_word(r.get(side))))
+                L.append("- CitizenGO's reading: AUTOMATIC VERDICT, NOT SIGNED OFF{0}: {1}.".format(
+                    r["by"][len(AUTO_BY):], "; ".join(parts)))
+            elif r.get("state") == "confirmed" and signed:
+                parts = []
+                for side, label in (("yea", spec_of(cc).labels[0]), ("nay", spec_of(cc).labels[1])):
                     if stance_word(r.get(side)):
                         parts.append("{0} was {1}".format(label, stance_word(r.get(side))))
                 L.append("- CitizenGO's reading (confirmed by {0}): {1}.".format(
@@ -886,10 +1140,11 @@ def render_report(inp, entries, translations, reads=None):
                 side = side_of(cc, pos)
                 v = r.get(side) if side in ("yea", "nay") else None
                 if v:
-                    (withus if v > 0 else against).append(s["speaker"])
+                    (withus if v > 0 else against).append(s["speaker"] + _star(r))
                     break
         L += ["## Where the speakers stand on the record", "",
-              "From their latest vote with a confirmed reading (derived group votes never count):", "",
+              "From their latest vote with a confirmed reading{0} (derived group votes never "
+              "count):".format(", or an automatic verdict (marked *, not signed off)" if n_auto else ""), "",
               "- Voted with us: {0}.".format(", ".join(withus) or "none"),
               "- Voted against us: {0}.".format(", ".join(against) or "none"), ""]
 
@@ -909,15 +1164,23 @@ def render_report(inp, entries, translations, reads=None):
     L += ["## Sources", ""]
     for u in inp["urls"]:
         L.append("- {0}: <{1}>".format(inp.get("source_name") or "record", u))
-    L += ["- Votes, tallies and group splits: the {0} store (data/parl-monitor.db); vote meanings "
-          "src/vote_meanings.py.".format(country), ""]
+    if english_record(cc):
+        L += ["- Votes, tallies and group splits: the {0} store (data/parl-monitor.db); readings "
+              "config/{1}_stance.yaml.".format(country, cc), ""]
+    else:
+        L += ["- Votes, tallies and group splits: the {0} store (data/parl-monitor.db); vote meanings "
+              "src/vote_meanings.py.".format(country), ""]
     L += ["---", "",
           "*Drafted by tools/country_debate_report.py from the record and fixed templates; no paid "
-          "AI. Quotations are the record's own words, verbatim, in the language spoken; "
-          "translations are marked with who made them. {0}*".format(
+          "AI. Quotations are the record's own words, verbatim, {1}. {0}*".format(
               "AWAITING SIGN-OFF: no verdicts." if not signed else
-              "Placements from confirmed readings only.")]
-    state = {"signed": signed, "readings_confirmed": n_conf, "readings_in_scope": n_scope,
+              "Placements from confirmed readings and automatic verdicts (marked *, not signed "
+              "off)." if n_auto else
+              "Placements from confirmed readings only.",
+              "from the record's English edition" if english_record(cc) else
+              "in the language spoken; translations are marked with who made them")]
+    state = {"signed": signed, "readings_confirmed": n_conf, "readings_automatic": n_auto,
+             "readings_in_scope": n_scope,
              "speakers": len(inp["speakers"]), "votes": len(inp["divisions"])}
     return "\n".join(L).rstrip() + "\n", state
 
@@ -945,6 +1208,10 @@ def render_social(inp, entries, translations):
         L += ["> DRAFT, AWAITING SIGN-OFF. These posts describe the debate and take no side: no "
               "reading of the votes is confirmed. Nothing here is posted by any tool; the {0} team "
               "writes the final post in {1}.".format(country, LANGUAGES.get(cc, "the country's language")), ""]
+    elif any(r.get("automatic") for r in reading_of.values()):
+        L += ["> DRAFT. Readings confirmed or AUTOMATIC (the Mac Mini's verdicts, not signed off); "
+              "still nothing here is posted by any tool. The {0} team "
+              "writes the final post in {1}.".format(country, LANGUAGES.get(cc, "its language")), ""]
     else:
         L += ["> DRAFT. Readings confirmed; still nothing here is posted by any tool. The {0} team "
               "writes the final post in {1}.".format(country, LANGUAGES.get(cc, "its language")), ""]
@@ -964,12 +1231,13 @@ def render_social(inp, entries, translations):
               country, chamber, dp.clip(subject, 120), day), ""]
     L += ["## Per-speaker posts", ""]
     for s in members:
-        text, _ = english(translations, "passage", s["passage"])
+        text, _ = (s["passage"], None) if english_record(cc) else english(translations, "passage", s["passage"])
         quote = dp.clip(text, 220) if text else PENDING
         post = "\"{0}\" {1} ({2}), {3}, {4}. [ACTION LINK]".format(
             quote, s["speaker"], s["party"] or "?", chamber, day)
-        L += ["### {0} ({1})".format(s["speaker"], s["party"] or "?"), "", post, "",
-              "Original ({0}): \"{1}\"".format(LANGUAGES.get(cc, "source"), dp.clip(s["passage"], 300)), ""]
+        L += ["### {0} ({1})".format(s["speaker"], s["party"] or "?"), "", post, ""]
+        if not english_record(cc):
+            L += ["Original ({0}): \"{1}\"".format(LANGUAGES.get(cc, "source"), dp.clip(s["passage"], 300)), ""]
         mine = [f for f in (inp.get("clips") or {}).get("files") or []
                 if clips.name_slug(s["speaker"]) in f]
         if mine:
@@ -979,7 +1247,7 @@ def render_social(inp, entries, translations):
               country, chamber, dp.clip(subject, 100), day, len(members))]
     n = 2
     for s in members[:6]:
-        text, _ = english(translations, "passage", s["passage"])
+        text, _ = (s["passage"], None) if english_record(cc) else english(translations, "passage", s["passage"])
         L.append("{0}/ {1} ({2}): \"{3}\"".format(n, s["speaker"], s["party"] or "?",
                                                   dp.clip(text, 200) if text else PENDING))
         n += 1
@@ -1033,7 +1301,14 @@ def checks(inp, report_md, social_md, state, translations, social_state=None):
             problems.append("the report is not marked awaiting sign-off")
     if social_state and social_state.get("lead_x", 0) > X_LIMIT:
         problems.append("the X lead post is {0} characters".format(social_state["lead_x"]))
-    if "—" in report_md or "—" in social_md:
+    if english_record(inp.get("cc")):
+        # The record's own words (quotations, its title: 'Cloverdale—Langley
+        # City') keep their dashes; our own text may not have one.
+        dashed = any("—" in strip_quoted(md).replace(inp.get("title") or "", "")
+                     for md in (report_md, social_md))
+    else:
+        dashed = "—" in report_md or "—" in social_md
+    if dashed:
         problems.append("an em dash in the text (from a translation or the record's title)")
     return problems
 

@@ -1,0 +1,53 @@
+# Van de Velde Robert
+
+Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Belgium members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `01239`
+
+## Length of service
+
+- **Terms in the source:** legislature 52; legislature 54 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (60)
+
+Recorded positions (60): “yes” 33, “no” 25, “abstain” 2.
+By area (every vote): abortion: “no” 10, “yes” 4; assisted dying: “yes” 3, “no” 1; gender medicine and children: “no” 4, “abstain” 1; sex-based rights: “no” 4, “yes” 2, “abstain” 1; parental rights and education: “yes” 1; free speech and civil liberties: “yes” 1; marriage and family: “yes” 18, “no” 5; prostitution and trafficking: “yes” 2; organ donation: “no” 5, “yes” 2, “abstain” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 14 Nov 2018 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot instemming met het samenwerkingsakkoord van 23 augustus 2018 tussen de Federale Staat, de Vlaamse Gemeenschap, de Franse Ge…](https://www.lachambre.be/doc/PCRI/html/54/ip254x.html) | marriage and family |
+| 18 Oct 2018 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 19 december 2008 inzake het verkrijgen en het gebruik van menselijk lichaamsmateriaal met het oog…](https://www.lachambre.be/doc/PCRI/html/54/ip251x.html) | organ donation |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikelen 350 en 351 van het Strafwetbo…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 4 Oct 2018 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel betreffende de vrijwillige zwangerschapsafbreking, tot opheffing van de artikele…](https://www.lachambre.be/doc/PCRI/html/54/ip246x.html) | abortion |
+| 20 Jul 2017 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende de implementatie, de monitoring en de opvolging van duurzame ontwikkelingsdoelen met betrekking tot de r…](https://www.lachambre.be/doc/PCRI/html/54/ip182x.html) | abortion |
+| 13 Jul 2017 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Gerechtelijk Wetboek, de wet van 15 december 1980 betreffende de t…](https://www.lachambre.be/doc/PCRI/html/54/ip180x.html) | marriage and family |
+| 13 Jul 2017 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Gerechtelijk Wetboek, de wet van 15…](https://www.lachambre.be/doc/PCRI/html/54/ip180x.html) | marriage and family |
+| 8 Jun 2017 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor de Volksgezondheid, het Leefmilieu en de Maatschappelijke Hernieuwing van het wetsvoorstel t…](https://www.lachambre.be/doc/PCRI/html/54/ip172x.html) | abortion |
+| 24 May 2017 | abstain | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpassing van de registratie van he…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
+| 24 May 2017 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
+| 24 May 2017 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
+
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

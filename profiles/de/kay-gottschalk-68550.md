@@ -1,6 +1,6 @@
 # Kay Gottschalk
 
-Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Germany members](index.md).
+Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Germany members](index.md).
 
 - **Party:** AfD; the Fraktion at the member's latest recorded vote, X6
 - **Constituency or region:** 110 - Viersen
@@ -9,25 +9,53 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68550`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “no” 2, “abstain” 1, “yes” 1.
-By area (every vote): abortion: “no” 2; free speech and civil liberties: “yes” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (5): “no” 4, “yes” 1.
+By area (every vote): abortion: “no” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 3, against it 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
+| 12 Nov 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
+| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
+| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Dec 2025 | [Keine digitale Überwachung - Gegen jede Form einer Chatkontrolle](https://dip.bundestag.de/vorgang/-/329373) | 329373 | Antrag: named on the cover with the Fraktion | free speech and civil liberties, **watched** |
+| 24 Jun 2025 | [Familien entlasten - Das Ehegattensplitting zu einer umfassenden Familienförderung umbauen](https://dip.bundestag.de/vorgang/-/322836) | 322836 | Antrag: named on the cover with the Fraktion | marriage and family |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 
 ## Committees and groups (3)
 
 - **Committees:** Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung (stellvertretendes Mitglied); Finanzen (Obmann; ordentliches Mitglied); Gremium gemäß § 80 des Zollfahndungsdienstgesetzes (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beratendes Mitglied des Aufsichtsrates, ehrenamtlich (ab 07.04.2025), Tauroggen Holding GmbH |  |  |  |
+|  | Mitglied des Beirates, Versicherungsombudsmann e.V. |  |  |  |
+|  | Mitglied des Haushaltskontroll- und Prüfungsausschusses, Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) |  |  |  |
+|  | Mitglied des Verwaltungsrates, Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 11 February 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

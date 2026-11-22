@@ -1,5 +1,13 @@
 name: Deploy tracker
 
+# THE MAC MINI IS PRIMARY; THIS IS THE MANUAL FALLBACK (22 October 2026:
+# Chris, "go ahead with 1-3" -- repo going private, Actions minutes). The
+# deploy runs on the Mini as tools/mini_run.sh deploy-tracker (by hand, and
+# queued by jobs/monday-publish.after.sh after the Monday publish), where the
+# suite costs no Actions minutes; here it took 15-35 of every run's minutes.
+# Dispatch this only when the Mini cannot deploy. Both run the same script,
+# jobs/deploy-tracker.sh.
+#
 # Sign-off to site in minutes, not on Monday (Christopher, 2026-09-07:
 # "Build the deploy tracker workflow").
 #
@@ -7,8 +15,8 @@ name: Deploy tracker
 # On the day of a division that is three days late: the verdict is signed
 # in config/vote_tracker.yaml on Friday afternoon, and the supporter emails
 # that name MPs go out the same day, so the pages they link to must carry
-# the vote by then. Flip signed_off, drop `upcoming: true`, push, dispatch
-# this.
+# the vote by then. Flip signed_off, drop `upcoming: true`, push, and run
+# the deploy on the Mini (docs/mac-mini.md, "Deploy tracker on the Mini").
 #
 # READS the store (the roster and the ledger the tracker is built from) and
 # never writes it: no --push, no sidecar. It joins the state lock anyway so
@@ -18,8 +26,17 @@ name: Deploy tracker
 # tests check -- debate windows that overlap or leave a gap, an issue with
 # no board row, a division id the archive lacks -- so nothing deploys past
 # a red suite.
+
 on:
   workflow_dispatch:
+    inputs:
+      # A cheap fallback (22 October 2026): when the Mini has already run the
+      # suite on this commit and only its deploy failed, skip the gate here
+      # (15-35 runner minutes). Off by default: the suite still gates.
+      skip_suite:
+        description: "Skip the test gate (only after the Mini ran the suite on this commit)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,6 +45,11 @@ defaults:
   run:
     shell: bash -eo pipefail {0}
 
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+env:
+  TRACKER_COUNTRIES: all
+
 concurrency:
   group: parl-monitor-state
   cancel-in-progress: false
@@ -35,81 +57,72 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # 45, not 20 (19 October 2026): the suite passed 7,400 tests and its gate
+    # alone took over 15 minutes on a runner, so the job hit 20 and was
+    # cancelled before deploying -- the Monday 19 October deploy and the next
+    # one too. The site had not been redeployed since 7 October.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive. The raw archive outgrew the
+      # runner's free disk (23 October 2026: "No space left on device" in
+      # raw_state.py's pull), and this job freed it inline; the step is shared
+      # by every workflow that pulls the store since (24 October 2026:
+      # mx-weekly GitHub half ran out of disk). Python and Node (npx vercel)
+      # stay. Its pages read old folders (member-photos, the division and
+      # Hansard payloads), so its pull names them rather than taking the
+      # whole archive (RAW_PULL_ARGS below; 24 October 2026: Chris, "Apply
+      # all these fixes").
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml pypdf==6.14.2
+        # pytest + pytest-xdist run the test gate in parallel (20 October 2026).
+        # Installed even with skip_suite: a few seconds, and one install line.
+        run: pip install pyyaml pypdf==6.14.2 pytest==8.4.2 pytest-xdist==3.8.0
       - name: Fetch the store
         id: fetch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/db_state.py --pull
-      - name: Fetch the raw archive
-        # One tar per day folder, only the folders whose content moved.
+      - name: Build, test, deploy, publish the raw archive
+        # The job script is shared with the Mac Mini (jobs/deploy-tracker.sh):
+        # the raw archive pull, the tracker and country pages, the suite as the
+        # gate (after the build, so it tests what ships), the site's Blob
+        # inputs, the packs and briefs pages, the member photos, the sidebar
+        # wrap, the Vercel deploy and the raw archive push, in that order.
         env:
+          # The script's raw pull, never the whole archive, which outgrows a
+          # runner's disk (24 October 2026: Chris, "Apply all these fixes"):
+          # the recent day folders; member-photos (the cards); the suite's
+          # fixture folders (2026-08-01, 2026-09-03, eu-probe-2026-09-01); and
+          # from every older folder only the UK history the pages glob (the
+          # division payloads for the vote counts, Hansard, questions, EDMs)
+          # and the suite's committee, Holyrood and Senedd fixtures.
+          RAW_PULL_ARGS: "--since-days 1 --include member-photos,2026-08-01,2026-09-03,eu-probe-2026-09-01 --feeds hansard_,pq_,edm_,division_,hansard-division_,committee_,holyrood_,senedd_"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
-      - name: Build the tracker
-        run: |
-          python3 tools/make_vote_tracker.py | tee /tmp/tracker.log
-          { echo "## Deploy tracker"; echo '```'; cat /tmp/tracker.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-      - name: Test gate
-        # AFTER the build (29 Sept 2026). It ran first, so it tested the page
-        # as last COMMITTED: on 29 Sept the 07:50 page, which predated the
-        # Canada session's 2010-15 re-fetch and the MemberId -1 fix, kept it
-        # red, and a red gate blocked the only step that rebuilds the page --
-        # run 36572462901. Now it tests exactly what is about to ship, and a
-        # red gate still stops the deploy and the commit that follow.
-        # NOT `| tail -3` (18 Sept 2026): unittest writes its verdict to stderr
-        # while the tests' own prints buffer on stdout, so the pipe's last
-        # three lines were "members: 1 MPs + 0 peers" and the failure that
-        # stopped a deploy was nowhere in the log. Keep the whole log; on red,
-        # show the failing tests and their assertions.
-        run: |
-          set +e
-          python3 -m unittest discover -s tests -q > /tmp/suite.log 2>&1
-          rc=$?
-          grep -E "^Ran [0-9]+ tests|^OK|^FAILED" /tmp/suite.log | tail -2
-          if [ $rc -ne 0 ]; then
-            echo "::error::test gate red"
-            grep -nE "^(FAIL|ERROR): |^[A-Za-z]*Error: |^AssertionError|^ +File \"/home/runner/work/parl-monitor/parl-monitor/(tests|tools|src)/" /tmp/suite.log | head -60
-            { echo "## Test gate RED"; echo '```'; grep -E "^(FAIL|ERROR): " /tmp/suite.log | head -20; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-            exit $rc
-          fi
-      - name: Deploy partner site
-        env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: team_rpnwoDBcJ5Wz1K5P8UCTGY2k
           VERCEL_PROJECT_ID: prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr
+          SKIP_SUITE: ${{ inputs.skip_suite }}
         run: |
-          if [ -z "$VERCEL_TOKEN" ]; then
-            echo "VERCEL_TOKEN secret not set - partner site deploy skipped"
-            exit 1
-          fi
-          # Vercel prints its labelled lines (Inspect, Production) to STDERR;
-          # the first run deployed fine and then failed on an empty grep of
-          # a stdout-only log under pipefail (2026-09-07). Capture both, and
-          # never let the summary line fail a deploy that happened.
-          npx --yes vercel@latest deploy partner_site --prod --yes --token "$VERCEL_TOKEN" 2>&1 | tee /tmp/deploy.log
-          { grep -E "Production" /tmp/deploy.log | tail -1 || echo "deployed (see log)"; } >> "$GITHUB_STEP_SUMMARY"
-      - name: Publish the raw archive
-        # A division payload fetched for a newly configured id lands here.
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --push
+          bash jobs/deploy-tracker.sh 2>&1 | tee /tmp/deploy-tracker.log
+          { echo "## Deploy tracker"; echo '```'; tail -40 /tmp/deploy-tracker.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit the rebuilt pages
         # The tracker pages and the raw sidecar. Never the store: this workflow
         # does not publish it.
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "bot@parl-monitor.invalid"
-          git add data/raw.json docs/mp-votes.html partner_site/mp-votes.html 2>/dev/null || true
+          git add data/raw.json partner_site/uk-votes.html partner_site/sp-votes.html partner_site/sd-votes.html partner_site/ni-votes.html partner_site/eu-votes.html partner_site/de-votes.html partner_site/us-votes.html partner_site/ie-votes.html partner_site/au-votes.html 2>/dev/null || true
+          # Onside choices and requests made on the site (debate packs items 1 and 2).
+          git add data/packs/*/checklist.md data/packs/*/site-inputs.json data/packs/*/votes.json 2>/dev/null || true
+          # Each country's tracker snapshot, so "What changed since last Monday"
+          # has last week to compare with (21 October 2026).
+          git add data/tracker/countries 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Deploy tracker: $(date -u +%FT%H:%MZ)"
           # Hardened (docs/mac-mini-runner.md, step 4): six tries with longer,
           # jittered waits, and never retry while stuck mid-rebase.

@@ -21,7 +21,11 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-EU day sweep}"
 LOGS="${EU_SWEEP_LOGS:-/tmp}"
 
-python3 tools/raw_state.py --pull || exit 1
+# RAW_PULL_ARGS narrows the pull on a GitHub runner, where the whole
+# archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
+# "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
+# and pulls it all.
+python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 
 ARGS=()
 [ -n "${EU_SWEEP_SINCE:-}" ] && ARGS+=(--since "$EU_SWEEP_SINCE")

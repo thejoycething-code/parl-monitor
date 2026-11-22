@@ -132,12 +132,24 @@ class Base(unittest.TestCase):
 class QualifyTests(unittest.TestCase):
     def test_every_qualifying_country_has_a_speech_collector(self):
         for cc in cl.QUALIFYING:
+            if cc in cl.OWN_READERS:
+                # Read through its own adapter (Ireland: src/ie_live.py).
+                self.assertTrue(callable(cl.collector(cc).speeches), cc)
+                continue
             self.assertIn("speeches", cs.COUNTRIES[cc], cc)
             self.assertTrue(os.path.exists(os.path.join(ROOT, "tools", cc + "_chamber.py")))
             self.assertIn(cc, c5.SPECS)
 
+    def test_live_read_only_where_votes_can_be_read(self):
+        self.assertEqual(set(cl.LIVE_READ), {cc for cc in cl.QUALIFYING if cc in c5.SPECS})
+        self.assertIn("ie", cl.QUALIFYING)
+        self.assertNotIn("ie", cl.LIVE_READ)
+        self.assertIn("it", cl.LIVE_READ)
+
     def test_austria_and_question_only_countries_do_not(self):
-        for cc in ("at", "pl", "br", "pt"):
+        # Canada qualifies on its Senate since 22 October 2026 (tests/test_ca_live.py),
+        # Brazil on its Senate's shorthand notes since 29 October (tests/test_br_live.py).
+        for cc in ("at", "pl", "pt", "de", "eu"):
             self.assertNotIn(cc, cl.QUALIFYING)
             self.assertIn(cc, cl.NOT_QUALIFYING)
         with self.assertRaises(ValueError):
@@ -193,6 +205,57 @@ class DebateTodayTests(Base):
         text, _, _ = cl.day("fr", DAY, None, self.db, log=QUIET, fetch=lambda run: None)
         self.assertIn("KEY DEBATE: fr | none (agenda names a watched point: Aide à mourir (suite)",
                       text)
+
+
+class FeedTests(Base):
+    """21 October 2026: the 16:45 read kept in data/debate-today/<cc>.json
+    (a committed file, never the store) for the country's debate-today.json."""
+
+    def feed_dir(self):
+        return os.path.join(self.tmp.name, "debate-today")
+
+    def test_record_names_no_member(self):
+        read = cl.day_read("fr", DAY, None, self.db, key=4, log=QUIET, fetch=fake_fetch())
+        rec = cl.feed_record("fr", DAY, read, key=4, read_at="2026-10-14T16:45")
+        self.assertEqual((rec["cc"], rec["date"], rec["documents"], rec["published"]),
+                         ("fr", DAY, 1, True))
+        self.assertEqual(rec["key"]["title"], TITLE)
+        self.assertEqual(rec["key"]["speakers"], 4)
+        self.assertEqual(rec["key"]["areas"], [2])
+        self.assertIsNone(rec["agenda"])                     # not collected in this store
+        dumped = json.dumps(rec, ensure_ascii=False)
+        for _ref, name, _grp in MEMBERS:
+            self.assertNotIn(name, dumped)
+        for _sp, _pid, _party, words in SPEECHES:
+            self.assertNotIn(words, dumped)
+
+    def test_write_and_keep_a_better_read(self):
+        before = os.path.getmtime(self.db), os.path.getsize(self.db)
+        read = cl.day_read("fr", DAY, None, self.db, key=4, log=QUIET, fetch=fake_fetch())
+        path = cl.write_feed(cl.feed_record("fr", DAY, read, key=4), self.feed_dir())
+        self.assertEqual(path, os.path.join(self.feed_dir(), "fr.json"))
+        self.assertEqual(cl.load_feed("fr", self.feed_dir())["key"]["title"], TITLE)
+        # A later read of the same day that found nothing keeps the earlier one.
+        empty = cl.day_read("fr", DAY, None, self.db, log=QUIET, fetch=lambda run: None)
+        self.assertIsNone(cl.write_feed(cl.feed_record("fr", DAY, empty), self.feed_dir()))
+        self.assertEqual(cl.load_feed("fr", self.feed_dir())["documents"], 1)
+        # The next day's empty read replaces it.
+        self.assertIsNotNone(cl.write_feed(cl.feed_record("fr", "2026-10-15", empty),
+                                           self.feed_dir()))
+        self.assertIsNone(cl.load_feed("fr", self.feed_dir())["key"])
+        self.assertEqual(before, (os.path.getmtime(self.db), os.path.getsize(self.db)))
+
+    def test_tool_write_flag(self):
+        tool = _load("country_debate_today")
+        out = io.StringIO()
+        with mock.patch.object(cl, "read_day", lambda *a, **k: ([], 0, ["source did not answer"])), \
+                contextlib.redirect_stdout(out):
+            rc = tool.main(["fr", "--date", DAY, "--db", self.db, "--write", "--feed-dir",
+                            self.feed_dir(), "--quiet"])
+        self.assertEqual(rc, 2)
+        self.assertIn("feed: ", out.getvalue())
+        rec = cl.load_feed("fr", self.feed_dir())
+        self.assertEqual((rec["documents"], rec["gaps"]), (0, ["source did not answer"]))
 
 
 class LiveTests(Base):

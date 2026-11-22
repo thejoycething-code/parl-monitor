@@ -1,0 +1,6458 @@
+[
+ {
+  "id": 2427,
+  "number": "74",
+  "time": "14:15",
+  "title": "Closure motion",
+  "ayes": [
+   [
+    "163",
+    "Stephen Timms",
+    "Lab",
+    "East Ham"
+   ],
+   [
+    "177",
+    "Gareth Thomas",
+    "Lab",
+    "Harrow West"
+   ],
+   [
+    "178",
+    "John McDonnell",
+    "Lab",
+    "Hayes and Harlington"
+   ],
+   [
+    "221",
+    "Dan Norris",
+    "Ind",
+    "North East Somerset and Hanham"
+   ],
+   [
+    "227",
+    "Andrew George",
+    "LD",
+    "St Ives"
+   ],
+   [
+    "373",
+    "David Davis",
+    "Con",
+    "Goole and Pocklington"
+   ],
+   [
+    "413",
+    "Hilary Benn",
+    "Lab",
+    "Leeds South"
+   ],
+   [
+    "415",
+    "Fabian Hamilton",
+    "Lab",
+    "Leeds North East"
+   ],
+   [
+    "420",
+    "Yvette Cooper",
+    "Lab",
+    "Pontefract, Castleford and Knottingley"
+   ],
+   [
+    "483",
+    "Maria Eagle",
+    "Lab",
+    "Liverpool Garston"
+   ],
+   [
+    "529",
+    "Alan Campbell",
+    "Lab",
+    "Tynemouth"
+   ],
+   [
+    "632",
+    "Douglas Alexander",
+    "Lab",
+    "Lothian East"
+   ],
+   [
+    "1171",
+    "Liam Byrne",
+    "Lab",
+    "Birmingham Hodge Hill and Solihull North"
+   ],
+   [
+    "1211",
+    "Andrew Mitchell",
+    "Con",
+    "Sutton Coldfield"
+   ],
+   [
+    "1383",
+    "Mark Tami",
+    "Lab",
+    "Alyn and Deeside"
+   ],
+   [
+    "1442",
+    "Alistair Carmichael",
+    "LD",
+    "Orkney and Shetland"
+   ],
+   [
+    "1491",
+    "Kerry McCarthy",
+    "Lab",
+    "Bristol East"
+   ],
+   [
+    "1510",
+    "Ed Miliband",
+    "Lab",
+    "Doncaster North"
+   ],
+   [
+    "1516",
+    "Andy Slaughter",
+    "Lab",
+    "Hammersmith and Chiswick"
+   ],
+   [
+    "1533",
+    "Diana Johnson",
+    "Lab",
+    "Kingston upon Hull North and Cottingham"
+   ],
+   [
+    "1548",
+    "Jessica Morden",
+    "Lab",
+    "Newport East"
+   ],
+   [
+    "1572",
+    "Jeremy Hunt",
+    "Con",
+    "Godalming and Ash"
+   ],
+   [
+    "1587",
+    "Pat McFadden",
+    "Lab",
+    "Wolverhampton South East"
+   ],
+   [
+    "3909",
+    "Pamela Nash",
+    "Lab",
+    "Motherwell, Wishaw and Carluke"
+   ],
+   [
+    "3928",
+    "Nick Smith",
+    "Lab",
+    "Blaenau Gwent and Rhymney"
+   ],
+   [
+    "3935",
+    "Mel Stride",
+    "Con",
+    "Central Devon"
+   ],
+   [
+    "3952",
+    "Toby Perkins",
+    "Lab",
+    "Chesterfield"
+   ],
+   [
+    "3966",
+    "Ian Murray",
+    "Lab",
+    "Edinburgh South"
+   ],
+   [
+    "4026",
+    "Liz Kendall",
+    "Lab",
+    "Leicester West"
+   ],
+   [
+    "4030",
+    "Karl Turner",
+    "Ind",
+    "Kingston upon Hull East"
+   ],
+   [
+    "4031",
+    "Rachel Reeves",
+    "Lab",
+    "Leeds West and Pudsey"
+   ],
+   [
+    "4032",
+    "Stuart Andrew",
+    "Con",
+    "Daventry"
+   ],
+   [
+    "4038",
+    "Heidi Alexander",
+    "Lab",
+    "Swindon South"
+   ],
+   [
+    "4056",
+    "Nicholas Dakin",
+    "Lab",
+    "Scunthorpe"
+   ],
+   [
+    "4074",
+    "Mark Garnier",
+    "Con",
+    "Wyre Forest"
+   ],
+   [
+    "4077",
+    "Emma Reynolds",
+    "Lab",
+    "Wycombe"
+   ],
+   [
+    "4083",
+    "Alison McGovern",
+    "Lab",
+    "Birkenhead"
+   ],
+   [
+    "4089",
+    "Tessa Munt",
+    "LD",
+    "Wells and Mendip Hills"
+   ],
+   [
+    "4243",
+    "Dan Jarvis",
+    "Lab",
+    "Barnsley North"
+   ],
+   [
+    "4253",
+    "Seema Malhotra",
+    "Lab",
+    "Feltham and Heston"
+   ],
+   [
+    "4263",
+    "Lucy Powell",
+    "Lab",
+    "Manchester Central"
+   ],
+   [
+    "4267",
+    "Sarah Champion",
+    "Lab",
+    "Rotherham"
+   ],
+   [
+    "4268",
+    "Steve Reed",
+    "Lab",
+    "Streatham and Croydon North"
+   ],
+   [
+    "4359",
+    "Stephen Kinnock",
+    "Lab",
+    "Aberafan Maesteg"
+   ],
+   [
+    "4370",
+    "Jess Phillips",
+    "Lab",
+    "Birmingham Yardley"
+   ],
+   [
+    "4382",
+    "Daniel Zeichner",
+    "Lab",
+    "Cambridge"
+   ],
+   [
+    "4389",
+    "Ruth Cadbury",
+    "Lab",
+    "Brentford and Isleworth"
+   ],
+   [
+    "4399",
+    "Victoria Atkins",
+    "Con",
+    "Louth and Horncastle"
+   ],
+   [
+    "4425",
+    "Jo Stevens",
+    "Lab",
+    "Cardiff East"
+   ],
+   [
+    "4436",
+    "Cat Smith",
+    "Lab",
+    "Lancaster and Wyre"
+   ],
+   [
+    "4441",
+    "Oliver Dowden",
+    "Con",
+    "Hertsmere"
+   ],
+   [
+    "4444",
+    "Karin Smyth",
+    "Lab",
+    "Bristol South"
+   ],
+   [
+    "4449",
+    "Anna Turley",
+    "Lab",
+    "Redcar"
+   ],
+   [
+    "4464",
+    "Melanie Onn",
+    "Lab",
+    "Great Grimsby and Cleethorpes"
+   ],
+   [
+    "4495",
+    "Kit Malthouse",
+    "Con",
+    "North West Hampshire"
+   ],
+   [
+    "4501",
+    "Gerald Jones",
+    "Lab",
+    "Merthyr Tydfil and Aberdare"
+   ],
+   [
+    "4503",
+    "Chris Philp",
+    "Con",
+    "Croydon South"
+   ],
+   [
+    "4505",
+    "Peter Kyle",
+    "Lab",
+    "Hove and Portslade"
+   ],
+   [
+    "4518",
+    "Tulip Siddiq",
+    "Lab",
+    "Hampstead and Highgate"
+   ],
+   [
+    "4519",
+    "James Cartlidge",
+    "Con",
+    "South Suffolk"
+   ],
+   [
+    "4520",
+    "Matthew Pennycook",
+    "Lab",
+    "Greenwich and Woolwich"
+   ],
+   [
+    "4521",
+    "Liz Saville Roberts",
+    "PC",
+    "Dwyfor Meirionnydd"
+   ],
+   [
+    "4523",
+    "Catherine West",
+    "Lab",
+    "Hornsey and Friern Barnet"
+   ],
+   [
+    "4595",
+    "Gareth Snell",
+    "Lab",
+    "Stoke-on-Trent Central"
+   ],
+   [
+    "4602",
+    "Wera Hobhouse",
+    "LD",
+    "Bath"
+   ],
+   [
+    "4620",
+    "Ellie Reeves",
+    "Lab",
+    "Lewisham West and East Dulwich"
+   ],
+   [
+    "4630",
+    "Ben Lake",
+    "PC",
+    "Ceredigion Preseli"
+   ],
+   [
+    "4632",
+    "Anna McMorrin",
+    "Lab",
+    "Cardiff North"
+   ],
+   [
+    "4634",
+    "Christine Jardine",
+    "LD",
+    "Edinburgh West"
+   ],
+   [
+    "4638",
+    "Tanmanjeet Singh Dhesi",
+    "Lab",
+    "Slough"
+   ],
+   [
+    "4641",
+    "Alex Norris",
+    "Lab",
+    "Nottingham North and Kimberley"
+   ],
+   [
+    "4656",
+    "Layla Moran",
+    "LD",
+    "Oxford West and Abingdon"
+   ],
+   [
+    "4673",
+    "Jo Platt",
+    "Lab",
+    "Leigh and Atherton"
+   ],
+   [
+    "4769",
+    "Daisy Cooper",
+    "LD",
+    "St Albans"
+   ],
+   [
+    "4777",
+    "Sarah Owen",
+    "Lab",
+    "Luton North"
+   ],
+   [
+    "4781",
+    "Luke Evans",
+    "Con",
+    "Hinckley and Bosworth"
+   ],
+   [
+    "4783",
+    "Kate Osborne",
+    "Lab",
+    "Jarrow and Gateshead East"
+   ],
+   [
+    "4787",
+    "James Wild",
+    "Con",
+    "North West Norfolk"
+   ],
+   [
+    "4797",
+    "James Murray",
+    "Lab",
+    "Ealing North"
+   ],
+   [
+    "4803",
+    "Paul Holmes",
+    "Con",
+    "Hamble Valley"
+   ],
+   [
+    "4805",
+    "Alicia Kearns",
+    "Con",
+    "Rutland and Stamford"
+   ],
+   [
+    "4811",
+    "Navendu Mishra",
+    "Lab",
+    "Stockport"
+   ],
+   [
+    "4828",
+    "Paula Barker",
+    "Lab",
+    "Liverpool Wavertree"
+   ],
+   [
+    "4864",
+    "Olivia Blake",
+    "Lab",
+    "Sheffield Hallam"
+   ],
+   [
+    "4869",
+    "Nadia Whittome",
+    "Lab",
+    "Nottingham East"
+   ],
+   [
+    "4871",
+    "Christian Wakeford",
+    "Lab",
+    "Bury South"
+   ],
+   [
+    "4873",
+    "Rachel Hopkins",
+    "Lab",
+    "Luton South and South Bedfordshire"
+   ],
+   [
+    "4918",
+    "Sarah Green",
+    "LD",
+    "Chesham and Amersham"
+   ],
+   [
+    "4923",
+    "Kim Leadbeater",
+    "Lab",
+    "Spen Valley"
+   ],
+   [
+    "4934",
+    "Helen Morgan",
+    "LD",
+    "North Shropshire"
+   ],
+   [
+    "4942",
+    "Richard Foord",
+    "LD",
+    "Honiton and Sidmouth"
+   ],
+   [
+    "4943",
+    "Simon Lightwood",
+    "Lab",
+    "Wakefield and Rothwell"
+   ],
+   [
+    "4976",
+    "Samantha Dixon",
+    "Lab",
+    "Chester North and Neston"
+   ],
+   [
+    "4979",
+    "Andrew Western",
+    "Lab",
+    "Stretford and Urmston"
+   ],
+   [
+    "4993",
+    "Keir Mather",
+    "Lab",
+    "Selby"
+   ],
+   [
+    "4995",
+    "Sarah Dyke",
+    "LD",
+    "Glastonbury and Somerton"
+   ],
+   [
+    "5000",
+    "Alistair Strathern",
+    "Lab",
+    "Hitchin"
+   ],
+   [
+    "5001",
+    "Sarah Edwards",
+    "Lab",
+    "Tamworth"
+   ],
+   [
+    "5010",
+    "Damien Egan",
+    "Lab",
+    "Bristol North East"
+   ],
+   [
+    "5025",
+    "Chris Webb",
+    "Lab",
+    "Blackpool South"
+   ],
+   [
+    "5028",
+    "Lewis Atkinson",
+    "Lab",
+    "Sunderland Central"
+   ],
+   [
+    "5029",
+    "Emma Foody",
+    "Lab",
+    "Cramlington and Killingworth"
+   ],
+   [
+    "5030",
+    "Simon Opher",
+    "Lab",
+    "Stroud"
+   ],
+   [
+    "5031",
+    "Mark Ferguson",
+    "Lab",
+    "Gateshead Central and Whickham"
+   ],
+   [
+    "5032",
+    "Tom Gordon",
+    "LD",
+    "Harrogate and Knaresborough"
+   ],
+   [
+    "5033",
+    "Josh MacAlister",
+    "Lab",
+    "Whitehaven and Workington"
+   ],
+   [
+    "5034",
+    "Josh Newbury",
+    "Lab",
+    "Cannock Chase"
+   ],
+   [
+    "5035",
+    "Will Stone",
+    "Lab",
+    "Swindon North"
+   ],
+   [
+    "5036",
+    "Jodie Gosling",
+    "Lab",
+    "Nuneaton"
+   ],
+   [
+    "5040",
+    "Liz Jarvis",
+    "LD",
+    "Eastleigh"
+   ],
+   [
+    "5041",
+    "Shaun Davies",
+    "Lab",
+    "Telford"
+   ],
+   [
+    "5042",
+    "Pam Cox",
+    "Lab",
+    "Colchester"
+   ],
+   [
+    "5045",
+    "Jonathan Brash",
+    "Lab",
+    "Hartlepool"
+   ],
+   [
+    "5046",
+    "Andrew Ranger",
+    "Lab",
+    "Wrexham"
+   ],
+   [
+    "5049",
+    "Michelle Scrogham",
+    "Lab",
+    "Barrow and Furness"
+   ],
+   [
+    "5051",
+    "Kevin Bonavia",
+    "Lab",
+    "Stevenage"
+   ],
+   [
+    "5053",
+    "Natalie Fleet",
+    "Lab",
+    "Bolsover"
+   ],
+   [
+    "5054",
+    "Calvin Bailey",
+    "Lab",
+    "Leyton and Wanstead"
+   ],
+   [
+    "5055",
+    "Max Wilkinson",
+    "LD",
+    "Cheltenham"
+   ],
+   [
+    "5056",
+    "Jen Craft",
+    "Lab",
+    "Thurrock"
+   ],
+   [
+    "5061",
+    "Andrew Lewin",
+    "Lab",
+    "Welwyn Hatfield"
+   ],
+   [
+    "5065",
+    "Rachel Taylor",
+    "Lab",
+    "North Warwickshire and Bedworth"
+   ],
+   [
+    "5066",
+    "Steve Darling",
+    "LD",
+    "Torbay"
+   ],
+   [
+    "5067",
+    "Tony Vaughan",
+    "Lab",
+    "Folkestone and Hythe"
+   ],
+   [
+    "5069",
+    "Torsten Bell",
+    "Lab",
+    "Swansea West"
+   ],
+   [
+    "5070",
+    "Lisa Smart",
+    "LD",
+    "Hazel Grove"
+   ],
+   [
+    "5071",
+    "Paul Waugh",
+    "Lab",
+    "Rochdale"
+   ],
+   [
+    "5074",
+    "Paul Foster",
+    "Lab",
+    "South Ribble"
+   ],
+   [
+    "5075",
+    "Deirdre Costigan",
+    "Lab",
+    "Ealing Southall"
+   ],
+   [
+    "5077",
+    "Jacob Collier",
+    "Lab",
+    "Burton and Uttoxeter"
+   ],
+   [
+    "5078",
+    "Pippa Heylings",
+    "LD",
+    "South Cambridgeshire"
+   ],
+   [
+    "5082",
+    "Jake Richards",
+    "Lab",
+    "Rother Valley"
+   ],
+   [
+    "5083",
+    "Bobby Dean",
+    "LD",
+    "Carshalton and Wallington"
+   ],
+   [
+    "5085",
+    "Llinos Medi",
+    "PC",
+    "Ynys M\u00f4n"
+   ],
+   [
+    "5086",
+    "Josh Babarinde",
+    "LD",
+    "Eastbourne"
+   ],
+   [
+    "5088",
+    "Sarah Coombes",
+    "Lab",
+    "West Bromwich"
+   ],
+   [
+    "5095",
+    "Kirith Entwistle",
+    "Lab",
+    "Bolton North East"
+   ],
+   [
+    "5096",
+    "Ian Sollom",
+    "LD",
+    "St Neots and Mid Cambridgeshire"
+   ],
+   [
+    "5098",
+    "Marie Tidball",
+    "Lab",
+    "Penistone and Stocksbridge"
+   ],
+   [
+    "5099",
+    "Miatta Fahnbulleh",
+    "Lab",
+    "Peckham"
+   ],
+   [
+    "5101",
+    "Ashley Fox",
+    "Con",
+    "Bridgwater"
+   ],
+   [
+    "5103",
+    "Luke Taylor",
+    "LD",
+    "Sutton and Cheam"
+   ],
+   [
+    "5104",
+    "Gill German",
+    "Lab",
+    "Clwyd North"
+   ],
+   [
+    "5106",
+    "David Burton-Sampson",
+    "Lab",
+    "Southend West and Leigh"
+   ],
+   [
+    "5107",
+    "Linsey Farnsworth",
+    "Lab",
+    "Amber Valley"
+   ],
+   [
+    "5109",
+    "Chris Bloore",
+    "Lab",
+    "Redditch"
+   ],
+   [
+    "5110",
+    "Euan Stainbank",
+    "Lab",
+    "Falkirk"
+   ],
+   [
+    "5111",
+    "Martin Wrigley",
+    "LD",
+    "Newton Abbot"
+   ],
+   [
+    "5112",
+    "Luke Akehurst",
+    "Lab",
+    "North Durham"
+   ],
+   [
+    "5113",
+    "Claire Hughes",
+    "Lab",
+    "Bangor Aberconwy"
+   ],
+   [
+    "5114",
+    "Kirsty McNeill",
+    "Lab",
+    "Midlothian"
+   ],
+   [
+    "5115",
+    "Jon Pearce",
+    "Lab",
+    "High Peak"
+   ],
+   [
+    "5117",
+    "Sarah Smith",
+    "Lab",
+    "Hyndburn"
+   ],
+   [
+    "5118",
+    "Chris Curtis",
+    "Lab",
+    "Milton Keynes North"
+   ],
+   [
+    "5119",
+    "Natasha Irons",
+    "Lab",
+    "Croydon East"
+   ],
+   [
+    "5121",
+    "Henry Tufnell",
+    "Lab",
+    "Mid and South Pembrokeshire"
+   ],
+   [
+    "5122",
+    "Manuela Perteghella",
+    "LD",
+    "Stratford-on-Avon"
+   ],
+   [
+    "5126",
+    "Dave Robertson",
+    "Lab",
+    "Lichfield"
+   ],
+   [
+    "5127",
+    "John Slinger",
+    "Lab",
+    "Rugby"
+   ],
+   [
+    "5130",
+    "Matt Turmaine",
+    "Lab",
+    "Watford"
+   ],
+   [
+    "5133",
+    "Alice Macdonald",
+    "Lab",
+    "Norwich North"
+   ],
+   [
+    "5134",
+    "Andy MacNae",
+    "Lab",
+    "Rossendale and Darwen"
+   ],
+   [
+    "5137",
+    "Maureen Burke",
+    "Lab",
+    "Glasgow North East"
+   ],
+   [
+    "5138",
+    "Ian Roome",
+    "LD",
+    "North Devon"
+   ],
+   [
+    "5139",
+    "Emily Darlington",
+    "Lab",
+    "Milton Keynes Central"
+   ],
+   [
+    "5140",
+    "Claire Young",
+    "LD",
+    "Thornbury and Yate"
+   ],
+   [
+    "5141",
+    "Alex Mayer",
+    "Lab",
+    "Dunstable and Leighton Buzzard"
+   ],
+   [
+    "5146",
+    "Michael Payne",
+    "Lab",
+    "Gedling"
+   ],
+   [
+    "5148",
+    "Hamish Falconer",
+    "Lab",
+    "Lincoln"
+   ],
+   [
+    "5150",
+    "Samantha Niblett",
+    "Lab",
+    "South Derbyshire"
+   ],
+   [
+    "5154",
+    "Sarah Hall",
+    "Lab",
+    "Warrington South"
+   ],
+   [
+    "5155",
+    "Chris Kane",
+    "Lab",
+    "Stirling and Strathallan"
+   ],
+   [
+    "5157",
+    "Susan Murray",
+    "LD",
+    "Mid Dunbartonshire"
+   ],
+   [
+    "5159",
+    "Connor Rand",
+    "Lab",
+    "Altrincham and Sale West"
+   ],
+   [
+    "5160",
+    "Jenny Riddell-Carpenter",
+    "Lab",
+    "Suffolk Coastal"
+   ],
+   [
+    "5162",
+    "Matthew Patrick",
+    "Lab",
+    "Wirral West"
+   ],
+   [
+    "5163",
+    "Peter Prinsley",
+    "Lab",
+    "Bury St Edmunds and Stowmarket"
+   ],
+   [
+    "5164",
+    "Steff Aquarone",
+    "LD",
+    "North Norfolk"
+   ],
+   [
+    "5165",
+    "Peter Swallow",
+    "Lab",
+    "Bracknell"
+   ],
+   [
+    "5166",
+    "Mark Sewards",
+    "Lab",
+    "Leeds South West and Morley"
+   ],
+   [
+    "5167",
+    "Gregor Poynton",
+    "Lab",
+    "Livingston"
+   ],
+   [
+    "5171",
+    "Julia Buckley",
+    "Lab",
+    "Shrewsbury"
+   ],
+   [
+    "5172",
+    "Dan Aldridge",
+    "Lab",
+    "Weston-super-Mare"
+   ],
+   [
+    "5174",
+    "Fred Thomas",
+    "Lab",
+    "Plymouth Moor View"
+   ],
+   [
+    "5175",
+    "Alex Barros-Curtis",
+    "Lab",
+    "Cardiff West"
+   ],
+   [
+    "5176",
+    "Baggy Shanker",
+    "Lab",
+    "Derby South"
+   ],
+   [
+    "5181",
+    "Becky Gittins",
+    "Lab",
+    "Clwyd East"
+   ],
+   [
+    "5182",
+    "Charlotte Cane",
+    "LD",
+    "Ely and East Cambridgeshire"
+   ],
+   [
+    "5185",
+    "Alan Gemmell",
+    "Lab",
+    "Central Ayrshire"
+   ],
+   [
+    "5187",
+    "Josh Dean",
+    "Lab",
+    "Hertford and Stortford"
+   ],
+   [
+    "5191",
+    "Adam Dance",
+    "LD",
+    "Yeovil"
+   ],
+   [
+    "5192",
+    "Helena Dollimore",
+    "Lab",
+    "Hastings and Rye"
+   ],
+   [
+    "5193",
+    "Callum Anderson",
+    "Lab",
+    "Buckingham and Bletchley"
+   ],
+   [
+    "5194",
+    "Steve Yemm",
+    "Lab",
+    "Mansfield"
+   ],
+   [
+    "5195",
+    "Andrew Cooper",
+    "Lab",
+    "Mid Cheshire"
+   ],
+   [
+    "5197",
+    "Neil Shastri-Hurst",
+    "Con",
+    "Solihull West and Shirley"
+   ],
+   [
+    "5198",
+    "Chris Coghlan",
+    "LD",
+    "Dorking and Horley"
+   ],
+   [
+    "5201",
+    "Victoria Collins",
+    "LD",
+    "Harpenden and Berkhamsted"
+   ],
+   [
+    "5202",
+    "Jessica Toale",
+    "Lab",
+    "Bournemouth West"
+   ],
+   [
+    "5204",
+    "Sarah Sackman",
+    "Lab",
+    "Finchley and Golders Green"
+   ],
+   [
+    "5206",
+    "Elaine Stewart",
+    "Lab",
+    "Ayr, Carrick and Cumnock"
+   ],
+   [
+    "5207",
+    "Clive Jones",
+    "LD",
+    "Wokingham"
+   ],
+   [
+    "5210",
+    "Tom Hayes",
+    "Lab",
+    "Bournemouth East"
+   ],
+   [
+    "5216",
+    "Caroline Voaden",
+    "LD",
+    "South Devon"
+   ],
+   [
+    "5217",
+    "Lloyd Hatton",
+    "Lab",
+    "South Dorset"
+   ],
+   [
+    "5219",
+    "Mike Martin",
+    "LD",
+    "Tunbridge Wells"
+   ],
+   [
+    "5220",
+    "Tristan Osborne",
+    "Lab",
+    "Chatham and Aylesford"
+   ],
+   [
+    "5221",
+    "Steve Witherden",
+    "Lab",
+    "Montgomeryshire and Glynd\u0175r"
+   ],
+   [
+    "5222",
+    "Tom Rutland",
+    "Lab",
+    "East Worthing and Shoreham"
+   ],
+   [
+    "5223",
+    "Jim Dickson",
+    "Lab",
+    "Dartford"
+   ],
+   [
+    "5225",
+    "Lizzi Collinge",
+    "Lab",
+    "Morecambe and Lunesdale"
+   ],
+   [
+    "5226",
+    "Michelle Welsh",
+    "Lab",
+    "Sherwood Forest"
+   ],
+   [
+    "5229",
+    "Joe Powell",
+    "Lab",
+    "Kensington and Bayswater"
+   ],
+   [
+    "5230",
+    "Warinder Juss",
+    "Lab",
+    "Wolverhampton West"
+   ],
+   [
+    "5232",
+    "Lorraine Beavers",
+    "Lab",
+    "Blackpool North and Fleetwood"
+   ],
+   [
+    "5233",
+    "Lee Pitcher",
+    "Lab",
+    "Doncaster East and the Isle of Axholme"
+   ],
+   [
+    "5236",
+    "Jade Botterill",
+    "Lab",
+    "Ossett and Denby Dale"
+   ],
+   [
+    "5237",
+    "Chris Vince",
+    "Lab",
+    "Harlow"
+   ],
+   [
+    "5238",
+    "Alex Ballinger",
+    "Lab",
+    "Halesowen"
+   ],
+   [
+    "5239",
+    "Sarah Gibson",
+    "LD",
+    "Chippenham"
+   ],
+   [
+    "5241",
+    "Aphra Brandreth",
+    "Con",
+    "Chester South and Eddisbury"
+   ],
+   [
+    "5242",
+    "Michael Wheeler",
+    "Lab",
+    "Worsley and Eccles"
+   ],
+   [
+    "5245",
+    "Chris Murray",
+    "Lab",
+    "Edinburgh East and Musselburgh"
+   ],
+   [
+    "5248",
+    "Luke Murphy",
+    "Lab",
+    "Basingstoke"
+   ],
+   [
+    "5249",
+    "Ellie Chowns",
+    "Green",
+    "North Herefordshire"
+   ],
+   [
+    "5253",
+    "Richard Baker",
+    "Lab",
+    "Glenrothes and Mid Fife"
+   ],
+   [
+    "5254",
+    "Alison Hume",
+    "Lab",
+    "Scarborough and Whitby"
+   ],
+   [
+    "5255",
+    "Joe Robertson",
+    "Con",
+    "Isle of Wight East"
+   ],
+   [
+    "5257",
+    "Rachel Blake",
+    "Lab",
+    "Cities of London and Westminster"
+   ],
+   [
+    "5258",
+    "Louise Sandher-Jones",
+    "Lab",
+    "North East Derbyshire"
+   ],
+   [
+    "5259",
+    "Jeevun Sandher",
+    "Lab",
+    "Loughborough"
+   ],
+   [
+    "5260",
+    "Katie White",
+    "Lab",
+    "Leeds North West"
+   ],
+   [
+    "5263",
+    "Alex Brewer",
+    "LD",
+    "North East Hampshire"
+   ],
+   [
+    "5265",
+    "James MacCleary",
+    "LD",
+    "Lewes"
+   ],
+   [
+    "5266",
+    "Mike Tapp",
+    "Lab",
+    "Dover and Deal"
+   ],
+   [
+    "5267",
+    "Yuan Yang",
+    "Lab",
+    "Earley and Woodley"
+   ],
+   [
+    "5269",
+    "Lauren Sullivan",
+    "Lab",
+    "Gravesham"
+   ],
+   [
+    "5270",
+    "Darren Paffey",
+    "Lab",
+    "Southampton Itchen"
+   ],
+   [
+    "5274",
+    "Sonia Kumar",
+    "Lab",
+    "Dudley"
+   ],
+   [
+    "5275",
+    "Graeme Downie",
+    "Lab",
+    "Dunfermline and Dollar"
+   ],
+   [
+    "5276",
+    "Chris Ward",
+    "Lab",
+    "Brighton Kemptown and Peacehaven"
+   ],
+   [
+    "5279",
+    "Jayne Kirkham",
+    "Lab",
+    "Truro and Falmouth"
+   ],
+   [
+    "5282",
+    "Dan Tomlinson",
+    "Lab",
+    "Chipping Barnet"
+   ],
+   [
+    "5283",
+    "Alison Bennett",
+    "LD",
+    "Mid Sussex"
+   ],
+   [
+    "5284",
+    "David Chadwick",
+    "LD",
+    "Brecon, Radnor and Cwm Tawe"
+   ],
+   [
+    "5286",
+    "Anna Sabine",
+    "LD",
+    "Frome and East Somerset"
+   ],
+   [
+    "5287",
+    "Tim Roca",
+    "Lab",
+    "Macclesfield"
+   ],
+   [
+    "5289",
+    "Harpreet Uppal",
+    "Lab",
+    "Huddersfield"
+   ],
+   [
+    "5290",
+    "Leigh Ingham",
+    "Lab",
+    "Stafford"
+   ],
+   [
+    "5291",
+    "Catherine Fookes",
+    "Lab",
+    "Monmouthshire"
+   ],
+   [
+    "5293",
+    "Cat Eccles",
+    "Lab",
+    "Stourbridge"
+   ],
+   [
+    "5295",
+    "Josh Fenton-Glynn",
+    "Lab",
+    "Calder Valley"
+   ],
+   [
+    "5296",
+    "Freddie van Mierlo",
+    "LD",
+    "Henley and Thame"
+   ],
+   [
+    "5298",
+    "Lauren Edwards",
+    "Lab",
+    "Rochester and Strood"
+   ],
+   [
+    "5300",
+    "Kevin McKenna",
+    "Lab",
+    "Sittingbourne and Sheppey"
+   ],
+   [
+    "5302",
+    "Noah Law",
+    "Lab",
+    "St Austell and Newquay"
+   ],
+   [
+    "5304",
+    "Danny Chambers",
+    "LD",
+    "Winchester"
+   ],
+   [
+    "5305",
+    "Georgia Gould",
+    "Lab",
+    "Queen's Park and Maida Vale"
+   ],
+   [
+    "5306",
+    "Claire Hazelgrove",
+    "Lab",
+    "Filton and Bradley Stoke"
+   ],
+   [
+    "5307",
+    "Beccy Cooper",
+    "Lab",
+    "Worthing West"
+   ],
+   [
+    "5308",
+    "Sam Carling",
+    "Lab",
+    "North West Cambridgeshire"
+   ],
+   [
+    "5310",
+    "Lee Dillon",
+    "LD",
+    "Newbury"
+   ],
+   [
+    "5312",
+    "Sadik Al-Hassan",
+    "Lab",
+    "North Somerset"
+   ],
+   [
+    "5313",
+    "Z\u00f6e Franklin",
+    "LD",
+    "Guildford"
+   ],
+   [
+    "5314",
+    "Si\u00e2n Berry",
+    "Green",
+    "Brighton Pavilion"
+   ],
+   [
+    "5315",
+    "Lee Barron",
+    "Lab",
+    "Corby and East Northamptonshire"
+   ],
+   [
+    "5317",
+    "Paul Davies",
+    "Lab",
+    "Colne Valley"
+   ],
+   [
+    "5318",
+    "Olly Glover",
+    "LD",
+    "Didcot and Wantage"
+   ],
+   [
+    "5320",
+    "Adrian Ramsay",
+    "Green",
+    "Waveney Valley"
+   ],
+   [
+    "5323",
+    "Matt Bishop",
+    "Lab",
+    "Forest of Dean"
+   ],
+   [
+    "5324",
+    "Sarah Russell",
+    "Lab",
+    "Congleton"
+   ],
+   [
+    "5325",
+    "Charlie Maynard",
+    "LD",
+    "Witney"
+   ],
+   [
+    "5326",
+    "Edward Morello",
+    "LD",
+    "West Dorset"
+   ],
+   [
+    "5327",
+    "Vikki Slade",
+    "LD",
+    "Mid Dorset and North Poole"
+   ],
+   [
+    "5329",
+    "John Milne",
+    "LD",
+    "Horsham"
+   ],
+   [
+    "5330",
+    "Peter Bedford",
+    "Con",
+    "Mid Leicestershire"
+   ],
+   [
+    "5331",
+    "Rosie Wrighting",
+    "Lab",
+    "Kettering"
+   ],
+   [
+    "5333",
+    "Lucy Rigby",
+    "Lab",
+    "Northampton North"
+   ],
+   [
+    "5337",
+    "Olivia Bailey",
+    "Lab",
+    "Reading West and Mid Berkshire"
+   ],
+   [
+    "5339",
+    "Danny Beales",
+    "Lab",
+    "Uxbridge and South Ruislip"
+   ],
+   [
+    "5341",
+    "Laura Kyrke-Smith",
+    "Lab",
+    "Aylesbury"
+   ],
+   [
+    "5342",
+    "John Whitby",
+    "Lab",
+    "Derbyshire Dales"
+   ],
+   [
+    "5343",
+    "Joshua Reynolds",
+    "LD",
+    "Maidenhead"
+   ],
+   [
+    "5345",
+    "Peter Lamb",
+    "Lab",
+    "Crawley"
+   ],
+   [
+    "5347",
+    "David Reed",
+    "Con",
+    "Exmouth and Exeter East"
+   ],
+   [
+    "5348",
+    "David Taylor",
+    "Lab",
+    "Hemel Hempstead"
+   ],
+   [
+    "5350",
+    "Ben Maguire",
+    "LD",
+    "North Cornwall"
+   ],
+   [
+    "5352",
+    "Roz Savage",
+    "LD",
+    "South Cotswolds"
+   ],
+   [
+    "5353",
+    "Anna Gelderd",
+    "Lab",
+    "South East Cornwall"
+   ],
+   [
+    "5354",
+    "Cameron Thomas",
+    "Ind",
+    "Tewkesbury"
+   ],
+   [
+    "5359",
+    "Neil Duncan-Jordan",
+    "Lab",
+    "Poole"
+   ],
+   [
+    "5447",
+    "Hannah Spencer",
+    "Green",
+    "Gorton and Denton"
+   ],
+   [
+    "4456",
+    "Jeff Smith",
+    "Lab",
+    "Manchester Withington"
+   ],
+   [
+    "4610",
+    "Bambos Charalambous",
+    "Lab",
+    "Southgate and Wood Green"
+   ]
+  ],
+  "noes": [
+   [
+    "39",
+    "John Whittingdale",
+    "Con",
+    "Maldon"
+   ],
+   [
+    "40",
+    "Bernard Jenkin",
+    "Con",
+    "Harwich and North Essex"
+   ],
+   [
+    "55",
+    "Desmond Swayne",
+    "Con",
+    "New Forest West"
+   ],
+   [
+    "146",
+    "Barry Gardiner",
+    "Lab",
+    "Brent West"
+   ],
+   [
+    "152",
+    "Iain Duncan Smith",
+    "Con",
+    "Chingford and Woodford Green"
+   ],
+   [
+    "172",
+    "Diane Abbott",
+    "Lab",
+    "Hackney North and Stoke Newington"
+   ],
+   [
+    "185",
+    "Jeremy Corbyn",
+    "YP",
+    "Islington North"
+   ],
+   [
+    "188",
+    "Ed Davey",
+    "LD",
+    "Kingston and Surbiton"
+   ],
+   [
+    "193",
+    "Siobhain McDonagh",
+    "Lab",
+    "Mitcham and Morden"
+   ],
+   [
+    "206",
+    "David Lammy",
+    "Lab",
+    "Tottenham"
+   ],
+   [
+    "242",
+    "Christopher Chope",
+    "Con",
+    "Christchurch"
+   ],
+   [
+    "249",
+    "Geoffrey Clifton-Brown",
+    "Con",
+    "North Cotswolds"
+   ],
+   [
+    "345",
+    "Edward Leigh",
+    "Con",
+    "Gainsborough"
+   ],
+   [
+    "350",
+    "John Hayes",
+    "Con",
+    "South Holland and The Deepings"
+   ],
+   [
+    "410",
+    "Jon Trickett",
+    "Lab",
+    "Normanton and Hemsworth"
+   ],
+   [
+    "429",
+    "Derek Twigg",
+    "Lab",
+    "Widnes and Halewood"
+   ],
+   [
+    "449",
+    "Graham Stringer",
+    "Lab",
+    "Blackley and Middleton South"
+   ],
+   [
+    "473",
+    "Mark Hendrick",
+    "Lab",
+    "Preston"
+   ],
+   [
+    "1409",
+    "Gregory Campbell",
+    "DUP",
+    "East Londonderry"
+   ],
+   [
+    "1447",
+    "Andrew Rosindell",
+    "RUK",
+    "Romford"
+   ],
+   [
+    "1466",
+    "Andrew Murrison",
+    "Con",
+    "South West Wiltshire"
+   ],
+   [
+    "1489",
+    "Dawn Butler",
+    "Lab",
+    "Brent East"
+   ],
+   [
+    "1508",
+    "Geoffrey Cox",
+    "Con",
+    "Torridge and Tavistock"
+   ],
+   [
+    "1512",
+    "David Mundell",
+    "Con",
+    "Dumfriesshire, Clydesdale and Tweeddale"
+   ],
+   [
+    "1524",
+    "Meg Hillier",
+    "Lab",
+    "Hackney South and Shoreditch"
+   ],
+   [
+    "1541",
+    "Nia Griffith",
+    "Lab",
+    "Llanelli"
+   ],
+   [
+    "1576",
+    "Mark Pritchard",
+    "Con",
+    "The Wrekin"
+   ],
+   [
+    "1579",
+    "Mary Creagh",
+    "Lab",
+    "Coventry East"
+   ],
+   [
+    "1591",
+    "Tim Farron",
+    "LD",
+    "Westmorland and Lonsdale"
+   ],
+   [
+    "1593",
+    "Sammy Wilson",
+    "DUP",
+    "East Antrim"
+   ],
+   [
+    "3912",
+    "Richard Fuller",
+    "Con",
+    "North Bedfordshire"
+   ],
+   [
+    "3914",
+    "Shabana Mahmood",
+    "Lab",
+    "Birmingham Ladywood"
+   ],
+   [
+    "3924",
+    "Yasmin Qureshi",
+    "Lab",
+    "Bolton South and Walkden"
+   ],
+   [
+    "3948",
+    "Rebecca Harris",
+    "Con",
+    "Castle Point"
+   ],
+   [
+    "3957",
+    "Martin Vickers",
+    "Con",
+    "Brigg and Immingham"
+   ],
+   [
+    "3973",
+    "Grahame Morris",
+    "Lab",
+    "Easington"
+   ],
+   [
+    "3991",
+    "Jesse Norman",
+    "Con",
+    "Hereford and South Herefordshire"
+   ],
+   [
+    "3997",
+    "Alec Shelbrooke",
+    "Con",
+    "Wetherby and Easingwold"
+   ],
+   [
+    "4005",
+    "Bob Blackman",
+    "Con",
+    "Harrow East"
+   ],
+   [
+    "4018",
+    "Helen Grant",
+    "Con",
+    "Maidstone and Malling"
+   ],
+   [
+    "4020",
+    "George Freeman",
+    "Con",
+    "Mid Norfolk"
+   ],
+   [
+    "4040",
+    "Chris Evans",
+    "Lab",
+    "Caerphilly"
+   ],
+   [
+    "4066",
+    "Priti Patel",
+    "Con",
+    "Witham"
+   ],
+   [
+    "4076",
+    "Valerie Vaz",
+    "Lab",
+    "Walsall and Bloxwich"
+   ],
+   [
+    "4107",
+    "Harriett Baldwin",
+    "Con",
+    "West Worcestershire"
+   ],
+   [
+    "4108",
+    "Gavin Williamson",
+    "Con",
+    "Stone, Great Wyrley and Penkridge"
+   ],
+   [
+    "4110",
+    "Karen Bradley",
+    "Con",
+    "Staffordshire Moorlands"
+   ],
+   [
+    "4119",
+    "Jonathan Reynolds",
+    "Lab",
+    "Stalybridge and Hyde"
+   ],
+   [
+    "4124",
+    "Chi Onwurah",
+    "Lab",
+    "Newcastle upon Tyne Central and West"
+   ],
+   [
+    "4126",
+    "Mary Glindon",
+    "Lab",
+    "Newcastle upon Tyne East and Wallsend"
+   ],
+   [
+    "4131",
+    "Jim Shannon",
+    "DUP",
+    "Strangford"
+   ],
+   [
+    "4138",
+    "Rushanara Ali",
+    "Lab",
+    "Bethnal Green and Stepney"
+   ],
+   [
+    "4139",
+    "Ian Lavery",
+    "Lab",
+    "Blyth and Ashington"
+   ],
+   [
+    "4264",
+    "Stephen Doughty",
+    "Lab",
+    "Cardiff South and Penarth"
+   ],
+   [
+    "4277",
+    "Emma Lewell",
+    "Lab",
+    "South Shields"
+   ],
+   [
+    "4316",
+    "Mike Kane",
+    "Lab",
+    "Wythenshawe and Sale East"
+   ],
+   [
+    "4320",
+    "Robert Jenrick",
+    "RUK",
+    "Newark"
+   ],
+   [
+    "4360",
+    "Gavin Robinson",
+    "DUP",
+    "Belfast East"
+   ],
+   [
+    "4362",
+    "Edward Argar",
+    "Con",
+    "Melton and Syston"
+   ],
+   [
+    "4366",
+    "James Cleverly",
+    "Con",
+    "Braintree"
+   ],
+   [
+    "4368",
+    "Neil Coyle",
+    "Lab",
+    "Bermondsey and Old Southwark"
+   ],
+   [
+    "4394",
+    "Imran Hussain",
+    "Lab",
+    "Bradford East"
+   ],
+   [
+    "4409",
+    "Naz Shah",
+    "Lab",
+    "Bradford West"
+   ],
+   [
+    "4418",
+    "Justin Madders",
+    "Lab",
+    "Ellesmere Port and Bromborough"
+   ],
+   [
+    "4439",
+    "Alberto Costa",
+    "Con",
+    "South Leicestershire"
+   ],
+   [
+    "4457",
+    "Marie Rimmer",
+    "Lab",
+    "St Helens South and Whiston"
+   ],
+   [
+    "4462",
+    "Tom Tugendhat",
+    "Con",
+    "Tonbridge"
+   ],
+   [
+    "4471",
+    "Rachael Maskell",
+    "Lab",
+    "York Central"
+   ],
+   [
+    "4479",
+    "Nick Thomas-Symonds",
+    "Lab",
+    "Torfaen"
+   ],
+   [
+    "4484",
+    "Alan Mak",
+    "Con",
+    "Havant"
+   ],
+   [
+    "4491",
+    "Vicky Foxcroft",
+    "Lab",
+    "Lewisham North"
+   ],
+   [
+    "4493",
+    "Richard Burgon",
+    "Lab",
+    "Leeds East"
+   ],
+   [
+    "4494",
+    "Simon Hoare",
+    "Con",
+    "North Dorset"
+   ],
+   [
+    "4504",
+    "Wes Streeting",
+    "Lab",
+    "Ilford North"
+   ],
+   [
+    "4510",
+    "Helen Hayes",
+    "Lab",
+    "Dulwich and West Norwood"
+   ],
+   [
+    "4511",
+    "Rupa Huq",
+    "Lab",
+    "Ealing Central and Acton"
+   ],
+   [
+    "4515",
+    "Kate Osamor",
+    "Lab",
+    "Edmonton and Winchmore Hill"
+   ],
+   [
+    "4527",
+    "Helen Whately",
+    "Con",
+    "Faversham and Mid Kent"
+   ],
+   [
+    "4573",
+    "Rosena Allin-Khan",
+    "Lab",
+    "Tooting"
+   ],
+   [
+    "4591",
+    "Sarah Olney",
+    "LD",
+    "Richmond Park"
+   ],
+   [
+    "4592",
+    "Caroline Johnson",
+    "Con",
+    "Sleaford and North Hykeham"
+   ],
+   [
+    "4598",
+    "Mohammad Yasin",
+    "Lab",
+    "Bedford"
+   ],
+   [
+    "4601",
+    "Andrew Bowie",
+    "Con",
+    "West Aberdeenshire and Kincardine"
+   ],
+   [
+    "4603",
+    "Preet Kaur Gill",
+    "Lab",
+    "Birmingham Edgbaston"
+   ],
+   [
+    "4607",
+    "Stephanie Peacock",
+    "Lab",
+    "Barnsley South"
+   ],
+   [
+    "4608",
+    "John Lamont",
+    "Con",
+    "Berwickshire, Roxburgh and Selkirk"
+   ],
+   [
+    "4613",
+    "Alex Burghart",
+    "Con",
+    "Brentwood and Ongar"
+   ],
+   [
+    "4616",
+    "Rosie Duffield",
+    "Ind",
+    "Canterbury"
+   ],
+   [
+    "4618",
+    "Liz Twist",
+    "Lab",
+    "Blaydon and Consett"
+   ],
+   [
+    "4637",
+    "James Frith",
+    "Lab",
+    "Bury North"
+   ],
+   [
+    "4645",
+    "Emma Hardy",
+    "Lab",
+    "Kingston upon Hull West and Haltemprice"
+   ],
+   [
+    "4647",
+    "Julia Lopez",
+    "Con",
+    "Hornchurch and Upminster"
+   ],
+   [
+    "4654",
+    "Matt Rodda",
+    "Lab",
+    "Reading Central"
+   ],
+   [
+    "4657",
+    "Anneliese Dodds",
+    "Lab",
+    "Oxford East"
+   ],
+   [
+    "4676",
+    "Marsha De Cordova",
+    "Lab",
+    "Battersea"
+   ],
+   [
+    "4682",
+    "Luke Pollard",
+    "Lab",
+    "Plymouth Sutton and Devonport"
+   ],
+   [
+    "4739",
+    "Jerome Mayhew",
+    "Con",
+    "Broadland and Fakenham"
+   ],
+   [
+    "4742",
+    "Stuart Anderson",
+    "Con",
+    "South Shropshire"
+   ],
+   [
+    "4743",
+    "Lee Anderson",
+    "RUK",
+    "Ashfield"
+   ],
+   [
+    "4747",
+    "Tahir Ali",
+    "Lab",
+    "Birmingham Hall Green and Moseley"
+   ],
+   [
+    "4753",
+    "Mary Kelly Foy",
+    "Lab",
+    "City of Durham"
+   ],
+   [
+    "4759",
+    "Joy Morrissey",
+    "Con",
+    "Beaconsfield"
+   ],
+   [
+    "4764",
+    "Bell Ribeiro-Addy",
+    "Lab",
+    "Clapham and Brixton Hill"
+   ],
+   [
+    "4776",
+    "Munira Wilson",
+    "LD",
+    "Twickenham"
+   ],
+   [
+    "4778",
+    "Greg Smith",
+    "Con",
+    "Mid Buckinghamshire"
+   ],
+   [
+    "4785",
+    "Ben Spencer",
+    "Con",
+    "Runnymede and Weybridge"
+   ],
+   [
+    "4786",
+    "Zarah Sultana",
+    "YP",
+    "Coventry South"
+   ],
+   [
+    "4788",
+    "Fleur Anderson",
+    "Lab",
+    "Putney"
+   ],
+   [
+    "4790",
+    "Apsana Begum",
+    "Lab",
+    "Poplar and Limehouse"
+   ],
+   [
+    "4798",
+    "Gareth Bacon",
+    "Con",
+    "Orpington"
+   ],
+   [
+    "4804",
+    "Gagan Mohindra",
+    "Con",
+    "South West Hertfordshire"
+   ],
+   [
+    "4806",
+    "Claire Coutinho",
+    "Con",
+    "East Surrey"
+   ],
+   [
+    "4813",
+    "Richard Holden",
+    "Con",
+    "Basildon and Billericay"
+   ],
+   [
+    "4818",
+    "Saqib Bhatti",
+    "Con",
+    "Meriden and Solihull East"
+   ],
+   [
+    "4820",
+    "Abena Oppong-Asare",
+    "Lab",
+    "Erith and Thamesmead"
+   ],
+   [
+    "4822",
+    "Feryal Clark",
+    "Lab",
+    "Enfield North"
+   ],
+   [
+    "4844",
+    "Matt Vickers",
+    "Con",
+    "Stockton West"
+   ],
+   [
+    "4850",
+    "Gareth Davies",
+    "Con",
+    "Grantham and Bourne"
+   ],
+   [
+    "4853",
+    "Neil Hudson",
+    "Con",
+    "Epping Forest"
+   ],
+   [
+    "4857",
+    "Carla Lockhart",
+    "DUP",
+    "Upper Bann"
+   ],
+   [
+    "4858",
+    "Danny Kruger",
+    "RUK",
+    "East Wiltshire"
+   ],
+   [
+    "4860",
+    "Kieran Mullan",
+    "Con",
+    "Bexhill and Battle"
+   ],
+   [
+    "4870",
+    "Florence Eshalomi",
+    "Lab",
+    "Vauxhall and Camberwell Green"
+   ],
+   [
+    "4872",
+    "David Simmonds",
+    "Con",
+    "Ruislip, Northwood and Pinner"
+   ],
+   [
+    "4932",
+    "Louie French",
+    "Con",
+    "Old Bexley and Sidcup"
+   ],
+   [
+    "5037",
+    "Lola McEvoy",
+    "Lab",
+    "Darlington"
+   ],
+   [
+    "5043",
+    "Lillian Jones",
+    "Lab",
+    "Kilmarnock and Loudoun"
+   ],
+   [
+    "5050",
+    "Lewis Cocking",
+    "Con",
+    "Broxbourne"
+   ],
+   [
+    "5052",
+    "Patrick Hurley",
+    "Lab",
+    "Southport"
+   ],
+   [
+    "5057",
+    "Douglas McAllister",
+    "Lab",
+    "West Dunbartonshire"
+   ],
+   [
+    "5058",
+    "Juliet Campbell",
+    "Lab",
+    "Broxtowe"
+   ],
+   [
+    "5059",
+    "Gurinder Singh Josan",
+    "Lab",
+    "Smethwick"
+   ],
+   [
+    "5062",
+    "Nick Timothy",
+    "Con",
+    "West Suffolk"
+   ],
+   [
+    "5063",
+    "Johanna Baxter",
+    "Lab",
+    "Paisley and Renfrewshire South"
+   ],
+   [
+    "5068",
+    "Shivani Raja",
+    "Con",
+    "Leicester East"
+   ],
+   [
+    "5072",
+    "Andrew Snowden",
+    "Con",
+    "Fylde"
+   ],
+   [
+    "5073",
+    "Marie Goldman",
+    "LD",
+    "Chelmsford"
+   ],
+   [
+    "5076",
+    "Blair McDougall",
+    "Lab",
+    "East Renfrewshire"
+   ],
+   [
+    "5080",
+    "Alan Strickland",
+    "Lab",
+    "Newton Aycliffe and Spennymoor"
+   ],
+   [
+    "5089",
+    "Ben Obese-Jecty",
+    "Con",
+    "Huntingdon"
+   ],
+   [
+    "5092",
+    "David Baines",
+    "Lab",
+    "St Helens North"
+   ],
+   [
+    "5093",
+    "Alison Taylor",
+    "Lab",
+    "Paisley and Renfrewshire North"
+   ],
+   [
+    "5094",
+    "Julie Minns",
+    "Lab",
+    "Carlisle"
+   ],
+   [
+    "5097",
+    "Bayo Alaba",
+    "Ind",
+    "Southend East and Rochford"
+   ],
+   [
+    "5108",
+    "Sam Rushworth",
+    "Lab",
+    "Bishop Auckland"
+   ],
+   [
+    "5116",
+    "Chris McDonald",
+    "Lab",
+    "Stockton North"
+   ],
+   [
+    "5120",
+    "Shockat Adam",
+    "Ind",
+    "Leicester South"
+   ],
+   [
+    "5123",
+    "Polly Billington",
+    "Lab",
+    "East Thanet"
+   ],
+   [
+    "5124",
+    "Markus Campbell-Savours",
+    "Lab",
+    "Penrith and Solway"
+   ],
+   [
+    "5125",
+    "Sorcha Eastwood",
+    "APNI",
+    "Lagan Valley"
+   ],
+   [
+    "5129",
+    "Martin McCluskey",
+    "Lab",
+    "Inverclyde and Renfrewshire West"
+   ],
+   [
+    "5132",
+    "Liam Conlon",
+    "Lab",
+    "Beckenham and Penge"
+   ],
+   [
+    "5135",
+    "Oliver Ryan",
+    "Lab",
+    "Burnley"
+   ],
+   [
+    "5136",
+    "Imogen Walker",
+    "Lab",
+    "Hamilton and Clyde Valley"
+   ],
+   [
+    "5142",
+    "Abtisam Mohamed",
+    "Lab",
+    "Sheffield Central"
+   ],
+   [
+    "5143",
+    "Catherine Atkinson",
+    "Lab",
+    "Derby North"
+   ],
+   [
+    "5144",
+    "Richard Quigley",
+    "Lab",
+    "Isle of Wight West"
+   ],
+   [
+    "5147",
+    "Luke Myer",
+    "Lab",
+    "Middlesbrough South and East Cleveland"
+   ],
+   [
+    "5149",
+    "Amanda Hack",
+    "Lab",
+    "North West Leicestershire"
+   ],
+   [
+    "5151",
+    "David Williams",
+    "Lab",
+    "Stoke-on-Trent North"
+   ],
+   [
+    "5152",
+    "Sureena Brackenridge",
+    "Lab",
+    "Wolverhampton North East"
+   ],
+   [
+    "5156",
+    "Jess Asato",
+    "Lab",
+    "Lowestoft"
+   ],
+   [
+    "5158",
+    "Rupert Lowe",
+    "RB",
+    "Great Yarmouth"
+   ],
+   [
+    "5169",
+    "Charlie Dewhirst",
+    "Con",
+    "Bridlington and The Wolds"
+   ],
+   [
+    "5170",
+    "John Grady",
+    "Lab",
+    "Glasgow East"
+   ],
+   [
+    "5173",
+    "Alex Baker",
+    "Lab",
+    "Aldershot"
+   ],
+   [
+    "5177",
+    "Ann Davies",
+    "PC",
+    "Caerfyrddin"
+   ],
+   [
+    "5178",
+    "Sally Jameson",
+    "Lab",
+    "Doncaster Central"
+   ],
+   [
+    "5179",
+    "Kirsteen Sullivan",
+    "Lab",
+    "Bathgate and Linlithgow"
+   ],
+   [
+    "5180",
+    "Nesil Caliskan",
+    "Lab",
+    "Barking"
+   ],
+   [
+    "5183",
+    "Frank McNally",
+    "Lab",
+    "Coatbridge and Bellshill"
+   ],
+   [
+    "5184",
+    "Daniel Francis",
+    "Lab",
+    "Bexleyheath and Crayford"
+   ],
+   [
+    "5186",
+    "Bradley Thomas",
+    "Con",
+    "Bromsgrove"
+   ],
+   [
+    "5189",
+    "Gordon McKee",
+    "Lab",
+    "Glasgow South"
+   ],
+   [
+    "5190",
+    "Patricia Ferguson",
+    "Lab",
+    "Glasgow West"
+   ],
+   [
+    "5200",
+    "Kenneth Stevenson",
+    "Lab",
+    "Airdrie and Shotts"
+   ],
+   [
+    "5203",
+    "Alison Griffiths",
+    "Con",
+    "Bognor Regis and Littlehampton"
+   ],
+   [
+    "5205",
+    "Ben Goldsborough",
+    "Lab",
+    "South Norfolk"
+   ],
+   [
+    "5211",
+    "James Asser",
+    "Lab",
+    "West Ham and Beckton"
+   ],
+   [
+    "5212",
+    "Scott Arthur",
+    "Lab",
+    "Edinburgh South West"
+   ],
+   [
+    "5213",
+    "Zubir Ahmed",
+    "Lab",
+    "Glasgow South West"
+   ],
+   [
+    "5214",
+    "Brian Mathew",
+    "LD",
+    "Melksham and Devizes"
+   ],
+   [
+    "5215",
+    "Naushabah Khan",
+    "Lab",
+    "Gillingham and Rainham"
+   ],
+   [
+    "5218",
+    "David Smith",
+    "Lab",
+    "North Northumberland"
+   ],
+   [
+    "5231",
+    "Adnan Hussain",
+    "Ind",
+    "Blackburn"
+   ],
+   [
+    "5240",
+    "Melanie Ward",
+    "Lab",
+    "Cowdenbeath and Kirkcaldy"
+   ],
+   [
+    "5243",
+    "Andrew Pakes",
+    "Lab",
+    "Peterborough"
+   ],
+   [
+    "5246",
+    "Torcuil Crichton",
+    "Lab",
+    "Na h-Eileanan an Iar"
+   ],
+   [
+    "5247",
+    "Sojan Joseph",
+    "Lab",
+    "Ashford"
+   ],
+   [
+    "5250",
+    "Gideon Amos",
+    "LD",
+    "Taunton and Wellington"
+   ],
+   [
+    "5251",
+    "Martin Rhodes",
+    "Lab",
+    "Glasgow North"
+   ],
+   [
+    "5256",
+    "Jonathan Davies",
+    "Lab",
+    "Mid Derbyshire"
+   ],
+   [
+    "5262",
+    "Alex Easton",
+    "Ind",
+    "North Down"
+   ],
+   [
+    "5268",
+    "Iqbal Mohamed",
+    "Ind",
+    "Dewsbury and Batley"
+   ],
+   [
+    "5272",
+    "Margaret Mullane",
+    "Lab",
+    "Dagenham and Rainham"
+   ],
+   [
+    "5281",
+    "Anna Dixon",
+    "Lab",
+    "Shipley"
+   ],
+   [
+    "5288",
+    "Al Pinkerton",
+    "LD",
+    "Surrey Heath"
+   ],
+   [
+    "5299",
+    "Monica Harding",
+    "LD",
+    "Esher and Walton"
+   ],
+   [
+    "5301",
+    "Rebecca Smith",
+    "Con",
+    "South West Devon"
+   ],
+   [
+    "5303",
+    "Patrick Spencer",
+    "Con",
+    "Central Suffolk and North Ipswich"
+   ],
+   [
+    "5311",
+    "Harriet Cross",
+    "Con",
+    "Gordon and Buchan"
+   ],
+   [
+    "5316",
+    "Mike Reader",
+    "Lab",
+    "Northampton South"
+   ],
+   [
+    "5319",
+    "Robin Swann",
+    "UUP",
+    "South Antrim"
+   ],
+   [
+    "5321",
+    "Paul Kohler",
+    "LD",
+    "Wimbledon"
+   ],
+   [
+    "5328",
+    "Sean Woodcock",
+    "Lab",
+    "Banbury"
+   ],
+   [
+    "5334",
+    "Allison Gardner",
+    "Lab",
+    "Stoke-on-Trent South"
+   ],
+   [
+    "5335",
+    "Jess Brown-Fuller",
+    "LD",
+    "Chichester"
+   ],
+   [
+    "5344",
+    "Ben Coleman",
+    "Lab",
+    "Chelsea and Fulham"
+   ],
+   [
+    "5346",
+    "Calum Miller",
+    "LD",
+    "Bicester and Woodstock"
+   ],
+   [
+    "5349",
+    "Alex McIntyre",
+    "Lab",
+    "Gloucester"
+   ],
+   [
+    "5355",
+    "Sarah Bool",
+    "Con",
+    "South Northamptonshire"
+   ],
+   [
+    "5356",
+    "Jim Allister",
+    "TUV",
+    "North Antrim"
+   ],
+   [
+    "5357",
+    "Ayoub Khan",
+    "Ind",
+    "Birmingham Perry Barr"
+   ],
+   [
+    "5360",
+    "David Pinto-Duschinsky",
+    "Lab",
+    "Hendon"
+   ],
+   [
+    "5361",
+    "James McMurdock",
+    "Ind",
+    "South Basildon and East Thurrock"
+   ],
+   [
+    "5362",
+    "Angus MacDonald",
+    "LD",
+    "Inverness, Skye and West Ross-shire"
+   ],
+   [
+    "5309",
+    "Katrina Murray",
+    "Lab",
+    "Cumbernauld and Kirkintilloch"
+   ],
+   [
+    "4716",
+    "Ruth Jones",
+    "Lab",
+    "Newport West and Islwyn"
+   ]
+  ],
+  "aye_count": 293,
+  "no_count": 218
+ },
+ {
+  "id": 2428,
+  "number": "75",
+  "time": "14:30",
+  "title": "Terminally Ill Adults (End of Life) Bill: Second Reading",
+  "ayes": [
+   [
+    "177",
+    "Gareth Thomas",
+    "Lab",
+    "Harrow West"
+   ],
+   [
+    "178",
+    "John McDonnell",
+    "Lab",
+    "Hayes and Harlington"
+   ],
+   [
+    "221",
+    "Dan Norris",
+    "Ind",
+    "North East Somerset and Hanham"
+   ],
+   [
+    "227",
+    "Andrew George",
+    "LD",
+    "St Ives"
+   ],
+   [
+    "373",
+    "David Davis",
+    "Con",
+    "Goole and Pocklington"
+   ],
+   [
+    "413",
+    "Hilary Benn",
+    "Lab",
+    "Leeds South"
+   ],
+   [
+    "415",
+    "Fabian Hamilton",
+    "Lab",
+    "Leeds North East"
+   ],
+   [
+    "420",
+    "Yvette Cooper",
+    "Lab",
+    "Pontefract, Castleford and Knottingley"
+   ],
+   [
+    "483",
+    "Maria Eagle",
+    "Lab",
+    "Liverpool Garston"
+   ],
+   [
+    "529",
+    "Alan Campbell",
+    "Lab",
+    "Tynemouth"
+   ],
+   [
+    "632",
+    "Douglas Alexander",
+    "Lab",
+    "Lothian East"
+   ],
+   [
+    "1211",
+    "Andrew Mitchell",
+    "Con",
+    "Sutton Coldfield"
+   ],
+   [
+    "1383",
+    "Mark Tami",
+    "Lab",
+    "Alyn and Deeside"
+   ],
+   [
+    "1442",
+    "Alistair Carmichael",
+    "LD",
+    "Orkney and Shetland"
+   ],
+   [
+    "1491",
+    "Kerry McCarthy",
+    "Lab",
+    "Bristol East"
+   ],
+   [
+    "1510",
+    "Ed Miliband",
+    "Lab",
+    "Doncaster North"
+   ],
+   [
+    "1516",
+    "Andy Slaughter",
+    "Lab",
+    "Hammersmith and Chiswick"
+   ],
+   [
+    "1533",
+    "Diana Johnson",
+    "Lab",
+    "Kingston upon Hull North and Cottingham"
+   ],
+   [
+    "1548",
+    "Jessica Morden",
+    "Lab",
+    "Newport East"
+   ],
+   [
+    "1572",
+    "Jeremy Hunt",
+    "Con",
+    "Godalming and Ash"
+   ],
+   [
+    "1587",
+    "Pat McFadden",
+    "Lab",
+    "Wolverhampton South East"
+   ],
+   [
+    "3909",
+    "Pamela Nash",
+    "Lab",
+    "Motherwell, Wishaw and Carluke"
+   ],
+   [
+    "3928",
+    "Nick Smith",
+    "Lab",
+    "Blaenau Gwent and Rhymney"
+   ],
+   [
+    "3935",
+    "Mel Stride",
+    "Con",
+    "Central Devon"
+   ],
+   [
+    "3952",
+    "Toby Perkins",
+    "Lab",
+    "Chesterfield"
+   ],
+   [
+    "3966",
+    "Ian Murray",
+    "Lab",
+    "Edinburgh South"
+   ],
+   [
+    "4026",
+    "Liz Kendall",
+    "Lab",
+    "Leicester West"
+   ],
+   [
+    "4031",
+    "Rachel Reeves",
+    "Lab",
+    "Leeds West and Pudsey"
+   ],
+   [
+    "4038",
+    "Heidi Alexander",
+    "Lab",
+    "Swindon South"
+   ],
+   [
+    "4056",
+    "Nicholas Dakin",
+    "Lab",
+    "Scunthorpe"
+   ],
+   [
+    "4074",
+    "Mark Garnier",
+    "Con",
+    "Wyre Forest"
+   ],
+   [
+    "4077",
+    "Emma Reynolds",
+    "Lab",
+    "Wycombe"
+   ],
+   [
+    "4083",
+    "Alison McGovern",
+    "Lab",
+    "Birkenhead"
+   ],
+   [
+    "4089",
+    "Tessa Munt",
+    "LD",
+    "Wells and Mendip Hills"
+   ],
+   [
+    "4243",
+    "Dan Jarvis",
+    "Lab",
+    "Barnsley North"
+   ],
+   [
+    "4263",
+    "Lucy Powell",
+    "Lab",
+    "Manchester Central"
+   ],
+   [
+    "4267",
+    "Sarah Champion",
+    "Lab",
+    "Rotherham"
+   ],
+   [
+    "4268",
+    "Steve Reed",
+    "Lab",
+    "Streatham and Croydon North"
+   ],
+   [
+    "4359",
+    "Stephen Kinnock",
+    "Lab",
+    "Aberafan Maesteg"
+   ],
+   [
+    "4370",
+    "Jess Phillips",
+    "Lab",
+    "Birmingham Yardley"
+   ],
+   [
+    "4382",
+    "Daniel Zeichner",
+    "Lab",
+    "Cambridge"
+   ],
+   [
+    "4389",
+    "Ruth Cadbury",
+    "Lab",
+    "Brentford and Isleworth"
+   ],
+   [
+    "4399",
+    "Victoria Atkins",
+    "Con",
+    "Louth and Horncastle"
+   ],
+   [
+    "4425",
+    "Jo Stevens",
+    "Lab",
+    "Cardiff East"
+   ],
+   [
+    "4436",
+    "Cat Smith",
+    "Lab",
+    "Lancaster and Wyre"
+   ],
+   [
+    "4441",
+    "Oliver Dowden",
+    "Con",
+    "Hertsmere"
+   ],
+   [
+    "4444",
+    "Karin Smyth",
+    "Lab",
+    "Bristol South"
+   ],
+   [
+    "4449",
+    "Anna Turley",
+    "Lab",
+    "Redcar"
+   ],
+   [
+    "4464",
+    "Melanie Onn",
+    "Lab",
+    "Great Grimsby and Cleethorpes"
+   ],
+   [
+    "4495",
+    "Kit Malthouse",
+    "Con",
+    "North West Hampshire"
+   ],
+   [
+    "4501",
+    "Gerald Jones",
+    "Lab",
+    "Merthyr Tydfil and Aberdare"
+   ],
+   [
+    "4503",
+    "Chris Philp",
+    "Con",
+    "Croydon South"
+   ],
+   [
+    "4505",
+    "Peter Kyle",
+    "Lab",
+    "Hove and Portslade"
+   ],
+   [
+    "4518",
+    "Tulip Siddiq",
+    "Lab",
+    "Hampstead and Highgate"
+   ],
+   [
+    "4519",
+    "James Cartlidge",
+    "Con",
+    "South Suffolk"
+   ],
+   [
+    "4520",
+    "Matthew Pennycook",
+    "Lab",
+    "Greenwich and Woolwich"
+   ],
+   [
+    "4521",
+    "Liz Saville Roberts",
+    "PC",
+    "Dwyfor Meirionnydd"
+   ],
+   [
+    "4523",
+    "Catherine West",
+    "Lab",
+    "Hornsey and Friern Barnet"
+   ],
+   [
+    "4595",
+    "Gareth Snell",
+    "Lab",
+    "Stoke-on-Trent Central"
+   ],
+   [
+    "4602",
+    "Wera Hobhouse",
+    "LD",
+    "Bath"
+   ],
+   [
+    "4620",
+    "Ellie Reeves",
+    "Lab",
+    "Lewisham West and East Dulwich"
+   ],
+   [
+    "4630",
+    "Ben Lake",
+    "PC",
+    "Ceredigion Preseli"
+   ],
+   [
+    "4632",
+    "Anna McMorrin",
+    "Lab",
+    "Cardiff North"
+   ],
+   [
+    "4634",
+    "Christine Jardine",
+    "LD",
+    "Edinburgh West"
+   ],
+   [
+    "4641",
+    "Alex Norris",
+    "Lab",
+    "Nottingham North and Kimberley"
+   ],
+   [
+    "4656",
+    "Layla Moran",
+    "LD",
+    "Oxford West and Abingdon"
+   ],
+   [
+    "4673",
+    "Jo Platt",
+    "Lab",
+    "Leigh and Atherton"
+   ],
+   [
+    "4682",
+    "Luke Pollard",
+    "Lab",
+    "Plymouth Sutton and Devonport"
+   ],
+   [
+    "4769",
+    "Daisy Cooper",
+    "LD",
+    "St Albans"
+   ],
+   [
+    "4777",
+    "Sarah Owen",
+    "Lab",
+    "Luton North"
+   ],
+   [
+    "4781",
+    "Luke Evans",
+    "Con",
+    "Hinckley and Bosworth"
+   ],
+   [
+    "4783",
+    "Kate Osborne",
+    "Lab",
+    "Jarrow and Gateshead East"
+   ],
+   [
+    "4787",
+    "James Wild",
+    "Con",
+    "North West Norfolk"
+   ],
+   [
+    "4797",
+    "James Murray",
+    "Lab",
+    "Ealing North"
+   ],
+   [
+    "4805",
+    "Alicia Kearns",
+    "Con",
+    "Rutland and Stamford"
+   ],
+   [
+    "4811",
+    "Navendu Mishra",
+    "Lab",
+    "Stockport"
+   ],
+   [
+    "4828",
+    "Paula Barker",
+    "Lab",
+    "Liverpool Wavertree"
+   ],
+   [
+    "4864",
+    "Olivia Blake",
+    "Lab",
+    "Sheffield Hallam"
+   ],
+   [
+    "4869",
+    "Nadia Whittome",
+    "Lab",
+    "Nottingham East"
+   ],
+   [
+    "4871",
+    "Christian Wakeford",
+    "Lab",
+    "Bury South"
+   ],
+   [
+    "4873",
+    "Rachel Hopkins",
+    "Lab",
+    "Luton South and South Bedfordshire"
+   ],
+   [
+    "4918",
+    "Sarah Green",
+    "LD",
+    "Chesham and Amersham"
+   ],
+   [
+    "4923",
+    "Kim Leadbeater",
+    "Lab",
+    "Spen Valley"
+   ],
+   [
+    "4934",
+    "Helen Morgan",
+    "LD",
+    "North Shropshire"
+   ],
+   [
+    "4942",
+    "Richard Foord",
+    "LD",
+    "Honiton and Sidmouth"
+   ],
+   [
+    "4943",
+    "Simon Lightwood",
+    "Lab",
+    "Wakefield and Rothwell"
+   ],
+   [
+    "4976",
+    "Samantha Dixon",
+    "Lab",
+    "Chester North and Neston"
+   ],
+   [
+    "4979",
+    "Andrew Western",
+    "Lab",
+    "Stretford and Urmston"
+   ],
+   [
+    "4993",
+    "Keir Mather",
+    "Lab",
+    "Selby"
+   ],
+   [
+    "4995",
+    "Sarah Dyke",
+    "LD",
+    "Glastonbury and Somerton"
+   ],
+   [
+    "5000",
+    "Alistair Strathern",
+    "Lab",
+    "Hitchin"
+   ],
+   [
+    "5001",
+    "Sarah Edwards",
+    "Lab",
+    "Tamworth"
+   ],
+   [
+    "5010",
+    "Damien Egan",
+    "Lab",
+    "Bristol North East"
+   ],
+   [
+    "5025",
+    "Chris Webb",
+    "Lab",
+    "Blackpool South"
+   ],
+   [
+    "5028",
+    "Lewis Atkinson",
+    "Lab",
+    "Sunderland Central"
+   ],
+   [
+    "5029",
+    "Emma Foody",
+    "Lab",
+    "Cramlington and Killingworth"
+   ],
+   [
+    "5030",
+    "Simon Opher",
+    "Lab",
+    "Stroud"
+   ],
+   [
+    "5031",
+    "Mark Ferguson",
+    "Lab",
+    "Gateshead Central and Whickham"
+   ],
+   [
+    "5032",
+    "Tom Gordon",
+    "LD",
+    "Harrogate and Knaresborough"
+   ],
+   [
+    "5033",
+    "Josh MacAlister",
+    "Lab",
+    "Whitehaven and Workington"
+   ],
+   [
+    "5035",
+    "Will Stone",
+    "Lab",
+    "Swindon North"
+   ],
+   [
+    "5036",
+    "Jodie Gosling",
+    "Lab",
+    "Nuneaton"
+   ],
+   [
+    "5040",
+    "Liz Jarvis",
+    "LD",
+    "Eastleigh"
+   ],
+   [
+    "5041",
+    "Shaun Davies",
+    "Lab",
+    "Telford"
+   ],
+   [
+    "5042",
+    "Pam Cox",
+    "Lab",
+    "Colchester"
+   ],
+   [
+    "5045",
+    "Jonathan Brash",
+    "Lab",
+    "Hartlepool"
+   ],
+   [
+    "5046",
+    "Andrew Ranger",
+    "Lab",
+    "Wrexham"
+   ],
+   [
+    "5051",
+    "Kevin Bonavia",
+    "Lab",
+    "Stevenage"
+   ],
+   [
+    "5053",
+    "Natalie Fleet",
+    "Lab",
+    "Bolsover"
+   ],
+   [
+    "5054",
+    "Calvin Bailey",
+    "Lab",
+    "Leyton and Wanstead"
+   ],
+   [
+    "5055",
+    "Max Wilkinson",
+    "LD",
+    "Cheltenham"
+   ],
+   [
+    "5061",
+    "Andrew Lewin",
+    "Lab",
+    "Welwyn Hatfield"
+   ],
+   [
+    "5065",
+    "Rachel Taylor",
+    "Lab",
+    "North Warwickshire and Bedworth"
+   ],
+   [
+    "5067",
+    "Tony Vaughan",
+    "Lab",
+    "Folkestone and Hythe"
+   ],
+   [
+    "5069",
+    "Torsten Bell",
+    "Lab",
+    "Swansea West"
+   ],
+   [
+    "5070",
+    "Lisa Smart",
+    "LD",
+    "Hazel Grove"
+   ],
+   [
+    "5075",
+    "Deirdre Costigan",
+    "Lab",
+    "Ealing Southall"
+   ],
+   [
+    "5077",
+    "Jacob Collier",
+    "Lab",
+    "Burton and Uttoxeter"
+   ],
+   [
+    "5078",
+    "Pippa Heylings",
+    "LD",
+    "South Cambridgeshire"
+   ],
+   [
+    "5082",
+    "Jake Richards",
+    "Lab",
+    "Rother Valley"
+   ],
+   [
+    "5083",
+    "Bobby Dean",
+    "LD",
+    "Carshalton and Wallington"
+   ],
+   [
+    "5085",
+    "Llinos Medi",
+    "PC",
+    "Ynys M\u00f4n"
+   ],
+   [
+    "5086",
+    "Josh Babarinde",
+    "LD",
+    "Eastbourne"
+   ],
+   [
+    "5088",
+    "Sarah Coombes",
+    "Lab",
+    "West Bromwich"
+   ],
+   [
+    "5095",
+    "Kirith Entwistle",
+    "Lab",
+    "Bolton North East"
+   ],
+   [
+    "5096",
+    "Ian Sollom",
+    "LD",
+    "St Neots and Mid Cambridgeshire"
+   ],
+   [
+    "5098",
+    "Marie Tidball",
+    "Lab",
+    "Penistone and Stocksbridge"
+   ],
+   [
+    "5099",
+    "Miatta Fahnbulleh",
+    "Lab",
+    "Peckham"
+   ],
+   [
+    "5101",
+    "Ashley Fox",
+    "Con",
+    "Bridgwater"
+   ],
+   [
+    "5102",
+    "Carla Denyer",
+    "Green",
+    "Bristol Central"
+   ],
+   [
+    "5103",
+    "Luke Taylor",
+    "LD",
+    "Sutton and Cheam"
+   ],
+   [
+    "5104",
+    "Gill German",
+    "Lab",
+    "Clwyd North"
+   ],
+   [
+    "5106",
+    "David Burton-Sampson",
+    "Lab",
+    "Southend West and Leigh"
+   ],
+   [
+    "5107",
+    "Linsey Farnsworth",
+    "Lab",
+    "Amber Valley"
+   ],
+   [
+    "5109",
+    "Chris Bloore",
+    "Lab",
+    "Redditch"
+   ],
+   [
+    "5110",
+    "Euan Stainbank",
+    "Lab",
+    "Falkirk"
+   ],
+   [
+    "5111",
+    "Martin Wrigley",
+    "LD",
+    "Newton Abbot"
+   ],
+   [
+    "5112",
+    "Luke Akehurst",
+    "Lab",
+    "North Durham"
+   ],
+   [
+    "5113",
+    "Claire Hughes",
+    "Lab",
+    "Bangor Aberconwy"
+   ],
+   [
+    "5114",
+    "Kirsty McNeill",
+    "Lab",
+    "Midlothian"
+   ],
+   [
+    "5115",
+    "Jon Pearce",
+    "Lab",
+    "High Peak"
+   ],
+   [
+    "5118",
+    "Chris Curtis",
+    "Lab",
+    "Milton Keynes North"
+   ],
+   [
+    "5119",
+    "Natasha Irons",
+    "Lab",
+    "Croydon East"
+   ],
+   [
+    "5121",
+    "Henry Tufnell",
+    "Lab",
+    "Mid and South Pembrokeshire"
+   ],
+   [
+    "5122",
+    "Manuela Perteghella",
+    "LD",
+    "Stratford-on-Avon"
+   ],
+   [
+    "5126",
+    "Dave Robertson",
+    "Lab",
+    "Lichfield"
+   ],
+   [
+    "5127",
+    "John Slinger",
+    "Lab",
+    "Rugby"
+   ],
+   [
+    "5130",
+    "Matt Turmaine",
+    "Lab",
+    "Watford"
+   ],
+   [
+    "5133",
+    "Alice Macdonald",
+    "Lab",
+    "Norwich North"
+   ],
+   [
+    "5134",
+    "Andy MacNae",
+    "Lab",
+    "Rossendale and Darwen"
+   ],
+   [
+    "5137",
+    "Maureen Burke",
+    "Lab",
+    "Glasgow North East"
+   ],
+   [
+    "5138",
+    "Ian Roome",
+    "LD",
+    "North Devon"
+   ],
+   [
+    "5139",
+    "Emily Darlington",
+    "Lab",
+    "Milton Keynes Central"
+   ],
+   [
+    "5140",
+    "Claire Young",
+    "LD",
+    "Thornbury and Yate"
+   ],
+   [
+    "5141",
+    "Alex Mayer",
+    "Lab",
+    "Dunstable and Leighton Buzzard"
+   ],
+   [
+    "5146",
+    "Michael Payne",
+    "Lab",
+    "Gedling"
+   ],
+   [
+    "5148",
+    "Hamish Falconer",
+    "Lab",
+    "Lincoln"
+   ],
+   [
+    "5150",
+    "Samantha Niblett",
+    "Lab",
+    "South Derbyshire"
+   ],
+   [
+    "5154",
+    "Sarah Hall",
+    "Lab",
+    "Warrington South"
+   ],
+   [
+    "5155",
+    "Chris Kane",
+    "Lab",
+    "Stirling and Strathallan"
+   ],
+   [
+    "5157",
+    "Susan Murray",
+    "LD",
+    "Mid Dunbartonshire"
+   ],
+   [
+    "5159",
+    "Connor Rand",
+    "Lab",
+    "Altrincham and Sale West"
+   ],
+   [
+    "5160",
+    "Jenny Riddell-Carpenter",
+    "Lab",
+    "Suffolk Coastal"
+   ],
+   [
+    "5163",
+    "Peter Prinsley",
+    "Lab",
+    "Bury St Edmunds and Stowmarket"
+   ],
+   [
+    "5164",
+    "Steff Aquarone",
+    "LD",
+    "North Norfolk"
+   ],
+   [
+    "5165",
+    "Peter Swallow",
+    "Lab",
+    "Bracknell"
+   ],
+   [
+    "5166",
+    "Mark Sewards",
+    "Lab",
+    "Leeds South West and Morley"
+   ],
+   [
+    "5167",
+    "Gregor Poynton",
+    "Lab",
+    "Livingston"
+   ],
+   [
+    "5171",
+    "Julia Buckley",
+    "Lab",
+    "Shrewsbury"
+   ],
+   [
+    "5172",
+    "Dan Aldridge",
+    "Lab",
+    "Weston-super-Mare"
+   ],
+   [
+    "5174",
+    "Fred Thomas",
+    "Lab",
+    "Plymouth Moor View"
+   ],
+   [
+    "5175",
+    "Alex Barros-Curtis",
+    "Lab",
+    "Cardiff West"
+   ],
+   [
+    "5176",
+    "Baggy Shanker",
+    "Lab",
+    "Derby South"
+   ],
+   [
+    "5181",
+    "Becky Gittins",
+    "Lab",
+    "Clwyd East"
+   ],
+   [
+    "5182",
+    "Charlotte Cane",
+    "LD",
+    "Ely and East Cambridgeshire"
+   ],
+   [
+    "5185",
+    "Alan Gemmell",
+    "Lab",
+    "Central Ayrshire"
+   ],
+   [
+    "5187",
+    "Josh Dean",
+    "Lab",
+    "Hertford and Stortford"
+   ],
+   [
+    "5191",
+    "Adam Dance",
+    "LD",
+    "Yeovil"
+   ],
+   [
+    "5192",
+    "Helena Dollimore",
+    "Lab",
+    "Hastings and Rye"
+   ],
+   [
+    "5193",
+    "Callum Anderson",
+    "Lab",
+    "Buckingham and Bletchley"
+   ],
+   [
+    "5194",
+    "Steve Yemm",
+    "Lab",
+    "Mansfield"
+   ],
+   [
+    "5195",
+    "Andrew Cooper",
+    "Lab",
+    "Mid Cheshire"
+   ],
+   [
+    "5197",
+    "Neil Shastri-Hurst",
+    "Con",
+    "Solihull West and Shirley"
+   ],
+   [
+    "5198",
+    "Chris Coghlan",
+    "LD",
+    "Dorking and Horley"
+   ],
+   [
+    "5201",
+    "Victoria Collins",
+    "LD",
+    "Harpenden and Berkhamsted"
+   ],
+   [
+    "5202",
+    "Jessica Toale",
+    "Lab",
+    "Bournemouth West"
+   ],
+   [
+    "5204",
+    "Sarah Sackman",
+    "Lab",
+    "Finchley and Golders Green"
+   ],
+   [
+    "5207",
+    "Clive Jones",
+    "LD",
+    "Wokingham"
+   ],
+   [
+    "5210",
+    "Tom Hayes",
+    "Lab",
+    "Bournemouth East"
+   ],
+   [
+    "5216",
+    "Caroline Voaden",
+    "LD",
+    "South Devon"
+   ],
+   [
+    "5217",
+    "Lloyd Hatton",
+    "Lab",
+    "South Dorset"
+   ],
+   [
+    "5219",
+    "Mike Martin",
+    "LD",
+    "Tunbridge Wells"
+   ],
+   [
+    "5220",
+    "Tristan Osborne",
+    "Lab",
+    "Chatham and Aylesford"
+   ],
+   [
+    "5221",
+    "Steve Witherden",
+    "Lab",
+    "Montgomeryshire and Glynd\u0175r"
+   ],
+   [
+    "5222",
+    "Tom Rutland",
+    "Lab",
+    "East Worthing and Shoreham"
+   ],
+   [
+    "5223",
+    "Jim Dickson",
+    "Lab",
+    "Dartford"
+   ],
+   [
+    "5225",
+    "Lizzi Collinge",
+    "Lab",
+    "Morecambe and Lunesdale"
+   ],
+   [
+    "5226",
+    "Michelle Welsh",
+    "Lab",
+    "Sherwood Forest"
+   ],
+   [
+    "5227",
+    "Jas Athwal",
+    "Lab",
+    "Ilford South"
+   ],
+   [
+    "5229",
+    "Joe Powell",
+    "Lab",
+    "Kensington and Bayswater"
+   ],
+   [
+    "5230",
+    "Warinder Juss",
+    "Lab",
+    "Wolverhampton West"
+   ],
+   [
+    "5232",
+    "Lorraine Beavers",
+    "Lab",
+    "Blackpool North and Fleetwood"
+   ],
+   [
+    "5233",
+    "Lee Pitcher",
+    "Lab",
+    "Doncaster East and the Isle of Axholme"
+   ],
+   [
+    "5236",
+    "Jade Botterill",
+    "Lab",
+    "Ossett and Denby Dale"
+   ],
+   [
+    "5237",
+    "Chris Vince",
+    "Lab",
+    "Harlow"
+   ],
+   [
+    "5238",
+    "Alex Ballinger",
+    "Lab",
+    "Halesowen"
+   ],
+   [
+    "5239",
+    "Sarah Gibson",
+    "LD",
+    "Chippenham"
+   ],
+   [
+    "5241",
+    "Aphra Brandreth",
+    "Con",
+    "Chester South and Eddisbury"
+   ],
+   [
+    "5242",
+    "Michael Wheeler",
+    "Lab",
+    "Worsley and Eccles"
+   ],
+   [
+    "5245",
+    "Chris Murray",
+    "Lab",
+    "Edinburgh East and Musselburgh"
+   ],
+   [
+    "5248",
+    "Luke Murphy",
+    "Lab",
+    "Basingstoke"
+   ],
+   [
+    "5249",
+    "Ellie Chowns",
+    "Green",
+    "North Herefordshire"
+   ],
+   [
+    "5254",
+    "Alison Hume",
+    "Lab",
+    "Scarborough and Whitby"
+   ],
+   [
+    "5257",
+    "Rachel Blake",
+    "Lab",
+    "Cities of London and Westminster"
+   ],
+   [
+    "5258",
+    "Louise Sandher-Jones",
+    "Lab",
+    "North East Derbyshire"
+   ],
+   [
+    "5259",
+    "Jeevun Sandher",
+    "Lab",
+    "Loughborough"
+   ],
+   [
+    "5260",
+    "Katie White",
+    "Lab",
+    "Leeds North West"
+   ],
+   [
+    "5263",
+    "Alex Brewer",
+    "LD",
+    "North East Hampshire"
+   ],
+   [
+    "5265",
+    "James MacCleary",
+    "LD",
+    "Lewes"
+   ],
+   [
+    "5266",
+    "Mike Tapp",
+    "Lab",
+    "Dover and Deal"
+   ],
+   [
+    "5274",
+    "Sonia Kumar",
+    "Lab",
+    "Dudley"
+   ],
+   [
+    "5275",
+    "Graeme Downie",
+    "Lab",
+    "Dunfermline and Dollar"
+   ],
+   [
+    "5276",
+    "Chris Ward",
+    "Lab",
+    "Brighton Kemptown and Peacehaven"
+   ],
+   [
+    "5279",
+    "Jayne Kirkham",
+    "Lab",
+    "Truro and Falmouth"
+   ],
+   [
+    "5283",
+    "Alison Bennett",
+    "LD",
+    "Mid Sussex"
+   ],
+   [
+    "5284",
+    "David Chadwick",
+    "LD",
+    "Brecon, Radnor and Cwm Tawe"
+   ],
+   [
+    "5286",
+    "Anna Sabine",
+    "LD",
+    "Frome and East Somerset"
+   ],
+   [
+    "5287",
+    "Tim Roca",
+    "Lab",
+    "Macclesfield"
+   ],
+   [
+    "5289",
+    "Harpreet Uppal",
+    "Lab",
+    "Huddersfield"
+   ],
+   [
+    "5290",
+    "Leigh Ingham",
+    "Lab",
+    "Stafford"
+   ],
+   [
+    "5291",
+    "Catherine Fookes",
+    "Lab",
+    "Monmouthshire"
+   ],
+   [
+    "5293",
+    "Cat Eccles",
+    "Lab",
+    "Stourbridge"
+   ],
+   [
+    "5296",
+    "Freddie van Mierlo",
+    "LD",
+    "Henley and Thame"
+   ],
+   [
+    "5298",
+    "Lauren Edwards",
+    "Lab",
+    "Rochester and Strood"
+   ],
+   [
+    "5300",
+    "Kevin McKenna",
+    "Lab",
+    "Sittingbourne and Sheppey"
+   ],
+   [
+    "5302",
+    "Noah Law",
+    "Lab",
+    "St Austell and Newquay"
+   ],
+   [
+    "5304",
+    "Danny Chambers",
+    "LD",
+    "Winchester"
+   ],
+   [
+    "5305",
+    "Georgia Gould",
+    "Lab",
+    "Queen's Park and Maida Vale"
+   ],
+   [
+    "5306",
+    "Claire Hazelgrove",
+    "Lab",
+    "Filton and Bradley Stoke"
+   ],
+   [
+    "5307",
+    "Beccy Cooper",
+    "Lab",
+    "Worthing West"
+   ],
+   [
+    "5308",
+    "Sam Carling",
+    "Lab",
+    "North West Cambridgeshire"
+   ],
+   [
+    "5310",
+    "Lee Dillon",
+    "LD",
+    "Newbury"
+   ],
+   [
+    "5312",
+    "Sadik Al-Hassan",
+    "Lab",
+    "North Somerset"
+   ],
+   [
+    "5313",
+    "Z\u00f6e Franklin",
+    "LD",
+    "Guildford"
+   ],
+   [
+    "5314",
+    "Si\u00e2n Berry",
+    "Green",
+    "Brighton Pavilion"
+   ],
+   [
+    "5315",
+    "Lee Barron",
+    "Lab",
+    "Corby and East Northamptonshire"
+   ],
+   [
+    "5317",
+    "Paul Davies",
+    "Lab",
+    "Colne Valley"
+   ],
+   [
+    "5318",
+    "Olly Glover",
+    "LD",
+    "Didcot and Wantage"
+   ],
+   [
+    "5320",
+    "Adrian Ramsay",
+    "Green",
+    "Waveney Valley"
+   ],
+   [
+    "5322",
+    "Will Forster",
+    "LD",
+    "Woking"
+   ],
+   [
+    "5323",
+    "Matt Bishop",
+    "Lab",
+    "Forest of Dean"
+   ],
+   [
+    "5324",
+    "Sarah Russell",
+    "Lab",
+    "Congleton"
+   ],
+   [
+    "5325",
+    "Charlie Maynard",
+    "LD",
+    "Witney"
+   ],
+   [
+    "5326",
+    "Edward Morello",
+    "LD",
+    "West Dorset"
+   ],
+   [
+    "5327",
+    "Vikki Slade",
+    "LD",
+    "Mid Dorset and North Poole"
+   ],
+   [
+    "5329",
+    "John Milne",
+    "LD",
+    "Horsham"
+   ],
+   [
+    "5330",
+    "Peter Bedford",
+    "Con",
+    "Mid Leicestershire"
+   ],
+   [
+    "5331",
+    "Rosie Wrighting",
+    "Lab",
+    "Kettering"
+   ],
+   [
+    "5333",
+    "Lucy Rigby",
+    "Lab",
+    "Northampton North"
+   ],
+   [
+    "5336",
+    "Helen Maguire",
+    "LD",
+    "Epsom and Ewell"
+   ],
+   [
+    "5339",
+    "Danny Beales",
+    "Lab",
+    "Uxbridge and South Ruislip"
+   ],
+   [
+    "5341",
+    "Laura Kyrke-Smith",
+    "Lab",
+    "Aylesbury"
+   ],
+   [
+    "5342",
+    "John Whitby",
+    "Lab",
+    "Derbyshire Dales"
+   ],
+   [
+    "5343",
+    "Joshua Reynolds",
+    "LD",
+    "Maidenhead"
+   ],
+   [
+    "5348",
+    "David Taylor",
+    "Lab",
+    "Hemel Hempstead"
+   ],
+   [
+    "5350",
+    "Ben Maguire",
+    "LD",
+    "North Cornwall"
+   ],
+   [
+    "5353",
+    "Anna Gelderd",
+    "Lab",
+    "South East Cornwall"
+   ],
+   [
+    "5354",
+    "Cameron Thomas",
+    "Ind",
+    "Tewkesbury"
+   ],
+   [
+    "5359",
+    "Neil Duncan-Jordan",
+    "Lab",
+    "Poole"
+   ],
+   [
+    "5447",
+    "Hannah Spencer",
+    "Green",
+    "Gorton and Denton"
+   ],
+   [
+    "4456",
+    "Jeff Smith",
+    "Lab",
+    "Manchester Withington"
+   ],
+   [
+    "4610",
+    "Bambos Charalambous",
+    "Lab",
+    "Southgate and Wood Green"
+   ]
+  ],
+  "noes": [
+   [
+    "39",
+    "John Whittingdale",
+    "Con",
+    "Maldon"
+   ],
+   [
+    "40",
+    "Bernard Jenkin",
+    "Con",
+    "Harwich and North Essex"
+   ],
+   [
+    "54",
+    "Julian Lewis",
+    "Con",
+    "New Forest East"
+   ],
+   [
+    "55",
+    "Desmond Swayne",
+    "Con",
+    "New Forest West"
+   ],
+   [
+    "146",
+    "Barry Gardiner",
+    "Lab",
+    "Brent West"
+   ],
+   [
+    "152",
+    "Iain Duncan Smith",
+    "Con",
+    "Chingford and Woodford Green"
+   ],
+   [
+    "163",
+    "Stephen Timms",
+    "Lab",
+    "East Ham"
+   ],
+   [
+    "172",
+    "Diane Abbott",
+    "Lab",
+    "Hackney North and Stoke Newington"
+   ],
+   [
+    "185",
+    "Jeremy Corbyn",
+    "YP",
+    "Islington North"
+   ],
+   [
+    "188",
+    "Ed Davey",
+    "LD",
+    "Kingston and Surbiton"
+   ],
+   [
+    "193",
+    "Siobhain McDonagh",
+    "Lab",
+    "Mitcham and Morden"
+   ],
+   [
+    "206",
+    "David Lammy",
+    "Lab",
+    "Tottenham"
+   ],
+   [
+    "242",
+    "Christopher Chope",
+    "Con",
+    "Christchurch"
+   ],
+   [
+    "249",
+    "Geoffrey Clifton-Brown",
+    "Con",
+    "North Cotswolds"
+   ],
+   [
+    "345",
+    "Edward Leigh",
+    "Con",
+    "Gainsborough"
+   ],
+   [
+    "350",
+    "John Hayes",
+    "Con",
+    "South Holland and The Deepings"
+   ],
+   [
+    "410",
+    "Jon Trickett",
+    "Lab",
+    "Normanton and Hemsworth"
+   ],
+   [
+    "429",
+    "Derek Twigg",
+    "Lab",
+    "Widnes and Halewood"
+   ],
+   [
+    "449",
+    "Graham Stringer",
+    "Lab",
+    "Blackley and Middleton South"
+   ],
+   [
+    "473",
+    "Mark Hendrick",
+    "Lab",
+    "Preston"
+   ],
+   [
+    "1171",
+    "Liam Byrne",
+    "Lab",
+    "Birmingham Hodge Hill and Solihull North"
+   ],
+   [
+    "1409",
+    "Gregory Campbell",
+    "DUP",
+    "East Londonderry"
+   ],
+   [
+    "1444",
+    "Mark Francois",
+    "Con",
+    "Rayleigh and Wickford"
+   ],
+   [
+    "1447",
+    "Andrew Rosindell",
+    "RUK",
+    "Romford"
+   ],
+   [
+    "1466",
+    "Andrew Murrison",
+    "Con",
+    "South West Wiltshire"
+   ],
+   [
+    "1489",
+    "Dawn Butler",
+    "Lab",
+    "Brent East"
+   ],
+   [
+    "1508",
+    "Geoffrey Cox",
+    "Con",
+    "Torridge and Tavistock"
+   ],
+   [
+    "1512",
+    "David Mundell",
+    "Con",
+    "Dumfriesshire, Clydesdale and Tweeddale"
+   ],
+   [
+    "1524",
+    "Meg Hillier",
+    "Lab",
+    "Hackney South and Shoreditch"
+   ],
+   [
+    "1541",
+    "Nia Griffith",
+    "Lab",
+    "Llanelli"
+   ],
+   [
+    "1560",
+    "Jeremy Wright",
+    "Con",
+    "Kenilworth and Southam"
+   ],
+   [
+    "1576",
+    "Mark Pritchard",
+    "Con",
+    "The Wrekin"
+   ],
+   [
+    "1579",
+    "Mary Creagh",
+    "Lab",
+    "Coventry East"
+   ],
+   [
+    "1591",
+    "Tim Farron",
+    "LD",
+    "Westmorland and Lonsdale"
+   ],
+   [
+    "1593",
+    "Sammy Wilson",
+    "DUP",
+    "East Antrim"
+   ],
+   [
+    "3912",
+    "Richard Fuller",
+    "Con",
+    "North Bedfordshire"
+   ],
+   [
+    "3914",
+    "Shabana Mahmood",
+    "Lab",
+    "Birmingham Ladywood"
+   ],
+   [
+    "3924",
+    "Yasmin Qureshi",
+    "Lab",
+    "Bolton South and Walkden"
+   ],
+   [
+    "3948",
+    "Rebecca Harris",
+    "Con",
+    "Castle Point"
+   ],
+   [
+    "3957",
+    "Martin Vickers",
+    "Con",
+    "Brigg and Immingham"
+   ],
+   [
+    "3969",
+    "Damian Hinds",
+    "Con",
+    "East Hampshire"
+   ],
+   [
+    "3973",
+    "Grahame Morris",
+    "Lab",
+    "Easington"
+   ],
+   [
+    "3991",
+    "Jesse Norman",
+    "Con",
+    "Hereford and South Herefordshire"
+   ],
+   [
+    "3997",
+    "Alec Shelbrooke",
+    "Con",
+    "Wetherby and Easingwold"
+   ],
+   [
+    "4005",
+    "Bob Blackman",
+    "Con",
+    "Harrow East"
+   ],
+   [
+    "4018",
+    "Helen Grant",
+    "Con",
+    "Maidstone and Malling"
+   ],
+   [
+    "4020",
+    "George Freeman",
+    "Con",
+    "Mid Norfolk"
+   ],
+   [
+    "4030",
+    "Karl Turner",
+    "Ind",
+    "Kingston upon Hull East"
+   ],
+   [
+    "4032",
+    "Stuart Andrew",
+    "Con",
+    "Daventry"
+   ],
+   [
+    "4040",
+    "Chris Evans",
+    "Lab",
+    "Caerphilly"
+   ],
+   [
+    "4046",
+    "Bridget Phillipson",
+    "Lab",
+    "Houghton and Sunderland South"
+   ],
+   [
+    "4051",
+    "John Glen",
+    "Con",
+    "Salisbury"
+   ],
+   [
+    "4066",
+    "Priti Patel",
+    "Con",
+    "Witham"
+   ],
+   [
+    "4076",
+    "Valerie Vaz",
+    "Lab",
+    "Walsall and Bloxwich"
+   ],
+   [
+    "4095",
+    "Steve Barclay",
+    "Con",
+    "North East Cambridgeshire"
+   ],
+   [
+    "4107",
+    "Harriett Baldwin",
+    "Con",
+    "West Worcestershire"
+   ],
+   [
+    "4108",
+    "Gavin Williamson",
+    "Con",
+    "Stone, Great Wyrley and Penkridge"
+   ],
+   [
+    "4110",
+    "Karen Bradley",
+    "Con",
+    "Staffordshire Moorlands"
+   ],
+   [
+    "4118",
+    "Julian Smith",
+    "Con",
+    "Skipton and Ripon"
+   ],
+   [
+    "4119",
+    "Jonathan Reynolds",
+    "Lab",
+    "Stalybridge and Hyde"
+   ],
+   [
+    "4124",
+    "Chi Onwurah",
+    "Lab",
+    "Newcastle upon Tyne Central and West"
+   ],
+   [
+    "4125",
+    "Catherine McKinnell",
+    "Lab",
+    "Newcastle upon Tyne North"
+   ],
+   [
+    "4126",
+    "Mary Glindon",
+    "Lab",
+    "Newcastle upon Tyne East and Wallsend"
+   ],
+   [
+    "4131",
+    "Jim Shannon",
+    "DUP",
+    "Strangford"
+   ],
+   [
+    "4138",
+    "Rushanara Ali",
+    "Lab",
+    "Bethnal Green and Stepney"
+   ],
+   [
+    "4139",
+    "Ian Lavery",
+    "Lab",
+    "Blyth and Ashington"
+   ],
+   [
+    "4253",
+    "Seema Malhotra",
+    "Lab",
+    "Feltham and Heston"
+   ],
+   [
+    "4264",
+    "Stephen Doughty",
+    "Lab",
+    "Cardiff South and Penarth"
+   ],
+   [
+    "4269",
+    "Andy McDonald",
+    "Lab",
+    "Middlesbrough and Thornaby East"
+   ],
+   [
+    "4277",
+    "Emma Lewell",
+    "Lab",
+    "South Shields"
+   ],
+   [
+    "4316",
+    "Mike Kane",
+    "Lab",
+    "Wythenshawe and Sale East"
+   ],
+   [
+    "4320",
+    "Robert Jenrick",
+    "RUK",
+    "Newark"
+   ],
+   [
+    "4356",
+    "Angela Rayner",
+    "Lab",
+    "Ashton-under-Lyne"
+   ],
+   [
+    "4358",
+    "Wendy Morton",
+    "Con",
+    "Aldridge-Brownhills"
+   ],
+   [
+    "4360",
+    "Gavin Robinson",
+    "DUP",
+    "Belfast East"
+   ],
+   [
+    "4362",
+    "Edward Argar",
+    "Con",
+    "Melton and Syston"
+   ],
+   [
+    "4366",
+    "James Cleverly",
+    "Con",
+    "Braintree"
+   ],
+   [
+    "4368",
+    "Neil Coyle",
+    "Lab",
+    "Bermondsey and Old Southwark"
+   ],
+   [
+    "4384",
+    "Mike Wood",
+    "Con",
+    "Kingswinford and South Staffordshire"
+   ],
+   [
+    "4394",
+    "Imran Hussain",
+    "Lab",
+    "Bradford East"
+   ],
+   [
+    "4396",
+    "Rebecca Long Bailey",
+    "Lab",
+    "Salford"
+   ],
+   [
+    "4407",
+    "Nigel Huddleston",
+    "Con",
+    "Droitwich and Evesham"
+   ],
+   [
+    "4409",
+    "Naz Shah",
+    "Lab",
+    "Bradford West"
+   ],
+   [
+    "4418",
+    "Justin Madders",
+    "Lab",
+    "Ellesmere Port and Bromborough"
+   ],
+   [
+    "4439",
+    "Alberto Costa",
+    "Con",
+    "South Leicestershire"
+   ],
+   [
+    "4457",
+    "Marie Rimmer",
+    "Lab",
+    "St Helens South and Whiston"
+   ],
+   [
+    "4462",
+    "Tom Tugendhat",
+    "Con",
+    "Tonbridge"
+   ],
+   [
+    "4471",
+    "Rachael Maskell",
+    "Lab",
+    "York Central"
+   ],
+   [
+    "4475",
+    "Suella Braverman",
+    "RUK",
+    "Fareham and Waterlooville"
+   ],
+   [
+    "4479",
+    "Nick Thomas-Symonds",
+    "Lab",
+    "Torfaen"
+   ],
+   [
+    "4484",
+    "Alan Mak",
+    "Con",
+    "Havant"
+   ],
+   [
+    "4491",
+    "Vicky Foxcroft",
+    "Lab",
+    "Lewisham North"
+   ],
+   [
+    "4493",
+    "Richard Burgon",
+    "Lab",
+    "Leeds East"
+   ],
+   [
+    "4494",
+    "Simon Hoare",
+    "Con",
+    "North Dorset"
+   ],
+   [
+    "4504",
+    "Wes Streeting",
+    "Lab",
+    "Ilford North"
+   ],
+   [
+    "4510",
+    "Helen Hayes",
+    "Lab",
+    "Dulwich and West Norwood"
+   ],
+   [
+    "4511",
+    "Rupa Huq",
+    "Lab",
+    "Ealing Central and Acton"
+   ],
+   [
+    "4513",
+    "Mims Davies",
+    "Con",
+    "East Grinstead and Uckfield"
+   ],
+   [
+    "4515",
+    "Kate Osamor",
+    "Lab",
+    "Edmonton and Winchmore Hill"
+   ],
+   [
+    "4527",
+    "Helen Whately",
+    "Con",
+    "Faversham and Mid Kent"
+   ],
+   [
+    "4569",
+    "Jim McMahon",
+    "Lab",
+    "Oldham West, Chadderton and Royton"
+   ],
+   [
+    "4573",
+    "Rosena Allin-Khan",
+    "Lab",
+    "Tooting"
+   ],
+   [
+    "4591",
+    "Sarah Olney",
+    "LD",
+    "Richmond Park"
+   ],
+   [
+    "4592",
+    "Caroline Johnson",
+    "Con",
+    "Sleaford and North Hykeham"
+   ],
+   [
+    "4595",
+    "Gareth Snell",
+    "Lab",
+    "Stoke-on-Trent Central"
+   ],
+   [
+    "4597",
+    "Kemi Badenoch",
+    "Con",
+    "North West Essex"
+   ],
+   [
+    "4598",
+    "Mohammad Yasin",
+    "Lab",
+    "Bedford"
+   ],
+   [
+    "4601",
+    "Andrew Bowie",
+    "Con",
+    "West Aberdeenshire and Kincardine"
+   ],
+   [
+    "4603",
+    "Preet Kaur Gill",
+    "Lab",
+    "Birmingham Edgbaston"
+   ],
+   [
+    "4607",
+    "Stephanie Peacock",
+    "Lab",
+    "Barnsley South"
+   ],
+   [
+    "4608",
+    "John Lamont",
+    "Con",
+    "Berwickshire, Roxburgh and Selkirk"
+   ],
+   [
+    "4612",
+    "Jamie Stone",
+    "LD",
+    "Caithness, Sutherland and Easter Ross"
+   ],
+   [
+    "4613",
+    "Alex Burghart",
+    "Con",
+    "Brentwood and Ongar"
+   ],
+   [
+    "4616",
+    "Rosie Duffield",
+    "Ind",
+    "Canterbury"
+   ],
+   [
+    "4618",
+    "Liz Twist",
+    "Lab",
+    "Blaydon and Consett"
+   ],
+   [
+    "4621",
+    "Darren Jones",
+    "Lab",
+    "Bristol North West"
+   ],
+   [
+    "4637",
+    "James Frith",
+    "Lab",
+    "Bury North"
+   ],
+   [
+    "4638",
+    "Tanmanjeet Singh Dhesi",
+    "Lab",
+    "Slough"
+   ],
+   [
+    "4645",
+    "Emma Hardy",
+    "Lab",
+    "Kingston upon Hull West and Haltemprice"
+   ],
+   [
+    "4647",
+    "Julia Lopez",
+    "Con",
+    "Hornchurch and Upminster"
+   ],
+   [
+    "4654",
+    "Matt Rodda",
+    "Lab",
+    "Reading Central"
+   ],
+   [
+    "4657",
+    "Anneliese Dodds",
+    "Lab",
+    "Oxford East"
+   ],
+   [
+    "4676",
+    "Marsha De Cordova",
+    "Lab",
+    "Battersea"
+   ],
+   [
+    "4679",
+    "Neil O'Brien",
+    "Con",
+    "Harborough, Oadby and Wigston"
+   ],
+   [
+    "4698",
+    "Janet Daby",
+    "Lab",
+    "Lewisham East"
+   ],
+   [
+    "4739",
+    "Jerome Mayhew",
+    "Con",
+    "Broadland and Fakenham"
+   ],
+   [
+    "4742",
+    "Stuart Anderson",
+    "Con",
+    "South Shropshire"
+   ],
+   [
+    "4743",
+    "Lee Anderson",
+    "RUK",
+    "Ashfield"
+   ],
+   [
+    "4747",
+    "Tahir Ali",
+    "Lab",
+    "Birmingham Hall Green and Moseley"
+   ],
+   [
+    "4753",
+    "Mary Kelly Foy",
+    "Lab",
+    "City of Durham"
+   ],
+   [
+    "4759",
+    "Joy Morrissey",
+    "Con",
+    "Beaconsfield"
+   ],
+   [
+    "4764",
+    "Bell Ribeiro-Addy",
+    "Lab",
+    "Clapham and Brixton Hill"
+   ],
+   [
+    "4776",
+    "Munira Wilson",
+    "LD",
+    "Twickenham"
+   ],
+   [
+    "4778",
+    "Greg Smith",
+    "Con",
+    "Mid Buckinghamshire"
+   ],
+   [
+    "4785",
+    "Ben Spencer",
+    "Con",
+    "Runnymede and Weybridge"
+   ],
+   [
+    "4786",
+    "Zarah Sultana",
+    "YP",
+    "Coventry South"
+   ],
+   [
+    "4788",
+    "Fleur Anderson",
+    "Lab",
+    "Putney"
+   ],
+   [
+    "4790",
+    "Apsana Begum",
+    "Lab",
+    "Poplar and Limehouse"
+   ],
+   [
+    "4798",
+    "Gareth Bacon",
+    "Con",
+    "Orpington"
+   ],
+   [
+    "4803",
+    "Paul Holmes",
+    "Con",
+    "Hamble Valley"
+   ],
+   [
+    "4804",
+    "Gagan Mohindra",
+    "Con",
+    "South West Hertfordshire"
+   ],
+   [
+    "4806",
+    "Claire Coutinho",
+    "Con",
+    "East Surrey"
+   ],
+   [
+    "4813",
+    "Richard Holden",
+    "Con",
+    "Basildon and Billericay"
+   ],
+   [
+    "4818",
+    "Saqib Bhatti",
+    "Con",
+    "Meriden and Solihull East"
+   ],
+   [
+    "4820",
+    "Abena Oppong-Asare",
+    "Lab",
+    "Erith and Thamesmead"
+   ],
+   [
+    "4822",
+    "Feryal Clark",
+    "Lab",
+    "Enfield North"
+   ],
+   [
+    "4831",
+    "Ian Byrne",
+    "Lab",
+    "Liverpool West Derby"
+   ],
+   [
+    "4844",
+    "Matt Vickers",
+    "Con",
+    "Stockton West"
+   ],
+   [
+    "4850",
+    "Gareth Davies",
+    "Con",
+    "Grantham and Bourne"
+   ],
+   [
+    "4853",
+    "Neil Hudson",
+    "Con",
+    "Epping Forest"
+   ],
+   [
+    "4857",
+    "Carla Lockhart",
+    "DUP",
+    "Upper Bann"
+   ],
+   [
+    "4858",
+    "Danny Kruger",
+    "RUK",
+    "East Wiltshire"
+   ],
+   [
+    "4860",
+    "Kieran Mullan",
+    "Con",
+    "Bexhill and Battle"
+   ],
+   [
+    "4861",
+    "Robbie Moore",
+    "Con",
+    "Keighley and Ilkley"
+   ],
+   [
+    "4870",
+    "Florence Eshalomi",
+    "Lab",
+    "Vauxhall and Camberwell Green"
+   ],
+   [
+    "4872",
+    "David Simmonds",
+    "Con",
+    "Ruislip, Northwood and Pinner"
+   ],
+   [
+    "4874",
+    "Andrew Griffith",
+    "Con",
+    "Arundel and South Downs"
+   ],
+   [
+    "4932",
+    "Louie French",
+    "Con",
+    "Old Bexley and Sidcup"
+   ],
+   [
+    "4981",
+    "Ashley Dalton",
+    "Lab",
+    "West Lancashire"
+   ],
+   [
+    "4998",
+    "Michael Shanks",
+    "Lab",
+    "Rutherglen"
+   ],
+   [
+    "5034",
+    "Josh Newbury",
+    "Lab",
+    "Cannock Chase"
+   ],
+   [
+    "5037",
+    "Lola McEvoy",
+    "Lab",
+    "Darlington"
+   ],
+   [
+    "5038",
+    "Anneliese Midgley",
+    "Lab",
+    "Knowsley"
+   ],
+   [
+    "5039",
+    "Kanishka Narayan",
+    "Lab",
+    "Vale of Glamorgan"
+   ],
+   [
+    "5043",
+    "Lillian Jones",
+    "Lab",
+    "Kilmarnock and Loudoun"
+   ],
+   [
+    "5048",
+    "Antonia Bance",
+    "Lab",
+    "Tipton and Wednesbury"
+   ],
+   [
+    "5049",
+    "Michelle Scrogham",
+    "Lab",
+    "Barrow and Furness"
+   ],
+   [
+    "5050",
+    "Lewis Cocking",
+    "Con",
+    "Broxbourne"
+   ],
+   [
+    "5052",
+    "Patrick Hurley",
+    "Lab",
+    "Southport"
+   ],
+   [
+    "5056",
+    "Jen Craft",
+    "Lab",
+    "Thurrock"
+   ],
+   [
+    "5057",
+    "Douglas McAllister",
+    "Lab",
+    "West Dunbartonshire"
+   ],
+   [
+    "5058",
+    "Juliet Campbell",
+    "Lab",
+    "Broxtowe"
+   ],
+   [
+    "5059",
+    "Gurinder Singh Josan",
+    "Lab",
+    "Smethwick"
+   ],
+   [
+    "5062",
+    "Nick Timothy",
+    "Con",
+    "West Suffolk"
+   ],
+   [
+    "5063",
+    "Johanna Baxter",
+    "Lab",
+    "Paisley and Renfrewshire South"
+   ],
+   [
+    "5066",
+    "Steve Darling",
+    "LD",
+    "Torbay"
+   ],
+   [
+    "5068",
+    "Shivani Raja",
+    "Con",
+    "Leicester East"
+   ],
+   [
+    "5071",
+    "Paul Waugh",
+    "Lab",
+    "Rochdale"
+   ],
+   [
+    "5072",
+    "Andrew Snowden",
+    "Con",
+    "Fylde"
+   ],
+   [
+    "5073",
+    "Marie Goldman",
+    "LD",
+    "Chelmsford"
+   ],
+   [
+    "5074",
+    "Paul Foster",
+    "Lab",
+    "South Ribble"
+   ],
+   [
+    "5076",
+    "Blair McDougall",
+    "Lab",
+    "East Renfrewshire"
+   ],
+   [
+    "5080",
+    "Alan Strickland",
+    "Lab",
+    "Newton Aycliffe and Spennymoor"
+   ],
+   [
+    "5087",
+    "Tom Collins",
+    "Lab",
+    "Worcester"
+   ],
+   [
+    "5089",
+    "Ben Obese-Jecty",
+    "Con",
+    "Huntingdon"
+   ],
+   [
+    "5090",
+    "Tom Morrison",
+    "LD",
+    "Cheadle"
+   ],
+   [
+    "5092",
+    "David Baines",
+    "Lab",
+    "St Helens North"
+   ],
+   [
+    "5093",
+    "Alison Taylor",
+    "Lab",
+    "Paisley and Renfrewshire North"
+   ],
+   [
+    "5094",
+    "Julie Minns",
+    "Lab",
+    "Carlisle"
+   ],
+   [
+    "5097",
+    "Bayo Alaba",
+    "Ind",
+    "Southend East and Rochford"
+   ],
+   [
+    "5100",
+    "Blake Stephenson",
+    "Con",
+    "Mid Bedfordshire"
+   ],
+   [
+    "5108",
+    "Sam Rushworth",
+    "Lab",
+    "Bishop Auckland"
+   ],
+   [
+    "5116",
+    "Chris McDonald",
+    "Lab",
+    "Stockton North"
+   ],
+   [
+    "5117",
+    "Sarah Smith",
+    "Lab",
+    "Hyndburn"
+   ],
+   [
+    "5120",
+    "Shockat Adam",
+    "Ind",
+    "Leicester South"
+   ],
+   [
+    "5123",
+    "Polly Billington",
+    "Lab",
+    "East Thanet"
+   ],
+   [
+    "5124",
+    "Markus Campbell-Savours",
+    "Lab",
+    "Penrith and Solway"
+   ],
+   [
+    "5125",
+    "Sorcha Eastwood",
+    "APNI",
+    "Lagan Valley"
+   ],
+   [
+    "5129",
+    "Martin McCluskey",
+    "Lab",
+    "Inverclyde and Renfrewshire West"
+   ],
+   [
+    "5132",
+    "Liam Conlon",
+    "Lab",
+    "Beckenham and Penge"
+   ],
+   [
+    "5135",
+    "Oliver Ryan",
+    "Lab",
+    "Burnley"
+   ],
+   [
+    "5136",
+    "Imogen Walker",
+    "Lab",
+    "Hamilton and Clyde Valley"
+   ],
+   [
+    "5142",
+    "Abtisam Mohamed",
+    "Lab",
+    "Sheffield Central"
+   ],
+   [
+    "5143",
+    "Catherine Atkinson",
+    "Lab",
+    "Derby North"
+   ],
+   [
+    "5144",
+    "Richard Quigley",
+    "Lab",
+    "Isle of Wight West"
+   ],
+   [
+    "5147",
+    "Luke Myer",
+    "Lab",
+    "Middlesbrough South and East Cleveland"
+   ],
+   [
+    "5149",
+    "Amanda Hack",
+    "Lab",
+    "North West Leicestershire"
+   ],
+   [
+    "5151",
+    "David Williams",
+    "Lab",
+    "Stoke-on-Trent North"
+   ],
+   [
+    "5152",
+    "Sureena Brackenridge",
+    "Lab",
+    "Wolverhampton North East"
+   ],
+   [
+    "5156",
+    "Jess Asato",
+    "Lab",
+    "Lowestoft"
+   ],
+   [
+    "5158",
+    "Rupert Lowe",
+    "RB",
+    "Great Yarmouth"
+   ],
+   [
+    "5162",
+    "Matthew Patrick",
+    "Lab",
+    "Wirral West"
+   ],
+   [
+    "5169",
+    "Charlie Dewhirst",
+    "Con",
+    "Bridlington and The Wolds"
+   ],
+   [
+    "5170",
+    "John Grady",
+    "Lab",
+    "Glasgow East"
+   ],
+   [
+    "5173",
+    "Alex Baker",
+    "Lab",
+    "Aldershot"
+   ],
+   [
+    "5177",
+    "Ann Davies",
+    "PC",
+    "Caerfyrddin"
+   ],
+   [
+    "5178",
+    "Sally Jameson",
+    "Lab",
+    "Doncaster Central"
+   ],
+   [
+    "5179",
+    "Kirsteen Sullivan",
+    "Lab",
+    "Bathgate and Linlithgow"
+   ],
+   [
+    "5180",
+    "Nesil Caliskan",
+    "Lab",
+    "Barking"
+   ],
+   [
+    "5183",
+    "Frank McNally",
+    "Lab",
+    "Coatbridge and Bellshill"
+   ],
+   [
+    "5184",
+    "Daniel Francis",
+    "Lab",
+    "Bexleyheath and Crayford"
+   ],
+   [
+    "5186",
+    "Bradley Thomas",
+    "Con",
+    "Bromsgrove"
+   ],
+   [
+    "5189",
+    "Gordon McKee",
+    "Lab",
+    "Glasgow South"
+   ],
+   [
+    "5190",
+    "Patricia Ferguson",
+    "Lab",
+    "Glasgow West"
+   ],
+   [
+    "5200",
+    "Kenneth Stevenson",
+    "Lab",
+    "Airdrie and Shotts"
+   ],
+   [
+    "5203",
+    "Alison Griffiths",
+    "Con",
+    "Bognor Regis and Littlehampton"
+   ],
+   [
+    "5205",
+    "Ben Goldsborough",
+    "Lab",
+    "South Norfolk"
+   ],
+   [
+    "5209",
+    "Peter Fortune",
+    "Con",
+    "Bromley and Biggin Hill"
+   ],
+   [
+    "5211",
+    "James Asser",
+    "Lab",
+    "West Ham and Beckton"
+   ],
+   [
+    "5212",
+    "Scott Arthur",
+    "Lab",
+    "Edinburgh South West"
+   ],
+   [
+    "5213",
+    "Zubir Ahmed",
+    "Lab",
+    "Glasgow South West"
+   ],
+   [
+    "5214",
+    "Brian Mathew",
+    "LD",
+    "Melksham and Devizes"
+   ],
+   [
+    "5215",
+    "Naushabah Khan",
+    "Lab",
+    "Gillingham and Rainham"
+   ],
+   [
+    "5218",
+    "David Smith",
+    "Lab",
+    "North Northumberland"
+   ],
+   [
+    "5228",
+    "Maya Ellis",
+    "Lab",
+    "Ribble Valley"
+   ],
+   [
+    "5231",
+    "Adnan Hussain",
+    "Ind",
+    "Blackburn"
+   ],
+   [
+    "5234",
+    "Laurence Turner",
+    "Lab",
+    "Birmingham Northfield"
+   ],
+   [
+    "5240",
+    "Melanie Ward",
+    "Lab",
+    "Cowdenbeath and Kirkcaldy"
+   ],
+   [
+    "5243",
+    "Andrew Pakes",
+    "Lab",
+    "Peterborough"
+   ],
+   [
+    "5246",
+    "Torcuil Crichton",
+    "Lab",
+    "Na h-Eileanan an Iar"
+   ],
+   [
+    "5247",
+    "Sojan Joseph",
+    "Lab",
+    "Ashford"
+   ],
+   [
+    "5250",
+    "Gideon Amos",
+    "LD",
+    "Taunton and Wellington"
+   ],
+   [
+    "5251",
+    "Martin Rhodes",
+    "Lab",
+    "Glasgow North"
+   ],
+   [
+    "5253",
+    "Richard Baker",
+    "Lab",
+    "Glenrothes and Mid Fife"
+   ],
+   [
+    "5255",
+    "Joe Robertson",
+    "Con",
+    "Isle of Wight East"
+   ],
+   [
+    "5256",
+    "Jonathan Davies",
+    "Lab",
+    "Mid Derbyshire"
+   ],
+   [
+    "5262",
+    "Alex Easton",
+    "Ind",
+    "North Down"
+   ],
+   [
+    "5264",
+    "Jonathan Hinder",
+    "Lab",
+    "Pendle and Clitheroe"
+   ],
+   [
+    "5267",
+    "Yuan Yang",
+    "Lab",
+    "Earley and Woodley"
+   ],
+   [
+    "5268",
+    "Iqbal Mohamed",
+    "Ind",
+    "Dewsbury and Batley"
+   ],
+   [
+    "5269",
+    "Lauren Sullivan",
+    "Lab",
+    "Gravesham"
+   ],
+   [
+    "5270",
+    "Darren Paffey",
+    "Lab",
+    "Southampton Itchen"
+   ],
+   [
+    "5272",
+    "Margaret Mullane",
+    "Lab",
+    "Dagenham and Rainham"
+   ],
+   [
+    "5278",
+    "Uma Kumaran",
+    "Lab",
+    "Stratford and Bow"
+   ],
+   [
+    "5281",
+    "Anna Dixon",
+    "Lab",
+    "Shipley"
+   ],
+   [
+    "5282",
+    "Dan Tomlinson",
+    "Lab",
+    "Chipping Barnet"
+   ],
+   [
+    "5288",
+    "Al Pinkerton",
+    "LD",
+    "Surrey Heath"
+   ],
+   [
+    "5295",
+    "Josh Fenton-Glynn",
+    "Lab",
+    "Calder Valley"
+   ],
+   [
+    "5297",
+    "Rebecca Paul",
+    "Con",
+    "Reigate"
+   ],
+   [
+    "5299",
+    "Monica Harding",
+    "LD",
+    "Esher and Walton"
+   ],
+   [
+    "5301",
+    "Rebecca Smith",
+    "Con",
+    "South West Devon"
+   ],
+   [
+    "5303",
+    "Patrick Spencer",
+    "Con",
+    "Central Suffolk and North Ipswich"
+   ],
+   [
+    "5311",
+    "Harriet Cross",
+    "Con",
+    "Gordon and Buchan"
+   ],
+   [
+    "5316",
+    "Mike Reader",
+    "Lab",
+    "Northampton South"
+   ],
+   [
+    "5319",
+    "Robin Swann",
+    "UUP",
+    "South Antrim"
+   ],
+   [
+    "5321",
+    "Paul Kohler",
+    "LD",
+    "Wimbledon"
+   ],
+   [
+    "5328",
+    "Sean Woodcock",
+    "Lab",
+    "Banbury"
+   ],
+   [
+    "5332",
+    "Lincoln Jopp",
+    "Con",
+    "Spelthorne"
+   ],
+   [
+    "5334",
+    "Allison Gardner",
+    "Lab",
+    "Stoke-on-Trent South"
+   ],
+   [
+    "5335",
+    "Jess Brown-Fuller",
+    "LD",
+    "Chichester"
+   ],
+   [
+    "5337",
+    "Olivia Bailey",
+    "Lab",
+    "Reading West and Mid Berkshire"
+   ],
+   [
+    "5340",
+    "Jack Rankin",
+    "Con",
+    "Windsor"
+   ],
+   [
+    "5344",
+    "Ben Coleman",
+    "Lab",
+    "Chelsea and Fulham"
+   ],
+   [
+    "5345",
+    "Peter Lamb",
+    "Lab",
+    "Crawley"
+   ],
+   [
+    "5346",
+    "Calum Miller",
+    "LD",
+    "Bicester and Woodstock"
+   ],
+   [
+    "5347",
+    "David Reed",
+    "Con",
+    "Exmouth and Exeter East"
+   ],
+   [
+    "5349",
+    "Alex McIntyre",
+    "Lab",
+    "Gloucester"
+   ],
+   [
+    "5351",
+    "Gregory Stafford",
+    "Con",
+    "Farnham and Bordon"
+   ],
+   [
+    "5352",
+    "Roz Savage",
+    "LD",
+    "South Cotswolds"
+   ],
+   [
+    "5355",
+    "Sarah Bool",
+    "Con",
+    "South Northamptonshire"
+   ],
+   [
+    "5356",
+    "Jim Allister",
+    "TUV",
+    "North Antrim"
+   ],
+   [
+    "5357",
+    "Ayoub Khan",
+    "Ind",
+    "Birmingham Perry Barr"
+   ],
+   [
+    "5358",
+    "John Cooper",
+    "Con",
+    "Dumfries and Galloway"
+   ],
+   [
+    "5360",
+    "David Pinto-Duschinsky",
+    "Lab",
+    "Hendon"
+   ],
+   [
+    "5361",
+    "James McMurdock",
+    "Ind",
+    "South Basildon and East Thurrock"
+   ],
+   [
+    "5362",
+    "Angus MacDonald",
+    "LD",
+    "Inverness, Skye and West Ross-shire"
+   ],
+   [
+    "5309",
+    "Katrina Murray",
+    "Lab",
+    "Cumbernauld and Kirkintilloch"
+   ],
+   [
+    "4716",
+    "Ruth Jones",
+    "Lab",
+    "Newport West and Islwyn"
+   ]
+  ],
+  "aye_count": 270,
+  "no_count": 286
+ }
+]

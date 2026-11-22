@@ -1,0 +1,51 @@
+# Benjamin Haddad
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA795958`
+
+## Length of service
+
+- **Last period ended:** 21 October 2024
+- **Periods:** 8 July 2024 to 21 October 2024 (Assemblée nationale; legislature 17); 22 June 2022 to 9 June 2024 (Assemblée nationale; legislature 16)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to 21 October 2024).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 8 October 2024, last 15 October 2024).
+
+## Votes on our ground (5)
+
+Recorded positions (5): “pour” 3, “contre” 2.
+By area (every vote): abortion: “contre” 2, “pour” 2; marriage and family: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 12 Oct 2023 | pour | RE (at the vote) | [l'amendement de suppression n° 1 de M. Delaporte et les amendements identiques suivants à l'article premier de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2755) | marriage and family, tier 2 |
+| 24 Nov 2022 | pour | RE (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | contre | RE (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitut…](https://www.assemblee-nationale.fr/dyn/16/scrutins/626) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | contre | RE (at the vote) | [l'amendement n° 48 de M. Marleix avant l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit…](https://www.assemblee-nationale.fr/dyn/16/scrutins/625) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+
+## Attendance
+
+- **Commission des affaires étrangères**: attended 2 of 9 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2024-10-16.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2024-10-09 to 2024-10-09.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

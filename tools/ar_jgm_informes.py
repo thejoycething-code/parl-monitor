@@ -1,0 +1,366 @@
+#!/usr/bin/env python3
+"""Argentina: the Jefe de Gabinete's written answers to Congress, from the
+Cámara de Diputados' own copies of the Informes de Gestión (13 November 2026).
+
+    python3 tools/ar_jgm_informes.py                    # the weekly step (Mac Mini only)
+    python3 tools/ar_jgm_informes.py --probe-only       # list and read, never store
+    python3 tools/ar_jgm_informes.py --db /tmp/ar.db --raw-dir /tmp/raw --state /tmp/jgm.json
+
+WHY. Under articles 71 and 101 of the Constitution the Jefe de Gabinete
+reports to each chamber in turn, and each report (an "Informe", numbered
+across both chambers: N° 140 in 2024, N° 145 in 2025) answers in writing
+the questions the blocs sent in beforehand, often well over a thousand. It
+is Argentina's nearest thing to written questions, and the monitor had none
+of it: argentina.gob.ar publishes the PDFs, but its robots.txt disallows
+every PDF (Disallow: /*.pdf$), and the Senate's statistics page lists the
+informes only to N° 125 (2020). On 13 November 2026 Chris asked for a
+permission email to the Jefatura (drafted; no public address found) AND for
+this reader.
+
+THE SOURCE. The Cámara's Dirección de Información Parlamentaria keeps every
+informe: an index at INDEX (found through a search engine, never fetched by a
+Claude session) and the PDFs on www3.hcdn.gob.ar (e.g. .../dip/informes/
+informe_142.pdf; older ones informe-32.pdf). These are hcdn hosts, so under
+AR4 only the scheduled monitor on the Mac Mini reads them, never a Claude
+session and never GitHub's runner (this step exits at once there).
+
+BUILT BLIND. Nothing here was measured on a real informe. The question
+layout is the one the informes are known to use from public copies and
+analyses (CIPPEC, Universidad Austral): questions grouped under the asking
+bloc ("BLOQUE ..."), each "PREGUNTA N° n" followed by its text and then
+"RESPUESTA" and the Executive's answer. Every run records what it saw in
+STATE (links found, informes read, questions parsed, on our ground), and the
+PDF stays in the raw archive, so the parser can be fitted to the first real
+informe. An informe that parses to no question is a gap, never a silent
+empty read, and is not marked read (the next run tries again with the next
+reader version).
+
+WHAT ONE RUN DOES. robots.txt of each host first (src/robots_guard; a 5xx
+or no answer is a refusal), our honest UA, no retries, a 10 s floor. The
+index page, then at most MAX_PER_RUN informe PDFs not yet read by this
+reader version, newest first, back to MIN_NUMBER (informe 77, 2010: the
+history goal). Any refusal, timeout or bot page is a gap row (feed
+'ar-jgm-informes') and the step stops for the run.
+
+WHAT IT STORES. Only questions on our ground (src/chamber_store
+classify_question on the question's own words): one ar_questions row each,
+question_id 'JGM-<informe>-<n>', kind 'jgm-informe', the bloc as asker and
+party, addressee 'Jefatura de Gabinete de Ministros', answered = the
+informe's date when a RESPUESTA is printed; and the answer in pq_answers
+(src/pq_answers.process: the key line, answer-only terms), exactly as the
+Senate's pedidos de informes are answered. src/pq_answers_ar.py leaves these
+rows alone (they have no Senate expediente page).
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import io
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import chamber_store as cs, db, drain, pq_answers  # noqa: E402
+from src.http import FetchError, HttpClient, RobotsRefused  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+
+import ar_hcdn_actas as hca  # noqa: E402  (link, date and refusal helpers)
+
+CC = "ar"
+FEED = "ar-jgm-informes"
+KIND = "jgm-informe"
+READER = "jgm-1"                     # bump when the parser changes: informes are read again
+INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
+HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
+STATE = os.path.join(ROOT, "data", "ar-jgm-informes.json")
+MAX_PER_RUN = 2
+MIN_NUMBER = 77                      # 2010, the history goal
+THROTTLE_S = 10.0
+TIMEOUT_S = 120                      # an informe runs to hundreds of pages
+BUDGET_S = 600.0
+GAPS_EXIT = 3
+ADDRESSEE = "Jefatura de Gabinete de Ministros"
+
+_NUM_IN_URL = re.compile(r"(?i)informe[\s_\-]*(?:n[°º.o]*\s*)?(\d{2,3})(?!\d)")
+_NUM_IN_LABEL = re.compile(r"(?i)\binforme\s*(?:n[°º.o]*\s*)?(\d{2,3})\b|^\s*(?:n[°º.o]*\s*)?(\d{2,3})\s*$")
+_PREGUNTA = re.compile(r"(?im)^[ \t]*PREGUNTA[ \t]+(?:N[°º.o]*[ \t]*)?(\d{1,4})\b[ \t.:-]*")
+_RESPUESTA = re.compile(r"(?im)^[ \t]*RESPUESTA\b[ \t.:-]*")
+_BLOQUE = re.compile(r"(?im)^[ \t]*BLOQUE[ \t]+([^\n]{2,120})$")
+_MULTI = re.compile(r"\n{3,}")
+
+
+# --- the index ---------------------------------------------------------------------
+
+def informe_links(page, base=INDEX):
+    """{number: pdf url} for every informe PDF the index links (the first link
+    for a number wins; a second volume is not read)."""
+    out = {}
+    for url, label in hca._links(page, base):
+        if urllib.parse.urlsplit(url).hostname not in HOSTS:
+            continue
+        if not urllib.parse.urlsplit(url).path.lower().endswith(".pdf"):
+            continue
+        m = _NUM_IN_URL.search(urllib.parse.unquote(urllib.parse.urlsplit(url).path))
+        n = m and m.group(1)
+        if not n:
+            lm = _NUM_IN_LABEL.search(label or "")
+            n = lm and (lm.group(1) or lm.group(2))
+        if n and int(n) not in out:
+            out[int(n)] = url
+    return out
+
+
+def due(links, done, max_n=MAX_PER_RUN, min_number=MIN_NUMBER):
+    """The informe numbers to read this run: not read by this reader, newest first."""
+    todo = sorted((n for n in links if n >= min_number and str(n) not in done), reverse=True)
+    return todo[:max_n]
+
+
+# --- one informe ----------------------------------------------------------------------
+
+def pdf_text(data):
+    import logging
+    import pypdf
+    logging.getLogger("pypdf").setLevel(logging.CRITICAL)
+    reader = pypdf.PdfReader(io.BytesIO(data))
+    return "\n".join((p.extract_text() or "") for p in reader.pages)
+
+
+def _clean(text):
+    return _MULTI.sub("\n\n", (text or "").strip())
+
+
+def questions_in(text):
+    """[{n, bloc, question, answer}] in print order. The bloc is the last
+    'BLOQUE ...' heading above the question; the answer is what follows the
+    question's first RESPUESTA (None when no RESPUESTA is printed)."""
+    marks = list(_PREGUNTA.finditer(text or ""))
+    blocs = [(m.start(), " ".join(m.group(1).split()).strip(" .:-")) for m in _BLOQUE.finditer(text or "")]
+    out = []
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
+        body = text[m.end():end]
+        # a bloc heading inside this body belongs to the next question
+        nxt = [b for b in blocs if m.end() <= b[0] < end]
+        if nxt:
+            body = text[m.end():nxt[0][0]]
+        bloc = None
+        for pos, name in blocs:
+            if pos < m.start():
+                bloc = name
+        r = _RESPUESTA.search(body)
+        q = _clean(body[:r.start()] if r else body)
+        a = _clean(body[r.end():]) if r else None
+        if q:
+            out.append({"n": int(m.group(1)), "bloc": bloc, "question": q, "answer": a or None})
+    return out
+
+
+def informe_date(text, fallback):
+    return hca.iso_date((text or "")[:4000]) or fallback
+
+
+class JgmReader(pq_answers.Reader):
+    """The pq_answers side: the answer is already in hand (process(), as Ireland)."""
+    cc = "ar"
+    version = READER
+    table, key_col = "ar_questions", "question_id"
+    language = "es"
+
+    def candidates(self, conn):
+        return []
+
+    def fetch(self, row):
+        return pq_answers.unreadable("read with its informe (tools/ar_jgm_informes.py)")
+
+
+def store(conn, number, url, date, items, taxes, today, log=print):
+    """Store the questions on our ground; returns how many."""
+    reader = JgmReader()
+    _, wl, mask = reader.taxonomy()
+    kept = 0
+    for it in items:
+        m = cs.classify_question(taxes, it["question"])
+        if not m:
+            continue
+        kept += 1
+        key = "JGM-{0}-{1}".format(number, it["n"])
+        first = " ".join(it["question"].split())
+        title = "Informe JGM N° {0}, pregunta {1}: {2}".format(number, it["n"], first)[:600]
+        rec = {"question_id": key, "kind": KIND, "date": date, "title": title,
+               "text": it["question"], "asker": it["bloc"], "party": it["bloc"],
+               "addressee": ADDRESSEE, "answered": date if it["answer"] else None, "url": url}
+        cs.store_question(conn, CC, rec, m, today)
+        a = pq_answers.Answer("answered" if it["answer"] else "unanswered",
+                              question_text=it["question"], answer_text=it["answer"],
+                              answered=date if it["answer"] else None, ministry=ADDRESSEE,
+                              asker=it["bloc"], url=url, refs=[key], language="es")
+        row = {"key": key, "date": date, "title": title, "text": it["question"],
+               "asker": it["bloc"], "addressee": ADDRESSEE, "url": url,
+               "areas": cs.dumps(m.areas)}
+        pq_answers.process(conn, reader, row, a, taxes, wl, mask, today=today)
+    conn.commit()
+    return kept
+
+
+# --- the run ------------------------------------------------------------------------
+
+class Run:
+    def __init__(self, conn, client, today, state=None, log=print, budget=None, store_rows=True,
+                 max_per_run=MAX_PER_RUN):
+        self.conn, self.client, self.today = conn, client, today
+        self.state = state or {}
+        self.log, self.budget, self.store_rows = log, budget, store_rows
+        self.max_per_run = max_per_run
+        self.gaps = []
+        self.r = {"date": today, "reader": READER, "index_url": INDEX, "index_status": None,
+                  "links": 0, "newest": None, "read": [], "gaps": [], "requests": 0}
+
+    def gap(self, detail):
+        self.gaps.append(detail)
+        self.r["gaps"].append(detail)
+        self.log("  [gap] {0}: {1}".format(FEED, detail))
+        if self.conn is not None:
+            self.conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                              (self.today, FEED, detail))
+            self.conn.commit()
+
+    def fetch(self, url, slug, what):
+        if self.budget is not None and self.budget.exhausted():
+            self.gap("{0} not asked: the step's time budget ran out".format(what))
+            return None
+        if not self.client.allowed(url):
+            self.gap("{0}: robots.txt refuses {1}; the step stops for this run".format(what, url))
+            return None
+        self.r["requests"] += 1
+        try:
+            data = self.client.get_bytes(url, FEED, slug, timeout=TIMEOUT_S)
+        except RobotsRefused as exc:
+            self.gap("{0} refused by robots.txt ({1}); the step stops for this run".format(
+                what, str(getattr(exc, "reason", exc))[:160]))
+            return None
+        except FetchError as exc:
+            self.gap("{0} not read ({1}); the step stops for this run, never retried".format(
+                what, hca._why(exc)))
+            return None
+        if hca.sniff(data) == "html" and hca.is_bot_page(data[:8000].decode("utf-8", "replace")):
+            self.gap("{0}: a bot-check page was served; the step stops for this run".format(what))
+            return None
+        return data
+
+    def run(self):
+        done = dict(self.state.get("read") or {})
+        done = {k: v for k, v in done.items() if (v or {}).get("reader") == READER}
+        page = self.fetch(INDEX, "jgm-index", "the informes index")
+        if page is None:
+            return self.r
+        page = page.decode("utf-8", "replace")
+        self.r["index_status"] = "read"
+        links = informe_links(page)
+        self.r["links"] = len(links)
+        self.r["newest"] = max(links) if links else None
+        self.log("{0}: the index links {1} informe PDF(s), newest N° {2}".format(
+            FEED, len(links), self.r["newest"]))
+        if not links:
+            self.gap("the informes index links no informe PDF ({0}); the page is in the raw "
+                     "archive for the parser to be fitted".format(INDEX))
+            return self.r
+        taxes = cs.load_taxonomies(CC)
+        for n in due(links, done, self.max_per_run):
+            url = links[n]
+            data = self.fetch(url, "jgm-informe-{0}".format(n), "informe N° {0}".format(n))
+            if data is None:
+                break
+            if hca.sniff(data) != "pdf":
+                self.gap("informe N° {0} is not a PDF ({1})".format(n, url))
+                continue
+            try:
+                text = pdf_text(data)
+            except Exception as exc:                    # noqa: BLE001 - a bad PDF is a gap
+                self.gap("informe N° {0}: no text ({1})".format(n, type(exc).__name__))
+                continue
+            items = questions_in(text)
+            date = informe_date(text, self.today)
+            rec = {"reader": READER, "url": url, "date": date, "bytes": len(data),
+                   "chars": len(text), "questions": len(items),
+                   "answered": sum(1 for i in items if i["answer"]),
+                   "blocs": sorted({i["bloc"] for i in items if i["bloc"]})[:20],
+                   "sample": " ".join(text[:600].split())}
+            if not items:
+                self.gap("informe N° {0}: no 'PREGUNTA N°' found in {1} characters; the PDF is in "
+                         "the raw archive for the parser to be fitted".format(n, len(text)))
+                rec["on_ground"] = 0
+                self.r["read"].append(dict(rec, number=n))
+                continue
+            rec["on_ground"] = store(self.conn, n, url, date, items, taxes, self.today,
+                                     self.log) if self.store_rows else None
+            done[str(n)] = rec
+            self.r["read"].append(dict(rec, number=n))
+            self.log("{0}: informe N° {1} ({2}): {3} question(s), {4} answered, {5} on our "
+                     "ground".format(FEED, n, date, len(items), rec["answered"], rec["on_ground"]))
+        self.state["read"] = done
+        return self.r
+
+
+def save_state(path, state, result):
+    out = {"about": "The Jefe de Gabinete's Informes read from the Camara de Diputados' copies by "
+                    "the scheduled Argentina weekly on the Mac Mini (tools/ar_jgm_informes.py; "
+                    "AR4). Built blind on 13 November 2026.",
+           "latest": result, "read": state.get("read") or {},
+           "history": ([{k: result.get(k) for k in ("date", "index_status", "links", "newest",
+                                                     "requests")}] +
+                       list(state.get("history") or []))[:12]}
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(out, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+    return out
+
+
+def make_client(raw_dir=None):
+    client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=0,
+                              default_timeout=TIMEOUT_S, throttle=THROTTLE_S), FEED)
+    for host in HOSTS:
+        client.set_host_throttle(host, THROTTLE_S)
+    return client
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir")
+    ap.add_argument("--state", default=STATE)
+    ap.add_argument("--probe-only", action="store_true", help="read and count, never store")
+    ap.add_argument("--max", type=int, default=MAX_PER_RUN)
+    ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    args = ap.parse_args(argv)
+    # AR4 as changed by Chris on 22 November 2026 ("Yes, change AR4"): on
+    # GitHub only as the weekly's half, when www.hcdn.gob.ar does not
+    # answer the Mini (jobs/ar-weekly.sh sets AR_HCDN_HALF).
+    if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("AR_HCDN_HALF") != "true":
+        print("{0}: not run on GitHub (AR4: hcdn hosts are read by the Mac Mini's scheduled "
+              "monitor only)".format(FEED))
+        return 0
+    today = datetime.date.today().isoformat()
+    conn = db.init_db(db.connect(args.db))
+    cs.ensure_schema(conn, [CC])
+    state = hca.load_state(args.state)
+    run = Run(conn, make_client(args.raw_dir), today, state=state,
+              budget=drain.Budget(args.budget_seconds), store_rows=not args.probe_only,
+              max_per_run=min(args.max, MAX_PER_RUN))
+    result = run.run()
+    save_state(args.state, state, result)
+    conn.close()
+    return GAPS_EXIT if run.gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

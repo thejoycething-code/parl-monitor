@@ -17,6 +17,29 @@ tools/ca_5ca.py and tools/prov_5ca.py follow, unchanged:
   * Here `draft` outranks `placeable: false`: a drafted "evidence only" call is
     still Claude's, so it counts as unsigned in every tally until signed.
 
+AUTOMATIC VERDICTS (21 October 2026, branch `parity-verdicts`). Christopher,
+20 October 2026: "Apply scores for me based on our settled positions. No
+human check needed." src/vote_verdicts.py gives every vote on our ground an
+automatic verdict where config/settled_positions.yaml can decide it (the
+rules, or the free session judge on the Mini). The newer countries' 5CA
+(src/country5ca.py) counted them from that day; since 21 October the older
+sheets do too, through the helpers below (`automatic_verdicts`, `score`):
+tools/us_5ca.py, ie_5ca.py, au_5ca.py, ca_5ca.py, prov_5ca.py, de_5ca.py and
+make_eu_5ca.py. The rule is the newer countries' one, unchanged:
+  * only a vote with NO signed reading takes one (no entry, a draft, or an
+    unread entry); a signed reading, or one signed as evidence only, always
+    wins;
+  * it scores AUTO_VALUE, +1 or -1, never +2 or -2, so it can place a member
+    at + or - but never at ++ or --, and it is never a decisive division
+    for the absence rule;
+  * it weighs less than any signed act (AUTO_WEIGHT), so it decides a
+    column only where nothing signed does;
+  * every line it scores says AUTOMATIC, a row it decides is labelled
+    [AUTOMATIC] with "weak (automatic verdict, not signed off)", and the
+    sheet's last row says how many votes carried one.
+A division with an automatic verdict on the area is LISTED on the sheet even
+without a stance entry (the drafter never wrote one for most of them).
+
 Entries use `yea:` / `nay:` for the two lobbies whatever the chamber calls them
 (Yea/Nay in Congress; Ta/Nil, stored Yes/No, in the Oireachtas; Aye/No in
 Canberra), on the stance scale -2..2, with `why_yea:` / `why_nay:`. A bill entry
@@ -103,6 +126,76 @@ def value(entry, side):
     return entry.get(side), entry.get("why_" + side)
 
 
+# --- automatic verdicts (21 October 2026; see the module docstring) ----------------
+
+AUTO_VALUE = 1           # + or -, never ++ or --
+AUTO_KIND = "automatic"
+AUTO_WEIGHT = 1          # under every signed kind of act
+UNSIGNED = ("none", "draft", "unread")
+AUTO_NOTE = ("Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions "
+             "(config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.")
+
+
+def automatic_verdicts(conn, cc, config_dir=None):
+    """{division key: verdict} of one country's AUTOMATIC verdicts
+    (src/vote_verdicts.combined, the signed ones left out); {} for a country
+    it does not cover, without the table, or on any failure: a sheet never
+    fails on it."""
+    # The shared fallback since 23 October 2026 (Chris, "Just go for the Mac
+    # Mini suggestions"): src/vote_verdicts.automatic, {} on any failure.
+    try:
+        from src import vote_verdicts as vv
+        return vv.automatic(conn, cc, config_dir)
+    except Exception:                                   # noqa: BLE001 - the sheet stands without
+        return {}
+
+
+def automatic_value(entry, verdict, side, status_fn=None):
+    """(+/-AUTO_VALUE, why) for one lobby ('yea' | 'nay') of a vote with no
+    SIGNED reading and an automatic verdict; else (None, None)."""
+    if not verdict or side not in ("yea", "nay") or verdict.get("side") not in ("yes", "no"):
+        return None, None
+    if (status_fn or status)(entry) not in UNSIGNED:
+        return None, None
+    ours = "yea" if verdict["side"] == "yes" else "nay"
+    why = "AUTOMATIC verdict ({0}{1}), not signed off: {2}".format(
+        verdict.get("basis") or "?", ", " + verdict["confidence"] if verdict.get("confidence") else "",
+        " ".join(str(verdict.get("reason") or "").split()))
+    return (AUTO_VALUE if side == ours else -AUTO_VALUE), why
+
+
+def score(entry, side, verdict=None, kind="vote", status_fn=None, value_fn=None):
+    """(value, why, kind) for one recorded vote: the SIGNED reading's value,
+    else the automatic verdict's (kind AUTO_KIND), else (None, None, None)."""
+    s, why = (value_fn or value)(entry, side)
+    if s is not None:
+        return s, why, kind
+    s, why = automatic_value(entry, verdict, side, status_fn)
+    if s is not None:
+        return s, why, AUTO_KIND
+    return None, None, None
+
+
+def automatic_count(keys, entries, automatic, status_fn=None):
+    """How many of these divisions carry an automatic verdict that counts
+    (no signed reading)."""
+    return sum(1 for k in keys if str(k) in (automatic or {})
+               and (status_fn or status)(entries.get(str(k))) in UNSIGNED)
+
+
+def mark_automatic(row, decided, today=None):
+    """Label a row an automatic verdict decided (its best act is AUTO_KIND)."""
+    if decided is None or decided[3] != AUTO_KIND:
+        return row
+    row["based_on"] = "AUTOMATIC verdict from our settled positions, {0}".format(
+        (decided[1] or today or "")[:10])
+    row["confidence"] = "weak (automatic verdict, not signed off)"
+    if "[AUTOMATIC]" not in row["decision_maker"]:
+        row["decision_maker"] += " [AUTOMATIC]"
+    row["automatic"] = True
+    return row
+
+
 def place(scored, weights):
     """(column, conflict, decided): most directional act, then the stronger kind
     of evidence, then the most recent. Never averaged; mixed signs flagged."""
@@ -111,7 +204,9 @@ def place(scored, weights):
         return "0", False, None
     best = max(real, key=lambda s: (abs(s[0] or 0), weights.get(s[3], 0), s[1] or ""))
     signs = {(1 if s[0] > 0 else -1) for s in real if s[0]}
-    return stance.stance_to_column(best[0]), len(signs) > 1, best
+    # A mixed voting record is + or -, or 0 when evenly split (stance.place_mixed).
+    column, best, _note = stance.place_mixed(stance.stance_to_column(best[0]), best, real)
+    return column, len(signs) > 1, best
 
 
 def decisive(divisions, entries):
@@ -148,8 +243,14 @@ def finish_row(pid, lines, scored, weights, name, party, where, sitting, cap_not
         column, capped = "+", True
         comments.insert(0, cap_note)
     if conflict:
-        comments.insert(0, "MIXED RECORD: directional evidence on both sides -- read the acts, "
-                           "not the column")
+        got = stance.mixed_record([s for s in scored if s[0] is not None
+                                   and s[3] in stance.MIXED_VOTE_KINDS])
+        comments.insert(0, stance.mixed_note(got[2], got[3], got[0]) if got else
+                        "MIXED RECORD: directional evidence on both sides -- read the acts, "
+                        "not the column")
+        shift = stance.shift_note(stance._votes_of(scored))
+        if shift:
+            comments.insert(0, shift)
     if decided:
         kind = {"vote": "vote", "sponsored": "a bill sponsored",
                 "cosponsored": "a bill cosponsored"}.get(decided[3], decided[3])
@@ -162,13 +263,14 @@ def finish_row(pid, lines, scored, weights, name, party, where, sitting, cap_not
         based, confidence = "no signed reading", "n/a (evidence only)"
     else:
         based, confidence, comments = "no evidence", "", ["No recorded activity on this area"]
-    return {"person_id": pid, "column": column, "conflict": conflict, "capped": capped,
-            "decision_maker": "{0} ({1}){2}{3}".format(
-                name or pid, party or "?", " - " + where if where else "",
-                "" if sitting else " [FORMER]"),
-            "n_events": len(lines), "based_on": based, "confidence": confidence,
-            "comments": comments, "party": party or "", "where": where or "",
-            "sitting": bool(sitting)}
+    row = {"person_id": pid, "column": column, "conflict": conflict, "capped": capped,
+           "decision_maker": "{0} ({1}){2}{3}".format(
+               name or pid, party or "?", " - " + where if where else "",
+               "" if sitting else " [FORMER]"),
+           "n_events": len(lines), "based_on": based, "confidence": confidence,
+           "comments": comments, "party": party or "", "where": where or "",
+           "sitting": bool(sitting)}
+    return mark_automatic(row, decided, today)
 
 
 def sort_rows(rows):
@@ -178,9 +280,19 @@ def sort_rows(rows):
     return rows
 
 
-def readings_line(signed, unsigned, area_name):
+def readings_line(signed, unsigned, area_name, automatic=0):
     """The plain statement the sheet ends with. With nothing signed it says the
-    columns are blank by design, so a 0 is never read as a judgement."""
+    columns are blank by design, so a 0 is never read as a judgement; with
+    automatic verdicts (21 October 2026) it says how many votes carried one
+    and that they place at + or - only."""
+    if automatic:
+        if not signed:
+            return ("NO SIGNED READINGS for {0}: {1} unsigned. Members are placed only by AUTOMATIC "
+                    "verdicts from our settled positions on {2} vote(s), at + or - only, not signed "
+                    "off. {3}".format(area_name, unsigned, automatic, AUTO_NOTE))
+        return ("Readings for {0}: {1} signed, {2} unsigned; {3} unsigned vote(s) carry an "
+                "AUTOMATIC verdict. Signed readings place at any column; {4}".format(
+                    area_name, signed, unsigned, automatic, AUTO_NOTE))
     if not signed:
         return ("NO SIGNED READINGS for {0}: {1} drafted, 0 signed. No member is placed; every "
                 "row sits at 0 and the sheet is an evidence list. Sign readings in "

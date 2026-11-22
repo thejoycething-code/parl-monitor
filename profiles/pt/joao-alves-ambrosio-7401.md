@@ -1,6 +1,6 @@
 # João Alves Ambrósio
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** IL; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Porto
@@ -13,7 +13,11 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 27 January 2026 to 25 February 2026 (Assembleia da República; legislature XVII; IL)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: IL (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: IL (29 March 2022 to 13 November 2026).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (4)
 
@@ -35,6 +39,12 @@ Every vote:
 |---|---|---|---|---|
 | 13 Feb 2026 | [Atualização de valores da Rede Nacional de Cuidados Continuados Integrados e da Rede Nacional de Cuidados Paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356161) | XVII/R/598 | author | assisted dying |
 | 13 Feb 2026 | [Dispensa da tentativa de conciliação nos processos de divórcio sem consentimento do outro cônjuge nos casos de Crime de Violência Doméstica](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356149) | XVII/J/432 | author | marriage and family |
+
+## Attendance
+
+- **Plenary**: present at 9 of 9 sitting(s), 2026-01-28 to 2026-02-25.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

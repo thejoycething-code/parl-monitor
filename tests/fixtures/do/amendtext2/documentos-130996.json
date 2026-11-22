@@ -1,0 +1,40 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 3,
+ "results": [
+  {
+   "id": 123453,
+   "documento": "Acta 29 del miércoles 18 de noviembre de 2020",
+   "descripcion": "Acta 29 del miércoles 18 de noviembre de 2020\r\n",
+   "extension": "pdf",
+   "cargado": "2021-02-23T14:22:18.5928881",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 130996,
+   "tipoAgenda": null
+  },
+  {
+   "id": 123445,
+   "documento": "Votaciones verificadas sesión 29 del miércoles 18 de noviembre  2020",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 29 del miércoles 18 de noviembre  2020.",
+   "extension": "pdf",
+   "cargado": "2020-11-19T09:56:34.6486376",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 130996,
+   "tipoAgenda": null
+  },
+  {
+   "id": 123414,
+   "documento": "Sesión 29 del miércoles 18 de noviembre de 2020",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 29 del miércoles 18 de noviembre de 2020",
+   "extension": "pdf",
+   "cargado": "2020-11-18T20:01:14.2995026",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 130996,
+   "tipoAgenda": null
+  }
+ ]
+}

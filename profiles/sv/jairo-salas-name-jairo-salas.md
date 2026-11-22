@@ -1,6 +1,6 @@
 # JAIRO SALAS
 
-El Salvador. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
@@ -9,6 +9,7 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 
 Recorded positions (3): “SI” 3.
 By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 

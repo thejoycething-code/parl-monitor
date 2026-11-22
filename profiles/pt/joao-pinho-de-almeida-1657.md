@@ -1,6 +1,6 @@
 # João Pinho de Almeida
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** CDS-PP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Porto
@@ -13,17 +13,33 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 5 April 2024 to 4 June 2025 (legislature XVI, XVII; CDS-PP); 27 November 2015 to 28 March 2022 (legislature XIII, XIV; CDS-PP); 15 October 2009 to 29 December 2013 (legislature XI, XII; CDS-PP); 5 April 2002 to 5 September 2005 (legislature IX, X; CDS-PP)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: CDS-PP (25 October 1999 to 28 March 2022); CDS-PP (26 March 2024 to 16 October 2026).
+Group spells, as the source dates them: CDS-PP (25 October 1999 to 28 March 2022); CDS-PP (26 March 2024 to 13 November 2026).
 
-## Votes on our ground (71)
+## 5CA placement
 
-DERIVED positions (71, from the group's vote, X5; not recorded per member): “A Favor” 33, “Abstenção” 20, “Contra” 18.
-By area (every vote): abortion: “A Favor” 1, “Abstenção” 1; assisted dying: “A Favor” 8, “Abstenção” 4, “Contra” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “A Favor” 6, “Contra” 3, “Abstenção” 1; free speech and civil liberties: “Abstenção” 5, “A Favor” 4, “Contra” 1; religious freedom: “A Favor” 3, “Abstenção” 3, “Contra” 2; marriage and family: “Contra” 8, “A Favor” 5, “Abstenção” 3; prostitution and trafficking: “A Favor” 3, “Abstenção” 3, “Contra” 1.
+- free speech and civil liberties (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-12; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- parental rights and education (Assembleia da República): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; consistent (2 items)).
+- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv): 1 of these 7 rest on speech readings.
+
+## Votes on our ground (484)
+
+Recorded positions (4): “Contra” 4.
+DERIVED positions (480, from the group's vote, X5; not recorded per member): “A Favor” 231, “Contra” 167, “Abstenção” 82.
+By area (every vote): abortion: “Contra” 30, “A Favor” 25, “Abstenção” 8; assisted dying: “A Favor” 35, “Abstenção” 11, “Contra” 9; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 32, “A Favor” 23, “Abstenção” 10; parental rights and education: “A Favor” 37, “Contra” 29, “Abstenção” 21; free speech and civil liberties: “A Favor” 7, “Abstenção” 6, “Contra” 4; religious freedom: “A Favor” 12, “Abstenção” 5, “Contra” 4; marriage and family: “A Favor” 58, “Contra” 34, “Abstenção” 7; surrogacy and embryology: “A Favor” 34, “Contra” 28, “Abstenção” 9; prostitution and trafficking: “A Favor” 15, “Contra” 8, “Abstenção” 5; organ donation: “A Favor” 3, “Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Oct 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em ca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) · **watched** · bill's areas · their vote meant: to approve XVII/J/623 (Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006) on the general principle (first stage) (by rule, from the vote's wording and the bill) | surrogacy and embryology |
 | 30 Sep 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pel…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Reforço dos direitos dos docentes do Ensino Particular e Cooperativo (2.º alteração ao Decreto-Lei n.º 152/201…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377229) · bill's areas | parental rights and education |
@@ -41,13 +57,10 @@ The latest 20:
 | 25 Jun 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Apoio à infância e equidade fiscal: criação de um crédito fiscal que incentiva a natalidade, apoia as famílias…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356951) · bill's areas | marriage and family |
 | 25 Jun 2026 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
-| 19 Jun 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
-| 19 Jun 2026 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Caminho para a Flexissegurança alterando o Código do Trabalho e o Regime jurídico de proteção social na parent…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356913) · bill's areas | marriage and family |
-| 19 Jun 2026 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Reforça os direitos laborais em matéria de parentalidade, saúde, bem-estar e conciliação da vida profissional,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356911) · bill's areas | marriage and family |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+464 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (49)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -58,10 +71,42 @@ The latest 20:
 | 2 Feb 2026 | [Recomenda o reforço da rede de cuidados paliativos pediátricos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356064) | XVII/R/539 | author | assisted dying |
 | 16 Jun 2025 | [Recomenda ao Governo a revisão do conteúdo da disciplina de Cidadania e Desenvolvimento, libertando-a de amarras e agendas ideológicas, e a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315094) | XVII/R/35 | author | parental rights and education, **watched** |
 | 12 Jun 2025 | [Recomenda ao Governo a atualização do valor de apoio financeiro por turma e por ano para os contratos de associação, cooperação e patrocíni…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315083) | XVII/R/26 | author | parental rights and education |
+| 10 Mar 2025 | [Recomenda ao Governo o reforço das medidas fiscais e de segurança social que incentivem a natalidade, através de vantagens para famílias nu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314994) | XVI/R/817 | author | marriage and family |
+| 10 Mar 2025 | [Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314987) | XVI/R/810 | author | marriage and family |
+| 7 Mar 2025 | [Recomenda ao Governo a atualização do valor de apoio financeiro por turma e por ano para os contratos de associação, cooperação e patrocínio](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314971) | XVI/R/799 | author | parental rights and education |
+| 24 Jan 2025 | [Recomenda ao Governo que reveja o conteúdo da disciplina de Cidadania e Desenvolvimento e retire o seu conteúdo ideológico](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314646) | XVI/R/611 | author | parental rights and education, **watched** |
+| 3 Jan 2025 | [Altera a Lei 16/2007, de 17 de abril, densificando o acesso à informação relevante das grávidas para a formação de uma decisão livre, consc…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314472) | XVI/J/408 | author | abortion, religious freedom, **watched** |
+| 4 Oct 2024 | [Recomenda ao Governo que estenda as medidas de Ação Social Escolar aos alunos carenciados que frequentam o Ensino Particular e Cooperativo](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304196) | XVI/R/367 | author | parental rights and education |
+| 18 Sep 2024 | [Recomenda o reforço da oferta de cuidados paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284088) | XVI/R/298 | author | assisted dying |
+| 27 Jun 2021 | [Elimina da Lei n.º 27/2021, de 17 de maio (Carta Portuguesa de Direitos Humanos na era digital) a criação do conceito de desinformação e a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120964) | XIV/J/888 | author | free speech and civil liberties |
+| 7 Apr 2021 | [Recomenda ao Governo que permita a prossecução dos estudos aos dois alunos impedidos pelos pais de frequentarem as aulas de cidadania e des…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110641) | XIV/R/1185 | author | parental rights and education |
+| 16 Mar 2021 | [Plano de Recuperação da Atividade de PMA em contexto de COVID-19.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110505) | XIV/R/1105 | author | surrogacy and embryology |
+| 18 Feb 2021 | [Recomenda ao Governo a adoção de medidas de formação de jovens e famílias em matéria de prevenção da prática de crimes sexuais contra menor…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110336) | XIV/R/987 | author | parental rights and education |
+| 7 Jan 2021 | [Cria a licença parental pré-natal e o subsídio parental pré-natal, procedendo à 18.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, à 5.ª…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45603) | XIV/J/622 | author | marriage and family |
+| 5 Jan 2021 | [Extensão da componente de apoio à família (CAF) e das atividades de enriquecimento curricular aos alunos dos 2.º e 3.º ciclos do ensino bás…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45580) | XIV/R/832 | author | marriage and family |
+
+29 earlier item(s) are in the store.
+
+## Committees and groups (31)
+
+- **Committees:** Comissão da Reforma do Estado e Poder Local (CGP, since 26 June 2025); Comissão de Agricultura e Pescas (CGP, since 26 June 2025); Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (CGP, since 26 June 2025); Comissão de Defesa Nacional (CGP, since 26 June 2025); Comissão de Economia e Coesão Territorial (Suplente, since 26 June 2025); Comissão de Educação e Ciência (Suplente, since 26 June 2025); Comissão de Infraestruturas, Mobilidade e Habitação (Suplente, since 26 June 2025); Comissão de Orçamento, Finanças e Administração Pública (Suplente, since 26 June 2025); Comissão de Saúde (CGP, since 26 June 2025); Comissão de Trabalho, Segurança Social e Inclusão (Suplente, since 26 June 2025); Subcomissão para a Igualdade e Não Discriminação (Efetivo, since 26 September 2025); Subcomissão para a Reinserção Social e Assuntos Prisionais (Efetivo, since 26 September 2025).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Brasil (Membro, since 19 December 2025).
+- **Inquiries:** Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica, I.P. (CGP, since 18 September 2025); Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais (CGP, since 11 December 2025); Comissão Parlamentar de Inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram (CGP, since 14 October 2026); Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 (Suplente, since 14 October 2026).
+- **Other bodies:** Grupo de Trabalho - Aliança Parlamentar Portuguesa pelo Direito à Alimentação (Efetivo, since 2 June 2026); Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 9 July 2025); Grupo de Trabalho - Audiências (Efetivo, since 2 July 2025); Grupo de Trabalho - Criação da Carreira de Medicina Dentária no SNS (Efetivo, since 29 April 2026); Grupo de Trabalho - Criação, modificação e extinção de Freguesias (Efetivo, since 14 October 2025); Grupo de Trabalho - Pagamento dos retroativos aos enfermeiros (Efetivo, since 21 October 2026); Grupo de Trabalho - Saúde Sexual e Reprodutiva (Efetivo, since 17 September 2025); Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado (Suplente, since 24 September 2025); Grupo de Trabalho de Acompanhamento Parlamentar do processo de reprivatização parcial do capital social da TAP (Suplente, since 22 October 2025); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 12 March 2026); Grupo de Trabalho para Acompanhamento da Condição Militar (Efetivo, since 16 July 2025); Grupo de Trabalho para Acompanhamento dos Antigos Combatentes e Deficientes das Forças Armadas (Efetivo, since 16 July 2025); Grupo de Trabalho para as Audiências (Efetivo, since 16 July 2025); Grupo de Trabalho sobre o Montado Nacional (Efetivo, since 30 September 2026).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Hospitalidades | Reuniões de trabalho com diversas entidades públicas, universidades, ONG, representação da União Europeia e comunidade portuguesa de Taiwan; Local: Taiwan; Ofertante: Representação do MNE de Taiwan em Portugal; Duração: 5 dias ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=1657&lg=XVII), made public 7 December 2025) |  |  |  |
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 40 of 40 sitting(s), 2026-05-06 to 2026-10-15.
+- **Plenary**: present at 122 of 128 sitting(s) (6 excused or with a reason given), 2025-06-03 to 2026-10-28.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

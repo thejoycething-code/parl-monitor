@@ -205,6 +205,11 @@ def fetch_roster(ctx, legislature):
     if ctx.dry_run:
         return len(rows)
     pages = 0
+    # The current legislature's roster decides who sits, for everyone: a
+    # member it no longer lists is not sitting (22 October 2026; before, a
+    # member of an earlier legislature kept whatever flag they last had).
+    if legislature == _current_legislature():
+        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
     for r in rows:
         ps.upsert_member(ctx.conn, PROV, r["mid"], name=r["name"], surname=r["surname"],
                          given=r["given"], riding=r["riding"], party=r["caucus"],
@@ -658,6 +663,10 @@ def resolve_division(raw, resolver, date, legislature, document=None, reviewed=N
     if reviewed is not None and division_key:
         notes += reviewed.settle(division_key, votes, getattr(resolver, "base", resolver),
                                  date, legislature)
+        # A member the V&P leaves out and the Hansard division list names
+        # (13 May 2013: 14 against, 13 names; Hansard prints Wilson).
+        notes += reviewed.add(division_key, votes, {"Yea": raw["yeas"], "Nay": raw["nays"]},
+                              getattr(resolver, "base", resolver), date, legislature)
     ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
     if raw.get("problem"):
         ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)

@@ -1,12 +1,12 @@
 # PIZARRO GARCÍA MARIA DEL MAR
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** PACTO HISTÓRICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/pizarro garcia maria del mar`
 
-## Bills and items on our ground they authored or introduced (6)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -16,6 +16,13 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 3 Sep 2025 | PARIDAD ELECTORAL | camara/2025/301 | author | sex-based rights |
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
+|  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión de Investigación y Acusación (Integrante); Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

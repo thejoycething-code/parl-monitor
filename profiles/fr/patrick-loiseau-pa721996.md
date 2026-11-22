@@ -1,0 +1,58 @@
+# Patrick Loiseau
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA721996`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 7 July 2019 to 21 June 2022 (Assemblée nationale; legislature 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (8 July 2019 to 19 September 2019); MODEM (20 September 2019 to 23 September 2020); Dem (24 September 2020 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: NI (first 23 July 2019, last 17 September 2019); MODEM (first 24 September 2019, last 30 July 2020); DEM (first 29 September 2020, last 24 February 2022).
+
+## Votes on our ground (19)
+
+Recorded positions (19): “pour” 10, “contre” 8, “abstention” 1.
+By area (every vote): abortion: “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 3, “pour” 1; surrogacy and embryology: “contre” 4, “pour” 2; organ donation: “pour” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 4 Feb 2022 | pour | DEM (at the vote) | [l'amendement de suppression n° 6 de M. Mbaye à l'article 6 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4368) · their vote meant: to adopt amendment 6 (to delete the provision) to the text “Respect éthique du don d'organes par partenaires non européens” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | pour | DEM (at the vote) | [l'amendement de suppression n° 4 de M. Mbaye à l'article 4 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4366) · their vote meant: to adopt amendment 4 (to delete the provision) to the text “Respect éthique du don d'organes par partenaires non européens” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | pour | DEM (at the vote) | [l'amendement de suppression n° 3 de M. Mbaye à l'article 3 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4365) · their vote meant: to adopt amendment 3 (to delete the provision) to the text “Respect éthique du don d'organes par partenaires non européens” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | pour | DEM (at the vote) | [l'amendement de suppression n° 2 de M. Mbaye à l'article 2 de la proposition de loi visant à garantir le respect éthique du don d'organes p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4364) · their vote meant: to adopt amendment 2 (to delete the provision) to the text “Respect éthique du don d'organes par partenaires non européens” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 4 Feb 2022 | pour | DEM (at the vote) | [l'amendement de suppression n° 1 de M. Mbaye à l'article premier de la proposition de loi visant à garantir le respect éthique du don d'org…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4363) · their vote meant: to adopt amendment 1 (to delete the provision) to the text “Respect éthique du don d'organes par partenaires non européens” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 2 Dec 2021 | contre | DEM (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) | free speech and civil liberties, tier 1 |
+| 30 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 11 Feb 2021 | contre | DEM (at the vote) | [l'amendement n° 2461 (rect.) de M. Le Bohec à l'article 21 du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3396) · bill's areas | religious freedom |
+| 11 Feb 2021 | contre | DEM (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
+| 8 Oct 2020 | abstention | DEM (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) | abortion, tier 1 |
+| 30 Jul 2020 | contre | MODEM (at the vote) | [l'amendement n° 405 de M. Chiche à l'article 2 bis du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2831) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 29 Jul 2020 | contre | MODEM (at the vote) | [l'amendement n° 489 de Mme Battistel à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2825) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 29 Jul 2020 | contre | MODEM (at the vote) | [l'amendement n° 2176 de M. Touraine à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2824) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 29 Jul 2020 | contre | MODEM (at the vote) | [l'amendement n° 488 de Mme Battistel à l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2823) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 13 May 2020 | pour | MODEM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | MODEM (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | pour | MODEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (première lecture).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

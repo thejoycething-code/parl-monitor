@@ -120,7 +120,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import brs_store, db, drain, filter as filt  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import GuardedClient, RobotsRefused  # noqa: E402
 
 FEED = "br-states"
@@ -742,30 +742,18 @@ def fetch_mg_site(client, ctx):
 #
 # ALMG changed dadosabertos.almg.gov.br/robots.txt at our written request
 # (Centro de Atendimento ao Cidadão, protocolo 126599, 14 October 2026;
-# src/robots_guard.PERMISSIONS, docs/robots-runtime.md). It now allows
-# /api/v2/ but STILL disallows every /api/v2/ URL whose query names a page
-# or a sort: `Disallow: /api/v2/*?*p=`, `*?*tp=`, `*?*ord=`, `*?*ordenacao=`.
-# We asked whether paging is acceptable and have no answer yet, so this
-# reader never pages and never sorts:
+# src/robots_guard.PERMISSIONS, docs/robots-runtime.md) to allow /api/v2/.
+# On 10 November 2026 it also lifted the Disallow lines for paging and
+# sorting (p=, tp=, ord=, ordenacao=) and asked us to page instead of
+# reading bills one by one, keeping one request at a time at least 1.5 s
+# apart. Since 13 November 2026 this reader therefore:
 #
-#   * every search asks for page 1 only, at the API's default page size (20
-#     on 15 October 2026, read from each answer's tamanhoPagina, never set);
-#   * a search narrows by publication date instead: one query per week; a
-#     week reporting more occurrences (noOcorrencias) than one page holds is
-#     split in halves, down to single days;
-#   * a single day that still holds more than one page (ALMG publishes bills
-#     in batches: 100 PLs on 14 August 2026) keeps its first page (the
-#     highest numbers: the default order is type, year, number descending)
-#     and the rest are read ONE BY ONE by number, walking down from the
-#     lowest number listed (/proposicoes/{tipo}/{num}/{ano}, no query but
-#     formato=json), within MG_API_FILL_CAP a run; what the cap leaves is a
-#     gap line and is carried to the next run (brs_reads.meta);
-#   * mg_api_url() refuses to build a URL carrying p=, tp=, ord= or
-#     ordenacao=, and the run-time robots guard refuses it again.
-#
-# PAGING MAY BE ENABLED LATER: if ALMG confirms that p=/tp= are acceptable
-# (and lifts the Disallow lines), the date splitting and the number walk can
-# give way to ordinary paging. Until robots.txt itself allows it, it stays off.
+#   * searches one week at a time by publication date and reads every page
+#     of it (p=2, 3, ...; the first page has no p=), at the API's default
+#     page size and order, up to MG_API_PAGE_CAP pages a search;
+#   * re-searches, with paging, any day the old one-by-one walk left
+#     unfinished (brs_reads.meta "pending"), then clears that list;
+#   * never sends tp=, ord= or ordenacao= (mg_api_url refuses them).
 #
 # What the API gives: the bills (PL, PLC, PEC) with ementa, structured
 # authors with party, situação, local (the committee holding it), the date of
@@ -785,21 +773,22 @@ MG_API_THROTTLE = 1.5
 HOST_THROTTLE[MG_API_HOST] = MG_API_THROTTLE
 MG_API_FIRST_DAYS = 60      # a first read: bills published in the last 60 days
 MG_API_OVERLAP_DAYS = 7     # later reads start a week before the last one ended
-MG_API_WINDOW_DAYS = 7      # one search per week, split when it overflows
-MG_API_FILL_CAP = 150       # bills read one by one per run (overflowing days)
+MG_API_WINDOW_DAYS = 7      # one search per week, every page of it
 MG_API_DETAIL_CAP = 40      # known bills on our ground re-read per run
 MG_API_PLENARY_KINDS = ("ordinaria", "extraordinaria")
-# The query parameters robots.txt disallows (paging and sorting).
-MG_API_FORBIDDEN = re.compile(r"[?&](p|tp|ord|ordenacao)=", re.I)
+MG_API_PAGE_CAP = 25         # pages per search (a week of 500 bills at 20 a page)
+# Parameters the reader never sends: the page size and the sort order. ALMG
+# allows them since 10 November 2026, but the default order and size are
+# what the parsers and the overlap logic were built on. p= (the page) is sent.
+MG_API_FORBIDDEN = re.compile(r"[?&](tp|ord|ordenacao)=", re.I)
 
 
 def mg_api_url(path, **params):
-    """An ALMG API URL. Never with a paging or sorting parameter: robots.txt
-    disallows them (see above), so this refuses to build one."""
+    """An ALMG API URL, paged with p= but never resized or re-sorted (see above)."""
     query = "&".join("{0}={1}".format(k, v) for k, v in params.items() if v is not None)
     url = MG_API + path + ("?" + query if query else "")
     if MG_API_FORBIDDEN.search(url):
-        raise ValueError("ALMG API: paging/sorting parameters are disallowed by robots.txt: " + url)
+        raise ValueError("ALMG API: page size and sort parameters are not used: " + url)
     return url
 
 
@@ -922,15 +911,8 @@ def _windows(since, until, size):
         yield days[i], days[min(i + size, len(days)) - 1]
 
 
-def _half(d1, d2):
-    a = datetime.date.fromisoformat(d1)
-    b = datetime.date.fromisoformat(d2)
-    mid = a + datetime.timedelta(days=(b - a).days // 2)
-    return (d1, mid.isoformat()), ((mid + datetime.timedelta(days=1)).isoformat(), d2)
-
-
 def fetch_mg_api(client, ctx):
-    """Minas Gerais from ALMG's open-data API, never paging (see above).
+    """Minas Gerais from ALMG's open-data API, paged (see above).
     Returns (Result, None), or (None, reason) when the API cannot be used on
     this run and the website should be read instead."""
     res = Result("mg", "mg")
@@ -957,86 +939,49 @@ def fetch_mg_api(client, ctx):
              - datetime.timedelta(days=MG_API_OVERLAP_DAYS)).isoformat()
     since = max(since, LEGISLATURE_START)
     listed = {}
-    overflow = []        # (kind, day, occurrences, [numbers listed])
     failed_from = None   # the first day a search failed on: `through` stops before it
 
     def search(kind, d1, d2):
+        """One week's search, every page of it (p=2, 3, ... after the first)."""
         nonlocal failed_from
         if budget.exhausted():
             res.gap("ALMG API: time budget reached in the {0} searches".format(kind))
             failed_from = min(failed_from or d1, d1)
             return
+        slug = "{0}-{1}-{2}".format(kind, _ymd(d1), _ymd(d2))
         try:
             items, n, size = parse_mg_api_search(get(
-                "proposicoes/pesquisa/direcionada", "{0}-{1}-{2}".format(kind, _ymd(d1), _ymd(d2)),
-                tipo=kind, ini=_ymd(d1), fim=_ymd(d2), sitTram=2))
+                "proposicoes/pesquisa/direcionada", slug, tipo=kind, ini=_ymd(d1), fim=_ymd(d2),
+                sitTram=2))
+            page = 1
+            while size and len(items) < n and page < MG_API_PAGE_CAP and not budget.exhausted():
+                page += 1
+                more, _n, _s = parse_mg_api_search(get(
+                    "proposicoes/pesquisa/direcionada", "{0}-p{1}".format(slug, page), tipo=kind,
+                    ini=_ymd(d1), fim=_ymd(d2), sitTram=2, p=page))
+                if not more:
+                    break
+                items += more
         except (FetchError, ValueError) as e:
             res.gap("ALMG API {0} search {1} to {2}: {3}".format(kind, d1, d2, gap_text(e)))
             failed_from = min(failed_from or d1, d1)
-            return
-        if size and n > size and len(items) < n and d1 < d2:
-            for a, b in _half(d1, d2):
-                search(kind, a, b)
-            return
-        got = [b for b in (parse_mg_api_item(it) for it in items) if b]
-        for b in got:
-            listed.setdefault(b["bill_key"], b)
+            items, n = [], 0
+        for b in (parse_mg_api_item(it) for it in items):
+            if b:
+                listed.setdefault(b["bill_key"], b)
         if len(items) < n:
-            overflow.append((kind, d1, n, [b["number"] for b in got if b["kind"] == kind]))
+            res.gap("ALMG API: {0} of {1} {2}(s) published {3} to {4} read; the rest next "
+                    "run".format(len(items), n, kind, d1, d2))
+            failed_from = min(failed_from or d1, d1)
 
+    # Days the one-by-one reads (before paging, 13 November 2026) left
+    # unfinished: searched again, every page.
+    for w in old.get("pending") or []:
+        search(w["kind"], w["day"], w["day"])
     for _tipo, kind, _name in MG_TYPES:
         for d1, d2 in _windows(since, today, MG_API_WINDOW_DAYS):
             search(kind, d1, d2)
-
-    # Days too full for one page: the rest by number, one at a time, walking
-    # down from the lowest number listed. Carried over from the last run first.
-    seen = {k for k in known["bills"] if k.startswith("mg/")} | set(listed)
-    walks = [dict(w) for w in old.get("pending") or []]
-    for kind, day, n, numbers in overflow:
-        if numbers:
-            walks.append({"kind": kind, "day": day, "next": min(numbers) - 1,
-                          "need": n - len(numbers)})
-    pending, fills = [], 0
-    for w in walks:
-        found = misses = 0
-        num, year = w["next"], int(w["day"][:4])
-        while found < w["need"] and num > 0 and misses <= 5:
-            key = brs_store.bill_key("mg", w["kind"], num, year)
-            if key in seen:
-                break            # reached bills already read: the day is complete
-            if fills >= MG_API_FILL_CAP or budget.exhausted():
-                break
-            try:
-                items, _n, _s = parse_mg_api_search(get(
-                    "proposicoes/{0}/{1}/{2}".format(w["kind"], num, year),
-                    "{0}-{1}-{2}".format(w["kind"], num, year)))
-            except (FetchError, ValueError) as e:
-                res.gap("ALMG API {0} {1}/{2}: {3}".format(w["kind"], num, year, gap_text(e)))
-                break
-            fills += 1
-            got = [b for b in (parse_mg_api_item(it) for it in items) if b]
-            if got:
-                found += 1
-                misses = 0
-                for b in got:
-                    listed.setdefault(b["bill_key"], b)
-                    seen.add(b["bill_key"])
-            else:
-                misses += 1
-            num -= 1
-        left = w["need"] - found
-        if left > 0 and num > 0 and misses <= 5 and brs_store.bill_key(
-                "mg", w["kind"], num, year) not in seen:
-            pending.append({"kind": w["kind"], "day": w["day"], "next": num, "need": left})
-            res.gap("ALMG API: {0} {1}(s) published on {2} not read yet (a day holds more than "
-                    "one page and paging is disallowed; read one by one, {3} a run; the next run "
-                    "continues from {1} {4}/{5})".format(left, w["kind"], w["day"],
-                                                         MG_API_FILL_CAP, num, year))
-        elif left > 0 and misses > 5:
-            res.gap("ALMG API: {0} {1}(s) published on {2} not found by number (six numbers in "
-                    "a row below {1} {3}/{4} answered nothing); not read".format(
-                        left, w["kind"], w["day"], num + 6, year))
-    meta["pending"] = pending
+    meta["pending"] = []
     if failed_from is None:
         meta["through"] = today
     elif failed_from > since:
@@ -1063,13 +1008,21 @@ def fetch_mg_api(client, ctx):
             res.gap("ALMG API plenary meetings {0} to {1}: {2}".format(d1, d2, gap_text(e)))
             pfailed = min(pfailed or d1, d1)
             return
-        if size and n > size and len(got) < n:
-            if d1 < d2:
-                for a, b in _half(d1, d2):
-                    meeting_search(a, b)
-                return
-            res.gap("ALMG API: plenary meetings on {0} hold more than one page; "
-                    "paging is disallowed".format(d1))
+        page = 1
+        while size and len(got) < n and page < MG_API_PAGE_CAP and not budget.exhausted():
+            page += 1
+            try:
+                more, _n, _s = parse_mg_api_meetings(get(
+                    "plenario/reunioes/pesquisa", "plen-{0}-{1}-p{2}".format(_ymd(d1), _ymd(d2), page),
+                    ini=_ymd(d1), fim=_ymd(d2), p=page))
+            except (FetchError, ValueError) as e:
+                res.gap("ALMG API plenary meetings {0} to {1} page {2}: {3}".format(
+                    d1, d2, page, gap_text(e)))
+                pfailed = min(pfailed or d1, d1)
+                break
+            if not more:
+                break
+            got += more
         meetings.extend(got)
 
     for d1, d2 in _windows(psince, today, MG_API_WINDOW_DAYS):
@@ -2010,8 +1963,14 @@ def fetch_sc(client, ctx):
             res.gap("ALESC: time budget reached at page {0}".format(n))
             break
         try:
-            cards = parse_sc_cards(decode(client.get_bytes(SC_LIST.format(n), FEED,
-                                                           "sc-page-{0}".format(n), archive=False)))
+            # The first page is retried on a refusal, as the US states read on
+            # GitHub's side are: one runner's address can be refused where
+            # the next is not (24 October 2026: Chris, "add the retry to
+            # Santa Catarina too"). The later pages get one attempt each.
+            fetch = lambda: client.get_bytes(SC_LIST.format(n), FEED,
+                                             "sc-page-{0}".format(n), archive=False)
+            raw = retry_refused(client, fetch, "ALESC page 1") if n == 1 else fetch()
+            cards = parse_sc_cards(decode(raw))
         except FetchError as e:
             if not listed:
                 return _fail(res, "ALESC (Santa Catarina)", e)

@@ -1,6 +1,6 @@
 # GORDILLO SALINAS LUZ MARINA
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CENTRO DEMOCRÁTICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
@@ -14,6 +14,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 25 Aug 2026 | LEY LOS PADRES EDUCAN | camara/2026/273 | author | parental rights and education, **watched** |
 | 13 Aug 2026 | PROHIBICIÓN DE LA MATERNIDAD SUBROGADA | camara/2026/215 | author | abortion, surrogacy and embryology, **watched** |
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Séptima (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

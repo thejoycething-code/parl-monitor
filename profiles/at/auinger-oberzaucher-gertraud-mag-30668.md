@@ -1,6 +1,6 @@
 # Auinger-Oberzaucher Gertraud, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3 Niederösterreich (N)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: NEOS (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -49,16 +60,33 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
-| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
-| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
-| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (GRÜNE, NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
+| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
+| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
+| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
 
-## Committees and groups (10)
+## Committees and groups (12)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Gleichbehandlungsausschuss (Ersatzmitglied, since 24 November 2025)** (on our ground: the equal treatment committee); Ausschuss für Bauten und Wohnen (Mitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Ersatzmitglied, since 26 February 2025); Ausschuss für Land- und Forstwirtschaft (Ersatzmitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Ersatzmitglied, since 24 November 2025); Kulturausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Obmannstellvertreterin, since 26 February 2025); Tourismusausschuss (Ersatzmitglied, since 26 February 2025); Tourismusausschuss (Mitglied, since 14 March 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Italien (Mitglied); Parlamentarische Gruppe Österreich-Serbien, Montenegro (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 voraussichtlich (von 4.001 bis 8.000 Euro) für 2025 |  | 3 voraussichtlich (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Niederösterreich | Mitglied des Landesteams (bis 09.11.2024) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Event Baden GmbH, 2500 Baden, Hauptplatz 1, FN302141a | Mitglied des Aufsichtsrates | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | themata kommunikation GmbH, 2500 Baden, Horagasse 4, FN273325z | Geschäftsführende Gesellschafterin | Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Baden | Gemeinderätin | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Baden | Stadträtin (ab 11.03.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 4 June 2025; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

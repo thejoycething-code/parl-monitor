@@ -428,5 +428,283 @@ class LabelAliasTests(unittest.TestCase):
         self.assertIn("unresolved 'Barrett Kropf'", note)
 
 
+# -- bills: the Progress of Bills PDF and the texts (28 October 2026) ---------
+
+def fxjson(name):
+    import json
+    return json.loads(fx(name))
+
+
+def progress_rows():
+    """prov_fetch.pdf_rows of the 30-2 Progress of Bills (5 October 2026),
+    kept as JSON: [[(y, [(x0, x1, text)])]] per page."""
+    return [[(y, [tuple(f) for f in frags]) for y, frags in page]
+            for page in fxjson("sk_progress_of_bills_30_2_rows.json")]
+
+
+class ProgressLinkTests(unittest.TestCase):
+    def test_the_current_chart_is_taken_from_its_label(self):
+        """The /media/<id>/ path changes with each upload; the older
+        sessions' charts on the same page are labelled by session."""
+        self.assertEqual(sk.progress_link(fx("sk_bills_page_trim.html")),
+                         "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf")
+
+    def test_no_link_no_guess(self):
+        self.assertIsNone(sk.progress_link("<a href='/media/x/progress-of-bills.pdf'>Bills</a>"))
+
+
+class ProgressParseTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.code, cls.items, cls.problems = sk.parse_progress(progress_rows())
+        cls.by = {it["number"]: sk.bill_record(it, 30, 2, "https://pob")
+                  for it in cls.items}
+
+    def test_session_and_every_bill(self):
+        self.assertEqual(self.code, "30-2")
+        self.assertEqual(self.problems, [])
+        self.assertEqual(len(self.items), 61)
+        kinds = [it["kind"] for it in self.items]
+        self.assertEqual(kinds.count("Government Bill"), 37)
+        self.assertEqual(kinds.count("Private Members' Public Bill"), 24)
+        self.assertEqual(self.items[0]["number"], "24")         # 30-2 numbering runs on from 30-1
+
+    def stages(self, n):
+        rec, problems = self.by[n]
+        return [(s["stage"], s["date"]) for s in rec["stages"]], rec, problems
+
+    def test_a_whole_row(self):
+        stages, rec, problems = self.stages("24")
+        self.assertEqual(stages, [("First Reading", "2025-10-28"), ("Second Reading", "2026-03-30"),
+                                  ("Committee Report", "2026-04-22"), ("Third Reading", "2026-04-23"),
+                                  ("Royal Assent", "2026-05-14")])
+        self.assertEqual((rec["bill_key"], rec["title_en"], rec["sponsor"], rec["is_government"],
+                          rec["royal_assent"], rec["latest_stage"], rec["page_url"]),
+                         ("sk-30-2/24", "The Saskatchewan Internal Trade Promotion Act", "Warren Kaeding",
+                          1, "2026-05-14", "Royal Assent", "https://pob"))
+        self.assertEqual(rec["stages"][2]["committee"], "ECO")
+        self.assertEqual(problems, [])
+
+    def test_one_fragment_across_three_columns_is_cut_at_each_date(self):
+        """Bill 42: 'Mar 10, 2026 Mar 11, 2026 Mar 12, ' is ONE fragment from
+        x=548 to 694: the amendment date, third reading and assent."""
+        stages, rec, problems = self.stages("42")
+        self.assertIn(("Amended in Committee", "2026-03-10"), stages)
+        self.assertEqual([d for s, d in stages if s == "Third Reading"], ["2026-03-11"])
+        self.assertEqual(rec["royal_assent"], "2026-03-12")
+        self.assertEqual(problems, [])
+
+    def test_a_recommitted_bill_keeps_both_reports(self):
+        stages, rec, _p = self.stages("43")
+        self.assertEqual([d for s, d in stages if s == "Committee Report"], ["2026-04-28", "2026-05-11"])
+        self.assertEqual([d for s, d in stages if s == "Third Reading"], ["2026-05-11"])
+        self.assertEqual(rec["royal_assent"], "2026-05-14")
+
+    def test_bilingual_title_and_wrapped_apostrophe(self):
+        _s, rec, _p = self.stages("29")
+        self.assertEqual(rec["title_en"], "The Tailgating Act")
+        self.assertEqual(rec["title_fr"], "Loi sur les rassemblements d’avant-match")
+
+    def test_a_private_members_bill_read_once(self):
+        stages, rec, problems = self.stages("605")
+        self.assertEqual(stages, [("First Reading", "2025-10-29")])
+        self.assertEqual((rec["is_government"], rec["royal_assent"], rec["sponsor"]),
+                         (0, None, "Kim Breckner"))
+        self.assertEqual(problems, [])
+
+    def test_split_dates(self):
+        pieces = sk.split_dates((548.0, 694.0, "Mar 10, 2026 Mar 11, 2026 Mar 12, "))
+        self.assertEqual([p[2].strip() for p in pieces], ["Mar 10, 2026", "Mar 11, 2026", "Mar 12,"])
+        self.assertEqual(sk.split_dates((1.0, 2.0, "Mar 10, 2026")), [(1.0, 2.0, "Mar 10, 2026")])
+
+
+class PublicationsTests(unittest.TestCase):
+    def test_year_nodes_are_walked_not_typed(self):
+        bills = sk.year_nodes(fxjson("sk_pub_category_1560_trim.json"), "2026")
+        self.assertEqual([c["categoryId"] for c in bills], [6768, 6769])
+        acts = sk.year_nodes(fxjson("sk_pub_category_1595_trim.json"), 2026)
+        self.assertEqual([c["categoryId"] for c in acts], [6825, 6826])
+
+    def test_products(self):
+        got = {p["number"]: p for p in sk.parse_products(fxjson("sk_pub_products_6768.json"))}
+        self.assertEqual((got["49"]["product_id"], got["49"]["title_en"]),
+                         (128925, "The Income Tax Amendment Act, 2026"))
+        self.assertEqual(got["56"]["title_en"], "The King’s Bench Amendment Act, 2026")
+        self.assertTrue(got["56"]["title_fr"].startswith("Loi modificative"))
+        ch = {p["number"]: p for p in sk.parse_products(fxjson("sk_pub_products_6825.json"))}
+        self.assertEqual((ch["15"]["kind"], ch["15"]["title_en"]), ("Chapter", "The Defamation Act"))
+
+    def test_an_en_dash_after_the_number(self):
+        """The private members' bills of 2026 are listed 'Bill 612 \u2013 The
+        Lower Power Bills and Car Insurance Act' (measured 28 October 2026)."""
+        got = sk.parse_products([{"productId": 128948, "name": "Bill 612 \u2013 The Lower Power Bills "
+                                                               "and Car Insurance Act"}])
+        self.assertEqual([(p["number"], p["title_en"]) for p in got],
+                         [("612", "The Lower Power Bills and Car Insurance Act")])
+
+    def test_the_pdf_format(self):
+        self.assertEqual(sk.pdf_format_url(fxjson("sk_pub_product_128925.json")),
+                         "https://publications.saskatchewan.ca/api/v1/products/128925/formats/154709/download")
+
+
+class _PubClient(_Client):
+    """The bills page, the chart, the Publications API; every product's
+    detail is the Bill 49 fixture with its own id, every PDF the Bill 49
+    excerpt."""
+
+    def __init__(self, pages):
+        super().__init__(pages)
+        self.downloads = []
+
+    def get_text(self, url, feed, slug, archive=True, fallback_encoding=None):
+        import json
+        import re
+        m = re.match(re.escape(sk.PUB_API) + r"/products/(\d+)$", url)
+        if m:
+            self.asked.append(url)
+            d = fxjson("sk_pub_product_128925.json")
+            d["productId"] = int(m.group(1))
+            return json.dumps(d)
+        return super().get_text(url, feed, slug, archive, fallback_encoding)
+
+    def get_bytes(self, url, feed, slug, archive=True):
+        if url.endswith("/download"):
+            self.asked.append(url)
+            self.downloads.append(url)
+            return b"%PDF-text"
+        return super().get_bytes(url, feed, slug, archive)
+
+
+class BillCollectTests(unittest.TestCase):
+    POB = "https://www.legassembly.sk.ca/media/obro0uvn/progress-of-bills.pdf"
+    DAY = "2026-10-01"
+
+    def setUp(self):
+        self._rows, self._pdf = sk.pdf_rows, sk.pdf_text
+        sk.pdf_rows = lambda raw, pages=None: progress_rows()
+        text = fx("sk_pub_bill49_excerpt.txt")
+        sk.pdf_text = lambda raw, pages=None: text
+        api = sk.PUB_API
+        lists = {c: "[]" for c in (6769, 6465, 6826, 6403, 6404)}
+        lists.update({6768: fx("sk_pub_products_6768.json"), 6464: fx("sk_pub_products_6464.json"),
+                      6825: fx("sk_pub_products_6825.json")})
+        pages = {sk.BILLS_PAGE: fx("sk_bills_page_trim.html"), self.POB: "%PDF-pob",
+                 api + "/categories/1560": fx("sk_pub_category_1560_trim.json"),
+                 api + "/categories/1595": fx("sk_pub_category_1595_trim.json"),
+                 sk.ARCHIVE.format(self.DAY, self.DAY): "<html></html>"}
+        for cid, body in lists.items():
+            pages[api + "/products?active=true&categoryId={0}".format(cid)] = body
+        self.client = _PubClient(pages)
+        self.conn = db.init_db(db.connect(":memory:"))
+        # The fixtures are the 30-2 Progress of Bills (5 October 2026); the
+        # current session moved on to 30-3 (7 November 2026).
+        self._session, sk.CURRENT_SESSION = sk.CURRENT_SESSION, "30-2"
+
+    def tearDown(self):
+        sk.pdf_rows, sk.pdf_text = self._rows, self._pdf
+        sk.CURRENT_SESSION = self._session
+
+    def run_once(self):
+        ctx = Context(self.conn, self.client, "sk", since=self.DAY, until=self.DAY, log=lambda *a: None)
+        return sk.collect(ctx), ctx
+
+    def bill(self, n):
+        import json
+        row = self.conn.execute("SELECT title_en, stages, royal_assent, page_url, text_url, text_read, "
+                                "is_government FROM prov_bills WHERE bill_key=?",
+                                ("sk-30-2/" + n,)).fetchone()
+        return row and dict(zip(("title", "stages", "assent", "page", "text_url", "text_read", "gov"),
+                                row[:1] + (json.loads(row[1]),) + tuple(row[2:])))
+
+    def test_stages_texts_and_chapters(self):
+        stats, ctx = self.run_once()
+        self.assertEqual((stats["bills"], stats["bill_texts"], stats["bill_chapters"],
+                          stats["bills_no_text_yet"]), (61, 37, 8, 24))
+        # the final text: the chapter of the year of assent, by exact title
+        b = self.bill("31")
+        self.assertEqual(b["text_url"], sk.PUB_API + "/products/129803/formats/154709/download")
+        self.assertEqual((b["text_read"], b["assent"], b["page"]), (1, "2026-05-14", self.POB))
+        # no chapter titled exactly "The Co-operatives Act, 2025": the first-reading bill of 2025
+        self.assertEqual(self.bill("44")["text_url"],
+                         sk.PUB_API + "/products/127971/formats/154709/download")
+        # an amending Act whose chapter list is empty: the bill, by number AND year
+        self.assertIn("/products/128925/", self.bill("49")["text_url"])
+        # a private member's bill with no text yet is stored, read on title, and is NOT a gap
+        b = self.bill("605")
+        self.assertEqual((b["text_read"], b["text_url"], b["gov"]), (0, None, 0))
+        self.assertFalse([g for g in ctx.gaps if "/605" in g])
+        self.assertFalse([g for g in ctx.gaps if "product(s) listed" not in g], ctx.gaps)
+
+    def test_a_text_read_is_not_fetched_again(self):
+        self.run_once()
+        n = len(self.client.downloads)
+        stats, _ctx = self.run_once()
+        self.assertEqual(len(self.client.downloads), n)
+        self.assertEqual(self.bill("31")["text_read"], 1)
+
+    def test_a_reading_the_minutes_date_otherwise_is_a_gap(self):
+        for date, n in (("2026-04-23", "24"), ("2026-03-10", "42")):
+            ps.store_division(self.conn, {
+                "division_key": ps.division_key("sk", 30, 2, date, "v{0}-third".format(n)), "prov": "sk",
+                "legislature": 30, "session": 2, "date": date, "seq": "v", "kind": "voice",
+                "bill_key": "sk-30-2/" + n, "stage": "Third Reading", "result": "agreed to",
+                "source_url": "https://minutes"})
+        self.conn.commit()
+        stats, ctx = self.run_once()
+        self.assertEqual(stats["bill_stage_disagreements"], 1)
+        gaps = [g for g in ctx.gaps if "Minutes" in g]
+        self.assertEqual(len(gaps), 1)
+        self.assertIn("sk-30-2/42: the Progress of Bills dates Third Reading 2026-03-11, the Minutes 2026-03-10",
+                      gaps[0])
+        third = [s for s in self.bill("42")["stages"] if s["stage"] == "Third Reading"][0]
+        self.assertEqual((third["status"], third["minutes_dates"]),
+                         ("disagrees with the Minutes", ["2026-03-10"]))
+
+    def test_every_host_is_spaced_two_seconds(self):
+        set_to = {}
+        self.client.set_host_throttle = lambda host, s: set_to.__setitem__(host, s)
+        self.run_once()
+        self.assertEqual(set_to, {h: 2.0 for h in ("www.legassembly.sk.ca", "docs.legassembly.sk.ca",
+                                                   "publications.saskatchewan.ca")})
+
+    def test_a_backfill_session_reads_no_chart(self):
+        ctx = Context(self.conn, self.client, "sk", since=self.DAY, until=self.DAY, log=lambda *a: None)
+        sk.collect(ctx, session="29-3")
+        self.assertNotIn(sk.BILLS_PAGE, self.client.asked)
+
+
 if __name__ == "__main__":
     unittest.main()
+
+
+class StruckLabelTests(unittest.TestCase):
+    """31 October 2019: the Minutes print Vermette among ten NDP yeas; the
+    Hansard roll reads ten without him (struck_labels)."""
+
+    class Stub:
+        def resolve(self, label, date, legislature, document=None):
+            return "k" + label, "stub"
+
+        def party_at(self, key, date, legislature):
+            return None
+
+    YEAS = ["Meili", "Chartier", "Vermette", "Wotherspoon", "Sarauer", "McCall", "Forbes", "Beck", "Sproule",
+            "Pedersen", "Rancourt"]
+
+    def raw(self, yeas):
+        return {"yeas": 10, "nays": 1, "yea_labels": yeas, "nay_labels": ["Moe"], "problem": None}
+
+    def test_the_extra_name_is_struck(self):
+        votes, ok, note = sk.resolve_division(self.raw(self.YEAS), self.Stub(), "2019-10-31", 28,
+                                              reviewed=pn.ReviewedDivisions.load("sk"),
+                                              division_key="sk-28-4-2019-10-31-1")
+        self.assertTrue(ok, note)
+        self.assertNotIn("Vermette", [v["raw_label"] for v in votes])
+
+    def test_a_list_that_matches_its_count_is_left_alone(self):
+        ten = [y for y in self.YEAS if y != "Pedersen"]
+        votes, ok, note = sk.resolve_division(self.raw(ten), self.Stub(), "2019-10-31", 28,
+                                              reviewed=pn.ReviewedDivisions.load("sk"),
+                                              division_key="sk-28-4-2019-10-31-1")
+        self.assertIn("Vermette", [v["raw_label"] for v in votes])
+        self.assertIn("not used", note)

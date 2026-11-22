@@ -1,6 +1,6 @@
 # Hechenberger Josef, Ing.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 7C Unterland (T)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: ÖVP (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 127, “Dagegen” 58.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -45,11 +60,34 @@ The latest 20:
 
 165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ausschuss für Land- und Forstwirtschaft (Mitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Sportausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Tourismusausschuss (Mitglied, since 26 February 2025); Tourismusausschuss (Schriftführer, since 26 February 2025); Umweltausschuss (Ersatzmitglied, since 26 February 2025); Unvereinbarkeitsausschuss (Ersatzmitglied, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Italien (Mitglied); Parlamentarische Gruppe Österreich-Serbien, Montenegro (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (13)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2025 |  | 3 (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Landeskontrollverband Tirol | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Maschinenring Service Tirol reg.Gen.m.b.H | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Museum Tiroler Bauernhöfe | 1. Obmannstellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Reith i. A. | Ortsparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Rinderzucht Tirol eGen | Aufsichtsratsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Tiroler Journalismusakademie | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Freiwillig am Bauernhof | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Tiergesundheitsdienst Tirol | Präsident | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein zum Schutz und Erhalt der Land- und Almwirtschaft in Tirol | Präsident | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Landwirt | Landwirt | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Landwirtschaftskammer Tirol | Präsident | Vermögensvorteile (lit. d) |  |
+
+From the declaration lodged with the the register on 10 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

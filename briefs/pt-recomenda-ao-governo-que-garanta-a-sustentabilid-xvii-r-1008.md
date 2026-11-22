@@ -33,15 +33,15 @@ Other
 
 ### 🔒 Background / Context
 
-What: Recomenda ao Governo que garanta a sustentabilidade financeira e operacional das respostas de apoio a vítimas de violência doméstica e de tráfico de seres humanos. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Resolução da AR (Publicação DR) (last recorded event: 2026-07-28). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Recomenda ao Governo que garanta a sustentabilidade financeira e operacional das respostas de apoio a vítimas de violência doméstica e de tráfico de seres humanos. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Resolução da AR (Publicação DR) (last recorded event: 2026-07-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Recomenda ao Governo que garanta a sustentabilidade financeira e operacional das respostas de apoio a vítimas de violência doméstica e de tráfico de seres humanos (XVII/R/1008)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
-- Stage: Resolução da AR (Publicação DR) (2026-07-28)
+- Stage: Resolução da AR (Publicação DR) (2026-07-17)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assembleia da República: PSD 278, PS 257, CH 64, CDS-PP 37, BE 28, PCP 20, IL 12, L 6, PAN 4, Ninsc 3, PEV 1, JPP 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,13 +90,13 @@ All members of the Assembleia da República (deputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+1. **Vote arithmetic:** seats in the Assembleia da República: PSD 278, PS 257, CH 64, CDS-PP 37, BE 28, PCP 20, IL 12, L 6, PAN 4, Ninsc 3, PEV 1, JPP 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-07-28: Recomenda ao Governo que garanta a sustentabilidade financeira e operacional das respostas de apoio a vítimas de viol..., stage 'Resolução da AR (Publicação DR)'.
+2026-07-17: the Assembleia da República voted on 'Votação Deliberação:' (?).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,8 +161,8 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the PT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XVII/R/1008`, https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356825, areas 12 (prostitution and trafficking).
-- Store takeaway: Projeto de Resolução 1008/XVII; by PS; latest phase on 28 July 2026
-- Key dates: introduced 2026-05-27; last recorded event 2026-07-28; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Projeto de Resolução 1008/XVII; by PS
+- Key dates: introduced 2026-05-27; last recorded event 2026-07-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XVII/R/1008`. Add a `bill_directions` line (direction with/against, why) to config/pt_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/1008 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -175,3 +175,5 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

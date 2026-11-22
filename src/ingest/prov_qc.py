@@ -374,6 +374,42 @@ def parse_elections(page):
     return dates, numbers
 
 
+# A GENERAL ELECTION THE ELECTIONS PAGE DOES NOT LIST YET (22 October 2026).
+# election.html still ended at 3 October 2022 after the general election of
+# 5 October 2026, so the 99 members first elected that day were given
+# terms in the 43rd legislature, and every 2022 term stayed open: the
+# members who lost their seats still "held" them, beside their successors.
+# A day on which at least GENERAL_MIN_MEMBERS members' terms start, after
+# the last election the page lists, is a general election (no by-election
+# day elects more than a handful); it is added to the page's list with the
+# next legislature's number, so every term is dated and numbered as if the
+# page listed it. The terms come from the members' own pages ("Élue
+# députée ... aux élections générales du 5 octobre 2026"), so the first
+# roster read after an election stores them and the next read numbers them.
+GENERAL_MIN_MEMBERS = 20
+
+
+def add_unlisted_generals(conn, elections, legislatures, log=print):
+    """(elections, legislatures) with any general election the store's
+    terms show after the last one election.html lists. Unchanged copies
+    when there is none."""
+    elections, legislatures = dict(elections or {}), dict(legislatures or {})
+    if not elections:
+        return elections, legislatures
+    latest = max(elections.values())
+    number = legislatures.get(latest)
+    for (day,) in conn.execute(
+            "SELECT start FROM prov_member_terms WHERE prov=? AND start > ? GROUP BY start "
+            "HAVING COUNT(DISTINCT member_key) >= ? ORDER BY start", (PROV, latest, GENERAL_MIN_MEMBERS)):
+        elections.setdefault(int(day[:4]), day)
+        if number is not None:
+            number += 1
+            legislatures[day] = number
+        log("  qc roster: {0} is a general election election.html does not list yet "
+            "(legislature {1})".format(day, number))
+    return elections, legislatures
+
+
 def parse_byelections(page):
     """{(squashed riding, year): [ISO dates]} from partielles.html."""
     out = {}
@@ -476,8 +512,16 @@ def parse_current_roster(page):
     return out
 
 
+# The riding after "de", "d'", or (21 October 2026, the members first elected
+# on 5 October 2026) the article joined to it: "de la circonscription des
+# Plaines" (the riding Les Plaines), "des Chutes-de-la-Chaudière"
+# (Chutes-de-la-Chaudière), "du Lac-Saint-Jean". The riding is captured
+# without the article; fetch_roster names it as the roster does. "Réelu"
+# (one accent) too: the pages of members re-elected on 5 October 2026 print
+# it so (Frédéric Beauchemin, Catherine Gentilcore, 22 October 2026), and
+# without it they had no term in the 44th legislature.
 _MANDATE = re.compile(
-    r"(?:Réélue?|Élue?)\s+députée?\s+de\s+la\s+circonscription\s+d(?:e\s+|')(?P<riding>.+?)\s+"
+    r"(?:Ré[ée]lue?|Élue?)\s+députée?\s+de\s+la\s+circonscription\s+d(?:es\s+|u\s+|e\s+|['’])(?P<riding>.+?)\s+"
     r"(?:aux|à\s+l')\s+élections?\s+(?P<kind>générales|partielles?)\s+du\s+"
     r"(?P<date>\d{1,2}(?:er)?\s+\S+\s+\d{4})")
 
@@ -487,12 +531,16 @@ def parse_mandates(page):
     député de la circonscription de Vanier-Les Rivières aux élections
     générales du 3 octobre 2022", "... aux élections partielles du 17 mars
     2025". Oldest first."""
-    out = []
+    out = {}
     for m in _MANDATE.finditer(html_text(page or "")):
         d = fr_date(m.group("date"))
         if d:
-            out.append((m.group("riding").strip(), d, m.group("kind").startswith("partielle")))
-    return sorted(set(out), key=lambda x: x[1])
+            k = (m.group("riding").strip(), d)
+            # One mandate per riding and day: Catherine Gentilcore's page
+            # (22 October 2026) prints the 5 October 2026 general election
+            # twice, once as "partielles"; the general reading wins.
+            out[k] = out.get(k, True) and m.group("kind").startswith("partielle")
+    return sorted(((r, d, by) for (r, d), by in out.items()), key=lambda x: (x[1], x[0]))
 
 
 _PLACE = r"([A-ZÀ-Ý][\w'’]*(?:[\-–][\w'’]+)*(?:\s(?:[A-ZÀ-Ý]|de\s|des\s|du\s|la\s|l['’])[\w'’\-–]*)*)"
@@ -516,6 +564,10 @@ def parse_bio_mandates(page, elections):
     election of that year, dated from election.html; a year that had none is
     skipped, never guessed."""
     text = html_text(page or "")
+    # A sitting member's page (Jean Boulet, 10 November 2026) runs the tab
+    # heading into the first sentence: "... Dépenses Biographie Élu député
+    # de la Coalition avenir Québec dans Trois-Rivières en 2018."
+    text = re.sub(r"Biographie\s*(?=Réélue?\s|Élue?\s)", "Biographie. ", text)
     out, riding = [], None
     # html_text joins <p> elements with no space: "démission.Élu député ..."
     for sentence in re.split(r"(?<=\.)\s*(?=[A-ZÀ-Ý])", text):
@@ -543,6 +595,17 @@ def parse_bio_mandates(page, elections):
     return sorted(set(out), key=lambda x: x[1]), left
 
 
+_ARTICLE = re.compile(r"^(?:les|la|le|l['’])\s*", re.I)
+
+
+def same_riding(printed, roster):
+    """True when a member page's riding ("Plaines", from "des Plaines") is
+    the roster's ("Les Plaines"), its article aside."""
+    def bare(r):
+        return pn.fold(_ARTICLE.sub("", (r or "").strip()))
+    return bool(printed and roster) and bare(printed) == bare(roster)
+
+
 def mandate_terms(mandates, elections, party, legislatures=None, since=None, left=None):
     """Terms from a member page's mandates: each runs to the day before the
     next mandate or the next general election, whichever is first, and
@@ -566,10 +629,22 @@ def mandate_terms(mandates, elections, party, legislatures=None, since=None, lef
     return out
 
 
-def link_ids(ridings, current):
+def link_ids(ridings, current, known=None):
     """Give a depcir row printed without a member link an id: the same
-    name elsewhere in depcir WITH a link, else the current roster's, else a
-    name key 'x-<surname>-<given>' (stable, never another member's id)."""
+    name elsewhere in depcir WITH a link, else the current roster's, else
+    the id the store already holds for that name (`known`, {(folded
+    surname, folded given): id}), else a name key 'x-<surname>-<given>'
+    (stable, never another member's id).
+
+    THE STORE'S ID (21 October 2026). Alex Boissonneault won Arthabaska at
+    the by-election of 11 August 2025; depcir prints that row without a
+    link, so his id (20141) came from the roster while he sat. After the
+    general election of 5 October 2026 he is not on the roster, the row got
+    'x-boissonneault-alex', and the store then held two members of that
+    name, both sitting on 11 June 2026: 'Boissonneault (PQ)' was ambiguous
+    and six divisions of that day failed their tally check, failing the
+    provinces weekly of 14 and 21 October. The id a member was once given
+    stays theirs."""
     by_name = {}
     for rows in ridings.values():
         for r in rows:
@@ -577,12 +652,57 @@ def link_ids(ridings, current):
                 by_name.setdefault((pn.fold(r["surname"]), pn.fold(r["given"])), r["member_id"])
     for mid, (surname, given, *_rest) in current.items():
         by_name.setdefault((pn.fold(surname), pn.fold(given)), mid)
+    for name, mid in (known or {}).items():
+        by_name.setdefault(name, mid)
     for rows in ridings.values():
         for r in rows:
             if "unparsed" in r or r.get("member_id"):
                 continue
             key = (pn.fold(r["surname"]), pn.fold(r["given"]))
             r["member_id"] = by_name.get(key) or "x-" + re.sub(r"[^a-z0-9]+", "-", " ".join(key)).strip("-")
+
+
+def known_ids(conn):
+    """{(folded surname, folded given): id} for the store's members with a
+    real Assemblée id; a name two ids share is left out (never guessed)."""
+    seen = {}
+    for key, surname, given in conn.execute(
+            "SELECT member_key, surname, given FROM prov_members WHERE prov=? AND member_key NOT LIKE 'x-%'",
+            (PROV,)):
+        seen.setdefault((pn.fold(surname), pn.fold(given)), set()).add(key)
+    return {name: keys.pop() for name, keys in seen.items() if len(keys) == 1}
+
+
+def drop_superseded(conn, terms, log=print):
+    """Remove an 'x-' member the roster read has just given a real id
+    (link_ids): the same name now stands under that id, and the x- row
+    would make every label of that name ambiguous. Only a row nothing
+    points at (no vote, no speech) is removed; one that is pointed at is
+    left, and said. Returns the keys removed."""
+    real = {}
+    for key, (m, _ts) in terms.items():
+        if not str(key).startswith("x-"):
+            real[(pn.fold(m.get("surname")), pn.fold(m.get("given")))] = key
+    gone = []
+    for key, surname, given in conn.execute(
+            "SELECT member_key, surname, given FROM prov_members WHERE prov=? AND member_key LIKE 'x-%'",
+            (PROV,)).fetchall():
+        if key in terms:
+            continue
+        now = real.get((pn.fold(surname), pn.fold(given)))
+        if not now:
+            continue
+        used = conn.execute("SELECT 1 FROM prov_votes WHERE member_key=? LIMIT 1", (key,)).fetchone() or \
+            conn.execute("SELECT 1 FROM prov_speeches WHERE prov=? AND member_key=? LIMIT 1",
+                         (PROV, key)).fetchone()
+        if used:
+            log("  qc roster: {0} is now {1}, but votes or speeches still name {0}; left".format(key, now))
+            continue
+        conn.execute("DELETE FROM prov_member_terms WHERE prov=? AND member_key=?", (PROV, key))
+        conn.execute("DELETE FROM prov_members WHERE prov=? AND member_key=?", (PROV, key))
+        log("  qc roster: {0} removed, the same member as {1}".format(key, now))
+        gone.append(key)
+    return gone
 
 
 def recheck_page_terms(ctx, elections, legislatures):
@@ -638,6 +758,7 @@ def fetch_roster(ctx):
     if not elections:
         ctx.gap("qc roster: no election dates parsed from election.html")
         return 0
+    elections, legislatures = add_unlisted_generals(ctx.conn, elections, legislatures, log=ctx.log)
     ridings, todo, done = {}, [DEPCIR], set()
     while todo and len(done) < 40:
         url = todo.pop(0)
@@ -652,7 +773,7 @@ def fetch_roster(ctx):
             ridings.setdefault(k, []).extend(v)
         todo.extend(u for u in (urljoin(url, l) for l in links) if u not in done and u not in todo)
     current = parse_current_roster(ctx.text(ROSTER, "roster") or "")
-    link_ids(ridings, current)
+    link_ids(ridings, current, known_ids(ctx.conn))
     gaps = []
     rows = build_terms(ridings, elections, byelections, gaps, legislatures)
     for g in gaps:
@@ -671,7 +792,7 @@ def fetch_roster(ctx):
     # terms do not reach the latest general election gets the mandates
     # printed on their own member page.
     latest = max(elections.values())
-    supplemented = 0
+    supplemented, page_terms = 0, {}
     for key, cur in sorted(current.items()):
         have = terms.get(key, (None, []))[1]
         if any(t["start"] >= latest or t["end"] is None for t in have):
@@ -687,18 +808,56 @@ def fetch_roster(ctx):
         extra = mandate_terms(mandates, elections, party_code(cur[3]), legislatures,
                               since=max([t["start"] for t in have] or ["0"]) if have else None)
         extra = [t for t in extra if not any(t["start"] == h["start"] for h in have)]
+        for t in extra:
+            if same_riding(t["riding"], cur[2]):
+                t["riding"] = cur[2]
         m = {"surname": cur[0], "given": cur[1], "name": "{0} {1}".format(cur[1], cur[0])}
-        terms[key] = (terms.get(key, (m, []))[0] or m, have + extra)
+        terms[key] = (terms.get(key, (m, []))[0] or m, have)
+        page_terms[key] = extra
         supplemented += 1
+    # PAGE TERMS ARE THEIR OWN SOURCE (10 November 2026). The block above
+    # once wrote a sitting member's page mandates under 'depcir', so the
+    # first roster read after they left (no longer current, so not
+    # supplemented) replaced them with depcir's rows alone: Jean Boulet
+    # (Trois-Rivieres, CAQ) lost his 2022-2026 term after the general
+    # election of 5 October 2026. They are stored as 'member-page' now,
+    # which a depcir read leaves alone and recheck_page_terms re-reads.
+    # THE CURRENT ROSTER DECIDES WHO SITS, FOR EVERYONE (22 October 2026).
+    # Before, only the members this read built terms for were set, so a key
+    # the read no longer produced kept sitting=1 from an older read: after
+    # the general election of 5 October 2026 four 2022 members (Zaga
+    # Mendez, Roy, Schmaltz, and Boissonneault's old key) sat beside their
+    # successors. (Quebec has 127 seats since that election: SEATS in
+    # src/prov_store.py.)
+    if current:
+        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
     for key, (m, ts) in terms.items():
         cur = current.get(key)
         surname, given = (cur[0], cur[1]) if cur else (m["surname"], m["given"])
-        last = max(ts, key=lambda t: t["start"])
+        last = max(ts + page_terms.get(key, []), key=lambda t: t["start"])
         ps.upsert_member(ctx.conn, PROV, key, name="{0} {1}".format(given, surname).strip(),
                          surname=surname, given=given, riding=cur[2] if cur else last["riding"],
                          party=last["party"], sitting=1 if cur else (0 if current else None),
                          page_url=cur[4] if cur else m.get("href"))
         ps.replace_terms(ctx.conn, PROV, key, ts, "depcir")
+        if page_terms.get(key):
+            ps.replace_terms(ctx.conn, PROV, key, page_terms[key], "member-page")
+    for key in current:
+        if key not in terms:                # a sitting member whose terms the read could not build
+            ctx.conn.execute("UPDATE prov_members SET sitting=1 WHERE prov=? AND member_key=?", (PROV, key))
+    # No term runs past a general election (22 October 2026). depcir prints
+    # no 2022 row for some ridings (Vimont, Verdun, Verchères), so the
+    # 2022 terms of members who did not return on 5 October 2026 came from
+    # their member pages while they sat, and no later read touches them:
+    # they stayed open, beside their successors' 44th-legislature terms.
+    latest_general = max(elections.values())
+    closed = ctx.conn.execute(
+        "UPDATE prov_member_terms SET end=? WHERE prov=? AND end IS NULL AND start < ?",
+        (_day_before(latest_general), PROV, latest_general)).rowcount
+    if closed:
+        ctx.log("  qc roster: {0} open term(s) from before the general election of {1} closed "
+                "the day before it".format(closed, latest_general))
+    drop_superseded(ctx.conn, terms, log=ctx.log)
     recheck_page_terms(ctx, elections, legislatures)
     ctx.page_terms_checked = True
     ctx.conn.commit()
@@ -1604,7 +1763,9 @@ class MemberPages:
 
     def elections(self):
         if self._elections is None:
-            self._elections = parse_elections(self.ctx.text(ELECTIONS, "elections") or "")
+            got = parse_elections(self.ctx.text(ELECTIONS, "elections") or "")
+            self._elections = add_unlisted_generals(self.ctx.conn, *got, log=self.ctx.log) \
+                if got[0] else got
         return self._elections
 
     def complete(self, surname):
@@ -1775,6 +1936,13 @@ def resolve_division(body_vote, annex_vote, resolver, date, legislature=None, re
                 if frm in counts:
                     counts[to] = counts.pop(frm)
             annex_vote = dict(annex_vote, counts=counts)
+        regrouped, why = reviewed.group_position(division_key, labels, lambda l: split_label(l)[1])
+        notes.extend(why)
+        if regrouped is not labels:
+            labels = regrouped
+            counts = dict(annex_vote.get("counts") or {})
+            counts.update({p: len(n) for p, n in labels.items() if n})
+            annex_vote = dict(annex_vote, counts={p: n for p, n in counts.items() if labels.get(p)})
     if reviewed is not None and division_key and printed:
         for position in ps.POSITIONS:
             total, why = reviewed.total(division_key, position, printed.get(position))
@@ -2096,6 +2264,7 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
             # dispatch does not re-read the roster, and a stale page term
             # (France Dionne's) breaks every division it touches.
             elections, legislatures = parse_elections(ctx.text(ELECTIONS, "elections") or "")
+            elections, legislatures = add_unlisted_generals(ctx.conn, elections, legislatures, log=ctx.log)
             if elections:
                 stats["page_terms_changed"] = recheck_page_terms(ctx, elections, legislatures)
                 ctx.conn.commit()

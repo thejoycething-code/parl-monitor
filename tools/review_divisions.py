@@ -266,7 +266,7 @@ def apply_worksheet():
         handle.write("\n".join(lines) + "\n")
     print("appended {0} division(s) to {1}, all signed_off: false".format(
         len(chosen), CONFIG))
-    print("now rebuild: python3 tools/make_vote_tracker.py")
+    print("now rebuild: python3 tools/make_country_votes.py --country uk")
     return 0
 
 

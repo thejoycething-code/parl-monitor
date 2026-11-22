@@ -1,0 +1,256 @@
+# German Monitor
+### Week commencing Monday 2026-10-20 | Edition 9 | TAXONOMY v0.6 SIGNED OFF
+
+> **How to read the areas.** Every area on this page comes from `config/taxonomy-de.yaml` v0.6, drafted by Claude and **signed off by Christopher on 29 September 2026; the German team may still refine it**. The text is German and untranslated; the judge scoring it was given a German frame but reasons in English; the matcher is the same English-built one Westminster uses. If a German area looks wrong, say so: the correction goes back into the taxonomy.
+
+*Sitting this week:* Bundestag: no plenary on the published agenda this week, next plenary Wed 4 Nov
+
+## This week · Tue 20 October to Sun 1 November
+
+*Nothing on our issues in the published agendas this week.*
+
+## Further afield · Mon 2 November to 27 December
+
+| When | Where | What | Issue |
+|---|---|---|---|
+| Thu 5 Nov | BUNDESTAG | [TOP 14: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Bildung, Familie, Senioren, Frauen und Jugend zu dem Antrag der Abgeordneten Kerstin Przygodda, Martin Reichardt, Sebastian Maack](https://www.bundestag.de/resource/blob/473452/Tagesordnung-komplett.pdf), plenary; also on the agenda: TOP 18: Beratung des Antrags der Fraktion der AfD Straftaten gegen Kirchen | religious freedom · marriage and family · prostitution and trafficking |
+
+## Petitions · open for co-signature (0)
+
+*The only German section with a DATE TO ACT ON. A Bundestag e-petition open for co-signature closes on a published day; everything else in this edition reports what is happening rather than what can still be done about it.*
+
+*Nothing on our ground is open for co-signature.*
+
+## Government publications
+
+*Germany government and agency publications on our issues from this edition's window (titles verbatim).*
+
+- 14 Oct · [Bericht der Bundesregierung zur Evaluation des Jugendschutzgesetzes vorgelegt](https://www.bmbfsfj.bund.de/bmbfsfj/bericht-der-bundesregierung-zur-evaluation-des-jugendschutzgesetzes-vorgelegt-298302) (Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend, publication) · parental rights and education · free speech and civil liberties
+  - In the text: "Die Ergebnisse der Evaluation zeigen, dass die Anpassungen in der Novelle von 2021 grundsätzlich geeignet waren, die in Paragraph 10a Jugendschutzgesetz festgelegten Schutzziele zu erreichen. Insbesondere die Einführung einer Plattformregulierung wird als "innovatives Regulierungsinstrument..."
+- 14 Oct · [Bundesregierung beschließt Eckpunkte für besseren Kinder- und Jugendmedienschutz](https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/bundesregierung-beschliesst-eckpunkte-fuer-besseren-kinder-und-jugendmedienschutz-298288) (Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend, press release) · parental rights and education · marriage and family
+  - In the text: "Die Bundesregierung versteht den Kinder- und Jugendmedienschutz ausdrücklich als gemeinsame Aufgabe. EU, Bund, Länder und Kommunen, Plattformen und Anbieter, Schulen und Jugendhilfe, Gesundheitswesen, Wissenschaft, Eltern und junge Menschen bilden eine Verantwortungsgemeinschaft."
+- 14 Oct · [Bundesregierung beschließt Eckpunkte für Kinder- und Jugendmedienschutz](https://www.bmbfsfj.bund.de/bmbfsfj/bundesregierung-beschliesst-eckpunkte-fuer-kinder-und-jugendmedienschutz-295778) (Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend, publication) · parental rights and education · marriage and family
+  - In the text: "Die Bundesregierung versteht den Kinder- und Jugendmedienschutz ausdrücklich als gemeinsame Aufgabe. Europäische Union, Bund, Länder und Kommunen, Plattformen und Anbieter, Schulen und Jugendhilfe, Gesundheitswesen, Wissenschaft, Eltern und junge Menschen bilden eine Verantwortungsgemeinschaft."
+- 15 Oct · [Unterstützung von Betroffenen häuslicher Gewalt im Gewaltschutzverfahren: Modellprojekt Psychosoziale Prozessbegleitung startet](https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/1015_ModellprojektPsychPB.html) (Bundesministerium der Justiz und für Verbraucherschutz, press release) · sex-based rights
+  - In the text: "Das Modellprojekt „Psychosoziale Prozessbegleitung bei häuslicher Gewalt“ betrifft Verfahren nach dem Gewaltschutzgesetz. Wer durch eine andere Person Gewalt erfährt, bedroht oder gestalkt wird, kann sich auf Grundlage des Gewaltschutzgesetzes an die Familiengerichte wenden und eine Schutzanordnung..."
+
+## Decisions needed
+
+| Decision | Owner | Decide by | Status |
+|---|---|---|---|
+| Does the German weekly also run de_documents.py --mode window, adding the body-text layer? | Christopher | 2026-10-10 | **OVERDUE by 10 days** |
+| Who on the German team verifies config/taxonomy-de.yaml, and by when? | *unassigned* | 2026-10-31 | 11 days left |
+
+## Reference
+
+### Active bills board (6)
+
+| Bill | Where | Next | Brought by | Areas | Stage | Movement | Why it matters |
+|---|---|---|---|---|---|---|---|
+| [Gesetz zur Stärkung der Meinungsfreiheit und zur Änderung der Strafprozessordnung - Einschränkung der Zulässigkeit der Hausdurchsuchung bei Ehrverletzungsdelikten](https://dip.bundestag.de/vorgang/gesetz-zur-staerkung-der-meinungsfreiheit-und-zur-aenderung/326650) | - | none set | Fraktion der AfD | Free speech online safety | Beschlussempfehlung liegt vor | **moved** Überwiesen -> Beschlussempfehlung liegt vor on 2026-10-20 | A bill to strengthen free speech by limiting house searches for defamation offences could reduce state overreach against critics, relevant to online speech protections. |
+| [Gesetz zur Gewährleistung der Meinungsfreiheit in den sozialen Netzwerken](https://dip.bundestag.de/vorgang/gesetz-zur-gewaehrleistung-der-meinungsfreiheit-in-den-sozia/340006) | - | none set | Fraktion der AfD | Free speech online safety | Überwiesen | not seen to move | A law on 'guaranteeing free speech' in social networks could set precedent either curbing or entrenching online censorship powers; worth close tracking. |
+| [Viertes Gesetz zur Änderung des Transplantationsgesetzes - Einführung einer Widerspruchsregelung](https://dip.bundestag.de/vorgang/viertes-gesetz-zur-aenderung-des-transplantationsgesetzes-ei/338284) | - | none set | ? | Organ donation | Überwiesen | not seen to move | Bill would introduce an opt-out (presumed consent) system for organ donation, directly contradicting the freely-given donation principle CitizenGO defends. |
+| [... Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung](https://dip.bundestag.de/vorgang/gesetz-zur-aenderung-des-transplantationsgesetzes-und-einfue/325947) | - | none set | Nordrhein-Westfalen; Berlin; Hamburg; Baden-Württemberg; Hessen; Mecklenburg-Vorpommern; Rheinland-Pfalz; Saarland; Schleswig-Holstein; Thüringen | Organ donation | Überwiesen | not seen to move | A repeated attempt to legislate opt-out organ donation shows sustained political momentum against voluntary consent, warranting close monitoring. |
+| [Fünftes Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung "Mutter und Kind - Schutz des ungeborenen Lebens" (5. MuKStiftÄndG)](https://dip.bundestag.de/vorgang/fuenftes-gesetz-zur-aenderung-des-gesetzes-zur-errichtung-ei/338365) | - | none set | Bundesregierung | Abortion | Überwiesen | **moved** Dem Bundestag zugeleitet - Noch nicht beraten -> Überwiesen on 2026-10-11 | Amends the Mother and Child Foundation protecting unborn life, a key pro-life support mechanism. Any funding or scope changes directly affect crisis pregnancy support. |
+| [Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)](https://dip.bundestag.de/vorgang/gesetz-zur-abschaffung-des-188-des-strafgesetzbuches-meinung/335813) | - | none set | Fraktion der AfD | Free speech online safety | Überwiesen | not seen to move | Repealing Section 188 (insult of political figures) directly reshapes criminal speech law. Could affect prosecution of critics, including on moral and religious issues. |
+
+*Movement is measured between COLLECTIONS, not from the Bundestag's own record: a Vorgang reads "not seen to move" until this monitor has observed it at two different stages. On a young collector that is most of them, and it means we have not watched it yet -- not that it has stood still.*
+
+### Top lines
+
+- [Gesetz zur Gewährleistung der Meinungsfreiheit in den sozialen Netzwerken](https://dip.bundestag.de/vorgang/gesetz-zur-gewaehrleistung-der-meinungsfreiheit-in-den-sozia/340006) - A law on 'guaranteeing free speech' in social networks could set precedent either curbing or entrenching online censorship powers; worth close tracking. (Stage: Überwiesen)
+- [Viertes Gesetz zur Änderung des Transplantationsgesetzes - Einführung einer Widerspruchsregelung](https://dip.bundestag.de/vorgang/viertes-gesetz-zur-aenderung-des-transplantationsgesetzes-ei/338284) - Bill would introduce an opt-out (presumed consent) system for organ donation, directly contradicting the freely-given donation principle CitizenGO defends. (Stage: Überwiesen)
+- [... Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung](https://dip.bundestag.de/vorgang/gesetz-zur-aenderung-des-transplantationsgesetzes-und-einfue/325947) - A repeated attempt to legislate opt-out organ donation shows sustained political momentum against voluntary consent, warranting close monitoring. (Stage: Überwiesen)
+- [Versorgung von transgeschlechtlichen und nichtbinären Menschen sicherstellen](https://dip.bundestag.de/vorgang/versorgung-von-transgeschlechtlichen-und-nichtbinaeren-mensc/337315) - Legislative push on transgender and non-binary healthcare provision could touch paediatric transition policy. London team should track for gender medicine safeguarding implications. (Stage: Überwiesen)
+- [Fünftes Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung "Mutter und Kind - Schutz des ungeborenen Lebens" (5. MuKStiftÄndG)](https://dip.bundestag.de/vorgang/fuenftes-gesetz-zur-aenderung-des-gesetzes-zur-errichtung-ei/338365) - Amends the Mother and Child Foundation protecting unborn life, a key pro-life support mechanism. Any funding or scope changes directly affect crisis pregnancy support. (Stage: Überwiesen)
+- [Selbstbestimmung und Versorgungssicherheit bei Geschlechtsinkongruenz gewährleisten](https://dip.bundestag.de/vorgang/selbstbestimmung-und-versorgungssicherheit-bei-geschlechtsin/337917) - This motion pushes self-determination and guaranteed provision for gender incongruence, likely covering minors' access to hormones and surgery. Direct paediatric transition concern. (Stage: Überwiesen)
+
+### Recorded votes · Bundestag (2)
+
+**No verdicts.** Tallies and Fraktion splits only. Which way a German division ran for us is a signed human judgement, never derived from a title -- the rule the Lords inversion taught.
+
+*19 older item(s) on our ground sit outside this section's window, the current legislature. They stay in the store, and the issue pages, stance placements and 5CA still read them.*
+
+| Date | Vote | Areas | House's result | Tally | By Fraktion (yes/no/other) |
+|---|---|---|---|---|---|
+| 2026-10-08 | Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) | Abortion | accepted | 511/24/31/64 | CDU/CSU 189/1/18 · AfD 91/19/40 · SPD 102/4/14 · BÜNDNIS 90/­DIE GRÜNEN 74/0/11 · Die Linke 52/0/12 · fraktionslos 3/0/0 |
+| 2026-10-08 | Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) | Abortion | accepted | 527/18/23/62 | CDU/CSU 192/0/16 · AfD 107/14/29 · SPD 106/1/13 · BÜNDNIS 90/­DIE GRÜNEN 71/2/12 · Die Linke 49/1/14 · fraktionslos 2/0/1 |
+
+*Tally is yes/no/abstain/absent. The result is the House's own, never derived from the tallies.*
+
+### The Länder (2 on our ground, 15 parliaments collected)
+
+The sixteen Land parliaments publish recorded votes in single digits a year and have **no document layer** -- DIP covers the Bundestag only. A thin section here is a thin *source*, not a strict filter, so do not loosen the taxonomy on the strength of it.
+
+*6 older item(s) on our ground sit outside this section's window, the current legislature. They stay in the store, and the issue pages, stance placements and 5CA still read them.*
+
+| Land | Date | Vote | Tally | Why it matters |
+|---|---|---|---|---|
+| Bayern | 2025-07-24 | Keine weitere Liberalisierung des Abtreibungsrechts | 110 yes / 36 no | A vote against further liberalising abortion law is a direct pro-life legislative marker, core to CitizenGO's campaigning priorities. |
+| Bayern | 2025-07-24 | Klares Bekenntnis zum Lebensschutz und zur Menschenwürde des ungeborenen Lebens | 21 yes / 126 no | A clear commitment to protecting unborn life and human dignity is exactly the kind of parliamentary position CitizenGO campaigns to secure. |
+
+### Coming up (28 live)
+
+*Ordered by how close each is to a decision. A Beschlussempfehlung is tabled FOR a vote; a fresh referral may sit for months. Concluded and lapsed business is counted below, not listed.*
+
+| Vorgang | Areas | Type | Stage | Why it matters |
+|---|---|---|---|---|
+| **[2]** [Steuern auf kleine und mittlere Einkommen senken - Spitzen- und Kapitaleinkommen gerecht besteuern - Ehegattensplitting reformieren](https://dip.bundestag.de/vorgang/steuern-auf-kleine-und-mittlere-einkommen-senken-spitzen-und/336554) | Marriage family | Antrag | Beschlussempfehlung liegt vor | Reforming Ehegattensplitting could remove tax recognition of marriage, weakening state support for married couples and traditional family structures. |
+| **[2]** [Gesetz zur Stärkung der Meinungsfreiheit und zur Änderung der Strafprozessordnung - Einschränkung der Zulässigkeit der Hausdurchsuchung bei Ehrverletzungsdelikten](https://dip.bundestag.de/vorgang/gesetz-zur-staerkung-der-meinungsfreiheit-und-zur-aenderung/326650) | Free speech online safety | Gesetzgebung | Beschlussempfehlung liegt vor | A bill to strengthen free speech by limiting house searches for defamation offences could reduce state overreach against critics, relevant to online speech protections. |
+| **[3]** [Gesetz zur Gewährleistung der Meinungsfreiheit in den sozialen Netzwerken](https://dip.bundestag.de/vorgang/gesetz-zur-gewaehrleistung-der-meinungsfreiheit-in-den-sozia/340006) | Free speech online safety | Gesetzgebung | Überwiesen | A law on 'guaranteeing free speech' in social networks could set precedent either curbing or entrenching online censorship powers; worth close tracking. |
+| **[3]** [Viertes Gesetz zur Änderung des Transplantationsgesetzes - Einführung einer Widerspruchsregelung](https://dip.bundestag.de/vorgang/viertes-gesetz-zur-aenderung-des-transplantationsgesetzes-ei/338284) | Organ donation | Gesetzgebung | Überwiesen | Bill would introduce an opt-out (presumed consent) system for organ donation, directly contradicting the freely-given donation principle CitizenGO defends. |
+| **[3]** [... Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung](https://dip.bundestag.de/vorgang/gesetz-zur-aenderung-des-transplantationsgesetzes-und-einfue/325947) | Organ donation | Gesetzgebung | Überwiesen | A repeated attempt to legislate opt-out organ donation shows sustained political momentum against voluntary consent, warranting close monitoring. |
+| **[3]** [Versorgung von transgeschlechtlichen und nichtbinären Menschen sicherstellen](https://dip.bundestag.de/vorgang/versorgung-von-transgeschlechtlichen-und-nichtbinaeren-mensc/337315) | Sex based rights | Antrag | Überwiesen | Legislative push on transgender and non-binary healthcare provision could touch paediatric transition policy. London team should track for gender medicine safeguarding implications. |
+| **[3]** [Fünftes Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung "Mutter und Kind - Schutz des ungeborenen Lebens" (5. MuKStiftÄndG)](https://dip.bundestag.de/vorgang/fuenftes-gesetz-zur-aenderung-des-gesetzes-zur-errichtung-ei/338365) | Abortion | Gesetzgebung | Überwiesen | Amends the Mother and Child Foundation protecting unborn life, a key pro-life support mechanism. Any funding or scope changes directly affect crisis pregnancy support. |
+| **[3]** [Selbstbestimmung und Versorgungssicherheit bei Geschlechtsinkongruenz gewährleisten](https://dip.bundestag.de/vorgang/selbstbestimmung-und-versorgungssicherheit-bei-geschlechtsin/337917) | Gender medicine children | Antrag | Überwiesen | This motion pushes self-determination and guaranteed provision for gender incongruence, likely covering minors' access to hormones and surgery. Direct paediatric transition concern. |
+| **[3]** [Pro familia von der Schwangerschaftskonfliktberatung ausschließen - Ungeborenes Leben schützen](https://dip.bundestag.de/vorgang/pro-familia-von-der-schwangerschaftskonfliktberatung-ausschl/337053) | Abortion | Antrag | Überwiesen | Motion seeks to exclude pro familia from pregnancy conflict counselling to protect unborn life. Direct pro-life legislative push worth tracking closely. |
+| **[3]** [Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)](https://dip.bundestag.de/vorgang/gesetz-zur-abschaffung-des-188-des-strafgesetzbuches-meinung/335813) | Free speech online safety | Gesetzgebung | Überwiesen | Repealing Section 188 (insult of political figures) directly reshapes criminal speech law. Could affect prosecution of critics, including on moral and religious issues. |
+| **[3]** [Finanzierung des UN-Bevölkerungsfonds beenden - Für den Lebensschutz eintreten](https://dip.bundestag.de/vorgang/finanzierung-des-un-bevoelkerungsfonds-beenden-fuer-den-lebe/333042) | Abortion | Antrag | Überwiesen | Ending UNFPA funding is a direct pro-life lever, cutting German money from a body promoting abortion access globally. Core campaign territory. |
+| **[3]** [Keine digitale Überwachung - Gegen jede Form einer Chatkontrolle](https://dip.bundestag.de/vorgang/keine-digitale-ueberwachung-gegen-jede-form-einer-chatkontro/329373) | Free speech online safety | Antrag | Überwiesen | Direct parliamentary push against chat control surveillance. A live campaign flashpoint on digital privacy, free speech and state overreach into communications. |
+| **[3]** [Gesetz über die Selbstbestimmung in Bezug auf den Geschlechtseintrag aufheben - Rechtsklarheit und Schutz vulnerabler Gruppen wie Frauen und Jugendlicher wiederherstellen](https://dip.bundestag.de/vorgang/gesetz-ueber-die-selbstbestimmung-in-bezug-auf-den-geschlech/325528) | Sex based rights | Antrag | Überwiesen | A push to repeal Germany's gender self-ID law citing protection of women and minors. Direct legislative battleground for sex-based rights. |
+| **[2]** [Freiwilligkeit der Organspende sichern - Aufklärungs- und Registrierungspotenziale heben](https://dip.bundestag.de/vorgang/freiwilligkeit-der-organspende-sichern-aufklaerungs-und-regi/339209) | Organ donation | Antrag | Überwiesen | A motion to strengthen voluntary organ donation and registration rather than opt-out confirms Germany is debating consent models, worth tracking closely. |
+| **[2]** [Verhinderung von Zwangsverheiratungen und Kinderehen in Deutschland](https://dip.bundestag.de/vorgang/verhinderung-von-zwangsverheiratungen-und-kinderehen-in-deut/337002) | Marriage family, Prostitution | Antrag | Überwiesen | Forced marriage and child marriage among migrant communities touch family law integrity and migration policy, both areas CitizenGO monitors for community cohesion impacts. |
+| **[2]** [Demokratie stärken - Meinungsfreiheit schützen](https://dip.bundestag.de/vorgang/demokratie-staerken-meinungsfreiheit-schuetzen/335245) | Free speech online safety | Antrag | Überwiesen | Any measure framed as strengthening democracy while regulating speech deserves scrutiny for scope creep against free expression online and offline. |
+| **[2]** [Einsetzung einer Enquete-Kommission "Stand der Meinungsfreiheit in Deutschland und Europa"](https://dip.bundestag.de/vorgang/einsetzung-einer-enquete-kommission-stand-der-meinungsfreihe/336541) | Free speech online safety | Enquete-Kommission | Überwiesen | A dedicated commission on free speech signals Parliament may reshape speech law. Watch for provisions that could restrict religious or political expression. |
+| **[2]** [Gruppenbasierte sexuelle Ausbeutung Minderjähriger durch sogenannte Grooming Gangs systematisch erfassen, erforschen und bekämpfen](https://dip.bundestag.de/vorgang/gruppenbasierte-sexuelle-ausbeutung-minderjaehriger-durch-so/336557) | Prostitution | Antrag | Überwiesen | Push to systematically track grooming gangs abusing minors ties child safeguarding to migration policy. Relevant to community cohesion and family protection concerns. |
+| **[2]** [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/privatsphaere-schuetzen-nein-zur-eu-chatkontrolle/326902) | Free speech online safety | Antrag | Überwiesen | Opposition to EU chat control highlights privacy versus surveillance tension. Watch for precedent affecting encrypted communication and religious or family privacy. |
+| **[2]** [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/meinungsfreiheit-schuetzen-transparenz-und-verhaeltnismaessi/337565) | Free speech online safety | Antrag | Noch nicht beraten | Push for proportionality in incitement law enforcement matters directly for free speech protections, especially where such laws risk chilling legitimate religious or political expression. |
+| **[2]** [Für ein zukunftsfähiges Elterngeld - Familien stärken und Gleichstellung fördern](https://dip.bundestag.de/vorgang/fuer-ein-zukunftsfaehiges-elterngeld-familien-staerken-und-g/337314) | Marriage family | Antrag | Noch nicht beraten | Parental allowance reform shapes state support for families raising children. Any shift toward 'equality' framing over family support could sideline traditional family structures. |
+| **[3]** [Mitteilung der Kommission über die Europäische Bürgerinitiative "Verbot von Konversionsmaßnahmen in der Europäischen Union" K(2026)3333 endg.](https://dip.bundestag.de/vorgang/mitteilung-der-kommission-ueber-die-europaeische-buergerinit/337142) | Conversion practices | EU-Vorlage | ? | EU-level move towards banning conversion practices could pressure Germany and other states to restrict therapy, parental and religious freedom on sexuality and gender issues. |
+| **[3]** [Mitteilung der Kommission über die Europäische Bürgerinitiative (EBI) "My Voice, My Choice: Für einen Zugang zu sicheren Abtreibungen" K(2026)3225 endg.](https://dip.bundestag.de/vorgang/mitteilung-der-kommission-ueber-die-europaeische-buergerinit/333268) | Abortion | EU-Vorlage | ? | EU Commission response to a citizens' initiative pushing EU-wide access to abortion signals pressure for supranational abortion policy, eroding member states' competence on the issue. |
+| **[3]** [Digital Services Act abschaffen - Keine Einschränkung der Meinungsfreiheit im digitalen Raum durch die EU](https://dip.bundestag.de/vorgang/digital-services-act-abschaffen-keine-einschraenkung-der-mei/329622) | Free speech online safety | Aktuelle Stunde | ? | Motion to scrap the Digital Services Act challenges EU-level online censorship powers, a core concern for free expression campaigning. |
+| **[2]** [Organspende](https://dip.bundestag.de/vorgang/organspende/336616) | Organ donation | Vereinbarte Debatte | ? | Organ donation policy debate. Watch for any shift toward opt-out or deemed consent models affecting donor freedom and bodily autonomy. |
+
+_...and 3 more live on our ground; the store holds them all._
+
+### Written and oral questions (24)
+
+*A question is a position stated on the record, and an ANSWER is the government stating one back. Scored 3 below; the rest are counted by type.*
+
+| Question | Type | Areas | Stage | Why it matters | Answer |
+|---|---|---|---|---|---|
+| [Abschiebekriterien, der Schutz religiöser Minderheiten, Christenverfolgung und Abschiebung syrischer Christen](https://dip.bundestag.de/vorgang/abschiebekriterien-der-schutz-religioeser-minderheiten-chris/338388) | Kleine Anfrage | Freedom of religion | Beantwortet | Debate on deportation criteria and protection of persecuted Christians touches directly on religious freedom and asylum policy, a key watch area. | Answered on 14 Sep by Bundesministerium des Innern: “Das Bundesamt für Migration und Flüchtlinge (BAMF) bewertet den Sachvortrag sodann nach § 34 VO (EU) 2024/1348 (AsylVfVO).” |
+| [Verbot der Inanspruchnahme von Leihmutterschaften im Ausland](https://dip.bundestag.de/vorgang/verbot-der-inanspruchnahme-von-leihmutterschaften-im-ausland/338756) | Schriftliche Frage | Surrogacy embryology | Beantwortet | A ban on using foreign surrogacy arrangements strikes at commercial surrogacy directly, a core CitizenGO concern about exploitation and child rights. | Answered on 7 Aug by Bundesministerium für Gesundheit: “Die Bundesregierung beabsichtigt derzeit keine Änderung der Rechtslage.” |
+| [Position der Bundesregierung zu einem internationalen Abkommen zum Verbot der Leihmutterschaft](https://dip.bundestag.de/vorgang/position-der-bundesregierung-zu-einem-internationalen-abkomm/338623) | Schriftliche Frage | Surrogacy embryology | Beantwortet | An international ban on commercial surrogacy would strengthen the pro-family, anti-surrogacy position. Watch the German government's stance closely for lobbying opportunities. | Answered on 27 Jul by Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend: “Dessen ungeachtet ist die Leihmutterschaft in Deutschland verboten (vgl. §§ 13c, 14b Absatz 1 und 2 des Adoptionsvermittlungsgesetzes sowie § 1 Absatz 1 Nummer 7 des Embryonenschutzgesetzes).” |
+
+By type: Kleine Anfrage (12) · Schriftliche Frage (11) · Mündliche Frage (1).
+
+### Amendments (2)
+
+| Moved | By | To which bill | Areas | Amendment |
+|---|---|---|---|---|
+| 2026-10-08 | ? | Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums | Abortion | [Drs. 21/8475](https://dserver.bundestag.de/btd/21/084/2108475.pdf) |
+| 2026-10-06 | ? | Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums | Abortion | [Drs. 21/8376](https://dserver.bundestag.de/btd/21/083/2108376.pdf) |
+
+### Committee reports and laid papers (2)
+
+*62 older item(s) on our ground sit outside this section's 120-day window. They stay in the store, and the issue pages, stance placements and 5CA still read them.*
+
+*A Beschlussempfehlung is the committee telling the House what to do with a bill, published BEFORE the vote -- the most actionable moment in a bill's life.*
+
+| Published | Committee | Areas | Report | Reports on |
+|---|---|---|---|---|
+| 2026-10-15 | Ausschuss für Recht und Verbraucherschutz | Free speech online safety | [zu dem Gesetzentwurf der Abgeordneten Tobias Matthias Peterka, Stephan Brandner, Stefan Möller, weiterer Abgeo](https://dserver.bundestag.de/btd/21/086/2108635.pdf) | 21/2085 |
+| 2026-07-07 | Ausschuss für Menschenrechte und humanitäre  | Freedom of religion | [zu dem Antrag der Abgeordneten Martin Sichert, Dr. Rainer Rothfuß, Achim Köhler, weiterer Abgeordneter und der](https://dserver.bundestag.de/btd/21/069/2106909.pdf) | 21/5765 |
+
+### Secondary legislation (1)
+
+| Instrument | Areas | Stage | Why it matters |
+|---|---|---|---|
+| [Verordnung zur Umsetzung des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag im Meldewesen](https://dip.bundestag.de/vorgang/verordnung-zur-umsetzung-des-gesetzes-ueber-die-selbstbestim/325316) | Sex based rights | ? | This regulation sets administrative detail for the Self-Determination Act, shaping how sex data is recorded and potentially affecting single-sex space enforcement. |
+
+### Concluded and lapsed (26 concluded, 0 lapsed)
+
+*415 older item(s) on our ground sit outside this section's 120-day window. They stay in the store, and the issue pages, stance placements and 5CA still read them.*
+
+*Closed business, so it is below Coming up. An answered written question is here because the ANSWER is new -- it is the government stating a position on the record, which is worth reading even though the question itself is finished.*
+
+| Outcome | Vorgang | Areas | Why it mattered |
+|---|---|---|---|
+| Beantwortet | [Abschiebekriterien, der Schutz religiöser Minderheiten, Christenverfolgung und Abschiebung syrischer Christen](https://dip.bundestag.de/vorgang/abschiebekriterien-der-schutz-religioeser-minderheiten-chris/338388) | Freedom of religion | Debate on deportation criteria and protection of persecuted Christians touches directly on religious freedom and asylum policy, a key watch area. |
+| Beantwortet | [Verbot der Inanspruchnahme von Leihmutterschaften im Ausland](https://dip.bundestag.de/vorgang/verbot-der-inanspruchnahme-von-leihmutterschaften-im-ausland/338756) | Surrogacy embryology | A ban on using foreign surrogacy arrangements strikes at commercial surrogacy directly, a core CitizenGO concern about exploitation and child rights. |
+| Beantwortet | [Position der Bundesregierung zu einem internationalen Abkommen zum Verbot der Leihmutterschaft](https://dip.bundestag.de/vorgang/position-der-bundesregierung-zu-einem-internationalen-abkomm/338623) | Surrogacy embryology | An international ban on commercial surrogacy would strengthen the pro-family, anti-surrogacy position. Watch the German government's stance closely for lobbying opportunities. |
+
+Outcomes: Beantwortet (24) · Angenommen (1) · Abgelehnt (1).
+
+### Before the Constitutional Court (2)
+
+*Cases the Bundesverfassungsgericht has listed to decide. The court publishes a STAGE, never a judgment date, so this says what is coming and cannot say when.*
+
+| Case | Senate | Areas | Stage | What it is about |
+|---|---|---|---|---|
+| 1 BvL 1/21 | Erster Senat | Surrogacy embryology | ? | Vorlagen des Kammergerichts, des Oberlandesgerichts Celle, der Amtsgerichte Brandenburg an der Havel und München sowie eine Verfassungsbeschwerde zur sogenannten Co-Mutte |
+| 1 BvR 2229/21 | Erster Senat | Parental rights education, Marriage family | ? | Verfassungsbeschwerde, die die Frage betrifft, ob § 1680 Absatz 2 und Absatz 3 des Bürgerlichen Gesetzbuches ( BGB ) in seiner derzeitigen Fassung und in der in der Fachg |
+
+### Parliamentarians on our issues (62)
+
+| Date | Member | Fraktion | Areas | What they said |
+|---|---|---|---|---|
+| 2026-10-16 | Sarah Vollath | Die Linke | Marriage family | Sie kürzen das Elterngeld, den Unterhaltsvorschuss, den Kindersofortzuschlag, die Unterstützung von Kitas und die Eingliederungshilfe. Die Jugendämter sind längst am Limit. Für ein Steuerges |
+| 2026-10-15 | Misbah Khan | BÜNDNIS 90/DIE GRÜNEN | Marriage family | Genau deshalb ist es für uns so wichtig, jetzt diese Gerechtigkeitslücke zu schließen, und vor allem, die Kürzungen beim Unterhaltsvorschuss zurückzunehmen. Um auf Ihr Zitat zurückzukommen:  |
+| 2026-10-15 | Christoph Naser | CDU/CSU | Marriage family | Die Familie ist das Fundament unserer Gesellschaft und ein zentraler Pfeiler auch christdemokratischer Politik. Ob Kindergeld, Erziehungsgeld, Elternzeit oder der Rechtsanspruch auf einen Ki |
+| 2026-10-15 | Kathrin Gebel | Die Linke | Marriage family | Aber wir sprechen heute ja nicht nur über den Mutterschutz von Selbstständigen, sondern wir sprechen auch über Alleinerziehende. Hier möchte ich gerne noch ein paar Takte zur wirtschaftliche |
+| 2026-10-15 | Wolfgang Dahler | CDU/CSU | Marriage family | Sehr geehrter Herr Präsident! Kolleginnen und Kollegen! Meine sehr geehrten Damen und Herren! Wir beraten heute mehrere Anträge zur Familienpolitik. Bei Familienpolitik geht es um wirtschaft |
+| 2026-10-15 | Truels Reichardt | SPD | Marriage family | Das Elterngeld darf nicht schlechter, sondern muss besser werden, zum Beispiel, indem wir Elterngeld für Pflegeeltern einführen. In den Anträgen der Grünen fehlt das allerdings – im Koalitio |
+| 2026-10-15 | Denise Loop | BÜNDNIS 90/DIE GRÜNEN | Marriage family | Das politische Zeitfenster ist jetzt. Denn aktuell werden Änderungen beim Elterngeld verhandelt. Und, liebe Kolleginnen und Kollegen, wir sollten diesen Zeitpunkt nicht verstreichen lassen.  |
+| 2026-10-15 | Oliver Pöpsel | CDU/CSU | Marriage family | „Eine wirksame Familienpolitik muss die Rahmenbedingungen schaffen, damit Kinder unabhängig vom Einkommen ihrer Eltern gut aufwachsen und ihre Persönlichkeit entfalten können.“ |
+| 2026-10-15 | Oliver Pöpsel | CDU/CSU | Marriage family | Wir haben die Familienpolitik zusammen mit unserer Ministerin auf neue Beine gestellt, und daran arbeiten wir weiter – hoffentlich gemeinsam. |
+| 2026-10-15 | Birgit Bessin | AfD | Sex based rights, Parental rights education, Marriage family | Wer Familien wirklich fördern will, muss auch Angriffe auf Elternrechte durch das Selbstbestimmungsgesetz und durch Ihr Kinder- und Jugendstärkungsgesetz unterbinden. |
+| 2026-10-15 | Jasmina Hostert | SPD | Marriage family | Ich würde jetzt gerne über das Thema Familienpolitik sprechen. Familien brauchen Verlässlichkeit. Sie brauchen finanzielle Sicherheit, gute Betreuung und die Gewissheit, dass Politik ihren A |
+| 2026-10-15 | Martin Reichardt | AfD | Marriage family | Die Grünen fordern die Nichtkürzung des Unterhaltsvorschusses, des Elterngelds, des Kindersofortzuschlags, des Wohngelds und der Kinderkrankheitstage. Ich sage Ihnen ganz ehrlich: Diese Ford |
+| 2026-10-15 | Dr. Konrad Körner | CDU/CSU | Marriage family | Wenn Sie über Familienpolitik sprechen, Herr Reichardt: Das Erste, was wir unseren Kindern beibringen sollten, ist Anstand. Und diesen Anstand lassen Sie in jedem Ihrer Worte vermissen. |
+| 2026-10-15 | Dr. Konrad Körner | CDU/CSU | Marriage family | Wenn man das aus der Opposition heraus kritisiert, weil auch in der Familienpolitik Änderungen eingeführt werden, dann ist das völlig in Ordnung. Aber, liebe Kolleginnen und Kollegen von den |
+| 2026-10-15 | Dr. Konrad Körner | CDU/CSU | Marriage family | Elterngeld und Unterhaltsvorschuss sind extrem wichtige Themen. |
+| 2026-10-15 | Dr. Rainer Rothfuß | AfD | Freedom of religion | Was ich aber kritisieren muss – das haben Sie komplett ausgespart –, ist der Umgang der Türkei mit christlichen Minderheiten. |
+| 2026-10-15 | Knuth Meyer-Soltau | AfD | Free speech online safety | Und was nun? Gehen wir davon aus, es handelt sich um eine Volksverhetzung in sozialen Netzwerken – was machen Sie dann? Wie lösen Sie das? Aber gehen wir davon aus, der Täter wohnt in Berlin |
+| 2026-10-15 | Christian Moser | CDU/CSU | Free speech online safety | Ich würde gern mit Ihnen wetten, ob in einem Jahr die Justiz lahmgelegt ist, nur weil wir diesen § 395 Absatz 3 bei der Volksverhetzung erweitern. Ich bin mir sicher, ich gewinne diese Wette |
+| 2026-10-15 | Jan Feser | AfD | Surrogacy embryology | Zu blöd nur, dass im Hause Spahn die Reinheit im Wein mal wieder so rein war wie die Ehrlichkeit in den Themenbereichen Leihmutterschaft und Coronamasken. Vielen Dank dafür! |
+| 2026-10-14 | Dr. Alice Weidel | AfD | Free speech online safety | Der Familiennachzug ist ungebremst, Abschiebungen finden kaum statt, |
+
+_...and 42 more in the window._
+
+**Where members sit, from their own words** (+2 ally .. -2 opponent), PER AREA:
+
+| Member | Fraktion | Area | Stance | Speeches |
+|---|---|---|---|---|
+| Nyke Slawik | BÜNDNIS 90/DIE GRÜNEN | Gender medicine children | -2.0 | 5 |
+| Beatrix von Storch | AfD | Assisted dying | +2.0 | 5 |
+| Pierre Lamely | AfD | Free speech online safety | +2.0 | 4 |
+| Hubert Hüppe | CDU/CSU | Abortion | +2.0 | 4 |
+| Lisa Paus | - | Gender medicine children | -2.0 | 4 |
+| Norbert Geis | CDU/CSU | Parental rights education | +2.0 | 4 |
+| Johannes Singhammer | CDU/CSU | Freedom of religion | +2.0 | 4 |
+| Felix Döring | SPD | Abortion | -2.0 | 3 |
+| Stefan Seidler | fraktionslos | Abortion | -2.0 | 3 |
+| Dr. Alexander Wolf | AfD | Free speech online safety | +2.0 | 3 |
+| Carmen Wegge | SPD | Gender medicine children | -2.0 | 3 |
+| Denise Loop | BÜNDNIS 90/DIE GRÜNEN | Abortion | -2.0 | 3 |
+
+*Per area, never one number for a member. A member can be with us on free speech and against us on family, and a single average would brief you into the room with the wrong idea of who you are meeting. A placement resting on ONE speech is an anecdote, not a position; the count is there so you can tell.*
+
+Sitting days read: **13** (2026-09-08 to 2026-10-16). A speech is stored only when it matches the taxonomy -- the rest are counted, never kept, because a hundred speeches a sitting day would be a copy of the Bundestag rather than a monitor.
+
+### Watching
+
+| Source | Collected | On our ground | Judged below the bar | Not yet judged |
+|---|---|---|---|---|
+| Vorgänge (DIP) | 1366 | 1188 | 391 | 1 |
+| Drucksachen (DIP) | 0 | 0 | 0 | 0 |
+| Recorded votes | 1085 | 113 | 31 | 0 |
+
+*Drucksachen* read 0 because the weekly runs `de_documents.py --mode terms`, which drives DIP from the tier-1 German terms and writes Vorgänge only. The body-text layer is `--mode window`, which is not scheduled. That zero is a configuration choice, not a collector that failed.
+
+*Judged below the bar* is the deliberate discard: the judge read it and scored it 0 or 1. *Not yet judged* is not a discard at all -- those rows are SHOWN above, unscored, because a row the judge has not reached is not a row the judge rejected.
+
+**381 item(s) matched on migration alone** and are collated, never campaigned (Christopher's standing instruction), so they are not shown above. They are in the store. An item carrying migration AND another area does appear, under the other area.
+
+**1 matched row(s) await the judge.** Run `python3 tools/de_triage.py`.
+
+Gaps: de-agenda: plenary Tagesordnung: fetch failed after 1 attempt(s) for de-agenda/plenary-kommende-woche: https://www.bundestag.de/resource/blob/473450/Tage; de-amendment-text: 10 more vote(s) whose amendment text could not be read (tools/amendment_text.py --cc de --report lists them); de-amendment-text: DE 1640 (2019-02-21): could not read amendment text (no roll call of 2019-02-21 in the House's record within 3 votes of the tally 184:460:6 (closest: 0 off)); de-amendment-text: DE 1657 (2019-03-15): could not read amendment text (no roll call of 2019-03-15 in the House's record within 3 votes of the tally 170:345:68 (closest: 0 off)); de-amendment-text: DE 1658 (2019-03-15): could not read amendment text (no roll call of 2019-03-15 in the House's record within 3 votes of the tally 170:347:64 (closest: 0 off)); de-amendment-text: DE 1661 (2019-02-21): could not read amendment text (no roll call of 2019-02-21 in the House's record within 3 votes of the tally 446:218:1 (closest: 49 off)); de-amendment-text: DE 1662 (2019-03-21): could not read amendment text (no roll call of 2019-03-21 in the House's record within 3 votes of the tally 582:82:0 (closest: 0 off)); de-amendment-text: DE 1663 (2019-03-21): could not read amendment text (no roll call of 2019-03-21 in the House's record within 3 votes of the tally 578:79:1 (closest: 0 off)); de-amendment-text: DE 1677 (2019-05-09): could not read amendment text (no roll call of 2019-05-09 in the House's record within 3 votes of the tally 489:153:2 (closest: 0 off)); de-amendment-text: DE 1679 (2019-05-09): could not read amendment text (no roll call of 2019-05-09 in the House's record within 3 votes of the tally 485:153:2 (closest: 0 off)); de-amendment-text: DE 1687 (2019-06-06): could not read amendment text (no roll call of 2019-06-06 in the House's record within 3 votes of the tally 64:564:3 (closest: 18 off)); de-amendment-text: DE 1688 (2019-06-28): could not read amendment text (no roll call of 2019-06-28 in the House's record within 3 votes of the tally 493:146:6 (closest: 0 off)); de-amendment-text: DE 1689 (2019-06-28): could not read amendment text (no roll call of 2019-06-28 in the House's record within 3 votes of the tally 336:94:3); de-amendment-text: DE 1725 (2019-10-17): could not read amendment text (DIP has no single Drucksache 19/114109); de-amendment-text: DE 3710 (2020-06-17): could not read amendment text (no roll call of 2020-06-17 in the House's record within 3 votes of the tally 515:149:4 (closest: 0 off)); de-amendment-text: DE 3769 (2020-07-03): could not read amendment text (no roll call of 2020-07-03 in the House's record within 3 votes of the tally 261:367:7); de-amendment-text: DE 3959 (2020-11-25): could not read amendment text (no roll call of 2020-11-25 in the House's record within 3 votes of the tally 570:72:3); de-amendment-text: DE 4018 (2021-02-25): could not read amendment text (no roll call of 2021-02-25 in the House's record within 3 votes of the tally 77:545:8 (closest: 8 off)); de-amendment-text: DE 4082 (2021-03-25): could not read amendment text (no roll call of 2021-03-25 in the House's record within 3 votes of the tally 482:95:72 (closest: 4 off)); de-amendment-text: DE 4088 (2021-03-26): could not read amendment text (DIP has no single Drucksache 19/12); de-amendment-text: DE 4099 (2021-04-23): could not read amendment text (no roll call of 2021-04-23 in the House's record within 3 votes of the tally 370:78:184); de-amendment-text: DE 4119 (2021-05-06): could not read amendment text (no roll call of 2021-05-06 in the House's record within 3 votes of the tally 179:449:3 (closest: 6 off)); de-amendment-text: DE 4140 (2021-05-19): could not read amendment text (no roll call of 2021-05-19 in the House's record within 3 votes of the tally 502:149:3 (closest: 5 off)); de-amendment-text: DE 4370 (2021-11-18): could not read amendment text (DIP has no single Drucksache 20/15); de-amendment-text: DE 4372 (2021-11-18): could not read amendment text (DIP has no single Drucksache 20/84); de-amendment-text: DE 4770 (2022-09-22): could not read amendment text (0 Entschließungsantrag(s) of Vorgang 286494 dated 2022-09-19 to 2022-09-22, and no roll call on one in the House's record (the poll links 20/2247, a Gesetzentwurf)); de-amendment-text: DE 5251 (2023-11-16): could not read amendment text (0 Entschließungsantrag(s) of Vorgang 303279 dated 2023-11-13 to 2023-11-16, and no roll call on one in the House's record (the poll links 20/8629, a Gesetzentwurf)); de-pq-answers: DE 317789 (2024-11-08): could not read the answer (question 56 not found in the Drucksache under Nicole Höchst)
+
+### Coverage notes
+
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/de.py: the Bundestag's plenary Tagesordnung, dated by its sitting days, and its committees' sittings), 1 row(s) on our ground to Sun 27 Dec; agenda read Tue 20 Oct. The committee feed's publication dates (de_agenda) no longer make the week ahead.
+- Sitting days: no published calendar read for the Bundesrat (its plenary calendar is not collected), so the line leaves it out.
+- Big dates are rows scored 3 (0 of 1 row(s) carry a score; 0 take it from the Vorgang whose papers they take up, until the free session judge reads the row itself); a row with no score shows on its tier and is never a big date.
+- Key questions: no Kleine or Große Anfrage on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.

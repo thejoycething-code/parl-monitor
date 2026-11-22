@@ -29,7 +29,10 @@ CURRENT_SESSION AND every session the legislature's own index lists as newer:
 each newer one is read, and is also a GAP ("set CURRENT_SESSION"), so a new
 session -- Quebec's 44th legislature after the election of 5 October 2026 --
 is collected the week it opens and fails the step loudly until a person
-moves the constant. --all-sessions (the backfill) reads every session the
+moves the constant. A module may also name STILL_READ, sessions just closed
+that are read before the current one until their last records are posted
+(New Brunswick's 61-2, prorogued on 20 October 2026, whose Journal of that
+day was not yet listed when 61-3 opened). --all-sessions (the backfill) reads every session the
 index lists whose dates touch the window, oldest first, on ONE clock. The
 list always comes from the legislature's index, never from a list typed into
 the repo (src/prov_fetch.py, "sessions"). Saskatchewan's archive is listed by
@@ -87,16 +90,20 @@ MODULES = {
     "nl": "src.ingest.prov_nl",
     "qc": "src.ingest.prov_qc",
     "ns": "src.ingest.prov_ns",
+    "yt": "src.ingest.prov_yt",
+    "nt": "src.ingest.prov_nt",
+    "nu": "src.ingest.prov_nu",
+    "pe": "src.ingest.prov_pe",
 }
 NOT_BUILT = {p: "not built yet (docs/canada-provinces-scope.md, build order)"
              for p in prov_store.PROVINCES if p not in MODULES}
-# Out of reach, not merely unbuilt: the legislature answers our honest UA
-# with a bot challenge, from a GitHub runner as from the laptop. We never
-# solve or work around one (docs/canada-provinces-scope.md).
-NOT_BUILT["pe"] = ("not built, and out of reach: every inner page of assembly.pe.ca redirects to a Radware CAPTCHA "
-                   "(validate.perfdrive.com), from CI too (docs/canada-provinces-scope.md, PEI)")
-NOT_BUILT["yt"] = ("not built, and out of reach: yukonassembly.ca answers a Cloudflare challenge, from CI too "
-                   "(docs/canada-provinces-scope.md, Yukon)")
+# Prince Edward Island (13 November 2026): assembly.pe.ca answers a Radware
+# challenge we never solve, but the Hansard PDFs (docs.assembly.pe.ca), the
+# Order Papers and the Question Period transcripts are open; the Hansard days
+# are listed by hand in config/prov_pe_hansard.yaml (src/ingest/prov_pe.py).
+# Yukon (9 November 2026): yukonassembly.ca answers a Cloudflare challenge to
+# every address but the Mac Mini's, which the Assembly allowlisted; collected
+# from the Mini (src/ingest/prov_yt.py).
 
 RESUME_LOOKBACK_DAYS = 14
 OWED_DAYS = 120
@@ -158,7 +165,8 @@ def plan_sessions(ctx, mod, session=None, all_sessions=False, log=print):
         ctx.gap("{0}: the legislature lists session {1}, newer than CURRENT_SESSION {2}. It is "
                 "read this run, but set CURRENT_SESSION in {3}.py so the roster and the "
                 "closed-session rules know it".format(ctx.prov, code, current, mod.__name__.replace(".", "/")))
-    return [current] + newer
+    still = [c for c in getattr(mod, "STILL_READ", ()) if c != current and c not in newer]
+    return still + [current] + newer
 
 
 def report(conn, ctx, stats, log=print):
@@ -204,6 +212,9 @@ def run(conn, client, prov, session=None, since=None, until=None, limit=None,
     # full, for the number -> key map). Honoured by qc; the others read all.
     ctx.bill_numbers = set(bill_numbers) if bill_numbers else None
     ctx.refresh_roster = refresh_roster
+    # A province's second record of a vote (the NWT Votes and Proceedings,
+    # read by OCR on the Mini) is asked only in a real run.
+    ctx.second_records = True
     stats = {}
     if roster_only:
         if not hasattr(mod, "refresh_roster"):
@@ -227,6 +238,11 @@ def run(conn, client, prov, session=None, since=None, until=None, limit=None,
             _add(stats, mod.collect(ctx, **kwargs) or {})
         stats["sessions"] = len(codes)
     if not dry_run:
+        # More sitting members than seats is a roster fault (22 October 2026,
+        # prov_store.SEATS): said every run until the collector is fixed.
+        over = prov_store.sitting_over_seats(conn, prov)
+        if over:
+            ctx.gap(over)
         db.record_gaps(conn, ctx.feed, ctx.gaps)
         report(conn, ctx, stats, log=log)
     else:
@@ -307,7 +323,13 @@ def main(argv=None):
     unknown = [g for g in gaps if not known_gap(args.prov, g)]
     if gaps and not unknown:
         print("  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure")
-    return 1 if unknown else 0
+    if unknown:
+        # 3, not 1: stored what it could and recorded gaps (jobs/*-weekly.sh
+        # convention). prov-weekly still counts it a failure (`|| rc=1`);
+        # prov-backfill lists it as [gap] (12 November 2026).
+        print("  {0} unreviewed gap(s): exit 3".format(len(unknown)))
+        return 3
+    return 0
 
 
 if __name__ == "__main__":

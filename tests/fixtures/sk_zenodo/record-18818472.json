@@ -1,0 +1,116 @@
+{
+ "id": "18818472",
+ "pids": {
+  "doi": {
+   "client": "datacite",
+   "identifier": "10.5281/zenodo.18818472",
+   "provider": "datacite"
+  },
+  "oai": {
+   "identifier": "oai:zenodo.org:18818472",
+   "provider": "oai"
+  }
+ },
+ "metadata": {
+  "title": "National Council of Slovak Republic Parliamentary Voting Dataset (2002 – 2024)",
+  "publication_date": "2026-02-28",
+  "creators": [
+   {
+    "affiliations": [
+     {
+      "id": "016e5hy63",
+      "identifiers": [
+       {
+        "identifier": "016e5hy63",
+        "scheme": "ror"
+       },
+       {
+        "identifier": "grid.24377.35",
+        "scheme": "grid"
+       },
+       {
+        "identifier": "0000 0001 2359 0697",
+        "scheme": "isni"
+       }
+      ],
+      "name": "Matej Bel University"
+     }
+    ],
+    "person_or_org": {
+     "family_name": "Müller",
+     "given_name": "Vladimír",
+     "identifiers": [
+      {
+       "identifier": "0000-0001-9736-8685",
+       "scheme": "orcid"
+      }
+     ],
+     "name": "Müller, Vladimír",
+     "type": "personal"
+    },
+    "role": {
+     "id": "datacollector",
+     "title": {
+      "de": "DatensammlerIn",
+      "en": "Data collector"
+     }
+    }
+   }
+  ],
+  "rights": [
+   {
+    "description": {
+     "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+    },
+    "icon": "cc-by-icon",
+    "id": "cc-by-4.0",
+    "props": {
+     "scheme": "spdx",
+     "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+    },
+    "title": {
+     "en": "Creative Commons Attribution 4.0 International"
+    }
+   }
+  ]
+ },
+ "files": {
+  "count": 15,
+  "entries": {
+   "SK_8parl_scraped_votings.csv": {
+    "access": {
+     "hidden": false
+    },
+    "checksum": "md5:94b097ee552c04577079c5f64e38ff42",
+    "ext": "csv",
+    "id": "40fcabba-feb8-4596-b59a-a10ff262f899",
+    "key": "SK_8parl_scraped_votings.csv",
+    "links": {
+     "content": "https://zenodo.org/api/records/18818472/files/SK_8parl_scraped_votings.csv/content",
+     "self": "https://zenodo.org/api/records/18818472/files/SK_8parl_scraped_votings.csv"
+    },
+    "metadata": {},
+    "mimetype": "text/csv",
+    "size": 26519336,
+    "storage_class": "L"
+   },
+   "SK_8parl_voted_docs.csv": {
+    "access": {
+     "hidden": false
+    },
+    "checksum": "md5:8d537179126253b73bdde704c5a4b04d",
+    "ext": "csv",
+    "id": "e4f2f822-ca95-4623-8ddb-a52a7453d242",
+    "key": "SK_8parl_voted_docs.csv",
+    "links": {
+     "content": "https://zenodo.org/api/records/18818472/files/SK_8parl_voted_docs.csv/content",
+     "self": "https://zenodo.org/api/records/18818472/files/SK_8parl_voted_docs.csv"
+    },
+    "metadata": {},
+    "mimetype": "text/csv",
+    "size": 3248216,
+    "storage_class": "L"
+   }
+  }
+ }
+}

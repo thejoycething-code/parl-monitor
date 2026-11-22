@@ -1,6 +1,6 @@
 # Sébastien Martin
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -14,21 +14,30 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: DR (26 May 2025 to 12 November 2025).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: DR (first 26 May 2025, last 12 November 2025).
 
-## Votes on our ground (2)
+## Votes on our ground (4)
 
-Recorded positions (2): “pour” 2.
-By area (every vote): assisted dying: “pour” 2.
+Recorded positions (4): “nonVotant” 2, “pour” 2.
+By area (every vote): abortion: “nonVotant” 1; assisted dying: “pour” 2; surrogacy and embryology: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 1, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 May 2025 | pour | DR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | pour | DR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 9 Nov 2025 | nonVotant | DR (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas | abortion, tier 1 |
+| 9 Nov 2025 | nonVotant | DR (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas | surrogacy and embryology, tier 1 |
+| 27 May 2025 | pour | DR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 May 2025 | pour | DR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
 ## Attendance
 

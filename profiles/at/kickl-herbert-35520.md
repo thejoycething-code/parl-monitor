@@ -1,6 +1,6 @@
 # Kickl Herbert
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3 Niederösterreich (N)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (30 October 2006 to 18 December 2017); FPÖ (24 May 2019 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (361)
+
+DERIVED positions (361, from the group's vote, X5; not recorded per member): “Dafür” 190, “Dagegen” 171.
+By area (every vote): abortion: “Dafür” 7, “Dagegen” 7; assisted dying: “Dafür” 11, “Dagegen” 6; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 45, “Dafür” 36; parental rights and education: “Dafür” 11, “Dagegen” 9; free speech and civil liberties: “Dagegen” 10, “Dafür” 7; religious freedom: “Dafür” 29, “Dagegen” 18; marriage and family: “Dafür” 69, “Dagegen” 66; surrogacy and embryology: “Dafür” 6, “Dagegen” 4; prostitution and trafficking: “Dafür” 5, “Dagegen” 3; organ donation: “Dafür” 4, “Dagegen” 1.
 
 The latest 20:
 
@@ -44,19 +59,59 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+341 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 22 Apr 2020 | [Meinungsfreiheit statt schleichender Zensur](https://www.parlament.gv.at/gegenstand/XXVII/A/476) | XXVII/A/476 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
+| 22 Apr 2020 | [Meinungsfreiheit statt schleichender Zensur (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/476) | XXVII/A/476 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
+| 29 Jan 2014 | [Stopp dem Familienbeihilfenexport ins Ausland (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/A/199) | XXV/A/199 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 22 Oct 2009 | [Bedeckung des einkommensabhängigen Teils des Kinderbetreuungsgeldes aus Mitteln der Arbeitslosenversicherung (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/A/835) | XXIV/A/835 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+
+## Questions on our ground (31)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 May 2019 | [Einsatz eines Bundestrojaners](https://www.parlament.gv.at/gegenstand/XXVI/AB/3119) | XXVI/AB/3119 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
+| 14 May 2019 | [Bundestrojaner (zurückgezogen) (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/M/129) | XXVI/M/129 | named on the item (Mündliche Anfrage) | free speech and civil liberties |
+| 7 May 2019 | [Gewalt bei Obsorgestreitigkeiten](https://www.parlament.gv.at/gegenstand/XXVI/AB/3036) | XXVI/AB/3036 | named on the item (Anfragebeantwortung) | marriage and family |
+| 25 Apr 2019 | [Gesichtserkennungssoftware - beantwortet durch 3406/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVI/J/3404) | XXVI/J/3404 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 29 Mar 2019 | [Maßnahmen gegen Desinformation](https://www.parlament.gv.at/gegenstand/XXVI/AB/2741) | XXVI/AB/2741 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
+| 27 Mar 2019 | [Einsatz eines Bundestrojaners - beantwortet durch 3119/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/3171) | XXVI/J/3171 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 11 Mar 2019 | ["Ehe nach Eingetragener Partnerschaft und Eingetragene Partnerschaft nach Ehe?"](https://www.parlament.gv.at/gegenstand/XXVI/AB/2574) | XXVI/AB/2574 | named on the item (Anfragebeantwortung) | marriage and family |
+| 7 Mar 2019 | [Gewalt bei Obsorgestreitigkeiten - beantwortet durch 3036/AB (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/J/3032) | XXVI/J/3032 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 20 Feb 2019 | [Normalisierung des Antisemitismus](https://www.parlament.gv.at/gegenstand/BR/AB-BR/3339) | BR/AB-BR/3339 | named on the item (Anfragebeantwortung - BR) | religious freedom |
+| 1 Feb 2019 | [Maßnahmen gegen Desinformation - beantwortet durch 2741/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVI/J/2779) | XXVI/J/2779 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 21 Jan 2019 | [Anzeigen nach Anti-Gesichtsverhüllungsgesetz](https://www.parlament.gv.at/gegenstand/XXVI/AB/2323) | XXVI/AB/2323 | named on the item (Anfragebeantwortung) | religious freedom |
+| 11 Jan 2019 | [Ehe nach Eingetragener Partnerschaft und Eingetragene Partnerschaft nach Ehe? - beantwortet durch 2574/AB (JETZT)](https://www.parlament.gv.at/gegenstand/XXVI/J/2589) | XXVI/J/2589 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 8 Jan 2019 | [Umgang mit LGBTIQ-Personen im Asylverfahren](https://www.parlament.gv.at/gegenstand/BR/AB-BR/3320) | BR/AB-BR/3320 | named on the item (Anfragebeantwortung - BR) | sex-based rights |
+| 20 Dec 2018 | [Normalisierung des Antisemitismus - beantwortet durch 3339/AB-BR/2019 (OF)](https://www.parlament.gv.at/gegenstand/BR/J-BR/3608) | BR/J-BR/3608 | named on the item (Schriftliche Anfrage - BR) | religious freedom |
+| 21 Nov 2018 | [Anzeigen nach Anti-Gesichtsverhüllungsgesetz - beantwortet durch 2323/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/2339) | XXVI/J/2339 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 15 Nov 2018 | [Situation von LGBTI Geflüchteten in Österreich](https://www.parlament.gv.at/gegenstand/XXVI/AB/1682) | XXVI/AB/1682 | named on the item (Anfragebeantwortung) | sex-based rights |
+| 8 Nov 2018 | [Umgang mit LGBTIQ-Personen im Asylverfahren - beantwortet durch 3320/AB-BR/2019 (OF)](https://www.parlament.gv.at/gegenstand/BR/J-BR/3586) | BR/J-BR/3586 | named on the item (Schriftliche Anfrage - BR) | sex-based rights |
+| 17 Sep 2018 | [Situation von LGBTI Geflüchteten in Österreich - beantwortet durch 1682/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/1687) | XXVI/J/1687 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 11 Sep 2018 | [Gewalt gegen LGBTI Personen in Österreich](https://www.parlament.gv.at/gegenstand/XXVI/AB/1413) | XXVI/AB/1413 | named on the item (Anfragebeantwortung) | sex-based rights |
+| 12 Jul 2018 | [Gewalt gegen LGBTI Personen in Österreich - beantwortet durch 1413/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/1449) | XXVI/J/1449 | named on the item (Schriftliche Anfrage) | sex-based rights |
+
+11 earlier item(s) are in the store.
 
 ## Committees and groups (2)
 
 - **Committees:** Hauptausschuss (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Mitglied, since 24 October 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bundespartei | Mitglied des Bundesparteipräsidiums, Bundesparteivorstandes, der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bundespartei | Bundesparteiobmann | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

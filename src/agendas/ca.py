@@ -24,8 +24,9 @@ tools/ca_committees.py and tools/ca_senate_committees.py already read them.
      number, the sponsor, the title and the stage, as printed, and the
      rubric (Government Orders, Private Members' Business, Deferred
      Recorded Divisions). It covers ONE sitting; the Coverage line says so.
-  3. The House sitting calendar (en/sitting-calendar): the sitting days,
-     for the next sitting.
+  3. The House sitting calendar (en/sitting-calendar): the sitting days
+     (since 19 October 2026 each is also a plenary point, 'Sitting day',
+     for the countdown's sitting-days line) and the next sitting.
   4. Senate committee meetings: the schedule's own table
      (umbraco/surface/CommitteesAjax/GetTablePartialView?tableName=
      Meetings, the call the schedule page makes), upcoming, 100 a page.
@@ -36,6 +37,50 @@ tools/ca_committees.py and tools/ca_senate_committees.py already read them.
      latest issue linked from en/in-the-chamber/order-papers-notice-papers/).
      One point per BILL item of the Orders of the Day, as printed. These are
      items that MAY be called that day, not a schedule: each says so.
+
+WHILE THE HOUSE REFUSES US (22 October 2026: Chris, more of the House from
+openparliament.ca while the House refuses us). When the House's committee
+notices (1) refuse us (401/403/429, or the host closed for the run),
+fill_from_store adds the House committee meetings ahead that
+tools/ca_openparliament.py stored from openparliament.ca's API this week
+(ca_openparl_meetings): one point per meeting, the committee and its number,
+in camera as listed, linked to the House's own notice. openparliament.ca
+gives no study titles, so such a point is never on our ground by its own
+words (its title is "Meeting <n>", never the committee's name); it fills the
+week's committee calendar and the Coverage line, which credits
+openparliament.ca. The refusal stays a gap. (22 October 2026: Chris asked
+for each meeting's subject; openparliament.ca's API serialises no studies
+or activities for a meeting or a committee, only its HTML pages show them,
+so no title is attached and none is guessed: tools/ca_openparliament.py.)
+
+STUDY TITLES, THE BUSINESS OF THE HOUSE, SITTING DAYS (22 October 2026:
+Chris, 'Build all 4'). Three more fillers, each only while the House's own
+page refuses us:
+  * the meetings above carry their studies, read from each meeting's page on
+    openparliament.ca's main site (tools/ca_openparliament.py part 9,
+    ca_openparl_meeting_studies): the point's title is the studies, as the
+    House's notices would give them, its text what is classified (so a
+    meeting on our ground shows as such), and a bill named in a study is a
+    ref. A meeting whose page was not read keeps "Meeting <n>".
+  * the Projected Order of Business refused: the Government House Leader's
+    answer in the latest Thursday "Business of the House" exchange
+    (tools/ca_openparliament.py part 10, ca_house_business), parsed by
+    business_points(): each bill it names for a day ("tomorrow", "Monday",
+    "Thursday, October 22"), for "next week" or for when the House returns,
+    each allotted (opposition) day it names, each Ways and Means motion. A
+    bill linked to an earlier Parliament's record is left out (the
+    Opposition House Leader's question names old bills; only the answer is
+    read anyway). A day not given is the Monday after the statement (a week
+    later when the answer says the House rises for a constituency week), and
+    the point says the day was not given. Statements of what already
+    happened ("has now passed second reading") are not business ahead.
+  * the sitting calendar refused: sitting days are the days the latest
+    statement names and the sittings already held (the Hansard,
+    ca_sittings, via openparliament.ca's /debates/); the Coverage line says
+    the calendar was not read. ParlInfo's calendar (lop.parl.ca) answers a
+    Cloudflare bot check (22 October 2026): never worked around.
+All three are credited to openparliament.ca (the Hansard for the second) on
+the Coverage line.
 
 Classification is the edition adapter's (src/editions/ca.py): the English
 taxonomy unchanged, on each point's own words (studies, the bill line, the
@@ -55,7 +100,7 @@ import html as htmlmod
 import re
 
 from src import agenda
-from src.http import FetchError
+from src.http import FetchError, refusal_status
 
 CC = "ca"
 SOURCE = ("the House's committee notices, Projected Order of Business and sitting calendar; "
@@ -358,6 +403,305 @@ def parse_order_paper(page, date, session=SESSION, url=None, issue=None):
     return out
 
 
+# --- openparliament.ca's meetings while the House refuses us ------------------------------
+
+HOUSE_MEETINGS_GAP = "House committee meetings unreadable"
+REFUSAL = re.compile(r"HTTP(?: Error)? (?:401|403|429)\b|not asked|closed for this run|refused", re.I)
+NOTICE_URL = HOC + "/DocumentViewer/en/{0}/{1}/meeting-{2}/notice"
+OPENPARL_FRESH_DAYS = 7     # meetings read from openparliament.ca within the week
+
+
+PROJECTED_GAP = "the House's Projected Order of Business unreadable"
+CALENDAR_GAP = "the House sitting calendar unreadable"
+OPENPARL_SITE = "https://openparliament.ca"
+
+
+def _refused(fetched, label):
+    return any(g.startswith(label) and REFUSAL.search(g) for g in fetched.gaps)
+
+
+def _studies(conn, urls):
+    """{meeting url: [study titles in the page's order]}."""
+    out = {}
+    try:
+        for url, title in conn.execute(
+                "SELECT meeting_url, title FROM ca_openparl_meeting_studies WHERE meeting_url IN "
+                "({0}) ORDER BY meeting_url, seq".format(",".join("?" * len(urls))), list(urls)):
+            out.setdefault(url, []).append(title)
+    except Exception:                                   # noqa: BLE001 - an older store
+        return {}
+    return out
+
+
+def committee_points(conn, today, end):
+    """(points, titled) for the House committee meetings ahead that
+    openparliament.ca listed this week, titled by their studies where the
+    meeting's page was read."""
+    fresh = (datetime.date.fromisoformat(today) - datetime.timedelta(days=OPENPARL_FRESH_DAYS)).isoformat()
+    try:
+        rows = conn.execute(
+            "SELECT m.url, m.acronym, m.session, m.number, m.date, m.in_camera, m.meeting_key, c.name "
+            "FROM ca_openparl_meetings m LEFT JOIN ca_openparl_committees c ON c.slug=m.committee "
+            "WHERE m.date >= ? AND m.date <= ? AND m.read_at >= ? ORDER BY m.date, m.url",
+            (today, end, fresh)).fetchall()
+    except Exception:                                   # noqa: BLE001 - a store without the tables
+        return [], 0
+    try:
+        times = dict(conn.execute("SELECT url, time FROM ca_openparl_meetings WHERE date >= ?",
+                                  (today,)).fetchall())
+    except Exception:                                   # noqa: BLE001 - an older store
+        times = {}
+    studies = _studies(conn, [r[0] for r in rows]) if rows else {}
+    points, titled = [], 0
+    for url, acr, session, number, date, camera, key, name in rows:
+        committee = name or (acr or "committee")
+        got = studies.get(url) or []
+        titled += 1 if got else 0
+        refs = [bill_ref(b, session or SESSION) for b in BILL_NAMED.findall(" ".join(got))]
+        points.append(agenda.point(
+            "oparl-mtg-" + (key or url.strip("/").replace("/", "-")), date,
+            "; ".join(got) or "Meeting {0}".format(number),
+            body="House committee: {0}".format(committee), kind="committee",
+            time=times.get(url), detail="{0}, meeting {1}".format(committee, number) if got else None,
+            refs=refs, url=NOTICE_URL.format(session, acr, number) if acr else None,
+            status="In camera" if camera else None, text=" ".join(got) or None))
+    return points, titled
+
+
+# --- the Business of the House (the Hansard, via openparliament.ca) --------------------
+
+WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+EXPLICIT = re.compile(r"\b(?:(" + "|".join(WEEKDAYS) + r"),?\s+)?(" + "|".join(MONTHS) +
+                      r")\s+(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s+(\d{4}))?")
+WEEKDAY = re.compile(r"(?:\b(?:next|on|this|until|by)\s+|^)(" + "|".join(WEEKDAYS[:5]) + r")\b(?!'s)",
+                     re.I)
+TODAY_WORDS = re.compile(r"\b(?:today|this afternoon|this evening|tonight|this morning)\b", re.I)
+TOMORROW = re.compile(r"\btomorrow\b", re.I)
+NEXT_WEEK = re.compile(r"\b(?:next week|the following week|the week of)\b", re.I)
+RETURN = re.compile(r"\b(?:when we return|when the House returns|upon (?:our|the House's) return|"
+                    r"return from|after the break|when we come back|we get back)\b", re.I)
+FUTURE = re.compile(r"\b(?:will|shall|priority|continue|resume|proceed|intend|plan|scheduled)\b",
+                    re.I)
+PAST = re.compile(r"\b(?:has|have) (?:now |just |already )?(?:passed|been|received|completed)\b",
+                  re.I)
+ALLOTTED = re.compile(r"\b(?:allotted|opposition) days?\b", re.I)
+WAYS_MEANS = re.compile(r"\bWays and Means motion No\.\s*(\d+)", re.I)
+STAGE = re.compile(r"\b(second reading|third reading|report stage|committee of the whole|"
+                   r"Senate amendments|consideration of (?:the )?Senate amendments|"
+                   r"concurrence|final stages?)\b", re.I)
+BILL_NUM = re.compile(r"\b([CS]-\d{1,4}[A-Z]?)\b")
+SHORT_TITLE = r"\b{0},\s+(the\s+[^,;.]*?\bact)\b"
+SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z(])")
+BUSINESS_FRESH_DAYS = 10    # the latest statement used for the week ahead is at most this old
+
+
+def _year_for(month, stated):
+    """The year of a month named in a statement made on `stated`."""
+    y = stated.year
+    return y + 1 if month < stated.month - 6 else y
+
+
+def _next_weekday(stated, name):
+    want = WEEKDAYS.index(name)
+    ahead = (want - stated.weekday()) % 7 or 7
+    return stated + datetime.timedelta(days=ahead)
+
+
+def _context(sentence, stated, break_week):
+    """(dates, label) a sentence gives its business: explicit dates, today,
+    tomorrow, a weekday; ([], 'next week'|'when the House returns') for a
+    week without a day; None when it gives none."""
+    dates = []
+    for m in EXPLICIT.finditer(sentence):
+        month = MONTHS.index(m.group(2)) + 1
+        year = int(m.group(4)) if m.group(4) else _year_for(month, stated)
+        try:
+            dates.append(datetime.date(year, month, int(m.group(3))))
+        except ValueError:
+            continue
+    if dates:
+        return dates, None
+    if TODAY_WORDS.search(sentence):
+        return [stated], None
+    if TOMORROW.search(sentence):
+        return [stated + datetime.timedelta(days=1)], None
+    if RETURN.search(sentence):
+        return [], "when the House returns"
+    if NEXT_WEEK.search(sentence):
+        return [], "next week"
+    days = [_next_weekday(stated, m.group(1).title()) for m in WEEKDAY.finditer(sentence)]
+    if days:
+        # A weekday alone after a statement that announces a constituency
+        # week is the weekday of the week the House returns.
+        week = datetime.timedelta(days=7 if break_week else 0)
+        return [d + week for d in days], None
+    return None
+
+
+def business_points(rows, stated_iso, session=SESSION, url=None):
+    """[point] from one Business of the House statement: `rows` are the
+    Government House Leader's answer statements [(text, bills JSON)], made on
+    `stated_iso`. Each bill named for a day, a week or the House's return;
+    each allotted day named with its date; each Ways and Means motion."""
+    import json
+    stated = datetime.date.fromisoformat(stated_iso)
+    # The Hansard's bill links leave a space before the comma ('Bill C-37 , the').
+    text = re.sub(r"[ \t]+([,.;:])", r"\1", "\n".join(r[0] or "" for r in rows))
+    linked = {}
+    for _t, bills in rows:
+        for pair in json.loads(bills or "[]"):
+            if len(pair) == 2:
+                linked.setdefault(pair[1], set()).add(pair[0])
+    break_week = bool(re.search(r"constituency week|break week", text, re.I))
+    monday = stated + datetime.timedelta(days=(7 - stated.weekday()) % 7 or 7)
+    undated_day = {"next week": monday,
+                   "when the House returns": monday + datetime.timedelta(days=7 if break_week else 0)}
+    out, seen = [], set()
+    for para in text.split("\n"):
+        ctx = None
+        for sentence in SENTENCE.split(para):
+            sentence = sentence.strip()
+            if not sentence:
+                continue
+            own = _context(sentence, stated, break_week)
+            if own is not None:
+                ctx = own
+            elif not (ctx is not None and FUTURE.search(sentence)):
+                continue
+            if PAST.search(sentence) and own is None:
+                continue
+            dates, label = ctx
+            when = [d.isoformat() for d in dates] or [undated_day[label].isoformat()]
+            status = "Named in the Business of the House statement of {0}{1}; subject to change".format(
+                _long(stated), "" if dates else ", for {0} (the day is not given)".format(label))
+            items = []
+            for num in dict.fromkeys(BILL_NUM.findall(sentence)):
+                if linked.get(num) and session not in linked[num]:
+                    continue            # a bill of another Parliament
+                st = STAGE.search(sentence)
+                title = re.search(SHORT_TITLE.format(re.escape(num)), sentence)
+                head = "Bill {0}{1}".format(num, ", " + title.group(1) if title else "")
+                one = len(set(BILL_NUM.findall(sentence))) == 1
+                items.append((num, "{0}{1}".format(head, ": " + st.group(1).lower() if st and one
+                                                     else ""), [bill_ref(num, session)]))
+            if ALLOTTED.search(sentence) and dates:
+                items.append(("allotted", "Allotted day (opposition day)", []))
+            for m in WAYS_MEANS.finditer(sentence):
+                items.append(("wm-" + m.group(1), "Ways and Means motion No. {0}".format(m.group(1)),
+                              []))
+            for key, title, refs in items:
+                for d in when[:1] if key != "allotted" else when:
+                    k = (key, d)
+                    if k in seen:
+                        continue
+                    seen.add(k)
+                    out.append(agenda.point(
+                        "hoc-bus-{0}-{1}-{2}".format(stated_iso, key, d), d, title,
+                        body="House of Commons", kind="plenary",
+                        detail="Business of the House (the Government House Leader, {0})".format(
+                            _long(stated)),
+                        refs=refs, url=url, status=status, text=sentence))
+    return out
+
+
+def named_days(rows, stated_iso):
+    """Every day the statement names explicitly, or as today or tomorrow:
+    the days the House says it sits."""
+    stated = datetime.date.fromisoformat(stated_iso)
+    out = set()
+    for text, _b in rows:
+        for sentence in SENTENCE.split(text or ""):
+            if EXPLICIT.search(sentence) or TOMORROW.search(sentence):
+                got = _context(sentence, stated, False)
+                if got and got[0]:
+                    out.update(d.isoformat() for d in got[0] if d.weekday() < 5)
+    return sorted(out)
+
+
+def _long(d):
+    return "{0} {1} {2} {3}".format(WEEKDAYS[d.weekday()], d.day, MONTHS[d.month - 1], d.year)
+
+
+def latest_business(conn, today):
+    """(statement date, [(text, bills)], sitting url) of the latest Business
+    of the House answer at most BUSINESS_FRESH_DAYS old, or None."""
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=BUSINESS_FRESH_DAYS)).isoformat()
+    try:
+        row = conn.execute("SELECT MAX(sitting_date) FROM ca_house_business WHERE answer=1 AND "
+                           "sitting_date >= ? AND sitting_date <= ?", (since, today)).fetchone()
+    except Exception:                                   # noqa: BLE001 - an older store
+        return None
+    if not row or not row[0]:
+        return None
+    rows = conn.execute("SELECT text, bills, url FROM ca_house_business WHERE answer=1 AND "
+                        "sitting_date=? ORDER BY seq", (row[0],)).fetchall()
+    return row[0], [(r[0], r[1]) for r in rows], (rows[0][2] if rows else None)
+
+
+def held_sittings(conn, start, end):
+    try:
+        return [r[0] for r in conn.execute(
+            "SELECT DISTINCT date FROM ca_sittings WHERE date >= ? AND date <= ? ORDER BY date",
+            (start, end))]
+    except Exception:                                   # noqa: BLE001
+        return []
+
+
+def fill_from_store(conn, today, days, fetched, log=print):
+    """`fetched` plus what the store holds for the House's pages that refused
+    us: the committee meetings ahead from openparliament.ca (with their study
+    titles), the Business of the House for the Projected Order of Business,
+    and sitting days for the calendar."""
+    from src import ca_store
+    end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=days)).isoformat()
+    points, notes = list(fetched.points), []
+    next_sitting = fetched.next_sitting
+    if _refused(fetched, HOUSE_MEETINGS_GAP):
+        got, titled = committee_points(conn, today, end)
+        points += got
+        notes.append("House committees: {0} meeting(s) ahead, {1} with study titles, from {2}".format(
+            len(got), titled, ca_store.OPENPARLIAMENT_CREDIT))
+    stmt = None
+    if _refused(fetched, PROJECTED_GAP) or _refused(fetched, CALENDAR_GAP):
+        stmt = latest_business(conn, today)
+    if _refused(fetched, PROJECTED_GAP):
+        if stmt:
+            date, rows, url = stmt
+            got = [p for p in business_points(rows, date, url=OPENPARL_SITE + url if url else None)
+                   if today <= p["date"] <= end]
+            points += got
+            notes.append("the House's business ahead: {0} item(s) from the Business of the House "
+                         "statement of {1}, the Hansard via {2}".format(
+                             len(got), date, ca_store.OPENPARLIAMENT_CREDIT))
+        else:
+            notes.append("the House's business ahead: no Business of the House statement in the "
+                         "last {0} days".format(BUSINESS_FRESH_DAYS))
+    if _refused(fetched, CALENDAR_GAP):
+        named = [d for d in (named_days(stmt[1], stmt[0]) if stmt else []) if today <= d <= end]
+        held = held_sittings(conn, today, end)
+        seen = {p["item_id"] for p in points}
+        for d in sorted(set(named) | set(held)):
+            if "house-sitting-" + d in seen:
+                continue
+            points.append(agenda.point(
+                "house-sitting-" + d, d, "Sitting day ({0})".format(
+                    "held: the Hansard, via openparliament.ca" if d in held
+                    else "named in the Business of the House statement"),
+                body="House of Commons", kind="plenary", status="sitting"))
+        ahead = sorted(set(named) | set(held))
+        next_sitting = next_sitting or (ahead[0] if ahead else None)
+        notes.append("the House sitting calendar was not read: {0} sitting day(s) to {1} from the "
+                     "Business of the House and the Hansard, via {2}".format(
+                         len(ahead), end, ca_store.OPENPARLIAMENT_CREDIT))
+    if not notes:
+        return fetched
+    for n in notes:
+        log("ca-agenda: " + n)
+    joined = "; ".join(x for x in [fetched.note] + notes if x)
+    return agenda.fetched(points, next_sitting=next_sitting,
+                          note=joined[:1].upper() + joined[1:], gaps=fetched.gaps)
+
+
 # --- the fetch ---------------------------------------------------------------------------
 
 def fetch(client, today, days, log=print):
@@ -369,7 +713,11 @@ def fetch(client, today, days, log=print):
         try:
             return client.get_text(url, FEED, slug)
         except FetchError as exc:
-            gaps.append("{0} unreadable: {1}".format(what, str(exc)[:100]))
+            # A refusal says so up front: the message's own status can fall
+            # past the clip, and fill_from_store reads it (22 October 2026).
+            refused = refusal_status(exc) or getattr(exc, "host_skipped", False)
+            gaps.append("{0} unreadable: {1}{2}".format(what, "refused; " if refused else "",
+                                                        str(exc)[:100]))
             return None
 
     page = read(HOUSE_MEETINGS.format(today), "house-meetings-" + today, "House committee meetings")
@@ -396,6 +744,16 @@ def fetch(client, today, days, log=print):
         next_sitting = ahead[0] if ahead else None
         within = [d for d in ahead if d <= end]
         notes.append("the House sits on {0} day(s) to {1}".format(len(within), end))
+        # The sitting days themselves, as plenary points (19 October 2026), so
+        # the countdown's sitting-days line names the House's days this week
+        # even when its Order of Business for them is not yet published. A
+        # sitting day carries no business and is never on our ground by itself.
+        seen = {p["item_id"] for p in points}
+        for d in within:
+            if "house-sitting-" + d not in seen:
+                points.append(agenda.point("house-sitting-" + d, d, "Sitting day (the House sitting "
+                                           "calendar)", body="House of Commons", kind="plenary",
+                                           url=CALENDAR, status="sitting"))
     page = read(SENATE_MEETINGS.format(SESSION), "senate-meetings-" + today,
                 "Senate committee meetings")
     if page is not None:

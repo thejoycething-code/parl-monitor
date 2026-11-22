@@ -194,6 +194,8 @@ def store_supports(conn, client, now):
                 added += 1
         except FetchError:
             failures += 1
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     conn.commit()
     total = conn.execute("SELECT COUNT(*) FROM sp_supports").fetchone()[0]
     print("co-signatures: {0} motion(s) checked, {1} row(s) held{2}.".format(

@@ -1,6 +1,6 @@
 # Fürtbauer Michael
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4 Oberösterreich (O)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -72,11 +83,31 @@ The latest 20:
 
 3 earlier item(s) are in the store.
 
-## Committees and groups (9)
+## Committees and groups (11)
 
 - **Committees:** Ausschuss für Land- und Forstwirtschaft (Mitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 25 February 2025); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 6 March 2025); Tourismusausschuss (Mitglied, since 26 February 2025); Tourismusausschuss (Obmannstellvertreter, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Deutschland (Mitglied); Parlamentarische Gruppe Österreich-Iran (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2025 |  | 3 (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2026 |  | 3 (von 4.001 bis 8.000 Euro) | 2026-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Ohlsdorf | Obmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | INKOBA Region Salzkammergut-Nord | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Kameradschaftsbund | Schriftführer | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | FSF Liegenschaft und Agrar GmbH | Geschäftsführer | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Fürtbauer GmbH | Geschäftsführer | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | OÖ Seilbahnholding GmbH, Leitenstraße 28, 4812 Pinsdorf, FN 267675 s | Stv. Obmann des Aufsichtsrates | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Freiheitliche Wirtschaft | Obmann | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 28 May 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -1,0 +1,67 @@
+# Sophie Auconie
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA719806`
+
+## Length of service
+
+- **Last period ended:** 5 March 2021
+- **Periods:** 21 June 2017 to 5 March 2021 (Assemblée nationale; legislature 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 5 March 2021).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 29 November 2017, last 11 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 2 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 18 February 2021).
+
+## Votes on our ground (31)
+
+Recorded positions (31): “pour” 22, “abstention” 5, “contre” 4.
+By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; sex-based rights: “pour” 11, “abstention” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 6, “abstention” 1, “contre” 1; surrogacy and embryology: “contre” 2, “pour” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 19, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 16 Feb 2021 | pour | UDI\_I (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 24 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3406) · bill's areas | religious freedom |
+| 12 Feb 2021 | abstention | UDI\_I (at the vote) | [l'article 22 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3403) · bill's areas | religious freedom |
+| 12 Feb 2021 | contre | UDI\_I (at the vote) | [l'amendement n° 1557 de M. Coquerel à l'article 22 du projet de loi confortant le respect des principes de la République (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3402) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 21 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3400) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3399) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
+| 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 2461 (rect.) de M. Le Bohec à l'article 21 du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3396) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
+| 8 Oct 2020 | contre | UDI\_I (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/2952) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | pour | UDI\_I (at the vote) | [l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi visant à renforcer le droit à l'avortement (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2951) · their vote meant: to adopt amendment 98 to the text “l'amendement n° 98 de Mme Firmin Le Bodo après l'article 2 bis de la proposition de loi…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 8 Oct 2020 | abstention | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) | abortion, tier 1 |
+| 13 May 2020 | abstention | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) | free speech and civil liberties, tier 1 |
+| 29 Jan 2020 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à protéger les victimes de violences conjugales (première lecture).; on: Protection des victimes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2427) | sex-based rights, tier 2 |
+| 29 Jan 2020 | pour | UDI-A-I (at the vote) | [l'amendement n° 207 de Mme Boyer après l'article 11 de la proposition de loi visant à protéger les victimes de violences conjugales (premiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2426) | sex-based rights, tier 2 |
+| 29 Jan 2020 | pour | UDI-A-I (at the vote) | [l'amendement n° 24 de Mme Kuster après l'article 9 de la proposition de loi visant à protéger les victimes de violences conjugales (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2425) | sex-based rights, tier 2 |
+| 29 Jan 2020 | pour | UDI-A-I (at the vote) | [l'amendement de suppression n° 140 de M. Saulignac et les amendements identiques suivants à l'article 8 de la proposition de loi visant à p…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2424) | sex-based rights, tier 2 |
+| 28 Jan 2020 | pour | UDI-A-I (at the vote) | [l'amendement n° 36 de Mme Auconie et l'amendement identique suivant à l'article 4 de la proposition de loi visant à protéger les victimes d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2423) | sex-based rights, tier 2 |
+| 28 Jan 2020 | pour | UDI-A-I (at the vote) | [la proposition de résolution relative à la prise en compte des droits de l'enfant dans les travaux de l'Assemblée nationale (art. 34-1 de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2422) | parental rights and education, tier 2 |
+| 11 Dec 2019 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (texte de la commission mixte paritaire).; on:…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2348) · bill's areas | sex-based rights |
+| 11 Dec 2019 | pour | UDI-A-I (at the vote) | [l'amendement n° 1 de M. Pradié à l'article 2 quinquies de la proposition de loi visant à agir contre les violences au sein de la famille (t…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2347) · bill's areas | sex-based rights |
+
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Jun 2020 | [Modèle de coparentalité dans l’intérêt supérieur de l’enfant](https://www.assemblee-nationale.fr/dyn/15/dossiers/modele_coparentalite_interet_enfant) | DLR5L15N39991 | first author (initiator of the dossier) | marriage and family |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

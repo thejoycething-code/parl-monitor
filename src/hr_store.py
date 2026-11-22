@@ -129,8 +129,15 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS hr_votes_member ON hr_votes (slug)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py hr.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("hr")
+
 TABLES = ("hr_members", "hr_items", "hr_divisions", "hr_votes", "hr_transcripts",
-          "hr_party_seen")
+          "hr_party_seen",
+          "hr_rulings")
 
 
 def ensure_schema(conn):

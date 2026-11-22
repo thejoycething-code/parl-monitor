@@ -1,0 +1,74 @@
+# Laurent Favre
+
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
+
+- **Party:** FDP-Liberale; latest seen in the member list
+- **Constituency or region:** Neuenburg
+- **Parliamentary group (latest):** RL
+- **Status:** not on the source's current list
+- **Source id:** `3922`
+
+## Length of service
+
+- **Last period ended:** 7 December 2014
+- **Periods:** 3 December 2007 to 7 December 2014 (Nationalrat; RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: RL (3 December 2007 to 7 December 2014).
+
+Party spells, as the source dates them: FDP (3 December 2007 to 4 December 2011); FDP-Liberale (5 December 2011 to 7 December 2014).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: RL (first 3 December 2007, last 4 December 2014).
+
+## Votes on our ground (231)
+
+Recorded positions (231): “Ja” 140, “Nein” 78, “Nicht teilgenommen” 13.
+By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Ja” 3, “Nein” 3; gender medicine and children: “Nein” 1; sex-based rights: “Nein” 8, “Ja” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 32, “Nein” 19, “Nicht teilgenommen” 5; free speech and civil liberties: “Ja” 18, “Nein” 5, “Nicht teilgenommen” 1; religious freedom: “Nein” 8, “Ja” 6; marriage and family: “Ja” 59, “Nein” 26, “Nicht teilgenommen” 6; surrogacy and embryology: “Ja” 10, “Nein” 2; prostitution and trafficking: “Ja” 25, “Nein” 9, “Nicht teilgenommen” 1; organ donation: “Ja” 7, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 189, against it 27.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 26 Sep 2014 | Ja | RL (at the vote) | [Schlussabstimmung; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 11 Sep 2014 | Nein | RL (at the vote) | [Adopter la motion; on: Aufhebung des Verbotes der Werbung für politische Parteien und für religiöse Bekenntnisse am Radio und im Fernsehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133016) · bill's areas | religious freedom |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Annahme der Motion; on: Mehr Organe für Transplantationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133230) · bill's areas | organ donation |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Gesamtabstimmung; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 1 - Abstimmung nach der Regel über die Ausgabenbremse; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 1 Abs. 1; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Gesamtabstimmung; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 5 Abs. 6; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 5 Abs. 5; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 5 Abs. 4; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 5 Abs. 1; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 3 Abs. 1 Bst. d; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 2 Abs. 1 Bst. d (gilt auch für Art. 3 Abs. 3, Art. 4 Abs. 2bis, Art. 5 Abs. 3, Art. 6 Abs. 4 und Art. 7 Abs. 2); on: Weiterführung und…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Art. 1 Abs. 3; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 10 Sep 2014 | Ja | RL (at the vote) | [Eintreten; on: Weiterführung und Weiterentwicklung der Finanzhilfen für familienergänzende Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20130451) | marriage and family, tier 2 |
+| 9 Sep 2014 | Nein | RL (at the vote) | [Annahme des Postulates; on: Konsequenzen aus der Abstimmung über den Verfassungsartikel zur Familienförderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133218) · bill's areas | marriage and family |
+| 8 Sep 2014 | Nein | RL (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Verfassungsmässige Grundlage für eine Mankoteilung zwischen den Elterntei…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143662) · bill's areas | marriage and family |
+| 17 Jun 2014 | Nein | RL (at the vote) | [Annahme der Motion; on: Fernmeldegesetz. Gesetzliche Festschreibung der Netzneutralität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124212) · bill's areas | free speech and civil liberties |
+| 13 Jun 2014 | Nein | RL (at the vote) | [Annahme des Postulates; on: Geschlechterquoten in der Bundesverwaltung durchsetzen. Unterstützende Massnahmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123801) · bill's areas | sex-based rights, marriage and family |
+| 12 Jun 2014 | Ja | RL (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Massnahmen zur Linderung des Fachkräftemangels aufgrund der neuen Ausgang…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143380) · bill's areas | marriage and family |
+
+211 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Dec 2013 | [Nationales Register für Organspenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20134268) | 13.4268 | submitted by | organ donation |
+| 20 Sep 2012 | [Organspende. Wechsel zur Widerspruchslösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123767) | 12.3767 | submitted by | organ donation |
+| 16 Dec 2010 | [Organspende. Einführung des Vorsorgeprinzips](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104015) | 10.4015 | submitted by | organ donation |
+| 28 Sep 2010 | [Organspende. Evaluierung der Widerspruchsregelung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103711) | 10.3711 | submitted by | organ donation |
+
+## Notes
+
+- Party: Party is the member's party; the vote record names the parliamentary group (Fraktion) at each vote, which is what each vote line shows.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

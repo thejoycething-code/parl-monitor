@@ -69,6 +69,11 @@ READERS = {
     "qc": "src.ingest.prov_qc_hansard",
     "ab": "src.ingest.prov_ab_hansard",
     "nb": "src.ingest.prov_nb_hansard",
+    "ns": "src.ingest.prov_ns_hansard",
+    "yt": "src.ingest.prov_yt_hansard",
+    "nt": "src.ingest.prov_nt_hansard",
+    "nu": "src.ingest.prov_nu_hansard",
+    "pe": "src.ingest.prov_pe_hansard",
 }
 NOT_BUILT = {}
 # The step heartbeat (tools/coverage.py AWAITING_FIRST_RUN): stamped into
@@ -96,9 +101,8 @@ def reader_for(prov):
 
 
 def stamp(conn, today=None):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) VALUES (?,?,?,?)",
-                 (HEARTBEAT, (today or datetime.date.today()).isoformat(), os.environ.get("GITHUB_RUN_ID"),
-                  "step heartbeat: tools/prov_speeches.py"))
+    db.step_heartbeat(conn, HEARTBEAT, (today or datetime.date.today()).isoformat(),
+                      "step heartbeat: tools/prov_speeches.py")
 
 
 def run(conn, client, prov, session=None, since=None, until=None, limit=None,
@@ -112,7 +116,7 @@ def run(conn, client, prov, session=None, since=None, until=None, limit=None,
             datetime.date.today() - datetime.timedelta(days=sp.DEFAULT_WINDOW_DAYS)).isoformat()
     if all_sessions and not since:
         raise SystemExit("prov-speeches: --all-sessions needs --since (the backfill's first day)")
-    ctx = Context(conn, client, prov, feed=sp.feed(prov), since=since, until=until, limit=limit,
+    ctx = Context(conn, client, prov, feed=sp.feed(prov), raw_feed="prov-" + prov, since=since, until=until, limit=limit,
                   budget=budget or drain.Budget(budget_seconds), dry_run=dry_run, refresh=refresh, log=log)
     tax = pc.load_french_taxonomy(prov) if reader.LANGUAGE == "fr" else pc.load_taxonomy()
     wl = pc.load_watchlist(prov)
@@ -196,7 +200,13 @@ def main(argv=None):
     unknown = [g for g in gaps if not collector.known_gap(args.prov, g)]
     if gaps and not unknown:
         print("  every gap is a reviewed known gap (config/prov_known_gaps.yaml): not a failure")
-    return 1 if unknown else 0
+    if unknown:
+        # 3, not 1: stored what it could and recorded gaps (jobs/*-weekly.sh
+        # convention). prov-weekly still counts it a failure (`|| rc=1`);
+        # prov-backfill lists it as [gap] (12 November 2026).
+        print("  {0} unreviewed gap(s): exit 3".format(len(unknown)))
+        return 3
+    return 0
 
 
 if __name__ == "__main__":

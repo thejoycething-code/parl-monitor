@@ -15,7 +15,7 @@ sys.path.insert(0, ROOT)
 
 from src import country_edition as ce  # noqa: E402
 from src import db, petitions as P  # noqa: E402
-from src.petition_sources import ar, at, be, br, ch, co, fr, it, nl, pl, pt  # noqa: E402
+from src.petition_sources import ar, at, be, br, ch, co, fr, it, nl, pe, pl, pt, sk  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "petitions")
 
@@ -210,6 +210,84 @@ class OtherParsers(unittest.TestCase):
             self.assertTrue(P.taxonomies(cc), cc)
 
 
+class SlovakiaParsers(unittest.TestCase):
+    """Collective comments of the public on Slov-Lex (parity package 8,
+    21 October 2026): fixtures are the live replies of that day, with the
+    public representatives' names replaced by placeholders."""
+
+    T = "2026-10-21"
+
+    def test_processes_open_or_just_closed_lp_only(self):
+        got = sk.processes(js("sk_slovlex_processes.json"), self.T)
+        nums = [p[0] for p in got]
+        self.assertIn("LP/2026/556", nums)          # MPK open to 9 November
+        self.assertIn("LP/2026/441", nums)          # closed 21 September: within the grace
+        self.assertNotIn("LPEU/2026/91", nums)      # EU acts take no comments
+        self.assertNotIn("LP/2026/134", nums)       # closed in April
+        self.assertEqual([p for p in got if p[0] == "LP/2026/556"][0][3], "2026-11-09")
+
+    def test_comments(self):
+        proc = ("LP/2026/441", "Návrh zákona o e-Governmente", "Vyhodnotenie MPK", "2026-09-21")
+        got = sk.parse_comments(js("sk_slovlex_hromadne.json"), proc)
+        self.assertEqual(len(got), 2)               # the "test" row is skipped
+        e = max(got, key=lambda x: x["signatures"])
+        self.assertEqual(e["signatures"], 4)
+        self.assertEqual(e["kind"], "petition")
+        self.assertEqual(e["closes"], "2026-09-21")
+        self.assertEqual(e["opened"], "2026-09-18")
+        self.assertEqual(e["thresholds"][0][0], 500)
+        self.assertIsNone(e["author"])              # "Verejnosť": a private filing
+        self.assertTrue(e["title"].startswith("Hromadná pripomienka: Návrh zákona o e-Governmente"))
+        self.assertEqual(e["refs"], ["LP/2026/441"])
+        # the representative's line is not kept
+        self.assertNotIn("Mgr. A. B.", e["text"])
+        self.assertNotIn("Zástupca", e["text"])
+        self.assertIn("ústredného portálu", e["text"])
+
+    def test_organisation_author_kept_and_private_lines_dropped(self):
+        reply = {"pripomienkaList": [{
+            "uuid": "u1", "typPripomienky": "HROMADNA", "pocetPodporovatelov": 612,
+            "datumPripomienky": "2026-10-01", "pripomienkaK": "Celému materiálu",
+            "pripomienkujuciSubjekt": "Fórum (Občianske združenie Fórum)",
+            "textPripomienky": "Žiadame vypustiť § 5.\nKontakt: x@example.sk\n"
+                               "Tel. 0901 234 567\nOdôvodnenie: ochrana rodiny."}]}
+        e = sk.parse_comments(reply, ("LP/2026/1", "Návrh", "MPK", "2026-10-30"))[0]
+        self.assertEqual(e["author"], "Fórum (Občianske združenie Fórum)")
+        self.assertNotIn("@", e["text"])
+        self.assertNotIn("0901", e["text"])
+        self.assertIn("ochrana rodiny", e["text"])
+
+    def test_fetch_reads_each_process(self):
+        client = FakeClient({"legislativne-materialy/filter": js("sk_slovlex_processes.json"),
+                             "HROMADNA_PRIPOMIENKA/LP/2026/441/": js("sk_slovlex_hromadne.json"),
+                             "HROMADNA_PRIPOMIENKA/": {"totalElements": 0,
+                                                       "pripomienkaList": []}})
+        got = sk.fetch(client, self.T)
+        self.assertEqual(len(got.entries), 2)
+        self.assertEqual(got.gaps, [])
+        self.assertEqual(sum("HROMADNA_PRIPOMIENKA" in u for u in client.asked), 4)
+        self.assertTrue(all("page=1" in u for u in client.asked if "HROMADNA" in u))
+
+
+class PeruParsers(unittest.TestCase):
+    T = "2026-10-21"
+
+    def test_citizens_initiatives_only_and_recent(self):
+        got = pe.parse(js("pe_spley_proyectos.json")["data"]["proyectos"], self.T)
+        self.assertEqual([e["item_id"] for e in got], ["ic:11821/2024-IC"])
+        e = got[0]
+        self.assertEqual((e["kind"], e["opened"], e["status"]),
+                         ("initiative", "2025-07-01", "EN COMISIÓN"))
+        self.assertEqual(e["refs"], ["11821/2024-IC"])
+
+    def test_fetch_pages_each_code(self):
+        client = FakeClient({"lista-con-filtro": js("pe_spley_proyectos.json")})
+        got = pe.fetch(client, self.T)
+        self.assertEqual(len(client.asked), 3)      # S, D, C: one page each
+        self.assertEqual(len(got.entries), 3)
+        self.assertEqual(got.gaps, [])
+
+
 def store_db():
     path = os.path.join(tempfile.mkdtemp(), "t.db")
     conn = db.init_db(db.connect(path))
@@ -345,6 +423,16 @@ class WeeklySteps(unittest.TestCase):
         for cc in P.countries():
             with open(os.path.join(ROOT, "jobs", "{0}-weekly.sh".format(cc))) as fh:
                 job = fh.read()
+            own = getattr(P.module(cc), "COLLECTOR", None)
+            if own:
+                # A country whose rows its own collector writes (Australia's,
+                # from the Hansard, 29 October 2026).
+                step = job.find("python3 {0} ".format(own))
+                self.assertGreater(step, 0, cc)
+                edition = job.find("python3 tools/{0}_monitor.py".format(cc))
+                self.assertTrue(edition < 0 or step < edition, cc)
+                self.assertIn("{0} --reclassify".format(own), job)
+                continue
             step = job.find("python3 tools/country_petitions.py {0} ".format(cc))
             self.assertGreater(step, 0, cc)
             edition = job.find("python3 tools/{0}_monitor.py".format(cc))
@@ -354,6 +442,7 @@ class WeeklySteps(unittest.TestCase):
     def test_latam_edition_reads_colombia(self):
         from src import latam
         self.assertIn("co", latam.PETITIONS)
+        self.assertIn("pe", latam.PETITIONS)
         self.assertIn("petition", latam.KINDS)
 
 

@@ -69,7 +69,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import ca_store, db, drain, filter as filt  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import ClosedHosts, FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
 
@@ -333,6 +333,7 @@ def pull(conn, client, today, session=CURRENT_SESSION, house=HOUSE_COMMITTEES,
     s = {"listed": 0, "attempted": 0, "read": 0, "ours": 0, "responses": 0, "skipped": 0,
          "stopped": None}
     gaps, failing = [], 0
+    closed = ClosedHosts()      # a host that refused us: one gap, not one per list
     jobs = [("commons", a) for a in house] + [("senate", a) for a in senate]
     for chamber, acr in jobs:
         try:
@@ -346,7 +347,8 @@ def pull(conn, client, today, session=CURRENT_SESSION, house=HOUSE_COMMITTEES,
                     SENATE_REPORTS.format(cid, session), FEED,
                     "reports-{0}-{1}".format(acr, session), archive=False), acr)
         except (FetchError, ValueError) as exc:
-            gaps.append("{0} {1} {2}: report list: {3}".format(chamber, acr, session, exc))
+            if not closed.take(exc):
+                gaps.append("{0} {1} {2}: report list: {3}".format(chamber, acr, session, exc))
             continue
         s["listed"] += len(listing)
         for r in listing:
@@ -385,6 +387,7 @@ def pull(conn, client, today, session=CURRENT_SESSION, house=HOUSE_COMMITTEES,
         log("  {0} {1} {2}: {3} report(s) listed".format(chamber, acr, session, len(listing)))
     if s["stopped"] == "limit":
         log("  report cap ({0}) reached; the rest are read on later runs".format(limit))
+    gaps += closed.gaps("committee report list(s)")
     s["gaps"] = db.record_gaps(conn, FEED, gaps, edition=today)
     for g in gaps:
         log("  [gap] " + g[:160])
@@ -431,7 +434,7 @@ def main():
             n("SELECT COUNT(*) FROM ca_committee_reports"),
             n("SELECT COUNT(*) FROM ca_committee_reports WHERE response_url IS NOT NULL")))
     conn.close()
-    return 1 if s["gaps"] else 0
+    return 3 if s["gaps"] else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":

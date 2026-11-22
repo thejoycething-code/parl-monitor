@@ -498,3 +498,60 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 112 “Programa de Apoyo a la Identid'): read the question put, then write yea/nay."
     reasoning: "Area 5 (sex-based rights). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-41979"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 1167"
+    dated: "2024-07-24"
+    chamber: "camara"
+    areas: [7]
+    tier: 1
+    result: "Aprobado; Afirmativo 77, En contra 4, Abstain 32"
+    lobbies: "Afirmativo: ? 43, IND 10, FA 6, PS 5, PC 4, UDI 2, LIBERAL 2, PH 1, PPD 1, PSC 1, DC 1, EVOP 1. En contra: ? 2, PREP 2. Abstain: ? 15, PREP 6, IND 4, RN 4, UDI 2, PSC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1167'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-42605"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 1328"
+    dated: "2024-12-17"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 69, En contra 37, Abstain 10"
+    lobbies: "Afirmativo: ? 34, IND 10, PREP 7, UDI 6, RN 4, PSC 3, LIBERAL 1, DEM 1, PPD 1, EVOP 1, PS 1. En contra: ? 18, FA 9, PC 5, PS 2, IND 2, PAH 1. Abstain: ? 7, IND 2, PH 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1328'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-52745"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 1363"
+    dated: "2025-03-04"
+    chamber: "camara"
+    areas: [8]
+    tier: 1
+    result: "Aprobado; Afirmativo 66, En contra 27, Abstain 26"
+    lobbies: "Afirmativo: ? 36, FA 8, IND 7, PC 5, PS 5, RN 2, DC 1, PAH 1, UDI 1. En contra: ? 13, PREP 5, UDI 4, PSC 3, IND 2. Abstain: ? 15, IND 5, RN 3, UDI 1, PH 1, EVOP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1363'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-86760"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 1571"
+    dated: "2025-12-03"
+    chamber: "camara"
+    areas: [8]
+    tier: 1
+    result: "Aprobado; Afirmativo 72, En contra 6, Abstain 14"
+    lobbies: "Afirmativo: ? 40, IND 9, UDI 5, RN 4, FA 4, PREP 4, PC 3, DEM 1, PNL 1, FRVS 1. En contra: ? 5, PS 1. Abstain: ? 5, IND 2, PC 2, PREP 2, FA 2, PS 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1571'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"

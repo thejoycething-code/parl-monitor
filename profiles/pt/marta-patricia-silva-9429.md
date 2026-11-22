@@ -1,6 +1,6 @@
 # Marta Patrícia Silva
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** IL; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Porto
@@ -13,7 +13,14 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 26 February 2026 to 27 March 2026 (Assembleia da República; legislature XVII; IL); 21 January 2026 to 19 February 2026 (Assembleia da República; legislature XVII; IL)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: IL (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: IL (3 June 2025 to 13 November 2026).
+
+## 5CA placement
+
+- gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-23; weak (automatic verdict, not signed off)).
+- sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (23)
 
@@ -53,6 +60,12 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Feb 2026 | [Atualização de valores da Rede Nacional de Cuidados Continuados Integrados e da Rede Nacional de Cuidados Paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356161) | XVII/R/598 | author | assisted dying |
 | 13 Feb 2026 | [Dispensa da tentativa de conciliação nos processos de divórcio sem consentimento do outro cônjuge nos casos de Crime de Violência Doméstica](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356149) | XVII/J/432 | author | marriage and family |
+
+## Attendance
+
+- **Plenary**: present at 22 of 23 sitting(s) (1 excused or with a reason given), 2026-01-21 to 2026-03-26.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

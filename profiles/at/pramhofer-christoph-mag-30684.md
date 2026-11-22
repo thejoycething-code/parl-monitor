@@ -1,6 +1,6 @@
 # Pramhofer Christoph, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: NEOS (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -45,11 +56,29 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (20)
 
 - **Committees:** **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Mitglied, since 24 November 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 24 November 2025); Ausschuss für Konsumentenschutz (Mitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Schriftführer, since 26 February 2025); Ausschuss für Land- und Forstwirtschaft (Mitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 9 September 2026); Budgetausschuss (Ersatzmitglied, since 24 February 2025); Finanzausschuss (Mitglied, since 26 February 2025); Landesverteidigungsausschuss (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 14 March 2025); Sportausschuss (Mitglied, since 26 February 2025); Sportausschuss (Schriftführer, since 26 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 24 March 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 15 October 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Polen (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2024 |  | 5 (über 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2025 |  | 5 (über 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ERP-Fonds | Mitglied der ERP-Kreditkommission (ab 26.03.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Wien | Bezirkssprecher in Wien Liesing (bis 13.12.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Wien | Stv. Bezirkssprecher NEOS Liesing (ab 13.12.2024) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Haidlmair Gmbh | Mitglied des Aufsichtsrates | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Volksbank Wien AG | Prokurist | Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadt Wien | Bezirksrat | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 27 April 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -1,0 +1,34 @@
+{
+ "OgdSearchResult": {
+  "OgdDocumentResults": {
+   "Hits": {
+    "@pageNumber": "1",
+    "@pageSize": "100",
+    "#text": "1"
+   },
+   "OgdDocumentReference": {
+    "Data": {
+     "Metadaten": {
+      "Technisch": {
+       "ID": "BEGUT_TEST_1",
+       "Applikation": "Begut",
+       "Organ": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)"
+      },
+      "Allgemein": {
+       "DokumentUrl": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_TEST_1"
+      },
+      "Bundesrecht": {
+       "Kurztitel": "TEST: Embryonenschutz-Verordnung",
+       "Titel": "TEST ROW, not a real draft: Entwurf einer Verordnung über den Embryonenschutz",
+       "Begut": {
+        "EinbringendeStelle": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)",
+        "BeginnBegutachtungsfrist": "2026-10-16",
+        "Frist": "27.11.2026"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

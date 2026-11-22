@@ -1,0 +1,35 @@
+{
+ "cc": "ie",
+ "date": "2026-10-21",
+ "built": "2026-10-21",
+ "sample": false,
+ "subject": "2026/92",
+ "title": "Private Members' Business (Independent and Parties Technical Group): Non-Binary and Intersex Recognition Bill 2026 (Second Stage)",
+ "ids": [
+  "2026/92",
+  "agenda:dail/2026-10-21/10:00/2"
+ ],
+ "areas": [
+  5
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "dail/2026-10-21/10:00/2"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "DÁIL",
+  "matched_by": "2026/92"
+ }
+}

@@ -1,6 +1,6 @@
 # Egger Kurt, Mag. (FH)
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6 Steiermark (St)
@@ -13,10 +13,14 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: ÖVP (1 October 2021 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (128)
 
 DERIVED positions (128, from the group's vote, X5; not recorded per member): “Dafür” 84, “Dagegen” 44.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 1; conversion practices: “Dafür” 1, “Dagegen” 1; sex-based rights: “Dafür” 16, “Dagegen” 15; parental rights and education: “Dafür” 2, “Dagegen” 1; free speech and civil liberties: “Dafür” 3, “Dagegen” 2; religious freedom: “Dafür” 9, “Dagegen” 6; marriage and family: “Dafür” 35, “Dagegen” 15; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 1, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dafür” 1, “Dagegen” 1; sex-based rights: “Dafür” 16, “Dagegen” 15; parental rights and education: “Dafür” 2, “Dagegen” 1; free speech and civil liberties: “Dafür” 3, “Dagegen” 2; religious freedom: “Dafür” 9, “Dagegen” 6; marriage and family: “Dafür” 35, “Dagegen” 15; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 1, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -51,11 +55,32 @@ The latest 20:
 |---|---|---|---|---|
 | 14 Mar 2025 | [Umsetzungsbericht 2023/2024 mit der Gesamtevaluierung der nationalen Strategie gegen Antisemitismus](https://www.parlament.gv.at/gegenstand/XXVIII/I/40) | XXVIII/I/40 | named on the item (Ausschussbericht) | religious freedom |
 
-## Committees and groups (15)
+## Committees and groups (17)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Ersatzmitglied, since 26 February 2025)** (on our ground: the human rights committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Wirtschaft, Industrie und Energie (Mitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Obmann, since 2 April 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 25 February 2025); Budgetausschuss (Mitglied, since 24 October 2024); Finanzausschuss (Mitglied, since 26 February 2025); Hauptausschuss (Mitglied, since 25 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Sportausschuss (Mitglied, since 7 March 2025); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 19 March 2025); Verfassungsausschuss (Mitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Schweiz (Mitglied); Parlamentarische Gruppe Österreich-Slowenien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2024 |  | 5 (über 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 voraussichtlich (über 12.000 Euro) für 2025 |  | 5 voraussichtlich (über 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Management Club | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Graz | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Landespartei Steiermark | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Politische Akademie der Volkspartei | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Politische Akademie der Volkspartei | Aufsichtsratsmitglied (bis 19.02.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wirtschaftsbund Graz | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Messe Congress Graz Betriebshandelsgesellschaft m. b. H. | Aufsichtsratsmitglied (bis 31.10.2026) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Seminarhotel "Springer Schlößl" Betriebsgesellschaft mbH | Aufsichtsrat (bis 19.02.2026) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Wirtschaftsbund Österreich | Generalsekretär (bis 18.01.2026) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 30 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

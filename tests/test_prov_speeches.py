@@ -34,7 +34,7 @@ from src.prov_fetch import Context  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
 WORKFLOW = os.path.join(ROOT, ".github", "workflows", "prov-weekly.yml")
-BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc")
+BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns", "yt", "nt", "nu", "pe")
 
 
 def fx(name, encoding="utf-8"):
@@ -107,7 +107,7 @@ class LabelTests(unittest.TestCase):
                       "The Deputy Clerk (Mr. Todd Decker)", "Some Hon. Members", "An Honourable Member",
                       "Le Président", "La Vice- Présidente (Mme Soucy)", "Des voix", "Une voix",
                       "Le Secrétaire adjoint", "SPEAKER (Lane)", "CLERK", "His Honour", "Interjection",
-                      "The C hair", "Disclaimer"):
+                      "The C hair", "Disclaimer", "Mr. Vice-Chairman"):
             self.assertTrue(sp.is_chair(label), label)
         for label in ("Hon. Doug Ford", "MLA Asagwara", "S. CROCKER", "M. Legault", "Mrs. Smith",
                       "Hon. Mr. Cockrill", "Member LaGrange", "PREMIER WAKEHAM"):
@@ -307,6 +307,21 @@ class StoreTests(unittest.TestCase):
         self.assertEqual((row["member_key"], row["language"]), ("1", "fr"))
         self.assertIn(8, json.loads(row["areas"]))
 
+    def test_a_turn_in_its_own_language_goes_to_that_languages_taxonomy(self):
+        # New Brunswick before 2016 (prov_nb_library): one column as spoken.
+        conn = _conn()
+        member(conn, "qc", "1", "Simon", "Jolin-Barrette", "Borduas", leg=42)
+        conn.commit()
+        ctx = Ctx(conn, "qc")
+        day = {"key": "qc-42-1-2019-06-16", "date": "2019-06-16", "legislature": 42, "session": 1}
+        fr = turn("M. Jolin-Barrette", "Ce qu'on vient faire, c'est d'inscrire la laïcité de l'État.")
+        fr["language"] = "fr"
+        sp.store_day(ctx, day, [fr], pn.Resolver.from_conn(conn, "qc"), pc.load_taxonomy(),
+                     pc.load_watchlist("qc"), language="en", fr_tax=pc.load_french_taxonomy("qc"))
+        row = conn.execute("SELECT member_key, language, areas FROM prov_speeches").fetchone()
+        self.assertEqual((row["member_key"], row["language"]), ("1", "fr"))
+        self.assertIn(8, json.loads(row["areas"]))
+
     def test_resume_is_two_weeks_before_the_newest_day_and_a_first_run_reads_sixty_days(self):
         import datetime
         today = datetime.date(2026, 10, 7)
@@ -502,11 +517,14 @@ class ArchiveTests(unittest.TestCase):
     def test_the_day_is_archived_under_a_lowercase_slug_and_listings_are_not(self):
         url = "https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260219am-Hansard-n119.html"
         client = FakeClient({url: fx("bc_hansard_n119.html")})
-        ctx = Context(_conn(), client, "bc", feed=sp.feed("bc"), log=lambda *a: None)
+        ctx = Context(_conn(), client, "bc", feed=sp.feed("bc"), raw_feed="prov-bc", log=lambda *a: None)
         turns, problems = bc.read_day(ctx, {"key": "bc-43-2-2026-02-19-am", "date": "2026-02-19", "part": "am",
                                             "legislature": 43, "session": 2, "url": url})
         self.assertTrue(turns)
-        self.assertEqual(client.archived, [("prov-bc-speeches", "hansard-bc-43-2-2026-02-19-am")])
+        # Under the province's own feed, as the vote collector archives the
+        # same day: one copy of each transcript, not two (12 November 2026).
+        self.assertEqual(client.archived, [("prov-bc", "hansard-bc-43-2-2026-02-19-am")])
+        self.assertEqual(ctx.feed, "prov-bc-speeches")           # gaps keep the reader's feed
         for _feed, name in client.archived:
             self.assertEqual(name, name.lower())
 
@@ -518,14 +536,13 @@ class ToolTests(unittest.TestCase):
         self.tool = _load("prov_speeches")
 
     def test_a_reader_for_every_built_province_and_none_for_the_rest(self):
-        # Nova Scotia (built 2 October 2026) reads its divisions from Hansard
-        # but has no speeches reader yet: the one named exception, so a new
-        # province without one still fails here.
-        no_reader_yet = {"ns"}
+        # Every collected province has a reader (Yukon's, the last, built
+        # 10 November 2026), so a new province without one fails here.
+        no_reader_yet = set()
         self.assertEqual(sorted(self.tool.READERS),
                          sorted(set(self.tool.collector.MODULES) - no_reader_yet))
         with self.assertRaises(SystemExit):
-            self.tool.reader_for("pe")
+            self.tool.reader_for("zz")
 
     def test_a_run_reads_the_days_stamps_its_heartbeat_and_records_its_gaps(self):
         conn = _conn()

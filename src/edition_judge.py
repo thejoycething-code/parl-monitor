@@ -47,7 +47,14 @@ LATAM_CCS = tuple(latam.COLLECTED) + ("ve", "nic")
 # deadlines) this judge reads, and nothing else: Germany (tools/de_monitor.py,
 # 16 October 2026), whose Vorgänge, votes and petitions the German judge
 # scores in the de_* tables (tools/de_triage.py on the session judge).
-FORWARD_CCS = ("de",)
+# 19 October 2026: Canada, Ireland, the US, Australia and the EU took the
+# same countdown (src/monitor_countdown.py): their tables' rows are judged
+# here; everything else in those editions keeps its own judge and tables.
+# 22 October 2026 (branch ca-judge-stance): Canada also hands this judge its
+# divisions, bills, debates and written questions (the adapter's
+# judge_items, src/editions/ca.py), which tools/ca_monitor.py shows with the
+# score; its petitions and Supreme Court judgments keep tools/ca_triage.py.
+FORWARD_CCS = ("de", "ca", "ie", "us", "au", "eu")
 # The judge counts as running while it has scored within this many days; the
 # Latam alerts hold an unscored tier-1 item for it only then (tools/latam_alerts.py).
 ALIVE_DAYS = 14

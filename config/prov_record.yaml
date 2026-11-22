@@ -174,6 +174,19 @@ provinces:
           motion for Second Reading of Bill 9, Public Sector Compensation
           Transparency Act": the right title under the wrong number. Stored
           under Bill 5; tally_note keeps "the record names Bill 9".
+    added_members:
+      - division: ab-28-1-2013-05-13-2
+        position: Nay
+        member: "0828"
+        document: https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_28/session_1/20130513_1200_01_vp.pdf
+        record: Alberta Hansard, 13 May 2013 evening, p. 2342
+        quoted: "Against the motion: Anderson Blakeman Smith Anglin Donovan Swann Barnes Hale Towle Bikman Mason Wilson Bilous Notley Totals: For - 36 Against - 14"
+        why: >-
+          The hoist amendment at second reading of Bill 22 (Aboriginal
+          Consultation Levy Act). The V&P prints "Against the motion: 14" over
+          thirteen names; the Hansard's division list of the same vote prints
+          fourteen, with Wilson (Jeff Wilson, Calgary-Shaw), and the same
+          totals (read 10 November 2026).
   "bc":
     other_surnames:
       - member: "13"
@@ -1246,6 +1259,19 @@ provinces:
         why: >-
           One member under her earlier and later surnames; joan-shea is the
           name she sat under from 2012 and resigned under.
+      - keys: [eddie-joyce, edward-joyce]
+        keep: eddie-joyce
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        verified_against: >-
+          The attendance summaries list "Joyce, Eddie" for Bay of Islands and
+          Humber - Bay of Islands every year 2011-2018 and 2025, and "Joyce,
+          Edward" for Humber - Bay of Islands every year 2019-2024; no
+          by-election was held in the seat between. Hansard of 14 June 2021
+          has the member for Humber - Bay of Islands speak as "E. JOYCE".
+          Found in the untrusted-division review, 10 November 2026.
+        why: >-
+          One member under two spellings of his given name; eddie-joyce is
+          the spelling of the current members page.
       - keys: [tom-osborne, thomas-osborne]
         keep: thomas-osborne
         document: https://www.elections.gov.nl.ca/files/resources-pdf-electionreports-byelections-waterfordvalleyby-electionreport2024.pdf
@@ -1373,6 +1399,46 @@ provinces:
           King's point of order ("you indicated six nays; observation was
           five") the Speaker has the Clerk read the corrected count into the
           record before the next division (read 7 October 2026).
+    struck_labels:
+      - division: nl-47-3-2015-01-22-1
+        position: Yea
+        printed: "Mr. Davis"
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga47session3/15-01-22.htm
+        hansard: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga47session3/15-01-22.htm
+        quoted: "we are prepared to withdraw the Premier's vote on this particular one. ... CLERK: Mr. Chair, the ayes, thirty-nine; the nays, three."
+        why: >-
+          Committee of the Whole on Bill 42, clause 1. The Clerk reads forty
+          names in favour, the last "Mr. Davis" (the Premier, Paul Davis).
+          On Ms Michael's point of order that the Premier came in after the
+          room was secured, the Government House Leader withdraws his vote,
+          and the Clerk reads the count as thirty-nine (read 10 November
+          2026).
+    added_members:
+      - division: nl-50-1-2021-06-14-1
+        position: Nay
+        member: eddie-joyce
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        record: Hansard, the same division
+        quoted: "E. JOYCE: Against the motion. CLERK: He's against the motion, okay."
+        why: >-
+          The non-confidence amendment, 14 June 2021. The Clerk reads 21
+          names against; the Law Clerk then takes the votes of three members
+          who were in the Chamber but not read (Joyce, Lane, Trimper), all
+          against, and the Clerk reads "the ayes: 15; the nays: 24".
+      - division: nl-50-1-2021-06-14-1
+        position: Nay
+        member: paul-lane
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        record: Hansard, the same division
+        quoted: "CLERK: What about Mr. Lane? LAW CLERK: Mr. Lane was against the motion."
+        why: As above.
+      - division: nl-50-1-2021-06-14-1
+        position: Nay
+        member: perry-trimper
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session1/21-06-14.htm
+        record: Hansard, the same division
+        quoted: "P. TRIMPER: Non-confidence. I vote against the motion. CLERK: Against, okay."
+        why: As above.
     general_elections:
       # Read in the Elections NL general election reports. prov_nl.date_terms
       # ends the term of a member absent from the next year's summary on
@@ -1479,6 +1545,28 @@ provinces:
           The second vote of the day, printed "Identique au vote n° 404" in
           the annex; the Journal's second roll call reads the same 20 CAQ
           members as abstaining and proclaims 89-0-20.
+    # group_positions (10 November 2026): a group vote (order of 14
+    # September 2021) whose annex prints the whole House under one heading;
+    # the groups the Journal records on the other side are moved, by printed
+    # party, while exactly `count` of their names stand under the heading.
+    group_positions:
+      - division: qc-42-2-2021-12-10-185
+        printed_position: Yea
+        position: Nay
+        groups: [PLQ, QS, PQ]
+        count: 43
+        document: https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_179429&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+        hansard: https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/42-2/journal-debats/20211210/315257.html
+        quoted: "M. Caire : Pour. Le Vice-Président (M. Picard) : Mme la députée de Vaudreuil? Mme Nichols : Contre. Le Vice-Président (M. Picard) : M. le député de Jean-Lesage? M. Zanetti : Contre. Le Vice-Président (M. Picard) : M. le leader du troisième groupe d'opposition? M. Ouellet : Contre. ... M. Caire : Oui. M. le député de Chomedey a indiqué vouloir voter pour."
+        why: >-
+          Vote no. 185 is the adoption of Bill 5 (fiscal measures of the
+          25 March 2021 budget). The PV body prints "Pour : 73 Contre : 43
+          Abstention : 0", as for the report stage (no. 184) just before;
+          the annex prints all 116 members under POUR. The Journal records
+          the group votes: CAQ and the member for Chomedey pour, the
+          Liberals (PLQ), Québec solidaire and the Parti québécois contre,
+          which is the 73-43 of the body and the same split the annex
+          prints for no. 184.
     bill_corrections:
       - division: qc-42-2-2021-11-30-116
         printed_bill: "192"
@@ -1534,6 +1622,21 @@ provinces:
         hansard: https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-1/journal-debats/20240926/389187.html
         quoted: "Le Secrétaire : Pour : 32 Contre : 72 Abstentions : 1"
         why: "The same division and announcement as the Yea entry above."
+      - division: qc-43-3-2026-06-11-60
+        position: Yea
+        total: 103
+        replaces: 102
+        document: https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_222293&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz
+        hansard: https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260611/437307.html
+        quoted: "M. Tanguay : ... nous aimerions, de consentement, pouvoir enregistrer le vote «pour» du collègue de l'Acadie quant à l'adoption finale du projet de loi n° 10 qui a eu lieu un peu plus tôt. Le Vice-Président (M. Benjamin) : Consentement? Consentement."
+        why: >-
+          Vote no. 60 is the final adoption of Bill 10 (ticket resale). The
+          Secretary General announced "Pour : 102 Contre : 1 Abstentions : 1"
+          and the PV body prints the same; the annex lists 103 Pour, Morin
+          (PLQ) among them. Later that sitting the House consented to record
+          the "pour" vote of the member for l'Acadie on this adoption, so the
+          annex's 103 is the corrected count and the body keeps the figure
+          announced before it (checked 10 November 2026).
     # Bare surnames the annex prints while a homonym sits, settled by the
     # Journal des debats roll call of the SAME division (the Secretary reads
     # every member by surname and riding before the electronic vote of
@@ -1842,3 +1945,91 @@ provinces:
           The second division of 5 May 2025 prints "Barrett Kropf" among the yeas. It was the
           division's only unresolved label (Christopher, 9 Oct 2026: "Something else must need
           doing to cover gaps").
+    struck_labels:
+      - division: sk-28-4-2019-10-31-1
+        position: Yea
+        printed: Vermette
+        document: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/28L4S/191031Minutes.pdf
+        hansard: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/28L4S/191031Debates.pdf
+        quoted: "[Yeas — 10] Meili Chartier Wotherspoon Sarauer McCall Forbes Beck Sproule Pedersen Rancourt"
+        why: >-
+          The amendment to the Address in Reply, 31 October 2019. The Minutes
+          print "YEAS — 10" over eleven names, Vermette among them; the
+          Hansard roll of the same division reads the other ten.
+      - division: sk-28-4-2019-10-31-2
+        position: Nay
+        printed: Vermette
+        document: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/28L4S/191031Minutes.pdf
+        hansard: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/28L4S/191031Debates.pdf
+        quoted: "Nays — 10] Meili Chartier Wotherspoon Sarauer McCall Forbes Beck Sproule Pedersen Rancourt"
+        why: "The main motion that followed: the same eleven names under NAYS — 10, the same ten in Hansard."
+      - division: sk-29-3-2023-05-09-1
+        position: Nay
+        printed: Ritchie
+        document: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/230509Minutes.pdf
+        hansard: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/29L3S/20230509Debates.pdf
+        quoted: "Nays — 10] Beck Mowat Wotherspoon Love Teed A. Young Sarauer Conway Bowes Ritchie ... those against the motion, 10."
+        why: >-
+          Bill No. 122, 9 May 2023. The Minutes print "Ritchie" twice under
+          NAYS — 10; Hansard reads her once and the Clerk announces 10.
+  "yt":
+    other_surnames:
+      - member: jeanie-mclean
+        surname: "Dendys"
+        document: https://yukonassembly.ca/member/jeanie-mclean
+        verified_against: >-
+          The Assembly's past-members page lists "Hon. Jeanie McLean, Member
+          for Mountainview, Liberal Party" at the dissolution of the 34th
+          Legislature and no Dendys; the Yukon Liberal Party's page is headed
+          "Hon. Jeanie McLean (formerly Dendys), Mountainview MLA", and
+          Wikipedia's article Jeanie_Dendys redirects to Jeanie McLean,
+          MLA for Mountainview since 2016. The 34th Legislature's division
+          lists print "Dendys" (170 times, 2017-2021) and no other member of
+          that name ever sat.
+        why: >-
+          The 10 November 2026 backfill left 170 Yukon divisions of the 34th
+          Legislature untrusted on the one unresolved label "Dendys".
+    label_aliases:
+      - printed: "Dandys"
+        member: jeanie-mclean
+        date: 2017-11-27
+        document: https://yukonassembly.ca/sites/default/files/inline-files/Journals-34-2-2017-10-03-2017-11-27.pdf
+        verified_against: >-
+          The same Journals (34th Legislature, 2nd Session) print "Dendys" 57
+          times, and in the YEA of the division just before it on the same day
+          (No. 60, Bill No. 11, third reading). The YEA of Bill No. 6's third
+          reading prints "Dandys" among the Liberal Members; no Member named
+          Dandys has sat, and Jeanie Dendys (now McLean, Mountainview) was a
+          Liberal minister then.
+        why: >-
+          One misprint left yt-34-2-2017-11-27-2 untrusted (10 November 2026
+          backfill).
+      - printed: "McPheet"
+        member: tracy-anne-mcphee
+        date: 2018-03-28
+        document: https://yukonassembly.ca/sites/default/files/inline-files/Journals-34-2-2018-03-01-2018-04-24.pdf
+        verified_against: >-
+          The same Journals print the Liberal NAY list of 28 March 2018 (No. 76,
+          Motion No. 274) as "Silver Frost Streicker / 10 McPheet Gallina Hutton
+          / Pillai Adel / Dendys Mostyn", the same ten Liberals and order as the
+          YEA of 6 March 2018 (Bill No. 204), which prints "McPhee". No Member
+          named McPheet has sat; Tracy-Anne McPhee (Riverdale South) was the
+          Liberal Minister of Justice then.
+        why: >-
+          With "Dendys", the misprint left yt-34-2-2018-03-28-1 untrusted
+          (15 November 2026 re-read).
+    hansard_totals:
+      - division: yt-35-1-2023-11-08-1
+        position: Yea
+        total: 11
+        replaces: 15
+        document: https://yukonassembly.ca/sites/default/files/2024-01/Journals-35-1-2023-10-04-2023-11-23.pdf
+        hansard: https://yukonassembly.ca/sites/default/files/hansard/35-1-155.pdf
+        quoted: "Clerk: Mr. Speaker, the results are 11 yea, seven nay. Speaker: The yeas have it. I declare the motion carried. Motion No. 821 agreed to"
+        why: >-
+          Motion No. 821 (COVID-19 support loan repayment), 8 November 2023.
+          The Journals print "YEA ... 15" over eleven names (Dixon, McLeod,
+          White, Kent, Van Bibber, Blake, Clarke Y., Hassard, Tredger,
+          Cathers, Istchenko); 15 and 7 would be 22 votes in a House of 19.
+          The Hansard poll reads the same eleven "Agree" and the Clerk
+          announces 11 yea, seven nay.

@@ -41,9 +41,39 @@ IMAGE (docs/colombia-scope.md, "Votes"). This collector stores what is open;
 the edition must say what it cannot see.
 
 CLASSIFICATION: config/watchlist-co.yaml by bill key, and the Spanish
-taxonomy (config/taxonomy-es.yaml) once Chris has approved it. Until that
-file exists, no bill gets areas from its words. Matching folds accents on
-both sides: Colombian titles drop them freely ("GENERO", "PROTECCION").
+taxonomy (config/taxonomy-es.yaml, approved and generated at the countries
+merge; its 'co' terms). Matching folds accents on both sides: Colombian
+titles drop them freely ("GENERO", "PROTECCION").
+
+THE SENATE'S ROLL CALLS ARE CLASSIFIED BY THEIR BILL'S WORDS (21 October
+2026, branch ar-co-votes). Until then no Colombian vote had an area: a
+question in the file names its bill by number only ("Proyecto de Ley número
+152 de 2016 Senado, 262 de 2017 Cámara"), a division took its areas from
+co_bills by key, and co_bills holds the live legislaturas only (2025-2027)
+while the file ends in September 2024. Now each division's bill is looked up
+ONCE (bill_title NULL means not yet asked; '' means asked, not found): first
+in the Cámara's open register on datos.gov.co (kcxp-nxum, every legislatura
+since 2010, title and objeto; one request for the legislaturas the
+unlooked-up questions name), by the Senate number or the Cámara number the
+question gives; then, for bills that never reached the Cámara, in the
+Senate's own register (search_pdly / search_pal for that legislatura, at
+most SENATE_LOOKUP_MAX POSTs a run). The title and objeto are stored on the
+division (bill_title, bill_objeto, bill_source), the taxonomy and the
+watchlist read them (own_areas, matched_terms, tier) and `areas` adds any
+co_bills row's areas for either number. Measured on the 21 October store
+(309fb0a88efe): 227 of 241 questions titled from the one register request,
+10 on our ground before the edition's noise rules (divorce by one spouse's
+will, 2023; early-warning system for sexual violence against children,
+2021; breastfeeding; infertility as a disease; organ donation; ...).
+CO_RECLASSIFY=true (jobs/co-weekly.sh) re-derives them offline.
+
+IS COLLECTION STALE? No: the source is. The Senate's file ucmr-52df was last
+updated on 29 October 2024 (Socrata's data_updated_at) and its newest vote
+is 25 September 2024; the weekly reads it whole, so the day it moves the
+log's "latest" moves. A catalogue search of datos.gov.co for "votaciones"
+(21 October 2026) found no other chamber vote dataset. The 2026-2030
+Congress's per-member votes exist only as images in the Gaceta del Congreso
+(docs/colombia-scope.md, "Votes: the gap").
 
 Separation guarantee: writes co_* tables and the shared gaps table only.
 ONE WRITER AT A TIME on the store.
@@ -94,6 +124,7 @@ ATTENDANCE_DATASET = "48i3-vuny"
 # a 2025 bill still in passage) keeps the newer legislatura.
 LEGISLATURAS = {"2025-2026": "13", "2026-2027": "20"}
 POST_TRIES = 4
+SENATE_LOOKUP_MAX = 8  # Senate register POSTs a run for bills the Cámara register lacks
 BUDGET_S = 1800
 GAPS_EXIT = 3          # stored what it could, recorded gaps: jobs/co-weekly.sh publishes
 HIDDEN_AREAS = {11}    # area 11 is collated, never campaigned
@@ -168,6 +199,23 @@ def question_bill(text):
     chamber = "senado" if chamber.lower().startswith("s") else "camara"
     acto = "acto" in lead.lower()
     return bill_key("{0}/{1}".format(number, year), chamber, acto)
+
+
+_QUESTION_CAMARA = re.compile(r"0*(\d+)\s+de\s+(\d{4})\s+C[aá]mara", re.I)
+
+
+def question_keys(text):
+    """(Senate key, Cámara key) a question names; either may be None.
+    'Proyecto de Ley número 174 de 2017 Senado, 262 de 2017 Cámara' ->
+    ('senado/2017/174', 'camara/2017/262'). The Cámara number is the one
+    beside the word Cámara, wherever it stands."""
+    first = question_bill(text)
+    camara = None
+    hit = _QUESTION_CAMARA.search(text or "")
+    if hit:
+        camara = bill_key("{0}/{1}".format(*hit.groups()), "camara")
+    senado = first if first and first.startswith("senado/") else None
+    return senado, camara or (first if first and first.startswith("camara/") else None)
 
 
 def _date(raw):
@@ -505,12 +553,14 @@ def pull_senate_votes(conn, client, today):
                          (member, "senado", name, "datos.gov.co/" + SENATE_VOTES_DATASET, today, today))
         yes = sum(1 for v in d["votes"].values() if v == "yes")
         no = sum(1 for v in d["votes"].values() if v == "no")
+        other = question_keys(d["question"])[1]
+        other = other if other != d["bill_key"] else None
         conn.execute(
-            "INSERT INTO co_divisions (division_key, chamber, date, question, bill_key, yes, no, "
-            "source, areas, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?) "
+            "INSERT INTO co_divisions (division_key, chamber, date, question, bill_key, other_key, "
+            "yes, no, source, areas, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?) "
             "ON CONFLICT(division_key) DO UPDATE SET yes=excluded.yes, no=excluded.no, "
-            "bill_key=excluded.bill_key, last_seen=excluded.last_seen",
-            (d["division_key"], "senado", d["date"], d["question"], d["bill_key"], yes, no,
+            "bill_key=excluded.bill_key, other_key=excluded.other_key, last_seen=excluded.last_seen",
+            (d["division_key"], "senado", d["date"], d["question"], d["bill_key"], other, yes, no,
              "datos.gov.co/" + SENATE_VOTES_DATASET,
              co_store.dumps(_bill_areas(conn, d["bill_key"])), today, today))
         conn.executemany(
@@ -521,11 +571,155 @@ def pull_senate_votes(conn, client, today):
     return len(divisions), sum(len(d["votes"]) for d in divisions.values()), latest
 
 
+# --- the divisions' bills: titles looked up once (21 October 2026) -----------
+
+def legislaturas_for(key):
+    """A bill numbered in year Y was filed in legislatura (Y-1)-Y or Y-(Y+1)
+    (a legislatura runs 20 July to 20 June)."""
+    if not key:
+        return set()
+    year = split_key(key)[1]
+    return {"{0}-{1}".format(year - 1, year), "{0}-{1}".format(year, year + 1)}
+
+
+def _camara_index(raw_rows):
+    """kcxp-nxum rows -> ({senado key: [rows]}, {camara key: [rows]}). Lists:
+    the register repeats a Cámara number now and then (004/2016C is both a
+    card-fees bill and the Ley Orgánica on the peace spokesmen)."""
+    by_sen, by_cam = {}, {}
+    for raw in raw_rows or []:
+        for key, row in parse_camara_datos([raw]).items():
+            by_cam.setdefault(key, []).append(row)
+            if row.get("other_key"):
+                by_sen.setdefault(row["other_key"], []).append(row)
+    return by_sen, by_cam
+
+
+def _pick(candidates, question):
+    """One register row for a question, or None when it cannot be told: a
+    single title, or the one whose kind ('Ley Orgánica', 'Acto Legislativo')
+    the question names. Never a guess between two different bills."""
+    rows = list({(r.get("title") or "", r.get("kind") or ""): r for r in candidates or []}.values())
+    if len(rows) == 1:
+        return rows[0]
+    q = deaccent(question or "").lower()
+    named = [r for r in rows if r.get("kind") and deaccent(r["kind"]).lower() in q]
+    return named[0] if len(named) == 1 else None
+
+
+def _set_title(conn, dkey, row, source):
+    conn.execute("UPDATE co_divisions SET bill_title=?, bill_objeto=?, bill_source=? "
+                 "WHERE division_key=?",
+                 (" ".join(x for x in ((row.get("nickname") or "").strip(),
+                                       (row.get("title") or "").strip()) if x) or "",
+                  row.get("objeto"), source, dkey))
+
+
+def lookup_division_bills(conn, client, today, log=print, sleep=time.sleep):
+    """Title every division whose bill has not been looked up yet. Returns
+    (titled, not found, gap details). A register that fails leaves its rows
+    NULL, so the next run asks again; only a lookup that succeeded and found
+    nothing writes ''."""
+    todo = conn.execute("SELECT division_key, bill_key, other_key, question FROM co_divisions "
+                        "WHERE bill_title IS NULL").fetchall()
+    questions = {d: q for d, _b, _o, q in todo}
+    todo = [(d, b, o) for d, b, o, _q in todo]
+    if not todo:
+        return 0, 0, []
+    gaps, titled = [], 0
+    legs = set()
+    for _dkey, bkey, okey in todo:
+        legs |= legislaturas_for(bkey) | legislaturas_for(okey)
+    found = {}
+    camara_ok = senado_ok = True
+    if legs:
+        where = "legislatura in({0})".format(",".join("'{0}'".format(x) for x in sorted(legs)))
+        url = DATOS.format(CAMARA_DATASET) + "?$limit=50000&$where=" + quote(where)
+        try:
+            by_sen, by_cam = _camara_index(
+                client.get_json(url, FEED, "datos-{0}-divisions".format(CAMARA_DATASET)))
+        except (FetchError, ValueError) as exc:
+            gaps.append("datos.gov.co {0} (division bills): {1}".format(CAMARA_DATASET, exc))
+            by_sen, by_cam, camara_ok = {}, {}, False
+        for dkey, bkey, okey in todo:
+            q = questions[dkey]
+            row = None
+            for index, key in ((by_sen, bkey), (by_cam, bkey), (by_cam, okey), (by_sen, okey)):
+                row = _pick(index.get(key), q) if key else None
+                if row:
+                    break
+            if row:
+                found[dkey] = (row, "datos.gov.co/" + CAMARA_DATASET)
+    # Bills that never reached the Cámara: the Senate's own register.
+    left = [(d, b) for d, b, _o in todo if d not in found and b and b.startswith("senado/")]
+    asks = sorted({(leg, "pal" if "/AL" in b else "pdly") for _d, b in left
+                   for leg in legislaturas_for(b)}, reverse=True)
+    if len(asks) > SENATE_LOOKUP_MAX:
+        log("  division bills: {0} Senate register searches wanted, {1} asked this run; the "
+            "rest next run".format(len(asks), SENATE_LOOKUP_MAX))
+        asks, senado_ok = asks[:SENATE_LOOKUP_MAX], False
+    senate = {}
+    for leg, kind in asks:
+        slug = "senado-{0}-{1}-divisions".format(kind, leg)
+        try:
+            body = json.loads(_post(client, SENADO_SEARCH.format(kind), {"legislatura": leg},
+                                    slug, log=log, sleep=sleep))
+        except (FetchError, ValueError) as exc:
+            gaps.append("senado register {0} {1} (division bills): {2}".format(kind, leg, exc))
+            senado_ok = False
+            continue
+        for b in parse_senado(body, leg, kind):
+            senate.setdefault(b["bill_key"], b)
+    for dkey, bkey in left:
+        if bkey in senate:
+            found[dkey] = (senate[bkey], "leyes.senado.gov.co")
+    missing = 0
+    for dkey, _bkey, _okey in todo:
+        if dkey in found:
+            _set_title(conn, dkey, *found[dkey])
+            titled += 1
+        elif camara_ok and senado_ok:
+            conn.execute("UPDATE co_divisions SET bill_title='' WHERE division_key=?", (dkey,))
+            missing += 1
+    conn.commit()
+    return titled, missing, gaps
+
+
+def classify_division(conn, tax, bill_key, other_key, title, objeto, wl_path=None):
+    """(own areas, combined areas, matched terms, tier) for one division: the
+    taxonomy and the watchlist over its bill's words, plus whatever co_bills
+    or the watchlist says of either number the question gives."""
+    own, terms, tier = classify(tax, bill_key or other_key, title, objeto, wl_path=wl_path)
+    combined = set(own) | set(_bill_areas(conn, bill_key)) | set(_bill_areas(conn, other_key))
+    if other_key and bill_key:
+        watched = co_store.watchlist(wl_path or WATCHLIST).get(other_key)
+        if watched:
+            combined |= set(watched[0])
+            terms = terms + ["watchlist-co:" + other_key]
+            tier = 1 if tier is None else min(tier, 1)
+    return own, sorted(combined), terms, tier
+
+
+def classify_divisions(conn, tax, wl_path=None):
+    """Re-derive every division's areas. Offline. Returns the number on our ground."""
+    ours = 0
+    for dkey, bkey, okey, title, objeto in conn.execute(
+            "SELECT division_key, bill_key, other_key, bill_title, bill_objeto "
+            "FROM co_divisions").fetchall():
+        own, areas, terms, tier = classify_division(conn, tax, bkey, okey, title, objeto, wl_path)
+        conn.execute("UPDATE co_divisions SET own_areas=?, areas=?, matched_terms=?, tier=? "
+                     "WHERE division_key=?",
+                     (co_store.dumps(own), co_store.dumps(areas), co_store.dumps(terms), tier, dkey))
+        ours += on_our_ground(areas)
+    conn.commit()
+    return ours
+
+
 # --- reclassify, summary, main -----------------------------------------------
 
 def reclassify(conn, tax=None, wl_path=None, log=print):
     """Re-derive every stored bill's areas (taxonomy-es + watchlist-co), then
-    let divisions inherit from their bills. Offline."""
+    every division's (its bill's words, and its bills' rows). Offline."""
     tax = load_taxonomy_es() if tax is None else tax
     n = 0
     for key, nick, title, objeto in conn.execute(
@@ -534,10 +728,8 @@ def reclassify(conn, tax=None, wl_path=None, log=print):
         conn.execute("UPDATE co_bills SET areas=?, matched_terms=?, tier=? WHERE bill_key=?",
                      (co_store.dumps(areas), co_store.dumps(terms), tier, key))
         n += 1
-    for dkey, bkey in conn.execute("SELECT division_key, bill_key FROM co_divisions").fetchall():
-        conn.execute("UPDATE co_divisions SET areas=? WHERE division_key=?",
-                     (co_store.dumps(_bill_areas(conn, bkey)), dkey))
     conn.commit()
+    classify_divisions(conn, tax, wl_path=wl_path)
     log("co-rollcalls: reclassified {0} bill(s){1}".format(
         n, "" if tax is not None else " (no config/taxonomy-es.yaml yet: watchlist-co only)"))
     return n
@@ -606,6 +798,14 @@ def run(conn, client, today, tax=None, log=print, sleep=time.sleep, budget=None,
             log("  [gap] senate votes: {0}".format(str(exc)[:90]))
             gaps += 1
         conn.commit()
+        titled, missing, g = lookup_division_bills(conn, client, today, log=log, sleep=sleep)
+        for detail in g:
+            _gap(conn, today, detail)
+            log("  [gap] " + detail[:110])
+        gaps += len(g)
+        if titled or missing or g:
+            log("co-rollcalls: division bills looked up: {0} titled, {1} in neither register, "
+                "{2} gap(s)".format(titled, missing, len(g)))
     return gaps
 
 

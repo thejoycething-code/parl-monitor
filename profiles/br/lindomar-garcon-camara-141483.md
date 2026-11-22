@@ -1,0 +1,42 @@
+# Lindomar Garçon
+
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
+
+- **Party:** PRB; latest seen in the member list
+- **Constituency or region:** RO
+- **Status:** not on the source's current list
+- **Source id:** `camara-141483`
+
+## Length of service
+
+- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PV (first 7 December 2010, last 14 December 2010); PMDB (first 28 April 2015, last 9 March 2016); PRB (first 15 March 2016, last 12 December 2018).
+
+## Votes on our ground (6)
+
+Recorded positions (6): “Sim” 4, “Não” 2.
+By area (every vote): parental rights and education: “Sim” 1; religious freedom: “Sim” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 4 vote(s): followed 2, differed 1, free vote 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Feb 2017 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 12 Aug 2015 | Sim | PMDB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
+| 28 Apr 2015 | Sim | PMDB (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
+| 14 Dec 2010 | Não | PV (at the vote) | [Rejeitada a Subemenda Aglutinativa Global adotada pela Comissão de Finanças e Tributação. Sim: 144; não: 212; abstenção: 5; total: 361.; on…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+| 8 Dec 2010 | Não | PV (at the vote) | [Aprovado o Requerimento de Urgência. Sim: 258; não: 98; abstenção: 3; total: 359.; on: PL 2944/2004: Institui normas sobre jogos de bingo e…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 7 Dec 2010 | Sim | PV (at the vote) | [Rejeitado o Requerimento de urgência. Sim: 226; não: 120; abstenção: 1; total: 347; on: PL 2944/2004: Institui normas sobre jogos de bingo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+
+## Notes
+
+- Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

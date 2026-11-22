@@ -149,7 +149,7 @@ BUDGET_S = drain.DEFAULT_S
 SOURCE_ORDER = ("nsw", "vic", "qld", "sa", "wa", "tas", "act", "nt")
 # Divisions beyond NSW (13 October 2026, src/au_states_votes.py): the official
 # records with each member's vote, on hosts that answer us.
-VOTES_ORDER = ("vic-votes", "sa-votes", "tas-votes", "act-votes", "qld-votes")
+VOTES_ORDER = ("vic-votes", "sa-votes", "tas-votes", "act-votes", "qld-votes", "nt-votes")
 # A plain run reads the list sources, then the votes records, then NSW, whose
 # first backfill is the slow part and drains under the budget over weeks.
 DEFAULT_ORDER = ("vic", "qld", "sa", "wa", "tas", "act", "nt") + VOTES_ORDER + ("nsw",)
@@ -236,11 +236,30 @@ TAS_WINDOW_DAYS = 180
 TAS_GIVE_UP_DAYS = 21            # a House with no Hansard this long after a sitting day did not sit
 CHAMBER_CODE = {"Legislative Assembly": "la", "Legislative Council": "lc", "House of Assembly": "ha"}
 
+# The Northern Territory (15 November 2026, Chris: "Build and run it now"):
+# parliament.nt.gov.au challenges every request (Cloudflare), so the Minutes
+# of Proceedings come from the NT Library's Territory Stories. robots.txt
+# there allows /api/full_record (one record per call) and lists its sitemap
+# (an index of 100 shards, every handle with an entry per page). The page
+# PDFs are on Amazon S3 (no robots rules: 403).
+NT_TS = "https://territorystories.nt.gov.au"
+NT_TS_SITEMAP = NT_TS + "/sitemap.txt.gz"
+NT_TS_RECORD = NT_TS + "/api/full_record?handle=10070/{0}"
+NT_TS_ITEM = NT_TS + "/10070/{0}"
+NT_TS_FLOOR = 970000           # about the 15th Assembly's first sitting (August 2024)
+NT_TS_PAGES = (2, 60)          # a day's Minutes run 2 to 40 pages; photos have 1
+# 17 November 2026: the first pass (3 to 40 pages) found 53 of the 69
+# meetings' Minutes; short days run 2 pages.
+NT_REREAD_BEFORE = None        # --nt-reread-before: read again Minutes read before this date
+NT_TS_RECORDS_PER_RUN = 400    # full_record calls, newest handles first
+NT_VOTES_PER_RUN = 12          # sitting days' Minutes read
+
 # robots.txt Crawl-delays raise these where higher (src/robots_guard).
 HOST_THROTTLE = {"api.parliament.nsw.gov.au": 1.5, "www.legislation.act.gov.au": 10.0,
                  "www.legislation.vic.gov.au": 2.0, "www.parliament.vic.gov.au": 2.0,
                  "dynamic-content-api.parliament.sa.gov.au": 2.0,
-                 "search.parliament.tas.gov.au": 3.0, "www.hansard.act.gov.au": 2.0}
+                 "search.parliament.tas.gov.au": 3.0, "www.hansard.act.gov.au": 2.0,
+                 "territorystories.nt.gov.au": 1.5, "ntdl-territorystories.s3.amazonaws.com": 1.0}
 
 
 # --- small helpers ------------------------------------------------------------
@@ -293,6 +312,10 @@ def bill_name(title):
 def _gap(conn, today, detail):
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                  (today, FEED, detail))
+    # Committed at once: a gap is noted between requests, inside the
+    # collectors' loops, and must not hold the write lock across the next one
+    # (src/write_hold_scan.py; the parallel history backfill shares the store).
+    conn.commit()
     print("  [gap] " + detail)
 
 
@@ -461,9 +484,30 @@ def parse_nsw_year(data):
     return out
 
 
+def _open(tag):
+    """An opening tag with or without attributes: NSW Hansard before 2016
+    writes <division pos="240"> where later years write <division> (13
+    November 2026: 2010-2015 read 669 sitting days and found no division)."""
+    return r"<{0}(?:\s[^>]*)?>".format(re.escape(tag))
+
+
 def _texts(block, tag):
-    m = re.search(r"<{0}>(.*?)</{0}>".format(tag), block, re.S)
+    m = re.search(r"{0}(.*?)</{1}>".format(_open(tag), re.escape(tag)), block, re.S)
     return m.group(1) if m else ""
+
+
+def _all(block, tag):
+    return re.findall(r"{0}(.*?)</{1}>".format(_open(tag), re.escape(tag)), block, re.S)
+
+
+def _voter(block):
+    """A voter's id, or 'name:<name>' where the file gives id 0 and a name
+    ('Mr Anderson', NSW Hansard before 2016); store_nsw_day resolves names."""
+    mid = fold(_texts(block, "id"))
+    if mid and mid != "0":
+        return mid
+    name = fold(_texts(block, "name"))
+    return "name:" + name if name else None
 
 
 def _division(block):
@@ -472,10 +516,10 @@ def _division(block):
     for side, member, vote in (("ayes", "aye", "aye"), ("noes", "noe", "no")):
         part = _texts(block, side)
         count = re.search(r"<count>(\d+)</count>", part)
-        ids = re.findall(r"<{0}>\s*<id>(\d+)</id>".format(member), part)
+        ids = [v for v in (_voter(b) for b in _all(part, member)) if v]
         out[side] = int(count.group(1)) if count else len(ids)
         out["votes"] += [(i, vote) for i in ids]
-    pairs = re.findall(r"<pair>\s*<id>(\d+)</id>", _texts(block, "pairs"))
+    pairs = [v for v in (_voter(b) for b in _all(_texts(block, "pairs"), "pair")) if v]
     out["pairs"] = len(pairs) // 2
     out["votes"] += [(i, "pair") for i in pairs]
     return out
@@ -488,33 +532,37 @@ def parse_nsw_toc(text):
     date = iso10(_texts(text, "date"))
     chamber = fold(_texts(text, "chamber"))
     talkers = {}
-    for m in re.finditer(r"<talker>(.*?)</talker>", text, re.S):
-        t = m.group(1)
+    for t in _all(text, "talker"):
         mid = fold(_texts(t, "id"))
         name = fold(_texts(t, "name"))
-        if mid and name:
+        if mid and mid != "0" and name:
             talkers[mid] = (name, fold(_texts(t, "electorate")) or None)
     topics = []
-    for proc in re.findall(r"<proceeding>(.*?)</proceeding>", text, re.S):
+    for proc in _all(text, "proceeding"):
         pname = fold(_texts(_texts(proc, "proceedinginfo"), "text"))
-        for m in re.finditer(r'<topic uid="([^"]+)"[^>]*>(.*?)</topic>', proc, re.S):
+        for m in re.finditer(r'<topic\s[^>]*?uid="([^"]+)"[^>]*>(.*?)</topic>', proc, re.S):
             uid, body = m.group(1), m.group(2)
             info = _texts(body, "topicinfo")
-            bills = [(i, fold(t)) for i, t in re.findall(
-                r'<text id="(\d+)" type="Bill">(.*?)</text>', info, re.S)]
-            heads = [fold(t) for t in re.findall(r'<text[^>]*type="(?!Bill)[^"]*"[^>]*>(.*?)</text>',
-                                                 info, re.S)]
-            heads += [fold(t) for t in re.findall(r"<text>(.*?)</text>", info, re.S)]
+            bills, heads = [], []
+            for attrs, t in re.findall(r"<text(\s[^>]*)?>(.*?)</text>", info, re.S):
+                attrs = attrs or ""
+                bid = re.search(r'\bid="(\d+)"', attrs)
+                if re.search(r'\btype="Bill"', attrs) and bid:
+                    bills.append((bid.group(1), fold(t)))
+                else:
+                    # A bill with no id (before 2016) is heard by its title.
+                    heads.append(fold(t))
             stages, divisions = [], []
-            for sp in re.findall(r"<subproceeding>(.*?)</subproceeding>", body, re.S):
+            for sp in _all(body, "subproceeding"):
                 sname = fold(_texts(_texts(sp, "subproceedinginfo"), "text"))
                 if sname:
                     stages.append(sname)
-                for d in re.findall(r"<division>(.*?)</division>", sp, re.S):
+                for d in _all(sp, "division"):
                     divisions.append(dict(_division(d), stage=sname or None))
             # A division straight under the topic (no subproceeding).
-            rest = re.sub(r"<subproceeding>.*?</subproceeding>", "", body, flags=re.S)
-            for d in re.findall(r"<division>(.*?)</division>", rest, re.S):
+            rest = re.sub(r"{0}.*?</subproceeding>".format(_open("subproceeding")), "", body,
+                          flags=re.S)
+            for d in _all(rest, "division"):
                 divisions.append(dict(_division(d), stage=None))
             topics.append({"uid": uid, "proceeding": pname, "bills": bills,
                            "heading": "; ".join(h for h in heads if h) or None,
@@ -540,11 +588,20 @@ def store_nsw_day(conn, tax, toc, today, toc_id):
     for mid, (name, electorate) in toc["talkers"].items():
         conn.execute(
             "INSERT INTO aus_members (member_key, state, name, electorate, chamber, first_seen, last_seen) "
-            "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET name=excluded.name, "
+            "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET "
+            # The backfill reads newest first: an older day widens the span the
+            # member is known to have sat (the name resolver leans on it) but
+            # never overwrites the latest name or House.
+            "name=CASE WHEN excluded.last_seen >= aus_members.last_seen THEN excluded.name "
+            "ELSE aus_members.name END, "
             "electorate=COALESCE(excluded.electorate, aus_members.electorate), "
-            "chamber=excluded.chamber, last_seen=MAX(aus_members.last_seen, excluded.last_seen)",
+            "chamber=CASE WHEN excluded.last_seen >= aus_members.last_seen THEN excluded.chamber "
+            "ELSE aus_members.chamber END, "
+            "first_seen=MIN(aus_members.first_seen, excluded.first_seen), "
+            "last_seen=MAX(aus_members.last_seen, excluded.last_seen)",
             ("nsw:" + mid, "nsw", name, electorate, chamber, date, date))
     touched, ndiv, ours = set(), 0, 0
+    resolve = nsw_name_resolver(conn, toc["talkers"], chamber, date)
     for t in toc["topics"]:
         keys = []
         for bid, title in t["bills"]:
@@ -590,13 +647,122 @@ def store_nsw_day(conn, tax, toc, today, toc_id):
                  aus.dumps(terms), today))
             conn.execute("DELETE FROM aus_votes WHERE division_key=?", (dkey,))
             conn.executemany("INSERT OR IGNORE INTO aus_votes (division_key, member_key, vote) "
-                             "VALUES (?,?,?)", [(dkey, "nsw:" + m, v) for m, v in d["votes"]])
+                             "VALUES (?,?,?)", [(dkey, "nsw:" + resolve(m), v)
+                                                for m, v in d["votes"]])
             ours += on_our_ground(areas)
     conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, toc_id, draft, read_on, topics) "
                  "VALUES (?,?,?,?,?,?,?) ON CONFLICT(state, date, chamber) DO UPDATE SET "
                  "toc_id=excluded.toc_id, read_on=excluded.read_on, topics=excluded.topics",
                  ("nsw", date, chamber, toc_id, None, today, len(toc["topics"])))
     return len(touched), ndiv, ours
+
+
+HONORIFICS = {"the", "hon", "mr", "mrs", "ms", "miss", "dr", "prof", "sir", "dame", "rev",
+              "reverend", "revd"}
+FEMININE = {"mrs", "ms", "miss", "dame"}
+
+
+def _name_parts(name):
+    """(honorific set, tokens) of 'The Hon. TROY GRANT', 'Mr Grant', 'Mr R. C. Williams'."""
+    toks = [t for t in re.split(r"[\s.]+", fold(name or "").lower()) if t]
+    hons = {t for t in toks if t in HONORIFICS}
+    return hons, [t for t in toks if t not in HONORIFICS]
+
+
+def _sex(hons):
+    return "f" if hons & FEMININE else "m" if "mr" in hons else None
+
+
+def _names_match(want, toks):
+    """'Mr Williams', 'Mr Ray Williams' and 'Mr R. C. Williams' (initials
+    before the surname, 15 November 2026: 1,187 votes named that way) all
+    fit the member 'Mr Ray Williams': the surname must end the member's name,
+    and each initial must begin the member's given names in order, as far as
+    the member's name gives them."""
+    if not want or not toks:
+        return False
+    sur = [w for w in want if len(w) > 1]
+    lead = [w for w in want if len(w) == 1]
+    if want[-len(sur):] != sur or toks[-len(sur):] != sur:
+        return False
+    if not lead:
+        return True
+    given = toks[:-len(sur)]
+    if not given:
+        return False
+    return all(g.startswith(i) for i, g in zip(lead, given))
+
+
+def nsw_name_resolver(conn, talkers, chamber, date):
+    """member id for a voter the file names but does not number (before 2016:
+    '<aye><id>0</id><name>Mr Anderson</name>'). Asked in order, the first that
+    gives exactly one member wins and the first that gives several stops:
+    the day's speakers; that House's members known to have sat on the day
+    (first_seen..last_seen); that House's members; any NSW member who sat on
+    the day (a member who changed House); any NSW member. A name matches when
+    its words end the member's name (initials checked against the given
+    names), and a woman's honorific never matches 'Mr' or the reverse. A name
+    left unmatched or ambiguous stays 'name:<name>' (resolve_nsw_named_votes
+    tries again once more days are read)."""
+    pool = {}
+    for mid, (name, _e) in talkers.items():
+        pool[mid] = (name, None, None, True, True)
+    for mid, name, first, last, ch in conn.execute(
+            "SELECT member_key, name, first_seen, last_seen, chamber FROM aus_members "
+            "WHERE state='nsw'").fetchall():
+        mid = mid.split(":", 1)[1]
+        if mid not in pool and not mid.startswith("name:"):
+            pool[mid] = (name, first, last, False, ch == chamber)
+
+    def resolve(voter):
+        if not voter.startswith("name:"):
+            return voter
+        hons, want = _name_parts(voter[5:])
+        if not want:
+            return voter
+        sex = _sex(hons)
+        found = []
+        for mid, (name, first, last, today_, same) in pool.items():
+            h, toks = _name_parts(name)
+            if not _names_match(want, toks):
+                continue
+            if sex and _sex(h) and _sex(h) != sex:
+                continue
+            sat = bool(first) and first <= date <= (last or "9999")
+            found.append((mid, today_, sat, same))
+        for pick in (lambda f: f[1], lambda f: f[3] and f[2], lambda f: f[3],
+                     lambda f: f[2], lambda f: True):
+            hit = {f[0] for f in found if pick(f)}
+            if len(hit) == 1:
+                return hit.pop()
+            if len(hit) > 1:
+                return voter
+        return voter
+    return resolve
+
+
+def resolve_nsw_named_votes(conn):
+    """Give an id to votes stored under a name ('nsw:name:Mr Anderson') now
+    that more sitting days, and so more members, have been read. Returns how
+    many votes are still unnamed."""
+    rows = conn.execute(
+        "SELECT v.division_key, v.member_key, v.vote, d.chamber, d.date FROM aus_votes v "
+        "JOIN aus_divisions d ON d.division_key = v.division_key "
+        "WHERE v.member_key LIKE 'nsw:name:%'").fetchall()
+    left = 0
+    cache = {}
+    for dkey, mkey, vote, chamber, date in rows:
+        k = (chamber, date)
+        if k not in cache:
+            cache[k] = nsw_name_resolver(conn, {}, chamber, date)
+        got = cache[k](mkey[4:])
+        if got.startswith("name:"):
+            left += 1
+            continue
+        conn.execute("DELETE FROM aus_votes WHERE division_key=? AND member_key=?", (dkey, mkey))
+        conn.execute("INSERT OR IGNORE INTO aus_votes (division_key, member_key, vote) VALUES (?,?,?)",
+                     (dkey, "nsw:" + got, vote))
+    return left
 
 
 def _store_nsw_bill(conn, tax, b, today, stage, stage_date, chamber, sitting=None):
@@ -680,11 +846,13 @@ def pull_nsw(conn, client, today, tax, budget, years=None):
     todo = sorted([d for d in days if (d[0], d[1]) not in done], reverse=True)
     read = touched = ndiv = ours = 0
     for date, chamber, toc_id, _pdf, _draft in todo:
+        conn.commit()   # never hold the write lock across a request (the history backfill)
         if budget.exhausted():
             print(budget.disclose("NSW sitting day(s)", read))
             _gap(conn, today, "NSW Hansard: time budget reached with {0} House sitting day(s) "
                               "unread (read next run)".format(len(todo) - read))
             gaps += 1
+            conn.commit()
             break
         try:
             text = client.get_text(NSW_TOC.format(id=toc_id), FEED, "nsw-toc-" + toc_id)
@@ -703,6 +871,11 @@ def pull_nsw(conn, client, today, tax, budget, years=None):
         ndiv += n
         ours += o
         conn.commit()
+    unnamed = resolve_nsw_named_votes(conn)
+    conn.commit()    # before the fragments' requests
+    if unnamed:
+        print("  NSW: {0} vote(s) name a member no sitting day has numbered yet "
+              "(kept under the name; resolved as more days are read)".format(unnamed))
     gaps += pull_nsw_fragments(conn, client, today, budget)
     _read(conn, "nsw", today, read, "ok" if not gaps else "gaps")
     conn.commit()
@@ -920,6 +1093,7 @@ def pull_qld(conn, client, today, tax):
     ours = sum(on_our_ground(store_bill(conn, tax, b, today, seed_b)[0]) for b in bills)
     for a in acts:
         store_act(conn, tax, a, today, seed_a)
+    conn.commit()    # before the third-reading prints' requests
     # Bills as passed (the register's third-reading print, published when the
     # Assembly amended a bill): passage dated before the Act appears.
     for y in (year - 1, year):
@@ -999,6 +1173,7 @@ def pull_sa(conn, client, today, tax):
         _gap(conn, today, "South Australia bills and motions: {0}".format(_cause(e)))
         items, gaps = [], gaps + 1
     ours = sum(on_our_ground(store_bill(conn, tax, b, today, seed)[0]) for b in items)
+    conn.commit()    # before the members' request
     members = 0
     try:
         for m in client.get_json(SA_API + "GetMembersforSession?sessionId={0}".format(
@@ -1116,6 +1291,7 @@ def pull_tas(conn, client, today, tax):
             gaps += 1
     ours = sum(on_our_ground(store_bill(conn, tax, b, today, seed)[0]) for b in bills)
     _read(conn, "tas-bills", today, len(bills), "ok" if bills else "empty")
+    conn.commit()    # before the Acts feed's requests
     n_acts, _o, g = pull_acts_feed(conn, client, today, tax, "tas", TAS_ACTS, parse_tas_acts, "tas-acts")
     gaps += g
     settled = settle_acts(conn, "tas", today)
@@ -1557,6 +1733,7 @@ def pull_tas_votes(conn, client, today, tax, budget):
             if not url:
                 if date < give_up:   # that House did not sit, or never published the day
                     _mark_day(conn, "tas", date, chamber, None, today, 0)
+                    conn.commit()    # before the next House's request
                 continue
             try:
                 divs = votes.parse_tas(votes.docx_body(client.get_bytes(url, FEED, "tas-{0}-{1}".format(
@@ -1704,8 +1881,208 @@ def pull_qld_votes(conn, client, today, tax, budget):
     return read, ndiv, ours, gaps
 
 
+
+# The Northern Territory
+
+def parse_nt_sitemap_index(raw):
+    """The shard URLs a Territory Stories sitemap index lists."""
+    text = _gunzip(raw)
+    return re.findall(r"<loc>\s*(\S+?)\s*</loc>", text)
+
+
+def parse_nt_sitemap(raw):
+    """{handle: page count} from one sitemap shard ('10070/<n>/0' for the
+    record, '10070/<n>/0/<k>' for each page)."""
+    out = {}
+    for n, k in re.findall(r"/10070/(\d+)/0(?:/(\d+))?\s*<", _gunzip(raw)):
+        n = int(n)
+        out[n] = out.get(n, 0) + (1 if k else 0)
+    return out
+
+
+def _gunzip(raw):
+    import gzip
+    if isinstance(raw, str):
+        return raw
+    if raw[:2] == b"\x1f\x8b":
+        raw = gzip.decompress(raw)
+    return raw.decode("utf-8", "replace")
+
+
+def nt_record_kind(rec):
+    """'minutes', 'debates', 'parent' or 'other' for a full_record result."""
+    cols = " ".join(rec.get("collection_list") or []).lower()
+    if rec.get("isparentrecord") or not rec.get("pages"):
+        return "parent" if ("minutes of proceedings" in cols or "debates and questions" in cols) else "other"
+    if "minutes of proceedings for" in cols:
+        return "minutes"
+    if "debates and questions for" in cols:
+        return "debates"
+    return "other"
+
+
+def nt_record_date(rec):
+    return ((rec.get("start_date") or "")[:10]) or votes.iso_dmy_words(rec.get("title"))
+
+
+def nt_is_draft(rec):
+    return "draft" in ((rec.get("pdfpath") or "") + " " + (rec.get("title") or "")).lower()
+
+
+def _pdftotext_layout(raw):
+    """`pdftotext -layout` of one PDF (poppler: the Mini's Homebrew copy when
+    launchd's PATH lacks it). The Minutes' pages are rotated, and pypdf
+    interleaves their name columns."""
+    import shutil
+    import subprocess
+    exe = shutil.which("pdftotext") or next(
+        (p for p in ("/opt/homebrew/bin/pdftotext", "/usr/local/bin/pdftotext") if os.path.exists(p)), None)
+    if not exe:
+        raise RuntimeError("pdftotext (poppler) not installed")
+    out = subprocess.run([exe, "-layout", "-enc", "UTF-8", "-", "-"], input=raw, capture_output=True,
+                         timeout=120, check=True)
+    return out.stdout.decode("utf-8", "replace")
+
+
+def pull_nt_votes(conn, client, today, tax, budget):
+    """The Legislative Assembly's divisions from the Minutes of Proceedings
+    on Territory Stories: new handles from the sitemap (newest first, those
+    with a Minutes-sized page count), each asked once with full_record; each
+    sitting day's Minutes read page by page."""
+    chamber = "Legislative Assembly"
+    gaps = read = ndiv = ours = 0
+    if NT_REREAD_BEFORE:
+        # A parser fix: forget the days read before then, and their divisions.
+        for (date,) in conn.execute("SELECT date FROM aus_hansard_days WHERE state='nt' AND read_on < ?",
+                                    (NT_REREAD_BEFORE,)).fetchall():
+            keys = "nt:{0}:%".format(date)
+            conn.execute("DELETE FROM aus_votes WHERE division_key LIKE ?", (keys,))
+            conn.execute("DELETE FROM aus_divisions WHERE division_key LIKE ?", (keys,))
+        conn.execute("DELETE FROM aus_hansard_days WHERE state='nt' AND read_on < ?", (NT_REREAD_BEFORE,))
+        conn.execute("UPDATE aus_nt_records SET read_on=NULL WHERE kind='minutes' AND read_on < ?",
+                     (NT_REREAD_BEFORE,))
+        conn.execute("DELETE FROM aus_members WHERE state='nt' AND member_key LIKE 'nt:name:%' AND "
+                     "member_key NOT IN (SELECT member_key FROM aus_votes)")
+        conn.commit()
+    seen = {h for (h,) in conn.execute("SELECT handle FROM aus_nt_records")}
+    cand = {}
+    try:
+        shards = parse_nt_sitemap_index(client.get_bytes(NT_TS_SITEMAP, FEED, "nt-ts-sitemap", archive=False))
+    except FetchError as e:
+        _gap(conn, today, "NT Territory Stories sitemap: " + _cause(e))
+        shards, gaps = [], 1
+    for k, url in enumerate(shards):
+        if budget.exhausted():
+            break
+        try:
+            for h, pages in parse_nt_sitemap(client.get_bytes(url, FEED, "nt-ts-sitemap-{0}".format(k),
+                                                              archive=False)).items():
+                if h >= NT_TS_FLOOR and NT_TS_PAGES[0] <= pages <= NT_TS_PAGES[1] and h not in seen:
+                    cand[h] = pages
+        except FetchError as e:
+            _gap(conn, today, "NT Territory Stories sitemap shard {0}: {1}".format(k, _cause(e)))
+            gaps += 1
+    asked = 0
+    for h in sorted(cand, reverse=True):
+        if asked >= NT_TS_RECORDS_PER_RUN or budget.exhausted():
+            _gap(conn, today, "NT Territory Stories: {0} record(s) left to look at (next run)".format(
+                len(cand) - asked))
+            gaps += 1
+            break
+        try:
+            data = client.get_json(NT_TS_RECORD.format(h), FEED, "nt-ts-record-{0}".format(h))
+        except FetchError as e:
+            _gap(conn, today, "NT Territory Stories record {0}: {1}".format(h, _cause(e)))
+            gaps += 1
+            continue
+        asked += 1
+        rec = ((data or {}).get("results") or [{}])[0]
+        kind = nt_record_kind(rec)
+        conn.execute("INSERT OR REPLACE INTO aus_nt_records (handle, kind, date, title, pages, checked_on, "
+                     "read_on) VALUES (?,?,?,?,?,?,NULL)",
+                     (h, kind, nt_record_date(rec) if kind != "other" else None,
+                      (rec.get("title") or "")[:200] if kind != "other" else None,
+                      len(rec.get("pages") or []), today))
+        if kind == "minutes":
+            conn.execute("UPDATE aus_nt_records SET title=? WHERE handle=?",
+                         (("[draft] " if nt_is_draft(rec) else "") + (rec.get("title") or "")[:190], h))
+        if asked % 50 == 0:
+            conn.commit()
+    conn.commit()
+    done = _days_read(conn, "nt")
+    todo = conn.execute("SELECT handle, date, title FROM aus_nt_records WHERE kind='minutes' AND read_on "
+                        "IS NULL ORDER BY date DESC, handle DESC").fetchall()
+    for h, date, title in todo:
+        draft = (title or "").startswith("[draft]")
+        prior = done.get((date, chamber))
+        if prior and not (prior.endswith(":draft") and not draft):
+            conn.execute("UPDATE aus_nt_records SET read_on=? WHERE handle=?", (today, h))
+            continue
+        if read >= NT_VOTES_PER_RUN or budget.exhausted():
+            _gap(conn, today, "NT Minutes: sitting days left to read (next run)")
+            gaps += 1
+            break
+        try:
+            rec = ((client.get_json(NT_TS_RECORD.format(h), FEED, "nt-ts-record-{0}".format(h)) or {})
+                   .get("results") or [{}])[0]
+            texts = []
+            for page in sorted(rec.get("pages") or [], key=lambda p: int(p.get("order") or 0)):
+                texts.append(_pdftotext_layout(client.get_bytes(
+                    page["link"], FEED, "nt-minutes-{0}-{1}".format(date, page.get("order")), archive=False)))
+            divs = votes.parse_nt_minutes("\n".join(texts))
+        except FetchError as e:
+            _gap(conn, today, "NT Minutes {0} ({1}): {2}".format(date, h, _cause(e)))
+            gaps += 1
+            continue
+        except Exception as e:
+            _gap(conn, today, "NT Minutes {0} ({1}): unreadable ({2})".format(date, h, str(e)[:80]))
+            gaps += 1
+            continue
+        doc = "ts:10070/{0}".format(h) + (":draft" if draft else "")
+        if prior:   # the finalised Minutes replace a draft's divisions
+            keys = "nt:{0}:{1}:%".format(date, CHAMBER_CODE.get(chamber, slug(chamber)))
+            conn.execute("DELETE FROM aus_votes WHERE division_key LIKE ?", (keys,))
+            conn.execute("DELETE FROM aus_divisions WHERE division_key LIKE ?", (keys,))
+        ours += _store_record(conn, tax, "nt", date, chamber, divs, NT_TS_ITEM.format(h), today, doc)
+        conn.execute("UPDATE aus_nt_records SET read_on=? WHERE handle=?", (today, h))
+        done[(date, chamber)] = doc
+        read += 1
+        ndiv += len(divs)
+        conn.commit()
+    mend_nt_names(conn)
+    _votes_read(conn, "nt-votes", today, read, gaps)
+    return read, ndiv, ours, gaps
+
+
+def mend_nt_names(conn, rare=4, common=10, ratio=0.85):
+    """Fold a name the PDF's text misprints ('J Davjs', 'Ms Ujbo', 'K McNamar')
+    into the member it plainly is: a name with at most `rare` votes, the same
+    honorific and close spelling ('difflib' ratio) to exactly one name with
+    at least `common` votes. Returns the names folded."""
+    import difflib
+    counts = dict(conn.execute("SELECT member_key, COUNT(*) FROM aus_votes WHERE member_key LIKE "
+                               "'nt:name:%' GROUP BY member_key").fetchall())
+    known = [k for k, n in counts.items() if n >= common]
+    folded = 0
+    for key, n in counts.items():
+        if n > rare:
+            continue
+        name = key.split(":", 2)[2]
+        hon = name.split("-", 1)[0]
+        hits = [k for k in known if k.split(":", 2)[2].split("-", 1)[0] == hon
+                and difflib.SequenceMatcher(None, name, k.split(":", 2)[2]).ratio() >= ratio]
+        if len(hits) != 1:
+            continue
+        conn.execute("UPDATE OR IGNORE aus_votes SET member_key=? WHERE member_key=?", (hits[0], key))
+        conn.execute("DELETE FROM aus_votes WHERE member_key=?", (key,))
+        conn.execute("DELETE FROM aus_members WHERE member_key=?", (key,))
+        folded += 1
+    conn.commit()
+    return folded
+
 VOTES_PULL = {"vic-votes": pull_vic_votes, "sa-votes": pull_sa_votes, "tas-votes": pull_tas_votes,
-              "act-votes": pull_act_votes, "qld-votes": pull_qld_votes}
+              "act-votes": pull_act_votes, "qld-votes": pull_qld_votes,
+              "nt-votes": pull_nt_votes}
 
 
 # --- reclassify ------------------------------------------------------------------------
@@ -1802,11 +2179,13 @@ def run(conn, client, today, tax, budget, wanted, nsw_years_=None):
         except RobotsRefused as e:
             _gap(conn, today, "{0}: {1}".format(src, e.reason))
             g = 1
+        conn.commit()    # each source's writes, before the next source's requests
         gaps += g
     return gaps
 
 
 def main(argv=None):
+    global NT_TS_RECORDS_PER_RUN, NT_VOTES_PER_RUN, NT_REREAD_BEFORE
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"),
                     help="store path (default: the shared store)")
@@ -1816,6 +2195,12 @@ def main(argv=None):
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive every stored row's areas, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--nt-records", type=int,
+                    help="Territory Stories records to look at this run (default {0}; the "
+                         "history backfill asks for more)".format(NT_TS_RECORDS_PER_RUN))
+    ap.add_argument("--nt-reread-before", help="read NT Minutes read before this ISO date again")
+    ap.add_argument("--nt-days", type=int,
+                    help="NT sitting days' Minutes to read this run (default {0})".format(NT_VOTES_PER_RUN))
     ap.add_argument("--raw-dir", help="raw archive directory (default data/raw)")
     ap.add_argument("--date", help="ISO date to stamp the run with (tests)")
     args = ap.parse_args(argv)
@@ -1832,6 +2217,9 @@ def main(argv=None):
             print("au-states: unknown source {0!r}".format(src))
             return 1
     today = args.date or datetime.date.today().isoformat()
+    NT_TS_RECORDS_PER_RUN = args.nt_records or NT_TS_RECORDS_PER_RUN
+    NT_VOTES_PER_RUN = args.nt_days or NT_VOTES_PER_RUN
+    NT_REREAD_BEFORE = args.nt_reread_before
     gaps = run(conn, make_client(args.raw_dir), today, tax, drain.Budget(args.budget_seconds), wanted,
                args.nsw_years.split(",") if args.nsw_years else None)
     conn.commit()

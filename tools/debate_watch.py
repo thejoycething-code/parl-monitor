@@ -74,9 +74,9 @@ def main():
         from src import debatetoday as dt
         from src import filter as filt
         from src.http import HttpClient
-        import make_vote_tracker
+        from src import trackerledger as _tl_cfg
         day = args.date or dt.today_london()
-        cfg = make_vote_tracker.load_config()
+        cfg = _tl_cfg.load_config()
         terms = {}
         for i in cfg.get("issues") or []:
             for t in i.get("debate_match") or []:
@@ -121,8 +121,8 @@ def main():
         from src import filter as filt
         from src.ingest import whatson
         from src.http import HttpClient
-        import make_vote_tracker
-        cfg = make_vote_tracker.load_config()
+        from src import trackerledger as _tl_cfg
+        cfg = _tl_cfg.load_config()
         terms = {}
         for i in cfg.get("issues") or []:
             for t in i.get("debate_match") or []:

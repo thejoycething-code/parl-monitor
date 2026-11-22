@@ -2053,9 +2053,10 @@
   }
  ],
  "drive": {
-  "folder_id": "1o7r8Y_MFQU8LVwtfVGmwR9uTdlVB26X-",
-  "url": "https://drive.google.com/drive/folders/1o7r8Y_MFQU8LVwtfVGmwR9uTdlVB26X-",
-  "root": "Debate footage",
+  "drive_id": "0AD06aVPwSAYYUk9PVA",
+  "folder_id": "1nJ4UBOB8xy3z8-TufdC-srscWO6oGW27",
+  "url": "https://drive.google.com/drive/folders/1nJ4UBOB8xy3z8-TufdC-srscWO6oGW27",
+  "root": "Parliamentary Monitor",
   "files": [
    {
     "name": "social-cut-1080.mp4",
@@ -2303,7 +2304,13 @@
     "bytes": 25855,
     "skipped": true
    }
-  ]
+  ],
+  "report_doc": {
+   "id": "1pPNILPE0Xz-byAi3orUsy_pAWdaAXC0o31eVuCuiQtI",
+   "url": "https://docs.google.com/document/d/1pPNILPE0Xz-byAi3orUsy_pAWdaAXC0o31eVuCuiQtI/edit",
+   "sha": "f8548cb7fbf7",
+   "folder_id": "1nJ4UBOB8xy3z8-TufdC-srscWO6oGW27"
+  }
  },
  "alignment": {
   "measured_at": "2026-09-12T11:02:29",
@@ -2325,5 +2332,6 @@
    }
   ],
   "summary": "opener Lauren Edwards at 0:02:16: +27.7s; closer Alison McGovern at 4:36:33: +10.5s; drift 17.2s"
- }
+ },
+ "location": "Commons Chamber"
 }

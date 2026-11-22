@@ -1,0 +1,521 @@
+#!/usr/bin/env python3
+"""Mexico, Cámara de Diputados: the GitHub half widened (23 October 2026:
+Chris, 'Try everything here now'). RUNS ON GITHUB'S RUNNERS ONLY, as a step
+of jobs/mx-collect.sh in the fortnightly mx-weekly.yml run: the Chamber's
+hosts refuse UK addresses (X9).
+
+    python3 tools/mx_gaceta.py                        # agenda, proposiciones, seat changes
+    python3 tools/mx_gaceta.py --profiles             # + SITL curricula when due (28 days)
+    python3 tools/mx_gaceta.py --dry-run --db /tmp/mx.db
+
+Four readers, one walk of the Gaceta Parlamentaria's day issues:
+
+1. THE AGENDA (src/agendas/mx.py, the shared country_agenda table): the
+   plenary's orden del día (Anexo O and OV, published the night before the
+   sitting) and the committees' convocatorias, one to seven days ahead.
+
+2. PROPOSICIONES CON PUNTO DE ACUERDO (mx_questions, kind 'proposicion',
+   the shared chamber layer): each issue's Anexo III lists one page per
+   group (III-1 Morena, III-2 PAN ...); every proposición is its index line
+   ("Con punto de acuerdo, por el que se exhorta ..., a cargo de la diputada
+   X, del Grupo Parlamentario del PAN") and its text. Kept on our ground
+   (taxonomy-es for mx over the title and the first QUESTION_TEXT_CAP
+   characters). The answer is never tracked ('untracked'): a punto de
+   acuerdo is turned to a committee and the Gaceta does not say whether the
+   exhorted body replied. Written questions (preguntas parlamentarias) are
+   not a Chamber of Deputies instrument in the Gaceta's day issues.
+
+3. SEAT CHANGES (mx_seat_events): the Proyecto de Acta of the previous
+   sitting narrates a deputy's oath on taking a seat mid-term ("el ciudadano
+   X, diputado electo en el primer distrito electoral del estado de
+   Chihuahua, ... rinde protesta de ley y entra en funciones"), a leave
+   ("oficio de la diputada X, del Partido Y, por el que solicita licencia
+   ..., a partir del 30 de diciembre del año en curso") and a return ("... por
+   la que informa su reincorporación a sus actividades legislativas, a
+   partir del 25 de febrero"). Names are matched to mx_members on the same
+   words in any order (SITL prints surnames first). These are the only DATED
+   seat changes the Chamber publishes: SITL's curricula carry none.
+   src/member_service.from_mx_store reads the oaths as day-precision starts.
+
+4. PROFILES (mx_profiles, --profiles, every PROFILE_DAYS): each sitting
+   deputy's SITL curricula (sitl.diputados.gob.mx/LXVI_leg/curricula.php?
+   dipt=N): principio de elección, entidad, distrito, curul, suplente and
+   commissions with the post held. One request a deputy (499) at SITL's one
+   a second, within its own budget, resumed oldest-read first. Not stored:
+   birth date, telephone and e-mail.
+
+Built and tested on the day issues archived by the 21 October 2026 run
+(data/raw, mx-reservas_gaceta-*) and Wayback copies of an orden del día
+(2 December 2025), a proposiciones page (23 April 2025, III-2) and a
+curricula page (dipt 102, 19 February 2026). UNMEASURED live from here:
+the first runner run says what it read in its 'mx-gaceta:' lines.
+
+ONE WRITER AT A TIME on data/parl-monitor.db. Exit 3: stored what it could
+and recorded gaps.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import hashlib
+import html
+import json
+import os
+import re
+import ssl
+import sys
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import agenda, chamber_store as cs, db, drain, mx_store  # noqa: E402
+from src.agendas import mx as mxa  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+
+FEED = "mx-gaceta"
+CC = "mx"
+LEGISLATURE = 66
+BASE = mxa.BASE
+SITL = "https://sitl.diputados.gob.mx/LXVI_leg/"
+EXTRA_CA = os.path.join(ROOT, "config", "mx-ca-intermediates.pem")
+HOST_DELAY = 1.0
+PROFILE_DAYS = 28
+PROFILE_BUDGET_S = 600.0
+# THE PROPOSICIONES BACKLOG (13 November 2026, thread "Restore Mexico speeches
+# and questions"): the walk reads the last LOOKBACK_DAYS of issues only, so
+# the store held 13 proposiciones, all from 14 October on. After the walk, the
+# older day issues of the LXVI (from LXVI_FROM) are read newest first, on
+# their own clock, each day once: a day with no issue (404) or no Anexo III is
+# recorded in mx_record_reads too, so it is never asked again.
+LXVI_FROM = "2024-09-01"
+BACKLOG_BUDGET_S = 900.0
+
+NUMBER_WORDS = {
+    "uno": 1, "primero": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7,
+    "ocho": 8, "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14,
+    "quince": 15, "dieciséis": 16, "dieciseis": 16, "diecisiete": 17, "dieciocho": 18,
+    "diecinueve": 19, "veinte": 20, "veintiuno": 21, "veintiún": 21, "veintidós": 22,
+    "veintidos": 22, "veintitrés": 23, "veintitres": 23, "veinticuatro": 24,
+    "veinticinco": 25, "veintiséis": 26, "veintiseis": 26, "veintisiete": 27,
+    "veintiocho": 28, "veintinueve": 29, "treinta": 30, "treinta y uno": 31}
+
+
+def make_client(raw_dir=None):
+    ctx = ssl.create_default_context()
+    if os.path.exists(EXTRA_CA):
+        ctx.load_verify_locations(cafile=EXTRA_CA)
+    opener = urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx))
+    client = guard(HttpClient(raw_dir or os.path.join(ROOT, "data", "raw"), opener=opener), FEED)
+    for host in ("sitl.diputados.gob.mx", "gaceta.diputados.gob.mx"):
+        client.set_host_throttle(host, HOST_DELAY)
+    return client
+
+
+def fold(text):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", text or "")
+                   if unicodedata.category(c) != "Mn").lower()
+
+
+def name_key(name):
+    """The words of a name in any order: SITL prints 'Villegas Canché Freyda
+    Marybel', the acta 'Freyda Marybel Villegas Canché'."""
+    return " ".join(sorted(w for w in re.split(r"[^a-z]+", fold(name)) if len(w) > 1))
+
+
+def members_by_name(conn):
+    out = {}
+    try:
+        rows = conn.execute("SELECT member_key, name FROM mx_members WHERE legislature = ?",
+                            (LEGISLATURE,)).fetchall()
+    except Exception:                               # noqa: BLE001
+        return out
+    for key, name in rows:
+        k = name_key(name)
+        out[k] = None if k in out else key
+    return out
+
+
+def spoken_date(text, year):
+    """'25 de febrero', 'diez de abril', 'quince de septiembre' (+ year) -> ISO."""
+    m = re.search(r"\b(\d{1,2}|[a-záéíóúñ]+(?: y uno)?)\s+de\s+([a-záéíóú]+)", (text or "").lower())
+    if not m:
+        return None
+    day = m.group(1)
+    day = int(day) if day.isdigit() else NUMBER_WORDS.get(day)
+    month = mxa.MONTHS.get(fold(m.group(2)))
+    if not day or not month or not year:
+        return None
+    try:
+        return datetime.date(int(year), month, day).isoformat()
+    except ValueError:
+        return None
+
+
+# --- proposiciones --------------------------------------------------------------------
+
+PRESENTER = re.compile(
+    r",\s*(?:a cargo|suscrita|presentada)\s+(?:de la|del|de los|de las|por la|por el|por las|por los|por)\s+"
+    r"(.+?)(?:,\s*(?:del|de)\s+(?:Grupo Parlamentario|Partido)\s+(?:del?\s+)?(.+?))?\.?\s*$", re.S)
+
+
+def proposiciones(page, date, url):
+    """[{n, title, text, asker, party, url}] of one Anexo III page (or a III-k
+    page): the index lines are the titles, the blocks the texts."""
+    index = {int(n): mxa.text_of(t) for n, t in re.findall(
+        r'class="Indice" href="#Proposicion(\d+)">(.*?)</a>', page or "", re.S)}
+    blocks = mxa._blocks(page, ("Proposicion",))
+    out = []
+    for n, title in sorted(index.items()):
+        m = PRESENTER.search(title)
+        asker = party = None
+        if m:
+            asker = re.sub(r"^(?:las? |los? )?(?:diputad[oa]s?|dip\.)\s+", "", m.group(1).strip(),
+                           flags=re.I)
+            party = (m.group(2) or "").strip().rstrip(".") or None
+        text = mxa.text_of(blocks.get(("Proposicion", n), ""))
+        out.append({"n": n, "title": title, "text": text, "asker": asker, "party": party,
+                    "url": "{0}#Proposicion{1}".format(url, n), "date": date})
+    return out
+
+
+def sub_pages(page):
+    """The per-group pages an Anexo III lists: [(code, href, title)]."""
+    return [(c, h, t) for c, h, t in mxa.anexos(page) if re.match(r"III-\d+$", c)
+            and h.endswith(".html")]
+
+
+def read_proposiciones(run, client, issues, wl=None):
+    """Every issue's Anexo III, its group pages, each proposición classified."""
+    for iso, (url, page) in sorted(issues.items()):
+        third = [(c, h) for c, h, _t in mxa.anexos(page) if c == "III"]
+        if not third:
+            continue
+        doc_id = "prop/{0}".format(iso)
+        if not run.dry_run and cs.read_state(run.conn, CC, doc_id)[1] == "read" and iso < run.today:
+            cs.seen(run.conn, CC, doc_id, run.today)
+            continue
+        href = third[0][1]
+        if not href.endswith(".html"):
+            run.gap("proposiciones of {0}: Anexo III is not a page ({1})".format(iso, href[-30:]))
+            continue
+        pages = []
+        try:
+            ipage = mxa.decode(client.get_bytes(BASE + href, FEED, "gaceta-{0}-III".format(iso)))
+        except FetchError as exc:
+            run.gap("proposiciones of {0} unreadable: {1}".format(iso, str(exc)[:100]))
+            continue
+        pages.append((BASE + href, ipage))
+        for code, sub, _t in sub_pages(ipage):
+            if run.out_of_time("proposiciones pages", len(pages)):
+                break
+            try:
+                pages.append((BASE + sub, mxa.decode(client.get_bytes(
+                    BASE + sub, FEED, "gaceta-{0}-{1}".format(iso, code)))))
+            except FetchError as exc:
+                run.gap("proposiciones {0} of {1} unreadable: {2}".format(code, iso, str(exc)[:100]))
+        n = matched = chars = 0
+        for purl, p in pages:
+            for prop in proposiciones(p, iso, purl):
+                n += 1
+                chars += len(prop["text"])
+                m = cs.classify_question(run.taxes, prop["title"], prop["text"][:cs.QUESTION_TEXT_CAP])
+                if not m:
+                    continue
+                matched += 1
+                anchor = purl.rsplit("/", 1)[-1].replace(".html", "")
+                run.question({"question_id": "{0}/prop/{1}#{2}".format(LEGISLATURE, anchor, prop["n"]),
+                              "kind": "proposicion", "date": iso, "title": prop["title"],
+                              "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
+                              "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
+        status = "partial" if run.stopped else "read"
+        run.read(doc_id, "questions", iso, "Anexo III", n, matched, chars, status)
+        run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
+                .format(iso, n, len(pages), matched))
+
+
+def read_backlog(run, client, budget, floor=LXVI_FROM):
+    """Proposiciones of the day issues older than the walk, newest first, back
+    to floor, until budget runs out. Returns the days asked."""
+    if run.stopped:
+        return 0
+    main_budget, run.budget = run.budget, budget
+    day = datetime.date.fromisoformat(run.today) - datetime.timedelta(days=mxa.LOOKBACK_DAYS + 1)
+    asked = 0
+    try:
+        while day.isoformat() >= floor:
+            iso = day.isoformat()
+            day -= datetime.timedelta(days=1)
+            doc_id = "prop/{0}".format(iso)
+            if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+                continue
+            if run.out_of_time("older Gaceta issues", asked):
+                break
+            asked += 1
+            url = mxa.day_url(iso)
+            try:
+                page = mxa.decode(client.get_bytes(url, FEED, "gaceta-{0}".format(iso)))
+            except FetchError as exc:
+                if cs.not_found(exc):
+                    run.read(doc_id, "questions", iso, "no issue", 0, 0, 0)
+                else:
+                    run.gap("Gaceta issue of {0} unreadable: {1}".format(iso, str(exc)[:100]))
+                continue
+            if not [c for c, _h, _t in mxa.anexos(page) if c == "III"]:
+                run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page))
+                continue
+            read_proposiciones(run, client, {iso: (url, page)})
+    finally:
+        run.budget = main_budget
+    return asked
+
+
+# --- seat changes from the Proyecto de Acta --------------------------------------------
+
+PROTESTA = re.compile(
+    r"(?:el|la) ciudadan[oa] ([A-ZÁÉÍÓÚÑ][^,]{3,80}?), (?:(?:diputad[oa] )?(?:federal, )?"
+    r"elect[oa] en (?:el |la )?([^,]{3,120}?)), designa una comisi[óo]n de cortes[íi]a.{0,300}?"
+    r"rinde protesta de ley y entra en funciones", re.I | re.S)
+LICENCIA = re.compile(
+    r"(?:oficio|comunicaci[óo]n) (?:de la|del) diputad[oa] ([A-ZÁÉÍÓÚÑ][^,]{3,80}?), (?:de |del )"
+    r"([^,]{2,60}?), por (?:el|la) que solicita licencia(.{0,300}?)a partir del? ([^.;]{3,60})",
+    re.I | re.S)
+REINCORPORA = re.compile(
+    r"(?:de la|del) diputad[oa] ([A-ZÁÉÍÓÚÑ][^,]{3,80}?), (?:de |del )([^,]{2,60}?), por la que "
+    r"informa su reincorporaci[óo]n a sus actividades legislativas, a partir del? ([^.;]{3,60})",
+    re.I | re.S)
+REINCORPORAN = re.compile(
+    r"informan la reincorporaci[óo]n a sus actividades legislativas, (?:ambos |todos )?a partir "
+    r"del? ([^:]{3,60}?):(.*?)(?:\.\s|$)", re.I | re.S)
+LISTED = re.compile(r"•\s*([A-ZÁÉÍÓÚÑ][^,•]{3,80}?), (?:de |del )([^;•.]{2,60}?)(?:;| y\b|\.|$)")
+
+
+def actas(page):
+    """[(sitting ISO, text)] of the issue's Proyecto(s) de Acta."""
+    out = []
+    for (_k, _n), block in sorted(mxa._blocks(page, ("ProyectodeActa",)).items()):
+        text = mxa.text_of(block)
+        m = re.search(r"celebrada el\s+" + mxa.WEEKDAY + r"\s+(\d{1,2}\s+de\s+[a-záéíóú]+\s+de\s+\d{4})",
+                      text, re.I)
+        sitting = mxa.spanish_date(m.group(1)) if m else None
+        if sitting:
+            out.append((sitting, text))
+    return out
+
+
+def seat_events(page, url):
+    """[{name, party, event, effective, sitting, seat, text, url}] narrated by
+    the issue's actas."""
+    out = []
+    for sitting, text in actas(page):
+        year = sitting[:4]
+        for m in PROTESTA.finditer(text):
+            out.append({"name": m.group(1).strip(), "party": None, "event": "protesta",
+                        "effective": sitting, "sitting": sitting, "seat": m.group(2).strip(),
+                        "text": m.group(0)})
+        for m in LICENCIA.finditer(text):
+            seat = re.search(r"como diputad[oa] electa? en (?:el |la )?(.+?),\s*$", m.group(3) or "")
+            out.append({"name": m.group(1).strip(), "party": m.group(2).strip(),
+                        "event": "licencia", "effective": spoken_date(m.group(4), year),
+                        "sitting": sitting, "seat": seat.group(1) if seat else None,
+                        "text": m.group(0)})
+        for m in REINCORPORA.finditer(text):
+            out.append({"name": m.group(1).strip(), "party": m.group(2).strip(),
+                        "event": "reincorporacion", "effective": spoken_date(m.group(3), year),
+                        "sitting": sitting, "seat": None, "text": m.group(0)})
+        for m in REINCORPORAN.finditer(text):
+            when = spoken_date(m.group(1), year)
+            for who, party in LISTED.findall(m.group(2)):
+                out.append({"name": who.strip(), "party": party.strip(),
+                            "event": "reincorporacion", "effective": when, "sitting": sitting,
+                            "seat": None, "text": m.group(0)[:600]})
+    for e in out:
+        e["url"] = url
+        e["text"] = re.sub(r"\s+", " ", e["text"]).strip()[:800]
+    return out
+
+
+def store_seat_events(conn, events, members, today):
+    n = 0
+    for e in events:
+        key = hashlib.sha1("{0}|{1}|{2}".format(name_key(e["name"]), e["event"], e["effective"] or
+                                                e["sitting"]).encode("utf-8")).hexdigest()[:16]
+        conn.execute(
+            "INSERT INTO mx_seat_events (event_key, legislature, member_key, name, party, event, "
+            "effective, sitting, seat, text, url, first_seen, last_seen) VALUES "
+            "(?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(event_key) DO UPDATE SET "
+            "member_key=COALESCE(excluded.member_key, mx_seat_events.member_key), "
+            "last_seen=excluded.last_seen",
+            (key, LEGISLATURE, members.get(name_key(e["name"])), e["name"], e["party"], e["event"],
+             e["effective"], e["sitting"], e["seat"], e["text"], e["url"], today, today))
+        n += 1
+    return n
+
+
+# --- SITL curricula --------------------------------------------------------------------
+
+def curricula(page):
+    """The curricula's public fields: principio, entidad, distrito, curul,
+    suplente and the commissions with the post held (from the commission
+    link's words: 'Justicia (Secretaría)')."""
+    t = page or ""
+
+    def field(label):
+        m = re.search(label + r"\s*:?\s*(?:</[a-z0-9]+>\s*)*<b>\s*(.*?)\s*</b>", t, re.I | re.S)
+        return mxa.text_of(m.group(1)) or None if m else None
+
+    comms = []
+    for comt, words in re.findall(r'integrantes_de_comision\w*\.php\?comt=(\d+)"[^>]*>(.*?)</a>', t, re.S):
+        w = mxa.text_of(words).replace("\xad", "")
+        m = re.match(r"(.+?)\s*\(([^)]+)\)\s*$", w)
+        comms.append({"name": (m.group(1) if m else w).strip(), "role": m.group(2).strip() if m else None,
+                      "comt": int(comt)})
+    return {"principio": field(r"Principio de elecci(?:&oacute;|ó)n"), "entidad": field("Entidad"),
+            "distrito": field("Distrito") or field(r"Circunscripci(?:&oacute;|ó)n"),
+            "curul": field("Curul"), "suplente": field("Suplente"), "commissions": comms}
+
+
+def profiles_due(conn, today, days=PROFILE_DAYS):
+    row = conn.execute("SELECT MAX(read_on) FROM mx_profiles").fetchone()
+    if not row or not row[0]:
+        return True
+    return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(row[0][:10])).days >= days
+
+
+def read_profiles(conn, client, today, budget, dry_run=False, log=print):
+    """Each sitting deputy's curricula, oldest-read first, within `budget`.
+    Returns (read, listed, gaps)."""
+    rows = conn.execute(
+        "SELECT m.member_key, m.dipt FROM mx_members m LEFT JOIN mx_profiles p "
+        "ON p.member_key = m.member_key WHERE m.legislature = ? "
+        "AND m.last_seen = (SELECT MAX(last_seen) FROM mx_members WHERE legislature = ?) "
+        "ORDER BY COALESCE(p.read_on, ''), m.dipt", (LEGISLATURE, LEGISLATURE)).fetchall()
+    read, gaps = 0, []
+    for key, dipt in rows:
+        if budget.exhausted():
+            log(budget.disclose("curricula", read))
+            break
+        url = "{0}curricula.php?dipt={1}".format(SITL, dipt)
+        try:
+            raw = client.get_bytes(url, FEED, "sitl-curricula-{0}".format(dipt))
+        except FetchError as exc:
+            gaps.append("curricula of {0} unreadable: {1}".format(key, str(exc)[:80]))
+            if len(gaps) >= 3:
+                break
+            continue
+        try:
+            page = raw.decode("utf-8")
+        except UnicodeDecodeError:
+            page = raw.decode("cp1252", errors="replace")
+        got = curricula(page)
+        if not any(got[k] for k in ("principio", "entidad", "curul")):
+            gaps.append("curricula of {0} carried none of its fields (layout changed?)".format(key))
+            if len(gaps) >= 3:
+                break
+            continue
+        read += 1
+        if not dry_run:
+            conn.execute(
+                "INSERT INTO mx_profiles (member_key, principio, entidad, distrito, curul, suplente, "
+                "commissions, url, read_on, first_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "
+                "ON CONFLICT(member_key) DO UPDATE SET principio=excluded.principio, "
+                "entidad=excluded.entidad, distrito=excluded.distrito, curul=excluded.curul, "
+                "suplente=excluded.suplente, commissions=excluded.commissions, url=excluded.url, "
+                "read_on=excluded.read_on",
+                (key, got["principio"], got["entidad"], got["distrito"], got["curul"],
+                 got["suplente"], json.dumps(got["commissions"], ensure_ascii=False), url, today,
+                 today))
+            if read % 25 == 0:
+                conn.commit()
+    if not dry_run:
+        conn.commit()
+    return read, len(rows), gaps
+
+
+# --- the run ---------------------------------------------------------------------------
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
+    ap.add_argument("--budget-seconds", type=float, default=300.0,
+                    help="for the Gaceta walk and the proposiciones")
+    ap.add_argument("--profiles", action="store_true",
+                    help="also SITL curricula, when {0} days have passed".format(PROFILE_DAYS))
+    ap.add_argument("--profile-budget-seconds", type=float, default=PROFILE_BUDGET_S)
+    ap.add_argument("--backlog-seconds", type=float, default=BACKLOG_BUDGET_S,
+                    help="for the older issues' proposiciones, back to {0} (0: none)".format(LXVI_FROM))
+    ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
+    args = ap.parse_args(argv)
+    today = datetime.date.today().isoformat()
+    conn = db.init_db(db.connect(args.db))
+    mx_store.ensure_schema(conn)
+    cs.ensure_schema(conn, (CC,))
+    client = make_client(args.raw_dir)
+    run = cs.Run(CC, conn, client, today, today, drain.Budget(args.budget_seconds),
+                 cs.load_taxonomies(CC), dry_run=args.dry_run)
+    # 1. The agenda (and the walk every other reader uses).
+    if args.dry_run:
+        got = mxa.fetch(client, today, agenda.FETCH_DAYS)
+        for g in got.gaps:
+            run.gap("agenda: " + g)
+        print("mx-gaceta: agenda {0} point(s), reaching {1} (dry run)".format(
+            len(got.points), got.horizon or "no dated point ahead"))
+    else:
+        n_pts, n_ground, n_gaps = agenda.collect(conn, CC, client, today, mod=mxa)
+        run.gaps += n_gaps
+        print("mx-gaceta: agenda {0} point(s), {1} on our ground".format(n_pts, n_ground))
+    issues = dict(mxa.ISSUES)
+    # 2. Proposiciones.
+    read_proposiciones(run, client, issues)
+    # 2b. The older issues' proposiciones, on their own clock.
+    if args.backlog_seconds > 0:
+        before = run.questions
+        asked = read_backlog(run, client, drain.Budget(args.backlog_seconds))
+        print("mx-gaceta: backlog: {0} older day(s) asked back to {1}, {2} proposición(es) on our "
+              "ground".format(asked, LXVI_FROM, run.questions - before))
+    # 3. Seat changes.
+    members = members_by_name(conn)
+    events = []
+    for iso, (url, page) in sorted(issues.items()):
+        events += seat_events(page, url)
+    if not args.dry_run:
+        store_seat_events(conn, events, members, today)
+        conn.commit()
+    matched = sum(1 for e in events if members.get(name_key(e["name"])))
+    print("mx-gaceta: {0} seat change(s) in the actas ({1} protesta, {2} licencia, {3} "
+          "reincorporación), {4} matched to a deputy".format(
+              len(events), sum(e["event"] == "protesta" for e in events),
+              sum(e["event"] == "licencia" for e in events),
+              sum(e["event"] == "reincorporacion" for e in events), matched))
+    # 4. Profiles, when due.
+    if args.profiles:
+        if profiles_due(conn, today):
+            got, listed, pgaps = read_profiles(conn, client, today,
+                                               drain.Budget(args.profile_budget_seconds),
+                                               args.dry_run)
+            for g in pgaps:
+                run.gap(g)
+            print("mx-gaceta: {0} of {1} curricula read{2}".format(
+                got, listed, "; the rest next run" if got < listed else ""))
+        else:
+            print("mx-gaceta: curricula read within {0} days; not due".format(PROFILE_DAYS))
+    print("mx-gaceta: {0} Gaceta issue(s), {1} proposición(es) on our ground{2}; {3} gap(s){4}."
+          .format(len(issues), run.questions, " (dry run, nothing stored)" if args.dry_run else "",
+                  run.gaps, "; stopped by the time budget, the rest next run" if run.stopped else ""))
+    if not args.dry_run:
+        if not run.gaps:
+            cs.stamp(conn, cs.heartbeat(CC), today, "step heartbeat: tools/mx_gaceta.py")
+        conn.commit()
+    conn.close()
+    if run.gaps:
+        return 3 if (issues or run.questions) else 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

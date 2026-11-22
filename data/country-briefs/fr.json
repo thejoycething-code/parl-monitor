@@ -1,25 +1,91 @@
 {
  "fr-autoriser-le-diagnostic-preimplantatoire-des-ane-dlr5l17n55079": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4fdf57f76b68ecd71ba7f50964e578f6b055405e70a9bf002a100d7ce5d9cf74",
+  "content": "0917c5abbed39fdf89cbfcf4683cc76779825a75beaf6b9290a8bb15974affe9",
   "generated": "2026-10-17",
   "key": "DLR5L17N55079",
   "ready": false,
-  "sha": "cbe28bc18fad8738ea89dcb81b78ef993eab0db0da64210f61331c6a9a661b87",
+  "sha": "fa7b91cabc85f9508013062003681ab1a5dc71db09668be6335a42b23c33c05f",
   "title": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+ },
+ "fr-discussion-de-la-proposition-de-loi-visant-a-aut-ruanr5l17s2027ids31104pt53673": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ff208ecbdebd882c189e419e9aa54110c9b7e6720fd1c900597d56a9785106aa",
+  "generated": "2026-11-21",
+  "key": "RUANR5L17S2027IDS31104PT53673",
+  "ready": false,
+  "sha": "efe0cb5127fd6750e34af0c95378b38af679decf49205e8e42ec282f021a55bf",
+  "title": "Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+ },
+ "fr-examen-de-la-proposition-de-loi-visant-a-autoris-ruanr5l17s2027idc461671": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "541f7585ebee352cb26ddab477ceebf4407c958ef3bedce2b934501d0d4b8e63",
+  "generated": "2026-11-21",
+  "key": "RUANR5L17S2027IDC461671",
+  "ready": false,
+  "sha": "e15cdf697dad4c67609276503daa19af7612049b96d6b77ebdeaf36198b4c8ee",
+  "title": "examen de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation (n° 3314) (Mme Constance de Pélichy, rapporteure) ;"
  },
  "fr-examen-du-texte-ruanr5l17s2027idc461417pt37880": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1e17b07151a13134f8a2c165fe0f666ad98168bebb8257808c305b7cb9b1526c",
+  "content": "cdcf9da462fec3fc7e5fefc6fba8fb2212fd34bf8e1cc1bd62e18cb63692c84c",
   "generated": "2026-10-17",
   "key": "RUANR5L17S2027IDC461417PT37880",
   "ready": false,
-  "sha": "fc283bdd62c7dffdadb7ebf5e195020f5cbefcb4bbb7d243b4e393de9019d319",
+  "sha": "4146d73c89dc94f58d56ee13b12e683aa59e0f36c3cf36a3cf4ad305e4e8207b",
   "title": "Examen du texte"
+ },
+ "fr-examen-du-texte-ruanr5l17s2027idc461514pt37961": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "af32ea38b84ba12471bc46e0e986441daf1bb96201b9d8b6b7f265db01c1630a",
+  "generated": "2026-11-14",
+  "key": "RUANR5L17S2027IDC461514PT37961",
+  "ready": false,
+  "sha": "a91360cab09c8642dd78b2808fe1d4932ffbe1aefbe26e339a5fe47ffeb81d30",
+  "title": "Examen du texte"
+ },
+ "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-30 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "9922b96b80ab3052d0a4411df9ce2553bf5ace2725f22447841228d6720c023f",
+  "generated": "2026-10-21",
+  "key": "DLR5L17N55124",
+  "ready": false,
+  "sha": "63831139cbfbf855639cae8d64e4b99f66a577bfdeba9932c4ecfca7c5bb6886",
+  "title": "La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans"
+ },
+ "fr-necessite-pour-l-union-europeenne-de-se-doter-d-ruanr5l17s2027idc461513": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "6f31b35670156dc008d1f230d15d759dd0f6cdcb96a675c7877e4fae9f40048c",
+  "generated": "2026-11-07",
+  "key": "RUANR5L17S2027IDC461513",
+  "ready": false,
+  "sha": "2b41aae463eb0d90d9ac2c2eb8ad3385a6e1e3b0fc8ba6cca6cec4e361935234",
+  "title": "nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (n° 3355) : examen de la proposition de résolution européenne (Mme Constance Le Grip, rapporteure) ;"
  },
  "fr-nomination-de-rapporteur-ruanr5l17s2027idc461260pt37876": {
   "changelog": [
@@ -32,51 +98,113 @@
   "sha": "d2dff91df2049d1543ef8fc351ff1bf82d3c905412c356feef07dbb56ffac977",
   "title": "Nomination de rapporteur"
  },
+ "fr-nomination-de-rapporteurs-sur-ruanr5l17s2027idc461548": {
+  "changelog": [
+   "2026-11-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "df5f0a279042c2c9f6ca6e1482157f79494824e15d3c2f67518189265d357def",
+  "generated": "2026-11-14",
+  "key": "RUANR5L17S2027IDC461548",
+  "ready": false,
+  "sha": "446bef10892a0a1a033469689aec16ab9017beb1a78aad512a06dfd80c0dad97",
+  "title": "nomination de rapporteurs sur :"
+ },
  "fr-proposition-de-loi-visant-a-faciliter-l-acces-a-dlr5l17n55063": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "322b778863462d52c5c0567f7cd6a2ab04ad3f7bbc8dec703b719497a366efae",
+  "content": "c671ab5bec96876662cc3244f6b8198e82977aba2428e83094b2861164d69f5e",
   "generated": "2026-10-17",
   "key": "DLR5L17N55063",
   "ready": false,
-  "sha": "737049a57ca3bf6abef4ae1ee5d7e0f50db17ccd5bcc407546b9a1fe6bb59af3",
+  "sha": "7f84727d6a0feb100154fb775b559b1cfb567ad0157b4fae3289c03eddde0894",
   "title": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse"
+ },
+ "fr-proposition-de-resolution-en-application-de-l-ar-sen-ppr26-137": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "f93adc5996ff0883d77dbe0c196678b51b0497e88c9624a3ef5f96ce35ad117c",
+  "generated": "2026-11-07",
+  "key": "SEN-ppr26-137",
+  "ready": false,
+  "sha": "914246e8b5fdb66c7c4569a27cf481797ebd31d645540c4a57f0bbc5faf8cfc2",
+  "title": "proposition de résolution en application de l'article 34-1 de la Constitution, visant à lutter contre la banalisation des discours de haine dans le débat public"
  },
  "fr-proteger-les-mineurs-contre-les-dangers-des-rese-dlr5l17n54708": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-17 tools/country_briefs.py refreshed by the builder"
+   "2026-10-17 tools/country_briefs.py refreshed by the builder",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a39c3e12197b8681ad102db97dd4fb4ae509b143290dd620f1aa3a79f9804466",
+  "content": "52246cf79014e05b209bc6bf954f1f614ebc2ada3af31e25900b9d955cef2b59",
   "generated": "2026-10-10",
   "key": "DLR5L17N54708",
   "ready": false,
-  "sha": "f52108878b171debb13403bd972955e2119c12bc9b58b831fa80dc7f3d2d6643",
+  "sha": "314faea21509312ad9ebb11a7b2663b73b702ad887a5a93d6fc6ddce6cb24107",
   "title": "Protéger les mineurs contre les dangers des réseaux sociaux"
  },
  "fr-rapport-d-information-depose-en-application-de-l-dlr5l17n55019": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-17 tools/country_briefs.py refreshed by the builder"
+   "2026-10-17 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3da126b3ab81ac724e643869bf7484047d3258c701fe54db7d85caaf6b747fc8",
+  "content": "a4d063a7463925f28bb6fee5984de051fadbf38ba6b1f596a32f322d40eb6e13",
   "generated": "2026-10-10",
   "key": "DLR5L17N55019",
   "ready": false,
-  "sha": "02c809c11035e538f419791c8fd815bcd356b624f76c1fd5a7321895e7ea28b8",
+  "sha": "44ae78e22ca5d5fa6f123b554beea72145da0707f112d53bd7e258a6841ee573",
   "title": "Rapport d'information déposé en application de l'article 145 du règlement, par la commission des affaires culturelles et de l'éducation, en conclusion des travaux d'une mission d'information sur l’instruction en famille"
  },
  "fr-supprimer-la-clause-de-conscience-specifique-en-dlr5l17n54992": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-17 tools/country_briefs.py refreshed by the builder"
+   "2026-10-17 tools/country_briefs.py refreshed by the builder",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder",
+   "2026-11-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "209a2e310f1677fa8a9c26913bcc38e17321e22b38352490ad9ac4e56d60b907",
+  "content": "0b19145e8fc8674722e96d118d8e22aa4e8b8ed0472050ae227f90435040a97b",
   "generated": "2026-10-10",
   "key": "DLR5L17N54992",
   "ready": false,
-  "sha": "35c2e40cc715e810ae14175df6e663e5c08374c2b6dba1ae2f894deddfd95c1b",
+  "sha": "91ee1dfad94f7de6b785e751f8fd0ab5b6d4a5b28248ca327b9e0cbf5a8c52a9",
   "title": "Supprimer la clause de conscience spécifique en matière d’interruption volontaire de grossesse"
+ },
+ "fr-table-ronde-de-representants-des-rectorats-ruanr5l17s2027idc461771": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "9c1cf45098f45ca9ba0a3ad5184773cdcb22d06e7712e09bd1f2d22ccdcdec28",
+  "generated": "2026-11-21",
+  "key": "RUANR5L17S2027IDC461771",
+  "ready": false,
+  "sha": "471dbe0f055b9852f55b5847697cc9e248670b1dc30116270a5ff4a524afe9b2",
+  "title": "table ronde de représentants des rectorats :"
+ },
+ "fr-table-ronde-non-ouverte-a-la-presse-de-la-repons-ruanr5l17s2027idc461618": {
+  "changelog": [
+   "2026-11-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "744ac149514f5dba68b8ff619a497448fe46fb90f8c306e743f9df6941f38e9f",
+  "generated": "2026-11-21",
+  "key": "RUANR5L17S2027IDC461618",
+  "ready": false,
+  "sha": "51133bddd8f99c36b9752753ce389c3904fe38463b62097398e06aedc76b7914",
+  "title": "Table ronde, non ouverte à la presse, de la réponse de l'État avec les organismes SDFE, OFAC / PHAROS, le Pôle national de lutte contre la haine en ligne, la DILCRAH, le ministère de l'Éducation nationale, l'Arcom, la CNIL réunissant les personnalités suivantes :"
  }
 }

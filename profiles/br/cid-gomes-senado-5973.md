@@ -1,6 +1,6 @@
 # Cid Gomes
 
-Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PSB; latest seen in the member list
 - **Constituency or region:** CE
@@ -15,26 +15,36 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 Party spells, as the source dates them: PDT (1 January 2019 to 4 February 2024); PSB (5 February 2024 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PDT (first 8 February 2023, last 20 December 2023); PSB (first 20 February 2024, last 15 October 2026).
+- Recorded at votes in the store: PDT (first 26 February 2019, last 20 December 2023); PSB (first 20 February 2024, last 3 November 2026).
 
-## Votes on our ground (7)
+## Votes on our ground (13)
 
-Recorded positions (7): “AP” 2, “P-NRV” 2, “Sim” 2, “Não” 1.
-By area (every vote): sex-based rights: “AP” 1; free speech and civil liberties: “AP” 1; gambling and betting: “P-NRV” 2, “Sim” 2, “Não” 1.
+Recorded positions (13): “P-NRV” 4, “AP” 3, “Sim” 3, “Não” 2, “NCom” 1.
+By area (every vote): abortion: “AP” 1, “Não” 1; sex-based rights: “AP” 1; free speech and civil liberties: “P-NRV” 2, “AP” 1, “Sim” 1; religious freedom: “AP” 1, “NCom” 1, “Sim” 1; marriage and family: “AP” 1, “Não” 1; gambling and betting: “P-NRV” 2, “Não” 1, “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Mar 2026 | AP | PSB (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, tier 2 |
-| 17 Dec 2025 | Sim | PSB (at the vote) | [Votação nominal do Art. 7º do Projeto de Lei Complementar nº 128, de 2025, destacado.; on: PLP 128/2025: Dispõe sobre a redução e os critér…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 17 Dec 2025 | Sim | PSB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 128, de 2025, nos termos do parecer, ressalvado o destaque.; on: PLP 128/2025: Dispõe sob…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
+| 24 Mar 2026 | AP | PSB (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
+| 17 Dec 2025 | Sim | PSB (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | AP | PSB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
-| 12 Dec 2023 | P-NRV | PDT (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica deno…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 12 Dec 2023 | Não | PDT (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica deno…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 12 Dec 2023 | P-NRV | PDT (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica deno…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 12 Dec 2023 | P-NRV | PDT (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 12 Dec 2023 | Não | PDT (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
+| 12 Dec 2023 | P-NRV | PDT (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 1 |
+| 20 Jun 2023 | Não | PDT (at the vote) | [Votação nominal da Emenda nº 131 à Medida Provisória nº 1.165, de 2023, destacada.; on: MPV 1165/2023: Institui a Estratégia Nacional de Fo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
+| 31 Aug 2022 | AP | PDT (at the vote) | [Votação nominal do Parágrafo único do art. 5º do Projeto de Lei de Conversão nº 23, de 2022, destacado.; on: MPV 1116/2022: Institui o Prog…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
+| 16 Nov 2021 | Sim | PDT (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 134, de 2019, nos termos do Parecer.; on: PLP 134/2019: Estabelece as condições legais re…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
+| 30 Jun 2020 | P-NRV | PDT (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | P-NRV | PDT (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | Sim | PDT (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt amendment 153 to PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 4 Dec 2019 | NCom | PDT (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) | religious freedom, tier 1 |
 
 ## Notes
 

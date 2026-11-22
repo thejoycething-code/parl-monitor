@@ -37,6 +37,35 @@ agendas print the title without a link) keeps the printed name in
 `bill_named`, as text, and no key: nothing is joined on a title
 (CLAUDE.md). Every line's own text is classified too (own_areas).
 
+THE DÁIL'S ORDER PAPER AND ITS BUSINESS COMMITTEE (20 October 2026). The
+detailed schedule reaches about a week ahead. Two more reads go further, both
+the Dáil's own and keyless (dailbusinessapi.oir.ie's robots.txt is a 404, so
+robots.txt sets no rule; asked every run through the guard all the same):
+
+  * dailbusinessapi.oir.ie/api/v1/dailbusiness/items -- the JSON behind
+    dailbusiness.oir.ie, the Dáil's order paper app (the empty reply of 9
+    October was a recess). One request: `dailSchedule`, a day each for about
+    two weeks with `isSittingDay`, its sections (Leaders' Questions, Private
+    Members' Business, Government business ...) and their work items, which
+    print the Dáil's own bill number ("Defence (Amendment) Bill 2026 - Bill 63
+    of 26 - Second Stage": bill key 2026/63, the API's own number); and
+    `upcomingThursdayBusiness`, the Business Committee's Thursday-evening
+    slots about five weeks ahead (20 October 2026: 5, 12, 19 and 26 November),
+    which name a bill by its title only (kept in bill_named, never joined);
+  * the Business Committee report the reply links (a PDF on
+    proceduralsystem.blob.core.windows.net, about 1 MB, pypdf): read only for
+    the day the Dáil resumes after a recess ("the Dáil on its rising shall
+    adjourn until 2 p.m. on Tuesday, 3rd November 2026"), which the JSON does
+    not carry.
+
+These fill only what the detailed schedule leaves empty: an order paper day
+or a Thursday slot is stored for a Dáil date the page lists no business for,
+and the page wins wherever both print the day (it is re-read every run, so a
+slot the page later lists is replaced by the page's lines). The Seanad has no
+such app: its schedule is still the page's alone. The Dáil and Seanad sitting
+calendars (data.oireachtas.ie's provisional calendar of Dáil sittings is a
+colour-coded grid PDF whose day cells carry no text) are not read.
+
 Separation guarantee: writes ie_schedule, ie_schedule_days, the shared gaps
 table and its own source_runs heartbeat ('IE schedule'). ONE WRITER AT A
 TIME on the store.
@@ -63,6 +92,8 @@ import ie_rollcalls as roll  # noqa: E402
 FEED = "ie-schedule"
 HEARTBEAT = "IE schedule"
 PAGE_URL = "https://www.oireachtas.ie/en/detailed-schedule/"
+ORDER_PAPER = "https://dailbusinessapi.oir.ie/api/v1/dailbusiness/items"
+ORDER_PAPER_PAGE = "https://dailbusiness.oir.ie/"
 SITE = "https://www.oireachtas.ie"
 TAXONOMY = roll.TAXONOMY
 TABS = ("dail", "seanad", "committee")
@@ -162,6 +193,160 @@ def parse_page(markup):
     return out
 
 
+_BILL_NO = re.compile(r"\bBill (\d+) of (\d{2,4})\b")
+_ADJOURN = re.compile(r"adjourn until\s+(?:[\d.:]+\s*[ap]\.?m\.?\s+on\s+)?(\w+day),?\s+(\d{1,2})(?:st|nd|rd|th)?\s+"
+                      r"(\w+)\s+(\d{4})", re.I)
+
+
+def _utc_to_local(stamp):
+    """'2026-10-21T10:00:00.0000000Z' -> ('2026-10-21', '11:00') in Irish time."""
+    from zoneinfo import ZoneInfo
+    if not stamp:
+        return None, None
+    try:
+        t = datetime.datetime.fromisoformat(stamp[:19]).replace(tzinfo=datetime.timezone.utc)
+    except ValueError:
+        return stamp[:10] or None, None
+    local = t.astimezone(ZoneInfo(TZ))
+    return local.date().isoformat(), local.strftime("%H:%M")
+
+
+def _work_item(title, section=None, url=None):
+    """One order paper work item as parse_event's dict: the Dáil's own bill
+    number ('Bill 63 of 26') is the key; a title alone stays a name."""
+    text = text_of(title)
+    keys = []
+    for n, y in _BILL_NO.findall(text):
+        year = int(y) + 2000 if len(y) == 2 else int(y)
+        k = roll.bill_key(year, n)
+        if k not in keys:
+            keys.append(k)
+    named = []
+    if not keys:
+        # The title before its stage ("... (No. 2) Bill 2026 - Second Stage"),
+        # else any 'X Bill YYYY' in the line: a name, never a key.
+        head = text.split(" - ", 1)[0].strip()
+        named = [head] if re.search(r"\bBill,? \d{4}$", head) else list(
+            dict.fromkeys(m.strip(" -") for m in _NAMED.findall(text)))
+    line = "{0}: {1}".format(section, text) if section else text
+    return {"time": None, "text": line[:TEXT_CHARS], "committee": None, "url": url,
+            "bill_keys": keys, "bill_named": named}
+
+
+def parse_order_paper(payload):
+    """The Dáil order paper app's reply -> ({date: {"items", "note", "sitting"}},
+    [(date, item)] upcoming Thursday business, the Business Committee report's URL)."""
+    days, upcoming, report = {}, [], None
+    for day in (payload or {}).get("dailSchedule") or []:
+        head = day.get("dailScheduleDay") or {}
+        date = (head.get("scheduleDayDate") or "")[:10]
+        if not date:
+            continue
+        report = report or day.get("bcrReportFileUrl") or head.get("bcrReportFileUrl")
+        items = []
+        for sec in day.get("dailScheduleSections") or []:
+            _d, time = _utc_to_local(sec.get("businessDaySectionStartTime"))
+            title = text_of(sec.get("businessDaySectionTitleEng") or "")
+            works = sec.get("dailScheduleWorkItems") or []
+            for w in works:
+                it = _work_item(w.get("workItemTitleEng") or "", title, ORDER_PAPER_PAGE)
+                it["time"] = time
+                items.append(it)
+            if not works and title:
+                items.append({"time": time, "text": title[:TEXT_CHARS], "committee": None,
+                              "url": ORDER_PAPER_PAGE, "bill_keys": [], "bill_named": []})
+        days[date] = {"items": items if head.get("isSittingDay") else [], "note": None,
+                      "sitting": bool(head.get("isSittingDay"))}
+        for u in day.get("upcomingThursdayBusiness") or []:
+            when = (u.get("date") or "")[:10]
+            if when:
+                upcoming.append((when, _work_item(u.get("workItemTitleEng") or "",
+                                                  "Thursday evening business (Business Committee)",
+                                                  ORDER_PAPER_PAGE)))
+    seen, out = set(), []
+    for when, it in upcoming:
+        if (when, it["text"]) not in seen:
+            seen.add((when, it["text"]))
+            out.append((when, it))
+    return days, out, report
+
+
+def resumes_note(report_text):
+    """'Dáil Éireann resumes on Tuesday, 3 November 2026' from the Business
+    Committee report's adjournment, or None."""
+    m = _ADJOURN.search(" ".join((report_text or "").split()))
+    if not m:
+        return None
+    return "Dáil Éireann resumes on {0}, {1} {2} {3}".format(m.group(1).title(), int(m.group(2)),
+                                                            m.group(3).title(), m.group(4))
+
+
+def merge_order_paper(parsed, days, upcoming, note=None, today=None):
+    """Fill the Dáil dates the detailed schedule leaves empty (module
+    docstring). Returns (order paper days used, Thursday slots used)."""
+    dail = parsed.setdefault("dail", {})
+    used_days = used_slots = 0
+    for date, day in sorted(days.items()):
+        have = dail.get(date)
+        if have and have["items"]:
+            continue
+        if day["items"]:
+            dail[date] = {"items": day["items"], "note": (have or {}).get("note")}
+            used_days += 1
+        elif have is None and not day["sitting"]:
+            dail[date] = {"items": [], "note": note}
+    for when, it in upcoming:
+        if today and when <= today:
+            continue
+        have = dail.get(when)
+        if have and have["items"] and not have.get("slots"):
+            continue
+        if not have or not have["items"]:
+            have = dail[when] = {"items": [], "note": (have or {}).get("note"), "slots": True}
+        have["items"].append(it)
+        used_slots += 1
+    if note:
+        for date in sorted(dail):
+            if dail[date]["items"] or (today and date <= today):
+                continue
+            # A recess day the page still marks with the last resumption
+            # ("resumes on Tuesday, 20 October 2026", already past) takes the
+            # Business Committee's newer one.
+            old = re.search(r"(\d{1,2}) (\w+) (\d{4})", dail[date].get("note") or "")
+            try:
+                stale = old is None or datetime.datetime.strptime(" ".join(old.groups()), "%d %B %Y").date() \
+                    .isoformat() <= date
+            except ValueError:
+                stale = True
+            if stale:
+                dail[date]["note"] = note
+    return used_days, used_slots
+
+
+def read_order_paper(client, parsed, today, archive=True, log=print):
+    """Fetch and merge the order paper app and (in a recess) its report.
+    Returns gap lines ([] when it read)."""
+    try:
+        payload = client.get_json(ORDER_PAPER, FEED, "dail-order-paper", archive=archive)
+    except FetchError as exc:
+        return ["ie-schedule: the Dáil order paper app: {0}".format(str(exc)[:160])]
+    days, upcoming, report = parse_order_paper(payload)
+    note, gaps = None, []
+    if report and any(not d["sitting"] for d in days.values()):
+        try:
+            from src.member_registers import pdf_text
+            note = resumes_note(pdf_text(client.get_bytes(report, FEED, "dail-bcr", archive=archive)))
+        except (FetchError, ImportError, ValueError) as exc:
+            gaps.append("ie-schedule: the Business Committee report: {0}".format(str(exc)[:160]))
+    used_days, used_slots = merge_order_paper(parsed, days, upcoming, note, today)
+    log("ie-schedule: Dáil order paper: {0} day(s) ({1} sitting), {2} Thursday slot(s) ahead; "
+        "{3} day(s) and {4} slot(s) filled where the page listed nothing{5}".format(
+            len(days), sum(1 for d in days.values() if d["sitting"]),
+            sum(1 for w, _i in upcoming if w > today), used_days, used_slots,
+            "; " + note if note else ""))
+    return gaps
+
+
 def store(conn, parsed, today, tax=None, wl=None):
     """Upsert every line and day; lines no longer listed for a day re-read
     now are dropped (a schedule changes). Returns (days, items, ours)."""
@@ -240,6 +425,12 @@ def main():
             roll._gap(conn, today, "ie-schedule: no day found on the page")
             conn.commit()
         return 1
+    op_gaps = [] if args.file else read_order_paper(
+        guard(HttpClient(raw_dir=args.raw_dir), FEED), parsed, today, archive=not args.dry_run)
+    for g in op_gaps:
+        print("  [gap] " + g)
+        if conn is not None:
+            roll._gap(conn, today, g[:240])
     for chamber in TABS:
         ahead = {d: v for d, v in parsed[chamber].items() if d > today}
         print("ie-schedule: {0}: {1} day(s) on the page, {2} ahead with {3} item(s){4}".format(

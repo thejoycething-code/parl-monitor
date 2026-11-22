@@ -1,0 +1,40 @@
+<html><body><div class="mip-vote-bill-section">
+                    <div class="ce-mip-vote-block">
+                                <br />
+                            <p>
+                                Opposition Motion (Economic policies)
+                            </p>
+                            <p>
+                                <b>Motion Sponsor:</b>
+                                <br />
+                                <a href="/members/en/105630">
+                                     Jasraj Hallan
+                                </a>
+                            </p>
+                            <p>
+                            </p>
+                    </div>
+                </div>
+                <div class="mip-vote-subject-section">
+                    <div id="ce-mip-vote-description" class="ce-mip-vote-block">
+                        <h2>Subject</h2>
+                        <div class="" id="mip-vote-desc">
+                            <div>Opposition Motion (Economic policies)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mip-vote-text-section">
+                    <div id="ce-mip-vote-text-block" class="ce-mip-vote-text-block underlined-link">
+
+                        <h2>Motion Text</h2>
+                        <div class="collapse" id="mip-vote-text-collapsible-text">
+That the House recognize that the Liberal Prime Minister has given Canada the:<br /><br /> (i) only economy in recession in the G7,<br /><br /> (ii) worst household debt in the G7, <br /><br />(iii) worst housing costs in the G7,<br /><br /> (iv) second highest unemployment in the G7, a third higher than in the United States;<br /><br />accordingly, the House call on the Liberal Prime Minister to immediately present a plan to reverse all the economic policies of the Liberal government which have given Canada the G7's worst economy.<br /><br />                        </div>
+                        <div id="vote-text-show-more-link" class="vote-text-show-more-link d-none" aria-hidden="true">
+                            <a role="button" id="vote-text-show-more-less" class="vote-text-show-more-less showmore-showless collapsed" data-toggle="collapse"
+                               href="#mip-vote-text-collapsible-text" aria-expanded="false" aria-controls="mip-vote-text-collapsible-text">Show more&nbsp;<i class="hoc-icon icon-down"></i></a>
+                        </div>
+                        <br />
+                            <p>
+                                See the published vote in the <a href="https://www.ourcommons.ca/DocumentViewer/en/14144259#DOC--14148013 ">Journals of Wednesday, June 3, 2026</a>
+                            </p></body></html>

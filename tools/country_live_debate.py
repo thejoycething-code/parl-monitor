@@ -50,7 +50,7 @@ from src.robots_guard import guard  # noqa: E402
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cc", choices=cl.COUNTRIES)
+    ap.add_argument("cc", choices=cl.LIVE_READ)
     ap.add_argument("--date", default=cl.today_local())
     ap.add_argument("--find", help="words of the debate's title")
     ap.add_argument("--debate", help="the debate id country_debate_today printed")

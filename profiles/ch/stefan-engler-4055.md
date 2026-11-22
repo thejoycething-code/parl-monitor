@@ -1,6 +1,6 @@
 # Stefan Engler
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** M-E; latest seen in the member list
 - **Constituency or region:** Graubünden
@@ -17,21 +17,32 @@ Group spells, as the source dates them: M-E (5 December 2011 to now).
 
 Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023); M-E (4 December 2023 to now).
 
+## 5CA placement
+
+- assisted dying (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
+- marriage and family (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Ständerat): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- sex-based rights (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 5 rest on speech readings.
+
 ## Party history
 
 - Recorded at votes in the store: M-E (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Ja” 60, “Nein” 21, “Präsident” 14, “Nicht teilgenommen” 5, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 3, “Nicht teilgenommen” 3, “Nein” 1; assisted dying: “Ja” 3; gender medicine and children: “Präsident” 1; sex-based rights: “Ja” 4, “Präsident” 4, “Nein” 3, “Nicht teilgenommen” 3; parental rights and education: “Nein” 1, “Präsident” 1; free speech and civil liberties: “Ja” 10, “Nicht teilgenommen” 1, “Präsident” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 45, “Nein” 18, “Präsident” 8, “Nicht teilgenommen” 4, “Enthaltung” 1; prostitution and trafficking: “Ja” 4, “Nicht teilgenommen” 3, “Nein” 1.
+Recorded positions (102): “Ja” 60, “Nein” 21, “Präsident” 14, “Nicht teilgenommen” 6, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 3, “Nicht teilgenommen” 3, “Nein” 1; assisted dying: “Ja” 3; sex-based rights: “Ja” 4, “Präsident” 4, “Nein” 3, “Nicht teilgenommen” 3; parental rights and education: “Nein” 1, “Präsident” 1; free speech and civil liberties: “Ja” 10, “Nicht teilgenommen” 1, “Präsident” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 45, “Nein” 18, “Präsident” 8, “Nicht teilgenommen” 5, “Enthaltung” 1; prostitution and trafficking: “Ja” 4, “Nicht teilgenommen” 3, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 74, against it 7.
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Sep 2026 | Präsident | M-E (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
-| 24 Sep 2026 | Präsident | M-E (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | gender medicine and children, sex-based rights, tier 2 |
+| 24 Sep 2026 | Präsident | M-E (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | sex-based rights, tier 2 |
 | 19 Jun 2026 | Präsident | M-E (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 4 Jun 2026 | Präsident | M-E (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 20 Mar 2026 | Präsident | M-E (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) | marriage and family, tier 1 |
@@ -51,11 +62,18 @@ The latest 20:
 | 23 Sep 2025 | Ja | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Mar 2023 | [Haben wir ein Problem mit Jugendkriminalität?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233205) | 23.3205 | submitted by | parental rights and education |
+
+## Committees and groups (22)
 
 - **Committees:** Büro Ständerat (Präsident/in); Büro Vereinigte Bundesversammlung (Mitglied); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Koordinationskonferenz (Mitglied); Präsidium des Ständerates (Mitglied); Staatspolitische Kommission Ständerat (Mitglied).
+- **Cross-party groups:** Aktive Mobilität (Mitglied); Auslandschweizer (Mitglied); Bergbevölkerung (Mitglied); Bienen (Mitglied); Bundeshaus-Band (Mitglied); Inlandbanken (PGI) (Mitglied); Jagd und Biodiversität (Vizepräsident/in); Kerngruppe Feuerwehr (Mitglied); lingua e cultura rumantscha (Mitglied); Rotes Kreuz (Mitglied); Sport (Mitglied); Tourismus PGT (Mitglied); Wald und Holz (Mitglied); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Verwaltungsdelegation (Vizepräsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

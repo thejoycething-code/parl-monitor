@@ -72,11 +72,11 @@ BANNER_INTERNAL = (
     "confirmed in <code>config/&lt;cc&gt;_stance.yaml</code>; until then a country shows "
     "how many readings await sign-off, and no placement.")
 BANNER_PARTNER = (
-    "<strong>Coalition partner edition.</strong> Prepared by CitizenGO from each "
+    "<strong>CitizenGO staff edition.</strong> Prepared by CitizenGO from each "
     "parliament's published votes. A member is placed only by a recorded vote whose "
     "meaning CitizenGO has reviewed and signed off. The gradient is CitizenGO's campaign "
     "assessment, not the member's stated position, and is a working draft. Please do not "
-    "circulate beyond your organisation.")
+    "circulate.")
 DERIVED_NOTE = (
     "This parliament records how each party group voted, not each member. Members marked "
     "<span class=\"tag d\">DERIVED</span> carry their group's vote, not a vote of their "
@@ -136,7 +136,7 @@ code { font-size:.92em; }
 @media print { .switch { display:none; } .js .country { display:block; } }
 </style></head><body>
 <h1>__H1__ <span style="font-weight:400;font-size:.68em">week commencing __WEEK__</span></h1>
-<p class="banner">__BANNER__</p>
+
 
 <div class="switch"><label for="cc">Country</label>
 <select id="cc">__OPTIONS__</select>

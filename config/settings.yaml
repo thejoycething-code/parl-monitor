@@ -291,7 +291,7 @@ hansard_extra_terms:
 # Partner site root. The weekly edition links its written-questions section
 # here for the full detail, so the link must be absolute: it is read from a
 # Slack canvas and an Asana task as well as from the site itself.
-partner_site_url: https://parl-monitor-partner.vercel.app
+partner_site_url: https://parliamentary-monitor.vercel.app
 
 # Weekly stance-scoring ceiling: the most evidence refs one Sunday pull will
 # send to the Claude API. Cost tracks refs, not volume (a 600-voter division

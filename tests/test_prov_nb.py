@@ -78,6 +78,31 @@ class ListingTests(unittest.TestCase):
         self.assertTrue(all(r["url"].endswith("e.pdf") or r["url"].endswith("e2.pdf") for r in got["daily"]))
 
 
+class EmptySessionTests(unittest.TestCase):
+    """61-3 opened in October 2026 with nothing posted: legnb.ca says so,
+    which is not a gap (21 October 2026)."""
+
+    def test_the_listing_that_says_it_is_empty(self):
+        page = ("<html><body><h2>61 <sup>st</sup> Legislature - 3 <sup>rd</sup> Session</h2>"
+                "<p>There are no journals for the selected   legislative session.</p></body></html>")
+        self.assertTrue(nb.session_empty(page))
+        self.assertTrue(nb.session_empty(page.replace("journals", "hansard transcripts")))
+        self.assertFalse(nb.session_empty(fx("nb_journals_602.html")))
+        self.assertFalse(nb.session_empty("<html><body>Page not found</body></html>"))
+
+    def test_hansard_links_labelled_by_sitting_number(self):
+        # 61-3 (October 2026) labels each link "Daily sitting - 2 : October 21, 2026".
+        page = ('<a href="/content/house_business\\61\\3\\hansard\\02 2026-10-21bil.pdf"> Daily sitting - 2 : '
+                'October 21, 2026 </a><a href="/content/house_business\\61\\3\\hansard\\01 2026-10-20b.pdf">'
+                'Daily sitting - 1 : October 20, 2026</a>')
+        listed = nb.list_hansards(page)
+        self.assertEqual(sorted(listed), ["2026-10-20", "2026-10-21"])
+        self.assertTrue(listed["2026-10-21"].endswith("/61/3/hansard/02%202026-10-21bil.pdf"))
+
+    def test_the_current_session_is_61_3(self):
+        self.assertEqual(nb.CURRENT_SESSION, "61-3")
+
+
 class RosterTests(unittest.TestCase):
     def test_the_compiled_journal_names_its_session_and_its_by_elections(self):
         r = roster_602()
@@ -586,6 +611,18 @@ class Backfill2010ListingTests(unittest.TestCase):
         self.assertNotIn("2022-10-04", {r["date"] for r in got["daily"]})
         self.assertEqual([(f["date"], "qp_transcripts" in f["url"]) for f in got["not_journal"]],
                          [("2022-10-04", True)])
+
+    def test_61_3_files_its_journals_in_a_journal_folder(self):
+        # legnb.ca, 10 November 2026: 61-3 links content/house_business\61\3\journal\
+        # (singular), where 61-2 used journals\. Read as Journals, not set aside.
+        got = nb.list_records(fx("nb_journals_613.html"))
+        self.assertEqual([r["date"] for r in got["daily"]],
+                         ["2026-10-21", "2026-10-22", "2026-10-23", "2026-10-27", "2026-10-28",
+                          "2026-10-29", "2026-10-30"])
+        self.assertEqual(got["not_journal"], [])
+        first = got["daily"][0]
+        self.assertTrue(first["url"].endswith("/61/3/journal/02261021e.pdf"))
+        self.assertEqual(first["sitting"], 2)
 
     def test_one_file_listed_under_two_days_is_read_for_its_own_day_only(self):
         # 57-4 links both "May 20, 2014" and "May 21, 2014" to 69140521e.pdf

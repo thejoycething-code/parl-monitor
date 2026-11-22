@@ -1,6 +1,6 @@
 # Giuliani-Sterrer Marie-Christine, Mag., BA
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -51,11 +62,25 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Nov 2025 | [Kopftuchverbot für Schülerinnen unter 14 Jahren (ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/M/56) | XXVIII/M/56 | named on the item (Mündliche Anfrage) | religious freedom |
 
-## Committees and groups (10)
+## Committees and groups (12)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Ersatzmitglied, since 26 February 2025)** (on our ground: the family committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Obmannstellvertreterin, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Schriftführerin, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Griechenland, Zypern, Malta (Mitglied); Parlamentarische Gruppe Österreich-Schweiz (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2026 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2026-01-01 to now |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Austria First | Redaktion, Moderation, Produktion Radiosendung "Giuliani im Gespräch" (ab 07.02.2026) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | FPÖ TV | Journalist (bis 31.10.2024) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Psychotherapeutin psy19.wien (bis 31.10.2024) | Psychotherapeutin psy19.wien (bis 31.10.2024) | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 7 July 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -1,13 +1,8 @@
 name: Bolivia weekly
 on:
-  schedule:
-    # Sunday 12:30 UTC, retry 16:30 UTC (9 October 2026). La Paz (UTC-4, no
-    # summer time) sits in plenary through the week and both chambers post
-    # their bill records on weekdays, so Sunday reads the whole week. Clear
-    # of every other workflow's cron: Sunday holds 01:00, 02:00, 06:00,
-    # 15:00, 19:00 and 21:00 only.
-    - cron: "30 12 * * 0"
-    - cron: "30 16 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh bo-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:
@@ -88,19 +83,24 @@ jobs:
     # A weekly run is about 25 requests at one a second (36 seconds from the
     # laptop on 9 October 2026); a backfill adds 55 pages. The servers are
     # small and once stalled for minutes (docs/bolivia-scope.md), so the
-    # timeout leaves room for retries.
-    timeout-minutes: 45
+    # timeout leaves room for retries. 55 since 20 October 2026: the answers
+    # to the Senate's written questions (5 min) follow (jobs/bo-weekly.sh).
+    timeout-minutes: 55
     env:
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml
+        # pypdf (20 October 2026): the Senate's answer bundles (src/pq_answers_bo.py).
+        run: pip install pyyaml pypdf==6.14.2
       - name: Fetch the store
         id: fetch
         env:
@@ -109,7 +109,10 @@ jobs:
       - name: Fetch the raw archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Members and proyectos de ley (both chambers)
         # jobs/bo-weekly.sh is shared with the Mac Mini runner. Here it only
         # collects (BO_PUBLISH=false); the two publish steps below run under

@@ -1,6 +1,6 @@
 # Espino Barrientos Manuel de Jesús
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** MORENA; latest seen in the member list
 - **Constituency or region:** Durango, Circ. 5
@@ -9,21 +9,27 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 ## Length of service
 
 - **Terms in the source:** legislature 66, MORENA (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the legislatures the store has read from SITL only; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 6 October 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 21 October 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “Ausente” 12, “A favor” 3.
-By area (every vote): sex-based rights: “Ausente” 7, “A favor” 3; parental rights and education: “Ausente” 1; free speech and civil liberties: “Ausente” 1; marriage and family: “Ausente” 2; prostitution and trafficking: “Ausente” 4.
+Recorded positions (16): “Ausente” 13, “A favor” 3.
+By area (every vote): sex-based rights: “Ausente” 7, “A favor” 3; parental rights and education: “Ausente” 1; free speech and civil liberties: “Ausente” 1; marriage and family: “Ausente” 2; prostitution and trafficking: “Ausente” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) | prostitution and trafficking, tier 1 |
 | 29 Apr 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 50 DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS ADOLESCENTES, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=286) | marriage and family, tier 2 |
 | 29 Apr 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=283) | prostitution and trafficking, tier 1 |
 | 29 Apr 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=280) | sex-based rights, parental rights and education, free speech and civil liberties, marriage and family, tier 1 |

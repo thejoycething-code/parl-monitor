@@ -3,6 +3,7 @@
 
     python3 tools/au_rollcalls.py                     # the current (48th) Parliament
     python3 tools/au_rollcalls.py --dry-run           # list and parse one day, store nothing
+    python3 tools/au_rollcalls.py --parliament 45 --refill   # re-read days stored short
     python3 tools/au_rollcalls.py --reclassify        # re-derive areas, offline
     python3 tools/au_rollcalls.py --db /tmp/au.db --raw-dir /tmp/au-raw   # a scratch run
 
@@ -85,6 +86,11 @@ CHAMBERS = (("house", "representatives"), ("senate", "senate"))
 # blocker vote audit's backfill (13 October 2026; Senate 15 June 2021).
 PARLIAMENTS = {46: ("2019-07-02", "2022-04-11"), 47: ("2022-07-26", "2025-03-28"),
                48: ("2025-07-22", None)}
+# The 42nd to 45th for the history backfill (23 October 2026: Chris,
+# "backfill everyone back to 2010"): OpenAustralia's day files go back to
+# February 2006 (docs/australia-scope.md); aph.gov.au is never asked.
+PARLIAMENTS.update({42: ("2008-02-12", "2010-07-19"), 43: ("2010-09-28", "2013-08-05"),
+                    44: ("2013-11-12", "2016-05-09"), 45: ("2016-08-30", "2019-04-11")})
 CURRENT_PARLIAMENT = 48
 # The lowest bill ID each Parliament can have introduced, by prefix. MEASURED
 # 9 October 2026, because OpenAustralia resolves some bill tags BY TITLE and
@@ -263,18 +269,25 @@ def pull_members(conn, client, today, first_date, log=print):
     gaps = 0 if hb else 1
     persons = {}
     for o in offices:
-        if (o["to_date"] or "9999") < first_date:
-            continue
         pid = people.get(o["office_id"])
+        current_parl = (o["to_date"] or "9999") >= first_date
         if not pid:
-            _gap(conn, today, "office {0} ({1}) has no person in people.xml".format(
-                o["office_id"], o["name"]))
-            gaps += 1
+            if current_parl:
+                _gap(conn, today, "office {0} ({1}) has no person in people.xml".format(
+                    o["office_id"], o["name"]))
+                gaps += 1
             continue
+        # EVERY office spell is kept, whatever the Parliament: a division
+        # resolves its votes through au_offices, and a backfill of an earlier
+        # Parliament otherwise dropped every vote of a member gone before
+        # first_date (29 October 2026: 4,821 House and Senate divisions of the
+        # 42nd to 45th stored short, "no person for office(s)").
         conn.execute("INSERT OR REPLACE INTO au_offices (office_id, person_id, house, party, "
                      "role, electorate, from_date, to_date) VALUES (?,?,?,?,?,?,?,?)",
                      (o["office_id"], pid, o["house"], o["party"], o.get("role"),
                       o["electorate"], o["from_date"], o["to_date"]))
+        if not current_parl:
+            continue
         best = persons.get(pid)
         if best is None or (o["from_date"] or "") >= (best["from_date"] or ""):
             persons[pid] = o
@@ -512,6 +525,32 @@ def _offices(conn):
         "SELECT office_id, person_id, party, electorate FROM au_offices")}
 
 
+def short_days(conn, parliament, chambers=None):
+    """The Hansard day files of a Parliament holding a division with fewer
+    stored Aye and No votes than its own count says: [(path, chamber, date)]."""
+    first, last = PARLIAMENTS[parliament]
+    rows = conn.execute(
+        "SELECT DISTINCT f.path, f.chamber, f.date FROM au_hansard_files f "
+        "JOIN au_divisions d ON d.chamber=f.chamber AND d.date=f.date "
+        "WHERE f.date>=? AND f.date<=? AND COALESCE(d.ayes,0)+COALESCE(d.noes,0) > "
+        "(SELECT COUNT(*) FROM au_votes v WHERE v.division_key=d.division_key "
+        "AND v.position IN ('Aye','No')) ORDER BY f.date, f.chamber",
+        (first, last or "9999")).fetchall()
+    return [r for r in rows if not chambers or r[1] in chambers]
+
+
+def refill(conn, parliament, chambers=None, log=print):
+    """Forget the read stamp of every short day (`short_days`), so the next
+    pull_days reads it again with the offices now held. Returns the count."""
+    days = short_days(conn, parliament, chambers)
+    for path, _chamber, _date in days:
+        conn.execute("DELETE FROM au_hansard_files WHERE path=?", (path,))
+    conn.commit()
+    log("au-rollcalls: {0} day file(s) of the {1}th Parliament hold a division stored "
+        "short; marked for a re-read".format(len(days), parliament))
+    return len(days)
+
+
 def pull_days(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=None,
               log=print, limit=None, budget=None, wl_path=None, chambers=None):
     """Every sitting day of the Parliament whose file is new or re-parsed since
@@ -531,11 +570,14 @@ def pull_days(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
                                                     "listing-" + folder))
         except FetchError as exc:
             _gap(conn, today, "listing {0}: {1}".format(folder, exc))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] {0} listing: {1}".format(folder, str(exc)[:70]))
             stats["gaps"] += 1
             continue
         if not listing:
             _gap(conn, today, "listing {0}: no day files on the page".format(folder))
+            conn.commit()
             log("  [gap] {0} listing: no day files (a challenge page?)".format(folder))
             stats["gaps"] += 1
             continue
@@ -560,6 +602,7 @@ def pull_days(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
                 day = parse_day(raw, chamber, date)
             except (FetchError, ET.ParseError) as exc:
                 _gap(conn, today, "{0}: {1}".format(path, exc))
+                conn.commit()
                 log("  [gap] {0}: {1}".format(path, str(exc)[:70]))
                 stats["gaps"] += 1
                 continue
@@ -613,6 +656,7 @@ def pull_acts(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
             rows = rows.get("value") or []
         except (FetchError, ValueError, AttributeError) as exc:
             _gap(conn, today, "FRL Acts {0}: {1}".format(year, exc))
+            conn.commit()
             log("  [gap] FRL Acts {0}: {1}".format(year, str(exc)[:70]))
             gaps += 1
             continue
@@ -633,6 +677,7 @@ def pull_acts(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
             conn.execute("UPDATE au_bills SET act_id=?, act_name=?, assent_date=?, "
                          "last_seen=? WHERE bill_id=?",
                          (a.get("id"), a.get("name"), made, today, bid))
+        conn.commit()
     conn.commit()
     return acts, matched, added, gaps
 
@@ -705,6 +750,9 @@ def main():
     ap.add_argument("--chamber", choices=[c for c, _ in CHAMBERS],
                     help="read only this chamber's Hansard day files (a backfill)")
     ap.add_argument("--no-members", action="store_true")
+    ap.add_argument("--refill", action="store_true",
+                    help="read again every day file of the Parliament whose divisions were "
+                    "stored short (votes dropped for want of an office)")
     ap.add_argument("--no-days", action="store_true", help="skip the Hansard day files")
     ap.add_argument("--no-acts", action="store_true")
     ap.add_argument("--reclassify", action="store_true",
@@ -754,6 +802,8 @@ def main():
         gaps += g
         print("au-rollcalls: {0} member(s) in the {1}th Parliament, {2} gap(s)".format(
             n, args.parliament, g))
+    if args.refill:
+        refill(conn, args.parliament, (args.chamber,) if args.chamber else None)
     if not args.no_days:
         s = pull_days(conn, client, today, parliament=args.parliament, tax=tax, wl=wl,
                       limit=args.limit, budget=budget,

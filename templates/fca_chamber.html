@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>5CA chamber · __HOUSE_LABEL__ · Parliamentary Monitor</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Built by tools/make_5ca_web.py (the Chamber tab). Agreed mockup:
+   docs/cgo-5ca-chamber-controls.html, control style 1, with the party
+   tiles of docs/cgo-5ca-chamber-tab-options.html (Christopher, 19 Oct 2026). */
+:root { --blue:#4285f4; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --line:#EEF1F6; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+.wrapc { max-width:62rem; margin:0 auto; padding:1.2rem 1.5rem 3rem; }
+.banner { font-size:.8rem; background:#FFF6D6; border:1px solid #F1DE9B; color:#6b5300; border-radius:10px; padding:.5rem .8rem; margin:0 0 1rem; }
+.cbar { display:flex; align-items:center; gap:.7rem; flex-wrap:wrap; background:#fff; border-radius:999px;
+  padding:.35rem .45rem .35rem .5rem; box-shadow:0 2px 10px #2B2F3314; margin-bottom:.9rem; width:max-content; max-width:100%; }
+.dd { position:relative; }
+.dd select { appearance:none; -webkit-appearance:none; border:0; background:#EEF4FF; color:var(--blue); font:900 .9rem Roboto, sans-serif;
+  border-radius:999px; padding:.42rem 2rem .42rem .95rem; cursor:pointer; width:auto; max-width:20rem; margin:0; }
+.dd::after { content:"▾"; position:absolute; right:.8rem; top:50%; transform:translateY(-50%); color:var(--blue); font-size:.75rem; pointer-events:none; }
+.vs { width:1px; height:1.4rem; background:#E3E8F0; }
+.lbi { font-size:.62rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; padding:0 .4rem; }
+.sg2 { display:inline-flex; align-items:center; gap:.15rem; background:#F4F7FC; border-radius:999px; padding:3px; }
+.sg2 button { border:0; background:none; border-radius:999px; padding:.32rem .85rem; font:700 .8rem Roboto, sans-serif; color:#52575C; cursor:pointer; }
+.sg2 button.on { background:#fff; color:var(--blue); box-shadow:0 1px 4px #2B2F3326; }
+.sh { display:flex; gap:.3rem; position:relative; }
+.sh > button { border:1px solid #D6E4FD; background:#fff; color:var(--blue); border-radius:999px; padding:.4rem .9rem; font:700 .8rem Roboto, sans-serif; cursor:pointer; }
+.sh > .pres { background:var(--blue); color:#fff; border-color:var(--blue); }
+.menu { display:none; position:absolute; right:0; top:calc(100% + .4rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px;
+  box-shadow:0 12px 30px #2B2F3326; padding:.35rem; min-width:13.5rem; z-index:50; }
+.sh.open .menu { display:block; }
+.menu button { display:block; width:100%; text-align:left; border:0; background:none; padding:.45rem .6rem; border-radius:8px; color:#2B2F33; font:500 .86rem Roboto, sans-serif; cursor:pointer; }
+.menu button:hover { background:#F4F7FC; }
+.toast { position:fixed; bottom:1.2rem; left:50%; transform:translateX(-50%); background:#2B2F33; color:#fff; border-radius:999px; padding:.5rem 1rem; font-size:.85rem; display:none; z-index:999; }
+.card { background:#fff; border-radius:16px; padding:1.3rem 1.4rem 1.2rem; box-shadow:0 1px 3px #2B2F3314; text-align:center; }
+.pt { font:900 1.9rem Roboto, sans-serif; color:var(--head); margin-bottom:.2rem; }
+#hemi { width:100%; max-width:38rem; height:auto; display:block; margin:.4rem auto .2rem; }
+#hemi circle { stroke:#fff; stroke-width:1; }
+.b3 { display:flex; justify-content:center; gap:2.2rem; font:900 1.3rem Roboto, sans-serif; margin:.3rem 0 1rem; flex-wrap:wrap; }
+.tiles { display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:.5rem; margin-top:.8rem; }
+.tl { border:1px solid #E3E8F0; border-radius:12px; overflow:hidden; background:#fff; }
+.th { padding:.6rem .3rem .55rem; }
+.th b { display:block; font:900 1.2rem Roboto, sans-serif; line-height:1; }
+.th small { display:block; font-size:.62rem; font-weight:900; letter-spacing:.1em; margin:.3rem 0 .2rem; }
+.th strong { display:block; font:900 1.7rem Roboto, sans-serif; line-height:1.1; }
+.th em { font-style:normal; font-size:.72rem; opacity:.85; }
+.pb { display:flex; height:.45rem; border-radius:99px; overflow:hidden; margin:.55rem .6rem .3rem; background:var(--line); }
+.pn { font-size:.7rem; color:#8A9097; padding:0 .5rem .55rem; line-height:1.35; }
+.pk { display:none; justify-content:center; flex-wrap:wrap; gap:.3rem 1rem; font-size:.78rem; margin-top:.8rem; }
+.pk.on { display:flex; }
+.pk b { display:inline-block; width:.75rem; height:.75rem; border-radius:50%; margin-right:.3rem; vertical-align:-.08rem; }
+.foot { margin-top:.9rem; font-size:.74rem; color:#8A9097; }
+#tip { position:fixed; pointer-events:none; background:#2B2F33; color:#fff; font-size:.8rem; border-radius:8px; padding:.4rem .6rem; display:none; z-index:60; text-align:left; }
+#tip b { display:block; }
+#show { position:fixed; inset:0; z-index:900; background:#fff; display:none; flex-direction:column; align-items:center; justify-content:center; padding:2rem; text-align:center; }
+#show.on { display:flex; }
+#show .pt { font-size:2.6rem; }
+#show svg { width:min(80vw, 110vh); max-height:62vh; }
+#show .b3 { font-size:1.7rem; }
+#show .x { position:absolute; top:1rem; right:1.2rem; border:0; background:var(--line); border-radius:999px; padding:.4rem .9rem; font:700 .85rem Roboto, sans-serif; cursor:pointer; }
+/*__PARTY_CSS__*/
+@media (max-width:760px) { .tiles { grid-template-columns:repeat(2, 1fr); } .pt { font-size:1.4rem; } .cbar { border-radius:16px; } }
+/*__BRAND_CSS__*/
+</style></head>
+<body>
+<div class="wrapc">
+  <header class="b-head"><div class="b-ey">Five Column Analysis · __HOUSE_NAME__ · Chamber</div>
+  <h1 class="b-h1">The chamber</h1></header>
+  <div class="cbar" role="toolbar" aria-label="Chamber options">
+    <div class="dd"><select id="area" aria-label="Issue">__AREA_OPTIONS__</select></div>
+    <span class="vs"></span>
+    <div class="sg2"><span class="lbi">Colour by</span><button class="on" data-arr="stance">Placement</button><button data-arr="party">Party</button></div>
+    <span class="vs"></span>
+    <div class="sh" id="sh"><button class="pres" id="present">⛶ Present</button><button id="sharebtn" aria-haspopup="true" aria-expanded="false">Share ▾</button>
+      <div class="menu" role="menu">
+        <button data-act="present">⛶ Present full screen</button>
+        <button data-act="png">⇩ Download PNG</button>
+        <button data-act="svg">⇩ Download SVG</button>
+        <button data-act="copy">⧉ Copy image</button>
+        <button data-act="link">🔗 Copy link to this view</button>
+      </div></div>
+  </div>
+  <div class="card" id="chart">
+    <div class="pt" id="title"></div>
+    <svg id="hemi" viewBox="0 0 1000 560" role="img" aria-label="Every member as a seat"></svg>
+    <div class="b3" id="b3"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="pk" id="pk"></div>
+    <div class="foot">CitizenGO · Parliamentary Monitor · 5CA, week of __STAMP__</div>
+  </div>
+</div>
+<div id="tip"></div>
+<div id="show" aria-hidden="true"><button class="x" id="close">Esc ✕</button><div id="showin"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const DATA = __DATASET__;
+const HOUSE = "__HOUSE__";
+const WHO = HOUSE === "Commons" ? "MPs" : "peers";
+const COLS = ["++","+","0","−","−−"];
+const NAMES = ["STRONG ALLY","LEANS OUR WAY","NO POSITION","LEANS AGAINST","STRONG OPPONENT"];
+const CCOL = ["#1B7F3B","#7BC47F","#C3C8CF","#E58A86","#B80000"];
+const TXT = ["#fff","#1F3B22","#52575C","#5A1E1B","#fff"];
+/*__PARTY_JS__*/
+const PORDER = ["Labour","Labour (Co-op)","Conservative","Liberal Democrat","Reform UK","Scottish National Party",
+  "Crossbench","Independent","Non-affiliated","Green Party","Democratic Unionist Party","Sinn Féin","Plaid Cymru","Bishops"];
+const byId = {}; DATA.members.forEach(m => byId[m.i] = m);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const areaSel = document.getElementById("area");
+let arrange = "stance";
+
+function rows(){ const p = DATA.placements[areaSel.value] || {};
+  return Object.keys(p).map(id => ({m: byId[id], ci: p[id][0]})).filter(r => r.m); }
+function areaName(){ return areaSel.options[areaSel.selectedIndex].text; }
+let seatCache = {};
+function seats(total){
+  if (seatCache[total]) return seatCache[total];
+  const R = Math.max(6, Math.ceil(total / 59)), r0 = 150, r1 = 470, cx = 500, cy = 520, pts = [];
+  const radii = []; for (let i = 0; i < R; i++) radii.push(r0 + (r1 - r0) * i / (R - 1));
+  const sum = radii.reduce((a, b) => a + b, 0);
+  const alloc = radii.map(r => Math.floor(total * r / sum));
+  let rem = total - alloc.reduce((a, b) => a + b, 0);
+  for (let i = R - 1; rem > 0; i = (i - 1 + R) % R) { alloc[i]++; rem--; }
+  radii.forEach((r, i) => { const n = alloc[i]; for (let k = 0; k < n; k++) {
+    const a = Math.PI - (n === 1 ? Math.PI / 2 : Math.PI * k / (n - 1));
+    pts.push({x: cx + r * Math.cos(a), y: cy - r * Math.sin(a), a: a}); } });
+  pts.sort((p, q) => q.a - p.a);
+  pts.r = Math.min(11, ((r1 - r0) / (R - 1)) * 0.42);
+  return seatCache[total] = pts;
+}
+const po = p => { const i = PORDER.indexOf(p); return i < 0 ? 99 : i; };
+function render(){
+  const rs = rows().sort((a, b) => a.ci - b.ci || po(a.m.p) - po(b.m.p) || a.m.n.localeCompare(b.m.n)), S = seats(rs.length);
+  const counts = [0, 0, 0, 0, 0], split = [{}, {}, {}, {}, {}];
+  rs.forEach(r => { counts[r.ci]++; split[r.ci][r.m.p] = (split[r.ci][r.m.p] || 0) + 1; });
+  const name = areaName();
+  document.getElementById("title").textContent = "Where " + WHO + " stand on " + name.charAt(0).toLowerCase() + name.slice(1);
+  document.getElementById("hemi").innerHTML = rs.map((r, i) => { const s = S[i]; if (!s) return "";
+    return '<circle data-id="' + r.m.i + '" cx="' + s.x.toFixed(1) + '" cy="' + s.y.toFixed(1) + '" r="' + S.r.toFixed(1) + '" fill="' +
+      (arrange === "party" ? pcol(r.m.p) : CCOL[r.ci]) + '"></circle>'; }).join("") +
+    '<text x="500" y="535" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="30" fill="#2B2F33">' + rs.length + " " + WHO + '</text>';
+  document.getElementById("b3").innerHTML = '<span style="color:' + CCOL[0] + '">' + (counts[0] + counts[1]) + ' with us</span>' +
+    '<span style="color:#8A9097">' + counts[2] + ' no position</span><span style="color:' + CCOL[4] + '">' + (counts[3] + counts[4]) + ' against</span>';
+  const total = rs.length || 1;
+  document.getElementById("tiles").innerHTML = counts.map((n, i) => {
+    const parts = Object.entries(split[i]).sort((a, b) => b[1] - a[1]);
+    return '<div class="tl"><div class="th" style="background:' + CCOL[i] + ';color:' + TXT[i] + '"><b>' + COLS[i] + '</b><small>' + NAMES[i] + '</small><strong>' + n +
+      '</strong><em>' + Math.round(100 * n / total) + '%</em></div><div class="pb">' +
+      parts.map(([p, v]) => '<i style="flex:' + v + ';background:' + pcol(p) + '"></i>').join("") + '</div><div class="pn">' +
+      (parts.length ? parts.slice(0, 5).map(([p, v]) => ptag(p) + v).join(" ") + (parts.length > 5 ? " · other " + parts.slice(5).reduce((a, b) => a + b[1], 0) : "") : "none") +
+      '</div></div>'; }).join("");
+  const seen = [...new Set(rs.map(r => r.m.p))].sort((a, b) => po(a) - po(b));
+  const pk = document.getElementById("pk");
+  pk.innerHTML = seen.map(p => '<span>' + ptag(p) + esc(p) + '</span>').join("");
+  pk.classList.toggle("on", arrange === "party");
+  history.replaceState(null, "", "#" + areaSel.value + (arrange === "party" ? "-party" : ""));
+}
+document.querySelectorAll(".sg2 button").forEach(b => b.onclick = () => {
+  arrange = b.dataset.arr; document.querySelectorAll(".sg2 button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+areaSel.onchange = render;
+const tip = document.getElementById("tip"), hemi = document.getElementById("hemi");
+hemi.addEventListener("mousemove", e => { const id = e.target.dataset && e.target.dataset.id; if (!id) { tip.style.display = "none"; return; }
+  const m = byId[id], ci = (DATA.placements[areaSel.value] || {})[id][0];
+  tip.innerHTML = '<b>' + esc(m.n) + '</b>' + esc(m.p) + ' · ' + esc(m.s) + '<br>' + COLS[ci] + ' ' + NAMES[ci].toLowerCase();
+  tip.style.display = "block"; tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px"; });
+hemi.addEventListener("mouseleave", () => tip.style.display = "none");
+
+/* Share: present, download, copy (the card is what gets shared) */
+const sh = document.getElementById("sh"), shareBtn = document.getElementById("sharebtn");
+shareBtn.onclick = e => { e.stopPropagation(); sh.classList.toggle("open"); shareBtn.setAttribute("aria-expanded", sh.classList.contains("open")); };
+document.addEventListener("click", e => { if (!sh.contains(e.target)) sh.classList.remove("open"); });
+function toast(t){ const el = document.getElementById("toast"); el.textContent = t; el.style.display = "block"; setTimeout(() => el.style.display = "none", 1800); }
+function fname(ext){ return "5ca-chamber-" + WHO.toLowerCase() + "-" + areaName().toLowerCase().replace(/[^a-z0-9]+/g, "-") + "." + ext; }
+function svgSource(){
+  /* A standalone picture: title, chamber, headline numbers, five columns. */
+  const counts = [0, 0, 0, 0, 0]; rows().forEach(r => counts[r.ci]++);
+  const t = esc(document.getElementById("title").textContent);
+  const body = hemi.innerHTML;
+  let tiles = "";
+  counts.forEach((n, i) => { const x = 40 + i * 188;
+    tiles += '<rect x="' + x + '" y="760" width="176" height="96" rx="12" fill="' + CCOL[i] + '"/>' +
+      '<text x="' + (x + 88) + '" y="792" text-anchor="middle" font-size="22" font-weight="900" fill="' + TXT[i] + '">' + COLS[i] + '</text>' +
+      '<text x="' + (x + 88) + '" y="840" text-anchor="middle" font-size="34" font-weight="900" fill="' + TXT[i] + '">' + n + '</text>'; });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900" font-family="Roboto, Arial, sans-serif">' +
+    '<rect width="1000" height="900" fill="#fff"/><text x="500" y="70" text-anchor="middle" font-size="44" font-weight="900" fill="#2B2F33">' + t + '</text>' +
+    '<g transform="translate(0,110)" stroke="#fff" stroke-width="1">' + body + '</g>' +
+    '<text x="500" y="725" text-anchor="middle" font-size="30" font-weight="900"><tspan fill="' + CCOL[0] + '">' + (counts[0] + counts[1]) + ' with us</tspan>' +
+    '<tspan fill="#8A9097" dx="40">' + counts[2] + ' no position</tspan><tspan fill="' + CCOL[4] + '" dx="40">' + (counts[3] + counts[4]) + ' against</tspan></text>' + tiles +
+    '<text x="500" y="885" text-anchor="middle" font-size="16" fill="#8A9097">CitizenGO · Parliamentary Monitor · 5CA, week of __STAMP__</text></svg>';
+}
+function pngBlob(){ return new Promise(ok => { const img = new Image(); img.onload = () => {
+    const c = document.createElement("canvas"); c.width = 2000; c.height = 1800; const x = c.getContext("2d");
+    x.drawImage(img, 0, 0, 2000, 1800); c.toBlob(ok, "image/png"); };
+  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgSource()); }); }
+function save(blob, name){ const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
+function present(){
+  const box = document.getElementById("showin"), card = document.getElementById("chart");
+  box.innerHTML = '<div class="pt">' + esc(document.getElementById("title").textContent) + '</div>' + hemi.outerHTML.replace('id="hemi"', '') +
+    '<div class="b3">' + document.getElementById("b3").innerHTML + '</div>';
+  const s = document.getElementById("show"); s.classList.add("on"); s.setAttribute("aria-hidden", "false");
+  if (s.requestFullscreen) s.requestFullscreen().catch(() => {});
+}
+function closeShow(){ const s = document.getElementById("show"); s.classList.remove("on"); s.setAttribute("aria-hidden", "true");
+  if (document.fullscreenElement) document.exitFullscreen(); }
+document.getElementById("present").onclick = present;
+document.getElementById("close").onclick = closeShow;
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeShow(); });
+document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) closeShow(); });
+document.querySelectorAll(".menu button").forEach(b => b.onclick = async () => {
+  sh.classList.remove("open");
+  const act = b.dataset.act;
+  if (act === "present") return present();
+  if (act === "svg") return save(new Blob([svgSource()], {type: "image/svg+xml"}), fname("svg"));
+  if (act === "png") return save(await pngBlob(), fname("png"));
+  if (act === "copy") { try { await navigator.clipboard.write([new ClipboardItem({"image/png": pngBlob()})]); toast("Image copied"); }
+    catch (err) { save(await pngBlob(), fname("png")); toast("Copying images is blocked here, so it was downloaded"); } return; }
+  if (act === "link") { try { await navigator.clipboard.writeText(location.href); toast("Link copied"); } catch (err) { toast(location.href); } }
+});
+/* #<area>[-party] opens a view directly (Copy link). */
+(function(){ const h = location.hash.slice(1); if (!h) return; const [a, p] = h.split("-");
+  if ([...areaSel.options].some(o => o.value === a)) areaSel.value = a;
+  if (p === "party") { arrange = "party"; document.querySelectorAll(".sg2 button").forEach(x => x.classList.toggle("on", x.dataset.arr === "party")); } })();
+render();
+</script>
+</body></html>

@@ -96,7 +96,13 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS at_divisions_item ON at_divisions (item_key)",
 )
 
-TABLES = ("at_members", "at_items", "at_divisions", "at_votes")
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py at.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("at")
+
+TABLES = ("at_members", "at_items", "at_divisions", "at_votes", "at_rulings")
 
 
 def ensure_schema(conn):

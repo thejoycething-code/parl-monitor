@@ -1,0 +1,55 @@
+# Bernard Reynès
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA330788`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 20 June 2007 to 21 June 2022 (Assemblée nationale; legislature 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UMP (first 9 April 2013, last 2 December 2014); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 14 January 2022).
+
+## Votes on our ground (8)
+
+Recorded positions (8): “contre” 5, “pour” 3.
+By area (every vote): assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Apr 2021 | contre | LR (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
+| 8 Apr 2021 | pour | LR (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 May 2017 | [Renforcement des conditions de célébration d’un mariage pour toute personne séjournant irrégulièrement en France](https://www.assemblee-nationale.fr/dyn/14/dossiers/conditions_mariage_sejours_irreguliers) | DLR5L14N35759 | first author (initiator of the dossier) | marriage and family |
+| 22 Feb 2017 | [DOSSIER : proposition de loi visant à réaffirmer le principe de laïcité à toute personne participant aux missions de service public de l’Éd…](https://www.assemblee-nationale.fr/dyn/14/dossiers/reaffirmation_principe_laicite_education_nationale) | DLR5L14N35624 | first author (initiator of the dossier) | religious freedom |
+| 24 Jul 2013 | [Interdire le mariage d'une personne en situation irrégulière sur le sol français](https://www.assemblee-nationale.fr/dyn/14/dossiers/interdire_mariage_situation_irreguliere_sol_francais) | DLR5L14N30873 | first author (initiator of the dossier) | marriage and family |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

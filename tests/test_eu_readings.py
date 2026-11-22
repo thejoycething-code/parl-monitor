@@ -27,6 +27,9 @@ SIGNED_BY_CHRISTOPHER = {
     "MTG-PL-2026-07-09-DEC-195778", "MTG-PL-2026-09-17-DEC-196806",
     "MTG-PL-2026-09-17-DEC-196809", "MTG-PL-2026-07-08-DEC-195637",
     "MTG-PL-2026-07-08-DEC-195627", "MTG-PL-2026-07-08-DEC-195626",
+    # 28 October 2026, decisions page: "sign the whole-text vote only" on the
+    # Islamist entryism resolution (its 101 other roll calls are not placeable).
+    "MTG-PL-2026-10-08-DEC-198051",
 }
 
 
@@ -200,6 +203,36 @@ class AbsenceRuleTests(unittest.TestCase):
                          "absent the whole sitting day is not capped")
         self.assertEqual(rows["Abstained"]["column"], "+")
         self.assertIn("abstained", rows["Abstained"]["comments"])
+
+
+    def test_placed_on_the_strongest_most_recent_act_not_a_tally(self):
+        # 28 October 2026 (Chris, "move first, then sign"): readings5ca.place().
+        # 'Sat, skipped' voted with us on A and D, against on C: a tally made
+        # them "-"; 13 November 2026 the majority of their signed votes decides
+        # again, but a mixed record is never ++, so "+", flagged mixed.
+        divisions = [{"vote_id": "A", "short": "a", "our_side": "favor", "date": "2026-07-09"},
+                     {"vote_id": "D", "short": "d", "our_side": "favor", "date": "2026-09-16"},
+                     {"vote_id": "C", "short": "c", "our_side": "favor", "date": "2026-09-17"}]
+        rows = {r["name"]: r for r in fca.placements(self.store(), divisions)}
+        mixed = rows["Sat, skipped"]
+        self.assertEqual(mixed["column"], "+", "a mixed record is + or -, by the majority of votes")
+        self.assertTrue(mixed["comments"].startswith("MIXED RECORD: with us on a, d; against us on c"))
+        self.assertIn("majority of votes; latest on that side d (2026-09-16)", mixed["comments"])
+        one = [{"vote_id": "A", "short": "a", "our_side": "favor", "date": "2026-07-09"}]
+        rows = {r["name"]: r for r in fca.placements(self.store(), one)}
+        self.assertEqual(rows["Voted both"]["column"], "++", "one signed decisive vote places at ++")
+        rows = {r["name"]: r for r in fca.placements(
+            self.store(), [dict(one[0], our_side="against")])}
+        self.assertEqual(rows["Voted both"]["column"], "--")
+        self.assertNotIn("MIXED", rows["Voted both"]["comments"])
+        # Two votes on one day: the later in the sitting decides, not the first.
+        same_day = [{"vote_id": "D", "short": "d", "our_side": "against", "date": "2026-09-17"},
+                    {"vote_id": "C", "short": "c", "our_side": "against", "date": "2026-09-17"}]
+        rows = {r["name"]: r for r in fca.placements(self.store(), same_day)}
+        # One vote each way is an even split: 0 (Chris, 13 November 2026:
+        # "mixed (0) is also a score").
+        self.assertEqual(rows["Sat, skipped"]["column"], "0")
+        self.assertIn("Split evenly, so 0", rows["Sat, skipped"]["comments"])
 
 
 if __name__ == "__main__":

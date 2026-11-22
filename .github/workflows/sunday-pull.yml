@@ -1,21 +1,8 @@
 name: Sunday pull
 on:
-  schedule:
-    # Target: 02:00 Europe/London every Sunday (Christopher, 2026-08-17; was
-    # 05:00, and 21:04 before that). Actions cron is UTC-only, so both
-    # candidate UTC slots fire and the London-hour guard picks the right one
-    # across BST/GMT.
-    - cron: "0 1 * * 0"
-    - cron: "0 2 * * 0"
-    # Retry slots. The pull is idempotent per week (pull_log), so extra slots
-    # are free: if the primary ran, these find the marker and exit in seconds;
-    # if it was dropped or died, the week still gets pulled.
-    # The Monday slot is deliberately 02:00 UTC: the publish now starts at
-    # 03:00 UTC in summer, so a last-chance pull has to finish before it. A
-    # cold pull measured 40 minutes, which fits in the hour.
-    - cron: "0 6 * * 0"
-    - cron: "0 15 * * 0"
-    - cron: "0 2 * * 1"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh sunday-pull); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:
@@ -93,6 +80,10 @@ jobs:
       # the right thing to act on.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
+        if: env.SKIP != '1'
       - uses: actions/setup-python@v7
         if: env.SKIP != '1'
         with:
@@ -119,7 +110,13 @@ jobs:
         if: env.SKIP != '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        # The UK history its readers glob across day folders: the stance
+        # scoring's 14 days of questions, Hansard and EDMs, the PBC attendance
+        # reader's Hansard, backfill_pq_text's question details.
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos --feeds hansard_,pq_,edm_,division_,hansard-division_
       - name: Write secrets file
         if: env.SKIP != '1'
         run: |
@@ -156,6 +153,102 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/backfill_pq_text.py --limit 400
+      - name: Questions still awaiting an answer
+        # tools/pull_pq_awaiting.py (24 October 2026): the sweep terms asked
+        # for answered=Unanswered, filtered by the taxonomy, into pq_awaiting,
+        # which the questions page lists under "Awaiting an answer".
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_pq_awaiting.py
+      - name: Seat results history
+        # tools/pull_seat_results.py (25 October 2026): every candidate at
+        # every general election for the 650 seats, from Parliament's results
+        # site (2010-2024) and each seat's Wikipedia article (earlier), into
+        # seat_results for the constituency pages. About a minute; replaces
+        # per seat, so a weekly run picks up corrections.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_seat_results.py
+      - name: Select committees' calls for evidence
+        # tools/pull_calls_for_evidence.py (26 October 2026): the Committees
+        # API's business currently accepting evidence, filtered by the
+        # taxonomy, into committee_calls for the consultations page. A few
+        # seconds; a call no longer listed keeps its row (last_seen trails).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_calls_for_evidence.py
+      - name: Early day motions and signatories
+        # tools/pull_edms.py (26 October 2026): every Commons EDM of the
+        # session from the Oral Questions and Motions API, filtered by the
+        # taxonomy, with each signatory and the day they signed, into edms
+        # and edm_signatories for the early day motions page. About five minutes.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_edms.py
+      - name: Ministers and departments
+        # tools/pull_ministers.py (26 October 2026): government posts from the
+        # Members API, responsibilities from GOV.UK's Content API (OGL), and
+        # the answering minister of each of our written questions, for the
+        # ministers page. Under a minute; only new questions are asked.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_ministers.py
+      - name: Bill stages and statutory instruments
+        # tools/pull_bill_stages.py and tools/pull_sis.py (26 October 2026):
+        # every bills-board bill's stages and sittings from the Bills API, and
+        # the SIs laid this Parliament on our issues or made under a board
+        # Act, from the Statutory Instruments API, for the Bills section.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: |
+          python3 tools/pull_bill_stages.py
+          python3 tools/pull_sis.py
+      - name: Statements to Parliament
+        # tools/pull_statements.py (26 October 2026): written ministerial
+        # statements (Written Statements API) and oral statements and urgent
+        # questions (Hansard API) since the newest stored less three weeks,
+        # filtered by the taxonomy, into statements for the statements archive.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_statements.py
+      - name: Supreme Court cases on our issues
+        # tools/pull_judgments.py (26 October 2026): the Court's hearing list,
+        # future judgments, recent cases and three months of permission-to-
+        # appeal decisions, each case's own page classified by its title and
+        # Issue, into uksc_cases for the courts page. A few minutes at one
+        # request a second. Find Case Law is not read (its licence excludes
+        # computational analysis without a separate licence).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_judgments.py
+      - name: Committee scrutiny
+        # tools/pull_committees.py (26 October 2026): Westminster committee
+        # business of this Parliament from the Committees API, matched by the
+        # taxonomy on title and terms of reference, with its evidence
+        # sessions, witnesses and publications, for the Committees page.
+        # The API is slow on business: the first run lists every page (about
+        # 15 minutes); each run reads terms of reference for up to 30 minutes
+        # until the backlog clears, then only new business and what is open.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        timeout-minutes: 20       # inside the job's 75: a short scope budget here, 30 minutes on the Mini
+        run: python3 tools/pull_committees.py --detail-minutes 5
+      - name: Councils, councillors and local results
+        # tools/pull_councils.py (25 October 2026): Open Council Data UK's
+        # councillors and compositions, ONS ward lookups, each council's
+        # latest election results from Wikipedia. About five minutes.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_councils.py
+      - name: Elections to come and council by-elections
+        # tools/pull_elections.py (26 October 2026): Democracy Club's Every
+        # Election API (future polls, ballot by ballot) and Open Council Data
+        # UK's by-elections (to come, with the defending party, and results
+        # since 2024) and next May's councils, for the Elections page. Under
+        # a minute; each table is replaced as the source now stands.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_elections.py
       - name: Record bill committee attendance
         # Rosters from the PBC transcripts of the bills named in
         # config/vote_tracker.yaml (pbc_attendance). Idempotent: sittings
@@ -199,6 +292,13 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/govuk_docs.py
+      - name: Pull official statistics release calendars on our topics
+        # GOV.UK's release calendar, Public Health Scotland's and National
+        # Records of Scotland's -> stats_releases (tools/stats_watch.py,
+        # config/stats_watch.yaml). Same failure rule.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/stats_watch.py
       - name: Publish the raw archive
         # Before the store: a store that cites payloads the archive lacks
         # is the worse of the two failures. Merges, never clobbers.

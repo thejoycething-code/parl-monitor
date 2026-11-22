@@ -10,10 +10,10 @@ GROUNDWORK (26 September 2026). Nothing schedules this and nothing reads its
 tables yet; see docs/canada-scope.md. Every source here is open, keyless and
 official:
 
-  * ourcommons.ca/members/en/votes/xml?parlSession=P-S  -- every division of
+  * ourcommons.ca/Members/en/votes/xml?parlSession=P-S  -- every division of
     a session in ONE call (174 for 45-1, 928 for 44-1), with the House's own
     result and tallies.
-  * ourcommons.ca/members/en/votes/P/S/N/xml  -- every member's position on
+  * ourcommons.ca/Members/en/votes/P/S/N/xml  -- every member's position on
     division N, with the caucus they voted in. ~250 KB each.
   * parl.ca/legisinfo/en/bills/json?parlsession=P-S  -- every bill of the
     session with status, sponsor and stage dates, in ONE call.
@@ -58,8 +58,16 @@ FEED = "ca-rollcalls"
 CURRENT_SESSION = "45-1"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
-DIVISIONS = "https://www.ourcommons.ca/members/en/votes/xml?parlSession={0}"
-DIVISION = "https://www.ourcommons.ca/members/en/votes/{0}/{1}/{2}/xml"
+# THE DIVISION LIST'S ADDRESS MOVED (17 November 2026). The House's votes page
+# now offers its export at /Members/en/votes/xml with no query, for the
+# current session only, and ?parlSession=P-S answers 302 to its 404 page
+# (/ErrorPage/, which robots.txt disallows) from every network: read from a
+# GitHub runner that day, with this UA. divisions_url() gives the bare export
+# for CURRENT_SESSION and keeps the old form for an earlier session, which
+# the House may no longer serve (a backfill then records a gap).
+DIVISIONS = "https://www.ourcommons.ca/Members/en/votes/xml?parlSession={0}"
+DIVISIONS_CURRENT = "https://www.ourcommons.ca/Members/en/votes/xml"
+DIVISION = "https://www.ourcommons.ca/Members/en/votes/{0}/{1}/{2}/xml"
 BILLS = "https://www.parl.ca/legisinfo/en/bills/json?parlsession={0}"
 # The LIST leaves every sponsor field empty (SponsorPersonName is " " for all
 # 187 bills of 45-1, measured 26 September 2026); the per-bill DETAIL has them.
@@ -203,6 +211,11 @@ def _gap(conn, today, detail):
                  "VALUES (?,?,?)", (today, FEED, detail))
 
 
+def divisions_url(session):
+    """The House's division list for `session` (see DIVISIONS_CURRENT)."""
+    return DIVISIONS_CURRENT if session == CURRENT_SESSION else DIVISIONS.format(session)
+
+
 def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
                    wl=None, log=print, limit=None, budget=None,
                    all_positions=False):
@@ -212,8 +225,11 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
     tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
     wl = wl if wl is not None else filt.load_watchlist(WATCHLIST)
     parl, sess = parse_session(session)
-    rows = parse_divisions(client.get_text(DIVISIONS.format(session), FEED,
+    rows = parse_divisions(client.get_text(divisions_url(session), FEED,
                                            "divisions-" + session, archive=False))
+    # The bare export is the House's current session; a row of any other is
+    # never stored under this one.
+    rows = [d for d in rows if (d["parliament"], d["session"]) == (parl, sess)]
     ours = 0
     for d in rows:
         res = classify_division(tax, wl, d["subject"], d["parliament"],
@@ -245,6 +261,8 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
             _gap(conn, today, "{0}: {1}".format(key, exc))
             log("  [gap] {0}: {1}".format(key, str(exc)[:70]))
             gaps += 1
+            if getattr(exc, "host_closed", False):
+                break           # the House closed for the run: the rest wait a week
             continue
         if not participants:
             # An empty participant list is not a division nobody voted in.
@@ -287,6 +305,15 @@ def introduced_at(b):
 def last_stage_at(b):
     days = [d for d in (_day(b.get(k)) for k in STAGE_DATES) if d]
     return max(days) if days else None
+
+
+def latest_event_at(b):
+    """LEGISinfo's own latest-event time, or (it prints the placeholder
+    '0001-01-01T00:00:00' on almost every bill, seen 15 November 2026) the
+    bill's latest stage date, else its first reading: never the placeholder,
+    which sorts a bill's sponsorship before every vote in the 5CA."""
+    value = b.get("LatestBillEventDateTime")
+    return value if _day(value) else (last_stage_at(b) or introduced_at(b))
 
 
 def is_government(b):
@@ -338,7 +365,7 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None):
              b.get("ShortTitleEn") or None, b.get("StatusNameEn"),
              is_government(b),
              (b.get("SponsorPersonName") or "").strip() or None, b.get("LatestBillEventTypeNameEn"),
-             b.get("LatestBillEventDateTime"), b.get("ReceivedRoyalAssentDateTime"),
+             latest_event_at(b), b.get("ReceivedRoyalAssentDateTime") if _day(b.get("ReceivedRoyalAssentDateTime")) else None,
              json.dumps(res.issue_areas or []),
              json.dumps((res.matched_terms or []) + (res.watchlist_hits or [])),
              res.tier, today, today,
@@ -373,6 +400,8 @@ def fill_sponsors(conn, client, today, session=CURRENT_SESSION, log=print, budge
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(key, exc))
             gaps += 1
+            if getattr(exc, "host_closed", False):
+                break           # LEGISinfo's host closed for the run
             continue
         d = (d[0] if isinstance(d, list) and d else d) or {}
         pid = d.get("SponsorPersonId")
@@ -444,7 +473,7 @@ def main():
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     today = datetime.date.today().isoformat()
     if args.dry_run:
-        rows = parse_divisions(client.get_text(DIVISIONS.format(args.session), FEED,
+        rows = parse_divisions(client.get_text(divisions_url(args.session), FEED,
                                                "divisions-" + args.session, archive=False))
         bills = client.get_json(BILLS.format(args.session), FEED,
                                 "bills-" + args.session, archive=False) or []
@@ -459,23 +488,43 @@ def main():
         return 0
     tax = filt.load_taxonomy(TAXONOMY)
     wl = filt.load_watchlist(WATCHLIST)
-    listed, ours, fetched, gaps = pull_divisions(
-        conn, client, today, session=args.session, tax=tax, wl=wl,
-        limit=args.limit, budget=drain.Budget(args.budget_seconds),
-        all_positions=args.all_positions)
+    # A list the House will not give is ONE gap and the run goes on (22
+    # October 2026: www.ourcommons.ca answered 403 and this step died with a
+    # traceback before the bills were asked for). What is stored stands.
+    try:
+        listed, ours, fetched, gaps = pull_divisions(
+            conn, client, today, session=args.session, tax=tax, wl=wl,
+            limit=args.limit, budget=drain.Budget(args.budget_seconds),
+            all_positions=args.all_positions)
+    except (FetchError, ET.ParseError) as exc:
+        _gap(conn, today, "division list {0}: {1}".format(args.session, exc))
+        conn.commit()
+        print("  [gap] ca-rollcalls: the House's division list for {0} unreadable: {1}; the "
+              "divisions stored stand".format(args.session, str(exc)[:120]))
+        listed = ours = fetched = 0
+        gaps = 1
     print("ca-rollcalls: {0}: {1} division(s) listed, {2} on our ground, "
           "{3} position fetch(es), {4} gap(s).".format(args.session, listed, ours,
                                                         fetched, gaps))
     if not args.no_bills:
-        blisted, bours = pull_bills(conn, client, today, session=args.session,
-                                    tax=tax, wl=wl)
-        filled, sgaps = fill_sponsors(conn, client, today, session=args.session)
+        try:
+            blisted, bours = pull_bills(conn, client, today, session=args.session,
+                                        tax=tax, wl=wl)
+            filled, sgaps = fill_sponsors(conn, client, today, session=args.session)
+        except (FetchError, ValueError) as exc:
+            _gap(conn, today, "bills {0}: {1}".format(args.session, exc))
+            conn.commit()
+            print("  [gap] ca-rollcalls: LEGISinfo's bills for {0} unreadable: {1}; the bills "
+                  "stored stand".format(args.session, str(exc)[:120]))
+            blisted = bours = filled = 0
+            sgaps = 1
         gaps += sgaps
         print("  {0} bill(s) listed, {1} on our ground, {2} sponsor(s) filled.".format(
             blisted, bours, filled))
     summary(conn)
     conn.close()
-    return 1 if gaps else 0
+    # 3 = stored what it could, with gaps (the house pattern, 22 October 2026).
+    return 3 if gaps else 0
 
 
 if __name__ == "__main__":

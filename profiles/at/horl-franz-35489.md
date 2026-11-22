@@ -1,6 +1,6 @@
 # Hörl Franz
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: ÖVP (30 October 2006 to 28 October 2013); ÖVP (24 January 2018 to 11 June 2019); ÖVP (23 October 2019 to 23 October 2024); ÖVP (23 September 2025 to now).
 
-## Votes on our ground (175)
+## 5CA placement
 
-DERIVED positions (175, from the group's vote, X5; not recorded per member): “Dafür” 121, “Dagegen” 54.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 31, “Dagegen” 20; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 14, “Dagegen” 6; marriage and family: “Dafür” 39, “Dagegen” 18; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-09; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (293)
+
+DERIVED positions (293, from the group's vote, X5; not recorded per member): “Dafür” 191, “Dagegen” 102.
+By area (every vote): abortion: “Dafür” 4, “Dagegen” 2; assisted dying: “Dafür” 17, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 36, “Dagegen” 25; parental rights and education: “Dafür” 11, “Dagegen” 6; free speech and civil liberties: “Dafür” 14, “Dagegen” 2; religious freedom: “Dafür” 26, “Dagegen” 10; marriage and family: “Dafür” 62, “Dagegen” 49; surrogacy and embryology: “Dafür” 6; prostitution and trafficking: “Dafür” 7, “Dagegen” 3; organ donation: “Dafür” 5.
 
 The latest 20:
 
@@ -44,19 +59,38 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-155 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+273 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 12 Oct 2022 | [Unterstützung innovativer Pilotprojekte zur besseren Vereinbarkeit von Familie und Beruf in der Tourismusbranche](https://www.parlament.gv.at/gegenstand/XXVII/A/2866) | XXVII/A/2866 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 12 Oct 2022 | [Unterstützung innovativer Pilotprojekte zur besseren Vereinbarkeit von Familie und Beruf in der Tourismusbranche (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/2866) | XXVII/A/2866 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 
-## Committees and groups (5)
+## Committees and groups (7)
 
 - **Committees:** Ausschuss für Land- und Forstwirtschaft (Mitglied, since 30 October 2025); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 19 February 2026); Rechnungshofausschuss (Mitglied, since 24 September 2025); Umweltausschuss (Mitglied, since 25 September 2025); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 19 February 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Belgien, Niederlande, Luxemburg (Mitglied); Parlamentarische Gruppe Österreich-Estland, Lettland, Litauen (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Achenseebahn Infrastruktur- und Betriebs-GmbH | Aufsichtsratsmitglied | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Gaspingerhof F. Hörl GmbH, 6281 Gerlos, FN 350788s | Geschäftsführer | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Gerlospaß-Königsleiten-Bergbahnen Gesellschaft mit beschränkter Haftung, 5742 Wald im Pinzgau, FN 64767x | Aufsichtsratsvorsitzender | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Königsleiten Beteiligungs GmbH, 6281 Gerlos, FN 66667s | Geschäftsführer | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Merkur Beteiligungs GmbH, 6281 Gerlos, FN 328344i | Geschäftsführer | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Schilift-Zentrum-Gerlos GmbH, 6281 Gerlos, FN 43546p | Geschäftsführer | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Zillertaler Verkehrsbetriebe Aktiengesellschaft, 6200 Jenbach, FN 32768p | Aufsichtsratsvorsitzender | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Wirtschaftskammer Österreich, Fachverband der Seilbahnen | Fachverbandsobmann | Vermögensvorteile (lit. d) |  |
+
+From the declaration lodged with the the register on 23 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

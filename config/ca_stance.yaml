@@ -66,7 +66,7 @@ divisions:
       factor at sentencing -- recognition of the unborn child in criminal law.
     nay: -2
     why_nay: >
-      Voted to stop, at second reading, a bill recognising a victim's
+      Voted to stop, at second reading, a bill recognizing a victim's
       pregnancy as an aggravating factor at sentencing.
 
   # --- Area 2: assisted dying -------------------------------------------------
@@ -261,8 +261,12 @@ divisions:
     dated: 2026-03-25
     result: "Agreed 186-137"
     lobbies: "Yea: Liberal 164, Bloc 22. Nay: Conservative 131, NDP 5, Green 1"
-    yea: -1
-    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b) (-1: the whole bill)."
+    # AMENDED 19 October 2026, Yea -1 to -2 (Christopher: "Make it a --"), to
+    # match the Senate third reading (senate-45-1-700362) as Greg amended it
+    # on 16 October: passing C-9 took out a religious-freedom defence lawyers
+    # had long relied on. The Nay stays +1.
+    yea: -2
+    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b), a long-standing protection for good-faith religious expression."
     nay: 1
     why_nay: "Voted against passing C-9, which repeals the religious-texts defence (+1: the whole bill, not the clause)."
   - key: commons-45-1-92
@@ -345,8 +349,13 @@ divisions:
     dated: 2026-06-04
     result: "Adopted 45-13-2"
     lobbies: "Yea: ISG 26, PSG 9, CSG 5, GRO 4, Non-aff 1. Nay: C 7, ISG 4, CSG 2"
-    yea: -1
-    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b) (-1: the whole bill)."
+    # AMENDED 16 October 2026 by Greg Tomchyshyn (Canada reviewer), Yea -1 to
+    # -2, in the round 1 call with Christopher (card R1-005, Senator Tony
+    # Dean): passing C-9 took out a religious-freedom defence lawyers had long
+    # relied on, so a Yea is a double negative on freedom of religion. The Nay
+    # stays +1. The Commons third reading (commons-45-1-93) follows, 19 October.
+    yea: -2
+    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b), a long-standing protection for good-faith religious expression."
     nay: 1
     why_nay: "Voted against passing C-9, which repeals the religious-texts defence (+1: the whole bill, not the clause)."
   - key: senate-45-1-700344
@@ -450,7 +459,7 @@ divisions:
     result: "Negatived 91-203"
     lobbies: "Nay: NDP 96, Conservative 74, Liberal 28, Bloc Québécois 3, Green Party 1, Independent 1. Yea: Conservative 86, Liberal 4, Independent Conservative 1"
     yea: 2
-    why_yea: "Voted to study whether the law should recognise a child as a human being before birth."
+    why_yea: "Voted to study whether the law should recognize a child as a human being before birth."
     nay: -1
     why_nay: "Voted against studying when a child becomes a human being in law (-1: some opposed reopening the question, not the question itself)."
     note: >
@@ -526,18 +535,18 @@ divisions:
     result: "Agreed To 139-117"
     lobbies: "Nay: NDP 88, Liberal 27, Green Party 2. Yea: Conservative 137, Independent 1, Conservative Independent 1"
     yea: 1
-    why_yea: "Voted for the principle of criminalising the purchase of sex (the Nordic model) after Bedford."
+    why_yea: "Voted for the principle of criminalizing the purchase of sex (the Nordic model) after Bedford."
     nay: -1
-    why_nay: "Voted against the principle of criminalising the purchase of sex."
+    why_nay: "Voted against the principle of criminalizing the purchase of sex."
   - key: commons-41-2-249
     title: "C-36 -- third reading"
     dated: 2014-10-06
     result: "Agreed To 156-124"
     lobbies: "Nay: NDP 83, Liberal 34, Independent 4, Green Party 2, Bloc Québécois 1. Yea: Conservative 154, Independent 1, Conservative Independent 1"
     yea: 2
-    why_yea: "Voted to pass the law criminalising the purchase of sex and third-party profit from prostitution."
+    why_yea: "Voted to pass the law criminalizing the purchase of sex and third-party profit from prostitution."
     nay: -2
-    why_nay: "Voted against criminalising the purchase of sex."
+    why_nay: "Voted against criminalizing the purchase of sex."
   - key: commons-42-1-61
     title: "Opposition motion: freedom of conscience for physicians under MAID"
     dated: 2016-05-17
@@ -555,7 +564,7 @@ divisions:
     yea: 2
     why_yea: "Voted for a separate offence of injuring or killing a preborn child in an assault on the mother."
     nay: -2
-    why_nay: "Voted against recognising harm to a preborn child as a separate offence."
+    why_nay: "Voted against recognizing harm to a preborn child as a separate offence."
     note: >
       Read with C-311 (2023), confirmed at +/-2.
   - key: commons-44-1-186
@@ -1150,9 +1159,9 @@ divisions:
     # (commons-45-1-167): a whole-bill vote at a procedural stage, and the
     # third reading already carries the full-strength reading.
     yea: -1
-    why_yea: "Voted to strike every clause of C-36, the law criminalising the purchase of sex (-1: the whole bill, at report stage)."
+    why_yea: "Voted to strike every clause of C-36, the law criminalizing the purchase of sex (-1: the whole bill, at report stage)."
     nay: 1
-    why_nay: "Voted against gutting C-36, the Nordic-model law criminalising the purchase of sex (+1: the whole bill, at report stage)."
+    why_nay: "Voted against gutting C-36, the Nordic-model law criminalizing the purchase of sex (+1: the whole bill, at report stage)."
   - key: senate-42-1-457865
     title: "C-16 -- Senate third reading amendment (Sen. Plett): nothing in the Act requires a particular word or expression"
     dated: 2017-06-13
@@ -1422,7 +1431,7 @@ divisions:
       be now read a third time and do pass.
     yea: -1
     why_yea: >
-      Voted to pass C-6, criminalising "conversion therapy" under a definition
+      Voted to pass C-6, criminalizing "conversion therapy" under a definition
       that reached counselling and a child's gender expression (-1: see note).
     nay: 2
     why_nay: >
@@ -1963,7 +1972,7 @@ divisions:
       Procedure: the previous question. A party-line vote (Liberal 169 Yea,
       everyone else Nay).
   - key: commons-42-1-49
-    title: "2nd reading of Bill C-14 (MAID legalised)"
+    title: "2nd reading of Bill C-14 (MAID legalized)"
     dated: 2016-05-04
     result: "Agreed To 235-75"
     lobbies: "Yea: Liberal 169, NDP 37, Conservative 20, Bloc Québécois 8, Green Party 1. Nay: Conservative 73, NDP 1, Liberal 1"
@@ -1980,10 +1989,10 @@ divisions:
       Rights.
     yea: -1
     why_yea: >
-      Voted for the principle of C-14, legalising medical assistance in dying
+      Voted for the principle of C-14, legalizing medical assistance in dying
       (-1: second reading).
     nay: 1
-    why_nay: "Voted against the principle of legalising medical assistance in dying."
+    why_nay: "Voted against the principle of legalizing medical assistance in dying."
     note: >
       Unlike the later C-14 votes, the second-reading Nay is clean:
       Conservative 73, NDP 1, Liberal 1 -- the NDP voted Yea on the principle.
@@ -2216,7 +2225,7 @@ divisions:
       Journals ourcommons.ca/DocumentViewer/en/42-1/house/sitting-61/journals
     text: "That the bill, as amended, be concurred in at report stage."
     yea: -1
-    why_yea: "Voted to concur in C-14, legalising medical assistance in dying (-1: report stage)."
+    why_yea: "Voted to concur in C-14, legalizing medical assistance in dying (-1: report stage)."
     note: >
       C-14 (2016) was opposed from BOTH sides: Conservatives who thought it
       too permissive and NDP/Bloc members who thought it narrower than Carter
@@ -2247,7 +2256,7 @@ divisions:
       life, to the limits of Carter.
     note: "No `nay` value: the Nay was the Liberals and Conservatives together (174 + 93)."
   - key: commons-42-1-76
-    title: "3rd reading of Bill C-14 (MAID legalised)"
+    title: "3rd reading of Bill C-14 (MAID legalized)"
     dated: 2016-05-31
     result: "Agreed To 186-137"
     lobbies: "Yea: Liberal 172, Conservative 14. Nay: Conservative 81, NDP 41, Bloc Québécois 10, Liberal 4, Green Party 1"
@@ -2262,7 +2271,7 @@ divisions:
       amendments to other Acts (medical assistance in dying), be now read a
       third time and do pass.
     yea: -1
-    why_yea: "Voted to pass C-14, legalising medical assistance in dying."
+    why_yea: "Voted to pass C-14, legalizing medical assistance in dying."
     note: >
       C-14 (2016) was opposed from BOTH sides: Conservatives who thought it
       too permissive and NDP/Bloc members who thought it narrower than Carter
@@ -2307,7 +2316,7 @@ divisions:
       amended ... "... including palliative care."; ... respectfully disagrees
       with amendment 2(a) because requiring ...
     yea: -1
-    why_yea: "Voted for the settlement that enacted C-14, legalising medical assistance in dying."
+    why_yea: "Voted for the settlement that enacted C-14, legalizing medical assistance in dying."
     note: >
       C-14 (2016) was opposed from BOTH sides: Conservatives who thought it
       too permissive and NDP/Bloc members who thought it narrower than Carter
@@ -2371,7 +2380,7 @@ divisions:
       lobby holds senators defending the government's bill as well as
       opponents of MAID.
   - key: senate-42-1-431767
-    title: "C-14 -- Senate third reading amendment (Sen. Carignan): judicial authorisation when not at the end of life"
+    title: "C-14 -- Senate third reading amendment (Sen. Carignan): judicial authorization when not at the end of life"
     dated: 2016-06-09
     result: "Defeated 32-37-4"
     lobbies: "Yea: C 21, Lib. 7, Non-affiliated 4. Nay: C 15, Lib. 12, Non-affiliated 10. Abstention: Non-affiliated 3, C 1"
@@ -2388,11 +2397,11 @@ divisions:
       dying only with the authorization of a judge of a superior court. ..."
     yea: 1
     why_yea: >
-      Voted to require a superior-court judge's authorisation for MAID for
+      Voted to require a superior-court judge's authorization for MAID for
       anyone not at the end of life.
     nay: -1
     why_nay: >
-      Voted against requiring judicial authorisation for MAID for people not
+      Voted against requiring judicial authorization for MAID for people not
       at the end of life.
   - key: senate-42-1-431787
     title: "C-14 -- Senate third reading amendment (Sen. Eaton): palliative-care consultation"
@@ -2452,11 +2461,11 @@ divisions:
       dying or to provide a referral for medical as-" ...
     yea: 2
     why_yea: >
-      Voted that no person or organisation may be compelled to provide, assist
+      Voted that no person or organization may be compelled to provide, assist
       in or refer for MAID.
     nay: -1
     why_nay: >
-      Voted against protecting individuals and organisations from being
+      Voted against protecting individuals and organizations from being
       compelled to provide or refer for MAID.
     note: "As for the conscience votes: +2 / -1."
   - key: senate-42-1-431897
@@ -2639,10 +2648,10 @@ divisions:
       dying), as amended.
     yea: -1
     why_yea: >
-      Voted to pass C-14, legalising MAID, as amended by the Senate to drop
+      Voted to pass C-14, legalizing MAID, as amended by the Senate to drop
       the end-of-life requirement.
     nay: 2
-    why_nay: "Voted against legalising medical assistance in dying."
+    why_nay: "Voted against legalizing medical assistance in dying."
     note: >
       Nay: Batters, Doyle, Enverga, Manning, Meredith, Ngo, Plett, Poirier,
       Runciman, Sibbeston, Tkachuk, Unger (C 10, Non-affiliated 2) -- a clean
@@ -2694,7 +2703,7 @@ divisions:
       the House of Commons has disagreed; and That a message be sent to the
       House of Commons to acquaint that house accordingly.
     yea: -1
-    why_yea: "Voted for the final settlement enacting C-14, legalising medical assistance in dying."
+    why_yea: "Voted for the final settlement enacting C-14, legalizing medical assistance in dying."
     note: >
       C-14 (2016) was opposed from BOTH sides: Conservatives who thought it
       too permissive and NDP/Bloc members who thought it narrower than Carter
@@ -2774,7 +2783,7 @@ divisions:
       Bedford and to make consequential amendments to other Acts, as amended,
       be concurred in at report stage.
     yea: 1
-    why_yea: "Voted to concur in C-36, criminalising the purchase of sex (+1: report stage)."
+    why_yea: "Voted to concur in C-36, criminalizing the purchase of sex (+1: report stage)."
     nay: -1
     why_nay: "Voted against concurring in C-36, the Nordic-model law (-1: report stage)."
   - key: commons-40-3-34
@@ -2793,9 +2802,9 @@ divisions:
       dignity), be now read a second time and referred to the Standing
       Committee on Justice and Human Rights.
     yea: -2
-    why_yea: "Voted to advance a bill legalising euthanasia and assisted suicide."
+    why_yea: "Voted to advance a bill legalizing euthanasia and assisted suicide."
     nay: 2
-    why_nay: "Voted against legalising euthanasia and assisted suicide."
+    why_nay: "Voted against legalizing euthanasia and assisted suicide."
     note: >
       Before Carter, and not a party line: Liberals 59 and NDP 30 voted Nay
       with the Conservatives.
@@ -4605,7 +4614,7 @@ bills:
     title: "Violence Against Pregnant Women Act"
     sponsor: "Cathay Wagantall (no longer on the House roster, 26 September 2026)"
     sponsored: 2
-    why_sponsored: "Sponsored a bill recognising a victim's pregnancy as an aggravating factor at sentencing."
+    why_sponsored: "Sponsored a bill recognizing a victim's pregnancy as an aggravating factor at sentencing."
   - key: 44-1/C-314
     title: "MAID: mental illness as sole condition"
     sponsor: "Ed Fast"

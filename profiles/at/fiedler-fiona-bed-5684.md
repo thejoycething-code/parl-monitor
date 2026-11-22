@@ -1,6 +1,6 @@
 # Fiedler Fiona, BEd
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6 Steiermark (St)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: NEOS (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 122, “Dagegen” 63.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 17, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 18, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -50,16 +65,27 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 Jan 2025 | [Ausbau der Hospiz- und Palliativversorgung - beantwortet durch 356/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/J/355) | XXVIII/J/355 | named on the item (Schriftliche Anfrage) | assisted dying |
-| 8 Sep 2023 | [Mangelnder Ausbau der Suizidpräventionsmaßnahmen - beantwortet durch 15589/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/16099) | XXVII/J/16099 | named on the item (Schriftliche Anfrage) | assisted dying |
-| 31 Jan 2023 | [Künstliche Befruchtung in Österreich - beantwortet durch 13388/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/13783) | XXVII/J/13783 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
-| 5 Jan 2023 | [Patientenverfügungen in Österreich - beantwortet durch 13090/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/13477) | XXVII/J/13477 | named on the item (Schriftliche Anfrage) | assisted dying |
-| 25 Jul 2022 | [Suizidprävention in Österreich - beantwortet durch 11637/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/11957) | XXVII/J/11957 | named on the item (Schriftliche Anfrage) | assisted dying |
+| 8 Sep 2023 | [Mangelnder Ausbau der Suizidpräventionsmaßnahmen - beantwortet durch 15589/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/16099) | XXVII/J/16099 | named on the item (Schriftliche Anfrage) | assisted dying |
+| 31 Jan 2023 | [Künstliche Befruchtung in Österreich - beantwortet durch 13388/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/13783) | XXVII/J/13783 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
+| 5 Jan 2023 | [Patientenverfügungen in Österreich - beantwortet durch 13090/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/13477) | XXVII/J/13477 | named on the item (Schriftliche Anfrage) | assisted dying |
+| 25 Jul 2022 | [Suizidprävention in Österreich - beantwortet durch 11637/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/11957) | XXVII/J/11957 | named on the item (Schriftliche Anfrage) | assisted dying |
 
-## Committees and groups (6)
+## Committees and groups (8)
 
 - **Committees:** **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Arbeit und Soziales (Mitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 14 March 2025); Tourismusausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Irland (Mitglied); Parlamentarische Gruppe Österreich-Spanien, Portugal, Andorra (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Bund | Mitglied im Erweiterten Vorstand | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

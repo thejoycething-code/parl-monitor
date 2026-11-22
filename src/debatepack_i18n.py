@@ -23,6 +23,7 @@ from __future__ import annotations
 LANG = {
     "it": "it", "ch": "de", "fr": "fr", "nl": "nl", "be": "nl", "at": "de", "pl": "pl",
     "pt": "pt", "br": "pt", "hr": "hr", "sk": "sk", "hu": "hu",
+    "de": "de",
     "es": "es", "ar": "es", "mx": "es", "cl": "es", "pe": "es", "ec": "es", "do": "es",
     "sv": "es", "gt": "es", "co": "es", "bo": "es", "uy": "es", "pa": "es", "hn": "es",
 }
@@ -85,6 +86,9 @@ TEXT = {
         "profile": "profile",
         "no_member_votes": ("This country's source publishes no member-level votes, so the pack "
                             "holds the item and the agenda only."),
+        "own_member_votes": ("Each member's record on these votes is in this edition's own 5CA "
+                             "sheets (data/5ca/{cc}-5ca-*.csv) and member profiles "
+                             "(profiles/{cc}/), which this pack does not repeat."),
         "section_sources": "Sources",
         "check_title": "Campaigner checklist",
         "check_before": "Before the debate",
@@ -166,6 +170,7 @@ TEXT = {
         "profile": "perfil",
         "no_member_votes": ("La fuente de este país no publica votos individuales, así que el "
                             "dosier recoge solo el asunto y el orden del día."),
+        "own_member_votes": 'El voto de cada miembro está en las hojas 5CA de esta edición (data/5ca/{cc}-5ca-*.csv) y en los perfiles (profiles/{cc}/); el dosier no lo repite.',
         "section_sources": "Fuentes",
         "check_title": "Lista de control para la campaña",
         "check_before": "Antes del debate",
@@ -248,6 +253,7 @@ TEXT = {
         "profile": "profilo",
         "no_member_votes": ("La fonte di questo paese non pubblica i voti dei singoli membri, "
                             "quindi il dossier contiene solo l'atto e il calendario."),
+        "own_member_votes": 'Il voto di ciascun membro è nei fogli 5CA di questa edizione (data/5ca/{cc}-5ca-*.csv) e nei profili (profiles/{cc}/); il dossier non lo ripete.',
         "section_sources": "Fonti",
         "check_title": "Lista di controllo per la campagna",
         "check_before": "Prima del dibattito",
@@ -330,6 +336,7 @@ TEXT = {
         "profile": "profil",
         "no_member_votes": ("La source de ce pays ne publie pas de votes individuels ; le "
                             "dossier contient seulement le texte et l'ordre du jour."),
+        "own_member_votes": 'Le vote de chaque membre figure dans les feuilles 5CA de cette édition (data/5ca/{cc}-5ca-*.csv) et dans les profils (profiles/{cc}/) ; le dossier ne le répète pas.',
         "section_sources": "Sources",
         "check_title": "Liste de contrôle pour la campagne",
         "check_before": "Avant le débat",
@@ -412,6 +419,9 @@ TEXT = {
         "profile": "Profil",
         "no_member_votes": ("Die Quelle dieses Landes veröffentlicht keine Einzelstimmen; die "
                             "Mappe enthält nur den Gegenstand und die Tagesordnung."),
+        "own_member_votes": ("Das Abstimmungsverhalten der einzelnen Abgeordneten steht in den "
+                             "5CA-Tabellen dieser Ausgabe (data/5ca/{cc}-5ca-*.csv) und in den "
+                             "Abgeordnetenprofilen (profiles/{cc}/); die Mappe wiederholt es nicht."),
         "section_sources": "Quellen",
         "check_title": "Checkliste für die Kampagne",
         "check_before": "Vor der Debatte",
@@ -494,6 +504,7 @@ TEXT = {
         "profile": "profiel",
         "no_member_votes": ("De bron van dit land publiceert geen stemmen per lid; het dossier "
                             "bevat alleen het onderwerp en de agenda."),
+        "own_member_votes": 'De stem van elk lid staat in de 5CA-bladen van deze editie (data/5ca/{cc}-5ca-*.csv) en in de profielen (profiles/{cc}/); het dossier herhaalt die niet.',
         "section_sources": "Bronnen",
         "check_title": "Checklist voor de campagne",
         "check_before": "Vóór het debat",
@@ -576,6 +587,7 @@ TEXT = {
         "profile": "profil",
         "no_member_votes": ("Źródło tego kraju nie publikuje głosów poszczególnych członków; "
                             "pakiet zawiera tylko sprawę i porządek obrad."),
+        "own_member_votes": 'Głosy poszczególnych członków są w arkuszach 5CA tego wydania (data/5ca/{cc}-5ca-*.csv) i w profilach (profiles/{cc}/); pakiet ich nie powtarza.',
         "section_sources": "Źródła",
         "check_title": "Lista kontrolna kampanii",
         "check_before": "Przed debatą",
@@ -658,6 +670,7 @@ TEXT = {
         "profile": "perfil",
         "no_member_votes": ("A fonte deste país não publica votos individuais; o dossiê contém "
                             "apenas a matéria e a ordem do dia."),
+        "own_member_votes": 'O voto de cada membro está nas folhas 5CA desta edição (data/5ca/{cc}-5ca-*.csv) e nos perfis (profiles/{cc}/); o dossiê não o repete.',
         "section_sources": "Fontes",
         "check_title": "Lista de verificação da campanha",
         "check_before": "Antes do debate",
@@ -739,6 +752,7 @@ TEXT = {
         "profile": "profil",
         "no_member_votes": ("Izvor ove zemlje ne objavljuje pojedinačne glasove; paket sadrži "
                             "samo točku i dnevni red."),
+        "own_member_votes": 'Glas svakog zastupnika nalazi se u tablicama 5CA ovog izdanja (data/5ca/{cc}-5ca-*.csv) i u profilima (profiles/{cc}/); paket ga ne ponavlja.',
         "section_sources": "Izvori",
         "check_title": "Kontrolni popis za kampanju",
         "check_before": "Prije rasprave",
@@ -820,6 +834,7 @@ TEXT = {
         "profile": "profil",
         "no_member_votes": ("Zdroj tejto krajiny nezverejňuje hlasy jednotlivcov; podklady "
                             "obsahujú len bod a program."),
+        "own_member_votes": 'Hlasovanie jednotlivých poslancov je v hárkoch 5CA tohto vydania (data/5ca/{cc}-5ca-*.csv) a v profiloch (profiles/{cc}/); balík ho neopakuje.',
         "section_sources": "Zdroje",
         "check_title": "Kontrolný zoznam kampane",
         "check_before": "Pred rozpravou",
@@ -902,6 +917,7 @@ TEXT = {
         "profile": "profil",
         "no_member_votes": ("Ennek az országnak a forrása nem tesz közzé egyéni szavazatokat; a "
                             "csomag csak a tételt és a napirendet tartalmazza."),
+        "own_member_votes": 'Az egyes képviselők szavazatai a kiadás 5CA-tábláiban (data/5ca/{cc}-5ca-*.csv) és a profilokban (profiles/{cc}/) szerepelnek; a csomag nem ismétli meg őket.',
         "section_sources": "Források",
         "check_title": "Kampány-ellenőrzőlista",
         "check_before": "A vita előtt",

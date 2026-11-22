@@ -1,6 +1,6 @@
 # Kolíková, Mária
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** SaS; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -12,19 +12,33 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 8, SaS; term 9, SaS (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- marriage and family (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 7 rest on speech readings.
+
 ## Party history
 
-- Recorded at votes in the store: SaS (first 8 December 2023, last 6 October 2026).
+- Recorded at votes in the store: ZA ĽUDÍ (first 30 March 2021, last 31 March 2021); SaS (first 14 September 2022, last 15 October 2026).
 
-## Votes on our ground (777)
+## Votes on our ground (829)
 
-Recorded positions (777): “Z (za)” 411, “0 (neprítomný)” 143, “? (zdržal sa)” 118, “P (proti)” 95, “N (nehlasoval)” 10.
-By area (every vote): abortion: “? (zdržal sa)” 22, “P (proti)” 13, “Z (za)” 5, “0 (neprítomný)” 2, “N (nehlasoval)” 1; gender medicine and children: “0 (neprítomný)” 17, “P (proti)” 12, “? (zdržal sa)” 1, “Z (za)” 1; sex-based rights: “P (proti)” 19, “? (zdržal sa)” 15, “Z (za)” 7, “0 (neprítomný)” 2; parental rights and education: “? (zdržal sa)” 58, “Z (za)” 39, “0 (neprítomný)” 37, “P (proti)” 25, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 51, “Z (za)” 14, “? (zdržal sa)” 12; religious freedom: “Z (za)” 25, “? (zdržal sa)” 15, “P (proti)” 6, “0 (neprítomný)” 5, “N (nehlasoval)” 1; marriage and family: “Z (za)” 362, “0 (neprítomný)” 115, “? (zdržal sa)” 72, “P (proti)” 35, “N (nehlasoval)” 9; surrogacy and embryology: “P (proti)” 14, “? (zdržal sa)” 3, “0 (neprítomný)” 1, “Z (za)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “? (zdržal sa)” 13, “P (proti)” 4, “Z (za)” 4, “0 (neprítomný)” 3.
+Recorded positions (829): “Z (za)” 440, “0 (neprítomný)” 147, “? (zdržal sa)” 128, “P (proti)” 104, “N (nehlasoval)” 10.
+By area (every vote): abortion: “? (zdržal sa)” 22, “P (proti)” 15, “Z (za)” 6, “0 (neprítomný)” 2, “N (nehlasoval)” 1; sex-based rights: “P (proti)” 21, “? (zdržal sa)” 15, “Z (za)” 11, “0 (neprítomný)” 2; parental rights and education: “? (zdržal sa)” 65, “Z (za)” 52, “0 (neprítomný)” 41, “P (proti)” 29, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 52, “Z (za)” 17, “? (zdržal sa)” 12; religious freedom: “Z (za)” 25, “? (zdržal sa)” 18, “P (proti)” 6, “0 (neprítomný)” 5, “N (nehlasoval)” 1; marriage and family: “Z (za)” 367, “0 (neprítomný)” 119, “? (zdržal sa)” 72, “P (proti)” 35, “N (nehlasoval)” 9; surrogacy and embryology: “P (proti)” 14, “? (zdržal sa)” 3, “0 (neprítomný)” 1, “Z (za)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “? (zdržal sa)” 13, “Z (za)” 8, “P (proti)” 4, “0 (neprítomný)” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 544 vote(s): with their party's majority 539, against it 5.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 1, against us 13.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58479) · bill's areas | free speech and civil liberties |
 | 24 Sep 2026 | Z (za) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Tiny GAŽOVIČOVEJ a V…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58367) | parental rights and education, tier 2 |
 | 23 Sep 2026 | Z (za) | SaS (at the vote) | [Hlasovanie o návrhu posl. Lackoviča nepokračovať v rokovaní o návrhu zákona. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58353) · bill's areas | marriage and family |
 | 23 Sep 2026 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, A…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58354) · bill's areas | marriage and family |
@@ -44,9 +58,8 @@ The latest 20:
 | 9 Jun 2026 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - 1 až 32. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/2007 Z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58143) · bill's areas | marriage and family |
 | 9 Jun 2026 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Svoboda. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/20…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58144) · bill's areas | marriage and family |
 | 9 Jun 2026 | P (proti) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. A. Lučanský. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 35…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58145) · bill's areas | marriage and family |
-| 9 Jun 2026 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/2007 Z. z. o ochrane, podpore a rozvoji v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58148) · bill's areas | marriage and family |
 
-757 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+809 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

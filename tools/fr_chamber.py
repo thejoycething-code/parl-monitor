@@ -27,13 +27,38 @@ The whole-legislature Syceron dump (57 MB) is not used.
 
 QUESTIONS: questions écrites (QE, Questions_ecrites.json.zip, 49 MB, about
 800 a month) and questions au gouvernement (QG, 5.4 MB), the nightly dumps
-of the whole legislature, read whole once a week. A question is classified
+of the whole legislature, read whole once a week; and the Sénat's (below). A question is classified
 on the Assemblée's own index of it (rubrique, tête d'analyse, analyse),
 never its full text: the index is the subject, the text cites much else.
 The minister asked is `minInt`; the asker's name is the text's own opening
 ("Mme Mathilde Hignet appelle l'attention de ..."), the group `auteur.groupe`.
 A published answer is recorded by its date in the Journal officiel; its text
 is never read.
+
+THE WHOLE LEGISLATURE, EVERY WEEK (23 October 2026: Chris, parity for the
+leaders). The dumps hold the whole 17th legislature whatever the window, so
+the questions step no longer drops what was published before --since: it
+keeps every question on our ground since the legislature opened
+(LEGISLATURE_START, 18 July 2024), as the UK keeps every written question
+of the session, and an answer published this week to a question of last
+year updates its row. Measured on a copy of store f71c0c8b0384: 446 questions
+écrites and 56 questions au gouvernement on our ground, where the three-week
+window had kept 22. No extra request: the same two dumps.
+
+THE SÉNAT (23 October 2026: Chris, parity for the leaders). Its questions
+come from data.senat.fr's open data (Licence Ouverte; /data/ is in
+src/robots_guard.DOCUMENTED_APIS): questions-depuis-un-an.csv (1.8 MB,
+Windows-1252, ';'), one row per question écrite (QE), orale sans débat
+(QOSD) and d'actualité au Gouvernement (QG) published in the last year,
+with the Sénat's own reference ('SEQ251006348', the key), the title, the
+senator, the group, the ministry asked, the dates of publication and of the
+answer in the JO, the Sénat's themes and the question's page. Classified on
+the title and themes (as the Assemblée's on its own index), stored with the
+kinds 'senate written', 'senate oral' and 'senate government'. The CSV
+gives no text: src/pq_answers_fr.py reads the question and the answer from
+the question's page on www.senat.fr (robots.txt asked). The 283 MB SQL dump
+of every question since 1978 is not read. Measured on 23 October 2026: 5,157
+questions in the year, 72 on our ground. One request.
 
 RAW ARCHIVE. The sitting documents are archived. The two question dumps are
 NOT (55 MB a week of a file rebuilt nightly and re-fetchable at the same
@@ -43,6 +68,7 @@ does not archive its weeks.
 
 from __future__ import annotations
 
+import csv
 import datetime
 import io
 import json
@@ -66,6 +92,10 @@ DUMPS = "https://data.assemblee-nationale.fr/static/openData/repository/{0}/ques
 QUESTION_DUMPS = (("written", DUMPS + "questions_ecrites/Questions_ecrites.json.zip"),
                   ("government", DUMPS + "questions_gouvernement/Questions_gouvernement.json.zip"))
 QUESTION_PAGE = "https://questions.assemblee-nationale.fr/q{0}/{0}-{1}{2}.htm"
+LEGISLATURE_START = "2024-07-18"         # the 17th legislature's first sitting
+SENATE_CSV = "https://data.senat.fr/data/questions/questions-depuis-un-an.csv"
+SENATE_KINDS = {"QE": "senate written", "QOSD": "senate oral", "QG": "senate government"}
+SENATE_CLOSED = ("Retirée", "Caduque", "Transformée")
 CHAIR = re.compile(r"^(?:M\. le président|Mme la présidente)\b", re.I)
 MAX_WALK = 60
 
@@ -92,8 +122,16 @@ def sessions_for(since, today):
     return out
 
 
-def uid(session, n):
-    return "CRSANR5L{0}{1}N{2:03d}".format(LEG, session, n)
+def uid(session, n, leg=None):
+    return "CRSANR5L{0}{1}N{2:03d}".format(leg or LEG, session, n)
+
+
+def leg_of(run):
+    """An earlier legislature (--term, the history backfill, 23 October 2026:
+    Chris, "backfill everyone back to 2010"). Asked live that day: the 15th's
+    comptes rendus are at the same /dyn/opendata/ address
+    (CRSANR5L15S2018O1N100, 1.4 MB); the 14th's are not (404)."""
+    return int(getattr(run, "term", None) or LEG)
 
 
 def _local(tag):
@@ -226,8 +264,9 @@ def groups(conn):
 def fetch(run, session, n):
     """The sitting's XML, or None when it is not (yet) there."""
     try:
-        return run.client.get_bytes(OPENDATA.format(uid(session, n)), FEED,
-                                    "cr-{0}".format(uid(session, n)))
+        leg = leg_of(run)
+        return run.client.get_bytes(OPENDATA.format(uid(session, n, leg)), FEED,
+                                    "cr-{0}".format(uid(session, n, leg)))
     except FetchError as exc:
         if cs.not_found(exc):
             return None
@@ -262,8 +301,9 @@ def first_after(run, session):
 
 def speeches(run):
     roster = groups(run.conn)
-    for session in sessions_for(run.since, run.today):
-        prefix = "CRSANR5L{0}{1}N".format(LEG, session)
+    leg = leg_of(run)
+    for session in sessions_for(run.since, getattr(run, "until", None) or run.today):
+        prefix = "CRSANR5L{0}{1}N".format(leg, session)
         row = run.conn.execute("SELECT MAX(doc_id) FROM fr_record_reads WHERE doc_id LIKE ? "
                                "AND status='read'", (prefix + "%",)).fetchone()
         n = int(row[0][len(prefix):]) + 1 if row and row[0] else first_after(run, session)
@@ -274,7 +314,7 @@ def speeches(run):
             try:
                 blob = fetch(run, session, n)
             except FetchError as exc:
-                run.gap("compte rendu {0}: {1}".format(uid(session, n), str(exc)[:100]))
+                run.gap("compte rendu {0}: {1}".format(uid(session, n, leg), str(exc)[:100]))
                 break
             if blob is None:
                 misses += 1
@@ -283,7 +323,7 @@ def speeches(run):
                 n += 1
                 continue
             misses = 0
-            doc_id = uid(session, n)
+            doc_id = uid(session, n, leg)
             try:
                 date, items = parse_sitting(blob)
             except ET.ParseError as exc:
@@ -313,6 +353,11 @@ def speeches(run):
             run.log("  [compte rendu] {0} {1}: {2} speech(es), {3} on our ground".format(
                 doc_id, date, len(items), matched))
             n += 1
+        else:
+            # The walk's cap, not the session's end: said, so a history
+            # backfill period is not taken for finished.
+            run.log("  [compte rendu] {0}: {1} sitting(s) walked this run; the rest next "
+                    "run".format(session, MAX_WALK))
 
 
 # --- questions -----------------------------------------------------------------------
@@ -325,31 +370,144 @@ def _one(x):
     return x[0] if isinstance(x, list) and x else x
 
 
-def parse_question(q, kind):
+def jo_date(value):
+    """A JO date as ISO: the current dumps print '2025-01-14...', the archived
+    legislatures' '14/01/2015' (23 October 2026)."""
+    v = (value or "").strip()
+    m = re.match(r"^(\d{2})/(\d{2})/(\d{4})", v)
+    return "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1)) if m else v[:10]
+
+
+def parse_question(q, kind, leg=None):
     num = (q.get("identifiant") or {}).get("numero")
     idx = q.get("indexationAN") or {}
     analyses = (idx.get("analyses") or {}).get("analyse")
     analyse = "; ".join(analyses) if isinstance(analyses, list) else (analyses or "")
     tq = _one((q.get("textesQuestion") or {}).get("texteQuestion")) or {}
-    date = ((tq.get("infoJO") or {}).get("dateJO")
-            or ((_one((q.get("minAttribs") or {}).get("minAttrib")) or {}).get("infoJO") or {})
-            .get("dateJO") or "")[:10]
+    rep = _one((q.get("textesReponse") or {}).get("texteReponse")) or {}
+    # A QG of an archived legislature has no texteQuestion: its date is the
+    # sitting's, in the answer's JO (the exchange is one text).
+    date = jo_date((tq.get("infoJO") or {}).get("dateJO")
+                   or ((_one((q.get("minAttribs") or {}).get("minAttrib")) or {}).get("infoJO") or {})
+                   .get("dateJO")
+                   or ((rep.get("infoJO") or {}).get("dateJO") if kind == "government" else None))
     text = re.sub(r"<[^>]+>", " ", tq.get("texte") or "")
     m = ASKER.match(text)
-    rep = _one((q.get("textesReponse") or {}).get("texteReponse")) or {}
-    answered = ((rep.get("infoJO") or {}).get("dateJO") or "")[:10] or None
+    answered = jo_date((rep.get("infoJO") or {}).get("dateJO")) or None
     group = ((q.get("auteur") or {}).get("groupe") or {}).get("abrege")
     code = q.get("type") or ("QE" if kind == "written" else "QG")
-    return {"question_id": "{0} {1}".format(code, num), "kind": kind, "date": date,
+    # An earlier legislature's key carries it (src/pq_answers_fr.KEY).
+    qid = "{0} {1}".format(code, num) if not leg or leg == LEG else "{0} {1}/{2}".format(
+        code, leg, num)
+    return {"question_id": qid, "kind": kind, "date": date,
             "title": analyse or idx.get("rubrique") or "",
             "text": "; ".join(t for t in (idx.get("rubrique"), idx.get("teteAnalyse")) if t),
             "asker": " ".join(m.group(1).split()) if m else None, "party": group,
             "addressee": (q.get("minInt") or {}).get("developpe"),
             "answered": answered if kind == "written" else "untracked",
-            "url": QUESTION_PAGE.format(LEG, num, code)}
+            "url": QUESTION_PAGE.format(leg or LEG, num, code)}
+
+
+def parse_senate_row(r):
+    """One row of the Sénat's one-year CSV -> a question record, or None for a
+    row with no reference."""
+    ref = (r.get("Référence") or "").strip()
+    if not ref:
+        return None
+    who = " ".join(x for x in ((r.get("Civilité") or "").strip(), (r.get("Prénom") or "").strip(),
+                               (r.get("Nom") or "").strip()) if x)
+    sort = (r.get("Sort") or "").strip()
+    answered = (r.get("Date de réponse JO") or "").strip()[:10] or None
+    if sort.startswith(SENATE_CLOSED):
+        answered = None
+    url = (r.get("URL Question") or "").strip().replace("http://", "https://", 1) or None
+    return {"question_id": ref, "kind": SENATE_KINDS.get((r.get("Nature") or "").strip(), "senate written"),
+            "date": (r.get("Date de publication JO") or "").strip()[:10],
+            "title": (r.get("Titre") or "").strip(), "text": (r.get("Thème(s)") or "").strip(),
+            "asker": who or None, "party": (r.get("Groupe") or "").strip() or None,
+            "addressee": (r.get("Ministère de dépôt") or "").strip() or None,
+            "answered": answered, "url": url}
+
+
+def senate_rows(blob):
+    """The CSV's rows as dicts (Windows-1252, ';')."""
+    try:
+        text = blob.decode("utf-8")
+    except UnicodeDecodeError:
+        text = blob.decode("cp1252", errors="replace")
+    return list(csv.DictReader(io.StringIO(text), delimiter=";"))
+
+
+def senate_questions(run):
+    """The Sénat's questions of the last year (see THE SÉNAT above)."""
+    try:
+        blob = run.client.get_bytes(SENATE_CSV, FEED, "senat-questions-un-an", archive=False, timeout=120)
+        rows = senate_rows(blob)
+    except (FetchError, ValueError, csv.Error) as exc:
+        run.gap("Sénat questions (data.senat.fr) unreadable: {0}".format(str(exc)[:100]))
+        return
+    if rows and "Référence" not in rows[0]:
+        run.gap("Sénat questions CSV: no 'Référence' column (has the file changed?)")
+        return
+    listed = matched = 0
+    for r in rows:
+        q = parse_senate_row(r)
+        if not q or not q["date"]:
+            continue
+        listed += 1
+        m = cs.classify_question(run.taxes, q["title"], q["text"])
+        if not m:
+            continue
+        matched += 1
+        run.question(q, m)
+    run.read("senat:{0}".format(run.today), "questions", run.today, None, listed, matched, len(blob))
+    run.log("  [questions sénat] {0} published in the last year, {1} on our ground".format(listed, matched))
+
+
+def past_questions(run, leg):
+    """An earlier legislature's questions (--term, the history backfill, 23
+    October 2026: Chris, "backfill everyone back to 2010"), from its own
+    dumps, between --since and --until; the Sénat's are not in this read."""
+    from src import pq_answers_fr as ans
+    until = getattr(run, "until", None) or run.today
+    for kind, code in (("written", "QE"), ("government", "QG")):
+        if run.out_of_time("question dumps", run.questions):
+            return
+        try:
+            blob = run.client.get_bytes(ans.dump_url(leg, code), FEED,
+                                        "questions-{0}-{1}".format(kind, leg), archive=False,
+                                        timeout=600)
+            zf = zipfile.ZipFile(io.BytesIO(blob))
+        except (FetchError, zipfile.BadZipFile) as exc:
+            run.gap("{0} questions dump of the {1}th unreadable: {2}".format(kind, leg,
+                                                                           str(exc)[:100]))
+            continue
+        listed = matched = 0
+        for obj in ans.dump_records(zf):
+            try:
+                q = parse_question(obj, kind, leg)
+            except (KeyError, ValueError, TypeError, AttributeError):
+                continue
+            if not q["date"] or not (run.since <= q["date"] <= until):
+                continue
+            listed += 1
+            m = cs.classify_question(run.taxes, q["title"], q["text"])
+            if not m:
+                continue
+            matched += 1
+            run.question(q, m)
+        run.read("{0}:{1}:{2}:{3}".format(kind, leg, run.since, until), "questions", run.today,
+                 None, listed, matched, len(blob))
+        run.log("  [questions {0}, {1}th] {2} published {3} to {4}, {5} on our ground".format(
+            kind, leg, listed, run.since, until, matched))
 
 
 def questions(run):
+    if getattr(run, "term", None) and int(run.term) != LEG:
+        return past_questions(run, int(run.term))
+    # The whole legislature every week (23 October 2026: Chris, parity for the
+    # leaders): the dumps hold it all, so nothing before --since is dropped.
+    since = min(run.since, LEGISLATURE_START)
     for kind, url in QUESTION_DUMPS:
         if run.out_of_time("question dumps", run.questions):
             return
@@ -368,7 +526,7 @@ def questions(run):
                 q = parse_question(json.loads(zf.read(name))["question"], kind)
             except (KeyError, ValueError, TypeError):
                 continue
-            if not q["date"] or q["date"] <= run.since:
+            if not q["date"] or q["date"] <= since:
                 continue
             listed += 1
             m = cs.classify_question(run.taxes, q["title"], q["text"])
@@ -376,10 +534,12 @@ def questions(run):
                 continue
             matched += 1
             run.question(q, m)
-        run.read("{0}:{1}:{2}".format(kind, run.since, run.today), "questions", run.today,
+        run.read("{0}:{1}:{2}".format(kind, since, run.today), "questions", run.today,
                  None, listed, matched, len(blob))
         run.log("  [questions {0}] {1} published since {2}, {3} on our ground".format(
-            kind, listed, run.since, matched))
+            kind, listed, since, matched))
+    if not run.out_of_time("Sénat questions", run.questions):
+        senate_questions(run)
 
 
 if __name__ == "__main__":

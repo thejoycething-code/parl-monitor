@@ -1,0 +1,5 @@
+{"objects": [
+  {"bill_url": "/bills/45-1/C-9/", "session": "45-1", "number": 179, "date": "2026-10-21",
+   "description": {"en": "3rd reading and adoption of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)", "fr": "3e lecture et adoption du projet de loi C-9"},
+   "result": "Passed", "yea_total": 186, "nay_total": 137, "paired_total": 2}],
+ "pagination": {"offset": 1, "limit": 1, "next_url": null, "previous_url": "/votes/?limit=1&number__gt=178&offset=0&session=45-1"}}

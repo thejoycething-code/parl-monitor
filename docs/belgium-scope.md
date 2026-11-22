@@ -208,6 +208,18 @@ Nothing on our ground. Worth a phase of its own only for completeness.
   gives counts only (and committee reports carry them).
 - **Party at the time of the vote** (see quirk 6).
 
+### The Senate's members: built 28 October 2026, not from senate.be
+
+Chris chose senators on the member cards with portraits (28 October 2026).
+By then `www.senate.be` answered every program with a Cloudflare challenge
+(docs/api-notes.md), so `tools/be_senators.py` (a step of the Belgium weekly)
+reads the Dutch Wikipedia's list of the 2024-2029 Senate and keys each of the
+60 senators by their Wikidata item into `be_senators` (party, language group,
+designation, coopted or not, the list's remarks, the Senate's own ID where
+Wikidata has it). The senators join the Belgian member cards ("Sénat /
+Senaat"); their portraits come from Wikimedia Commons
+(src/member_photos.py). No Senate votes are read.
+
 ## Phase 1: built, 9 October 2026
 
 `tools/be_rollcalls.py` into `be_members`, `be_dossiers`, `be_sittings`,

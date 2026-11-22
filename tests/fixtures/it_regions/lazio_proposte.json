@@ -1,0 +1,273 @@
+[
+ {
+  "id": 14245,
+  "tipoProposta": null,
+  "numeroAtto": 66,
+  "data": "2026-10-23",
+  "oggetto": "APPROVAZIONE DEL BILANCIO CONSOLIDATO DELLA REGIONE LAZIO, ESERCIZIO 2025, AI SENSI DELL’ARTICOLO 68 DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118",
+  "statoEsameAbbinato": false,
+  "altriSoggetti": null,
+  "numeroDeliberazioneGiunta": 1008,
+  "dataDeliberazioneGiunta": "2026-10-22",
+  "dataEsito": null,
+  "dataRitiro": null,
+  "numeroSedutaEsito": null,
+  "dataLeggeRegionale": null,
+  "numeroLeggeRegionale": null,
+  "dataPubblicazioneBUR": null,
+  "numeroPubblicazioneBUR": null,
+  "pubblicazioneBURSO": null,
+  "note": null,
+  "proponentiPropostes": null,
+  "esameAbbinatoPropostaBases": null,
+  "assegnazionis": null,
+  "odggrs": null,
+  "proponentis": null,
+  "testoProposto": {
+   "id": 14248,
+   "origNomeFile": "PDC 66.pdf",
+   "nomeFile": "14245_14248_PDC 66.pdf",
+   "url": "/uploads/atticrl/12/proposta_di_deliberazione/testoproposto/14245_14248_PDC 66.pdf",
+   "tipoFile": "application/pdf",
+   "dimensioniFile": "1 753 329 bytes",
+   "posizioneFile": "/uploads/atticrl/12/proposta_di_deliberazione/testoproposto",
+   "allegatoContentType": "application/pdf"
+  },
+  "testoApprovato": null,
+  "primoFirmatario": {
+   "id": 655,
+   "nome": "GIUNTA",
+   "cognome": "REGIONALE",
+   "nominativo": "GIUNTA REGIONALE",
+   "statob": null
+  },
+  "tipoAtto": {
+   "id": 2,
+   "tipoAtto": "proposta_di_deliberazione",
+   "descTipoAtto": "proposta di deliberazione consiliare"
+  },
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": true
+  },
+  "esameAbbinato": null,
+  "stato": {
+   "id": 1,
+   "stato": "In corso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": null,
+  "proposteEsameAbbinatoes": null
+ },
+ {
+  "id": 14202,
+  "tipoProposta": null,
+  "numeroAtto": 304,
+  "data": "2026-10-02",
+  "oggetto": "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL’ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE. VARIAZIONI AL BILANCIO DI PREVISIONE DELLA REGIONE LAZIO 2026-2028",
+  "statoEsameAbbinato": false,
+  "altriSoggetti": null,
+  "numeroDeliberazioneGiunta": 895,
+  "dataDeliberazioneGiunta": "2026-10-01",
+  "dataEsito": null,
+  "dataRitiro": null,
+  "numeroSedutaEsito": null,
+  "dataLeggeRegionale": null,
+  "numeroLeggeRegionale": null,
+  "dataPubblicazioneBUR": null,
+  "numeroPubblicazioneBUR": null,
+  "pubblicazioneBURSO": null,
+  "note": null,
+  "proponentiPropostes": null,
+  "esameAbbinatoPropostaBases": null,
+  "assegnazionis": null,
+  "odggrs": null,
+  "proponentis": null,
+  "testoProposto": {
+   "id": 14205,
+   "origNomeFile": "PL 304.pdf",
+   "nomeFile": "14202_14205_PL 304.pdf",
+   "url": "/uploads/atticrl/12/proposta_di_legge/testoproposto/14202_14205_PL 304.pdf",
+   "tipoFile": "application/pdf",
+   "dimensioniFile": "2 122 464 bytes",
+   "posizioneFile": "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+   "allegatoContentType": "application/pdf"
+  },
+  "testoApprovato": null,
+  "primoFirmatario": {
+   "id": 655,
+   "nome": "GIUNTA",
+   "cognome": "REGIONALE",
+   "nominativo": "GIUNTA REGIONALE",
+   "statob": null
+  },
+  "tipoAtto": {
+   "id": 1,
+   "tipoAtto": "proposta_di_legge",
+   "descTipoAtto": "proposta di legge regionale"
+  },
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": true
+  },
+  "esameAbbinato": null,
+  "stato": {
+   "id": 1,
+   "stato": "In corso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": null,
+  "proposteEsameAbbinatoes": null
+ },
+ {
+  "id": 14162,
+  "tipoProposta": null,
+  "numeroAtto": 303,
+  "data": "2026-09-25",
+  "oggetto": "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL'ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE. PROCEDURA SPECIALE PER DEBITI FUORI BILANCIO DERIVANTI DA SENTENZE DELLE COMMISSIONI TRIBUTARIE, DA SENTENZE DELLA CORTE DI GIUSTIZIA TRIBUTARIA E DA CARTELLE ESATTORIALI",
+  "statoEsameAbbinato": false,
+  "altriSoggetti": null,
+  "numeroDeliberazioneGiunta": 855,
+  "dataDeliberazioneGiunta": "2026-09-24",
+  "dataEsito": "2026-10-21",
+  "dataRitiro": null,
+  "numeroSedutaEsito": 81,
+  "dataLeggeRegionale": null,
+  "numeroLeggeRegionale": null,
+  "dataPubblicazioneBUR": null,
+  "numeroPubblicazioneBUR": null,
+  "pubblicazioneBURSO": null,
+  "note": null,
+  "proponentiPropostes": null,
+  "esameAbbinatoPropostaBases": null,
+  "assegnazionis": null,
+  "odggrs": null,
+  "proponentis": null,
+  "testoProposto": {
+   "id": 14165,
+   "origNomeFile": "PL 303.pdf",
+   "nomeFile": "14162_14165_PL 303.pdf",
+   "url": "/uploads/atticrl/12/proposta_di_legge/testoproposto/14162_14165_PL 303.pdf",
+   "tipoFile": "application/pdf",
+   "dimensioniFile": "1 751 684 bytes",
+   "posizioneFile": "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+   "allegatoContentType": "application/pdf"
+  },
+  "testoApprovato": null,
+  "primoFirmatario": {
+   "id": 655,
+   "nome": "GIUNTA",
+   "cognome": "REGIONALE",
+   "nominativo": "GIUNTA REGIONALE",
+   "statob": null
+  },
+  "tipoAtto": {
+   "id": 1,
+   "tipoAtto": "proposta_di_legge",
+   "descTipoAtto": "proposta di legge regionale"
+  },
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": true
+  },
+  "esameAbbinato": null,
+  "stato": {
+   "id": 2,
+   "stato": "Concluso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": {
+   "id": 1,
+   "esito": "Approvata"
+  },
+  "proposteEsameAbbinatoes": null
+ },
+ {
+  "id": 13587,
+  "tipoProposta": null,
+  "numeroAtto": 296,
+  "data": "2026-07-13",
+  "oggetto": "RENDICONTO GENERALE DELLA REGIONE LAZIO PER L’ESERCIZIO FINANZIARIO 2025\n",
+  "statoEsameAbbinato": false,
+  "altriSoggetti": null,
+  "numeroDeliberazioneGiunta": 276,
+  "dataDeliberazioneGiunta": "2026-04-28",
+  "dataEsito": "2026-07-28",
+  "dataRitiro": null,
+  "numeroSedutaEsito": 77,
+  "dataLeggeRegionale": "2026-07-29",
+  "numeroLeggeRegionale": 18,
+  "dataPubblicazioneBUR": "2026-07-30",
+  "numeroPubblicazioneBUR": 61,
+  "pubblicazioneBURSO": "4 e 5",
+  "note": null,
+  "proponentiPropostes": null,
+  "esameAbbinatoPropostaBases": null,
+  "assegnazionis": null,
+  "odggrs": null,
+  "proponentis": null,
+  "testoProposto": {
+   "id": 13602,
+   "origNomeFile": "PL 296.pdf",
+   "nomeFile": "13587_13602_PL 296.pdf",
+   "url": "/uploads/atticrl/12/proposta_di_legge/testoproposto/13587_13602_PL 296.pdf",
+   "tipoFile": "application/pdf",
+   "dimensioniFile": "30 268 936 bytes",
+   "posizioneFile": "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+   "allegatoContentType": "application/pdf"
+  },
+  "testoApprovato": {
+   "id": 13778,
+   "origNomeFile": "PL 296 compressa.pdf",
+   "nomeFile": "13587_13778_PL 296 compressa.pdf",
+   "url": "/uploads/atticrl/12/proposta_di_legge/testoapprovato/13587_13778_PL 296 compressa.pdf",
+   "tipoFile": "application/pdf",
+   "dimensioniFile": "37 561 903 bytes",
+   "posizioneFile": "/uploads/atticrl/12/proposta_di_legge/testoapprovato",
+   "allegatoContentType": "application/pdf"
+  },
+  "primoFirmatario": {
+   "id": 655,
+   "nome": "GIUNTA",
+   "cognome": "REGIONALE",
+   "nominativo": "GIUNTA REGIONALE",
+   "statob": null
+  },
+  "tipoAtto": {
+   "id": 1,
+   "tipoAtto": "proposta_di_legge",
+   "descTipoAtto": "proposta di legge regionale"
+  },
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": true
+  },
+  "esameAbbinato": null,
+  "stato": {
+   "id": 2,
+   "stato": "Concluso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": {
+   "id": 1,
+   "esito": "Approvata"
+  },
+  "proposteEsameAbbinatoes": null
+ }
+]

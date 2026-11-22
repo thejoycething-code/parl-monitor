@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>5CA · Parliamentary Monitor</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Built by tools/make_5ca_tracker.py. Design: docs/cgo-tools-mockups.html (5CA), with the
+   type, chips and card language of the agreed MP vote page (templates/vote-tracker.html). */
+:root { --blue:#4285f4; --blue-deep:#2f6fe0; --blue-tint:#EAF1FE; --ink:#52575C; --head:#20242a; --line:#E4E6E9;
+        --green:#55B159; --red:#DB544F; --pp:#2E8B3A; --p:#8ACB91; --z:#D5D9DF; --m:#F2B2AE; --mm:#C0392B; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:16px/1.6 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:#fff; -webkit-font-smoothing:antialiased; }
+a { color:var(--blue-deep); text-decoration:none; } a:hover { text-decoration:underline; }
+.col1 { max-width:1120px; margin:0 auto; padding:0 24px 64px; }
+.phead { padding:28px 0 0; }
+.eyebrow { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--blue); }
+.phead h1 { font-size:54px; line-height:1.05; font-weight:900; color:var(--head); letter-spacing:-.02em; margin:14px 0 18px; }
+.lede { font-size:17px; font-weight:300; color:#5c626a; max-width:46rem; line-height:1.65; margin:0; } .lede strong, .lede b { font-weight:500; color:var(--head); }
+.pills { display:flex; flex-wrap:wrap; gap:6px; margin:24px 0 4px; }
+.pill { border:1px solid #cfe0fc; background:var(--blue-tint); color:var(--blue-deep); border-radius:999px; padding:5px 12px; font:inherit; font-size:13px; font-weight:500; cursor:pointer; }
+.pill.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+.card { background:#fff; border:1px solid var(--line); border-radius:12px; margin:26px 0; overflow:hidden; box-shadow:0 8px 30px rgba(32,38,45,.08); }
+.summary { padding:14px 28px; font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#A9AEB4; border-bottom:1px solid var(--line); background:#FBFCFD; }
+.summary b { color:var(--blue); } .summary .g { color:var(--green); } .summary .r { color:var(--red); }
+.dbar { display:flex; height:34px; margin:18px 28px 6px; border-radius:6px; overflow:hidden; color:#fff; font-weight:700; font-size:14px; }
+.dbar span { display:flex; align-items:center; justify-content:center; min-width:0; overflow:hidden; }
+.k-pp { background:var(--pp); } .k-p { background:var(--p); } .k-z { background:var(--z); color:#5c626a; } .k-m { background:var(--m); } .k-mm { background:var(--mm); }
+.dlab { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#A9AEB4; padding:0 28px 18px; }
+.delta { padding:0 28px 18px; font-size:13px; } .delta .up { color:var(--green); font-weight:700; } .delta .down { color:var(--red); font-weight:700; }
+.searchbox input { width:100%; border:2px solid var(--line); border-radius:8px; padding:14px 16px; font:inherit; font-size:16px; color:var(--head); outline:none; }
+.searchbox input:focus { border-color:var(--blue); }
+.filters { font-size:13px; color:#8b9098; display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0 0; }
+.chip { background:var(--blue-tint); border:1px solid #cfe0fc; color:var(--blue-deep); font:inherit; font-weight:500; font-size:12px; border-radius:999px; padding:3px 11px; cursor:pointer; }
+.chip.on { background:var(--blue); border-color:var(--blue); color:#fff; }
+/* Key groups (Christopher, 20 October 2026): Everyone first, the Cabinet the default. */
+.groups { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 0; align-items:center; }
+.groups .lbl, .filters .lbl { font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#A9AEB4; margin-right:4px; }
+.gbtn { background:#fff; border:2px solid var(--line); border-radius:10px; padding:6px 12px; font:inherit; font-size:13.5px; font-weight:500; color:var(--head); cursor:pointer; }
+.gbtn em { font-style:normal; font-weight:900; color:var(--blue); margin-left:6px; }
+.gbtn.on { border-color:var(--blue); box-shadow:0 6px 18px rgba(66,133,244,.18); }
+.fbox small { font-size:10.5px; opacity:.85; margin-top:2px; }
+.mrow .post { display:block; font-size:11.5px; color:#5c626a; line-height:1.3; white-space:normal; }
+.five { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin-top:18px; align-items:start; }
+.fc { border:1px solid var(--line); border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 4px 16px rgba(32,38,45,.05); min-width:0; }
+.fbox { color:#fff; padding:12px 10px 10px; text-align:center; display:flex; flex-direction:column; align-items:center; }
+.fbox b { font-size:22px; line-height:1; } .fbox span { font-size:10.5px; font-weight:700; letter-spacing:.12em; margin-top:4px; text-transform:uppercase; } .fbox em { font-style:normal; font-size:20px; font-weight:900; margin-top:4px; }
+.fbox.k-z { color:#5c626a; background:#EEF0F3; }
+.psplit { font-size:11px; color:#8b9098; padding:8px 12px; border-bottom:1px solid var(--line); background:#FBFCFD; }
+.pbar { display:flex; height:6px; border-radius:999px; overflow:hidden; margin-bottom:5px; } .pbar i { display:block; }
+.mrow { display:flex; gap:9px; align-items:center; padding:8px 12px; border-bottom:1px solid #F0F1F3; font-size:13px; }
+.mrow img { width:32px; height:32px; border-radius:50%; object-fit:cover; background:var(--blue-tint); flex:none; }
+.mrow > span { min-width:0; } .mrow b { display:block; font-weight:500; color:var(--head); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.mrow b a { color:inherit; } .mrow small { font-size:11.5px; color:#8b9098; display:flex; align-items:center; gap:5px; }
+/*__PARTY_CSS__*/
+.thin { font-size:9.5px; font-weight:700; letter-spacing:.08em; color:#B0864A; text-transform:uppercase; }
+.more { display:block; width:100%; border:0; font:inherit; font-size:12.5px; font-weight:500; color:var(--blue-deep); padding:9px 12px; background:#f7f9fc; text-align:left; cursor:pointer; }
+.fnote { font-size:12.5px; color:#8b9098; padding:10px 12px; margin:0; }
+.divider { display:flex; align-items:center; gap:14px; margin:34px 0 14px; } .divider::before, .divider::after { content:""; flex:1; height:1px; background:var(--line); }
+.divider span { font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#A9AEB4; }
+.targets { padding:14px 20px 18px; } .targets h2 { font-size:18px; color:var(--head); margin:0 0 4px; } .targets p { font-size:13.5px; color:#5c626a; margin:0 0 10px; }
+.tgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(15rem,1fr)); gap:0 14px; }
+.tgrid .mrow { padding-left:0; padding-right:0; }
+table.mx { width:calc(100% - 40px); margin:16px 20px 8px; border-collapse:separate; border-spacing:3px; font-size:13px; }
+table.mx th { font-size:11px; color:#A9AEB4; font-weight:700; } table.mx td { text-align:center; padding:6px; border-radius:5px; }
+table.mx td:first-child { text-align:left; color:var(--head); } table.mx tr.row { cursor:pointer; } table.mx tr.row:hover td:first-child { color:var(--blue-deep); }
+td.neg { color:var(--red); font-weight:700; } td.pos { color:#2E7D32; font-weight:700; }
+.about { margin-top:40px; padding-top:24px; border-top:1px solid var(--line); } .about h2 { font-size:20px; color:var(--head); margin:0 0 10px; }
+.about p { font-size:14px; color:#5c626a; max-width:46rem; line-height:1.6; } .about b { color:var(--head); font-weight:500; }
+.stats { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0; } .stats span { background:#F4F7FC; border-radius:8px; padding:6px 12px; font-size:12.5px; } .stats b { color:var(--head); }
+.empty { padding:20px; color:#8b9098; font-size:14px; }
+@media (max-width: 980px) { .phead h1 { font-size:36px; } .five { grid-template-columns:minmax(0,1fr); } .col1 { padding:0 16px 40px; } .summary { padding-left:18px; padding-right:18px; } .dbar { margin-left:18px; margin-right:18px; } .dlab, .delta { padding-left:18px; padding-right:18px; } }
+/*__SHELL_CSS__*/
+/*__BRAND_CSS__*/
+</style></head><body>
+<!--__SHELL_OPEN__-->
+<div class="col1">
+  <header class="phead b-head">
+    <div class="b-ey">Five Column Analysis · House of Commons · By issue · week of __WEEK__</div>
+    <h1 class="b-h1">Where <span id="who">MPs</span> <span id="verb">stand</span> on <span id="areaName"></span></h1>
+  </header>
+  <div class="pills" id="pills"></div>
+  <div class="groups" id="groups"></div>
+  <div class="card" id="dist"></div>
+  <div class="searchbox"><input id="q" type="search" placeholder="Find a member in the five columns: name, constituency or party" aria-label="Find a member"></div>
+  <div class="filters" id="parties"></div>
+  <div class="five" id="five"></div>
+  <div class="card" id="targets"></div>
+  <div class="divider"><span>Every issue at once</span></div>
+  <div class="card"><table class="mx" id="mx"></table><p class="fnote" style="padding:0 20px 16px">Click an issue to open it. <a href="/5ca-sheets.html">Working sheets ↗</a> · <a href="/5ca-matrix.html">Cross-issue matrix ↗</a> · <a href="/5ca-peers.html">Peers ↗</a></p></div>
+  <div class="about"><h2>About this analysis</h2>
+    <div class="stats">__STATS__</div>
+    <p id="confline"></p>
+    <p>__FOOT__</p>
+  </div>
+</div>
+<!--__SHELL_CLOSE__-->
+<script>
+const DATA = __DATA__;
+const COLS = [["++","Strong ally","k-pp"],["+","Leans our way","k-p"],["0","No position","k-z"],["-","Leans against","k-m"],["--","Strong opponent","k-mm"]];
+const SIGN = c => c.replace("--","−−").replace(/^-$/,"−");
+/*__PARTY_JS__*/
+const MAIN = ["Labour","Conservative","Liberal Democrat","Reform UK"];
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fam = p => /^Labour/.test(p) ? "Labour" : p;
+let cur = 0, party = "", q = "", open = {}, group = "cabinet";
+const GROUPS = [["all", "Everyone", "MPs"], ["cabinet", "Cabinet", "the Cabinet"], ["shadow", "Shadow Cabinet", "the Shadow Cabinet"],
+                ["ministers", "All ministers", "ministers"], ["marginal", "Marginal seats", "MPs in marginal seats"]];
+const G = {}; Object.entries(DATA.groups || {}).forEach(([k, ids]) => { G[k] = {}; ids.forEach((id, i) => G[k][id] = i); });
+const POST = DATA.posts || {}, SORT = DATA.sort || {};
+const inGroup = m => group === "all" || (G[group] && m[0] in G[group]);
+// The Cabinet and Shadow Cabinet in order of rank, everyone else by surname.
+const order = (a, b) => (group === "cabinet" || group === "shadow") ? G[group][a[0]] - G[group][b[0]]
+  : (SORT[a[0]] || a[1]).localeCompare(SORT[b[0]] || b[1]);
+
+function mrow(m){
+  const [id, name, p, seat, conf] = m;
+  const post = group !== "all" && POST[id] ? `<span class="post">${esc(POST[id])}</span>` : "";
+  return `<div class="mrow"><img loading="lazy" src="https://members-api.parliament.uk/api/Members/${esc(id)}/Thumbnail" alt=""><span><b><a href="/politicians/mps/${esc(id)}.html">${esc(name)}</a></b><small>${ptag(p)}${esc(seat)}${conf === "thin" ? ' <span class="thin">thin</span>' : ""}</small>${post}</span></div>`;
+}
+function matches(m){ return inGroup(m) && (!party || (party === "Others" ? !MAIN.includes(fam(m[2])) : fam(m[2]) === party))
+  && (!q || (m[1] + " " + m[2] + " " + m[3]).toLowerCase().includes(q)); }
+function split(list){
+  const c = {}; list.forEach(m => { const k = MAIN.includes(fam(m[2])) ? fam(m[2]) : "Other"; c[k] = (c[k] || 0) + 1; });
+  const order = Object.entries(c).sort((a, b) => (a[0] === "Other") - (b[0] === "Other") || b[1] - a[1]);
+  const col = k => k === "Other" ? "#B9BEC4" : pcol(k);
+  return `<div class="pbar">${order.map(([k, n]) => `<i style="flex:${n};background:${col(k)}"></i>`).join("")}</div>${order.map(([k, n]) => (k === "Other" ? "other " : ptag(k)) + n).join(" ")}`;
+}
+function render(){
+  const a = DATA.areas[cur];
+  document.getElementById("areaName").textContent = a.name.toLowerCase();
+  document.getElementById("pills").innerHTML = DATA.areas.map((x, i) => `<button class="pill ${i === cur ? "on" : ""}" data-i="${i}">${esc(x.name)}</button>`).join("");
+  // Every count follows the group, party and search filters (Christopher,
+  // 20 October 2026); the all-MP figure stays under each column for scale.
+  const filtered = !!(group !== "all" || party || q);
+  const sel = {}; COLS.forEach(([k]) => sel[k] = (a.columns[k] || []).filter(matches).sort(order));
+  const n = k => filtered ? sel[k].length : (a.counts[k] || 0);
+  const total = COLS.reduce((t, [k]) => t + n(k), 0) || 1;
+  const gdef = GROUPS.find(g => g[0] === group);
+  const pn = party === "Others" ? "other parties'" : party;
+  document.getElementById("who").textContent = !party ? gdef[2]
+    : group === "all" ? pn + " MPs" : group === "ministers" ? pn + " ministers"
+    : group === "marginal" ? pn + " MPs in marginal seats" : gdef[2] + " (" + pn + ")";
+  document.getElementById("verb").textContent = group === "cabinet" || group === "shadow" ? "stands" : "stand";
+  document.getElementById("groups").innerHTML = '<span class="lbl">Who</span>' + GROUPS.map(([k, label]) =>
+    `<button class="gbtn ${k === group ? "on" : ""}" data-g="${k}">${label}<em>${k === "all" ? a.total : (DATA.groups[k] || []).length}</em></button>`).join("");
+  const withus = n("++") + n("+"), against = n("--") + n("-");
+  const scope = filtered ? `${COLS.reduce((t, [k]) => t + n(k), 0)} ${esc(document.getElementById("who").textContent)}` : `${a.with_evidence} of ${a.total} sitting MPs carry evidence`;
+  document.getElementById("dist").innerHTML = `<div class="summary">${scope} · <span class="g">${withus} with us</span> · <span class="r">${against} against</span>${a.conflicts && !filtered ? ` · ${a.conflicts} with conflicting evidence` : ""}</div>
+    <div class="dbar">${COLS.filter(c => n(c[0])).map(c => `<span class="${c[2]}" style="flex:${n(c[0])}" title="${c[1]}: ${n(c[0])}">${n(c[0]) / total > .04 ? n(c[0]) : ""}</span>`).join("")}</div>
+    <div class="dlab">${COLS.map(c => `<span>${SIGN(c[0])} ${c[1]}${n(c[0]) ? "" : " (0)"}</span>`).join("")}</div>
+    ${filtered ? "" : `<div class="delta">${a.delta}</div>`}`;
+  document.getElementById("parties").innerHTML = '<span class="lbl">Party</span>' + ["", ...MAIN, "Others"].map(p => `<button class="chip ${p === party ? "on" : ""}" data-p="${esc(p)}">${p ? esc(p) : "All parties"}</button>`).join("") +
+    ` <a class="chip" href="/5ca-sheets.html">Export CSV</a>`;
+  document.getElementById("five").innerHTML = COLS.map(([k, label, cls]) => {
+    const all = a.columns[k] || [], list = sel[k], limit = open[k] ? list.length : 10;
+    const body = k === "0" && !filtered
+      ? `<p class="fnote">${all.length ? `${a.set_aside} of them set aside as not persuadable (abstentionist, non-voting or devolved-seat members). The rest are the target list below.` : "Nobody."}</p>`
+      : (list.length ? list.slice(0, limit).map(mrow).join("") + (list.length > limit ? `<button class="more" data-k="${k}">Show all ${list.length}</button>` : "") : `<p class="fnote">${filtered ? "None of " + esc(document.getElementById("who").textContent) + "." : "Nobody this week."}</p>`);
+    return `<div class="fc"><div class="fbox ${cls}"><b>${SIGN(k)}</b><span>${label}</span><em>${n(k)}</em>${filtered ? `<small>of ${a.counts[k] || 0} MPs in all</small>` : ""}</div>${list.length ? `<div class="psplit">${split(list)}</div>` : ""}${body}</div>`;
+  }).join("");
+  const t = (a.targets || []).filter(matches).sort(order);
+  document.getElementById("targets").innerHTML = `<div class="targets"><h2>Target list: no position on record (${(a.targets || []).length})</h2><p>Members who could be persuaded: no evidence either way on this issue, and not set aside.</p>
+    <div class="tgrid">${t.slice(0, open.t ? t.length : 12).map(mrow).join("")}</div>${t.length > 12 && !open.t ? `<button class="more" data-k="t">Show all ${t.length}</button>` : ""}</div>`;
+  document.getElementById("mx").innerHTML = `<tr><th></th><th>++</th><th>+</th><th>−</th><th>−−</th><th>net</th></tr>` + DATA.areas.map((x, i) => {
+    const c = k => x.counts[k] || 0, net = c("++") + c("+") - c("-") - c("--");
+    const sh = (v, s) => { const al = Math.min(.95, .12 + v / (x.total || 1) * 1.6);
+      return `background:${s}${al.toFixed(2)})${al > .55 ? ";color:#fff;font-weight:700" : ""}`; };
+    return `<tr class="row" data-i="${i}"><td>${esc(x.name)}</td><td style="${sh(c("++"), "rgba(46,139,58,")}">${c("++")}</td><td style="${sh(c("+"), "rgba(138,203,145,")}">${c("+")}</td><td style="${sh(c("-"), "rgba(242,178,174,")}">${c("-")}</td><td style="${sh(c("--"), "rgba(192,57,43,")}">${c("--")}</td><td class="${net < 0 ? "neg" : "pos"}">${net > 0 ? "+" : ""}${net}</td></tr>`;
+  }).join("");
+  const cf = a.confidence || {};
+  document.getElementById("confline").innerHTML = `<b>Confidence on ${esc(a.name.toLowerCase())}.</b> ${cf.strong || 0} placements are strong (a free vote or a vote corroborated by the record), ${cf.moderate || 0} moderate and ${cf.thin || 0} thin. A thin placement rests on one or two items: check it first.`;
+}
+document.addEventListener("click", e => {
+  const pill = e.target.closest("[data-i]"); if (pill) { cur = +pill.dataset.i; open = {}; history.replaceState(null, "", "#" + DATA.areas[cur].slug); render(); window.scrollTo({top: 0, behavior: "smooth"}); return; }
+  const p = e.target.closest("[data-p]"); if (p) { party = p.dataset.p; render(); return; }
+  const g = e.target.closest("[data-g]"); if (g) { group = g.dataset.g; open = {}; render(); return; }
+  const m = e.target.closest("[data-k]"); if (m) { open[m.dataset.k] = true; render(); }
+});
+document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
+cur = Math.max(0, DATA.areas.findIndex(a => "#" + a.slug === location.hash));
+render();
+</script>
+</body></html>

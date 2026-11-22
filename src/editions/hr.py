@@ -28,6 +28,8 @@ from __future__ import annotations
 
 import re
 
+from src import agenda
+from src import courts
 from src import country_edition as ce
 
 CC = "hr"
@@ -256,7 +258,10 @@ def timeline_extra(conn, today, until, wl):
 COUNTRY = ce.Country(
     cc=CC, name="Croatia", chamber="Hrvatski sabor", language="Croatian",
     taxonomies=(("taxonomy-hr.yaml", "hr"),),
-    items=items, week_ahead=week_ahead, watchlist=watchlist, timeline_extra=timeline_extra,
+    items=courts.with_rulings("hr", items), week_ahead=week_ahead, watchlist=watchlist, timeline_extra=timeline_extra,
+    # The committee sittings and plenary days ahead (src/agendas/hr.py, 20 October
+    # 2026): the Coverage line says when they were read; the countdown reads the rows.
+    ahead_note=agenda.ahead_note_fn(CC),
     members_note=("Every recorded vote states the question put: on a conclusion not to "
                   "accept a bill, “Za” is a vote to reject it. Party splits use the party "
                   "in the member list when the vote was collected, not party at the vote "

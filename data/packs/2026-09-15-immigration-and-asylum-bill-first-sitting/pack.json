@@ -487,5 +487,56 @@
   "ayes": 264,
   "noes": 90,
   "date": "2026-07-13"
+ },
+ "location": "Public Bill Committee",
+ "alignment": {
+  "measured_at": "2026-10-20T18:09:20",
+  "ok": false,
+  "tolerance_s": 45.0,
+  "drift_s": 23.440000000156942,
+  "anchors": [
+   {
+    "label": "opener Anna Turley at 0:10:06",
+    "expected_s": 606.0,
+    "heard_s": 592.6799999999994,
+    "offset_s": -13.320000000000618
+   },
+   {
+    "label": "closer Anna Turley at 1:44:53",
+    "expected_s": 6293.0,
+    "heard_s": 6303.120000000156,
+    "offset_s": 10.120000000156324
+   }
+  ],
+  "summary": "opener Anna Turley at 0:10:06: -13.3s; closer Anna Turley at 1:44:53: +10.1s; drift 23.4s"
+ },
+ "drive": {
+  "drive_id": "0AD06aVPwSAYYUk9PVA",
+  "folder_id": "1WPI3sgKiaiJQvomUbbXCzEPQeyt2Tmq_",
+  "url": "https://drive.google.com/drive/folders/1WPI3sgKiaiJQvomUbbXCzEPQeyt2Tmq_",
+  "root": "Parliamentary Monitor",
+  "files": [
+   {
+    "name": "report.md",
+    "id": "1AUf2L2ArFUD7q-MMzynlQXDZpea4fkI1",
+    "bytes": 6085
+   },
+   {
+    "name": "social.md",
+    "id": "1myEmCtI_fBP21KkLxnleDfVY6QXT1fN_",
+    "bytes": 3141
+   },
+   {
+    "name": "roundup.md",
+    "id": "1GnwhUGA9TlPv1bkRhMLQhRcdz3wzT23W",
+    "bytes": 5217
+   }
+  ],
+  "report_doc": {
+   "id": "1mxx9EEitCtZlIkJJKKcyDnFe0tzExipx-nrujp4oZUY",
+   "url": "https://docs.google.com/document/d/1mxx9EEitCtZlIkJJKKcyDnFe0tzExipx-nrujp4oZUY/edit",
+   "sha": "8bb4d06e0004",
+   "folder_id": "1WPI3sgKiaiJQvomUbbXCzEPQeyt2Tmq_"
+  }
  }
 }

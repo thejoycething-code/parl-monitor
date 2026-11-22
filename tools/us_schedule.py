@@ -41,6 +41,38 @@ The fixtures of the week of 14 September are senate.gov's own files as the
 Internet Archive saved them that morning; the recess ones came from the
 probe-hosts workflow on 9 October.
 
+THE DAY, NOT ONLY THE WEEK (20 October 2026). Three more open sources, robots.txt
+asked for each at run time (src/robots_guard.guard):
+
+  * www.majorityleader.gov/schedule/weekly-schedule.htm -- the Majority
+    Leader's weekly schedule, posted before the week starts, under day
+    headings: "MONDAY, SEPTEMBER 14" and then, usually, "TUESDAY, SEPTEMBER 15
+    AND THE BALANCE OF THE WEEK". Each bill line ("H.R. 9340 - Ratepayer
+    Protection Act ...") gives the floor row of that week its date and the
+    heading verbatim (us_schedule.date, day_note). A "balance of the week"
+    item is dated its first day and says so; it is never narrowed further.
+    The headings print no year: the year is the one whose weekday matches,
+    nearest today. The page carries stale pasted fragments in hidden
+    1-pixel divs (telerik_paste_container), dropped before parsing.
+    robots.txt disallows only print and preview paths.
+  * clerk.house.gov/floor/<yyyymmdd>.xml -- the Clerk's floor proceedings
+    for today: `next-legislative-day-convenes` is when the House next sits,
+    stored as a 'clerk' week note (us_schedule_weeks). robots.txt is a 404.
+  * www.govinfo.gov: the Congressional Record's RSS feed names the latest
+    issue; its MODS names the Daily Digest granule "Next Meeting of the
+    SENATE + Next Meeting of the HOUSE OF REPRESENTATIVES", whose text gives
+    the Senate's next sitting and its program ("Program for Thursday: Senate
+    will continue consideration of ... S. 4668 ..."). It answers the laptop
+    and the Mini, unlike senate.gov, so the Senate floor has a day and its
+    bills even when the GitHub half does not run. It covers only the next
+    sitting after the latest issue (the Record appears the morning after a
+    sitting day). Senate rows from it are keyed 'senate-floor-crec-<date>/<bill>'.
+    robots.txt disallows only search and Drupal paths.
+
+The Majority Leader's daily page (/schedule/) holds only the current day and
+is overwritten, with no archive and no year; it is not read. The Democratic
+Cloakroom's day pages are dated but overwritten with results; not read.
+
 KEYS, NEVER TITLES. A row of us_schedule is one bill at one event, keyed
 '<congress>/<type>/<number>' exactly as us_bills is, so it carries the
 bill's areas and score by join. The line's own text is classified too
@@ -79,6 +111,10 @@ HOUSE_DAY = "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID={0}"
 HOUSE_EVENT = "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID={0}"
 SENATE_HEARINGS = "https://www.senate.gov/general/committee_schedules/hearings.xml"
 SENATE_FLOOR = "https://www.senate.gov/legislative/schedule/floor_schedule.htm"
+ML_WEEKLY = "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
+CLERK_FLOOR = "https://clerk.house.gov/floor/{0}.xml"
+CREC_RSS = "https://www.govinfo.gov/rss/crec.xml"
+CREC_MODS = "https://www.govinfo.gov/metadata/pkg/{0}/mods.xml"
 HIDDEN_AREAS = (11,)
 # A step heartbeat, as tools/prov_speeches.py stamps one: tools/coverage.py
 # excuses the three empty tables only until this is first stamped.
@@ -415,6 +451,196 @@ def on_our_ground(areas):
     return any(a not in HIDDEN_AREAS for a in (areas or []))
 
 
+# --- the day a floor item comes up (20 October 2026) -------------------------
+
+_ML_DAY = re.compile(r"^(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY),\s+([A-Z]+)\s+(\d{1,2})"
+                     r"(\s+AND THE BALANCE OF THE WEEK)?\b", re.I)
+_WEEKDAYS = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY")
+
+
+def dated(weekday, month, day, today):
+    """A heading's date with no year: the year whose weekday matches, nearest
+    `today` (an ISO string); None when no year in reach matches."""
+    best = None
+    t = datetime.date.fromisoformat(today)
+    for year in (t.year - 1, t.year, t.year + 1):
+        try:
+            d = datetime.datetime.strptime("{0} {1} {2}".format(day, month, year), "%d %B %Y").date()
+        except ValueError:
+            return None
+        if _WEEKDAYS[d.weekday()] == weekday.upper() and (best is None or abs((d - t).days) < abs((best - t).days)):
+            best = d
+    return best.isoformat() if best else None
+
+
+def ml_lines(page):
+    """The Majority Leader's schedule page -> its text lines, the hidden
+    pasted fragments dropped."""
+    page = re.sub(r'<div class="telerik_paste_container".*?</div>', " ", page or "", flags=re.S)
+    i = page.find('class="middlecopy"')
+    seg = page[i:] if i >= 0 else page
+    seg = re.sub(r"<script.*?</script>|<style.*?</style>", " ", seg, flags=re.S)
+    seg = re.sub(r"<(?:br|/p|/div|/h\d|/li|/tr)[^>]*>", "\n", seg, flags=re.I)
+    return [oneline(re.sub(r"<[^>]+>", " ", ln)) for ln in seg.splitlines() if strip_tags(ln)]
+
+
+def parse_ml_weekly(page, today, congress=CURRENT_CONGRESS):
+    """[{date, heading, balance, bills: [key], lines: [str]}] per day heading."""
+    days, cur = [], None
+    for ln in ml_lines(page):
+        m = _ML_DAY.match(ln)
+        if m:
+            when = dated(m.group(1), m.group(2), m.group(3), today)
+            if when is None:
+                cur = None
+                continue
+            cur = {"date": when, "heading": ln[:120], "balance": bool(m.group(4)), "bills": [], "lines": []}
+            days.append(cur)
+            continue
+        if cur is None:
+            continue
+        lead = re.match(r"^((?:Senate Amendments? to )?(?:H\.R\.|S\.|H\.\s?Res\.|H\.J\.\s?Res\.|H\.\s?Con\.\s?Res\.|"
+                        r"S\.J\.\s?Res\.|S\.\s?Res\.|S\.\s?Con\.\s?Res\.)\s?\d{1,5})\b", ln, re.I)
+        if lead:
+            for key in bill_refs(lead.group(1), congress):
+                if key not in cur["bills"]:
+                    cur["bills"].append(key)
+                    cur["lines"].append(ln[:300])
+        if ln.upper().startswith("WEEK OF ") or "Floor Schedule" in ln[:40]:
+            cur = None
+    # A bill under a single day's heading wins over a "balance of the week" listing.
+    return [d for d in days if d["bills"]]
+
+
+def date_house_floor(conn, days, today):
+    """Set the date of this week's floor rows from the Majority Leader's day
+    headings. Returns the rows dated."""
+    n = 0
+    single = {k for d in days if not d["balance"] for k in d["bills"]}
+    for d in days:
+        week = monday(datetime.date.fromisoformat(d["date"])).isoformat()
+        for key in d["bills"]:
+            if d["balance"] and key in single:
+                continue
+            n += conn.execute(
+                "UPDATE us_schedule SET date=?, day_note=? WHERE chamber='house' AND kind='floor' "
+                "AND week_of=? AND bill_key=?", (d["date"], d["heading"], week, key)).rowcount
+    return n
+
+
+def parse_clerk_next(raw):
+    """The Clerk's floor XML -> 'YYYY-MM-DDTHH:MM' the House next convenes, or None."""
+    m = re.search(rb'next-legislative-day-convenes="(\d{8})T?(\d{2}:?\d{2})?', raw or b"")
+    if not m:
+        return None
+    d = m.group(1).decode()
+    t = (m.group(2) or b"").decode().replace(":", "")
+    return "{0}-{1}-{2}{3}".format(d[:4], d[4:6], d[6:], "T{0}:{1}".format(t[:2], t[2:]) if t else "")
+
+
+def latest_crec(rss):
+    """The newest Congressional Record package ID in govinfo's RSS feed."""
+    got = sorted(set(re.findall(r"CREC-\d{4}-\d{2}-\d{2}", rss or "")))
+    return got[-1] if got else None
+
+
+def next_meeting_url(mods):
+    """The Daily Digest granule holding "Next Meeting of the SENATE", from an issue's MODS."""
+    for m in re.finditer(r'<relatedItem type="constituent" ID="id-([^"]+)"[^>]*>\s*<titleInfo>\s*<title>([^<]*)</title>',
+                         mods or ""):
+        if "Next Meeting of the SENATE" in m.group(2):
+            gid = m.group(1)
+            pkg = gid.split("-pt")[0]
+            return "https://www.govinfo.gov/content/pkg/{0}/html/{1}.htm".format(pkg, gid)
+    return None
+
+
+def parse_next_meeting(page, issue_date, congress=CURRENT_CONGRESS):
+    """The granule's text -> {date, time, program, bills} for the Senate, or None."""
+    text = html.unescape(re.sub(r"<[^>]+>", " ", page or ""))
+    i = text.find("Next Meeting of the SENATE")
+    if i < 0:
+        return None
+    j = text.find("Next Meeting of the HOUSE", i)
+    block = " ".join(text[i:j if j > 0 else i + 3000].split())
+    m = re.search(r"Next Meeting of the SENATE\s+([\d:.]+ [ap]\.m\.|[Nn]oon),\s+(\w+day),\s+(\w+ \d{1,2})", block)
+    if not m:
+        return None
+    when = dated(m.group(2), m.group(3).split()[0], m.group(3).split()[1], issue_date)
+    prog = block.split("Program for", 1)
+    program = ("Program for" + prog[1]).strip() if len(prog) > 1 else block[m.end():].strip()
+    return {"date": when, "time": m.group(1), "program": program[:600],
+            "bills": bill_refs(program, congress)}
+
+
+def pull_days(conn, client, today, tax, wl, log=print, dry=False, t=None, senate=True):
+    """The Majority Leader's day headings, the Clerk's next sitting and the
+    Record's next Senate meeting (module docstring). Never fatal."""
+    t = t or Tally()
+    congress = us_store.congress_on(today)
+    try:
+        days = parse_ml_weekly(client.get_text(ML_WEEKLY, FEED, "ml-weekly"), today, congress)
+        n = 0 if dry else date_house_floor(conn, days, today)
+        log("  Majority Leader's weekly schedule: {0} day heading(s) with bills ({1}); {2} floor row(s) dated".format(
+            len(days), ", ".join("{0} {1}".format(d["date"], len(d["bills"])) for d in days) or "none", n))
+    except FetchError as exc:
+        log("  [gap] Majority Leader's schedule: {0}".format(str(exc)[:80]))
+        if not dry:
+            _gap(conn, today, "house floor days (majorityleader.gov): {0}".format(exc))
+        t.gaps += 1
+    nxt = None
+    for back in range(8):
+        # The latest legislative day's file: a day the House did not meet has none.
+        day = (datetime.date.fromisoformat(today) - datetime.timedelta(days=back)).isoformat()
+        try:
+            nxt = parse_clerk_next(client.get_bytes(CLERK_FLOOR.format(day.replace("-", "")), FEED,
+                                                    "clerk-floor-" + day))
+            break
+        except FetchError:
+            continue
+    if nxt and nxt[:10] >= today:
+        log("  Clerk: the House next convenes {0}".format(nxt))
+        if not dry:
+            store_week(conn, "house", "clerk", monday(datetime.date.fromisoformat(nxt[:10])).isoformat(),
+                       "listed", 0, "{0}: the House next convenes{1} (Clerk's floor proceedings)".format(
+                           nxt[:10], " at " + nxt[11:] if len(nxt) > 10 else ""), today)
+    else:
+        log("  Clerk: no floor file in the last week names a sitting ahead")
+    if not senate:
+        return t
+    try:
+        issue = latest_crec(client.get_text(CREC_RSS, FEED, "crec-rss"))
+        url = next_meeting_url(client.get_text(CREC_MODS.format(issue), FEED, "crec-mods-" + issue)) if issue else None
+        meet = parse_next_meeting(client.get_text(url, FEED, "crec-next-" + issue), issue[5:], congress) if url else None
+    except FetchError as exc:
+        log("  [gap] Congressional Record (govinfo): {0}".format(str(exc)[:80]))
+        if not dry:
+            _gap(conn, today, "senate next meeting (govinfo): {0}".format(exc))
+        t.gaps += 1
+        return t
+    if not meet or not meet["date"]:
+        log("  Congressional Record {0}: no Senate next meeting found".format(issue))
+        return t
+    log("  Senate next meeting (Record {0}): {1} {2}; {3} bill(s)".format(issue, meet["date"], meet["time"],
+                                                                     len(meet["bills"])))
+    if dry or meet["date"] < today:
+        return t
+    week = monday(datetime.date.fromisoformat(meet["date"])).isoformat()
+    for key in meet["bills"]:
+        store_row(conn, {"sched_key": "senate-floor-crec-{0}/{1}".format(meet["date"], key), "bill_key": key,
+                         "chamber": "senate", "kind": "floor", "week_of": week, "date": meet["date"],
+                         "text": meet["program"], "doc_url": url, "status": "listed"}, tax, wl, today)
+        t.rows += 1
+    have = conn.execute("SELECT status FROM us_schedule_weeks WHERE chamber='senate' AND source='floor' "
+                        "AND week_of=? AND last_seen=?", (week, today)).fetchone()
+    if not have or have[0] != "listed":
+        store_week(conn, "senate", "floor", week, "listed", len(meet["bills"]),
+                   "{0}: Convene at {1} (Congressional Record, Daily Digest). {2}".format(
+                       meet["date"], meet["time"], meet["program"][:300]), today)
+    conn.commit()
+    return t
+
+
 # --- the pulls ---------------------------------------------------------------
 
 class Tally:
@@ -653,9 +879,8 @@ def pull_senate(conn, client, first, last, today, tax, wl, log=print, dry=False,
 
 
 def stamp_heartbeat(conn, today):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/us_schedule.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/us_schedule.py")
     conn.commit()
 
 
@@ -708,6 +933,10 @@ def main():
             gaps += pull_house_committees(conn, client, seed, stamp, tax, wl, budget=budget).gaps
     if not args.no_senate:
         gaps += pull_senate(conn, client, first, last, stamp, tax, wl, dry=args.dry_run).gaps
+    if not args.senate_only:
+        # After the floor list (the rows it dates) and after senate.gov (whose
+        # floor note stands when it answered). Its gaps are said, not fatal.
+        pull_days(conn, client, stamp, tax, wl, dry=args.dry_run)
     if not args.dry_run:
         stamp_heartbeat(conn, stamp)
         n = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731

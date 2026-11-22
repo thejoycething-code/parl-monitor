@@ -350,7 +350,7 @@ runner, as the US Senate probe was.
 
 ## Phase plan
 
-**Week ahead (11 October 2026): not built.** The Chamber's hosts refuse UK addresses (X9), so the Gaceta's orden del día could not be probed from the laptop, and it is printed on the morning of the sitting, never a week ahead. A GitHub-side reader of the day's orden del día is left to a later decision.
+**Week ahead (11 October 2026): not built.** (Built 23 October 2026: see "The GitHub half widened" below.) The Chamber's hosts refuse UK addresses (X9), so the Gaceta's orden del día could not be probed from the laptop, and it is printed on the morning of the sitting, never a week ahead. A GitHub-side reader of the day's orden del día is left to a later decision.
 
 1. **Phase 1 (built):** deputies, iniciativas with progress, every vote
    with every position, linked to iniciativas through the Gaceta.
@@ -497,3 +497,80 @@ Kept: titled notes of the executive, decentralised and autonomous bodies, legisl
 **Measured, live run 16 October 2026** (scratch store): 62 days read (16 August to 16 October), 853 notes listed in the window, 3 on our ground; 8 draft NOMs out for comment, every one with a computed closing date (2 to 29 November), none on our ground.
 
 **Examples**: on our ground: "Decreto de entornos digitales seguros para niñas, niños y adolescentes" (regulation, Presidencia de la República, 14 October; areas 6 and 7). Deadline rows (listed, not on our ground): PROY-NOM-027-SSA-2026, prevention and elimination of leprosy (regulation_draft, Secretaría de Salud, published 1 October, closes 29 November); NOM-003-SSPC-2011 modification, civil protection signs (regulation_draft, Seguridad y Protección Ciudadana, closes 23 November).
+
+## Reservas from the Gaceta's Proyecto de Acta (built 20 October 2026, branch `gaps-latam`; GitHub side, unmeasured)
+
+A vote "EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS" names no reserva (151 of
+the store's 285 votes mention reserved articles, sha cd398c87f1c2). Every
+day issue of the Gaceta Parlamentaria prints the "Proyecto de Acta" of the
+previous sitting, which narrates, per dictamen: the articles reserved, each
+reserva (presenter, group, fate: desechada, aceptada, retirada) and the
+nominal votes with their counts. `tools/mx_reservas.py` (new table
+`mx_reservas`) reads the issues of D+1 to D+7 for each reserved-articles vote
+of day D without reservas, and ties a block to the vote only when its
+nominal vote on the reserved articles has exactly that vote's favor and
+contra; anything else is a gap. Classified with taxonomy-es (mx) for review
+only; the division's areas are not changed. The reservas' own DICE / DEBE
+DECIR texts (Anexos R<L>, one PDF per group) are not read.
+
+Built for the GitHub runner (a step of `jobs/mx-collect.sh`): the Chamber's
+hosts time out from the UK (TCP connect, 20 October 2026), so robots.txt is
+asked on the runner through the guard, and **nothing has been measured
+live**. Tested on the Wayback Machine's copy of the issue of 25 June 2025
+(fetched through the guard): the Guardia Nacional law of 24 June 2025, 45
+reservas (30 desechadas, 12 retiradas, 3 aceptadas), tied to dip-66-119
+(351-124). The Senate's Gaceta stays closed (robots.txt and Imperva).
+
+## Petitions, citizens' and referendum initiatives (21 October 2026, branch `petitions-more`)
+
+**Not built: no reachable official listing.** Checked through the guarded client from the UK laptop:
+
+- **Consulta popular and iniciativa ciudadana at the INE** (www.ine.mx; robots.txt allows the site): the page `/consulta-popular/` answers with an empty body and `x-amzn-waf-action: challenge` (AWS WAF bot check), so nothing there was read; a challenge is recorded, never solved. `centralelectoral.ine.mx` is the INE's newsroom (WordPress), not a list of initiatives.
+- **The Senate** (www.senado.gob.mx) stays out: Imperva challenge and the `Disallow: /#test` question still Waiting on Chris (above).
+- **The Chamber's Gaceta** lists the rare iniciativas ciudadanas among its iniciativas, which the GitHub-run collector already stores as bills; its hosts refuse UK connections, so no petitions reader could be verified from here.
+- Government consultations (CONAMER, DOF draft NOMs) are consultations, already in `src/gov_doc_sources/mx.py`.
+
+## Written questions: not built (21 October 2026, parity package 10, branch `speeches-questions`; proposiciones built 23 October 2026, below)
+
+The Gaceta's preguntas (and proposiciones asking the Executive for information) are on gaceta.diputados.gob.mx, which refuses UK addresses (TCP timeout from the laptop again on 21 October 2026) and answers only GitHub's runners; www.senado.gob.mx answered 403. Nothing could be measured from here and no workflow may be dispatched from a session, so no collector was built blind. A gap until a runner-side probe is run.
+
+
+## The GitHub half widened (23 October 2026: Chris, 'Try everything here now'; branch `sk-mx`)
+
+`tools/mx_gaceta.py`, a step of `jobs/mx-collect.sh` after the reservas and before length of service, inside the existing fortnightly `mx-weekly.yml` run (no new schedule, no new workflow). One walk of the Gaceta's day issues (`/Gaceta/66/<yyyy>/<mon>/<yyyymmdd>.html`, a 404 is a day without one) from tomorrow back ten days; every issue read is shared by the four readers:
+
+| Reader | Source | Stored | Notes |
+|---|---|---|---|
+| Agenda (`src/agendas/mx.py`) | each issue's **Anexo O / OV** (the plenary's orden del día; the Gaceta posts it "la noche previa a la sesión") and its **Convocatorias / Citatorios** (committee meetings with their own orden del día) | `country_agenda` (cc `mx`), the edition's week ahead (`src/editions/mx.py` now has `week_ahead`) | convocatorias reach one to seven days ahead (issues of 7-13 October 2026); a Saturday run sees the last sitting's orden del día (past) and next week's committee meetings. Orden del día points are keyed by section and words, not by sitting, because the pending iniciativas are reprinted at every sitting (383 on 2 December 2025); no refs (the orden del día prints no iniciativa numbers; bills are matched by key only) |
+| Proposiciones (`read_proposiciones`) | each issue's **Anexo III** index and its group pages **III-1 ... III-n** | `mx_questions`, kind `proposicion`, on our ground only (taxonomy-es for mx over the title and text); answer `untracked` | `src/chamber_store.COUNTRIES` gains `mx: (questions,)`, so the edition's "asked" section, coverage's `mx_record_reads` (one row per issue, `prop/<date>`) and the `MX chamber` heartbeat follow |
+| Seat changes (`seat_events`) | each issue's **Proyecto de Acta**: "rinde protesta de ley y entra en funciones" (a deputy taking the seat mid-term), "solicita licencia ... a partir del ...", "informa(n) su reincorporación ... a partir del ..." (days spelt out or in figures) | `mx_seat_events` (member_key when the words of the name match one deputy, in any order) | measured on the 211 day issues archived by the 21 October run: 13 oaths, 8 leaves, 9 returns since October 2024. `src/member_service.from_mx_store` dates a mid-term deputy's period from the oath (DAY precision); the others keep the legislature (TERM) |
+| Profiles (`--profiles`, every 28 days) | SITL `curricula.php?dipt=N`, one per sitting deputy | `mx_profiles`: principio de elección, entidad, distrito, curul, suplente, commissions with the post held | 499 requests at SITL's one a second, its own ten-minute budget, oldest-read first; three unreadable or field-less pages stop it (a changed layout). SITL prints no seat dates: those come from the actas above. Birth date, telephone and e-mail are not stored |
+
+**Unmeasured live.** The hosts refuse UK addresses (and Anthropic's fetcher: connection refused on 23 October 2026), so the readers were built on the day issues in the raw archive of the 21 October run and on Wayback copies (orden del día of 2 December 2025, Anexo III and III-2, curricula of dipt 102 from February 2026). The first runner run's `mx-gaceta:` and `mx-agenda:` lines (now in the run summary) say what was read.
+
+**Actions minutes.** About 15 Gaceta requests for the walk and the ordenes del día plus about 25 for the proposiciones (a sitting day has one Anexo III of four to seven group pages) at one a second: about two minutes a run, so about 4 minutes a month at two runs a month (X9). The curricula add up to ten minutes once every 28 days. With job overhead, about **15 minutes a month** more, on top of the current 300-400; the pull job's 95-minute timeout is unchanged (the 21 October run took 28 minutes).
+
+## Speeches and the sample fetch (29 October 2026: Chris, "Extend Mexico"; branch `mx-chamber-runner`)
+
+Inside the existing fortnightly `mx-weekly.yml` run (X9; no new schedule, no new workflow), after `tools/mx_gaceta.py`:
+
+| Feature (priority) | State |
+|---|---|
+| a. **Debates** | **Built, blind**: `tools/mx_chamber.py` reads the Crónica Parlamentaria (cronica.diputados.gob.mx). Robots.txt asked on the runner through the guard (an unreachable robots.txt is Disallow). It finds the versión estenográfica / Diario de los Debates indexes on the home page (remembered in `data/mx-chamber-state.json`), takes every dated sitting document they link, and reads each sitting once (`mx_record_reads`, doc `cronica/<path>`), at most 8 a run, oldest first, from 1 September 2026 on the first run and 21 days back after. Speaker turns ("La diputada X (Morena): ..."), the chair and secretaries never stored, debate = nearest heading, each speech classified on its own passages (`chamber_store.classify_speech`), stored in `mx_speeches` (`chamber_store.COUNTRIES["mx"]` now has speeches, so the edition's speeches section, stance and why-lines read them). Party at the speech: the record's brackets, else the chair's call ("del Grupo Parlamentario de Morena"), else the stored party. A long page with no turn recognised is a gap, read again next run. |
+| b. **Questions and answers** | Proposiciones con punto de acuerdo were built 23 October (above). Answers: measured on the 211 day issues of the 21 October run, the actas name "contestaciones a puntos de acuerdo aprobados" by title only (8 mentions in 2 issues), with no number tying them to a proposición; title matching is not used, so not built. |
+| c. **Committees** | Agendas: the Gaceta's convocatorias already reach `country_agenda` (mx_gaceta, 23 October), which the committees page draws. Members: each deputy's commissions with the post are in `mx_profiles` (SITL curricula, every 28 days). The committee pages on web.diputados.gob.mx (`/inicio/comisiones`, `/inicio/comision/<uuid>`) are in the sample fetch below; no reader until their shape is known. |
+| d. **Sitting and agenda** | Built 23 October (the orden del día, Anexo O/OV). |
+| e. **Grupos de amistad, declaraciones** | Sample fetch only, robots.txt first. Declarations pages are kept as links and headings only (a declaration may list relatives, never stored). |
+
+**The sample fetch.** No page of the Crónica or of web.diputados.gob.mx could be obtained legitimately (UK addresses refused, archive copies and mirrors not used), so the parsers follow the record's published shape and hand-written fixtures (`tests/fixtures/mx/cronica/`). `mx-weekly.yml` has a `samples_only` input: run by hand `gh workflow run mx-weekly.yml --ref <branch> -f samples_only=true`. Its one job asks robots.txt and at most 20 pages (`tools/mx_chamber.py --samples`) and uploads them as the `mx-samples` artifact (3 days); no store is fetched, nothing is published or committed. About 2 minutes of runner time.
+
+**Actions minutes.** The weekly step: about 5 index requests plus at most 8 sitting pages at one a second, under a minute a run, inside its own 5-minute budget; the first run's backfill (September and October) drains over two or three runs. About **2 minutes a month** at two runs a month; the pull job's 95-minute timeout is unchanged.
+
+**First sample (29 October 2026, run 40945804392).** Five pages, none with content: the Crónica's home is a shell of two iframes (`/indice.html` the index, `/hoy.html` the day's record), and web.diputados.gob.mx answers every path with the same Angular shell (`<app-root>`, `main.<hash>.js`), its data from a JSON API; www.diputados.gob.mx is a meta refresh to web. Discovery now walks the frames and the index pages they link (six pages at most, breadth first) and remembers the pages that listed sittings. The sample fetch now takes the frames, their index pages and three recent sittings, and the main bundle the shell names, the API URLs in it (`api-candidates.json`) and one response each for committees, members, agenda, grupos de amistad and declaraciones where robots.txt allows (declarations: field names only). Second sample: `gh workflow run mx-weekly.yml -R thejoycething-code/parl-monitor --ref mx-chamber-runner -f samples_only=true`.
+
+**Second sample (29 October 2026, run 40957297719).** The Crónica, read: `/indice.html` (the index frame) links Versiones estenográficas, Congreso General, the Diario de los Debates (HTML and PDF, one index per legislature back to the XXVII); `/hoy.html` (the main frame, 247 KB) lists 564 sittings back to 2014 as `/Ve<dd><mon><yyyy>.html` (newest `Ve28oct2026.html`; `-V` the evening sitting, `-Foro` forums left out). The three sitting records sampled were older Congreso General ones (the walk had not yet understood the `Ve` names): a turn is `<p><b>La diputada ...:</b> ...`, the presidency and secretaries named by role, the record's own index (`<a href="#pri">Diputada María Alemán Muñoz Castillo, PRI</a>`) anchoring each part. The reader is fitted to this (`tests/fixtures/mx/cronica/real-*.html.gz`, trimmed copies). **web.diputados.gob.mx**: the main bundle calls one API, Apollo GraphQL at `https://micrositios.diputados.gob.mx:4001/graphql` (POST), with no key, token or authorization header in the bundle. Operations for committees exist (`getAllComisiones(Legislacion)`, `getIntComision(Oid)`: members with party and role, `getReunionComision(Oid)`: meetings with convocatoria, orden del día, acta and versión estenográfica links); none for grupos de amistad or declaraciones (no such word in the bundle). **Not built**: an undocumented POST API (the house rule, as parlament.hu's widget API), and its robots.txt is unknown (port 4001, unreachable from the UK). The third sample asks that robots.txt (only) and fetches three LXVI records from `/hoy.html`. Chris decides whether the GraphQL endpoint may be read.
+
+
+**Third sample (29 October 2026, run 40971710008) and Chris's decision.** Three LXVI records (`Ve29oct2026-SEP`, a comparecencia; `Ve28oct2026`; `Ve27oct2026-V`, 316 KB) checked the reader: the bold often closes inside the speaker's name (`<b>La diputada Gloria Elizabeth</b> Núñez Sánchez:`), so the lead and its words are read together; ministers and the Mesa's secretary named by office (`La secretaria Laura Itzel Castillo Juárez:`) are their own turns, never a deputy's; index entries now read `Claudia Ruiz Massieu Salinas, PMC` (no "Diputada"); the chair's calls give the party in more forms (`Tiene ahora el uso de la palabra el diputado X, de Morena`; a call by a shorter form of the name). On the three records, 162 deputies' turns, 141 with a party from the record itself, the rest from `mx_members`. Fixtures: `real-ve*.html.gz` (trimmed). robots.txt allows `https://micrositios.diputados.gob.mx:4001/graphql`; **Chris approved its use ("Yes", 29 October 2026)**.
+
+**Committees via the GraphQL API: approved, refused, not used (30 October 2026).** The bundle's queries, for a future permission: `{ getAllComisiones(Legislacion: "<leg>") { Oid Nombre NombreCorto AcronimoComision IdComision } }`, `{ getIntComision(Oid: "<committee Oid>") { Oid OidDiputado DiputadoNombre Partido OidComision NombreComision Estado OrdenRol Rol Licencia OcultarNombre } }` (the bundle also selects Ubicacion and Extencion, an office location and telephone extension, which we would not ask for), `{ getReunionComision(Oid: "<committee Oid>") { Oid NombreReunion Comision NombreComision Fecha UrlConvocatoria UrlOrdenDia UrlListaAsistencia UrlActa UrlVersionEstenografica ... } }`, by POST to `https://micrositios.diputados.gob.mx:4001/graphql` (Apollo, no key or token in the bundle; the committee Oid is the uuid in `/inicio/comision/<uuid>`; the Legislacion value the site sends is in a lazily loaded chunk, not read). Chris approved its use on 29 October 2026 ("Yes"), robots.txt allowing it. **On 30 October 2026 the endpoint answered HTTP 403 Forbidden to the runner** (fourth sample, run 40979391548: both committee-list queries, LXVI and 66; the guard then stopped the rest). A refusal is a gap, never worked around (no browser headers, Origin or Referer), so the reader built for it was removed before merge and nothing asks the endpoint; the sample step only records robots.txt's verdict on it. **The route is a permission request to the Chamber** (its Dirección General de Tecnologías de Información) for programmatic read access. Meanwhile committee agendas come from the Gaceta's convocatorias and seats from the SITL curricula (`mx_profiles`).

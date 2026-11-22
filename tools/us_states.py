@@ -77,13 +77,14 @@ import argparse
 import ast
 import csv
 import datetime
+import http.client
 import io
 import json
 import os
 import sys
 import time
 import zipfile
-from urllib.parse import urlencode
+from urllib.parse import quote, urlsplit, urlunsplit, urlencode
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -96,6 +97,10 @@ HEARTBEAT = "US states"
 API = "https://v3.openstates.org"
 PEOPLE = "https://data.openstates.org/people/current/{0}.csv"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
+# The collector's own name in the taxonomy (v1.32, 28 October 2026): terms
+# tagged [only: us-states] or [except: us-states] are guarded for the fifty
+# states alone ("foster care", "child protection", "human trafficking").
+TAXONOMY_COUNTRY = "us-states"
 INCLUDES = ("sponsorships", "abstracts", "actions", "votes", "sources", "other_titles")
 PER_PAGE = 20                   # the API refuses more: "must be in [1, 20]"
 API_SPACING_S = 6.5             # default tier: 10 a minute
@@ -660,11 +665,17 @@ def merge_into(conn, bill_id, b, res, today):
                  "url=COALESCE(url, ?), last_seen=? WHERE bill_id=?",
                  (intro, latest, latest_at, lower, upper, law, veto, uss.dumps(areas), b.get("url"),
                   today, bill_id))
-    stored = {(d, ch) for d, ch in conn.execute(
-        "SELECT date, chamber FROM uss_votes WHERE bill_id=?", (bill_id,))}
+    # A vote another source already holds (same day, same chamber) is not
+    # stored twice. Two roll calls of the SAME source on one day (an
+    # amendment and the passage: Arkansas, 19 November 2026) are both kept.
+    stored = conn.execute("SELECT date, chamber, vote_id FROM uss_votes WHERE bill_id=?",
+                          (bill_id,)).fetchall()
     host = dict(b, id=bill_id)
     for v in b["votes"]:
-        if (v["date"], v["chamber"]) in stored and not conn.execute(
+        mine = v["id"].split(":")[0] + ":" if ":" in v["id"] else v["id"]
+        other = any(d == v["date"] and ch == v["chamber"] and not vid.startswith(mine)
+                    for d, ch, vid in stored)
+        if other and not conn.execute(
                 "SELECT 1 FROM uss_votes WHERE vote_id=?", (v["id"],)).fetchone():
             continue
         store_vote(conn, host, v, today)
@@ -797,17 +808,54 @@ def zip_through(stamp):
     return (datetime.date.fromisoformat(day) - datetime.timedelta(days=ZIP_LAG_DAYS)).isoformat()
 
 
+# The health DM's words when a bulk file answers with a sign-in page instead
+# of a zip (22 November 2026: Open States is now Plural's, and its bulk
+# downloads page asks for a login; the files themselves did not yet).
+BULK_LOGIN = "Open States bulk files now need a login"
+
+
+def bulk_login_page(raw):
+    """True when a bulk file's bytes are a web page (a sign-in form, or where
+    a redirect to one ended) rather than a zip."""
+    if not raw or raw[:2] == b"PK":
+        return False
+    head = raw[:4096].lower()
+    return b"<html" in head or b"<!doctype html" in head or b"login" in head
+
+
+def bulk_url(url):
+    """A bulk file's URL made safe to request. Open States names some
+    files after the session's display name, spaces and all ('CA_20252026
+    Special Session 1_csv_...zip', 13 November 2026), and http.client
+    refuses a URL with a space in it: that one file ended the whole
+    fifty-state loop at California. Percent-encode the path; a path
+    already encoded is left as it is."""
+    parts = urlsplit(url)
+    return urlunsplit(parts._replace(path=quote(parts.path, safe="/%:@!$&'()*+,;=-._~")))
+
+
 def bulk_read(conn, client, tax, wl, s, today, tally, since=None, log=print):
     """Read one session's bulk file: whole (first read, --full) or only bills
     with an action since `since`. Returns True when read."""
     st = s["state"]
     try:
-        raw = client.get_bytes(s["zip_url"], FEED, "bulk-{0}-{1}".format(st, s["session"]),
+        raw = client.get_bytes(bulk_url(s["zip_url"]), FEED, "bulk-{0}-{1}".format(st, s["session"]),
                                timeout=BULK_TIMEOUT, archive=False)
+    except (ValueError, http.client.InvalidURL) as exc:
+        # One state's odd URL is that state's gap, never the end of the run.
+        _gap(conn, today, "{0} {1}: bulk file URL not requestable ({2})".format(
+            st.upper(), s["session"], type(exc).__name__))
+        log("  [gap] {0} {1}: bulk file URL not requestable".format(st.upper(), s["session"]))
+        return False
     except FetchError as exc:
         _gap(conn, today, "{0} {1}: bulk file refused ({2})".format(
             st.upper(), s["session"], getattr(exc.cause, "code", exc.cause)))
         log("  [gap] {0} {1}: bulk file refused".format(st.upper(), s["session"]))
+        return False
+    if bulk_login_page(raw):
+        _gap(conn, today, "{0} {1}: {2}".format(st.upper(), s["session"], BULK_LOGIN))
+        log("  [gap] {0}: {1} {2} answered with a web page, not a zip".format(
+            BULK_LOGIN, st.upper(), s["session"]))
         return False
     known = known_ids(conn, st)
 
@@ -1105,6 +1153,10 @@ def order_states(conn, states):
 
 # --- offline -------------------------------------------------------------------------
 
+def load_taxonomy():
+    return filt.load_taxonomy(TAXONOMY, country=TAXONOMY_COUNTRY)
+
+
 def empty_watchlist():
     """The states watchlist is applied by KEY (us_states_store.add_watch_areas)."""
     return filt.Watchlist(entities=[], bill_titles=[], act_shorts=[])
@@ -1113,7 +1165,7 @@ def empty_watchlist():
 def reclassify(conn, tax=None, log=print):
     """Re-derive stored bills' areas, offline. It can only NARROW: a bill
     the old net missed was never stored (re-read with --full to widen)."""
-    tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
+    tax = tax if tax is not None else load_taxonomy()
     wl = empty_watchlist()
     conn.row_factory = None
     changed = 0
@@ -1152,9 +1204,8 @@ def summary(conn, log=print):
 
 
 def stamp_heartbeat(conn, today):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/us_states.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/us_states.py")
     conn.commit()
 
 
@@ -1263,7 +1314,7 @@ def main(argv=None):
     missing = [st for st in states if st not in by_state]
     for st in missing:
         _gap(conn, today, "{0}: not in Open States' jurisdiction list".format(st.upper()))
-    tax = filt.load_taxonomy(TAXONOMY)
+    tax = load_taxonomy()
     wl = empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     tally = Tally()

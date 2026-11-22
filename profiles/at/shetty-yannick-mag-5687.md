@@ -1,6 +1,6 @@
 # Shetty Yannick, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9 Wien (W)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: NEOS (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 122, “Dagegen” 63.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 17, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 18, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -49,26 +64,26 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 31 Jan 2024 | [Kein Zwang zur Ehe: Maßnahmen gegen Zwangsverheiratung](https://www.parlament.gv.at/gegenstand/XXVII/A/3843) | XXVII/A/3843 | named on the item (Selbständiger Entschließungsantrag) | prostitution and trafficking |
-| 24 May 2023 | [Maßnahmenpaket gegen Zwangsheirat](https://www.parlament.gv.at/gegenstand/XXVII/A/3399) | XXVII/A/3399 | named on the item (Selbständiger Entschließungsantrag) | prostitution and trafficking |
-| 1 Mar 2023 | [Konversionstherapien stoppen](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1024) | XXVII/UEA/1024 | named on the item (Unselbständiger Entschließungsantrag) | conversion practices |
-| 1 Mar 2023 | [Wechsel zwischen eingetragener Partnerschaft und Ehe ermöglichen](https://www.parlament.gv.at/gegenstand/XXVII/A/3192) | XXVII/A/3192 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 27 Apr 2022 | [Maßnahmenpaket gegen LGBTIQ-Feindlichkeit und für mehr Diversität im Bundesheer](https://www.parlament.gv.at/gegenstand/XXVII/A/2479) | XXVII/A/2479 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 27 Apr 2022 | [Schließung von Kinderehen verhindern](https://www.parlament.gv.at/gegenstand/XXVII/A/2449) | XXVII/A/2449 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 22 Sep 2021 | [Volle Unterstützung der Entschließung des Europäischen Parlaments zu den Rechten von LGBTIQ-Personen in der EU](https://www.parlament.gv.at/gegenstand/XXVII/A/1888) | XXVII/A/1888 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 22 Sep 2021 | [Volle Unterstützung der Entschließung des Europäischen Parlaments zu Rechten von LGBTIQ-Personen in der EU](https://www.parlament.gv.at/gegenstand/XXVII/A/1883) | XXVII/A/1883 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 16 Jun 2021 | [Angriffe auf LGBTIQ-Rechte in Ungarn aufs Schärfste verurteilen](https://www.parlament.gv.at/gegenstand/XXVII/UEA/558) | XXVII/UEA/558 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights |
+| 31 Jan 2024 | [Kein Zwang zur Ehe: Maßnahmen gegen Zwangsverheiratung (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/3843) | XXVII/A/3843 | named on the item (Selbständiger Entschließungsantrag) | prostitution and trafficking |
+| 24 May 2023 | [Maßnahmenpaket gegen Zwangsheirat (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/3399) | XXVII/A/3399 | named on the item (Selbständiger Entschließungsantrag) | prostitution and trafficking |
+| 1 Mar 2023 | [Konversionstherapien stoppen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1024) | XXVII/UEA/1024 | named on the item (Unselbständiger Entschließungsantrag) | conversion practices |
+| 1 Mar 2023 | [Wechsel zwischen eingetragener Partnerschaft und Ehe ermöglichen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/3192) | XXVII/A/3192 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 27 Apr 2022 | [Maßnahmenpaket gegen LGBTIQ-Feindlichkeit und für mehr Diversität im Bundesheer (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2479) | XXVII/A/2479 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 27 Apr 2022 | [Schließung von Kinderehen verhindern (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2449) | XXVII/A/2449 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 22 Sep 2021 | [Volle Unterstützung der Entschließung des Europäischen Parlaments zu den Rechten von LGBTIQ-Personen in der EU (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1888) | XXVII/A/1888 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 22 Sep 2021 | [Volle Unterstützung der Entschließung des Europäischen Parlaments zu Rechten von LGBTIQ-Personen in der EU (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1883) | XXVII/A/1883 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 16 Jun 2021 | [Angriffe auf LGBTIQ-Rechte in Ungarn aufs Schärfste verurteilen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/558) | XXVII/UEA/558 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights |
 | 27 May 2021 | [Selbstbestimmung und Anerkennung von transidenten, nicht-binären und intergeschlechtlichen Menschen](https://www.parlament.gv.at/gegenstand/XXVII/PET/62) | XXVII/PET/62 | named on the item (Petition im Nationalrat) | sex-based rights |
-| 26 May 2021 | [LGBTIQ-inklusive Lehr- und Lernmaterialien und niederschwellige Anlaufstellen in Österreichs Schulen](https://www.parlament.gv.at/gegenstand/XXVII/A/1694) | XXVII/A/1694 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 19 May 2021 | [Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen](https://www.parlament.gv.at/gegenstand/XXVII/A/1600) | XXVII/A/1600 | named on the item (Selbständiger Entschließungsantrag) | conversion practices |
-| 19 May 2021 | [Einrichtung queerer Jugendzentren in Österreich](https://www.parlament.gv.at/gegenstand/XXVII/A/1598) | XXVII/A/1598 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 19 May 2021 | [Hotlines und Beratungsstellen für LGBTIQ-Jugendliche](https://www.parlament.gv.at/gegenstand/XXVII/A/1597) | XXVII/A/1597 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 24 Feb 2021 | [Ausbau von Therapieplätzen für LGBTIQ-Geflüchtete](https://www.parlament.gv.at/gegenstand/XXVII/A/1317) | XXVII/A/1317 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 24 Feb 2021 | [Umsetzung des dritten Geschlechtseintrags im Meldewesen](https://www.parlament.gv.at/gegenstand/XXVII/A/1293) | XXVII/A/1293 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 20 Jan 2021 | [Stopp der Homophobie und LGBTIQ-Feindlichkeit in Ungarn](https://www.parlament.gv.at/gegenstand/XXVII/UEA/424) | XXVII/UEA/424 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights |
-| 10 Dec 2020 | ["Konversionstherapien stoppen" - einstimmige Entschließung von 2019 endlich umsetzen!](https://www.parlament.gv.at/gegenstand/XXVII/A/1132) | XXVII/A/1132 | named on the item (Selbständiger Entschließungsantrag) | conversion practices |
-| 17 Nov 2020 | [Strategie zur Gleichstellung von LGBTIQ in Österreich](https://www.parlament.gv.at/gegenstand/XXVII/A/1007) | XXVII/A/1007 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 14 Oct 2020 | ["Konversionstherapien stoppen" - einstimmige Entschließung von 2019 endlich umsetzen](https://www.parlament.gv.at/gegenstand/XXVII/A/943) | XXVII/A/943 | named on the item (Selbständiger Entschließungsantrag) | conversion practices |
+| 26 May 2021 | [LGBTIQ-inklusive Lehr- und Lernmaterialien und niederschwellige Anlaufstellen in Österreichs Schulen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1694) | XXVII/A/1694 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 19 May 2021 | [Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1600) | XXVII/A/1600 | named on the item (Selbständiger Entschließungsantrag) | conversion practices |
+| 19 May 2021 | [Einrichtung queerer Jugendzentren in Österreich (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1598) | XXVII/A/1598 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 19 May 2021 | [Hotlines und Beratungsstellen für LGBTIQ-Jugendliche (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1597) | XXVII/A/1597 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 24 Feb 2021 | [Ausbau von Therapieplätzen für LGBTIQ-Geflüchtete (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1317) | XXVII/A/1317 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 24 Feb 2021 | [Umsetzung des dritten Geschlechtseintrags im Meldewesen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1293) | XXVII/A/1293 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 20 Jan 2021 | [Stopp der Homophobie und LGBTIQ-Feindlichkeit in Ungarn (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/424) | XXVII/UEA/424 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights |
+| 10 Dec 2020 | ["Konversionstherapien stoppen" - einstimmige Entschließung von 2019 endlich umsetzen! (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1132) | XXVII/A/1132 | named on the item (Selbständiger Entschließungsantrag) | conversion practices |
+| 17 Nov 2020 | [Strategie zur Gleichstellung von LGBTIQ in Österreich (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1007) | XXVII/A/1007 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 14 Oct 2020 | ["Konversionstherapien stoppen" - einstimmige Entschließung von 2019 endlich umsetzen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/943) | XXVII/A/943 | named on the item (Selbständiger Entschließungsantrag) | conversion practices |
 
 9 earlier item(s) are in the store.
 
@@ -76,34 +91,48 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 22 Aug 2024 | [Mangelnde Aktivitäten gegen Hasskriminalität - beantwortet durch 18777/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/19401) | XXVII/J/19401 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
-| 26 Jul 2024 | [Zwangsverheiratung von Schülerinnen - beantwortet durch 18750/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/19373) | XXVII/J/19373 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 20 Jun 2024 | [Anzahl der in Österreich geschlossenen Kinderehen 2024 - beantwortet durch 18178/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18939) | XXVII/J/18939 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 17 Nov 2023 | [Zwangsheirat mit Migrationsaspekt - beantwortet durch 16366/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/16899) | XXVII/J/16899 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 17 Nov 2023 | [Zwangsheirat mit Migrationsaspekt - beantwortet durch 16364/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/16898) | XXVII/J/16898 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 29 Jun 2023 | [Anzahl der in Österreich geschlossenen Kinderehen 2023 - beantwortet durch 14940/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/15441) | XXVII/J/15441 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 7 Mar 2023 | [Kindesabnahmen und Obsorge durch den Staat - beantwortet durch 13999/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/14483) | XXVII/J/14483 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 13 Dec 2022 | [Schließung mutmaßlich staatsfeindlicher Moscheen - beantwortet durch 12909/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/13229) | XXVII/J/13229 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 13 Dec 2022 | [Schließung mutmaßlich staatsfeindlicher Moscheen - beantwortet durch 12884/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/13227) | XXVII/J/13227 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 7 Nov 2022 | [Umsetzungsstand Konversionstherapien stoppen - beantwortet durch 12610/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/12959) | XXVII/J/12959 | named on the item (Schriftliche Anfrage) | conversion practices |
-| 7 Nov 2022 | [Umsetzungsstand Konversionstherapien stoppen - beantwortet durch 12490/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/12958) | XXVII/J/12958 | named on the item (Schriftliche Anfrage) | conversion practices |
-| 11 May 2022 | [Anzahl der in Österreich geschlossenen Kinderehen - beantwortet durch 10678/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/10947) | XXVII/J/10947 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 24 Feb 2022 | [Gesetzesentwurf für ein umfassendes Verbot von Konversionstherapien](https://www.parlament.gv.at/gegenstand/XXVII/M/141) | XXVII/M/141 | named on the item (Mündliche Anfrage) | conversion practices |
+| 22 Aug 2024 | [Mangelnde Aktivitäten gegen Hasskriminalität - beantwortet durch 18777/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/19401) | XXVII/J/19401 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 26 Jul 2024 | [Zwangsverheiratung von Schülerinnen - beantwortet durch 18750/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/19373) | XXVII/J/19373 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 20 Jun 2024 | [Anzahl der in Österreich geschlossenen Kinderehen 2024 - beantwortet durch 18178/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/18939) | XXVII/J/18939 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 17 Nov 2023 | [Zwangsheirat mit Migrationsaspekt - beantwortet durch 16366/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/16899) | XXVII/J/16899 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 17 Nov 2023 | [Zwangsheirat mit Migrationsaspekt - beantwortet durch 16364/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/16898) | XXVII/J/16898 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 29 Jun 2023 | [Anzahl der in Österreich geschlossenen Kinderehen 2023 - beantwortet durch 14940/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/15441) | XXVII/J/15441 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 7 Mar 2023 | [Kindesabnahmen und Obsorge durch den Staat - beantwortet durch 13999/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/14483) | XXVII/J/14483 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 13 Dec 2022 | [Schließung mutmaßlich staatsfeindlicher Moscheen - beantwortet durch 12909/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/13229) | XXVII/J/13229 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 13 Dec 2022 | [Schließung mutmaßlich staatsfeindlicher Moscheen - beantwortet durch 12884/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/13227) | XXVII/J/13227 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 7 Nov 2022 | [Umsetzungsstand Konversionstherapien stoppen - beantwortet durch 12610/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/12959) | XXVII/J/12959 | named on the item (Schriftliche Anfrage) | conversion practices |
+| 7 Nov 2022 | [Umsetzungsstand Konversionstherapien stoppen - beantwortet durch 12490/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/12958) | XXVII/J/12958 | named on the item (Schriftliche Anfrage) | conversion practices |
+| 11 May 2022 | [Anzahl der in Österreich geschlossenen Kinderehen - beantwortet durch 10678/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/10947) | XXVII/J/10947 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 24 Feb 2022 | [Gesetzesentwurf für ein umfassendes Verbot von Konversionstherapien (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/M/141) | XXVII/M/141 | named on the item (Mündliche Anfrage) | conversion practices |
 | 11 Nov 2021 | [Umsetzungsstand Beschluss zum Schutz von intergeschlechtlichen Kindern und Jugendlichen vor medizinisch nicht notwendigen Eingriffen - bean…](https://www.parlament.gv.at/gegenstand/XXVII/J/8514) | XXVII/J/8514 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
 | 11 Nov 2021 | [Umsetzungsstand Beschluss zum Schutz von intergeschlechtlichen Kindern und Jugendlichen vor medizinisch nicht notwendigen Eingriffen - bean…](https://www.parlament.gv.at/gegenstand/XXVII/J/8513) | XXVII/J/8513 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
 | 11 Nov 2021 | [Umsetzungsstand Beschluss zum Schutz von intergeschlechtlichen Kindern und Jugendlichen vor medizinisch nicht notwendigen Eingriffen - bean…](https://www.parlament.gv.at/gegenstand/XXVII/J/8512) | XXVII/J/8512 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
-| 10 Nov 2021 | [Umsetzungsstand der einstimmigen Entschließung zum Verbot von sog. Konversionstherapien - beantwortet durch 8270/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/8503) | XXVII/J/8503 | named on the item (Schriftliche Anfrage) | conversion practices |
-| 10 Nov 2021 | [Umsetzungsstand der einstimmigen Entschließung zum Verbot von sog. Konversionstherapien - beantwortet durch 8344/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/8502) | XXVII/J/8502 | named on the item (Schriftliche Anfrage) | conversion practices |
-| 27 Jul 2021 | [LGBTIQ-Aufklärung als Teil der Werte- und Orientierungskurse - beantwortet durch 7421/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7566) | XXVII/J/7566 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 22 Jul 2021 | [Folgeanfrage - Transgender-Personen beim Bundesheer - beantwortet durch 7411/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7551) | XXVII/J/7551 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 10 Nov 2021 | [Umsetzungsstand der einstimmigen Entschließung zum Verbot von sog. Konversionstherapien - beantwortet durch 8270/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/8503) | XXVII/J/8503 | named on the item (Schriftliche Anfrage) | conversion practices |
+| 10 Nov 2021 | [Umsetzungsstand der einstimmigen Entschließung zum Verbot von sog. Konversionstherapien - beantwortet durch 8344/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/8502) | XXVII/J/8502 | named on the item (Schriftliche Anfrage) | conversion practices |
+| 27 Jul 2021 | [LGBTIQ-Aufklärung als Teil der Werte- und Orientierungskurse - beantwortet durch 7421/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/7566) | XXVII/J/7566 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 22 Jul 2021 | [Folgeanfrage - Transgender-Personen beim Bundesheer - beantwortet durch 7411/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/7551) | XXVII/J/7551 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
 
 18 earlier item(s) are in the store.
 
-## Committees and groups (16)
+## Committees and groups (19)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Ersatzmitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten (Mitglied, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 9 September 2026); Bildungsausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 6 March 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Hauptausschusses (Mitglied, since 19 March 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 9 October 2026); Umweltausschuss (Ersatzmitglied, since 26 February 2025); Unvereinbarkeitsausschuss (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Obmannstellvertreter, since 24 October 2024); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Israel (Mitglied); Parlamentarische Gruppe Österreich-Südkorea, Südostasien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS | Vorstandsmitglied (bis 06.06.2027) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Wien | Mitglied des Landesteams | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadt Wien | Mitglied der Bezirksvertretung Wien-Landstraße (05.06.2025 - 10.09.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 29 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

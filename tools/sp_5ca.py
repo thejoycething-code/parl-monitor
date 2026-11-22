@@ -37,13 +37,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, intel, stance
+from src import readings5ca as r5
 
 STANCE_PATH = os.path.join(ROOT, "config", "sp_stance.yaml")
 
 HEADER = ["Decision-Maker", "++", "+", "0", "-", "--", "Target (Y/N)",
           "Based on", "Confidence", "Evidence items", "Profile", "Comments"]
 
-SP_KIND_WEIGHT = {"vote": 5, "motion": 3, "motion-signed": 2, "question": 1}
+SP_KIND_WEIGHT = {"vote": 5, "motion": 3, "motion-signed": 2, "question": 1,
+                  r5.AUTO_KIND: r5.AUTO_WEIGHT}
 
 
 def load_stance(path=STANCE_PATH, section="divisions"):
@@ -78,6 +80,26 @@ def vote_stance(entry, vote):
     return None, None
 
 
+# AUTOMATIC VERDICTS (23 October 2026: Chris, 'Just go for the Mac Mini
+# suggestions'): "I can't score hundreds, even thousands, of votes. We can
+# always amend logic in the future." A recorded vote on a division with NO
+# signed placing entry (none, or `draft: true`) takes the Mac Mini judge's
+# automatic verdict (src/vote_verdicts.py, via src/readings5ca), scored +1 / -1
+# only, weighted under every signed act, every line saying AUTOMATIC and a row
+# it decides marked [AUTOMATIC]. A confirmed entry, including a values-less NOT
+# PLACEABLE one, always wins: it still places nobody.
+def _unsigned_status(entry):
+    if not entry:
+        return "none"
+    return "draft" if entry.get("draft") else "confirmed"
+
+
+def auto_stance(entry, verdict, lobby):
+    """(+/-1, why) for one lobby ('yea' | 'nay') from an automatic verdict,
+    or (None, None) when a signed entry decides the division or none exists."""
+    return r5.automatic_value(entry, verdict, lobby, _unsigned_status)
+
+
 def sponsor_stance(entry):
     if not entry or entry.get("draft"):
         return None, None
@@ -95,18 +117,21 @@ def place(scored):
     best = max(real, key=lambda s: (abs(s[0] or 0),
                                     SP_KIND_WEIGHT.get(s[3], 0), s[1] or ""))
     signs = {(1 if s[0] > 0 else -1) for s in real if s[0]}
-    return stance.stance_to_column(best[0]), len(signs) > 1, best
+    # A mixed voting record is + or -, or 0 when evenly split (stance.place_mixed).
+    column, best, _note = stance.place_mixed(stance.stance_to_column(best[0]), best, real)
+    return column, len(signs) > 1, best
 
 
-def build_rows(conn, area, entries, motion_entries=None):
+def build_rows(conn, area, entries, motion_entries=None, automatic=None):
     motion_entries = motion_entries or {}
+    automatic = automatic or {}
     members = {r["person_id"]: r for r in conn.execute(
         "SELECT person_id, name, preferred_name, party, constituency "
         "FROM sp_members WHERE is_current = 1")}
     per = {pid: {"scored": [], "lines": []} for pid in members}
 
     votes = conn.execute(
-        "SELECT v.person_id, v.vote, v.party, v.shares_party, d.reference, "
+        "SELECT v.person_id, v.vote, v.party, v.shares_party, d.key, d.reference, "
         "d.title, d.dated, d.areas FROM sp_votes v "
         "JOIN sp_divisions d ON d.key = v.division_key "
         "WHERE d.areas IS NOT NULL AND d.areas != '[]'").fetchall()
@@ -128,10 +153,15 @@ def build_rows(conn, area, entries, motion_entries=None):
         label = "{0} VOTE {1}: {2} ({3}){4}".format(
             v["dated"] or "?", (v["vote"] or "?").upper(),
             v["reference"], (v["title"] or "")[:48], rebel)
+        kind = "vote"
+        if s is None:
+            s, why = auto_stance(entry, automatic.get(str(v["key"])),
+                                 {"Yes": "yea", "No": "nay"}.get(v["vote"]))
+            kind = r5.AUTO_KIND
         if s is not None:
-            rec["scored"].append((s, v["dated"] or "", label, "vote"))
+            rec["scored"].append((s, v["dated"] or "", label, kind))
             rec["lines"].append("{0} [{1:+d}: {2}]".format(
-                label, s, " ".join((why or "").split())[:110]))
+                label, s, " ".join((why or "").split())[:110 if kind == "vote" else 240]))
         elif v["vote"] in ("Abstain", "Not Voted"):
             rec["lines"].append(label + " [absence/abstention -- not placed]")
         elif entry and entry.get("draft"):
@@ -210,6 +240,9 @@ def build_rows(conn, area, entries, motion_entries=None):
         rec = per[pid]
         column, conflict, decided = place(rec["scored"])
         comments = list(reversed(sorted(rec["lines"])))
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
+        column, champ = stance.champion_cap(column, rec["scored"])
+        champ = champ or stance.opponent_tag(column, rec["scored"])
         # A conflict is information, not an anomaly: members under a whip
         # WILL show mixed records, and the interesting split is a CHOSEN act
         # (proposing or signing a motion, nobody makes you) against the
@@ -229,6 +262,11 @@ def build_rows(conn, area, entries, motion_entries=None):
         elif conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both "
                                "sides -- read the acts, not the column")
+        if champ:
+            comments.insert(0, champ)
+        shift = stance.shift_note(stance._votes_of(rec["scored"]))
+        if shift:
+            comments.insert(0, shift)
         if decided:
             based = stance.based_on(
                 {"vote": "vote", "motion": "edm",
@@ -256,6 +294,7 @@ def build_rows(conn, area, entries, motion_entries=None):
             "based_on": based, "confidence": confidence,
             "target_shaped": target_shaped,
             "comments": comments})
+        r5.mark_automatic(rows[-1], decided, today)
     order = {c: i for i, c in enumerate(stance.COLUMNS)}
     rows.sort(key=lambda r: (order[r["column"]], -r["n_events"],
                              r["decision_maker"]))
@@ -282,7 +321,8 @@ def main():
     motion_entries = load_stance(section="motions")
     drafts = sum(1 for e in list(entries.values()) + list(motion_entries.values())
                  if e.get("draft"))
-    rows = build_rows(conn, area, entries, motion_entries)
+    automatic = r5.automatic_verdicts(conn, "sp")   # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'
+    rows = build_rows(conn, area, entries, motion_entries, automatic)
 
     label = names.get(area, "area-{0}".format(area))
     import re
@@ -313,6 +353,9 @@ def main():
     print("SP 5CA ({0}): {1} MSPs ({2} with evidence, {3} placed) -> {4}".format(
         label, len(rows), with_evidence, placed, path))
     print("  " + "  ".join("{0} x{1}".format(c, tally[c]) for c in stance.COLUMNS))
+    print("  {0} automatic verdict(s) from our settled positions (src/vote_verdicts.py) "
+          "place at + or - only, never ++ or --; {1} row(s) [AUTOMATIC].".format(
+              len(automatic), sum(1 for r in rows if r.get("automatic"))))
     targets = [r for r in rows if r.get("target_shaped")]
     if targets:
         print("\n  TARGET-SHAPED ({0}): chosen acts diverge from the whipped "

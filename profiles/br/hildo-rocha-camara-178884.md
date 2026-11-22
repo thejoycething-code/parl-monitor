@@ -1,6 +1,6 @@
 # Hildo Rocha
 
-Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** MDB; latest seen in the member list
 - **Constituency or region:** MA
@@ -13,35 +13,91 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 31 January 2025 to 19 July 2026 (legislature 57; MDB); 7 May 2024 to 4 September 2024 (legislature 57; MDB); 1 February 2015 to 23 January 2023 (legislature 55, 56; PMDB / MDB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: MDB (first 7 May 2024, last 2 September 2026).
+- Recorded at votes in the store: PMDB (first 16 April 2015, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
 
-## Votes on our ground (16)
+## Votes on our ground (99)
 
-Recorded positions (16): “Não” 8, “Sim” 8.
-By area (every vote): free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Não” 4, “Sim” 2; marriage and family: “Sim” 1; gambling and betting: “Sim” 3, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (99): “Sim” 54, “Não” 45.
+By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 17, “Não” 12; marriage and family: “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 3, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 56, differed 2, free vote 5.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jul 2026 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Jul 2026 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 28 May 2026 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 99; Não: 277; Total: 376.; on: PL 1822/2024: Garante aos pais ou responsáveis a imediata internação de joven…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433663) · bill's areas | drug decriminalisation, tier 2 |
-| 28 May 2026 | Sim | MDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 5, de 2023. Sim: 368; Não: 96; Abstenção: 7; Total: 471.; on: PEC 5/2023…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the second and final round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Não | MDB (at the vote) | [Mantido o texto. Sim: 335; Não: 117; Abstenção: 5; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Não | MDB (at the vote) | [Mantido o texto. Sim: 342; Não: 113; Abstenção: 5; Total: 460.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Não | MDB (at the vote) | [Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Não | MDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: against approving it in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | MDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 5, de 2023. Sim: 368; Não: 96; Abstenção: 7; Total: 471.; on: PEC 5/2023…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the second and final round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Não | MDB (at the vote) | [Mantido o texto. Sim: 335; Não: 117; Abstenção: 5; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Não | MDB (at the vote) | [Mantido o texto. Sim: 342; Não: 113; Abstenção: 5; Total: 460.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Não | MDB (at the vote) | [Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Não | MDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against approving it in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 28 May 2026 | Sim | MDB (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 26 May 2026 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
 | 17 Mar 2026 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 97; Não: 258; Abstenção: 3; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repressão ao “golpe do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
+| 16 Mar 2026 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 3 Mar 2026 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
-| 16 Dec 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 286; Não: 116; Total: 402.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concessão de incentivos e bene…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 16 Dec 2025 | Sim | MDB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolviment…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 16 Dec 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concessão de incentivos…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 16 Dec 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concess…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
 | 12 Nov 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
+| 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
+| 8 Oct 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
+
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (11)
+
+- **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Desenvolvimento Urbano (Suplente, since 1 September 2026); Comissão de Finanças e Tributação (Titular, since 1 September 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 1 September 2026); Comissão de Viação e Transportes (Suplente, since 22 October 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 2 September 2026).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | CASA EM CANTANHEDE/MA |  | R$ 150.000,00 |  |
+| Casa | CASA EM SÃO LUÍS/MA |  | R$ 250.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO BANCARIO |  | R$ 100.000,00 |  |
+| Galpão | GALPÃO EM SÃO LUIS/MA |  | R$ 600.000,00 |  |
+| Terreno | TERRENO DOADO POR NILDA PEREIRA ROCHA - SÃO LUÍS/MA |  | R$ 100.000,00 |  |
+| Terreno | TERRENO EM CANTANHEDE/MA |  | R$ 200.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO TRAIL BLAZER 2019/2020 |  | R$ 267.984,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
+## Attendance
+
+- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
+- **Comissão de Finanças e Tributação**: attended 5 of 5 sitting(s), 2026-09-01 to 2026-11-04.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 4 of 4 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-11-04.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-05-27 to 2026-07-01.
+- **Comissão de Desenvolvimento Urbano**: attended 3 of 3 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-11-04.
+- **Comissão de Fiscalização Financeira e Controle**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-11-04.
+- **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 sitting(s) (not a member), 2026-03-17 to 2026-06-10.
+- **Comissão de Viação e Transportes**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-11-04.
+- **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-09-02.
+- **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.
+- **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-11-03 to 2026-11-03.
+- 1 more body(ies) in the store.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

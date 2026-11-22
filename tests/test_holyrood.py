@@ -196,7 +196,9 @@ class SP5caTests(unittest.TestCase):
         col, conflict, best = self.m.place(
             [(2, "2026-03-17", "a", "vote"), (-1, "2025-05-13", "b", "vote")])
         self.assertTrue(conflict)
-        self.assertEqual(col, "++", "+2 and -1 is a flagged +2, not +0.5")
+        # Chris, 13 November 2026: one vote each way is an even split, 0,
+        # never an average and never the stronger vote alone.
+        self.assertEqual(col, "0", "+2 and -1 is a flagged even split, not +0.5")
 
     def test_a_vote_outranks_a_motion_of_equal_magnitude(self):
         col, conflict, best = self.m.place(

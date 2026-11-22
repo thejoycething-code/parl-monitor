@@ -71,7 +71,7 @@ if [ -z "${GITHUB_ACTIONS:-}" ]; then
       exit 1
     fi
     echo "gt-weekly: waiting for GitHub run $run_id, holding the Mini's lock"
-    if ! gh run watch "$run_id" -R "$REPO" --exit-status >/dev/null; then
+    if ! gh run watch "$run_id" -R "$REPO" -i 60 --exit-status >/dev/null; then
       echo "gt-weekly: GitHub run $run_id failed: https://github.com/$REPO/actions/runs/$run_id" >&2
       exit 1
     fi
@@ -129,5 +129,6 @@ python3 tools/country_briefs.py --cc gt \
   || echo "  [gap] country-briefs failed for gt; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

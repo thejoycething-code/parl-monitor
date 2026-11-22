@@ -1,0 +1,57 @@
+"""Speech steps that read an earlier term for the history backfill (23
+October 2026: Chris, "backfill everyone back to 2010"). No network."""
+
+import os
+import sqlite3
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import at_chamber  # noqa: E402
+import it_chamber  # noqa: E402
+import pl_chamber  # noqa: E402
+
+
+class PolandTests(unittest.TestCase):
+    def test_sitting_days_of_an_earlier_term_inside_the_period(self):
+        client = mock.Mock()
+        client.get_json.return_value = [{"number": 3, "dates": ["2016-01-12", "2019-12-01"]},
+                                        {"number": 1, "dates": ["2015-11-12"]}]
+        run = mock.Mock(term="8", since="2015-11-12", until="2019-11-11", today="2026-10-23",
+                        client=client)
+        self.assertEqual(pl_chamber.sitting_days(run), [(3, "2016-01-12"), (1, "2015-11-12")])
+        self.assertIn("/term8/proceedings", client.get_json.call_args[0][0])
+        self.assertEqual(client.get_json.call_args[0][2], "proceedings-t8")
+
+
+class AustriaTests(unittest.TestCase):
+    def test_an_earlier_gp_is_asked(self):
+        client = mock.Mock()
+        client.post_json.return_value = {"rows": [
+            [0, "/gegenstand/XXV/NRSITZ/5", 0, "NRSITZ", 0, "5. Sitzung", 0, 0, 0, "2014-01-15"],
+            [0, "/gegenstand/XXV/NRSITZ/200", 0, "NRSITZ", 0, "200. Sitzung", 0, 0, 0, "2017-12-01"]]}
+        run = mock.Mock(term="xxv", since="2013-10-28", until="2017-11-08", client=client)
+        got = at_chamber.sittings(run)
+        self.assertIn('"XXV"', client.post_json.call_args[0][1])
+        self.assertEqual([g[1] for g in got], ["/gegenstand/XXV/NRSITZ/5"])
+
+
+class ItalyTests(unittest.TestCase):
+    def test_sitting_numbers_and_reads_by_legislature(self):
+        self.assertEqual(it_chamber.sitting_number("http://dati.camera.it/ocd/seduta.rdf/s17_250",
+                                                   17), 250)
+        self.assertIsNone(it_chamber.sitting_number("http://dati.camera.it/ocd/seduta.rdf/s17_250"))
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE it_record_reads (doc_id TEXT, feed TEXT, date TEXT, status TEXT)")
+        conn.execute("INSERT INTO it_record_reads VALUES ('17/0250', 'speeches', '2015-01-01', 'read')")
+        conn.execute("INSERT INTO it_record_reads VALUES ('19/0010', 'speeches', '2023-01-01', 'read')")
+        self.assertEqual(list(it_chamber.known_sittings(conn, 17)), [250])
+        self.assertEqual(list(it_chamber.known_sittings(conn)), [10])
+
+
+if __name__ == "__main__":
+    unittest.main()

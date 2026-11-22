@@ -1,0 +1,35 @@
+# Homs Molist, Francesc
+
+Spain. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
+
+- **Party:** not given by the source
+- **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
+
+## Length of service
+
+- Not in the service source read (es-diputados, 21 November 2026: every seat in the Congreso since the Constituent legislature (1977)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
+## Votes on our ground (6)
+
+Recorded positions (6): “No vota” 3, “Sí” 3.
+By area (every vote): abortion: “Sí” 1; assisted dying: “No vota” 1; sex-based rights: “Sí” 2; free speech and civil liberties: “No vota” 2; marriage and family: “Sí” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 21 Mar 2017 | No vota | GMx (at the vote) | [Proposición de Ley del Grupo Parlamentario Vasco (EAJ-PNV), de reforma de la Ley Orgánica 4/2015, de 30 de marzo, de protección de la Segur…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=21/03/2017) | free speech and civil liberties, tier 1 |
+| 21 Mar 2017 | No vota | GMx (at the vote) | [Proposición de Ley Orgánica del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea, sobre la eutanasia.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=21/03/2017) | assisted dying, tier 1 |
+| 21 Mar 2017 | No vota | GMx (at the vote) | [Proposición de Ley Orgánica del Grupo Parlamentario Socialista, sobre Protección de la Seguridad Ciudadana y derogación de la Ley Orgánica…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=21/03/2017) | free speech and civil liberties, tier 1 |
+| 14 Mar 2017 | Sí | GMx (at the vote) | [Moción consecuencia de interpelación urgente del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea, sobre la situació…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=14/03/2017) · their vote meant: to adopt the motion “Moción consecuencia de interpelación urgente del Grupo Parlamentario Confederal de Unidos…”, in the terms put to the vote (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 15 Nov 2016 | Sí | GMx (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, relativa a promover un Pacto Social, Político e Institucional que recupere el esp…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=15/11/2016) | sex-based rights, tier 2 |
+| 18 Oct 2016 | Sí | GMx (at the vote) | [Proposición no de Ley del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea, relativa a la reforma integral del siste…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=18/10/2016) | abortion, marriage and family, tier 2 |
+
+## Notes
+
+- Party: The parliamentary group the vote file names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

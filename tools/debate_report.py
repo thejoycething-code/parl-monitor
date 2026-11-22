@@ -69,6 +69,22 @@ def generate(args):
         for s in speakers:
             print("   %-26s %-14s %5d words  onside=%s" % (s["name"], s["party"], s["words"] or 0, s["confirmed_onside"]))
         return
+    if args.prompt_out:
+        # The session route (20 October 2026): no paid API. The prompt goes to a
+        # file; a Claude session writes the reply; --reply-in checks and files it.
+        payload = dr.build_payload(meta, speakers, provisional=args.provisional)
+        with open(args.prompt_out, "w", encoding="utf-8") as fh:
+            fh.write("SYSTEM:\n" + (payload.get("system") if isinstance(payload.get("system"), str) else json.dumps(payload.get("system"))) +
+                     "\n\nUSER:\n" + payload["messages"][0]["content"])
+        print("prompt written to", args.prompt_out)
+        return
+    if args.reply_in:
+        text = open(args.reply_in, encoding="utf-8").read()
+        sections = dr.split_sections(text)
+        problems = dr.check(sections, speakers)
+        usage = {"route": "session"}
+        args.no_dm = True
+        return _file(pack, meta, sections, problems, usage, args)
     from src import paid_ai
     if not paid_ai.allowed("debate-report"):
         # PAID AI OFF (16 October 2026). The free route is the template-drafted
@@ -82,6 +98,11 @@ def generate(args):
     sections, problems, usage = dr.generate(meta, speeches, key, conn=conn, provisional=args.provisional)
     conn.commit()
     conn.close()
+    return _file(pack, meta, sections, problems, usage, args)
+
+
+def _file(pack, meta, sections, problems, usage, args):
+    secrets = publish.load_secrets() if not args.no_dm else {}
     banner = "<!-- %s -->\n\n" % dr.PROVISIONAL_NOTE if args.provisional else ""
     if sections.get("REPORT"):
         open(os.path.join(pack, "report.md"), "w", encoding="utf-8").write(banner + sections["REPORT"] + "\n")
@@ -216,6 +237,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pack", required=True)
     ap.add_argument("--dry-run", action="store_true", help="show what would be sent and spend nothing")
+    ap.add_argument("--prompt-out", help="session route: write the prompt to this file and stop (no paid API)")
+    ap.add_argument("--reply-in", help="session route: read the reply a session wrote, check it, and file report.md and social.md")
     ap.add_argument("--no-dm", action="store_true", help="write the files, do not DM")
     ap.add_argument("--provisional", action="store_true",
                     help="let the pass read stand in for a blank checklist; the result is marked and cannot be published")

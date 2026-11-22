@@ -394,6 +394,20 @@ dysphoria guidelines, age assurance, documents orders), and **debates**
 (the same Hansard files; built 9 October 2026, see "Debates"). No PQ equivalent is reachable
 (questions on notice are on aph.gov.au); petitions likewise.
 
+**Questions on notice re-checked, 19 October 2026 (country PQ answers).**
+Still no legitimate route. www.aph.gov.au and parlinfo.aph.gov.au still
+answer robots.txt itself with 403 (the WAF), so nothing on either host may
+be read. The Hansard the repo already reads (OpenAustralia's scrapedxml, and
+the official XML it mirrors under data.openaustralia.org.au/origxml/) no
+longer carries the answers: House "QUESTIONS IN WRITING" sections appear in
+2013 and 2019 sitting files and in none of the 2023 to October 2026 files
+sampled (2023-11-30, 2026-08-12, 2026-08-18, 2026-09-07, 2026-09-15,
+2026-10-15); the Senate files carry only "QUESTIONS WITHOUT NOTICE" and its
+additional answers, and "Senate Estimates: Questions on Notice" as a
+heading of debate, not the answers. The Handbook API has no questions. A
+gap until the Parliament grants written permission (draft request in the
+lead's report) or publishes an open-data route.
+
 **The 5CA translates.** Every vote carries the member and the party of the
 spell, Senate pairs are recorded, and second reading amendments name their
 movers. Private senators' bills and motions are a strong signal in the Senate
@@ -458,19 +472,23 @@ on main, so the same targets went through the existing read-only
 `probe-hosts.yml` (run 37887925082, same rules: robots.txt honoured, a 403 or
 challenge stops the host, nothing worked around):
 
-| Host | From a GitHub runner |
-|---|---|
-| www.aph.gov.au | robots.txt answered **403** (411 bytes): host stopped |
-| parlinfo.aph.gov.au | robots.txt answered **403** (7,963 bytes, the WAF page): host stopped |
-| www.hcourt.gov.au | robots.txt **timed out**: host stopped |
-| eresources.hcourt.gov.au | 301 to www.hcourt.gov.au, which timed out |
+| Host | From a GitHub runner | From the Mac Mini (29 October 2026) |
+|---|---|---|
+| www.aph.gov.au | robots.txt answered **403** (411 bytes): host stopped | robots.txt answered **403** (411 bytes): host stopped |
+| parlinfo.aph.gov.au | robots.txt answered **403** (7,963 bytes, the WAF page): host stopped | robots.txt answered **403** (7,868 bytes, the WAF page): host stopped |
+| www.hcourt.gov.au | robots.txt **timed out**: host stopped | robots.txt **timed out**: host stopped |
+| eresources.hcourt.gov.au | 301 to www.hcourt.gov.au, which timed out | 301 to www.hcourt.gov.au, which timed out |
+
+**APH refuses the Mini too** (`tools/au_probe.py --out /tmp/au-probe`, run by
+hand on 29 October 2026 from the Mini's development clone, 68 s; every APH
+target unasked once its host stopped). So no network we have is answered:
+send the APH draft. aph.gov.au does not become a Mini-only source.
 
 So the block is not the laptop's network: APH refuses GitHub's runners as
 well, and the High Court does not answer them. **The open route
 (OpenAustralia + the Handbook API + the Federal Register of Legislation) is
-the collector's route, not a stopgap.** Two things are in hand, neither
-done: the **Mac Mini probe** by hand (`python3 tools/au_probe.py --out
-/tmp/au-probe`; steps in docs/mac-mini.md, pending), and the **APH Web
+the collector's route, not a stopgap.** Two things were in hand: the **Mac Mini probe** by hand (`python3 tools/au_probe.py --out
+/tmp/au-probe`; run 29 October 2026, refused: the column above), and the **APH Web
 Manager was emailed on 9 October 2026** asking for access, as was done for
 PEI. Phase 1b (committee-stage amendment sheets), bill digests, the Notice
 Papers and the full sitting calendar wait on one of those. `au-probe.yml`
@@ -707,8 +725,8 @@ probed.
 Settled on 9 October 2026, kept for the record: the assumed decisions
 (confirmed); the vocabulary (adopted at taxonomy v1.20, narrowed or rejected
 term by term, above); the judge (the free session judge by default; `AU_JUDGE` the paid alternative, off, since 9 October); the
-aph.gov.au probe (GitHub's runners refused, run 37887925082; the Mini probe
-is pending in docs/mac-mini.md; the APH Web Manager was emailed asking for
+aph.gov.au probe (GitHub's runners refused, run 37887925082; the Mini
+refused too, 29 October 2026; the APH Web Manager was emailed asking for
 access). On the vocabulary, one loose end: "Human Rights Bill" was rejected
 at v1.20 for noise (Scotland's Human Rights Bill pulled in environment and
 child-poverty debates), so the federal one is ours only by key: r7488 is on
@@ -732,6 +750,63 @@ Still open:
 6. **The principal Acts list** (`acts:` in `config/watchlist-au.yaml`, new
    with the week ahead): groundwork, not reviewed. Add or drop Acts by their
    Register ID.
+
+## Elections page, 29 October 2026 (branch `au-elections`)
+
+`/au/elections.html`, Canada's Elections page (#513) for the federal edition,
+in the UK page's layout (`src/elections_page.py`'s CSS and script), drawn by
+`src/country_elections_page.au_page_html` and linked under Tools, before
+5CA, wherever the file exists. Chris approved the build on 29 October 2026.
+
+**Collector** `tools/pull_au_elections.py` (logic in `src/au_elections.py`),
+an Australia weekly step after the week ahead, 2.5 s apart per host, through
+`src/robots_guard`:
+
+| Source | What | Table |
+|---|---|---|
+| results.aec.gov.au/ (the Tally Room's index; robots.txt disallows only some polling-place pages) | 9 federal elections 2001-2025 and 25 House by-elections 2005-2026, each with its AEC event ID | `au_elections` |
+| handbookapi.aph.gov.au/api/parliaments | each general election's polling day (DateElection) | `au_elections.poll_date` |
+| handbookapi.aph.gov.au/api/recordsofservice, ROSTypeID 9 containing 'by-election' | each by-election's polling day: the winner's record 'Elected ... for Farrer, New South Wales at by-election 2026' and its DateStart1 (9 May 2026) | `au_elections.poll_date`, `winner` |
+| the event's downloads menu and HouseMembersElectedDownload-<event>.csv (2004-2025) | one row per division, the party that won it | `au_election_results` |
+| the by-election's division page, HouseDivisionPage-<event>-<division>.htm (2017 on) | the two-candidate-preferred votes and shares and who was elected | `au_election_results` |
+| HouseTcpByCandidateByPollingPlaceDownload-<event>.csv (2008-2015 by-elections) | who was elected, for which party (ordinary votes only, so no share kept) | `au_election_results` |
+
+Each run asks the index and the two Handbook lists (three requests); an
+event's results are read once (a final result does not move), about 70
+requests the first time, under a five-minute budget. Live, from the Mini on
+29 October 2026 into a scratch store: 34 events, 33 dated by the Handbook,
+results for 30 (1,246 rows), in 2 minutes 50 seconds.
+
+**What the AEC does not give, and how the page says so.** The Tally Room's
+pages carry no polling day, so the Handbook's are used; Lyne 2008 has no
+Handbook record and shows its year only. 2001 has no CSV downloads (its seats
+are not counted). Werriwa 2005 publishes no download at all; the downloads
+of Higgins 2009 and Lyne 2008 are their same-day twins' (Bradfield's,
+Mayo's), so their party is "not read" and the winner is the Handbook's.
+These are marked once, not asked every week.
+
+**The latest possible polling day** (`config/au_elections.yaml`, by hand; the
+rules, not a forecast): the current House's first meeting (`au_parliaments`,
+the Handbook's, read by tools/au_schedule.py) + 3 years less a day
+(Constitution s. 28) = expiry 21 July 2028; writs within 10 days (s. 32), 31
+July; nominations at most 27 days later (Commonwealth Electoral Act s. 156),
+27 August; polling at most 31 days after that and a Saturday (ss. 157-158):
+**Saturday 23 September 2028**. The same rule gives 27 September 2025 for
+the 47th Parliament, the date the AEC gave. Once the House is dissolved the
+page works from the dissolution instead. The half-Senate election is shown as
+its window (s. 13): 1 July 2027 to 30 June 2028, `senate.places_vacant` to
+move on by hand after each half-Senate election.
+
+**The page.** Coming up (the House election on or before 23 September 2028,
+step by step; the half-Senate window; a vacancy not yet called is not shown,
+the vacancy notices being on aph.gov.au, which refuses us), Recent results
+(by-elections since the last general election with TCP, runner-up and hold
+or gain against the division's winner at that general election, matched by
+division name; the 2025 seat totals), Federal elections at a glance (every
+general election's seats by party; every by-election since 2005). Results
+credited "© Commonwealth of Australia (Australian Electoral Commission)",
+CC BY 4.0. Party tags: `src/au_parties.py` (the Nick Xenophon Team counted
+as Centre Alliance, its name since April 2018).
 
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
@@ -804,3 +879,213 @@ Paper 1" and "In-home aged care consultations" (closes 14 December 2026)
 are all outside the taxonomy as it stands. As the phase 1 finding said,
 the shared taxonomy mostly misses Australian wording; the proposed
 Australian vocabulary above is the lever.
+
+## Constituencies page and seat histories, 29 October 2026 (branch `au-constituencies`)
+
+`/au/constituencies.html` (a map of the 150 House divisions with their
+members, state tabs, Party or Margin colouring, the House by party, the
+sortable table) and `/au/constituencies/<division>.html` (a page per
+division: first-preference chart since 2004, at a glance, the small map, the
+member, every result by decade, members elected), as Canada's (#514, #518),
+in `src/au_constituencies.py`, linked under Tools after Member profiles
+wherever the file exists. Chris approved the build on 29 October 2026.
+
+**Boundaries.** `data/geo/au-fed.geojson` (1.09 MB, 150 divisions) from the
+AEC's `AUS-March-2025-esri.zip` (www.aec.gov.au/Electorates/files/2025/,
+22.7 MB; robots.txt does not disallow /Electorates/files/), the boundaries of
+the 3 May 2025 election, by `tools/fetch_boundaries.py --au` in pure Python
+as Canada's: the shapefile is GDA94 degrees, simplified topology-aware at
+250 m on the sinusoidal projection (exactly invertible), islands under 2 km2
+dropped. Divisions that carry external territories (Bean: Norfolk Island;
+Lingiari: Christmas and Cocos Islands; Fenner: Jervis Bay) keep them; the
+map frames the mainland. Run by hand; downloaded once from the Mini on 29
+October 2026. **The South Australian, Tasmanian and ACT redistributions
+determined in October 2026 apply from the next general election**: not drawn;
+the index, the panel and those divisions' pages say so. Re-run with the
+AEC's next national file.
+
+**Results.** `tools/pull_au_seat_results.py` into `au_seat_results` (one row
+per candidate) and `au_seat_events` (each event read once): an Australia
+weekly step, and `--if-empty` in `jobs/deploy-tracker.sh` (as Canada's) so
+the pages appear before the next weekly. From the Tally Room's index, each
+general election 2004-2025's HouseFirstPrefsByCandidateByVoteTypeDownload
+and HouseTcpByCandidateByVoteTypeDownload (all vote types), each by-election
+from 2017's division page (its first-preference and TCP tables), and before
+2017 the TCP-by-polling-place download (who was elected and the party; its
+votes are ordinary votes only, so none kept). 2004's download leaves Elected
+blank: the TCP winner is the member elected. Werriwa 2005 publishes no
+download; Higgins 2009's and Lyne 2008's menus list only their twins' files:
+marked once. Live from the Mini into a scratch store on 29 October 2026: 30
+events read, 8,738 rows, 3 minutes; the next run read the index only.
+
+**Same-name histories (said on the pages).** A division's history is every
+result under its name, on the boundaries of each election: no notional
+results (the AEC publishes them per redistribution, not as a series), so a
+renamed division (Batman -> Cooper, 2019) starts again under its new name.
+By-elections are labelled by month where the Elections page's store
+(`au_elections`, tools/pull_au_elections.py) has the Handbook's polling day,
+else by year. Party colours and families: `src/au_parties.py` (identical in
+the Ministers and Elections branches). The pages total about 10.7 MB (the
+index 149 KB, a division page about 68 KB).
+
+## Routes around the APH block (20 October 2026, branch `gaps-anglo`)
+
+- **The House's own calendar and business: HouseLive** (`live.reps.gov.au`,
+  robots.txt a 404): the year's sitting days into `au_sitting_days`
+  (`houselive-calendar`), the Daily Program and Notice Paper into
+  `au_house_business` (`src/au_houselive.py`), read by
+  `tools/au_schedule.py` and mapped into `country_agenda` by
+  `src/agendas/au.py`. The Senate has no equivalent: its days remain the
+  disallowance clocks'.
+- **Amendments moved on another day**: joined by bill ID and the named
+  mover (`src/amendtext_au.py`): 62 of 385.
+- Not found anywhere else: the registers of interests, Questions on Notice,
+  the Senate Disallowance Alert, the Senate Notice Paper. Details:
+  docs/country-parity-handover.md, last section.
+
+## The edition's secondary legislation block; questions still blocked (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+tools/au_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`). The Register's 264 instruments open for disallowance hold none on our ground (only migration), so no block this week. Questions on Notice and their answers are published only on aph.gov.au (ParlInfo included), which refuses us (403 since 21 October 2026): blocked, never worked round; no other official host republishes them. See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Committees and the Senate's agenda from the Handbook and the Hansard, 29 October 2026 (branch `au-committees`)
+
+Chris, 29 October 2026: "fill all gaps we can including exploring alternative
+methods". Inquiries, hearings, submissions, evidence and reports are on
+www.aph.gov.au (403, the Azure WAF): not worked around. Two open sources:
+
+**The Parliamentary Handbook API** (`handbookapi.aph.gov.au/api/`, documented,
+keyless): `committees?$filter=Current eq true` (70 on 29 October 2026: House
+18, Senate 29, Joint 23, with chamber, type, start and ParliamentList) and
+`committeemembers('<CID>')` (every service: PHID, role, dates; only the key
+form answers). **Stale membership**: CH105 (House Agriculture) is marked
+current but lists only the 47th Parliament, its seven services still open. A
+committee whose ParliamentList lacks the 48th is stale; a House or joint
+committee's open service that began before the 48th first met (22 July 2025)
+is stale (the House's dissolution ends them); a member au_members has as gone
+is stale. Each stale row says why (`stale`) and is never counted as a seat. A
+seat is a Member, Chair or Deputy Chair (not a substitute or participating
+member).
+
+**The Hansard's COMMITTEES sections** (the scrapedxml day files the divisions
+read; a file fetched in the same run is read from today's archive): each
+"<committee>; <event>" item becomes an `au_committee_events` row: `report`,
+`response` (government response), `reference` (a matter or bill referred "for
+inquiry and report by <date>", with whether the Senate agreed, from "Question
+agreed to" or the division's count), `referral` (each bill the Selection of
+Bills Committee's report recommends referring, to which committee and by
+when), `reporting_date` (an extension), `appointment` (a select committee),
+`membership`, `other` (kept only on our ground). Bills come from the section's
+`<bills>` tags and the titles named, joined to `au_bills` by title; areas from
+the words said (passage by passage, tier 1 counts) and the bills' stored
+areas.
+
+**Collector** `tools/au_committees.py` (parser `src/au_committees.py`), a step
+of the Australia weekly after the Ministers step, at most seven minutes: the
+Handbook first (71 requests, 2.5 s apart, longest-read committees first),
+then the Hansard newest first.
+
+**Committees page** (`/au/committees.html`, `src/country_committees_page.py`):
+House, Senate and Joint tabs; a card per inquiry or bill on our issues
+(references, referrals, reporting dates, reports, government responses; a
+reporting date still ahead in Coming up) and the committees panel with each
+committee's seats by party and its chair. **Agenda** (`src/agendas/au.py`):
+committees' reporting dates (kind `committee`, the latest set; a negatived
+motion sets none) and the Senate's notices of motion given aloud (au_speeches
+kind `notice`), dated to the next sitting day the store knows within three
+weeks, never guessed. It reaches one sitting day ahead plus reporting dates;
+notices given in writing are on the Notice Paper alone. **Not collected:**
+hearings, witnesses, submissions, evidence, full terms of reference and the
+reports' text.
+
+## Ministers and departments page, 29 October 2026 (branch `au-ministers`)
+
+`/au/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, as Canada's (#512): the same shell (`ministers_page.page_html`),
+drawn by `src/country_ministers_page.py` (`BUILDERS["au"]`), linked in the
+sidebar's Parliament & Government group wherever the file exists
+(`country_site._has`). Chris approved the build on 29 October 2026.
+
+**Collector** `tools/pull_au_ministers.py` (logic in `src/au_ministers.py`), a
+step of the Australia weekly (`jobs/au-weekly.sh`, after the week ahead). Four
+requests a run to one documented API, through `src/robots_guard` and the
+project's User-Agent, 2.5 s apart:
+
+| Request | What (measured from the Mini, 29 October 2026) | Table |
+|---|---|---|
+| handbookapi.aph.gov.au/api/ministries | 75 Ministries since 1901; the 75th, Albanese Ministry (2nd), from 13 May 2025, no end | `au_ministries` kind `ministry` |
+| /api/ministryrecords?$filter=MID eq 75 | 101 records: 23 'Cabinet Minister', 45 'Minister', 25 'Assistant Minister' and 8 named posts (Prime Minister, Treasurer ...), each with PHID, Role, Prep, Entity and its own start date; 42 people | `au_gov_posts` kind `ministry` |
+| /api/shadowministries | 48; the 48th, Taylor Shadow Ministry, from 13 February 2026 | `au_ministries` kind `shadow` |
+| /api/shadowministryrecords?$filter=SMID eq 48 | 167 records, 108 open; 53 people | `au_gov_posts` kind `shadow` |
+
+People join `au_members` by the Handbook's PHID (`au_members.phid`, kept only
+where unambiguous): 41 of the Ministry's 42 and 51 of the shadow ministry's
+53 on the 29 October laptop store. One without a match is shown under the
+Handbook's own name ('THISTLETHWAITE, the Hon. Matthew (Matt) James' ->
+Matt Thistlethwaite), unlinked, never guessed.
+
+**Rules.** Who sits in Cabinet is the 'Cabinet Minister' (or 'Shadow Cabinet
+Minister') record, plus the Prime Minister, Leader of the Opposition and their
+deputies; an assistant minister is one whose every post is an assistant
+minister's (or Assistant Treasurer). A refused or unreadable answer is a
+`[gap]` (feed `au-ministers`) that keeps the stored rows and marks nobody
+gone; exit 3, never the run's. A read shorter than half the open posts last
+listed marks nobody gone either. Data health watches `au_gov_posts` (7 days
+plus a week's grace).
+
+**Dates, as the Handbook records them (for Chris).** Every record of the 75th
+Ministry starts on or before 13 May 2025 and none has an end date, so the
+Handbook may not date a change made mid-term: the page says "as the Handbook
+records them" and a post it drops without an end date is dated by the
+weekly read ("the day our weekly read noticed"). The shadow ministry's
+records do carry mid-term dates (16 March 2026). The first read is the
+baseline, not a change.
+
+**The page.** Tabs: Cabinet (the PM and Deputy first, then by surname; every
+post, chamber and electorate, earliest start), Outer ministry, Assistant
+ministers, Recent changes (120 days), Opposition (shadow Cabinet, shadow
+ministers, shadow assistant ministers, Leader and Deputy first). Not used:
+www.aph.gov.au (403 to us), pmc.gov.au (Incapsula challenge), data.gov.au
+(robots.txt Disallow: /).
+
+## Petitions from the Hansard, 29 October 2026 (branch `au-petitions`)
+
+Chris, 29 October 2026: "fill all gaps we can including exploring alternative
+methods". The House's e-petitions site and the Senate's petitions pages are on
+www.aph.gov.au (403, the Azure WAF): not worked around. The petitions the
+Parliament **presents** are printed in its Hansard, and the OpenAustralia
+Foundation mirrors the official Hansard XML next to the parse the divisions
+read: `data.openaustralia.org.au/origxml/<chamber>_debates/<date>.xml`. The
+parse (scrapedxml) keeps only the chair's opening sentence of the House's
+PETITIONS section; the official XML keeps every petition.
+
+**What a day gives** (measured from the Mini): the House's Petitions Committee
+presents petitions on some sitting Mondays (191 on 17 August, 82 on 14
+September, 68 on 12 October 2026), each with its number (`EN10389`; titled by
+number or by subject), its own words and "from 1,064 citizens (Petition No.
+EN10389)"; the same Mondays it presents the ministers' responses (41 on 12
+October), each a letter with its subject and minister, 39 of the 41 citing the
+petition number they answer. The Senate's PETITIONS section lists petitions
+lodged with the Clerk ("by Senator McKenzie (from 1,969 citizens)") and any a
+senator tables by leave as non-conforming ("with more than 10,500
+signatures"). The principal petitioner's name is never stored.
+
+**Collector** `tools/au_petitions.py` (parser `src/au_petitions.py`), a step of
+the Australia weekly after the debates. Sitting days are the scrapedxml
+listing's; a day fetched by `tools/au_rollcalls.py` in the same run is read
+from today's archive, and only a day with a PETITIONS heading costs an origxml
+fetch (1-2 MB, unarchived, 2.5 s apart); the backfill reads origxml directly.
+Only the last six months are read (older petitions are on no page and in no
+edition). An empty origxml body (its non-sitting-day trap) is a gap.
+
+**Stored** as `country_petitions` rows (cc `au`, source `hr` / `sen`, the shared
+shape and classification with the Australian edition's taxonomies), the
+responses in `au_petition_responses`, the days in `au_petition_days`. A House
+petition whose number a response cites says so in its status.
+
+**Shown** on `/au/petitions.html` (the shared page, `src/country_pages.py`, six
+months, with a note on what is not collected) and in the edition's
+"Petitions presented" block (the week's, else 30 days', and the responses on
+our ground). **Not collected:** petitions still open for signature, their
+running counts and closing dates, and anything else on aph.gov.au.
+
+First scratch read (Mini, 29 October 2026, a fresh store): see the PR.

@@ -1,0 +1,166 @@
+{
+ "objects": [
+  {
+   "time": "2026-10-15 15:20:00",
+   "attribution": {
+    "en": "Hon. Ana Ames (Alpha—Bay, CPC)",
+    "fr": "Hon. Ana Ames (Alpha—Bay, CPC)"
+   },
+   "content": {
+    "en": "<p>Mr. Speaker, a question.</p>",
+    "fr": ""
+   },
+   "url": "/debates/2026/10/15/ana-ames-1/",
+   "politician_url": "/politicians/ana-ames/",
+   "politician_membership_url": null,
+   "procedural": false,
+   "source_id": "2001",
+   "h1": {
+    "en": "Oral Questions",
+    "fr": ""
+   },
+   "h2": {
+    "en": "Health",
+    "fr": ""
+   },
+   "h3": {},
+   "document_url": "/debates/2026/10/15/"
+  },
+  {
+   "time": "2026-10-15 15:20:00",
+   "attribution": {
+    "en": "Hon. Cy Cole (Delta North, CPC)",
+    "fr": "Hon. Cy Cole (Delta North, CPC)"
+   },
+   "content": {
+    "en": "<p>Mr. Speaker, will the government repeal Bill <a href=\"/bills/42-1/C-69/\" title=\"x\">C-69</a> and tell us the business for next week?</p>",
+    "fr": ""
+   },
+   "url": "/debates/2026/10/15/cy-cole-1/",
+   "politician_url": "/politicians/cy-cole/",
+   "politician_membership_url": null,
+   "procedural": false,
+   "source_id": "2002",
+   "h1": {
+    "en": "Government Orders",
+    "fr": ""
+   },
+   "h2": {
+    "en": "Business of the House",
+    "fr": ""
+   },
+   "h3": {},
+   "document_url": "/debates/2026/10/15/"
+  },
+  {
+   "time": "2026-10-15 15:20:00",
+   "attribution": {
+    "en": "Hon. Dee Dunn (Minister of Things and Leader of the Government in the House of Commons, Lib.)",
+    "fr": "Hon. Dee Dunn (Minister of Things and Leader of the Government in the House of Commons, Lib.)"
+   },
+   "content": {
+    "en": "<p>Mr. Speaker, Bill <a href=\"/bills/45-1/C-12/\" title=\"An Act\">C-12</a> has now passed second reading.</p><p>This afternoon we will continue debate on Bill <a href=\"/bills/45-1/C-20/\" title=\"An Act\">C-20</a>, the clean rivers act. Tomorrow we will proceed with third reading of Bill <a href=\"/bills/45-1/C-21/\" title=\"An Act\">C-21</a>, the safe streets act.</p><p>Next week, priority will be given to Bill <a href=\"/bills/45-1/C-301/\" title=\"An Act\">C-301</a>, the dignity at end of life act, and Bill <a href=\"/bills/45-1/S-210/\" title=\"An Act\">S-210</a>. We will also call Ways and Means motion No. 4.</p><p>Note that Thursday, October 22, shall be an allotted day.</p>",
+    "fr": ""
+   },
+   "url": "/debates/2026/10/15/dee-dunn-1/",
+   "politician_url": "/politicians/dee-dunn/",
+   "politician_membership_url": null,
+   "procedural": false,
+   "source_id": "2003",
+   "h1": {
+    "en": "Government Orders",
+    "fr": ""
+   },
+   "h2": {
+    "en": "Business of the House",
+    "fr": ""
+   },
+   "h3": {},
+   "document_url": "/debates/2026/10/15/"
+  },
+  {
+   "time": "2026-10-15 15:20:00",
+   "attribution": {
+    "en": "The Speaker (Eve Eads)",
+    "fr": "The Speaker (Eve Eads)"
+   },
+   "content": {
+    "en": "<p>Is it agreed?</p>",
+    "fr": ""
+   },
+   "url": "/debates/2026/10/15/eve-eads-1/",
+   "politician_url": "/politicians/eve-eads/",
+   "politician_membership_url": null,
+   "procedural": true,
+   "source_id": "2004",
+   "h1": {
+    "en": "Government Orders",
+    "fr": ""
+   },
+   "h2": {
+    "en": "Business of the House",
+    "fr": ""
+   },
+   "h3": {},
+   "document_url": "/debates/2026/10/15/"
+  },
+  {
+   "time": "2026-10-15 15:20:00",
+   "attribution": {
+    "en": "Some hon. members",
+    "fr": "Some hon. members"
+   },
+   "content": {
+    "en": "<p>Agreed.</p>",
+    "fr": ""
+   },
+   "url": "/debates/2026/10/15/p2005/",
+   "politician_url": null,
+   "politician_membership_url": null,
+   "procedural": false,
+   "source_id": "p2005",
+   "h1": {
+    "en": "Government Orders",
+    "fr": ""
+   },
+   "h2": {
+    "en": "Business of the House",
+    "fr": ""
+   },
+   "h3": {},
+   "document_url": "/debates/2026/10/15/"
+  },
+  {
+   "time": "2026-10-15 15:20:00",
+   "attribution": {
+    "en": "Hon. Ana Ames (Alpha—Bay, CPC)",
+    "fr": "Hon. Ana Ames (Alpha—Bay, CPC)"
+   },
+   "content": {
+    "en": "<p>Resuming debate.</p>",
+    "fr": ""
+   },
+   "url": "/debates/2026/10/15/ana-ames-2/",
+   "politician_url": "/politicians/ana-ames/",
+   "politician_membership_url": null,
+   "procedural": false,
+   "source_id": "2006",
+   "h1": {
+    "en": "Government Orders",
+    "fr": ""
+   },
+   "h2": {
+    "en": "Health Act",
+    "fr": ""
+   },
+   "h3": {},
+   "document_url": "/debates/2026/10/15/"
+  }
+ ],
+ "pagination": {
+  "offset": 0,
+  "limit": 500,
+  "next_url": null,
+  "previous_url": null
+ }
+}

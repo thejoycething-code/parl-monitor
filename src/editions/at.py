@@ -28,13 +28,21 @@ VIENNA'S GEMEINDERAT (12 October 2026): the city council's INFODAT
 documents (land 'wien-gr') sit in the same section, labelled "Wien,
 Gemeinderat", beside the Wiener Landtag's; its first read is a baseline in
 full, so only business first seen afterwards is shown.
+
+LAND VOTES (phase 2, 28 October 2026): Oberösterreich's and Steiermark's
+recorded decisions (atl_votes) on items on our ground or watched are shown
+as votes in the same section, by Klub, in the Landtag's words. No member
+position is derived from them.
 """
 
 from __future__ import annotations
 
+import json
+
 from src import agenda
 from src import at_store
 from src import atl_store
+from src import courts
 from src import country_edition as ce
 
 SITE = "https://www.parlament.gv.at"
@@ -197,7 +205,8 @@ KIND_WORDS = {"bill": "bill", "motion": "motion", "question": "question", "answe
               "consultation": "draft law in consultation (Begutachtung)", "other": "document"}
 BASIS_WORDS = {"introduced": "introduced", "sitting": "dealt with at the sitting of",
                "reported": "reported", "decided": "decided at the sitting of",
-               "published": "published in the Landesgesetzblatt", "first_seen": "first seen by us"}
+               "published": "published in the Landesgesetzblatt",
+               "consultation": "put out for consultation", "first_seen": "first seen by us"}
 
 
 def landtag_items(conn, since, until, wl):
@@ -211,9 +220,13 @@ def landtag_items(conn, since, until, wl):
                         "AND land IN ({2}))".format(
                             ce.window_sql("date"), ce.window_sql("first_seen"), full),
                   (since, until, since, until))
+    # A Landtagsbeschluss read as a vote (phase 2) is shown once, as the vote.
+    voted = {r["item_key"] for r in ce.rows(conn, "SELECT DISTINCT item_key FROM atl_votes")}
     for r in got:
         w = r["item_key"] in wl
         if not ce.on_ground(r["areas"], w):
+            continue
+        if r["kind"] == "decision" and r["item_key"] in voted:
             continue
         kind = LANDTAG_KIND.get(r["kind"]) or ("new" if w else None)
         if not kind:
@@ -237,6 +250,42 @@ def landtag_items(conn, since, until, wl):
     return out
 
 
+RESULT_WORDS = {"adopted": "adopted", "rejected": "rejected"}
+
+
+def landtag_votes(conn, since, until, wl):
+    """Phase 2 (28 October 2026): the Land votes on our ground or watched,
+    by Klub, in the Landtag's own words. No member positions: no Landtag
+    records a member's own vote."""
+    out = []
+    for r in ce.rows(conn, "SELECT v.*, i.title, i.areas, i.tier, i.matched_terms, i.number, "
+                           "i.url AS item_url FROM atl_votes v JOIN atl_items i USING (item_key) "
+                           "WHERE " + ce.window_sql("v.date"), (since, until)):
+        w = r["item_key"] in wl
+        if not ce.on_ground(r["areas"], w):
+            continue
+        result = RESULT_WORDS.get(r["result"], r["result"] or "?")
+        if r["unanimous"] == 1:
+            result += " unanimously"
+        lines = ["Result as recorded: “{0}” (Klub vote).".format(r["recorded"].rstrip(".")),
+                 ce.side_line(json.loads(r["klubs_for"] or "[]"),
+                              json.loads(r["klubs_against"] or "[]"), "By Klub"),
+                 "Member positions: none. The Landtag records Klubs, not members' own votes."]
+        house = atl_store.LANDTAG.get(r["land"], r["land"])
+        take = "{0}: decision {1} at the sitting of {2}".format(house, result,
+                                                              ce.long_date(r["date"]))
+        if r["number"]:
+            take += ", on {0}".format(r["number"])
+        out.append(ce.vote("at", "landtag-vote/" + r["vote_key"], r["date"], r["title"],
+                           ce.areas_of(r["areas"]), r["tier"], w, lines,
+                           url=r["url"] or r["item_url"], terms=r["matched_terms"],
+                           takeaway=take, group=r["item_key"], group_title=r["title"],
+                           watch_key=r["item_key"],
+                           rebels_note="Land votes are recorded by Klub only; no member is "
+                                       "placed on them."))
+    return out
+
+
 def landtag_coverage(conn):
     seen = atl_store.reads(conn)
     read, never = [], []
@@ -255,21 +304,28 @@ def landtag_coverage(conn):
     lines.append(atl_store.RIS_BLOCKED + ".")
     lines.append("Landtag documents are classified on their titles only (taxonomy-atch); "
                  "dates are each Landtag's own, or the day we first saw an undated document.")
+    n = ce.rows(conn, "SELECT land, COUNT(*) AS n FROM atl_votes GROUP BY land ORDER BY land")
+    lines.append("Land votes (by Klub, every decision read): {0}. Klub-level only, never a "
+                 "member position.".format(
+                     ", ".join("{0} {1}".format(atl_store.NAMES[r["land"]], r["n"]) for r in n)
+                     or "none stored yet"))
     return lines
 
 
 def landtage(conn, since, until, wl):
     intro = ["The Land parliaments' own documents on our ground: seven of the nine Landtage, "
-             "each from its own system, and Vienna's Gemeinderat (the city council); titles "
+             "each from its own system, Vienna's Gemeinderat (the city council) and Tirol's "
+             "draft laws in consultation (its Landtag is closed to robots); titles "
              "verbatim in German. Decisions are shown in the Landtag's words, with the Klubs "
              "where it names them (Oberösterreich, Steiermark)."]
-    return [("Landtage", intro, landtag_items(conn, since, until, wl), landtag_coverage(conn))]
+    return [("Landtage", intro, landtag_items(conn, since, until, wl)
+             + landtag_votes(conn, since, until, wl), landtag_coverage(conn))]
 
 
 COUNTRY = ce.Country(
     cc="at", name="Austria", chamber="Nationalrat and Bundesrat", language="German",
     taxonomies=(("taxonomy-atch.yaml", "at"),),
-    items=items, flag=":flag-at:",
+    items=courts.with_rulings("at", items), flag=":flag-at:",
     week_ahead=agenda.week_ahead_fn("at"), ahead_note=agenda.ahead_note_fn("at"),
     members_note=("Votes are recorded by Klub only; member positions shown are DERIVED from "
                   "the Klub vote (X5), with the Klub at the member's latest sighting"),

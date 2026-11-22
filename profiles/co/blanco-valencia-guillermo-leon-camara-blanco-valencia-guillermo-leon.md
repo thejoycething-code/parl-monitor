@@ -1,6 +1,6 @@
 # BLANCO VALENCIA GUILLERMO LEÓN
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CONSERVADOR; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** SANTANDER
@@ -11,6 +11,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión Especial Ordenamiento Territorial (Integrante); Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

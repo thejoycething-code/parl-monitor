@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>MP votes and 5CA mockups</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Built by src/home_page.py from the week's edition. Agreed mockup: docs/cgo-dashboard-mockup.html
+   (Campaign direction, docs/cgo-app-mockups.html 3, with the tools sidebar). */
+:root { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+.app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .ic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
+/* ---------- main ---------- */
+.main { min-width:0; }
+.hero { background:var(--blue); color:#fff; padding:1.3rem 2rem 4.6rem; }
+.topline { display:flex; align-items:center; gap:.8rem; }
+.search { flex:1; max-width:30rem; background:#ffffff26; border:1px solid #ffffff40; border-radius:999px; padding:.45rem .9rem; font-size:.85rem; color:#ffffffD9; }
+.topline .btn { margin-left:auto; border:1px solid #ffffff66; color:#fff; border-radius:999px; padding:.35rem .9rem; font-size:.8rem; font-weight:700; }
+.hero .ed { margin-top:1.4rem; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; opacity:.85; }
+.hero h1 { font-size:2rem; font-weight:900; margin:.25rem 0 .8rem; letter-spacing:-.01em; line-height:1.15; max-width:52rem; }
+.sitting { display:flex; flex-wrap:wrap; gap:.4rem; }
+.sitting span { background:#ffffff26; border-radius:999px; padding:.2rem .7rem; font-size:.78rem; }
+.sitting span b { font-weight:700; }
+.sitting span.off { background:#00000026; }
+.wrap { padding:0 2rem 3rem; margin-top:-3.3rem; }
+.bigs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.big { background:var(--card); border-radius:16px; padding:1.05rem 1.15rem 1.1rem; box-shadow:0 6px 20px #4285f41f; border-top:5px solid var(--red); display:flex; flex-direction:column; }
+.big .when { font-size:.72rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:var(--red); }
+.big .where { display:inline-block; margin-left:.3rem; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .5rem; vertical-align:.1em; }
+.big b { display:block; color:var(--head); font-size:1rem; line-height:1.3; margin:.4rem 0 .45rem; }
+.big p { margin:0; font-size:.84rem; }
+.big .ctx { margin-top:auto; padding-top:.6rem; font-size:.78rem; border-top:1px solid var(--line); }
+.big .iss { display:inline-block; margin-top:.5rem; font-size:.7rem; font-weight:700; color:var(--blue); }
+.grid { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:1rem; margin-top:1rem; align-items:start; }
+.col { display:flex; flex-direction:column; gap:1rem; min-width:0; }
+.card { background:var(--card); border-radius:16px; padding:1.15rem 1.25rem; min-width:0; }
+.card h2 { font-size:1.05rem; font-weight:900; color:var(--head); margin:0 0 .25rem; display:flex; justify-content:space-between; align-items:baseline; gap:.6rem; }
+.card h2 a { font-size:.78rem; font-weight:500; white-space:nowrap; }
+.card .sub { font-size:.8rem; opacity:.8; margin:0 0 .7rem; }
+.pill { display:inline-block; font-size:.64rem; font-weight:700; border-radius:999px; padding:.06rem .5rem; white-space:nowrap; }
+.p-c { background:#E6F4EA; color:var(--green-d); } .p-l { background:#FCE8E6; color:#C0392B; } .p-ni { background:#EEE6FB; color:#6A3FC2; }
+.p-jc { background:#E8F0FE; color:var(--blue-d); } .p-of { background:#FFF6D6; color:var(--amber-d); } .p-gov { background:#EEF1F6; color:var(--ink); }
+.issue { font-size:.72rem; color:var(--blue); font-weight:500; }
+.day { display:grid; grid-template-columns:3.1rem minmax(0,1fr); gap:.85rem; padding:.65rem 0; border-top:1px solid var(--line); }
+.day:first-of-type { border-top:0; }
+.dt { text-align:center; background:#EEF4FF; border-radius:10px; padding:.3rem 0; color:var(--blue); font-weight:900; line-height:1.1; align-self:start; }
+.dt small { display:block; font-weight:500; font-size:.64rem; text-transform:uppercase; }
+.dt.bigd { background:var(--red); color:#fff; }
+.ev { font-size:.88rem; color:var(--head); padding:.15rem 0; }
+.ev .why { display:block; font-size:.8rem; color:var(--ink); margin-top:.1rem; }
+.later { display:grid; grid-template-columns:4.6rem minmax(0,1fr); gap:.6rem; padding:.45rem 0; border-top:1px solid var(--line); font-size:.85rem; }
+.later .d { font-weight:700; color:var(--head); font-size:.8rem; }
+.vote { padding:.7rem 0; border-top:1px solid var(--line); }
+.vote:first-of-type { border-top:0; }
+.vote .t { font-size:.88rem; color:var(--head); display:flex; justify-content:space-between; gap:.6rem; }
+.vote .t b { white-space:nowrap; }
+.vbar { display:flex; height:.65rem; border-radius:999px; overflow:hidden; margin:.35rem 0 .2rem; background:#EEF1F6; }
+.vbar i { display:block; }
+.vote .meta { font-size:.74rem; opacity:.8; display:flex; justify-content:space-between; }
+.bills { width:100%; border-collapse:collapse; font-size:.84rem; }
+.bills th { text-align:left; font-size:.68rem; letter-spacing:.06em; text-transform:uppercase; color:#8A9097; font-weight:700; padding:.3rem .4rem; border-bottom:1px solid var(--line); }
+.bills td { padding:.55rem .4rem; border-bottom:1px solid var(--line); vertical-align:top; }
+.bills td b { color:var(--head); font-weight:500; }
+.bills .lg { font-size:.7rem; opacity:.75; display:block; }
+.mv { font-size:.64rem; font-weight:900; border-radius:999px; padding:.06rem .5rem; white-space:nowrap; }
+.mv.new { background:var(--red); color:#fff; } .mv.up { background:#E6F4EA; color:var(--green-d); } .mv.same { background:#EEF1F6; color:#8A9097; }
+.decide { background:#FFF6D6; border:1px solid #F5DE8A; border-radius:16px; padding:1rem 1.15rem; }
+.decide h2 { font-size:.95rem; margin:0 0 .35rem; color:#7A5800; font-weight:900; }
+.decide p { margin:0; font-size:.85rem; color:#5E4600; }
+.pet { padding:.6rem 0; border-top:1px solid var(--line); font-size:.86rem; }
+.pet:first-of-type { border-top:0; }
+.pet b { color:var(--head); font-weight:500; display:block; }
+.meter { height:.5rem; background:#EEF1F6; border-radius:999px; overflow:hidden; margin:.35rem 0 .15rem; position:relative; }
+.meter i { display:block; height:100%; background:var(--blue); border-radius:999px; }
+.meter u { position:absolute; top:-2px; bottom:-2px; width:2px; background:#2B2F33; }
+.pet .meta { font-size:.74rem; opacity:.8; display:flex; justify-content:space-between; }
+.q { padding:.6rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.q:first-of-type { border-top:0; }
+.q .who { font-size:.74rem; opacity:.8; }
+.q b { color:var(--head); font-weight:500; display:block; margin:.1rem 0; }
+.face { display:flex; align-items:center; gap:.7rem; padding:.55rem 0; border-top:1px solid var(--line); font-size:.85rem; }
+.face:first-of-type { border-top:0; }
+.av { width:2.4rem; height:2.4rem; flex:none; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:900; color:#fff; font-size:.8rem; }
+.face small { display:block; font-size:.74rem; opacity:.8; }
+.face .st2 { margin-left:auto; font-weight:900; font-size:.72rem; border-radius:999px; padding:.15rem .6rem; white-space:nowrap; }
+.pub { padding:.45rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.pub:first-of-type { border-top:0; }
+.pub .meta { font-size:.72rem; opacity:.75; }
+.am { display:flex; gap:.6rem; padding:.55rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.am:first-of-type { border-top:0; }
+.am .lbl { flex:none; font-weight:900; color:var(--blue); width:4.6rem; font-size:.8rem; overflow-wrap:anywhere; }
+.am .who { font-size:.74rem; opacity:.8; }
+.si { display:flex; gap:.8rem; align-items:center; font-size:.84rem; }
+.si .badge { flex:none; background:#F0ECFB; color:var(--violet); font-weight:900; border-radius:12px; padding:.5rem .6rem; font-size:.75rem; text-align:center; line-height:1.1; }
+.cov { font-size:.76rem; opacity:.8; margin-top:1rem; padding:0 .2rem; }
+.cov li { margin:.15rem 0; }
+.burger { display:none; }
+
+@media (max-width: 980px) {
+  .app { grid-template-columns:minmax(0,1fr); }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:40; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .burger { display:block; background:none; border:0; color:#fff; font-size:1.4rem; cursor:pointer; padding:0; }
+  .hero { padding:1rem 1rem 4.2rem; } .hero h1 { font-size:1.5rem; } .topline .btn { display:none; }
+  .wrap { padding:0 1rem 2rem; }
+  .bigs, .grid { grid-template-columns:minmax(0,1fr); }
+  .bills .hide-s { display:none; }
+}
+
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+.big.b1 { border-top-color:#F2B10C; } .big.b1 .when { color:#B07F00; }
+.big.b2 { border-top-color:var(--blue); } .big.b2 .when { color:var(--blue); }
+.big b a { color:inherit; }
+.av.with { background:var(--green-d); } .av.against { background:#C0392B; } .av.neutral { background:#8A9097; }
+.st2.with { background:#E6F4EA; color:var(--green-d); } .st2.against { background:#FCE8E6; color:#C0392B; } .st2.neutral { background:#EEF1F6; color:var(--ink); }
+.face small { max-width:30rem; }
+.amh { color:var(--head); font-weight:500; }
+.si .meta { font-size:.78rem; opacity:.85; }
+.tw { overflow-x:auto; }
+ul.plain { margin:.2rem 0; padding-left:1.1rem; font-size:.86rem; } ul.plain li { margin:.3rem 0; }
+.para { font-size:.86rem; margin:.4rem 0; }
+blockquote { margin:.5rem 0; padding:.5rem .8rem; border-left:4px solid var(--blue); background:#F4F7FC; border-radius:0 8px 8px 0; font-size:.86rem; }
+.decide ul { margin:.3rem 0 0; padding-left:1.1rem; font-size:.86rem; color:#5E4600; }
+.dt { min-height:2.6rem; }
+a.search { display:block; text-decoration:none; } a.search:hover { text-decoration:none; background:#ffffff33; }
+.topline .btn:hover { text-decoration:none; background:#ffffff1f; }
+
+/* Tool pages: design cues from partner_site/mp-votes.html (the agreed MP vote page). */
+.main { background:#FFFFFF; }
+.switch2 { position:sticky; top:0; z-index:35; background:#1F2328; color:#fff; display:flex; gap:.4rem; align-items:center; padding:.5rem 1.2rem; flex-wrap:wrap; }
+.switch2 button { font:inherit; font-size:.82rem; border:1px solid #ffffff33; background:none; color:#fff; border-radius:999px; padding:.25rem .85rem; cursor:pointer; }
+.switch2 button.on { background:#fff; color:#1F2328; } .switch2 span { margin-left:auto; font-size:.75rem; opacity:.65; }
+.view2 { display:none; } .view2.on { display:block; }
+.col1 { max-width:880px; margin:0 auto; padding:0 24px 60px; } .col1.wide { max-width:1120px; }
+.phead { padding:54px 0 6px; }
+.eyebrow { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--blue); }
+.phead h1 { font-size:54px; line-height:1.05; font-weight:900; color:#20242a; letter-spacing:-.02em; margin:14px 0 18px; }
+.lede { font-size:17px; font-weight:300; color:#5c626a; max-width:44rem; line-height:1.65; margin:0; } .lede b { font-weight:500; color:#20242a; }
+.searchbox { margin:12px 0 8px; } .searchbox input { width:100%; border:2px solid #E4E6E9; border-radius:8px; padding:15px 16px; font:inherit; font-size:17px; color:#20242a; outline:none; }
+.searchbox input:focus { border-color:var(--blue); }
+.try { font-size:13px; color:#8b9098; display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:6px; }
+.tchip { background:#EAF1FE; border:1px solid #cfe0fc; color:var(--blue-d); font-weight:500; font-size:12px; border-radius:999px; padding:3px 11px; cursor:pointer; }
+.tchip.on { background:var(--blue); border-color:var(--blue); color:#fff; }
+.card { background:#fff; border:1px solid #E4E6E9; border-radius:12px; margin:30px 0; overflow:hidden; box-shadow:0 8px 30px rgba(32,38,45,.08); padding:0; }
+.mp-head { background:var(--blue); color:#fff; padding:24px 28px; display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap; }
+.portrait { width:84px; height:84px; border-radius:50%; object-fit:cover; border:3px solid #fff; background:#cfe0fc; flex:none; }
+.mp-meta { flex:1; min-width:16rem; } .mp-meta h2 { color:#fff; font-size:28px; font-weight:700; margin:0 0 4px; }
+.partyline { font-size:15px; font-weight:500; display:flex; align-items:center; flex-wrap:wrap; gap:4px 10px; }
+.partyline .seat { color:#e0ecfe; font-weight:400; } .partyline .since { color:#cfe0fc; font-size:12.5px; }
+.minor { font-size:13px; color:#e0ecfe; margin-top:3px; } .minor b { color:#fff; } .minor a { color:#fff; text-decoration:underline; }
+.appg { display:inline-block; margin-top:8px; background:#ffffff33; border-radius:999px; font-size:10.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:3px 10px; }
+.contact { background:#ffffff22; border-radius:10px; padding:12px 14px; font-size:12.5px; min-width:14rem; }
+.ck { font-size:10px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#cfe0fc; } .ck2 { font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#cfe0fc; margin-top:6px; }
+.soc { display:flex; gap:6px; margin-top:8px; } .soc i { width:24px; height:24px; border-radius:50%; border:1px solid #ffffff88; display:flex; align-items:center; justify-content:center; font-style:normal; font-size:11px; }
+.pdot { display:inline-flex; align-items:center; justify-content:center; width:17px; height:17px; border-radius:50%; flex:none; color:#fff; font-size:8px; font-weight:900; box-shadow:0 0 0 1.5px rgba(255,255,255,.7); }
+.pdot.sm { width:14px; height:14px; font-size:6.5px; margin-right:5px; vertical-align:-2px; box-shadow:0 0 0 1px #fff, 0 0 0 2px #E4E6E9; }
+.card-summary { padding:14px 28px; font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#A9AEB4; border-bottom:1px solid #E4E6E9; background:#FBFCFD; }
+.card-summary b { color:var(--blue); } .card-summary .g { color:var(--green); } .card-summary .b { color:var(--red); }
+.stance { padding:12px 28px 14px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:12px; }
+.stance .sk { font-size:10.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#8b9098; margin-right:6px; }
+.stance a { margin-left:auto; font-size:12.5px; font-weight:500; }
+.sc2 { border-radius:5px; padding:3px 9px; font-weight:700; font-size:11.5px; letter-spacing:.02em; }
+.sc2.pp { background:#E9F6EA; color:#2E7D32; border:1px solid #BFE3C2; } .sc2.mm { background:#FCEBEA; color:#B23A35; border:1px solid #F3C4C1; } .sc2.z { background:#F2F3F5; color:#8b9098; }
+.live { background:linear-gradient(135deg,#4285f4,#2f6fe0); color:#fff; border-radius:12px; padding:20px 26px; margin:24px 0 10px; box-shadow:0 8px 30px rgba(47,111,224,.25); }
+.livehead { display:flex; align-items:center; gap:8px; font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#cfe0fc; }
+.livedot { width:8px; height:8px; border-radius:50%; background:#7ef29a; box-shadow:0 0 0 3px rgba(126,242,154,.25); }
+.live h3 { color:#fff; font-size:22px; margin:8px 0 6px; } .live p { font-size:13.5px; color:#e0ecfe; max-width:38rem; margin:0 0 10px; }
+.liveline { font-size:13.5px; } .liveline a { color:#fff; text-decoration:underline; }
+.live blockquote { margin:10px 0 0; border-left:3px solid #ffffff88; padding:4px 0 4px 12px; font-size:13.5px; color:#fff; max-width:36rem; background:none; border-radius:0; }
+.livemore { margin-top:14px; padding-top:10px; border-top:1px solid #ffffff33; font-size:12.5px; font-weight:500; }
+.chip { display:inline-block; font-size:11.5px; font-weight:700; letter-spacing:.06em; padding:4px 10px; border-radius:5px; margin-right:6px; }
+.chip.G { background:var(--green); color:#fff; } .chip.B { background:var(--red); color:#fff; } .chip.sm { font-size:9.5px; padding:2px 7px; }
+.divider { display:flex; align-items:center; gap:14px; margin:30px 0 14px; } .divider::before, .divider::after { content:""; flex:1; height:1px; background:#E4E6E9; }
+.divider span { font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#A9AEB4; }
+.rec { display:grid; grid-template-columns:150px minmax(0,1fr); gap:20px; align-items:center; border:1px solid #E4E6E9; border-bottom:0; border-radius:8px 8px 0 0; padding:16px; margin-top:16px; background:#fff; }
+.vbox { border-radius:6px; padding:16px 8px 10px; text-align:center; color:#fff; display:flex; flex-direction:column; align-items:center; gap:2px; }
+.vbox b { font-size:15px; letter-spacing:.06em; } .vbox span { font-size:13px; opacity:.9; } .vbox em { font-style:normal; font-size:9.5px; font-weight:700; letter-spacing:.12em; background:#ffffff33; border-radius:3px; padding:2px 7px; margin-top:8px; border-top:1px solid #ffffff55; }
+.vbox.G { background:var(--green); } .vbox.B { background:var(--red); } .vbox.N { background:#F0F1F3; color:#5c626a; } .vbox.N em { background:#E4E6E9; }
+.vmeta { font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#8b9098; }
+.vbody h4 { font-size:19px; font-weight:400; color:#20242a; margin:4px 0; } .vline { font-size:13.5px; font-style:italic; color:#5c626a; margin:0 0 6px; max-width:36rem; }
+.vfoot { font-size:12px; color:#8b9098; } .tag { font-size:9.5px; font-weight:700; letter-spacing:.12em; color:#8b9098; }
+details.journey { border:1px solid #E4E6E9; background:#f7f9fc; border-radius:0 0 8px 8px; }
+details.journey > summary { cursor:pointer; list-style:none; padding:10px 16px; font-size:13px; font-weight:500; color:#2f6fe0; display:flex; gap:10px; flex-wrap:wrap; }
+details.journey > summary span { color:#8b9098; font-weight:400; }
+.jrow { padding:7px 16px; border-top:1px solid #E4E6E9; font-size:13px; } .jrow.q { font-style:italic; color:#5c626a; }
+.about { margin-top:40px; padding-top:24px; border-top:1px solid #E4E6E9; } .about h2 { font-size:20px; color:#20242a; margin:0 0 10px; }
+.about p { font-size:14px; color:#5c626a; max-width:44rem; line-height:1.6; } .about b { color:#20242a; font-weight:500; }
+.issuepills { display:flex; flex-wrap:wrap; gap:6px; margin:22px 0 4px; }
+.ip { border:1px solid #cfe0fc; background:#EAF1FE; color:var(--blue-d); border-radius:999px; padding:5px 12px; font-size:13px; font-weight:500; cursor:pointer; } .ip i { font-style:normal; color:#8b9098; font-size:11px; margin-left:4px; }
+.ip.on { background:var(--blue); color:#fff; border-color:var(--blue); } .ip.on i { color:#cfe0fc; }
+.dbar { display:flex; height:34px; margin:18px 28px 6px; border-radius:6px; overflow:hidden; color:#fff; font-weight:700; font-size:14px; }
+.dbar span { display:flex; align-items:center; justify-content:center; min-width:0; }
+.pp { background:#2E8B3A; } .p { background:#8ACB91; } .z { background:#D5D9DF; color:#5c626a; } .mm { background:#C0392B; }
+.dlab { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#A9AEB4; padding:0 28px 18px; }
+.five2 { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin-top:18px; }
+.fc { border:1px solid #E4E6E9; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 4px 16px rgba(32,38,45,.05); min-width:0; }
+.fbox { color:#fff; padding:12px 10px 10px; text-align:center; display:flex; flex-direction:column; align-items:center; }
+.fbox b { font-size:22px; line-height:1; } .fbox span { font-size:10.5px; font-weight:700; letter-spacing:.12em; margin-top:4px; } .fbox em { font-style:normal; font-size:20px; font-weight:900; margin-top:4px; }
+.fbox.pp { background:#2E8B3A; } .fbox.p { background:#8ACB91; } .fbox.z { background:#EEF0F3; color:#5c626a; } .fbox.m { background:#F2B2AE; } .fbox.mm { background:#C0392B; }
+.psplit { font-size:11px; color:#8b9098; padding:8px 12px; border-bottom:1px solid #E4E6E9; background:#FBFCFD; }
+.mrow { display:flex; gap:9px; align-items:center; padding:8px 12px; border-bottom:1px solid #F0F1F3; font-size:13px; }
+.mrow img { width:32px; height:32px; border-radius:50%; object-fit:cover; background:#EAF1FE; flex:none; }
+.mrow b { display:block; font-weight:500; color:#20242a; } .mrow small { font-size:11.5px; color:#8b9098; display:flex; align-items:center; }
+.more2 { font-size:12.5px; font-weight:500; color:#2f6fe0; padding:9px 12px; background:#f7f9fc; }
+.fnote { font-size:12.5px; color:#8b9098; padding:10px 12px; margin:0; }
+table.mx2 { width:calc(100% - 40px); margin:16px 20px 8px; border-collapse:separate; border-spacing:3px; font-size:13px; }
+table.mx2 th { font-size:11px; color:#A9AEB4; font-weight:700; } table.mx2 td { text-align:center; padding:6px; border-radius:5px; } table.mx2 td:first-child { text-align:left; color:#20242a; }
+.h4 { background:#2E8B3A; color:#fff; } .h3 { background:#5FAE69; color:#fff; } .h2 { background:#A5D6AB; } .h1 { background:#E9F6EA; }
+.r4 { background:#C0392B; color:#fff; } .r1 { background:#FCEBEA; } .r0 { background:#F7F8FA; color:#A9AEB4; }
+td.b { color:var(--red); font-weight:700; } td.g { color:var(--green-d); font-weight:700; }
+@media (max-width: 980px) {
+  .phead h1 { font-size:38px; } .rec { grid-template-columns:minmax(0,1fr); } .five2 { grid-template-columns:minmax(0,1fr); }
+  .col1 { padding:0 16px 40px; } .mp-head { padding:20px; } .card-summary, .stance { padding-left:20px; padding-right:20px; }
+}
+</style></head><body>
+<div class="app"><nav class="side" id="side" aria-label="Main">
+  <div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
+  <details class="edition">
+    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><h6>Weekly edition now, monitor in development</h6><span class="dim">🇪🇺 European Union <span class="st dev">SOON</span></span><span class="dim">🇮🇪 Ireland <span class="st dev">SOON</span></span><span class="dim">🇺🇸 United States <span class="st dev">SOON</span></span><span class="dim">🇦🇺 Australia <span class="st dev">SOON</span></span><span class="dim">🇨🇦 Canada <span class="st dev">SOON</span></span><span class="dim">🇩🇪 Germany <span class="st dev">SOON</span></span><span class="dim">🇫🇷 France <span class="st dev">SOON</span></span><span class="dim">🇪🇸 Spain <span class="st dev">SOON</span></span><span class="dim">🇮🇹 Italy <span class="st dev">SOON</span></span><span class="dim">🇵🇱 Poland <span class="st dev">SOON</span></span><span class="dim">🇵🇹 Portugal <span class="st dev">SOON</span></span><span class="dim">🇳🇱 Netherlands <span class="st dev">SOON</span></span><span class="dim">🇧🇪 Belgium <span class="st dev">SOON</span></span><span class="dim">🇦🇹 Austria <span class="st dev">SOON</span></span><span class="dim">🇨🇭 Switzerland <span class="st dev">SOON</span></span><span class="dim">🇭🇷 Croatia <span class="st dev">SOON</span></span><span class="dim">🇭🇺 Hungary <span class="st dev">SOON</span></span><span class="dim">🇸🇰 Slovakia <span class="st dev">SOON</span></span><span class="dim">🇲🇽 Mexico <span class="st dev">SOON</span></span><span class="dim">🇧🇷 Brazil <span class="st dev">SOON</span></span><span class="dim">🇦🇷 Argentina <span class="st dev">SOON</span></span><span class="dim">🌎 Rest of Latin America <span class="st dev">SOON</span></span><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/" class=""><span class="ic">◉</span>This week<span class="n">Ed. 10</span></a><a href="/tracker/#calendar" class=""><span class="ic">▦</span>Calendar</a><a href="/tracker/#tracker/all" class=""><span class="ic">≡</span>Everything we track<span class="n">458</span></a>
+    <h6>Tools</h6><a href="/mp-votes.html" class="on" id="nv-votes"><span class="ic">✓</span>How did your MP vote?</a><a href="/5ca.html" class="" id="nv-fca"><span class="ic">◐</span>5CA tracker</a><a href="/5ca-sheets.html" class=""><span class="ic">▤</span>5CA sheets and matrix</a><a href="/issues.html" class=""><span class="ic">◎</span>Issue pages<span class="n">13</span></a><a href="/petitions.html" class=""><span class="ic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="ic">?</span>Questions and answers</a><a href="/bill-timelines.html" class=""><span class="ic">⇢</span>Bill timelines</a><a href="/votes-countries.html" class=""><span class="ic">◍</span>Votes in other countries</a><span class="off"><span class="ic">✦</span>Debate packs<span class="soon">SOON</span></span>
+    <h6>Editions</h6><a href="/edition.html" class=""><span class="ic">✉</span>This week&#x27;s edition (as in Slack)</a><a href="/archive/" class=""><span class="ic">◷</span>Archive<span class="n">14</span></a>
+  </div>
+  <div class="foot">Built Mon 19 Oct 2026 · CitizenGO staff only</div>
+</nav><div class="main"><div class="switch2" role="tablist"><button class="on" data-v="votes">How did your MP vote?</button><button data-v="fca">5CA</button><span>Mockups · design cues from the current MP vote page · real data, w/c 19 Oct 2026</span></div>
+
+<!-- ======================= MP VOTES ======================= -->
+<section class="view2 on" id="votes"><div class="col1">
+  <header class="phead">
+    <div class="eyebrow">Westminster · House of Commons division records</div>
+    <h1>How did your MP vote?</h1>
+    <p class="lede">Most votes we track are <b>free votes</b>: no party instruction, so each member voted by conviction. A few were whipped, and every card says which. All are taken from the official division lists of the House of Commons.</p>
+  </header>
+
+  <div class="eyebrow" style="margin-top:26px">Find your MP, or a peer</div>
+  <div class="searchbox"><input value="York Central" aria-label="Postcode, constituency, or a member's name"></div>
+  <div class="try">Try: <span class="tchip">SW1A 0AA</span><span class="tchip">Runcorn and Helsby</span><span class="tchip">Kim Leadbeater</span></div>
+
+  <!-- MP card -->
+  <div class="card">
+    <div class="mp-head">
+      <img class="portrait" src="https://members-api.parliament.uk/api/Members/4471/Thumbnail" alt="Rachael Maskell">
+      <div class="mp-meta">
+        <h2>Rachael Maskell</h2>
+        <div class="partyline"><span class="pdot" style="background:#E41C3E">L</span>Labour (Co-op) <span class="seat">York Central</span><span class="since">MP since 7 May 2015</span></div>
+        <div class="minor">Backbencher</div>
+        <div class="minor">Majority <b>19,154</b> at the 2024 general election · Lab Hold</div>
+        <div class="minor">2 declared interests on the register · <a href="#">Official register ↗</a></div>
+        <span class="appg">Chair, Dying Well APPG</span>
+      </div>
+      <div class="contact"><div class="ck">Contact</div><div class="ck2">Parliamentary office</div><div>rachael.maskell.mp@parliament.uk</div><div>020 7219 4525</div>
+        <div class="soc"><i>&#127760;</i><i>X</i><i>f</i><i>&#9711;</i></div></div>
+    </div>
+    <div class="card-summary">Took part in <b>31 of 55</b> tracked divisions · <span class="g">15 good votes</span> · <span class="b">15 bad votes</span></div>
+    <!-- new: 5CA strip, in the page's own chip language -->
+    <div class="stance"><span class="sk">Where she stands · 5CA</span>
+      <span class="sc2 pp">++ Assisted dying</span><span class="sc2 pp">++ Abortion</span><span class="sc2 pp">++ Prostitution</span><span class="sc2 pp">++ Surrogacy</span>
+      <span class="sc2 mm">−− Parental rights</span><span class="sc2 mm">−− Gender medicine</span><span class="sc2 mm">−− Sex-based rights</span><span class="sc2 mm">−− Free speech</span>
+      <span class="sc2 z">0 Conversion · Religion · Marriage</span><a href="#" data-go="fca">Open the 5CA →</a></div>
+  </div>
+
+  <!-- live now -->
+  <div class="live">
+    <div class="livehead"><span class="livedot"></span>Live now · the assisted suicide Bill</div>
+    <h3>Terminally Ill Adults (End of Life) Bill</h3>
+    <p>DEFEATED at Second Reading on 11 September 2026, 270 to 286, after a closure motion carried 293 to 218. The Bill cannot proceed this session. Spoke in 1 debate on this Bill.</p>
+    <div class="liveline"><span class="chip G">GOOD VOTE</span> Rachael Maskell at Second Reading, 11 Sep 2026 (No) · <a href="#">full card in the record below</a></div>
+    <blockquote>Second Reading is the vote on the principle: the Commons' first yes-or-no on assisted suicide since the last Bill passed its final Commons stage by just 23 votes in June 2025.</blockquote>
+    <div class="livemore">· 8 more Bills before Parliament on our issues</div>
+  </div>
+
+  <div class="divider"><span>The record · 55 divisions, 2010 to 2026</span></div>
+
+  <div class="rec">
+    <div class="vbox G"><b>GOOD VOTE</b><span>(No)</span><em>FREE VOTE</em></div>
+    <div class="vbody"><div class="vmeta">At Second Reading &#128197; 2026-09-11 · Rejected by 16, 270 to 286</div><h4>Terminally Ill Adults (End of Life) Bill</h4><div class="vfoot">1 vote · spoke in 1 debate · <span class="tag">FREE VOTE</span></div></div>
+  </div><details class="journey"><summary>The full journey <span>1 vote · 1 good · Sep 2026</span></summary></details>
+
+  <div class="rec">
+    <div class="vbox B"><b>BAD VOTE</b><span>(No)</span><em>WHIPPED</em></div>
+    <div class="vbody"><div class="vmeta">At Report Stage &#128197; 2026-09-08 · Rejected by 249, 108 to 357</div><h4>Health Bill: Report Stage: New Clause 142</h4><p class="vline">Rejected by the Commons 108-357 on 8 September 2026.</p><div class="vfoot">2 votes · <span class="tag">WHIPPED</span></div></div>
+  </div><details class="journey"><summary>The full journey <span>2 votes · 2 bad · Jun 2026 to Sep 2026</span></summary></details>
+
+  <div class="rec">
+    <div class="vbox B"><b>BAD VOTE</b><span>(No)</span><em>WHIPPED</em></div>
+    <div class="vbody"><div class="vmeta">At Report Stage &#128197; 2026-09-08 · Rejected by 196, 106 to 302</div><h4>Health Bill: Report Stage: New Clause 143</h4><p class="vline">Rejected by the Commons 106-302 on 8 September 2026.</p><div class="vfoot">1 vote · <span class="tag">WHIPPED</span></div></div>
+  </div><details class="journey"><summary>The full journey <span>1 vote · 1 bad · Sep 2026</span></summary></details>
+
+  <div class="rec">
+    <div class="vbox G"><b>GOOD VOTE</b><span>(No)</span><em>FREE VOTE</em></div>
+    <div class="vbody"><div class="vmeta">At Third Reading &#128197; 2025-06-20 · Passed by 23, 314 to 291</div><h4>Terminally Ill Adults (End of Life) Bill</h4><p class="vline">Passed all Commons stages (Third Reading 314-291, 20 June 2025), then ran out of time in the Lords when the session ended in April 2026.</p><div class="vfoot">7 votes · spoke in 1 debate · <span class="tag">FREE VOTE</span></div></div>
+  </div><details class="journey" open><summary>The full journey <span>7 votes · 7 good · 2 quotes from debate · Nov 2024 to Jun 2025</span></summary>
+    <div class="jrow"><span class="chip G sm">GOOD</span>Third Reading, 20 Jun 2025 (No) · passed 314-291</div>
+    <div class="jrow"><span class="chip G sm">GOOD</span>Amendment 24, removing the presumption of capacity (Aye) · rejected 213-266</div>
+    <div class="jrow"><span class="chip G sm">GOOD</span>New Clause 16, excluding 'burden' as a motivation (Aye) · rejected 208-261</div>
+    <div class="jrow q">"Record keeping and data collation is inadequate, as we found in Oregon." · Second Reading, 29 Nov 2024</div>
+  </details>
+
+  <div class="rec">
+    <div class="vbox G"><b>GOOD VOTE</b><span>(No)</span><em>FREE VOTE</em></div>
+    <div class="vbody"><div class="vmeta">At Report Stage &#128197; 2025-06-17 · Passed by 242, 379 to 137</div><h4>Crime and Policing Bill Report Stage: New Clause 1</h4><p class="vline">Agreed by the Commons 379-137 on 17 June 2025 and added to the Bill.</p><div class="vfoot">2 votes · <span class="tag">FREE VOTE</span></div></div>
+  </div><details class="journey"><summary>The full journey <span>2 votes · 2 good · Jun 2025</span></summary></details>
+
+  <div class="rec">
+    <div class="vbox N"><b>DID NOT VOTE</b><em>WHIPPED</em></div>
+    <div class="vbody"><div class="vmeta">At Report Stage &#128197; 2024-05-15 · Rejected by 108, 167 to 275</div><h4>Criminal Justice Bill Report Stage: New Clause 44</h4><p class="vline">Rejected by the Commons 167-275 on 15 May 2024; the Bill fell at the dissolution.</p><div class="vfoot">1 vote · <span class="tag">WHIPPED</span></div></div>
+  </div><details class="journey"><summary>The full journey <span>1 vote · May 2024</span></summary></details>
+
+  <div class="about"><h2>About this record</h2>
+    <p><b>Free votes.</b> Most divisions tracked here were free votes: MPs voted according to personal conviction, so the vote reflects the member's own judgement. Whipped cards are labelled WHIPPED.</p>
+    <p><b>"Did not vote" is not an abstention.</b> The Commons does not record abstentions; the record does not say why a member was absent.</p>
+  </div>
+</div></section>
+
+<!-- ======================= 5CA ======================= -->
+<section class="view2" id="fca"><div class="col1 wide">
+  <header class="phead">
+    <div class="eyebrow">Five Column Analysis · House of Commons · internal</div>
+    <h1>Where MPs stand on assisted dying</h1>
+    <p class="lede">Every placement is derived from a member's own <b>votes, speeches, motions and questions</b> in the public record. The gradient is CitizenGO's campaign assessment, not the member's stated position, and is a <b>working draft</b>. Please do not circulate.</p>
+  </header>
+
+  <div class="issuepills"><span class="ip on">Assisted dying <i>650</i></span><span class="ip">Abortion</span><span class="ip">Gender medicine</span><span class="ip">Parental rights</span><span class="ip">Sex-based rights</span><span class="ip">Free speech</span><span class="ip">Freedom of religion</span><span class="ip">Marriage and family</span><span class="ip">+5 more</span></div>
+
+  <div class="card">
+    <div class="card-summary">635 of 650 MPs carry evidence · <span class="g">311 with us</span> · <span class="b">324 against</span> · since last week <b>+1</b> ally</div>
+    <div class="dbar"><span class="pp" style="flex:288">288</span><span class="p" style="flex:23">23</span><span class="z" style="flex:15">15</span><span class="mm" style="flex:324">324</span></div>
+    <div class="dlab"><span>++ strong ally</span><span>+ leans our way</span><span>0 no position</span><span>− leans against (0)</span><span>−− strong opponent</span></div>
+  </div>
+
+  <div class="searchbox"><input placeholder="Find a member in the five columns: name, constituency or party" aria-label="Find a member"></div>
+  <div class="try">Filter: <span class="tchip on">All parties</span><span class="tchip">Labour</span><span class="tchip">Conservative</span><span class="tchip">Liberal Democrat</span><span class="tchip">Reform UK</span><span class="tchip">Targets only</span><span class="tchip">Export CSV</span></div>
+
+  <div class="five2">
+    <div class="fc"><div class="fbox pp"><b>++</b><span>STRONG ALLY</span><em>288</em></div>
+      <div class="psplit">Lab 158 · Con 93 · LD 11 · other 26</div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/4858/Thumbnail" alt=""><span><b>Danny Kruger</b><small><span class="pdot sm" style="background:#1EB8D0">R</span>East Wiltshire</small></span></div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/4471/Thumbnail" alt=""><span><b>Rachael Maskell</b><small><span class="pdot sm" style="background:#E41C3E">L</span>York Central</small></span></div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/1591/Thumbnail" alt=""><span><b>Tim Farron</b><small><span class="pdot sm" style="background:#FAA61A">LD</span>Westmorland</small></span></div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/345/Thumbnail" alt=""><span><b>Sir Edward Leigh</b><small><span class="pdot sm" style="background:#0087DC">C</span>Gainsborough</small></span></div>
+      <div class="more2">+ 284 more</div></div>
+    <div class="fc"><div class="fbox p"><b>+</b><span>LEANS OUR WAY</span><em>23</em></div>
+      <div class="psplit">Lab 11 · LD 6 · Con 2 · other 4</div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/5149/Thumbnail" alt=""><span><b>Amanda Hack</b><small><span class="pdot sm" style="background:#E41C3E">L</span>NW Leicestershire</small></span></div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/5214/Thumbnail" alt=""><span><b>Brian Mathew</b><small><span class="pdot sm" style="background:#FAA61A">LD</span>Melksham and Devizes</small></span></div>
+      <div class="more2">+ 21 more · the persuadables</div></div>
+    <div class="fc"><div class="fbox z"><b>0</b><span>NO POSITION</span><em>15</em></div>
+      <div class="psplit">Sinn Féin 7 · SNP 3 · other 5</div>
+      <p class="fnote">Mostly members who do not vote on England and Wales bills.</p></div>
+    <div class="fc"><div class="fbox m"><b>−</b><span>LEANS AGAINST</span><em>0</em></div>
+      <p class="fnote">Nobody this week.</p></div>
+    <div class="fc"><div class="fbox mm"><b>−−</b><span>STRONG OPPONENT</span><em>324</em></div>
+      <div class="psplit">Lab 233 · LD 54 · Con 21 · other 16</div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/4923/Thumbnail" alt=""><span><b>Kim Leadbeater</b><small><span class="pdot sm" style="background:#E41C3E">L</span>Spen Valley</small></span></div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/4495/Thumbnail" alt=""><span><b>Kit Malthouse</b><small><span class="pdot sm" style="background:#0087DC">C</span>North West Hampshire</small></span></div>
+      <div class="mrow"><img src="https://members-api.parliament.uk/api/Members/5032/Thumbnail" alt=""><span><b>Tom Gordon</b><small><span class="pdot sm" style="background:#FAA61A">LD</span>Harrogate</small></span></div>
+      <div class="more2">+ 321 more</div></div>
+  </div>
+
+  <div class="divider"><span>Every issue at once</span></div>
+  <div class="card"><table class="mx2">
+    <tr><th></th><th>++</th><th>+</th><th>−</th><th>−−</th><th>net</th></tr>
+    <tr><td>Assisted dying</td><td class="h4">288</td><td class="h1">23</td><td class="r0">0</td><td class="r4">324</td><td class="b">−13</td></tr>
+    <tr><td>Gender medicine</td><td class="h3">136</td><td class="h1">4</td><td class="r1">3</td><td class="r4">419</td><td class="b">−282</td></tr>
+    <tr><td>Parental rights</td><td class="h3">217</td><td class="h1">1</td><td class="r1">3</td><td class="r4">414</td><td class="b">−199</td></tr>
+    <tr><td>Sex-based rights</td><td class="h3">128</td><td class="h1">6</td><td class="r1">13</td><td class="r4">331</td><td class="b">−210</td></tr>
+    <tr><td>Free speech</td><td class="h3">150</td><td class="h1">11</td><td class="r1">15</td><td class="r4">460</td><td class="b">−314</td></tr>
+    <tr><td>Freedom of religion</td><td class="h2">64</td><td class="h2">29</td><td class="r1">6</td><td class="r1">8</td><td class="g">+79</td></tr>
+  </table><p class="fnote" style="padding:0 20px 16px">Other issues from the 12 October tracker · <a href="#">Cross-issue matrix ↗</a> · <a href="#">Working sheets ↗</a> · <a href="#">Peers ↗</a></p></div>
+
+  <div class="about"><h2>About this analysis</h2>
+    <p><b>Confidence.</b> 513 placements are strong (a free vote decided them), 83 moderate and 39 thin. A thin placement rests on one or two items and is the first to check.</p>
+    <p><b>Where it comes from.</b> 186,119 ledger events from 1997 to now: votes, speeches, motions and written questions, each one linked from the member's row.</p>
+  </div>
+</div></section>
+</div></div>
+<script>
+function show(v){ document.querySelectorAll('.switch2 button').forEach(b=>b.classList.toggle('on',b.dataset.v===v)); document.querySelectorAll('.view2').forEach(s=>s.classList.toggle('on',s.id===v));
+  document.getElementById('nv-votes').classList.toggle('on',v==='votes'); document.getElementById('nv-fca').classList.toggle('on',v==='fca'); window.scrollTo(0,0); }
+document.querySelectorAll('.switch2 button').forEach(b=>b.onclick=()=>show(b.dataset.v));
+document.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.go);});
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

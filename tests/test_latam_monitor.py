@@ -118,10 +118,11 @@ class EditionTests(Fixture):
 
     def test_sections_only_for_countries_with_news(self):
         text = self.render()
+        # Under Reference since the countdown layout (21 October 2026).
         for name in ("Colombia", "Chile", "Honduras", "Uruguay", "El Salvador"):
-            self.assertIn("\n## {0}\n".format(name), text)
+            self.assertIn("\n### {0}\n".format(name), text)
         for name in ("Peru", "Ecuador", "Bolivia", "Guatemala", "Panama", "Dominican Republic"):
-            self.assertNotIn("\n## {0}\n".format(name), text)
+            self.assertNotIn("\n### {0}\n".format(name), text)
         quiet = next(line for line in text.splitlines() if line.startswith("**Nothing new"))
         for name in ("Bolivia", "Dominican Republic", "Ecuador", "Guatemala", "Panama", "Peru"):
             self.assertIn(name, quiet)

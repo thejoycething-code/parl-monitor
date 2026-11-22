@@ -1,204 +1,271 @@
 {
  "do-proyecto-de-ley-de-tecnicas-de-reproduccion-huma-05020-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2d413645561dfb39dea84e240e94c8841588e6d538be44e2997b5e5c6fe96075",
+  "content": "f0d1c74bc26e8910d25e67b6e2a577d7d629c31322d733e60b68ebb3b7ed762c",
   "generated": "2026-10-11",
   "key": "05020-2024-2028-CD",
   "ready": false,
-  "sha": "69ce9b7500b037fbe2cdc88e4400f3a64c169d6d3039388bbf259f3996802eb2",
+  "sha": "e61b87871d4d7d0cabc0827c65015e772faee685d15b43ef8df92418009e8527",
   "title": "Proyecto de ley de técnicas de reproducción humana asistida de la República Dominicana."
  },
  "do-proyecto-de-ley-de-tecnicas-de-reproduccion-huma-06359-2024-2028-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7529ea5564db6071962b2feea78aa129a4340354ac83de67cd4ff4a76ada0b22",
+  "content": "03dd7630b6a1562ec99b0d057b62f49d9c01ff6c7fe064e64103f63d4145a5d6",
   "generated": "2026-10-11",
   "key": "06359-2024-2028-CD",
   "ready": false,
-  "sha": "1c8d056d6821ad0860cd8b6c083d357d9f688eb99c718a5eceb82e4156acc92a",
+  "sha": "e5fd65f14ed42191962dcb76a8f29e0ea96bdb436d478284fad6f121bb0f8dc0",
   "title": "Proyecto de ley de técnicas de reproducción humana asistida de la República Dominicana."
  },
  "do-proyecto-de-ley-para-la-prevencion-del-extremism-04960-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "79eaed5ec4672e455977c5a3aaf7c71b9f4374fcee90ad566e12850e0f609387",
+  "content": "2d395a1cc0a5bb980bf87c21e27e2bae960324d25e6ababe229d42ae7c34eb13",
   "generated": "2026-10-11",
   "key": "04960-2024-2028-CD",
   "ready": false,
-  "sha": "5ba5c09bb7d1bfaa35dff8af71db3086d94c79844ddbed8749bfce952b291d1c",
+  "sha": "4f5193b28edfc0f987664be909dd09074a030d50dec015efadb9522384f61fe9",
   "title": "Proyecto de ley para la prevención del extremismo religioso de la sharía, la construcción de mezquitas y la protección de la identidad cultura dominicana."
+ },
+ "do-proyecto-de-ley-para-la-prevencion-del-extremism-06496-2024-2028-cd": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "768d604273684c2193d1f15aaf54429bab575d6c6f84ba7f7fe467dcc7c307a7",
+  "generated": "2026-10-21",
+  "key": "06496-2024-2028-CD",
+  "ready": false,
+  "sha": "1759eed215c0247b96bbe0bcde20f9d01835fd6e8def8aeaabb9fc7a83121ce6",
+  "title": "Proyecto de ley para la prevención del extremismo religioso de la Sharía, la construcción de mezquitas y la protección de la identidad cultura dominicana."
  },
  "do-proyecto-de-ley-que-crea-la-jurisdiccion-especia-04855-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ef08f9371ef7da80c3311bcc3b39251a24150021cf50b4453d085ed954d07f7e",
+  "content": "f9b17e709650be92fff111f954a29b77f933333127a6660220b75e97757a21a0",
   "generated": "2026-10-11",
   "key": "04855-2024-2028-CD",
   "ready": false,
-  "sha": "315b9182bfd91bbfaf7393a7bfb4edfcb435fbab16545fcc18e67e36abded721",
+  "sha": "1f15998a87fd29b43ea51743a2d99879f4b702dccc442de6d3fc51fbcbd6b562",
   "title": "Proyecto de ley que crea la jurisdicción especializada en violencia de género y fortalece la selección judicial con perspectiva de género. (DI)"
  },
  "do-proyecto-de-ley-que-declara-el-dia-23-de-marzo-d-04930-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e76d9d9156c4e6c2551813115ebef062ae2863c58adcead27f016479525a7e02",
+  "content": "7346502ac5127810388b637484836edc64f64a7010b2e12628fb1fec1e454ca1",
   "generated": "2026-10-11",
   "key": "04930-2024-2028-CD",
   "ready": false,
-  "sha": "b6598025fbbdd267f98147c8ecd3f30002243e09da01cb9e390745839744af01",
+  "sha": "cf2b1196c42c8daa65f126f0f983f2671fcd01fa00d2c2d978b0edd1d00a13da",
   "title": "Proyecto de ley que declara el día 23 de marzo de cada año como día nacional de la donación de órganos, tejidos y células."
  },
  "do-proyecto-de-ley-que-declara-el-hogar-familiar-co-05089-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7d47e581004b317f0b7b61648a2fc867349ff741d927dbf2f209d6cedbcf3d38",
+  "content": "ef461936aa0a792d6eb1499eac0644a3fca29b9e03081301a4049796742fd543",
   "generated": "2026-10-11",
   "key": "05089-2024-2028-CD",
   "ready": false,
-  "sha": "50ec2a19b02c405f624b7404b119ac0ba22d22f866379e85d097ae5268c7e02a",
+  "sha": "22c8aea66e59c284a60c9036688eb413a63a84e4c055c647b804cef52eb47990",
   "title": "Proyecto de ley que declara el hogar familiar como bien inalienable hasta el fallecimiento de ambos cónyuges o conviviente en unión libre (ley de protección a la casa de los esposos)."
  },
  "do-proyecto-de-ley-que-declara-el-hogar-familiar-co-06149-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5a75e2f39b7af4937c89b9628310326b6f3528a54b180456a913558bcb26ce05",
+  "content": "3a6d79928b0a00752fb9f52963aca6ee0985bcfd24aef48be3a8d0822cefefa9",
   "generated": "2026-10-11",
   "key": "06149-2024-2028-CD",
   "ready": false,
-  "sha": "e5e5a61e5e9d6e5715e7834f59adbd54c59de83b7e60a0bb26c5266a9e392ef4",
+  "sha": "e44273c5f017f85f9943704690c096a0054edde0f454d1bcad14ea0bab095c81",
   "title": "Proyecto de ley que declara el hogar familiar como bien inalienable hasta el fallecimiento de ambos cónyuges o conviviente en unión libre (ley de protección a la casa de los esposos)."
  },
  "do-proyecto-de-ley-que-introduce-modificaciones-a-l-06336-2024-2028-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "390c234b84c3255e8f87300ea23d3f320269ff7e2e333976bd1f9dd9b1cabc36",
+  "content": "46069b2d7433507573035f497a4e9eac3e7c894c873ab193cdb3c0550c3eb3a3",
   "generated": "2026-10-11",
   "key": "06336-2024-2028-CD",
   "ready": false,
-  "sha": "6ff4c14b9e47ea5e39a4de928db100232a2857910c8952bd13f6bd6a57ec0381",
+  "sha": "08d05ca562734ad4059d4f2e690fbceaa7fe860fe4c2b01399caefbf68e0e2b5",
   "title": "Proyecto de ley que introduce modificaciones a la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación."
  },
  "do-proyecto-de-ley-que-modifica-la-ley-no-66-97-del-04804-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "80b5285b229d73264407c5182e4e1da3c9b557a2a91fc244b38baf2d909dceb6",
+  "content": "ec43e61099da3d91d0041737119cab8979b03cabfbbdb302f7c8d08e95cea08e",
   "generated": "2026-10-11",
   "key": "04804-2024-2028-CD",
   "ready": false,
-  "sha": "1f4657bf8d71bb947eb685e07aef0923e6c41ac9dff7c7382df355552204b3e9",
+  "sha": "68dd53d405658d184c6d8404a83cb21ff4207c8847211128bcc08dfe0e3bd307",
   "title": "Proyecto de ley que modifica la Ley No.66-97, del 09 de abril de 1997, General de Educación, para que se incorpore al sistema educativo nacional el sistema de educación preescolar, básica y media en el hogar (Ley de educación en el hogar)."
  },
  "do-proyecto-de-ley-que-modifica-la-ley-num-137-03-d-04866-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b9b4e27ae5f43ef0ba53f635c6ffe1934419b581a2a69bc57453bbe28b9be4cc",
+  "content": "8c1190995cf8c9fc94f28d00ac116c5ab21bf70e11ee9fd1738e2e4a5b59d0ac",
   "generated": "2026-10-11",
   "key": "04866-2024-2028-CD",
   "ready": false,
-  "sha": "0123bb19e1a8c3731232518a71cac6d34b6b38ac90032a11c92f2f570a175f47",
+  "sha": "433c301c0cb3951602781297739c42a738fad2b8934d6c43677a9a1040749b78",
   "title": "Proyecto de ley que modifica la Ley núm.137-03, del 07 de agosto de 2003, sobre Tráfico Ilícito de Migrantes y Trata de Personas.(DI)"
  },
  "do-proyecto-de-ley-que-modifica-la-ley-num-329-98-d-04577-2024-2028-cd": {
   "changelog": [
-   "2026-10-18 tools/country_briefs.py drafted every cell"
+   "2026-10-18 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "6be16d8e5162495f44b9be27ab0ade1f7ec6d34547d8ac5dcd095d41a77d533d",
+  "content": "d356ebbd906f1031f35f0dcb036a43c50d64392c12693700786f8c75437058b8",
   "generated": "2026-10-18",
   "key": "04577-2024-2028-CD",
   "ready": false,
-  "sha": "264eed5ee0f0ad00ea46d2cc96a0336db0b908e5569ce5035e9fd46537dd0794",
+  "sha": "94511cb9875311d7fe42e29d5b33dd168ba9fae84f687dd32be466a57ce541bb",
   "title": "Proyecto de ley que modifica la Ley núm.329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación."
  },
  "do-proyecto-de-ley-que-modifica-la-ley-num-329-98-d-06215-2024-2028-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-18 tools/country_briefs.py refreshed by the builder"
+   "2026-10-18 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "10e9e811bb004a5f8ad5d2008f540f74936b7b3736be0684d7e384c1ab7c1b5c",
+  "content": "0906b069d68c71356b4ca69f4b10b291c80e76b0c57dfe790793f905b3a8a269",
   "generated": "2026-10-11",
   "key": "06215-2024-2028-CD",
   "ready": false,
-  "sha": "880e690466127774b2c58321ee2e49419cd334b4b7785c2ed72ba4a96556926b",
+  "sha": "ca374d473320b1850cc0ee2ebd746e3e44a2678669ef2b9587b95897c02e5d2f",
   "title": "Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación."
  },
  "do-proyecto-de-ley-que-reconoce-el-derecho-preferen-06115-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2eb15750eab05a818cfd518f6469abab4cc2a77c3b0c3cdf10dc02ead970a795",
+  "content": "c711725c76e05ec7890883bf19ebd7c055b1793c4e0c85d944b35eac4e36ca79",
   "generated": "2026-10-11",
   "key": "06115-2024-2028-CD",
   "ready": false,
-  "sha": "b23868598bf59387a768d23cc323f46ed1f4e3c3f99b7ad9c566582ccf736ad9",
+  "sha": "3947218c01722d810dc4f3b85e73c555e5265352e7614ef70f4fd75a8910e841",
   "title": "Proyecto de ley que reconoce el derecho preferente de los padres, madres o tutores a elegir la educación sexual de sus hijos y prohíbe la educación sexual integral, la sexualización prematura y la ideología de género en el sistema educativo dominicano."
  },
  "do-proyecto-de-ley-que-regula-la-libertad-religiosa-04711-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2051575cb49e3434773212b3885cdc3068cfc05a2a583535d637ac2f3ec47ee9",
+  "content": "949035951ebe9d3768c4ea2a9908d00ee6384c2ed512bdd66b59f7194bc731b0",
   "generated": "2026-10-11",
   "key": "04711-2024-2028-CD",
   "ready": false,
-  "sha": "dc60f46a223a47f7e21db42a7eadb8e20e17cc20ad04f9c0b78b0c72b066207a",
+  "sha": "d533ec9291f9649817cd35609b7d8e1dcdd7d5ffbf984f02d23f0095ffa345af",
   "title": "Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro de entidades religiosas en la República Dominicana."
  },
  "do-proyecto-de-ley-que-regula-la-libertad-religiosa-06417-2024-2028-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d9872666a674747ea969ca3c9698354019567916aca9ae6cec64f27c1b6ea2b0",
+  "content": "2dbd770f48ec907ddccc1c9f07d025b03e5e5522343d78ed63e05a811beb7f5d",
   "generated": "2026-10-11",
   "key": "06417-2024-2028-CD",
   "ready": false,
-  "sha": "a24e6ef2798330b916b9f282acd0351ea10e1ca638df88b28f0c14720240d089",
+  "sha": "3ed5d565ef2b97e46510b68fdf2d86336fcccf50c814e0088a44caa68b11435a",
   "title": "Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades religiosas."
  },
  "do-proyecto-de-ley-sobre-las-garantias-de-libertad-05714-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4533c3c48e1594954722bb1f865b1a5390211a8f1a5364223d97e3b295701401",
+  "content": "ff0ad47443738fcb841fe26d31b6ec8354216c760617e7d6eb5d6492116a52ff",
   "generated": "2026-10-11",
   "key": "05714-2024-2028-CD",
   "ready": false,
-  "sha": "66b5057b0435ec90ad928f5e53fc1aa473e853b6a37d66037a52b210d9868b89",
+  "sha": "6772ed0d18835a9a828a6dd20c11dc5cc9352ab97b624d7ba5e9bdbf57bec5cb",
   "title": "Proyecto de ley sobre las garantías de libertad de expresión, libertad de prensa y prohibición de censura previa en la República Dominicana."
  },
  "do-proyecto-de-resolucion-de-la-camara-de-diputados-00677-2024-2028-cd": {
   "changelog": [
-   "2026-10-18 tools/country_briefs.py drafted every cell"
+   "2026-10-18 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3d2092ae7720e013d7d5fee03afb5da54f9be69fd30520ebd037fbc764552d1c",
+  "content": "12d10ca752e399dd73e8c6c10c061f3f0c0aa8293ac7127679f12316b65dba2b",
   "generated": "2026-10-18",
   "key": "00677-2024-2028-CD",
   "ready": false,
-  "sha": "16553a4b3324ca413b6658e529d291e8013223ed03e6ba21644cff745d449e1a",
+  "sha": "f112e2effd1470b910ef27c6f680da1e8ea35339d207593e7c9cdc40c52ae48c",
   "title": "Proyecto de resolución de la Cámara de Diputados mediante el cual solicita al Poder Ejecutivo la adhesión y firma de la declaración del consenso de Ginebra sobre la promoción de la salud de la mujer y el fortalecimiento de la familia."
  },
  "do-proyecto-de-resolucion-de-la-camara-de-diputados-05858-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ae6cdcdb0c4bed0171d184f994f68fd6aec4e0fa3c9bd559d6339ad96c8a819d",
+  "content": "f55852357e2723e4f7a6c432a247bf51641afcdb760a20fe42894b3a66cc2dc3",
   "generated": "2026-10-11",
   "key": "05858-2024-2028-CD",
   "ready": false,
-  "sha": "353e1ea71155e3be04689920ae3ea507f51ed4a84abeaf612fd4958cb641942d",
+  "sha": "c50e7ea465ab095243d845584f74ea995eaadfde79721c00328655e558e424d5",
   "title": "Proyecto de resolución de la Cámara de Diputados mediante la cual solicita al presidente de República instruir al Ministerio de Relaciones Exteriores (MIREX) firmar la declaración del consenso de Ginebra sobre la promoción de la salud de la mujer y el fortalecimiento de la familia."
  }
 }

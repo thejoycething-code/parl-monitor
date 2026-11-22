@@ -1,0 +1,26 @@
+{
+ "cisloLegislativnehoMaterialu": "LP/2026/326",
+ "typ": {
+  "uuid": "c7040540-825f-415c-8486-c36da10169aa",
+  "nazov": "Zákon",
+  "uroven": 1,
+  "kod": "Zakon",
+  "prefix": "LP",
+  "legislativny": true,
+  "platny": true,
+  "existujeFormular": null,
+  "generovanySystemom": null,
+  "povolitZadavanieFormularom": null
+ },
+ "nazov": "Návrh zákona o Slovenskej lesníckej komore a o zmene a doplnení niektorých zákonov",
+ "stadium": {
+  "hodnota": "ROKOVANIE_NRSR",
+  "nazov": "Rokovanie Národnej rady SR"
+ },
+ "zaciatokStadiaTime": "2026-10-06T10:28:00.007Z",
+ "vysledokNrSr": null,
+ "vyhlasenyPodCislomList": [],
+ "zodpovednaInstitucia": {
+  "skratenyNazov": "MPRVSR"
+ }
+}

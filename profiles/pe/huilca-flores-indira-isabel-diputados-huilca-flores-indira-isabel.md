@@ -1,6 +1,6 @@
 # Huilca Flores, Indira Isabel
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** ahora-nacion; latest seen in the member list
 - **Constituency or region:** lima-metropolitana
@@ -13,22 +13,28 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Terms in the source:** 2026-2031, ahora-nacion (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: AN (first 5 August 2026, last 6 October 2026).
+- Recorded at votes in the store: AN (first 5 August 2026, last 29 October 2026); AN (first 17 November 2026, last 17 November 2026).
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 10 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE PROHÍBE EL ACCESO A CUENTAS PERSONALES EN REDES SOCIALES A MENORES DE QUINCE AÑOS PARA FORTALECER LA PROTECCIÓN… | 00819-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
+| 5 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA PROHIBICIÓN DE DISCRIMINACIÓN EN RAZÓN DE MATERNIDAD, PATERNIDAD Y CONTRA LA INFANCIA. | 00777-2026-2031-CD | author | abortion |
 | 7 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE PROHIBE LAS UNIONES DE HECHO INFANTILES Y ERRADICA SU IMPUNIDAD. | 00143-2026-2031-CD | author | marriage and family |
 | 13 Aug 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 230 DEL CODIGO PROCESAL PENAL, CON EL FIN DE AMPLIAR EL PLAZO DE INTERVENCIÓN DE LAS COMUN… | 00029-2026-2031-CD | author | free speech and civil liberties |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 17 of 17 recorded vote(s), 2026-08-05 to 2026-10-06.
+- **Plenary votes** (derived): cast a vote in 22 of 22 recorded vote(s), 2026-08-05 to 2026-11-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

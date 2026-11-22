@@ -1,0 +1,34 @@
+# Peetermans Luc
+
+Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Belgium members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `01313`
+
+## Length of service
+
+- **Terms in the source:** legislature 52 (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (3)
+
+Recorded positions (3): “yes” 3.
+By area (every vote): marriage and family: “yes” 3.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 Apr 2010 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Gerechtelijk Wetboek en van het Burgerlijk Wetboek, wat de behandeling in raadkamer van gerechtelijke pro…](https://www.lachambre.be/doc/PCRI/html/52/ip152x.html) | marriage and family |
+| 29 Apr 2010 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek wat de huwelijksbeletselen bij adoptie betreft (1338/5); on: Wetsontwerp tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/52/ip152x.html) | marriage and family |
+| 25 Feb 2010 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, in verband met de getuigen bij het burgerlijk huwelijk (nieuw opschrift) (2165/6); o…](https://www.lachambre.be/doc/PCRI/html/52/ip143x.html) | marriage and family |
+
+## Notes
+
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

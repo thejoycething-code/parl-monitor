@@ -491,6 +491,18 @@ class AlmgClient(FakeClient):
     EMPTY_MEETINGS = b'{"resultadoPesquisaReunioesPlenario": {"tamanhoPagina": 20, "numeroOcorrencias": 0}}'
     NOT_COMPLETE = b'{"reuniao": {"reuniao": {"id": 1, "resultadoCompleto": false}}}'
 
+    @staticmethod
+    def pl_page(page):
+        """Pages 2 to 5 of the 100 PLs published on 14 August 2026: page 1's
+        items renumbered downwards from PL 6042 (20 a page)."""
+        data = json.loads(fixture("almg_api_pl_20260814.json"))
+        r = data["resultado"]
+        first = 6042 - 20 * (page - 2)
+        r["listaItem"] = [dict(it, numero=str(first - i)) for i, it in
+                          enumerate(r["listaItem"])] if page <= 5 else []
+        r["numPagina"] = page
+        return json.dumps(data).encode("utf-8")
+
     def get_bytes(self, url, feed, slug, **kw):
         if "dadosabertos.almg.gov.br" not in url:
             return super().get_bytes(url, feed, slug, **kw)
@@ -506,7 +518,9 @@ class AlmgClient(FakeClient):
             return fixture("almg_api_deputados.json")
         if path == "proposicoes/pesquisa/direcionada":
             if q.get("tipo") == "PL" and covers("20260814"):
-                return fixture("almg_api_pl_20260814.json")
+                if q.get("p", "1") == "1":
+                    return fixture("almg_api_pl_20260814.json")
+                return self.pl_page(int(q["p"]))
             if q.get("tipo") == "PEC" and covers("20260814"):
                 return fixture("almg_api_pec_20260809_20260815.json")
             return fixture("almg_api_empty.json")
@@ -526,28 +540,24 @@ class AlmgClient(FakeClient):
 
 
 class MinasGeraisApi(unittest.TestCase):
-    """15 October 2026: ALMG's open-data API, never paging (robots.txt still
-    disallows p=, tp=, ord= and ordenacao=)."""
+    """ALMG's open-data API: since 13 November 2026 paged with p= (ALMG lifted
+    the robots.txt lines on 10 November and asked us to page), never with
+    tp=, ord= or ordenacao=."""
 
     DAY = "2026-08-20"
-
-    def setUp(self):
-        self._cap = S.MG_API_FILL_CAP
-        S.MG_API_FILL_CAP = 2
-
-    def tearDown(self):
-        S.MG_API_FILL_CAP = self._cap
 
     def run_mg(self, conn, client):
         return S.run(conn, ["mg"], tax(), self.DAY, drain.Budget(600), lambda: client,
                      now=self.DAY + "T10:00:00", workers=1, sleep=lambda s: None)
 
-    def test_url_builder_refuses_paging_and_sorting(self):
+    def test_url_builder_pages_but_never_resizes_or_sorts(self):
         self.assertEqual(S.mg_api_url("proposicoes/pesquisa/direcionada", tipo="PL", ini="20260814",
                                       fim="20260814", formato="json"),
                          "https://dadosabertos.almg.gov.br/api/v2/proposicoes/pesquisa/direcionada"
                          "?tipo=PL&ini=20260814&fim=20260814&formato=json")
-        for bad in ({"p": 2}, {"tp": 100}, {"ord": 0}, {"ordenacao": 1}):
+        self.assertTrue(S.mg_api_url("proposicoes/pesquisa/direcionada", tipo="PL", p=2)
+                        .endswith("?tipo=PL&p=2"))
+        for bad in ({"tp": 100}, {"ord": 0}, {"ordenacao": 1}):
             with self.assertRaises(ValueError):
                 S.mg_api_url("proposicoes/pesquisa/direcionada", tipo="PL", **bad)
 
@@ -576,28 +586,24 @@ class MinasGeraisApi(unittest.TestCase):
         conn = store()
         client = AlmgClient()
         (_res, gaps) = self.run_mg(conn, client)
-        # Never a paging or sorting parameter; never the website.
+        # Paged, never resized or re-sorted; never the website.
         self.assertFalse([u for u in client.urls if S.MG_API_FORBIDDEN.search(u)])
         self.assertFalse([u for u in client.urls if "www.almg.gov.br" in u])
-        # The overflowing week was split down to the day.
+        # The busy week is read page by page (pages 2 to 5), not split by day
+        # and not walked bill by bill.
         pl = [u for u in client.urls if "direcionada" in u and "tipo=PL&" in u]
-        self.assertIn("ini=20260814&fim=20260814", " ".join(pl))
-        # The day's first page, then the rest by number (two, the test's cap).
+        self.assertEqual([u.rsplit("&p=", 1)[1] for u in pl if "&p=" in u], ["2", "3", "4", "5"])
+        self.assertFalse([u for u in client.urls if "/proposicoes/PL/60" in u])
         b = conn.execute("SELECT * FROM brs_bills WHERE bill_key='mg/PL 6067/2026'").fetchone()
         self.assertEqual((b["source"], b["authors"], b["presented"]), ("mg", "Thiago Cota (PDT)", "2026-08-14"))
-        for key in ("mg/PL 6043/2026", "mg/PL 6042/2026", "mg/PL 6041/2026", "mg/PEC 68/2026"):
+        for key in ("mg/PL 6043/2026", "mg/PL 6042/2026", "mg/PL 5963/2026", "mg/PEC 68/2026"):
             self.assertTrue(conn.execute("SELECT 1 FROM brs_bills WHERE bill_key=?", (key,)).fetchone(), key)
-        self.assertEqual(conn.execute("SELECT COUNT(*) FROM brs_bills WHERE uf='mg' AND year=2026").fetchone()[0],
-                         20 + 2 + 2)
-        # The rest of the day is one gap line, carried to the next run.
-        self.assertEqual(gaps, 1)
-        detail = conn.execute("SELECT detail FROM gaps WHERE feed='br-states'").fetchone()[0]
-        self.assertIn("78 PL(s) published on 2026-08-14 not read yet", detail)
-        self.assertIn("continues from PL 6040/2026", detail)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM brs_bills WHERE uf='mg' AND year=2026"
+                                      " AND kind='PL'").fetchone()[0], 100)
+        self.assertEqual(gaps, 0)
         meta = brs_store.read_meta(conn, "mg")
         self.assertEqual(meta["route"], "api")
-        self.assertEqual(meta["api"]["pending"], [{"kind": "PL", "day": "2026-08-14", "next": 6040,
-                                                   "need": 78}])
+        self.assertEqual(meta["api"]["pending"], [])
         self.assertEqual(meta["api"]["through"], self.DAY)
         # Plenary results: the bill on our ground (pre-natal care, 2023) is
         # read by number and stored with its vote; the other is not kept.
@@ -611,13 +617,18 @@ class MinasGeraisApi(unittest.TestCase):
         # Deputies in office, by ALMG id, with party.
         self.assertEqual(conn.execute("SELECT party FROM brs_members WHERE member_key='mg/12193'")
                          .fetchone()[0], "PV")
-        # The next run continues the day where this one stopped.
-        client2 = AlmgClient()
-        self.run_mg(conn, client2)
-        self.assertIn("https://dadosabertos.almg.gov.br/api/v2/proposicoes/PL/6040/2026?formato=json",
-                      client2.urls)
-        self.assertNotIn("https://dadosabertos.almg.gov.br/api/v2/proposicoes/PL/6042/2026?formato=json",
-                         client2.urls)
+
+    def test_unfinished_one_by_one_day_is_searched_again_with_pages(self):
+        conn = store()
+        brs_store.record_read(conn, "mg", "mg", "ok", None, 20, 20, None, self.DAY + "T09:00:00",
+                              meta={"api": {"through": self.DAY, "pending": [
+                                  {"kind": "PL", "day": "2026-08-14", "next": 6040, "need": 78}]}})
+        client = AlmgClient()
+        self.run_mg(conn, client)
+        day = [u for u in client.urls if "ini=20260814&fim=20260814" in u]
+        self.assertEqual(len(day), 5)
+        self.assertEqual(brs_store.read_meta(conn, "mg")["api"]["pending"], [])
+        self.assertTrue(conn.execute("SELECT 1 FROM brs_bills WHERE bill_key='mg/PL 5963/2026'").fetchone())
 
     def test_api_down_falls_back_to_the_website(self):
         conn = store()
@@ -688,6 +699,34 @@ class SantaCatarina(unittest.TestCase):
         S.run(conn, ["sc"], tax(), TODAY, drain.Budget(600), lambda: client,
               now=TODAY + "T11:00:00", workers=1)
         self.assertEqual(sum("page=" in u for u in client.urls), 1)
+
+    def test_first_page_retried_after_a_refusal(self):
+        # 24 October 2026 (Chris, "add the retry to Santa Catarina too"): one
+        # GitHub runner's address can be refused where the next is not.
+        import urllib.error
+        from unittest import mock
+        from src import http
+
+        class Refusing(FakeClient):
+            refusals = 1
+
+            def get_bytes(self, url, feed, slug, **kw):
+                if "page=1" in url and self.refusals:
+                    self.refusals -= 1
+                    self.urls.append(url)
+                    raise FetchError(url, feed, slug, 1, urllib.error.HTTPError(
+                        url, 403, "Forbidden", {}, None))
+                return super().get_bytes(url, feed, slug, **kw)
+
+        conn = store()
+        client = Refusing()
+        with mock.patch.object(http.time, "sleep") as slept:
+            S.run(conn, ["sc"], tax(), TODAY, drain.Budget(600), lambda: client,
+                  now=TODAY + "T10:00:00", workers=1)
+        self.assertEqual(sum("page=1" in u for u in client.urls), 2)
+        self.assertEqual(slept.call_args_list[0].args[0], 20)
+        n = conn.execute("SELECT COUNT(*) FROM brs_bills WHERE uf='sc'").fetchone()[0]
+        self.assertEqual(n, 5)
 
     def test_exclude_sources(self):
         self.assertIn("sc", S.SOURCE_ORDER)

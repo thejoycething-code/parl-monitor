@@ -534,3 +534,39 @@ Length of service: **not built** (11 October 2026, branch `ukp2-service`): no so
 ## Daily sweep of new items (built 11 October 2026, branch `gaps-day-sweep`)
 
 Phase list: **done**. A same-day alert for new items on our ground, a step of the daily vote-briefs job (`jobs/vote-briefs-daily.sh`, one DM to Chris), read through the Latam alerts' own reader and rule (`src/latam.py`, `tools/latam_alerts.py`: watched, or tier 1 with the minimum evidence) and de-duplicated against `data/latam-alerts/ec.json` both ways, so nothing is sent twice with the alert step after the weekly collection (`src/country_day_sweep.py`, `src/day_sweep_sources.py`). Read every daily run: the plenary's vote list for the window, with tallies (positions stay weekly). No bills (EC4). See docs/mac-mini.md, "Daily sweep of new items for the new countries", and `docs/day-sweep-samples/`.
+
+## Government publications and secondary legislation: the Registro Oficial (built 20 October 2026, branch `gaps-latam`)
+
+The gap was "no reader of the Registro Oficial" (src/secondary_leg.GAPS).
+www.registroficial.gob.ec is a WordPress site whose robots.txt disallows
+only /wp-admin/. Each issue (the Registro Oficial, its numbered suplementos,
+the Ediciones Especiales and Constitucionales) is one post, and the post's
+body is the issue's printed sumario: function, kind of norm, issuing body,
+then one line per norm with its number and summary ("DECRETOS: PRESIDENCIA DE
+LA REPÚBLICA: 521 Se crea el Programa ..."). No PDF is read.
+
+- `src/gov_doc_sources/ec.py` reads the RSS of the four issue categories
+  (`/category/productos/<cat>/feed/?paged=N`, 20 posts a page) back 14 days
+  and splits each sumario into one gov_docs row per norm: laws 'law';
+  decrees, acuerdos, resoluciones, reglamentos, ordinances and instructivos
+  'regulation'; anything else 'publication'.
+- `src/secondary_leg_sources/ec.py` mirrors the regulations on our ground into
+  sec_leg ('registered' on the issue's date). Ecuador publishes no drafts
+  here and the Asamblea does not review decrees: no deadline to count down.
+- Steps in `jobs/ec-weekly.sh` (the workflow runs the script).
+- Live on 20 October 2026 (scratch database): 372 norms in the 14 days, 3 on
+  our ground (Rioverde's LGBTIQ+ inclusion ordinance, area 5; two resolutions
+  matched on "personalidad jurídica", area 8, worth a look), about 19 seconds,
+  no gaps.
+
+## Written requests for information: blocked (20 October 2026, branch `gaps-latam`)
+
+The Asamblea's homepage links "Solicitudes de Información Tramitadas",
+fiscalizacion.asambleanacional.gob.ec, an Angular app (robots.txt 404). Its
+listing endpoints (`/erp/irrequestinst/search/findAllByDates`, the answers
+under `/erp/irrequestresp/...`) answer HTTP 401: the app sends HTTP Basic
+credentials written into its own code, and an Alfresco login for the
+documents. Credentials found in a site's code are never used (the same as the
+bills service). Route: the Asamblea's permission or a documented access;
+draft in docs/country-parity-handover.md, "Latin American gaps". Juicio
+político votes are already in ec_divisions; they have no written answer.

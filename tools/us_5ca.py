@@ -48,6 +48,13 @@ chamber are labelled FORMER and not counted in the totals. Sitting means on
 the chamber's latest roll call (the Clerk and the Senate list every member,
 Not Voting included).
 
+AUTOMATIC VERDICTS (21 October 2026, src/readings5ca.py): a roll call with no
+signed reading and an automatic verdict from our settled positions
+(src/vote_verdicts.py) scores its Yeas and Nays at +1 / -1, never +/-2, weighs
+under every signed act (weight 1), is never decisive for the absence rule,
+and is labelled AUTOMATIC; such a roll call is listed on its area even with no
+stance entry.
+
 Output: <out-dir>/us-5ca-<chamber>-<area-slug>.csv, a stable name per sheet.
 """
 
@@ -64,11 +71,12 @@ sys.path.insert(0, ROOT)
 
 from src import db, intel, us_store  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
+from src import stance_pass as sp  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "us_stance.yaml")
 DOC_PATH = os.path.join(ROOT, "docs", "5ca-us-readings.md")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
-WEIGHTS = {"vote": 5, "sponsored": 3, "cosponsored": 2}
+WEIGHTS = {"vote": 5, "sponsored": 3, "cosponsored": 2, r5.AUTO_KIND: r5.AUTO_WEIGHT}
 DIRECTIONAL = ("Yea", "Nay")
 PASSAGE = ("passage", "suspend the rules and pass", "concur", "suspend the rules and agree")
 LABELS = {"yea": "Yea", "nay": "Nay"}
@@ -78,11 +86,11 @@ def _areas(text):
     return json.loads(text or "[]")
 
 
-def listed(d, area, entries, bill_entries=None):
+def listed(d, area, entries, bill_entries=None, automatic=None):
     """Is this roll call evidence on the area? (module docstring)."""
     if area not in _areas(d["areas"]):
         return False
-    if d["division_key"] in entries:
+    if d["division_key"] in entries or d["division_key"] in (automatic or {}):
         return True
     if area in _areas(d["own_areas"]):
         return True
@@ -93,8 +101,8 @@ def listed(d, area, entries, bill_entries=None):
 def bill_label(key):
     """'119/hr/21' -> 'H.R. 21'."""
     try:
-        _c, kind, num = key.split("/")
-    except ValueError:
+        _c, kind, num = (key or "").split("/")
+    except ValueError:          # no bill (a quorum call, a nomination): no label
         return key or ""
     names = {"hr": "H.R.", "s": "S.", "hres": "H.Res.", "sres": "S.Res.", "hjres": "H.J.Res.",
              "sjres": "S.J.Res.", "hconres": "H.Con.Res.", "sconres": "S.Con.Res."}
@@ -111,12 +119,16 @@ def chamber_roster(conn, chamber):
     return members, sitting
 
 
-def build_rows(conn, area, chamber, entries, bill_entries, today=None):
+def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic=None):
+    """(rows, roll calls listed, the latest decisive roll call). `automatic`:
+    {division key: verdict} from src/readings5ca.automatic_verdicts (None:
+    signed readings only, as before 21 October 2026)."""
+    automatic = automatic or {}
     today = today or datetime.date.today().isoformat()
     members, sitting = chamber_roster(conn, chamber)
     divisions = [dict(r) for r in conn.execute(
         "SELECT * FROM us_divisions WHERE chamber=? ORDER BY date, roll", (chamber,))]
-    divisions = [d for d in divisions if listed(d, area, entries, bill_entries)]
+    divisions = [d for d in divisions if listed(d, area, entries, bill_entries, automatic)]
     votes = {d["division_key"]: {r["bioguide"]: (r["position"], r["party"]) for r in conn.execute(
         "SELECT bioguide, position, party FROM us_votes WHERE division_key=?", (d["division_key"],))}
         for d in divisions}
@@ -131,7 +143,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None):
 
     for d in divisions:
         entry = entries.get(d["division_key"])
-        what = d["amendment_author"] or bill_label(d["bill_key"])
+        what = d["amendment_author"] or bill_label(d["bill_key"]) or d.get("legis_num") or "roll call {0}".format(d["roll"])
         base = "{0} {1} {2}: {3} ({4} {5}-{6})".format(
             (d["date"] or "?")[:10], what, r5.clip(d["question"], 50),
             r5.clip(d["amendment_text"] or d["description"], 90), r5.clip(d["result"], 30),
@@ -145,9 +157,9 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None):
             r["voted"] = True
             label = "VOTE {0} ({1}): {2}".format(position.upper(), party or "?", base)
             side = "yea" if position == "Yea" else "nay"
-            s, why = r5.value(entry, side)
+            s, why, kind = r5.score(entry, side, automatic.get(d["division_key"]))
             if s is not None:
-                r["scored"].append((s, d["date"] or "", label, "vote"))
+                r["scored"].append((s, d["date"] or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 120)))
             else:
                 r["lines"].append("{0} [{1}]".format(label, r5.not_placed(entry)))
@@ -216,6 +228,13 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None):
                                  "\"{2}\" [activity, not direction]".format(
                                      (last["date"] or "?")[:10], len(rows), r5.clip(last["title"], 70)))
 
+    # THE STANCE PASS (23 October 2026: Chris, "Do whatever else is possible
+    # for parity"; src/stance_pass.py): the free judge's AUTOMATIC readings of
+    # a member's own words on this area place by Canada's rule
+    # (stance_pass.finish_row), only where no signed reading does.
+    for pid, got in sp.member_reads(conn, "us", area).items():
+        if pid in sitting or pid in per:
+            rec(pid).setdefault("read", []).extend(got)
     decisive = r5.decisive(divisions, entries)
     latest = decisive[-1] if decisive else None
     rows = []
@@ -234,27 +253,34 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None):
         where = m.get("state") or ""
         if chamber == "house" and m.get("district"):
             where = "{0}-{1}".format(where, m["district"])
-        row = r5.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name"), m.get("party"),
-                            where, is_sitting, cap_note=cap, today=today)
+        row = sp.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name"), m.get("party"),
+                            where, is_sitting, cap_note=cap, today=today,
+                                  read=r.get("read"))
         row["cosponsored"] = r["cosponsored"]
         rows.append(row)
     return r5.sort_rows(rows), divisions, latest
 
 
-def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print):
-    rows, divisions, latest = build_rows(conn, area, chamber, entries, bill_entries)
+def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print, automatic=None):
+    rows, divisions, latest = build_rows(conn, area, chamber, entries, bill_entries,
+                                         automatic=automatic)
     if not any(r["n_events"] for r in rows):
         return None
     name = names.get(area, "area {0}".format(area))
     path = os.path.join(out_dir, "us-5ca-{0}-{1}.csv".format(chamber, r5.slug(name)))
     signed, unsigned = r5.area_counts(divisions, entries)
-    tally = r5.write_sheet(path, rows, r5.readings_line(signed, unsigned, name))
+    auto = r5.automatic_count([d["division_key"] for d in divisions], entries, automatic)
+    footer = r5.readings_line(signed, unsigned, name, auto)
+    if any(r.get("speech_reading") for r in rows):
+        footer += " " + sp.READ_NOTE          # 23 October 2026, src/stance_pass.py
+    tally = r5.write_sheet(path, rows, footer)
     sitting = [r for r in rows if r["sitting"]]
     log("{0} {1}: {2} sitting (+{3} former), {4} with evidence, {5} cosponsoring, {6} placed; "
-        "{7} roll call(s), readings {8} signed / {9} unsigned -> {10}".format(
+        "{7} roll call(s), readings {8} signed / {9} -> {10}".format(
             chamber, name, len(sitting), len(rows) - len(sitting),
             sum(1 for r in rows if r["n_events"]), sum(1 for r in sitting if r["cosponsored"]),
-            sum(1 for r in sitting if r["column"] != "0"), len(divisions), signed, unsigned,
+            sum(1 for r in sitting if r["column"] != "0"), len(divisions), signed,
+            "{0} unsigned{1}".format(unsigned, ", {0} automatic".format(auto) if auto else ""),
             os.path.relpath(path, ROOT) if path.startswith(ROOT) else path))
     log("    " + "  ".join("{0} x{1}".format(c, tally[c]) for c in r5.COLUMNS))
     if latest is not None:
@@ -315,16 +341,20 @@ def main():
         return 1
     names = intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
     conn = us_store.ensure_schema(db.init_db(db.connect(args.db)))
+    automatic = r5.automatic_verdicts(conn, "us")
     areas = sorted(a for a in names if a not in excluded) if args.all else [args.area]
     chambers = ("house", "senate") if args.all else (args.chamber,)
     written = 0
     for chamber in chambers:
         for area in areas:
-            written += run(conn, area, chamber, entries, bill_entries, names, args.out_dir) is not None
+            written += run(conn, area, chamber, entries, bill_entries, names, args.out_dir,
+                           automatic=automatic) is not None
     counts = r5.file_counts(entries, bill_entries)
     print("\n{0} sheet(s). config/us_stance.yaml: {confirmed} signed, {unplaceable} signed "
           "evidence-only, {draft} DRAFT (unsigned), {unread} unread.".format(written, **counts))
-    if not counts["confirmed"]:
+    print("  {0} automatic verdict(s) from our settled positions (src/vote_verdicts.py) place at "
+          "+ or - only, never ++ or --.".format(len(automatic)))
+    if not counts["confirmed"] and not automatic:
         print("  NO SIGNED READINGS: nobody is placed; every sheet is an evidence list.\n"
               "  Sign in docs/5ca-us-readings.md, then --sign-from-doc.")
     print("  Target is blank: the campaigner's call. Never posted anywhere.")

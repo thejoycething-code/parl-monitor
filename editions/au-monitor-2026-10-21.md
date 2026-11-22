@@ -1,0 +1,192 @@
+# Australian Parliament Monitor
+### Week ending 2026-10-21 | Edition 3 | 48th Parliament
+
+> **How to read this edition.** Areas come from the shared taxonomy (v1.31) and config/watchlist-au.yaml, applied by bill ID. Bills are matched on their **titles only**: the explanatory memoranda and bills digests are on aph.gov.au, which refuses our collectors. A division takes its bills' areas, so every division line says whether its **own** words (the headings, the question and the motion) matched or only its **bill** did. Senate pairs are shown as pairs: the record does not say which side each paired senator was on. "Agreed to" and "negatived" are ayes against noes; whether a division helped or hurt is a human call and is never made here. Scores [0-3] and why-lines come from the judge (tools/au_triage.py, Australian frame): the session judge, Claude Code on the Mac Mini on the plan allowance, or the paid API judge (AU_JUDGE).
+
+*Sitting this week:* House sitting (plenary Mon 26, Tue 27, Wed 28 and Thu 29 Oct) · Senate: no plenary on the published agenda this week, next plenary Mon 16 Nov · Parliament Tas: on its agenda Tue 27, Wed 28, Thu 29 and Fri 30 Oct · Parliament Sa: on its agenda Tue 27, Wed 28 and Thu 29 Oct
+
+## This week · Wed 21 October to Sun 1 November
+
+| When | Where | What | Issue |
+|---|---|---|---|
+| Tue 27 Oct | PARLIAMENT TAS | [Conversion Practices Prohibition Bill 2026 (No. 45): Second reading.](https://search.parliament.tas.gov.au/search/isysquery/7eb1b238-8067-494a-81ab-a64fea26d094/3/doc/NP5227102026.docx), bill stage, House of Assembly | conversion practices |
+| Tue 27 Oct | PARLIAMENT SA | [Criminal Procedure (Child Protection R estraining Orders) Amendment Bill (No 32) (Minister for Infrastructure and Transport) - second reading](https://www.parliament.sa.gov.au/), bill stage, House of Assembly | parental rights and education |
+| Wed 28 Oct | PARLIAMENT SA | [Adjourned debate on motion of the Hon. S. L. Game - I. That a Select Committee be established to inquire into and report on young people seeking assistance for gender dysphoria in South Australia and related matters](https://www.parliament.sa.gov.au/), motion, Legislative Council | gender medicine and children |
+| Wed 28 Oct | PARLIAMENT SA | [Foster and Kinship Carer Week Adjourned debate on the motion of the Minister for Child Protection - That this House - acknowledges Foster and Kinship Carer Week; values the commitment and dedication of foster](https://www.parliament.sa.gov.au/), motion, House of Assembly | parental rights and education |
+| Wed 28 Oct | PARLIAMENT SA | [The Minister for Child Protection to move - That this House - recognises National Child Protection Week 2026; expresses its commitment to ensuring every child's physical, cultural, social](https://www.parliament.sa.gov.au/), chamber business, House of Assembly | parental rights and education |
+
+## Further afield · Mon 2 November to 27 December
+
+| When | Where | What | Issue |
+|---|---|---|---|
+| Tue 10 Nov | PARLIAMENT SA | [Report of the Auditor-General 2025-26 - consideration in Committee: Minister for Police, Minister for Correctional Services and Minister for Consumer and Business Affairs for 30 minutes. Minister for Education](https://www.parliament.sa.gov.au/), chamber business, House of Assembly | parental rights and education |
+
+## Reference
+
+### Bills we track
+
+| Bill or item | Where | Next | Issue | Why we track it |
+|---|---|---|---|---|
+| C1961A00012 | - | none set | marriage and family | Marriage Act 1961: marriage celebrant and form-of-marriage regulations. |
+| C2004A01081 | - | none set | surrogacy and embryology | Prohibition of Human Cloning for Reproduction Act 2002. |
+| C2004A01082 | - | none set | surrogacy and embryology | Research Involving Human Embryos Act 2002: embryo research licensing rules. |
+| C2004A02868 | - | none set | sex-based rights | Sex Discrimination Act 1984: its regulations and exemptions touch the definition of sex. |
+| C2004A04863 | - | none set | parental rights and education | Classification (Publications, Films and Computer Games) Act 1995: the classification guidelines and codes for what children can see. |
+| C2021A00076 | - | none set | parental rights and education · free speech and civil liberties | Online Safety Act 2021: the eSafety Commissioner's industry codes and standards, the Basic Online Safety Expectations and the social media minimum age rules are all instruments under it. |
+| r7347 | - | none set | parental rights and education · free speech and civil liberties | Criminal Code Amendment (Using Technology to Generate Child Abuse Material) Bill 2025. |
+| r7420 | - | none set | free speech and civil liberties | Combatting Antisemitism, Hate and Extremism Bill 2026, the principal bill of the package introduced at the January 2026 recall sitting: hate speech and hate group law. |
+| r7422 | - | none set | free speech and civil liberties | Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Bill 2026: the criminal offences of the January 2026 package. |
+| r7479 | - | none set | sex-based rights | Sex Discrimination Amendment (Sex-based Rights) Bill 2026. |
+| r7488 | - | none set | free speech and civil liberties · religious freedom | Human Rights Bill 2026: a federal charter of rights. |
+| r7511 | - | none set | abortion | Human Rights (Children Born Alive Protection) Bill 2026. |
+| r7512 | - | none set | parental rights and education · free speech and civil liberties | Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026: enforcement of the under-16 social media ban. |
+| s1463 | - | none set | sex-based rights | Sex Discrimination Amendment (Restoring Biological Definitions) Bill 2025. |
+| s1471 | - | none set | free speech and civil liberties | Online Safety and Other Legislation Amendment (My Face, My Rights) Bill 2025: likeness and deepfake rights under the Online Safety Act. |
+| s1480 | - | none set | parental rights and education · free speech and civil liberties | Social Media Minimum Age Repeal Bill 2025: would repeal the under-16 ban. |
+| s1487 | - | none set | free speech and civil liberties | Online Safety Amendment (Broadening Adult Cyber Abuse Protections) Bill 2026: widens the eSafety Commissioner's take-down powers over adult speech. |
+| s1491 | - | none set | free speech and civil liberties | Online Safety Amendment (Fix Our Feeds) Bill 2026: platform recommender duties under the Online Safety Act. |
+| s1499 | - | none set | sex-based rights | Anti-Discrimination Legislation Amendment (Sexual Orientation, Gender Identity and Sex Characteristics Discrimination Commissioner) Bill 2026. |
+
+### Top lines
+
+- **Parliament recorded no division on our ground this week.** The House last divided on 2026-10-15, the Senate on 2026-10-15; the last sitting day in the store is 2026-10-15.
+- **[3]** [r7553](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553) Online Safety Amendment (Digital Duty of Care) Bill 2026: Second Reading (House, 2026-10-15).
+
+### Dates that matter
+
+- **2028-07-21 at the latest** (639 days): The House of Representatives expires three years from its first meeting (22 July 2025), unless it is dissolved sooner; at the dissolution every bill not yet an Act lapses, and returns, if at all, under a new ID. **16 bill(s) on our ground are before Parliament now.**
+- **Monday 26 October**: Parliament next sits (the House or the Senate; see the sitting-days line). The last sitting day in the store is 2026-10-15.
+- **The Senate's calendar and Senate estimates** are published on aph.gov.au, which refuses our collectors; the Senate's sitting days in this edition are read from the Federal Register of Legislation's disallowance clock (the House's from its own calendar on HouseLive). The last sitting day in the store is 2026-10-15.
+
+### Instruments open for disallowance and the Parliament's state
+
+*The House's days are its own calendar on HouseLive (live.reps.gov.au), and its Daily Program and Notice Paper items on our ground are in This week and Further afield once each is up (usually the afternoon before a sitting). The Senate's calendar, Notice Paper and Order of Business are only on aph.gov.au, which refuses our collectors: its days are the Federal Register of Legislation's disallowance clock. Read 2026-10-21:*
+
+- **House**: next sitting Monday 26 October; days due to sit in the next 60 days (the House's calendar): 26 to 29 October, 23 to 26 November.
+- **Senate**: next sitting Monday 16 November; days due to sit in the next 60 days (disallowance clocks): 16 to 19 November, 23 to 26 November.
+
+*The Senate's days are those the Register counts disallowance to: every one is a sitting day, but a sitting day on which no instrument's clock ends is missing, and Senate estimates are not shown.*
+
+**Instruments open for disallowance on our ground: 0 of 264.**
+*None of the instruments the Register lists as open for disallowance is on our ground (by name, by the Act it is made under, or by the bill that Act came from).*
+
+### Divisions (none this week; last 30 days: 3)
+
+- **[2]** **Senate**, [division 12](http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default), 2026-10-13: The question is that general business notice of motion No. 771 standing in the name of Senator Payman be agre… **Agreed to** 36-22, 8 pairs; ALP 0-22, LIB 15-0, LNP 2-0, NAT 2-0, GRN 9-0, ONP 3-0, AV 1-0, IND 2-0, JLN 1-0, UAP 1-0; paired ALP 8, LIB 6, NAT 1, CLP 1. *Areas: Free speech, privacy and civil liberties (matched on own text).*
+  - Business: Age Assurance Technology Trial; Order for the Production of Documents
+  - Motion: I move general business notice of motion No. 771:That the Senate - (a) notes that the Minister representing the Minister for Communications has failed to comply with orders for the production of documents nos 702 to 704, agreed to on 14 Se…
+  - *The Senate agreed, 36 to 22, to demand the age assurance trial documents by midday on 19 October. Watch that deadline, because the release or refusal will shape the online safety debate.*
+- **[2]** **Senate**, [division 10](http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default), 2026-10-13: The question is that general business notice of motion No. 770, standing in the name of Senator Payman, be ag… **Agreed to** 36-22, 8 pairs; ALP 0-22, LIB 14-0, LNP 2-0, NAT 2-0, CLP 1-0, GRN 9-0, ONP 3-0, AV 1-0, IND 2-0, JLN 1-0, UAP 1-0; paired ALP 8, LIB 7, NAT 1. *Areas: Free speech, privacy and civil liberties (matched on own text).*
+  - Business: Cybersafety Legislation; Order for the Production of Documents
+  - Motion: I move:That the Senate - (a) notes that the Minister representing the Minister for Communications has failed to comply with order for the production of documents no. 711, agreed to on 15 September 2026, relating to the Age Assurance Techno…
+  - *The Senate agreed, 36 to 22, to make the minister explain in person why order 711 on age assurance was ignored. A public reckoning on age verification evidence is worth tracking.*
+- **[3]** **Senate**, [division 6](http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default), 2026-10-13: The question is that the second reading amendment as moved by Senator Roberts be agreed to. **Negatived** 20-36; ALP 1-18, LIB 11-5, LNP 1-0, NAT 1-0, CLP 1-0, GRN 0-9, ONP 4-0, AV 0-1, IND 0-2, JLN 0-1, UAP 1-0. *Areas: Assisted dying (matched on own text).*
+  - On: [r7517](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7517) Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Car…
+  - Motion: I move the second reading amendment on sheet No. 4176:At the end of the motion, add ", but the Senate notes that aged care providers:(a) should have the right to refuse to provide a voluntary assisted dying process in relation to any resid…
+  - *The Senate recorded 36 noes to 20 ayes against a provider right to refuse assisted suicide in aged care. We have the names of 36 senators to hold to account on conscience protection.*
+
+### Debate this week (5)
+
+*Speeches and motions on our ground in the House and the Senate, from the OpenAustralia Foundation's parse of the Hansard: matched on the speaker's own words, or on the bill being debated for a full speech (150 words or more) that matched nothing itself. One line each and the link, never the speech.*
+
+- **[2]** **Senate**, 2026-10-15, Sean Bell (ONP), on Cybersafety: "My question is to the Minister representing the Minister for Communications, Senator Farrell. At the National Press Club today, Minister Wells insisted Labor's new digital duty of care bill would not…" [Hansard](https://www.openaustralia.org.au/senate/?id=2026-10-15.135.2). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+- **[2]** **Senate**, 2026-10-15, Sean Bell (ONP) (moving a motion), on Cybersafety: "I will give this to Senator Farrell. He gave a very succinct answer to my question, which is quite interesting, frankly, because Senator Farrell often gives very long and detailed answers. While his…" [Hansard](https://www.openaustralia.org.au/senate/?id=2026-10-15.161.2). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+- · **House**, 2026-10-15, Anika Wells (ALP), on Online Safety Amendment (Digital Duty of Care) Bill 2026; Second Reading ([r7553](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553)): "If someone wants their feed to be filled with friends and creators they follow, the social media platforms must let them do that by default. You shouldn't be thrown into an algorithm filled with peop…" [Hansard](https://www.openaustralia.org.au/debate/?id=2026-10-15.6.3). *Areas: Free speech, privacy and civil liberties (matched on the bill debated).*
+- **[1]** **House**, 2026-10-15, Zali Steggall (IND), on Child Support and Family Assistance Legislation Amendment (Ending Financial Abu… ([r7549](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7549)): "Parents are left weighing the risk of retaliation against the need to secure child support. Some are pressured into the Private Collect system, where parents arrange payment directly. Others stop cha…" [Hansard](https://www.openaustralia.org.au/debate/?id=2026-10-15.16.1). *Areas: Marriage family (matched on own words).*
+- **[1]** **Senate**, 2026-10-15, Jacqui Lambie (JLN) (moving a motion), on Artificial Intelligence: "In the last sitting, an AI deepfake video of me popped up, and it's doing the rounds again. It's an even nastier one. It's a video of a fake AI Jacqui telling One Nation supporters they are vile and…" [Hansard](https://www.openaustralia.org.au/senate/?id=2026-10-15.176.3). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+
+### Bills that moved this week (1)
+
+| Bill | Areas | Stage | Why it matters, or where it stands |
+|---|---|---|---|
+| **[3]** [r7553](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553) Online Safety Amendment (Digital Duty of Care) Bill 2026 | Free speech, privacy and civil liberties | Second Reading (House, 2026-10-15) | A new Online Safety Act amendment is now before the House. Any duty placed on platforms and the eSafety Commissioner shapes online speech, so this is the live… |
+
+### New bills this week (0)
+
+*None named in the Hansard this week.*
+
+### Before Parliament (16)
+
+*Bills of the 48th Parliament on our ground that are not yet Acts. Ordered by score, then the latest stage the Hansard named.*
+
+| Bill | Areas | Stage | Why it matters, or where it stands |
+|---|---|---|---|
+| **[3]** [r7553](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553) Online Safety Amendment (Digital Duty of Care) Bill 2026 | Free speech, privacy and civil liberties | Second Reading (House, 2026-10-15) | A new Online Safety Act amendment is now before the House. Any duty placed on platforms and the eSafety Commissioner shapes online speech, so this is the live… |
+| **[3]** [s1511](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1511) Migration Amendment (Overseas Organ Transplant Disclosure) Bill 2026 | Organ donation and transplant ethics | Second Reading (Senate, 2026-08-20) | Targets overseas organ transplant disclosure, touching transplant tourism and forced organ harvesting concerns tied to migration law. |
+| **[3]** [r7511](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7511) Human Rights (Children Born Alive Protection) Bill 2026 | Abortion | Second Reading (House, 2026-08-17) | A born-alive infant protection bill directly engages abortion law, defining legal obligations toward infants surviving termination procedures. |
+| **[3]** [s1505](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1505) Criminal Code Amendment (Equal Access to Voluntary Assisted Dying) Bill 2026 | Assisted dying | Second Reading (Senate, 2026-08-13) | Seeks to expand voluntary assisted dying access via the Criminal Code, extending euthanasia provisions nationally including the Territories. |
+| **[3]** [s1500](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1500) Sex Discrimination Amendment (Restoring Common Sense and Recognising Biological Sex) Bill 2026 | Sex based rights | First Reading (Senate, 2026-07-01) | Bill restores biological sex definitions under the Sex Discrimination Act, directly reshaping single-sex space protections federally. |
+| **[3]** [r7479](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7479) Sex Discrimination Amendment (Sex-based Rights) Bill 2026 | Sex based rights | Second Reading (House, 2026-06-29) | Bill to amend the Sex Discrimination Act for sex-based rights directly shapes single-sex space protections federally. |
+| **[3]** [s1487](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1487) Online Safety Amendment (Broadening Adult Cyber Abuse Protections) Bill 2026 | Free speech, privacy and civil liberties | Second Reading (Senate, 2026-03-03) | Broadening adult cyber abuse protections could expand eSafety Commissioner censorship powers over online speech, a direct overreach risk to monitor. |
+| **[3]** [s1480](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1480) Social Media Minimum Age Repeal Bill 2025 | Parental rights education, Free speech, privacy and civil liberties | Second Reading (Senate, 2025-11-25) | Bill to repeal the under-16 social media minimum age, directly reversing a key online safety protection for children. |
+| **[3]** [s1463](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1463) Sex Discrimination Amendment (Restoring Biological Definitions) Bill 2025 | Sex based rights | First Reading (Senate, 2025-07-31) | Bill would restore biological definitions under the Sex Discrimination Act, directly affecting single-sex spaces and gender identity law federally. |
+| **[2]** [s1499](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1499) Anti-Discrimination Legislation Amendment (Sexual Orientation, Gender Identity and Sex Characterist… | Sex based rights | Second Reading (Senate, 2026-06-30) | Creates a dedicated commissioner for SOGISC discrimination, likely shaping enforcement touching single-sex spaces and religious exemptions. |
+| **[2]** [s1471](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1471) Online Safety and Other Legislation Amendment (My Face, My Rights) Bill 2025 | Free speech, privacy and civil liberties | Second Reading (Senate, 2026-06-25) | Amends online safety law touching face/identity rights online; could affect speech and platform regulation, areas CitizenGO watches for overreach. |
+| **[2]** [r7488](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7488) Human Rights Bill 2026 | Free speech, privacy and civil liberties, Freedom of religion | Second Reading (House, 2026-05-25) | A general Human Rights Bill could entrench rights affecting religious freedom and parental authority; title alone gives no detail on scope or protections. |
+| **[2]** [s1491](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1491) Online Safety Amendment (Fix Our Feeds) Bill 2026 | Free speech, privacy and civil liberties | Second Reading (Senate, 2026-04-01) | A new Online Safety amendment bill could expand regulatory reach over feeds and content moderation, affecting free speech online. |
+| **[2]** [r7420](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7420) Combatting Antisemitism, Hate and Extremism Bill 2026 | Free speech, privacy and civil liberties | Report from Committee (House, 2026-01-20) | Earlier version of hate speech legislation moving through committee, likely superseded but relevant to monitor for scope creep. |
+| **[2]** [r7347](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7347) Criminal Code Amendment (Using Technology to Generate Child Abuse Material) Bill 2025 | Parental rights education, Free speech, privacy and civil liberties | Second Reading (House, 2025-07-28) | Extends Criminal Code offences to AI-generated child abuse material, affecting online safety law enforcement scope CitizenGO tracks for speech overreach. |
+| **[1]** [r7387](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7387) Crimes Amendment (Mandatory Minimum Sentences for Child Sexual Abuse) Bill 2025 | Parental rights education | Second Reading (House, 2025-10-27) | Mandatory minimum sentencing for child sexual abuse material offences; relevant to child protection framework but title gives no detail on scope affecting othe… |
+
+### Enacted this Parliament (4)
+
+| Bill | Areas | Stage | Why it matters, or where it stands |
+|---|---|---|---|
+| **[2]** [r7512](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7512) Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026 | Parental rights education, Free speech, privacy and civil liberties | Act, assent 2026-09-11 | Strengthens enforcement of the social media minimum age, now law; affects regulatory reach over online speech and platforms. |
+| **[3]** [r7422](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7422) Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Bill 2026 | Free speech, privacy and civil liberties | Act, assent 2026-01-21 | New hate speech and migration law now enacted, with implications for religious speech exemptions and vilification definitions worth tracking. |
+| **[1]** [s1460](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1460) Universities Accord (National Higher Education Code to Prevent and Respond to Gender-based Violence… | Sex based rights | Act, assent 2025-08-28 | Consequential bill tied to gender-based violence code in universities; title gives no detail on sex-based definitions or scope. |
+| **[1]** [s1459](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=s1459) Universities Accord (National Higher Education Code to Prevent and Respond to Gender-based Violence… | Sex based rights | Act, assent 2025-08-28 | Establishes a national code on gender-based violence in universities; could touch definitions of sex and gender in campus policy. |
+
+### States and territories
+
+*The six state parliaments and two territory assemblies, from each one's own open data where it is reachable (docs/australia-states-scope.md). Bills are matched on their titles only with the shared taxonomy, plus config/watchlist-au-states.yaml by key. Stages are each source's own words. "Agreed to" and "negatived" are ayes against noes, never a verdict.*
+
+#### New this week (1)
+
+- **SA** [Criminal Procedure (Child Protection Restraining Orders) Amendment](https://salt.parliament.sa.gov.au/bill/5688): 1st Reading. *Areas: Parental rights education.*
+
+#### Moved this week (0)
+
+*No bill on our ground reached a new stage this week.*
+
+#### Divisions (none this week; last 30 days: 0)
+
+*None on our ground in the last 30 days.*
+
+#### Acts made this week (0)
+
+*None on our ground.*
+
+#### Before the state parliaments (9)
+
+*Bills and motions on our ground that the sources still list as before Parliament, newest stage first, state by state. Tasmania's titles carry no stage and are left out.*
+
+- **NSW** [Abortion Law Reform Amendment (Sex Selection Prohibition) Bill 2025](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=18794): Second Reading Debate (2026-09-16). *Areas: Abortion.*
+- **NSW** [Education Legislation Amendment (Parental Rights) Bill 2026](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=18918): Second Reading Speech (2026-06-03). *Areas: Parental rights education.*
+- **NSW** [Voluntary Assisted Dying Amendment (Residential Facilities) Bill 2025](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=18816): Second Reading Debate (2025-11-19). *Areas: Assisted dying.*
+- **NSW** [Crimes Amendment (Deepfake Sexual Material) Bill 2025](https://www.parliament.nsw.gov.au/bills/Pages/bill-details.aspx?pk=18782): Second Reading Speech (2025-08-08). *Areas: Free speech, privacy and civil liberties.*
+- **SA** [Criminal Procedure (Child Protection Restraining Orders) Amendment](https://salt.parliament.sa.gov.au/bill/5688): 1st Reading. *Areas: Parental rights education.*
+- **SA** [Criminal Procedure (Child Protection Restraining Orders) Amendment](https://salt.parliament.sa.gov.au/bill/5672): Passed in LC; introduced by Deputy Premier (Hon K J Maher (MLC)). *Areas: Parental rights education.*
+- **SA** [Termination of Pregnancy (Restrictions on Terminations After 24 Weeks and 6 Days) Amendment](https://salt.parliament.sa.gov.au/bill/5632): Passed in LC with amendments; introduced by Hon S L Game (Hon S L Game (MLC)). *Areas: Abortion.*
+- **Vic** [Voluntary Assisted Dying Amendment (Equity and Access) Bill 2024](https://www.legislation.vic.gov.au/bills/voluntary-assisted-dying-amendment-equity-and-access-bill-2024): Council - second reading (2025-03-05); introduced by Sarah Mansfield. *Areas: Assisted dying.*
+- **Vic** [Constitution Amendment (Abortion) Bill 2024](https://www.legislation.vic.gov.au/bills/constitution-amendment-abortion-bill-2024): Council - second reading (2025-02-06); introduced by Dr Sarah Mansfield. *Areas: Abortion.*
+
+#### State coverage
+
+- **Collected:** 623 bills and motions across the eight (19 on our ground), 290 Acts, 910 divisions with every member's vote (NSW 546, Vic 267, Qld 38, SA 42, Tas 11, ACT 6) from 262 House sitting days' records. NSW read 2026-10-21; Vic read 2026-10-21; Qld read 2026-10-21; SA read 2026-10-21; WA read 2026-10-21; Tas read 2026-10-21; ACT read 2026-10-21; NT read 2026-10-21.
+- **Blocked:** every parliament's own website except Victoria's and South Australia's refuses our collectors with a bot challenge (Cloudflare: New South Wales, Tasmania, the ACT, the Northern Territory; Azure WAF: Queensland, Western Australia), from GitHub's runners as from the laptop, as do South Australia's Hansard search and the NSW and SA legislation registers. Divisions come from other official hosts: NSW's Hansard API, Victoria's and South Australia's Votes and Proceedings and Minutes, Tasmania's Hansard search engine, the ACT's Hansard site. None for Queensland, Western Australia or the Northern Territory, whose every record of a division is behind the challenges. Queensland bills read 'introduced' until passed or an Act of their name appears; Western Australia shows Acts only; Tasmania names its bills without a stage; the ACT shows only what its register listed in the last seven days.
+
+### Coverage
+
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/au.py: HouseLive (the House's calendar, Daily Program and Notice Paper) and the Federal Register of Legislation's disallowance clocks, read by tools/au_schedule.py; the Senate's business is on aph.gov.au, which is blocked), 6 row(s) on our ground or watched to Sun 27 Dec; agenda read Wed 21 Oct (agenda run 2026-10-21), 246 point(s), 0 on our ground or watched.
+- The agenda's own state: the House's days and business are HouseLive's (a Daily Program is up the afternoon before its sitting); the Senate's days are those on which a disallowance clock ends, and its business is on aph.gov.au, which is blocked.
+- Sitting days: no published calendar read for the Senate's calendar and business (aph.gov.au refuses our collectors; the Senate's days shown are the Federal Register's disallowance clocks; the House's are its own, from HouseLive), so the line leaves it out.
+- Big dates are rows the free session judge scored 3 (0 of 6 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- **Secondary legislation:** Federal Register of Legislation (disallowance list and scrutiny record): read 2026-10-21, 264 in the window, 0 on our ground.
+- **Collected:** 277 bills of the 48th Parliament (20 on our ground, 147 became Acts), 295 House and 3760 Senate divisions with every member's vote and the Senate's pairs, from 458 Hansard sitting-day files. Last pull: 2026-10-16.
+- **Blocked:** aph.gov.au and ParlInfo refuse our collectors (an Azure WAF block page on every request). So this edition has no bill texts, explanatory memoranda, bills digests or sponsors, no amendment sheets (committee-stage amendments read "bill only"), no Votes and Proceedings or Journals of the Senate, no Senate sitting calendar (the Senate's days in this edition are the Federal Register of Legislation's disallowance clock), no Senate Notice Paper or Order of Business, no Senate estimates, no committee inquiries or submissions, and no e-petitions. Divisions and bill stages come from the OpenAustralia Foundation's parse of the official Hansard; Acts from the Federal Register of Legislation.
+- **Debates:** 779 speech(es) and motion(s) on our ground from 164 Hansard day file(s) read for debates (the speeches themselves are never stored).
+- **States and territories:** 623 bills and motions and 290 Acts from the eight state and territory sources (tools/au_states.py); what each answered and what is blocked is under State coverage above.
+- **Not yet collected:** the High Court.
+- **Migration** is matched and stored but not shown, as in every edition here.
+- Specification and decisions: [docs/australia-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/australia-scope.md).

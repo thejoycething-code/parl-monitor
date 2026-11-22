@@ -1,0 +1,151 @@
+{
+ "features": [
+  {
+   "feature_idx": 0,
+   "name": "session_num",
+   "type": {
+    "dtype": "int64",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 1,
+   "name": "snapshot",
+   "type": {
+    "dtype": "date32",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 2,
+   "name": "session_name",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 3,
+   "name": "segment_num",
+   "type": {
+    "dtype": "int64",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 4,
+   "name": "speaker",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 5,
+   "name": "first_name",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 6,
+   "name": "last_name",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 7,
+   "name": "role",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 8,
+   "name": "transcript",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 9,
+   "name": "transcriber_notes",
+   "type": {
+    "feature": {
+     "dtype": "string",
+     "_type": "Value"
+    },
+    "_type": "List"
+   }
+  },
+  {
+   "feature_idx": 10,
+   "name": "id",
+   "type": {
+    "dtype": "int64",
+    "_type": "Value"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "row_idx": 0,
+   "row": {
+    "session_num": 46,
+    "snapshot": "2015-02-10",
+    "session_name": "Autorizovaná rozprava",
+    "segment_num": 139,
+    "speaker": "Číž, Miroslav, podpredseda NR SR",
+    "first_name": "Miroslav",
+    "last_name": "Číž",
+    "role": "podpredseda NR SR",
+    "transcript": "Pán poslanec Droba.",
+    "transcriber_notes": [],
+    "id": 4012188
+   },
+   "truncated_cells": []
+  },
+  {
+   "row_idx": 17,
+   "row": {
+    "session_num": 48,
+    "snapshot": "2021-10-22",
+    "session_name": "Autorizovaná rozprava",
+    "segment_num": 2,
+    "speaker": "Korčok, Ivan, minister zahraničných vecí a európskych záležitostí SR",
+    "first_name": "Ivan",
+    "last_name": "Korčok",
+    "role": "minister zahraničných vecí a európskych záležitostí SR",
+    "transcript": "Príjemné, dobré ráno. Vážený pán predsedajúci, pani poslankyne, páni poslanci, dovoľte mi uviesť tento materiál, ktorý predkladáme na rokovanie pléna Národnej rady, a síce návrh na vyslovenie súhlasu Národnej rady Slovenskej republiky s Partnerskou dohodou o vzťahoch a spolupráci medzi EÚ a jej členskými štátmi na jednej strane a Novým Zélandom na strane druhej. Pár slov k dohode. Táto partnerská dohoda predstavuje komplexný inštitucionálny rámec spolupráce medzi EÚ a Novým Zélandom. Vytvára základ pre spoluprácu v oblasti globálneho rozvoja, humanitárnej pomoci, hospodárskych a obchodných záležitostí, slobody a bezpečnosti. Dotýka sa ďalej ďalších oblastí, akými sú výskum, inovácie, informačná spoločnosť, vzdelávanie, kultúra, udržateľný rozvoj, energetika a doprava. Európska únia je jedným z najdôležitejších partnerov Nového Zélandu v Tichomorí, je členom ostrovného fóra \nPost-Forum Dialogue a zúčastňuje sa každoročného trojstranného stretnutia EÚ, Austrálie, Nového Zélandu o otázkach Tichomoria. EÚ taktiež je siedmy najväčší poskytovateľ rozvojovej pomoci tomuto regiónu a úzko spolupracuje s Novým Zélandom. Programy Únie zahŕňajú oblasti ako zmena klímy, ochrana životného prostredia, obnoviteľné zdroje, udržateľný hospodársky rozvoj. Takisto dôležitou oblasťou spolupráce je energetický sektor. Európska únia má s Novým Zélandom niekoľko spoločných cieľov a sme partnermi, ktorých pozície sa zhodujú vo väčšine globálnych otázok, spoločne sa podporujeme na multilaterálnych fórach. Máme viacero rovnakých záujmov okrem už spomenutého zamerania na rozvojové programy Únie tiež v oblasti humanitárnej pomoci a boj proti terorizmu. Rovnako dôležitou oblasťou je komplexná ambiciózna dohoda o voľnom obchode, o ktorej sa v súčasnosti rokuje. Rokovania začali v júni 2018 a uzatvorenie partnerskej dohody je nevyhnutným predpokladom pre rokovania o dohode o voľnom obchode. Úspešné ukončenie rokovaní o tejto dohode o voľnom obchode prinesie obom stranám výhody, pretože EÚ je pre Nový Zéland po Číne, Austrálii tretím najväčším obchodným partnerom a druhým najväčším zdrojom priamych investícií. Za Slovenskú republiku bola partnerská dohoda podpísaná s výhradou ratifikácie v októbri 2016. Predkladaná dohoda je takzvanou zmiešanou únijnou dohodou, teda zmluvnými stranami sú európska, sú európska dohoda, jej členské štáty na jednej strane a tretia krajina, v tomto prípade Nový Zéland. Dohoda podlieha v súlade s čl. 86. písm. d) Ústavy Slovenskej republiky vysloveniu súhlasu Národnej rady Slovenskej republiky a spolu s jej rozhodnutím o tom, že dohoda má charakter prednostnej medzinárodnej zmluvy v zmysle čl. 7 ods. 5 Ústavy Slovenskej republiky. Vnútroštátny schvaľovací proces je ukončený ratifikáciou dohody pani prezidentkou Slovenskej republiky. Vážený pán predsedajúci, pani poslankyne, páni poslanci, dovoľujem si vás požiadať, aby Národná rada Slovenskej republiky vyslovila súhlas s partnerkou dohodou o vzťahoch a spolupráci medzi Európskou úniou a jej členskými ",
+    "transcriber_notes": [],
+    "id": 3963208
+   },
+   "truncated_cells": []
+  },
+  {
+   "row_idx": 6,
+   "row": {
+    "session_num": 19,
+    "snapshot": "2008-02-14",
+    "session_name": "Autorizovaná rozprava",
+    "segment_num": 5,
+    "speaker": "M. Hort, podpredseda NR SR:",
+    "first_name": "M",
+    "last_name": "Hort",
+    "role": "podpredseda NR SR",
+    "transcript": "Otváram rozpravu k tomuto bodu. A pýtam sa skôr, ako vám dám slovo, kto sa do rozpravy hlási ústne, pretože písomne som k tomuto bodu nedostal žiadne prihlášky do rozpravy. Do rozpravy sa okrem pána spravodajcu nehlási nikto. Končím možnosť prihlásenia sa do rozpravy ústne. A slovo dávam pánovi spravodajcovi, pánovi poslancovi Lipšicovi. Nech sa páči.",
+    "transcriber_notes": [],
+    "id": 4036620
+   },
+   "truncated_cells": []
+  }
+ ],
+ "num_rows_total": 330183,
+ "num_rows_per_page": 100,
+ "partial": false
+}

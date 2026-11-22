@@ -1,0 +1,70 @@
+# Guillaume Larrivé
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA267785`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 20 June 2012 to 21 June 2022 (Assemblée nationale; legislature 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 26 January 2016, last 8 February 2016); LR (first 4 July 2017, last 23 February 2022).
+
+## Votes on our ground (22)
+
+Recorded positions (22): “pour” 10, “contre” 9, “abstention” 3.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 4, “contre” 2; marriage and family: “abstention” 1; surrogacy and embryology: “contre” 5, “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 18, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 23 Feb 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against their party's majority** (derived from the roll call) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 21 Feb 2022 | abstention | LR (at the vote) | [l'ensemble de la proposition de loi relative au choix du nom issu de la filiation (nouvelle lecture).; on: Garantir l’égalité et la liberté…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4410) | marriage and family, tier 1 |
+| 25 Jan 2022 | pour | LR (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4346) | conversion practices, tier 2 |
+| 30 Jun 2021 | pour | LR (at the vote) | [l'amendement n° 411 de Mme Genevard et les amendements identiques suivants à l'article 8 du projet de loi confortant le respect des princip…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3863) · bill's areas | religious freedom |
+| 29 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3808) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2021 | contre | LR (at the vote) | [l'article 17 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3805) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | contre | LR (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 3 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas | religious freedom |
+| 3 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 1613 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3351) · bill's areas | religious freedom |
+| 3 Feb 2021 | pour | LR (at the vote) | [l'article premier du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3350) · bill's areas | religious freedom |
+| 1 Feb 2021 | contre | LR (at the vote) | [la motion de rejet préalable, déposée par M. Jean-Luc Mélenchon, du projet de loi confortant le respect des principes de la République (pre…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3344) · bill's areas | religious freedom |
+| 8 Oct 2020 | contre | LR (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | contre | LR (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2125) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 256 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2124) · their vote meant: to adopt amendment 256 to the text “l'amendement n° 256 de M. Breton et les amendements identiques suivants à l'article 14 du…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2347 de M. Bazin à l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2123) · their vote meant: to adopt amendment 2347 to the text “l'amendement n° 2347 de M. Bazin à l'article 14 du projet de loi relatif à la bioéthique…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 257 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2122) · their vote meant: to adopt amendment 257 to the text “l'amendement n° 257 de M. Breton et les amendements identiques suivants à l'article 14 du…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Oct 2017 | [Renforcement de l'état d'urgence et réarmement de la France contre le terrorisme islamiste](https://www.assemblee-nationale.fr/dyn/15/dossiers/renforcement_etat_urgence2) | DLR5L15N36008 | first author (initiator of the dossier) | religious freedom |
+| 31 Aug 2016 | [Transparence de l’exercice public des cultes](https://www.assemblee-nationale.fr/dyn/14/dossiers/transparence_exercice_cultes) | DLR5L14N35185 | first author (initiator of the dossier) | religious freedom |
+| 1 Jul 2016 | [Interdiction du financement étranger des lieux de culte et de préservation de l’ordre public](https://www.assemblee-nationale.fr/dyn/14/dossiers/interdiction_financement_etranger_lieux_culte) | DLR5L14N35016 | first author (initiator of the dossier) | religious freedom |
+| 19 Jul 2013 | [Défendre le droit de la France à ne pas verser d'allocations familiales aux ressortissants étrangers qui ne respectent pas les procédures l…](https://www.assemblee-nationale.fr/dyn/14/dossiers/versement_allocations_familiales_etrangers_illegaux) | DLR5L14N30892 | first author (initiator of the dossier) | marriage and family |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

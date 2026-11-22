@@ -34,7 +34,7 @@ import time
 import urllib.error
 from urllib.parse import urlsplit
 
-from src.http import ROBOTS_MAX_REDIRECTS, FetchError, slugify
+from src.http import REFUSAL_STATUS, ROBOTS_MAX_REDIRECTS, FetchError, slugify
 
 MIN_THROTTLE = 1.1
 
@@ -53,6 +53,15 @@ ROBOTS_5XX_WAIT = 5.0
 ROBOTS_HOST_BUDGET = 150.0     # at most 2.5 minutes per host, all attempts
 ROBOTS_MIN_ATTEMPT = 5.0       # no attempt with less time left than this
 ROBOTS_CACHE_MAX_AGE = 24 * 3600.0   # RFC 9309 2.4: never older than 24 h
+# RFC 9309 2.3.1.4: a robots.txt unreachable "for a reasonably long period of
+# time (for example, 30 days)" MAY be read as unavailable (2.3.1.3: no rules).
+# 13 November 2026 (Chris): segLegis's robots.txt (sistemas.asamblea.gob.pa)
+# answered HTTP 500 from 12 October; the file had no rules before it broke.
+# The first day each host was found unreachable is kept in a small ledger
+# committed with data/ (UNREACHABLE_LEDGER beside data/robots-cache), and a
+# good read removes the host from it.
+ROBOTS_LONG_UNREACHABLE_DAYS = 30
+UNREACHABLE_LEDGER = "robots-unreachable.json"
 AUTO = object()                # cache_dir: data/robots-cache beside data/raw
 
 DISALLOW_ALL = "User-agent: *\nDisallow: /\n"
@@ -124,6 +133,59 @@ def _save_cache(cache_dir, scheme, host, text, status, now):
         os.replace(tmp, path)
     except OSError:
         pass        # the cache is a convenience; never fail a run on it
+    # A host that answered (2xx, or a 4xx: no rules) is no longer unreachable.
+    _ledger_clear(cache_dir, scheme, host)
+
+
+def unreachable_ledger_path(cache_dir):
+    """data/robots-unreachable.json beside data/robots-cache (committed with
+    data/, unlike the cache, so the first day a host failed survives a fresh
+    clone)."""
+    return os.path.join(os.path.dirname(os.path.normpath(cache_dir)), UNREACHABLE_LEDGER)
+
+
+def _ledger_load(cache_dir):
+    try:
+        with open(unreachable_ledger_path(cache_dir), encoding="utf-8") as fh:
+            got = json.load(fh)
+        return got if isinstance(got, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def _ledger_save(cache_dir, ledger):
+    path = unreachable_ledger_path(cache_dir)
+    try:
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(ledger, fh, indent=1, sort_keys=True)
+            fh.write("\n")
+        os.replace(tmp, path)
+    except OSError:
+        pass
+
+
+def _ledger_clear(cache_dir, scheme, host):
+    ledger = _ledger_load(cache_dir)
+    if ledger.pop("{0}://{1}".format(scheme, host), None) is not None:
+        _ledger_save(cache_dir, ledger)
+
+
+def _ledger_note(cache_dir, scheme, host, reason, now):
+    """Record today's failure; return the days since the first one."""
+    key = "{0}://{1}".format(scheme, host)
+    ledger = _ledger_load(cache_dir)
+    today = time.strftime("%Y-%m-%d", time.gmtime(now))
+    entry = ledger.get(key) if isinstance(ledger.get(key), dict) else {}
+    first = entry.get("first") or today
+    ledger[key] = {"first": first, "last": today, "reason": str(reason)[:120]}
+    _ledger_save(cache_dir, ledger)
+    try:
+        t0 = time.mktime(time.strptime(first, "%Y-%m-%d"))
+        t1 = time.mktime(time.strptime(today, "%Y-%m-%d"))
+    except ValueError:
+        return 0
+    return int(round((t1 - t0) / 86400.0))
 
 
 def _load_cache(cache_dir, scheme, host, now):
@@ -137,6 +199,8 @@ def _load_cache(cache_dir, scheme, host, now):
         return None
     if not isinstance(text, str) or age < 0 or age > ROBOTS_CACHE_MAX_AGE:
         return None
+    if got.get("status") in REFUSAL_STATUS:
+        return None     # a 401/403/429 answer is never a stand-in for an unreachable host
     return text, age
 
 
@@ -153,7 +217,12 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
         retries off (we retry here, so the attempts are counted and logged);
       * a timeout or connection error is retried: ROBOTS_ATTEMPTS (3) in all,
         ROBOTS_BACKOFF (5 s, 15 s) between them;
-      * a 4xx means no rules (RFC 9309 2.3.1.2), at once;
+      * a 4xx means no rules (RFC 9309 2.3.1.2: 'unavailable'), at once, no
+        retry, 401 and 403 included (business.senedd.wales's API answers 200
+        behind a 403 robots.txt); a 429 means back off: Disallow: / for this
+        run, at once, no retry, no cached copy (22 October 2026). A host that
+        refuses real requests is closed by src/http's breaker, and a host the
+        run already closed is not asked for robots.txt at all;
       * redirects are followed, at most ROBOTS_MAX_REDIRECTS (5) of them, to
         any host (src/http); more than five is "unavailable": no rules. A
         read that ends on an HTML page (a redirect to a home page, an app
@@ -205,7 +274,20 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
             else:
                 text = client.get_text(url, feed, slug, archive=False)
         except FetchError as exc:
+            if getattr(exc, "host_closed", False):
+                # The host refused us earlier in this run (src/http's
+                # breaker): not asked again, robots.txt included, and no
+                # cached copy stands in for a host that is refusing us.
+                return DISALLOW_ALL, ("robots.txt for {0} not asked: {1}; host skipped this "
+                                      "run".format(host, exc.reason))
             code = _status(exc)
+            if code == 429:
+                # 22 October 2026 (Chris): a robots.txt answering 429 asks us
+                # to back off: Disallow: / for this run, at once, no retry and
+                # no cached copy standing in. The host is not closed here:
+                # src/http's breaker closes a host that refuses real requests.
+                return DISALLOW_ALL, ("robots.txt for {0} answered HTTP 429 (too many requests); "
+                                      "host skipped this run".format(host))
             if isinstance(code, int) and 300 <= code < 400:
                 # More than ROBOTS_MAX_REDIRECTS (5) redirects: RFC 9309
                 # 2.3.1.2 lets a crawler take the file as unavailable, which
@@ -265,6 +347,14 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
             log("  {0}: robots.txt unreachable ({1}); using the copy read {2:.1f} h ago "
                 "(RFC 9309 2.4: under 24 h)".format(host, last, age / 3600.0))
             return text, None
+        days = _ledger_note(cache_dir, scheme, host, last, wall())
+        if days >= ROBOTS_LONG_UNREACHABLE_DAYS:
+            # RFC 9309 2.3.1.4: unreachable for 30 days or more, so read as
+            # unavailable (2.3.1.3): no rules. Logged every run, so the log
+            # says why the host is being read again.
+            log("  {0}: robots.txt unreachable ({1}) for {2} days; read as unavailable, "
+                "no rules (RFC 9309 2.3.1.4: 30 days)".format(host, last, days))
+            return "", None
     return DISALLOW_ALL, ("robots.txt for {0} unreachable ({1}); host skipped until "
                           "it answers".format(host, last))
 
@@ -273,11 +363,18 @@ class Context:
     def __init__(self, conn, client, prov, feed=None, since=None, until=None,
                  limit=None, budget=None, dry_run=False, refresh=False, log=print,
                  robots=True, robots_cache_dir=AUTO, robots_sleep=None, robots_clock=None,
-                 robots_now=None):
+                 robots_now=None, raw_feed=None):
         self.conn = conn
         self.client = client
         self.prov = prov
         self.feed = feed or "prov-" + prov
+        # The raw archive's feed, when it is not the gap feed (12 November
+        # 2026): the speeches reader (feed prov-<code>-speeches, for its gaps)
+        # fetches the same Hansard days as the vote collector, and archiving
+        # them under its own feed kept every transcript twice (about 1 GB a
+        # copy). It passes raw_feed="prov-<code>", so the second fetch of a day
+        # rewrites the same file. Every other caller archives under its feed.
+        self._raw_feed = raw_feed
         self.since = since
         self.until = until
         self.limit = limit
@@ -346,7 +443,7 @@ class Context:
             # timeouts and dropped connections, and falls back to a copy read
             # in the last 24 hours. See its docstring and docs/robots-runtime.md.
             text, unreachable = read_robots(
-                self.client, parts.scheme, host, self.feed, log=self.log,
+                self.client, parts.scheme, host, self.raw_feed, log=self.log,
                 budget=getattr(self, "budget", None),
                 cache_dir=getattr(self, "robots_cache_dir", AUTO),
                 sleep=getattr(self, "robots_sleep", None),
@@ -426,11 +523,15 @@ class Context:
             return False
         return True
 
+    @property
+    def raw_feed(self):
+        return self.__dict__.get("_raw_feed") or self.feed
+
     def text(self, url, slug, encoding=None, archive=False):
         if not self._guard(url):
             return None
         try:
-            return self.client.get_text(url, self.feed, slug, archive=archive,
+            return self.client.get_text(url, self.raw_feed, slug, archive=archive,
                                         fallback_encoding=encoding)
         except FetchError as exc:
             self.gap("{0}: {1}".format(url, exc.cause))
@@ -440,7 +541,7 @@ class Context:
         if not self._guard(url):
             return None
         try:
-            return self.client.get_bytes(url, self.feed, slug, archive=archive)
+            return self.client.get_bytes(url, self.raw_feed, slug, archive=archive)
         except FetchError as exc:
             self.gap("{0}: {1}".format(url, exc.cause))
             return None
@@ -450,7 +551,7 @@ class Context:
         if not self._guard(url):
             return None
         try:
-            return self.client.post_form(url, fields, self.feed, slug)
+            return self.client.post_form(url, fields, self.raw_feed, slug)
         except FetchError as exc:
             self.gap("{0} (form post): {1}".format(url, exc.cause))
             return None
@@ -459,7 +560,7 @@ class Context:
         if not self._guard(url):
             return None
         try:
-            return self.client.post_json(url, body, self.feed, slug)
+            return self.client.post_json(url, body, self.raw_feed, slug)
         except (FetchError, ValueError) as exc:
             self.gap("{0}: {1}".format(url, getattr(exc, "cause", exc)))
             return None

@@ -1,0 +1,8 @@
+{"name": "Cy Cole", "given_name": "Cy", "family_name": "Cole", "gender": "male", "image": null,
+ "other_info": {"parl_mp_id": ["999001"], "twitter": ["cycole"]},
+ "links": [{"url": "https://www.ourcommons.ca/members/en/cy-cole(999001)", "note": "Page on ourcommons.ca"}],
+ "memberships": [
+  {"url": "/politicians/memberships/7001/", "start_date": "2026-09-15", "end_date": null,
+   "party": {"name": {"en": "Bloc Québécois"}, "short_name": {"en": "Bloc"}},
+   "label": {"en": "Bloc MP for Montmorency—Charlevoix"},
+   "riding": {"name": {"en": "Montmorency—Charlevoix"}, "province": "QC", "id": 24050}}]}

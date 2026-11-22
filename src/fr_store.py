@@ -154,10 +154,26 @@ SCHEMA = (
         parsed_at    TEXT                -- ISO date it was last read into the store
     )""",
     "CREATE INDEX IF NOT EXISTS fr_votes_member ON fr_votes (acteur_ref)",
+    # The Assemblee's bulk zips (tools/fr_rollcalls.get_zip, 12 November
+    # 2026): the content of the copy last archived, so an unchanged night's
+    # zip (the AN republishes them whole) is not archived again.
+    """CREATE TABLE IF NOT EXISTS fr_bulk_seen (
+        slug         TEXT PRIMARY KEY,   -- 'scrutins', 'dossiers', 'amo10', 'amo30'
+        digest       TEXT NOT NULL,      -- sha256 over each member's name, CRC-32 and size
+        archived_on  TEXT,               -- the day that copy went to data/raw
+        checked_on   TEXT                -- the last day a copy was read
+    ) WITHOUT ROWID""",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py fr.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("fr")
+
 TABLES = ("fr_members", "fr_groups", "fr_dossiers", "fr_divisions", "fr_votes",
-          "fr_senat_dossiers", "fr_senat_dump")
+          "fr_senat_dossiers", "fr_senat_dump", "fr_bulk_seen",
+          "fr_rulings")
 
 MEMBER_UPSERT = (
     "INSERT INTO fr_members (acteur_ref, chamber, name, civility, group_ref, department, "
@@ -176,8 +192,8 @@ MEMBER_UPSERT = (
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     conn.commit()
     return conn
 
@@ -227,3 +243,53 @@ def senat_dossier_areas(conn, dossier_ref):
 
 def dumps(values):
     return json.dumps(values or [], ensure_ascii=False)
+
+
+# The Constituencies page and its seat pages (29 October 2026,
+# tools/pull_fr_seat_results.py, src/fr_seat_results.py,
+# src/fr_constituencies.py): the Ministère de l'Intérieur's results by
+# circonscription législative, both rounds of the 2017, 2022 and 2024
+# general elections. Written only by tools/pull_fr_seat_results.py; a year's
+# rows are replaced whole when it is re-read. Only the candidate's name,
+# nuance, votes and outcome are kept.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS fr_seat_results (
+        year         INTEGER NOT NULL,   -- 2024, 2022, 2017
+        round        INTEGER NOT NULL,   -- 1 or 2
+        circ         TEXT NOT NULL,      -- '<department>-<number>': '01-01', '2A-02', '971-03', 'ZZ-11'
+        panel        INTEGER NOT NULL,   -- the candidate's numéro de panneau
+        name         TEXT,               -- 'Prénom NOM', as the Ministry prints it
+        nuance       TEXT,               -- the Ministry's nuance that year: 'RN', 'ENS', 'UG' ...
+        votes        INTEGER,
+        share        REAL,               -- per cent of the votes cast (exprimés)
+        elected      INTEGER,            -- 1 elected (in this round), 0 not
+        position     INTEGER,            -- rank by votes in the round
+        last_seen    TEXT,
+        PRIMARY KEY (year, round, circ, panel)
+    )""",
+    """CREATE TABLE IF NOT EXISTS fr_seat_totals (
+        year         INTEGER NOT NULL,
+        round        INTEGER NOT NULL,
+        circ         TEXT NOT NULL,
+        dept         TEXT,               -- INSEE code: '01', '2A', '971'; 'ZX', 'ZZ'
+        dept_name    TEXT,
+        num          INTEGER,            -- the circonscription's number in its department
+        circ_name    TEXT,               -- '1ère circonscription'
+        registered   INTEGER,            -- inscrits
+        voters       INTEGER,            -- votants
+        expressed    INTEGER,            -- exprimés
+        blank        INTEGER,
+        spoilt       INTEGER,            -- nuls
+        last_seen    TEXT,
+        PRIMARY KEY (year, round, circ)
+    )""",
+    """CREATE TABLE IF NOT EXISTS fr_seat_events (
+        year         INTEGER PRIMARY KEY,
+        read_at      TEXT,               -- when the year's files were read
+        circonscriptions INTEGER,        -- seats in the files (577)
+        elected      INTEGER,            -- deputies elected, both rounds (577)
+        first_seen   TEXT,
+        last_seen    TEXT                -- re-stamped every run the step completes
+    )""",
+)
+TABLES = TABLES + ("fr_seat_results", "fr_seat_totals", "fr_seat_events")

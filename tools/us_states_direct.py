@@ -70,7 +70,7 @@ from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt, us_states_store as uss  # noqa: E402
+from src import db, drain, us_states_store as uss  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import DOCUMENTED_APIS, GuardedClient  # noqa: E402
 from tools import us_states as ust  # noqa: E402
@@ -617,9 +617,8 @@ def read_texas(conn, client, tax, wl, today, since, budget, max_files=TX_MAX_FIL
 # --- the run ----------------------------------------------------------------------
 
 def stamp_heartbeat(conn, today):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/us_states_direct.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/us_states_direct.py")
     conn.commit()
 
 
@@ -646,7 +645,7 @@ def main(argv=None):
     # notice names it as the channel for data users, and FTP has no
     # robots.txt to ask (asking would read as "unreachable" and refuse all).
     client = GuardedClient(http, FEED, exempt=DOCUMENTED_APIS + (TX_FTP,))
-    tax = filt.load_taxonomy(ust.TAXONOMY)
+    tax = ust.load_taxonomy()
     wl = ust.empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     print("us-states-direct: {0}".format(", ".join(sorted(only))))

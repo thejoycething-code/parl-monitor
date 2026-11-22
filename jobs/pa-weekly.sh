@@ -24,6 +24,10 @@
 # published, and this script exits 0 so the caller commits the sidecars with
 # it. Any other failure publishes NOTHING and exits non-zero.
 # mini_run: commit briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -38,6 +42,24 @@ rc=0
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 python3 tools/pa_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS")" || rc=$?
+# The plenary's vote tallies (20 October 2026, branch gaps-latam), and the
+# committees' counts on prohijamientos and first debates (13 November 2026):
+# the totals each acta prints, from Legispan's plenary and committee records
+# (tools/pa_tallies.py; the Asamblea publishes no member positions), tied to
+# the bill the acta names. A few pages of about 3 MB; gaps go to the store;
+# a failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pa_tallies.py \
+    || echo "  [gap] pa-tallies recorded gaps or failed; the next run retries"
+fi
+# Government publications and secondary legislation (20 October 2026, branch
+# gaps-latam): Panama's Gaceta Oficial, each new issue's CONTENIDO (src/gov_doc_sources/pa.py: the
+# issue PDFs at their predictable address, walked from the ledger
+# data/gov-docs-state/pa.json, committed with data/) into gov_docs, then the instruments on our ground into
+# sec_leg (src/secondary_leg_sources/pa.py, a mirror). Never fatal: a source
+# that failed is a [gap] line and a gaps row.
+bash tools/gov_docs_step.sh pa
+bash tools/secondary_leg_step.sh pa
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/pa.json (committed with data/). Never stops the run.
@@ -59,5 +81,6 @@ python3 tools/country_briefs.py --cc pa \
   || echo "  [gap] country-briefs failed for pa; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

@@ -1,14 +1,9 @@
 name: UPR monthly
 
 on:
-  schedule:
-    # 06:00 UTC on the 3rd of each month. Monthly, not weekly, because the UPR
-    # Info database trails the live UPR calendar by roughly nine months (see
-    # config/un-settings.yaml): a weekly run would re-read the same rows and
-    # put pointless load on a small NGO's server for no new information.
-    # No DST guard: nothing downstream cares which hour this lands in, unlike
-    # the Monday publish.
-    - cron: "0 6 3 * *"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh upr-monthly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:
@@ -48,6 +43,9 @@ jobs:
       # the right thing to act on.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -65,7 +63,10 @@ jobs:
         # One tar per day folder, only the folders whose content moved.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Harvest UPR recommendations
         # The tool prints "NEW this run: n" followed by each new
         # recommendation. On a typical month that is the entire signal -- the

@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 162418,
+   "documento": "Acta 14 del martes 11 de octubre de 2022",
+   "descripcion": "Acta 14 del martes 11 de octubre de 2022",
+   "extension": "pdf",
+   "cargado": "2023-07-11T10:06:52.8485162",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 131173,
+   "tipoAgenda": null
+  },
+  {
+   "id": 176016,
+   "documento": "Votaciones verificadas sesión 14 del martes 11 de octubre de 2022",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 14 del martes 11 de octubre de 2022",
+   "extension": "pdf",
+   "cargado": "2023-05-08T08:27:11.2980637",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 131173,
+   "tipoAgenda": null
+  },
+  {
+   "id": 170112,
+   "documento": "Sesión 14 del martes 11 de octubre de 2022",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 14 del martes 11 de octubre de 2022",
+   "extension": "pdf",
+   "cargado": "2023-02-16T09:48:04.2800713",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 131173,
+   "tipoAgenda": null
+  },
+  {
+   "id": 162361,
+   "documento": "AGE-14-SLO-2022-2020-2024-CD MARTES",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al martes 11 de octubre de 2022.",
+   "extension": "pdf",
+   "cargado": "2022-10-11T11:33:17.342372",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 131173,
+   "tipoAgenda": null
+  }
+ ]
+}

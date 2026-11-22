@@ -1,6 +1,6 @@
 # Oberrauner Petra, Mag.a Dr.in
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 2 Kärnten (K)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 17, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -51,11 +66,35 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Sep 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI!](https://www.parlament.gv.at/gegenstand/XXVIII/I/198) | XXVIII/I/198 | named on the item (Ausschussbericht) | sex-based rights |
 
-## Committees and groups (14)
+## Committees and groups (16)
 
 - **Committees:** **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Schriftführerin, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 6 March 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Landesverteidigungsausschuss (Mitglied, since 26 February 2025); Landesverteidigungsausschuss (Schriftführerin, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 26 February 2025); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Mitglied, since 3 June 2026); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Schriftführerin, since 3 June 2026); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Italien (Mitglied); Parlamentarische Gruppe Österreich-Slowenien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (14)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Bundesfrauenpräsidium der SPÖ | Mitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Bundesfrauenvorstand der SPÖ | Mitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Landesfrauenvorstand der SPÖ Kärnten | Vorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratischer Wirtschaftsverband Österreich | Vize-Präsidentin (bis 10.09.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratischer Wirtschaftsverband Österreich | Vize-Präsidentin (ab 11.10.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bezirkspräsidium Villach | Mitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bezirksvorstand Villach | Mitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bundesvorstand | Mitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Kärnten Landesparteivorstand | Mitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Kärnten Landesparteivorstand | Stellvertreterin des Landesparteivorsitzenden | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Klub Stadt Villach | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Villach | Stv. Stadtparteivorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Kärntner Frauenplattform | Vorsitzende Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Margaretha Lupac Stiftung für Parlamentarismus und Demokratie | Mitglied des Kuratoriums (ab 20.12.2024) | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 15 January 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

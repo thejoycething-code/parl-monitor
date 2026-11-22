@@ -1,6 +1,6 @@
 # Bures Doris
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9E Wien Süd-West (W)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (5 November 1990 to 15 January 2007); SPÖ (3 July 2008 to 2 December 2008); SPÖ (29 October 2013 to 16 December 2013); SPÖ (2 September 2014 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (291)
+
+DERIVED positions (291, from the group's vote, X5; not recorded per member): “Dafür” 192, “Dagegen” 99.
+By area (every vote): abortion: “Dafür” 9, “Dagegen” 5; assisted dying: “Dafür” 17, “Dagegen” 3; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 45, “Dagegen” 28; parental rights and education: “Dagegen” 8, “Dafür” 6; free speech and civil liberties: “Dafür” 6, “Dagegen” 5; religious freedom: “Dafür” 24, “Dagegen” 14; marriage and family: “Dafür” 68, “Dagegen” 30; surrogacy and embryology: “Dafür” 3, “Dagegen” 3; prostitution and trafficking: “Dafür” 7, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,7 +59,28 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+271 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (16)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Aug 2014 | [Stellungnahme der Bundesministerin gegenüber Medien zum Ende der Vorratsdatenspeicherung](https://www.parlament.gv.at/gegenstand/XXV/AB/1835) | XXV/AB/1835 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
+| 29 Aug 2014 | [Vorratsdatenspeicherung und die forensisch sichere Löschung der erhobenen Daten](https://www.parlament.gv.at/gegenstand/XXV/AB/1833) | XXV/AB/1833 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
+| 8 Jul 2014 | [Stellungnahme der Bundesministerin gegenüber Medien zum Ende der Vorratsdatenspeicherung - beantwortet durch 1835/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/1958) | XXV/J/1958 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 8 Jul 2014 | [Vorratsdatenspeicherung und die forensisch sichere Löschung der erhobenen Daten - beantwortet durch 1833/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/1956) | XXV/J/1956 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 1 Dec 2010 | [geschlechtergerechte Budgetpolitik 2011 - Gender Budgeting](https://www.parlament.gv.at/gegenstand/XXIV/AB/6426) | XXIV/AB/6426 | named on the item (Anfragebeantwortung) | sex-based rights |
+| 30 Sep 2010 | [geschlechtergerechte Budgetpolitik 2011 - "Gender Budgeting" - beantwortet durch 6426/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXIV/J/6505) | XXIV/J/6505 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 6 Aug 2010 | [Vorratsdatenspeicherung](https://www.parlament.gv.at/gegenstand/XXIV/AB/5629) | XXIV/AB/5629 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
+| 7 Jun 2010 | [Vorratsdatenspeicherung - beantwortet durch 5629/AB (ÖVP)](https://www.parlament.gv.at/gegenstand/XXIV/J/5614) | XXIV/J/5614 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 29 Mar 2010 | [neue Formulare als Folge der Eingetragenen Partnerschaft](https://www.parlament.gv.at/gegenstand/XXIV/AB/4384) | XXIV/AB/4384 | named on the item (Anfragebeantwortung) | marriage and family |
+| 29 Jan 2010 | [neue Formulare als Folge der Eingetragenen Partnerschaft - beantwortet durch 4384/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/J/4415) | XXIV/J/4415 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 10 Jun 2009 | [Vorratsdatenspeicherung (Data Retention)](https://www.parlament.gv.at/gegenstand/XXIV/AB/1678) | XXIV/AB/1678 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
+| 17 Apr 2009 | [Geschlechtergerechte Budgetpolitik 2009 - Gender Budgeting](https://www.parlament.gv.at/gegenstand/XXIV/AB/971) | XXIV/AB/971 | named on the item (Anfragebeantwortung) | sex-based rights |
+| 15 Apr 2009 | [Vorratsdatenspeicherung (Data Retention) - beantwortet durch 1678/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXIV/J/1676) | XXIV/J/1676 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 10 Apr 2009 | [barrierefreier Zugang sehbehinderter Bürger zum Internetauftritt der öffentlichen Hand (Binnen-I)](https://www.parlament.gv.at/gegenstand/XXIV/AB/947) | XXIV/AB/947 | named on the item (Anfragebeantwortung) | sex-based rights |
+| 9 Mar 2009 | [barrierefreier Zugang sehbehinderter Bürger zum Internetauftritt der öffentlichen Hand (Binnen-I) - beantwortet durch 947/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/J/1191) | XXIV/J/1191 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 20 Feb 2009 | [geschlechtergerechte Budgetpolitik 2009 - "Gender Budgeting" - beantwortet durch 971/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXIV/J/1012) | XXIV/J/1012 | named on the item (Schriftliche Anfrage) | sex-based rights |
 
 ## Committees and groups (9)
 
@@ -52,6 +88,20 @@ The latest 20:
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Vorsitzender-Vertreter, since 22 October 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Karl-Renner-Institut | Präsidentin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bund | Stellvertretende Bundesparteivorsitzende, Mitglied des Bundesparteipräsidiums und des Bundesparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Liesing | Bezirksparteivorsitzende, Mitglied des Bezirksparteipräsidiums und des Bezirksparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Wien | Stellvertretende Landesparteivorsitzende, Mitglied des Wiener Vorstandes und des Wiener Ausschusses | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Wiener Frauenhäuser | Vorstandsmitglied | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 23 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -65,7 +65,12 @@
 # votes and its bills' final statuses still land; the edition then shows its
 # unenacted bills as fallen. tools/us_schedule.py derives the Congress itself.
 #
-# mini_run: commit editions partner_site docs
+# mini_run: commit editions partner_site docs briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026, Chris: "Build all of this"), its GitHub half too: in a lane,
+# tools/github_half.sh asks GitHub to stage its change (stage_only) instead
+# of publishing, and the save merges both. MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -137,14 +142,16 @@ if [ "${US_SENATE_ONLY:-}" = "true" ] || [ "${US_STATES_GITHUB:-}" = "true" ]; t
       --no-members --budget-seconds "${US_SENATE_BUDGET:-4500}" \
       | tee "$LOG/us-rollcalls-senate-$SENATE_CONGRESS.log" || rc=$?
     [ "$rc" -ne 0 ] && echo "  [gap] the ${SENATE_CONGRESS}th Senate read ended with gaps (exit $rc); what was read is published"
-    python3 tools/raw_state.py --push
+    python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
     python3 tools/db_state.py --push
+    [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
     exit 0
   fi
   if [ "${US_SENATE_ONLY:-}" != "true" ]; then
     gh_states_half 600
-    python3 tools/raw_state.py --push
+    python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
     python3 tools/db_state.py --push
+    [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
     exit 0
   fi
   if [ "${US_STATES_GITHUB:-}" = "true" ]; then gh_states_half 600; fi
@@ -157,8 +164,9 @@ if [ "${US_SENATE_ONLY:-}" = "true" ] || [ "${US_STATES_GITHUB:-}" = "true" ]; t
     --budget-seconds 1500 | tee "$LOG/us-rollcalls.log"
   python3 tools/us_schedule.py --senate-only | tee "$LOG/us-schedule.log" \
     || echo "  [gap] the Senate week ahead stopped early; its gaps are in the store"
-  python3 tools/raw_state.py --push
+  python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
   python3 tools/db_state.py --push
+  [ -z "${RAW_PUSH_FAILED:-}" ] || exit 1
   exit 0
 fi
 
@@ -202,9 +210,40 @@ python3 tools/us_rollcalls.py --congress "$CONGRESS" --budget-seconds 2700 "${SE
   | tee "$LOG/us-rollcalls.log" \
   || echo "  [gap] Congress step ended with gaps; what it stored stands"
 
+# Senate roll calls senate.gov did not give (30 October 2026): it refuses
+# the Mini and, since 24 October, challenges GitHub's runners too, so the
+# Senate half above can fail or come back empty. The Congressional Record on
+# govinfo prints every roll call with every senator's vote and answers the
+# Mini (tools/us_senate_record.py). It reads only the days since the last
+# stored Senate vote, and a day whose votes are all held costs two requests,
+# so it runs every week; a 'crec' row is replaced when senate.gov answers.
+# Roll calls of this session still missing after it come from watch.vote's
+# public API (31 October 2026; 'watchvote' rows, replaced the same way).
+python3 tools/us_senate_record.py --budget-seconds "$(bash tools/collector_budget.sh 900 "$SECONDS")" \
+  | tee "$LOG/us-senate-record.log" \
+  || echo "  [gap] the Senate's votes from the Congressional Record ended with gaps; what it stored stands"
+
+# What an amendment vote is ON (19 October 2026, tools/amendment_text.py,
+# src/amendtext_us.py): each amendment's stated purpose and its text in the
+# Congressional Record (Congress.gov API, the repo's congress_api_key), and the
+# Rules Committee's summary of each amendment of an en bloc; a tier-1 term in
+# the stated purpose adds its areas to the vote (amendment_text, own_areas).
+# After the collector, because it re-applies every cached match its upsert
+# reset. At most 10 minutes; the rest wait a week. Its failure is a [gap]
+# line, never the run's.
+r=0
+python3 tools/amendment_text.py --cc us --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+fi
+
 # The week ahead, after the bills (its rows join us_bills for areas) and
 # before the edition that prints it. Non-zero means a gap, recorded in the
-# store and said in the edition; it never stops the week's edition.
+# store and said in the edition; it never stops the week's edition. Since 20
+# October 2026 it also dates the House floor items by the Majority Leader's
+# weekly schedule, reads the Clerk's next sitting and, from govinfo's
+# Congressional Record, the Senate's next sitting and program (answers the
+# Mini, unlike senate.gov): four or five requests more.
 python3 tools/us_schedule.py "${SENATE_ARGS[@]}" | tee "$LOG/us-schedule.log" \
   || echo "  [gap] the week ahead stopped early; the edition says what it has"
 
@@ -309,8 +348,8 @@ python3 tools/regional_agenda.py us --budget-seconds "$RA_BUDGET" | tee "$LOG/us
 
 # The Congressional Record (phase 3a, 9 October 2026): floor speeches on our
 # ground, before the judge (which scores them) and the edition (its Floor
-# debate section). Keyed: without CONGRESS_API_KEY it is one [gap] line and
-# the edition says what it already holds. The 119th Congress's backfill is
+# debate section). Keyed when CONGRESS_API_KEY is set; without it (the Mini has none)
+# the days come from GovInfo's keyless CREC sitemap (21 October 2026). The 119th Congress's backfill is
 # about 20,000 granule pages at three or four a second, some 95 minutes; it
 # drains newest first, so recent weeks are read first and the rest arrive
 # over the following weeks.
@@ -356,6 +395,16 @@ if [ "$JUDGE" = "on" ]; then
     || echo "  [gap] the judge left items unscored; they are retried next run"
 fi
 
+# The districts (tools/pull_us_seat_results.py, 29 October 2026; the
+# Constituencies pages, src/us_constituencies.py): the House Clerk's member
+# file and congress-legislators' current terms (two requests; the historical
+# file only while the store has none of it), and each FEC "Federal Elections"
+# cycle once, when the FEC publishes it (one index read a run while a cycle is
+# missing; www.fec.gov's Crawl-delay of 10 is honoured). A refused source is a
+# [gap]; stored rows stand.
+python3 tools/pull_us_seat_results.py | tee "$LOG/us-seats.log" \
+  || echo "  [gap] us-seats: not fully read; last run's rows kept"
+
 # The 5CA sheets (tools/us_5ca.py, data/5ca/us-5ca-*.csv): offline, from the
 # store just collected, seconds to run, as prov_5ca.py runs in the provinces
 # weekly. They place members only from SIGNED readings in config/us_stance.yaml;
@@ -363,15 +412,50 @@ fi
 python3 tools/us_5ca.py --all | tee "$LOG/us-5ca.log" \
   || echo "  [gap] the 5CA sheets failed; last week's stand"
 
-# The vote tracker and member profiles (tools/make_us_votes.py ->
-# partner_site/us-votes.html and docs/us-votes.html): offline, from the same
-# store, seconds, AFTER the 5CA step because profiles show 5CA placements and
-# both read config/us_stance.yaml the same way. Directions only from SIGNED
-# readings; with none signed the page shows the record and labels nobody.
-# The page is committed with this run; the partner site ships it at its next
-# deploy (Monday publish's Deploy tracker deploys the committed partner_site/).
-python3 tools/make_us_votes.py | tee "$LOG/us-votes.log" \
-  || echo "  [gap] the US vote tracker failed to build; last week's page stands"
+# House Members' financial disclosures (tools/member_intel.py us,
+# src/us_disclosures.py; Chris's decision of 20 October 2026): the Clerk's
+# bulk index, then each sitting Member's latest annual report PDF not read
+# before, within the budget (the rest next week, a [gap] line). The Member's
+# own entries only (SP, DC and JT rows dropped); PDFs never archived. The
+# Senate's eFD is not read (terms accepted each session). Before the vote
+# tracker, which shows them with the 5 U.S.C. 13107(c) notice. Since 20
+# October 2026 also every committee and subcommittee seat (congress-legislators,
+# two requests) into mi_groups ('us-committees').
+US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
+  python3 tools/member_intel.py us | tee "$LOG/us-member-intel.log" \
+  || echo "  [gap] member-intel: us not fully read; last run's rows kept"
+
+# Elections (tools/us_elections.py, 29 October 2026; the edition's Elections
+# page, src/us_elections_page.py): the House Clerk's vacancies page (each
+# vacancy, its special election and successor) and congress-legislators'
+# sitting members (the Senate seats up, appointees' special elections), two
+# requests, and the general-election dates in config/us_elections.yaml. A
+# refused source is a [gap] line; its stored rows stand.
+python3 tools/us_elections.py | tee "$LOG/us-elections.log" \
+  || echo "  [gap] us-elections: not fully read; last run's rows kept"
+
+# Length of service (tools/member_service.py, src/member_service.py, 21 October
+# 2026): every term in Congress of each sitting member from congress-legislators
+# (one request, weekly), before the member pages read it. A failure is a [gap]
+# line; last run's rows stand.
+python3 tools/member_service.py us | tee "$LOG/us-member-service.log" \
+  || echo "  [gap] member-service: us not fully read; last run's rows kept"
+
+# The vote page (partner_site/us-votes.html) is no longer built here (23 October 2026: Chris, 'Move them onto the shared template'):
+# tools/make_country_votes.py writes it on the shared template
+# (src/older_vote_pages.py) at every deploy (jobs/deploy-tracker.sh) and in the
+# Sunday editions-session-judge job. tools/make_us_votes.py and the docs/ copy
+# are gone.
+
+# The Ministers page (tools/pull_us_ministers.py, 29 October 2026;
+# src/us_ministers.py): the President and Vice President and each chamber's
+# party leadership from congress-legislators, and the White House's Cabinet
+# page (names and titles only), three requests. With CONGRESS_API_KEY the
+# Cabinet's Senate confirmation dates from Congress.gov's nominations (the
+# hook; no key yet on the Mini, 29 October 2026: one line, not a gap). A
+# refused source is a [gap] that keeps the stored rows and marks nobody gone.
+python3 tools/pull_us_ministers.py | tee "$LOG/us-ministers.log" \
+  || echo "  [gap] us-ministers: not fully read; last run's rows kept"
 
 TODAY=$(date +%Y-%m-%d)
 # Government consultations and publications (tools/gov_docs_step.sh,
@@ -380,6 +464,18 @@ TODAY=$(date +%Y-%m-%d)
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh us
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh us
+# The shared agenda (tools/country_agenda.py us, src/agendas/us.py, 19 October
+# 2026): maps what tools/us_schedule.py (and GitHub's Senate half) stored into country_agenda, the
+# countdown layout's sitting-days line and This week / Further afield tables.
+# After that step, before the edition. A failure is a [gap]; the edition
+# renders from the last run.
+python3 tools/country_agenda.py us | tee "$LOG/us-agenda.log" \
+  || echo "  [gap] the shared agenda step failed for us"
 if git ls-files --error-unmatch "editions/us-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/us_monitor.py --edition | tee "$LOG/us-monitor.log" \
@@ -388,8 +484,25 @@ else
   python3 tools/us_monitor.py --edition --dm | tee "$LOG/us-monitor.log" \
     || echo "  [gap] the edition or its DM failed"
 fi
+# Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
+# October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
+# bill (this edition's own bill table, src/country_briefs.own_bills), NOT
+# READY until its direction is confirmed in config/us_stance.yaml; unedited
+# briefs are refreshed. Offline, from the store as it stands; sends nothing.
+# A failure is a [gap] line and never costs the store.
+python3 tools/country_briefs.py --cc us \
+  || echo "  [gap] country-briefs failed for us; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, after the edition, from the store as it stands; sends nothing, no
+# social clips. A failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc us \
+  || echo "  [gap] debate packs failed for us; last week's packs stand"
 
 # The raw archive before the store: a store citing payloads the archive
 # lacks is the worse failure. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

@@ -1,6 +1,6 @@
 # Quotes: Topical Questions (2026-09-09)
 
-*Whole sentences, on topic, linked to the paragraph in Hansard. UNCONFIRMED: speakers the stance pass read as with us; confirm in checklist.md and run --apply.*
+*Whole sentences, on topic, linked to the paragraph in Hansard. Speakers confirmed onside in checklist.md.*
 
 ## Joy Morrissey (Con, Beaconsfield)
 

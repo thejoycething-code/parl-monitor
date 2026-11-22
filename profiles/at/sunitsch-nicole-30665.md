@@ -1,6 +1,6 @@
 # Sunitsch Nicole
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6 Steiermark (St)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -52,11 +63,36 @@ The latest 20:
 | 30 Sep 2025 | [Entwicklung der Suizidrate in österreichischen Justizanstalten - Maßnahmen zur Suizidprävention - beantwortet durch 2978/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3480) | XXVIII/J/3480 | named on the item (Schriftliche Anfrage) | assisted dying |
 | 17 Jun 2025 | [Rascher Ausbau von Eltern-Kind-Kuren für Alleinerziehende - beantwortet durch 2086/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2635) | XXVIII/J/2635 | named on the item (Schriftliche Anfrage) | marriage and family |
 
-## Committees and groups (8)
+## Committees and groups (12)
 
 - **Committees:** **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); **Justizausschuss (Schriftführerin, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Arbeit und Soziales (Ersatzmitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Sportausschuss (Mitglied, since 26 February 2025); Tourismusausschuss (Mitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Belgien, Niederlande, Luxemburg (Mitglied); Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Kroatien (Mitglied); Parlamentarische Gruppe Österreich-Ukraine (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (15)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2024 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2026 |  | 3 (von 4.001 bis 8.000 Euro) | 2026-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 voraussichtlich (von 4.001 bis 8.000 Euro) für 2025 |  | 3 voraussichtlich (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Leoben | Mitglied der Bezirksparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Leoben | Mitglied des Bezirksparteivorstands (ab 09.12.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ St. Michael in der Obersteiermark | Ortsparteiobfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Steiermark | Mitglied der erweiterten Landesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Volkshaus | Rechnungsprüferin (bis 18.04.2025) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Buchautorin | Buchautorin | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde St. Michael in der Obersteiermark | Gemeinderätin und Fraktionsvorsitzende FPÖ (bis 18.04.2025) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde St. Michael in der Obersteiermark | Obfrau Prüfungsausschuss (bis 18.04.2025) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Generaldirektion Wien | Justizwachebeamtin - Ausbildungsstelle (01.04.2025 - 30.04.2025) | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Generaldirektion Wien - JA Leoben | Justizwachebeamtin (01.12.2024 - 31.03.2025) | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Generaldirektion Wien - JA Leoben | Justizwachebeamtin - Ausbildungsstelle - Ausbildungsleiterin (01.12.2024 - 31.03.2025) | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Marktgemeinde St. Michael in der Obersteiermark | Bürgermeisterin (ab 22.04.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 10 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # SOGAMOSO ALFONSO INGRID MARLEN
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CONSERVADOR; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOYACÁ
@@ -14,6 +14,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 25 Aug 2026 | LEY LOS PADRES EDUCAN | camara/2026/273 | author | parental rights and education, **watched** |
 | 3 Sep 2025 | LEY CONTRA EL GROOMING | camara/2025/306 | author | parental rights and education, free speech and civil liberties, prostitution and trafficking |
 | 30 Jul 2025 | PAZ OCCIDENTE DE BOYACA | camara/2025/133 | author | religious freedom |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión Legal Acreditación Documental (Integrante); Comisión Sexta (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

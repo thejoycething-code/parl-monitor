@@ -1,6 +1,6 @@
 # Morelos Rodríguez Carlos
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** PT; latest seen in the member list
 - **Constituency or region:** Chiapas, Dtto. 1
@@ -9,21 +9,27 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 ## Length of service
 
 - **Terms in the source:** legislature 66, PT (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the legislatures the store has read from SITL only; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 3 September 2024, last 6 October 2026).
+- Recorded at votes in the store: PT (first 3 September 2024, last 21 October 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (11)
 
-Recorded positions (10): “A favor” 10.
-By area (every vote): sex-based rights: “A favor” 8; prostitution and trafficking: “A favor” 2.
+Recorded positions (11): “A favor” 11.
+By area (every vote): sex-based rights: “A favor” 8; prostitution and trafficking: “A favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | A favor | PT (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 17 Feb 2026 | A favor | PT (at the vote) | [DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 64 QUÁTER Y 64 QUINTUS DE LA LEY GENERAL DE RESPONSABILIDADES ADMINISTRATIVAS, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=225) | prostitution and trafficking, tier 2 |
 | 17 Feb 2026 | A favor | PT (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL, EN MATERIA DE DELITO DE ACOSO SEXUAL Y DE ACECH…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=221) | prostitution and trafficking, tier 2 |
 | 2 Dec 2025 | A favor | PT (at the vote) | [DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE L…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=200) | sex-based rights, tier 1 |

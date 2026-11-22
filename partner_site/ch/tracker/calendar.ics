@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:ch-row-4f46fd1a0d-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Chamber business\, grosser rat
+URL:https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-74297e7509-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Postulat FDP-Fraktion «Chancen der Individualbesteuerung für eine liberale Steuerreform nutzen»
+CATEGORIES:Marriage family
+DESCRIPTION:Motion\, landrat
+URL:https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-3839092168-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn
+CATEGORIES:Sex based rights\,Parental rights education
+DESCRIPTION:Chamber business\, landrat\; also on the agenda: verbindlicher deutscherwerb für eltern schulpflichtiger kinder und einschränkung des
+URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=059a45326f0049909c4044f08e238013
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-aaabdda814-20261123@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Date: Lernen aus Femiziden: standardisiertes\, indikatorengestütztes Monitoring und interdisziplinäre Reviews
+CATEGORIES:Assisted dying\,Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:A Bern cantonal item on monitoring femicides is violence prevention policy that matched on a loose term and touches sex-based rights only at the edges.
+URL:https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.html?guid=c65135376a4343ff9cc3deef915ba552
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-d67043b8ca-20261130@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Big date: Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen
+CATEGORIES:Assisted dying
+DESCRIPTION:The St Gallen cantonal parliament takes a bill stage on creating a legal basis for permitting assisted suicide\, which goes to the question of whether and how assisted dying is regulated.
+URL:https://www.ratsinfo.sg.ch/sessionen/110
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-5600d2c839-20261130@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Date: Kostenexplosion bei schulergänzender Kinderbetreuung - Überforderung kleiner Schulgemeinden?
+CATEGORIES:Marriage family
+DESCRIPTION:A St Gallen cantonal question on rising after-school childcare costs for small municipalities is local funding background\, with no family policy principle at stake.
+URL:https://www.ratsinfo.sg.ch/sessionen/110
+END:VEVENT
+END:VCALENDAR

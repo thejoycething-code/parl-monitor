@@ -1,9 +1,38 @@
 {
  "cc": "co",
  "held": {},
- "moves": [],
+ "moves": [
+  {
+   "areas": [
+    1,
+    8
+   ],
+   "cc": "co",
+   "date": "2026-11-05",
+   "key": "senado/2026/158",
+   "new": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+   "old": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+   "title": "POR MEDIO DE LA CUAL SE PROTEGE Y REGULA LA OBJECIÓN DE CONCIENCIA PARA PROFESIONALES DEL SECTOR SALUD Y SE DICTAN OTRAS DISPOSICIONES",
+   "url": "https://leyes.senado.gov.co/api/get_detalle_pdly.php?id=10081"
+  },
+  {
+   "areas": [
+    1
+   ],
+   "cc": "co",
+   "date": "2026-11-12",
+   "key": "camara/2026/53",
+   "new": "Retirado",
+   "old": "Trámite en Comisión",
+   "title": "PROTECCIÓN DE LA VIDA DESDE LA FECUNDACIÓN",
+   "url": "https://www.camara.gov.co/proteccion-de-la-vida-desde-la-fecundacion/"
+  }
+ ],
  "seeded": "2026-10-11",
- "sent": {},
+ "sent": {
+  "co|moved|camara/2026/53|Trámite en Comisión → Retirado": "2026-11-12",
+  "co|moved|senado/2026/158|PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO → PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO": "2026-11-05"
+ },
  "status": {
   "camara/2026/114": "Trámite en Comisión",
   "camara/2026/215": "Trámite en Comisión",
@@ -11,9 +40,9 @@
   "camara/2026/361": "Trámite en Comisión",
   "camara/2026/367": "Trámite en Comisión",
   "camara/2026/52": "Retirado",
-  "camara/2026/53": "Trámite en Comisión",
+  "camara/2026/53": "Retirado",
   "senado/2026/156": "ARCHIVADO POR RETIRO DEL AUTOR",
-  "senado/2026/158": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "senado/2026/158": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
   "senado/2026/211": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO"
  }
 }

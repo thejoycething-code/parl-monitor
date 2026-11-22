@@ -21,13 +21,24 @@ WHAT A SPEECH IS. Everything one member said in one debate section:
 speech_key '<record>/<dbsect_N>/<memberCode>'. The label the record prints
 before each utterance ('Deputy Mary Lou McDonald', 'Minister for Health
 (Deputy Jennifer Carroll MacNeill)') is struck, and an office label is kept
-as `role`. Utterances with no memberCode (committee witnesses, the clerk)
-are nobody's and are not stored: committee HEARINGS are an open question
-(docs/ireland-scope.md). Oral PQ sections (debateType 'question', the
+as `role`. Utterances with no memberCode are never a member's speech.
+Oral PQ sections (debateType 'question', the
 Priority and Other Questions exchanges) are skipped: tools/ie_questions.py
 holds them, with the answer kept to one line. Leaders' Questions, Questions
 on Policy or Legislation, Topical Issues and Commencement Matters are
 debate here, not PQs, and are read.
+
+COMMITTEE WITNESSES (28 October 2026; Chris: "collect, internal use
+only", as for Canada's committees). In a committee record an utterance with
+no memberCode and a person's name for its label ('Dr. Andrew O'Regan') is a
+witness; the clerk, the chair and collective labels are not (NOT_A_WITNESS).
+All one witness said in one section is one row in ie_testimony, classified
+by the same rule as a member's speech (classify_speech). A witness is never
+a member: never in ie_speeches, never judged, never scored, never on a
+member's record, an edition or the staff site. The record prints the name
+only, never the organisation, so none is stored. Witnesses have their own
+feed in ie_windows ('testimony-committee'): committee weeks read before 28
+October are read again for them, within the budget, newest first.
 
 THE BILL, BY ID. A section's bill is the bill whose record lists that debate
 section (ie_bill_debates, the join tools/ie_rollcalls.py uses for
@@ -63,8 +74,8 @@ edition needs before the old ones. A stopped week is read again whole.
 RAW ARCHIVE. Not archived: the backfill is about 600 MB of JSON, every
 byte of it re-fetchable from the same URL (as for tools/ie_questions.py).
 
-Separation guarantee: writes ie_speeches, ie_windows (feeds 'debates-house'
-and 'debates-committee'), the shared gaps table and its own source_runs
+Separation guarantee: writes ie_speeches, ie_testimony, ie_windows (feeds
+'debates-house', 'debates-committee' and 'testimony-committee'), the shared gaps table and its own source_runs
 heartbeat ('IE debates'). ONE WRITER AT A TIME on the store.
 """
 
@@ -98,6 +109,7 @@ EXCERPT = 400
 HIDDEN_AREAS = roll.HIDDEN_AREAS
 SKIP_TYPES = frozenset({"question"})   # oral PQ exchanges: tools/ie_questions.py
 KINDS = (("debates-house", "house"), ("debates-committee", "committee"))
+WITNESS_FEED = "testimony-committee"
 WEB = "https://www.oireachtas.ie/en/debates/debate/{0}/{1}/{2}/"
 # The label before each utterance: an office with the member's name in
 # brackets, or 'Deputy X' / 'Senator X' (X being the speaker's showAs).
@@ -106,6 +118,13 @@ OFFICE_LABEL = re.compile(r"^\s*([^()\n]{3,200}?\((?:Deputy|Senator) [^)]{2,80}\
 CHAIR_LABEL = re.compile(r"^\s*((?:An |The )?(?:Taoiseach|Tánaiste|Ceann Comhairle|Leas-Cheann Comhairle|"
                          r"Cathaoirleach|Leas-Chathaoirleach|Cathaoirleach Gníomhach|Chairman|"
                          r"Chairperson|Acting Chairperson|Acting Chairman))\b\s*")
+
+
+# Labels with no memberCode that are not a witness: the committee's staff,
+# the chair printed without a member, and the collective ones.
+NOT_A_WITNESS = re.compile(r"^(?:An |The |A )?(?:Clerk|Committee Clerk|Secretary|Interpreter|"
+                           r"Members?|Witness(?:es)?|Deputies|Senators|Chair|Chairman|Chairperson|"
+                           r"Cathaoirleach|Leas-Chathaoirleach|Vice Chair(?:man|person)?)\b", re.I)
 
 
 def record_path(uri):
@@ -187,6 +206,45 @@ def speeches_in(rec):
                 "section_bill": bill_key_from_uri((ds.get("bill") or {}).get("uri")),
                 "member_code": code, "speaker": m["speaker"], "role": m["role"],
                 "text": text, "words": len(text.split()), "turns": len(m["parts"]),
+                "url": section_url(r, date, ds.get("debateSectionId")),
+            }
+
+
+def testimony_in(rec):
+    """Every committee witness's evidence in every section of one committee
+    record: all one witness said in one section, as speeches_in folds a
+    member's. A plenary record has none."""
+    r = rec.get("debateRecord") or rec
+    house = r.get("house") or {}
+    if not (house.get("chamberType") == "committee" or house.get("committeeCode")):
+        return
+    date = r.get("date")
+    for s in r.get("debateSections") or []:
+        ds = s.get("debateSection") or {}
+        if (ds.get("debateType") or "") in SKIP_TYPES:
+            continue
+        by_name, order = {}, []
+        for t in ds.get("text") or []:
+            if t.get("textType") != "speech":
+                continue
+            sp = t.get("speaker") or {}
+            name = " ".join((sp.get("showAs") or "").split())
+            if sp.get("memberCode") or not name or NOT_A_WITNESS.match(name):
+                continue
+            _role, body = strip_label(t.get("text"), name)
+            if name not in by_name:
+                by_name[name] = []
+                order.append(name)
+            by_name[name].append(body)
+        for name in order:
+            text = "\n".join(p for p in by_name[name] if p)
+            yield {
+                "record_uri": r.get("uri"), "date": date, "committee": house.get("showAs"),
+                "section": ds.get("debateSectionId"), "title": ds.get("showAs"),
+                "debate_type": ds.get("debateType"),
+                "section_bill": bill_key_from_uri((ds.get("bill") or {}).get("uri")),
+                "witness": name, "text": text, "words": len(text.split()),
+                "turns": len(by_name[name]),
                 "url": section_url(r, date, ds.get("debateSectionId")),
             }
 
@@ -306,6 +364,36 @@ def store_speech(conn, sp, cls, party, today):
     return key
 
 
+def store_testimony(conn, w, cls, today):
+    own, areas, source, terms, tier, excerpt = cls
+    key = "{0}/{1}/witness/{2}".format(record_path(w["record_uri"]), w["section"], w["witness"])
+    conn.execute(
+        "INSERT INTO ie_testimony (testimony_key, date, committee, debate_uri, debate_section, "
+        "section_title, debate_type, witness, words, turns, bill_key, own_areas, areas, areas_from, "
+        "matched_terms, tier, excerpt, url, first_seen, last_seen) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
+        "ON CONFLICT(testimony_key) DO UPDATE SET date=excluded.date, "
+        "committee=excluded.committee, section_title=excluded.section_title, "
+        "debate_type=excluded.debate_type, words=excluded.words, turns=excluded.turns, "
+        "bill_key=excluded.bill_key, own_areas=excluded.own_areas, areas=excluded.areas, "
+        "areas_from=excluded.areas_from, matched_terms=excluded.matched_terms, tier=excluded.tier, "
+        "excerpt=excluded.excerpt, url=excluded.url, last_seen=excluded.last_seen",
+        (key, w["date"], w["committee"], w["record_uri"], w["section"], w["title"],
+         w["debate_type"], w["witness"], w["words"], w["turns"], w.get("bill_key"),
+         ie_store.dumps(own), ie_store.dumps(areas), source, ie_store.dumps(terms), tier, excerpt,
+         w["url"], today, today))
+    return key
+
+
+def due_weeks(conn, feed, kind, since, today, testimony=True):
+    """A kind's due weeks, newest first. A committee week is due for its
+    members' speeches or for its witnesses: one read serves both."""
+    weeks = set(ie_store.due_weeks(conn, feed, since, today, REREAD_DAYS))
+    if kind == "committee" and testimony:
+        weeks |= set(ie_store.due_weeks(conn, WITNESS_FEED, since, today, REREAD_DAYS))
+    return sorted(weeks, reverse=True)
+
+
 def fetch_week(client, kind, week_of, budget=None):
     """Every debate record of one kind ('house' / 'committee') in one week.
     Returns (records, complete)."""
@@ -330,7 +418,8 @@ def fetch_week(client, kind, week_of, budget=None):
 
 def pull(conn, client, today, since=roll.DAIL_START, committees=True, tax=None, wl=None,
          budget=None, log=print):
-    """Returns (weeks read, speeches read, stored on our ground, gaps)."""
+    """Returns (weeks read, speeches read, stored on our ground, gaps).
+    Witnesses are counted apart, in ie_windows ('testimony-committee')."""
     tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
     wl = wl if wl is not None else roll.empty_watchlist()
     parties = roll.PartyBook(conn)
@@ -340,7 +429,8 @@ def pull(conn, client, today, since=roll.DAIL_START, committees=True, tax=None, 
     for feed, kind in KINDS:
         if kind == "committee" and not committees:
             continue
-        weeks = ie_store.due_weeks(conn, feed, since, today, REREAD_DAYS)
+        weeks = due_weeks(conn, feed, kind, since, today)
+        feeds = (feed, WITNESS_FEED) if kind == "committee" else (feed,)
         for done, week in enumerate(weeks):
             if budget is not None and budget.exhausted():
                 log("  " + budget.disclose("{0} weeks ({1} still due)".format(
@@ -351,7 +441,8 @@ def pull(conn, client, today, since=roll.DAIL_START, committees=True, tax=None, 
                 recs, complete = fetch_week(client, kind, week, budget)
             except (FetchError, ValueError) as exc:
                 roll._gap(conn, today, "{0} week of {1}: {2}".format(feed, week, str(exc)[:200]))
-                ie_store.record_week(conn, feed, week, "gap", 0, 0, 0, {}, today)
+                for f in feeds:
+                    ie_store.record_week(conn, f, week, "gap", 0, 0, 0, {}, today)
                 conn.commit()
                 log("  [gap] {0} week of {1}: {2}".format(feed, week, str(exc)[:70]))
                 gaps += 1
@@ -359,15 +450,17 @@ def pull(conn, client, today, since=roll.DAIL_START, committees=True, tax=None, 
             if not complete:
                 log("  " + budget.disclose("{0} pages (week of {1}, read again next run)".format(
                     feed, week), len(recs)))
-                ie_store.record_week(conn, feed, week, "partial", len(recs), 0, 0, {}, today)
+                for f in feeds:
+                    ie_store.record_week(conn, f, week, "partial", len(recs), 0, 0, {}, today)
                 conn.commit()
                 stopped = True
                 break
-            read = stored = 0
-            by_area = {}
+            read = stored = heard = kept = 0
+            by_area, w_area = {}, {}
             for rec in recs:
                 try:
                     speeches = list(speeches_in(rec))
+                    witnesses = list(testimony_in(rec)) if kind == "committee" else []
                 except (KeyError, TypeError, ValueError, AttributeError) as exc:
                     roll._gap(conn, today, "{0} record unreadable: {1}".format(feed, exc))
                     gaps += 1
@@ -384,7 +477,20 @@ def pull(conn, client, today, since=roll.DAIL_START, committees=True, tax=None, 
                     stored += 1
                     for a in cls[1]:
                         by_area[a] = by_area.get(a, 0) + 1
+                for w in witnesses:
+                    heard += 1
+                    w["bill_key"] = bills.key(w["record_uri"], w["section"], w["section_bill"])
+                    cls = classify_speech(tax, wl, w, bills)
+                    if not roll.on_our_ground(cls[1]):
+                        continue
+                    store_testimony(conn, w, cls, today)
+                    kept += 1
+                    for a in cls[1]:
+                        w_area[a] = w_area.get(a, 0) + 1
             ie_store.record_week(conn, feed, week, "read", len(recs), read, stored, by_area, today)
+            if kind == "committee":
+                ie_store.record_week(conn, WITNESS_FEED, week, "read", len(recs), heard, kept,
+                                     w_area, today)
             conn.commit()
             weeks_read += 1
             total += read
@@ -402,16 +508,17 @@ def reclassify(conn, tax=None, log=print):
     tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
     bills = Bills(conn, tax, roll.empty_watchlist())
     changed = 0
-    for key, bkey, source, areas in conn.execute(
-            "SELECT speech_key, bill_key, areas_from, areas FROM ie_speeches "
-            "WHERE areas_from IN ('bill', 'watch')").fetchall():
-        lent, how = bills.lends(bkey)
-        new = ie_store.dumps(lent if how else [])
-        changed += new != (areas or "[]")
-        conn.execute("UPDATE ie_speeches SET areas=?, areas_from=? WHERE speech_key=?",
-                     (new, how, key))
+    for table, pk in (("ie_speeches", "speech_key"), ("ie_testimony", "testimony_key")):
+        for key, bkey, source, areas in conn.execute(
+                "SELECT {0}, bill_key, areas_from, areas FROM {1} "
+                "WHERE areas_from IN ('bill', 'watch')".format(pk, table)).fetchall():
+            lent, how = bills.lends(bkey)
+            new = ie_store.dumps(lent if how else [])
+            changed += new != (areas or "[]")
+            conn.execute("UPDATE {0} SET areas=?, areas_from=? WHERE {1}=?".format(table, pk),
+                         (new, how, key))
     conn.commit()
-    log("ie-debates: reclassified; {0} lent speech(es) changed area".format(changed))
+    log("ie-debates: reclassified; {0} lent speech(es) or testimony changed area".format(changed))
     return changed
 
 
@@ -426,6 +533,11 @@ def summary(conn, log=print):
             n("SELECT COUNT(*) FROM ie_windows WHERE feed LIKE 'debates-%' AND status='read'"),
             n("SELECT COALESCE(SUM(items),0) FROM ie_windows WHERE feed LIKE 'debates-%' "
               "AND status='read'")))
+    log("  witnesses (internal only): {0} testimony row(s) on our ground from {1} witness(es); "
+        "{2} committee week(s) read for them".format(
+            n("SELECT COUNT(*) FROM ie_testimony"),
+            n("SELECT COUNT(DISTINCT witness) FROM ie_testimony"),
+            n("SELECT COUNT(*) FROM ie_windows WHERE feed='{0}' AND status='read'".format(WITNESS_FEED))))
 
 
 def main():
@@ -446,8 +558,10 @@ def main():
         summary(conn)
         return 0
     if args.dry_run:
-        for feed, _kind in KINDS:
-            weeks = ie_store.due_weeks(conn, feed, args.since, today, REREAD_DAYS)
+        for feed, kind in KINDS:
+            if kind == "committee" and args.no_committees:
+                continue
+            weeks = due_weeks(conn, feed, kind, args.since, today)
             print("ie-debates: {0}: {1} week(s) due, newest {2}, oldest {3}. Nothing fetched.".format(
                 feed, len(weeks), weeks[0] if weeks else "-", weeks[-1] if weeks else "-"))
         return 0

@@ -473,10 +473,12 @@ own way; no aggregator was probed.
 and the Provincia autonoma di Trento are read weekly (`tools/it_regions.py`,
 `it_reg_acts`) into a "Regional councils" section of the Italian edition;
 the other sixteen councils are listed there with the reason each is not.
+Lazio and Toscana added 28 October 2026 (their councils' public JSON APIs),
+so six councils are read and fourteen are not.
 
 ### Chamber layer: debates, speeches and questions (parity layer 5, 10 October 2026)
 
-NOT built. The Senate's SPARQL endpoint (questions as osr:SindacatoIspettivo, speeches as osr:Intervento) answered 403 to every query from the laptop and from the Mac Mini on 10 October 2026, simple ones included; the Italy weekly's own Senate position queries were refused the same way in its last run (gaps in its log). Adding queries to a host that is refusing us would make it worse: ask the Senate's open-data office, or wait for the 403s to clear, before building questions or speeches.
+NOT built. The Senate's SPARQL endpoint (questions as osr:SindacatoIspettivo, speeches as osr:Intervento) answered 403 to every query from the laptop and from the Mac Mini on 10 October 2026, simple ones included; the Italy weekly's own Senate position queries were refused the same way in its last run (gaps in its log). Adding queries to a host that is refusing us would make it worse: ask the Senate's open-data office, or wait for the 403s to clear, before building questions or speeches. (22 October 2026: the Senate's webmaster replied that our address was never blocked, their bot control having refused many connections from Google's subnets; keep the rate low. See "The Senate as the primary source again" below.)
 
 ## Waiting on Chris
 
@@ -693,3 +695,128 @@ Reader: `src/gov_doc_sources/it.py` (run by `tools/country_gov_docs.py it`), tes
 **Routes tried**: the official RSS (`/rss/SG`, linked from the home page) is clean XML but carries only the latest issue (19 acts on 16 October), so the 30-day list is used instead; it reaches back 30 days, not the framework's 92, which the weekly cadence covers. Normattiva: no documented open-data API found; its search pages are disallowed and it duplicates the Gazzetta for new acts, so it is not read.
 
 **Live run, 16 October 2026** (`.probe/scratch-it.db`, 28 s): 279 listed in the window (276 Gazzetta acts from 25 issues, 3 ParteciPa consultations), 0 on our ground, 0 gaps. One tier-2 hit only (a Ministry of Economy decree on the state share of the otto per mille, area 8), held back by the precision gate. The three open ParteciPa consultations (Istat public value, biomass heat generators, the air quality directive) are not on our ground. Example rows as parsed: "DECRETO LEGISLATIVO 25 settembre 2026, n. 184: Recepimento della direttiva (UE) 2023/2864 ...", law, Governo (Consiglio dei Ministri), 15 October 2026; "DECRETO 17 settembre 2026: Termini e modalita' per la determinazione del contributo dei comuni italiani di frontiera", regulation, Ministero dell'Economia e delle Finanze.
+
+## Speeches, questions and answers (21 October 2026, parity packages 10 and 11, branch `speeches-questions`)
+
+Built: `tools/it_chamber.py` on the shared chamber layer (`src/chamber_store.py`, tables `it_speeches`, `it_questions`, `it_record_reads`) and `src/pq_answers_it.py`, one step of `jobs/it-weekly.sh` (`tools/chamber_step.sh it`). The Camera only: the Senate's site refuses us (403).
+
+- **Speeches**: the sittings come from dati.camera.it's SPARQL (the votes' `ocd:rif_seduta`; its own debate index, `ocd:discussione`/`ocd:intervento`, stopped at 17 June 2026 when measured), and the text from the stenografico, `www.camera.it/leg19/410?idSeduta=NNNN&tipo=stenografico` (robots.txt allows all). camera.it answers "format json not implemented yet" to a JSON-first Accept, so the pages are asked for as HTML. The record of a sitting is up the same evening (Tuesday 20 October's on the 21st). One speech per contribution, the chair, the secretaries and the House's bracketed reactions left out; question time keeps each question as its own debate.
+- **Questions**: `ocd:aic` of the Camera (the Senate's acts, IRI ending `_S`, share the dataset and the numbers and are left out), written, oral and in-committee interrogazioni and interpellanze, classified on the title and the opening of their own words.
+- **Answers**: the act's sicross page on documenti.camera.it (`testoAtto`, `testoRisposta`, `autoreRisposta`, "Attuale delegato a rispondere"); an oral question answered in the chamber is 'answered' with no text.
+- **Measured live** on a scratch copy of store sha 4432bac27535, 21 October 2026, from 1 September: 25 stenografici read (sittings 706 to 730), 1,401 contributions, **105 speeches on our ground**; 791 Camera questions and interpellations, **75 on our ground**; 38 of those outside the hidden area read for answers, **8 answered** (all 38 read, none unreadable).
+
+## The Senate refusing us (21 October 2026, branch `it-senato-fix`)
+
+Chris: "fix Italy's Senate". The it-weekly of 21 October read 399 Senate votes' positions from
+dati.senato.it/sparql between 09:40 and 09:50 UTC (about 40 requests a minute), then every
+request was refused: HTTP 403 from CloudFront with the Senate's "Pagina non accessibile" page,
+481 times, one [gap] line each, and the atti del Governo query after it. Hours later every path
+of dati.senato.it and www.senato.it, robots.txt included, still answered 403 to our address
+(the laptop and the Mini share one), with our honest User-Agent and with curl's own: an address
+refusal, most likely a rate rule tripped by the burst (runs at 22 to 31 a minute on 10, 12 and
+19 October were never refused). Not bypassed. What changed:
+
+- **Pace:** dati.senato.it at most once every 2.5 s (24 a minute), in the weekly and the daily briefs.
+- **Stop:** three refusals in a row close the Senate's endpoint for the rest of the run, with one
+  [gap] line; the positions loop (either chamber) stops after five failures in a row with one gap.
+- **Openpolis for the Senate:** its open API carries every Senate vote under the Senate's own
+  identifiers (`19-284-89`), with every senator's vote and the bills voted on. While the Senate
+  refuses, new Senate votes and owed positions come from there (`positions_source` 'openpolis';
+  'senato' when the Senate answered). Senators are matched to the Senate's keys by name (registry
+  names such as 'Sebastiano Musumeci' by family name); one that matches no single senator is
+  'SO:<Openpolis ID>'. On 19-232-24 all 190 rows equalled the Senate's own, and on 16 more
+  stored votes drawn at random all 3,045 rows did. Openpolis does not carry every Senate vote
+  (8,089 against the store's 8,400): it leaves out annulled votes and counter-checks (404), and
+  some others (sitting 453, 14 September 2026); those stay owed for the Senate's own endpoint,
+  logged but not a gap.
+- **Live, 21 October 2026, scratch store 952481f70a3a, 900 s, Senate only:** the endpoint was
+  asked 3 times (all 403) and never again; 836 Senate votes' positions (11 December 2024 to
+  12 March 2025, all off our ground: the 77 Senate votes on our ground already had theirs) read
+  from Openpolis, 156,679 rows; 6,088 older votes still owed, about 800 per quarter hour.
+- **Still a gap while the Senate refuses:** the bill readings of both chambers and their TESEO
+  subjects (only the Senate's endpoint has them), the senators list (the stored one is used),
+  the Senate's 'laid' step of an atto del Governo (one request a run, one short gap line).
+
+## The Senate as the primary source again (22 October 2026, branch `it-nl-sources`)
+
+Chris, 22 October 2026 ("Action 1"). **The Senate's webmaster replied** (email to
+cjoyce@citizengo.net, 22 October 2026): our address was **never blocked**; their bot control
+had for a while refused many connections from Google's subnets, which is what we met from
+21 October 09:50 UTC. Their advice: **keep a low request rate** (we do: one request every
+2.5 s at most) and **call from our own public address** (we do: the Mini and the laptop share
+one, not a cloud range). One check on 22 October: `https://dati.senato.it/robots.txt` answered
+303, not 403.
+
+What changed:
+
+- **Order:** the Senate's own open data (dati.senato.it/sparql) is asked first again for
+  everything it carries: the senators, the vote list, each vote's positions, the bill readings
+  of both chambers with TESEO, the atti del Governo, the day sweep's new readings. It always was
+  asked first in code (#329 fell back per request); what changes is how little a refusal costs.
+- **Pace:** unchanged, at most one request every 2.5 s, and now applied by
+  `tools/it_rollcalls.sparql` itself, so the daily briefs and the day sweep are paced too.
+- **Stop at the first refusal** (was three in a row): `SENATO_REFUSALS_TO_STOP = 1`. The gate
+  also closes `dati.senato.it` in `src/http`'s breaker, so the run's other Senate readers and,
+  in a Mini job (`PM_HOST_BREAKER`), the job's later steps send it nothing more. One [gap] line.
+- **Openpolis only after a refusal**, as before (`positions_source` 'openpolis'; 'senato' when
+  the Senate answered). The flags "while the Senate refuses" above describe that fallback; the
+  Senate is not treated as refusing by default anywhere (no stored flag, no job switch).
+
+## Constituencies page, 29 October 2026 (branch `it-constituencies`)
+
+`/it/constituencies.html` and `/it/constituencies/<chamber>-<collegio>.html`
+(221 collegio pages), the UK's Constituencies page (src/constituencies.py)
+for the Italy edition, as Australia's (#524) and Brazil's (#536): the same
+styles, hemicycle, side panel and table, drawn by `src/it_constituencies.py`
+and linked in the sidebar wherever the file exists (`country_site._has`).
+Chris asked on 29 October 2026 to "fill all gaps we can".
+
+**The Rosatellum, said on every page.** Law 165/2017, as cut to 400 deputies
+and 200 senators (Constitutional Law 1/2020) and redrawn by Legislative
+Decree 177/2020: 147 Camera and 74 Senato seats are single-member collegi
+uninominali, first past the post; 245 and 122 go to lists by PR in collegi
+plurinominali; 8 and 4 abroad. One vote counts for both, so each candidate is
+shown with the lists backing them and coloured by coalition
+(`src/it_parties.py`), and each collegio page also shows the list result of
+its collegio plurinominale. A Camera / Senato switch, area tabs (Nord-ovest,
+Nord-est, Centro, Sud, Isole), Coalition or Margin colouring.
+
+**One election on these lines.** The collegi date from the 2020 redraw; 25
+September 2022 is the only election held on them, so there is no seat
+history, and the pages say so. The 2018 zips are on the same server, but on
+the old 232 / 116 collegi; they are not matched to these and not read.
+
+**Boundaries** `data/geo/it-camera.geojson` (312 KB, 147) and
+`it-senato.geojson` (221 KB, 74), from ISTAT's Basi geografiche dei collegi
+elettorali 2020 (www.istat.it/storage/Basi Geografiche 2022/
+Collegi_Elettorali_BasiGeografiche.zip, 90 MB; robots.txt has no rules; CC BY
+4.0) by `tools/fetch_boundaries.py --it`: the pure-Python reader, the
+topology-aware simplification at 450 m in ISTAT's own UTM 32N metres, then a
+pure-Python inverse transverse Mercator. Run by hand from the Mini.
+
+**Collector** `tools/pull_it_seat_results.py` (logic in
+`src/it_seat_results.py`), an Italy weekly step after the debate packs, and
+an `--if-empty` line in jobs/deploy-tracker.sh. Two zips, about 1.2 MB each,
+from dait.interno.gov.it/documenti/opendata/{camera,senato}/
+{camera,senato}-20220925.zip (the Eligendo archive's open-data page,
+elezionistorico.interno.gov.it/eligendo/opendata.php, lists them and
+redirects there; the live results site elezioni.interno.gov.it refused us
+with a 403 and is not used; dati.gov.it refused robots.txt with a 403 and is
+not used). Read once; later runs only re-stamp `it_seat_events`. Measured on
+the Mini, 29 October 2026: both chambers in under 10 s.
+
+| Read | Camera | Senato |
+|---|---|---|
+| collegi uninominali | 147 (121 centre-right, 12 centre-left, 10 M5S, 2 SVP-PATT, 1 Valdostan autonomists, 1 Sud chiama Nord) | 74 (59, 7, 5, 2 SVP-PATT, 1 Sud chiama Nord) |
+| candidate rows | 1,310 | 693 |
+| list seats flagged elected | 244 of 245 (one M5S seat is not flagged in the file) | 122 of 122 |
+
+Valle d'Aosta (both chambers) and Trentino-Alto Adige's six Senate collegi
+come from their own files (one candidate, one mark). Not shown: the Estero
+constituency (xlsx at national level only, no collegi) and Trentino-Alto
+Adige's seventh senator. Only the candidate's name, lists, votes and outcome
+are stored, never the birth date, birthplace or sex the files carry. A
+winner links to their profile where one member of that chamber in
+`it_members` has the same name (213 of 221 on the laptop store). The files
+print no licence; the pages credit the Ministero dell'Interno (DAIT) and
+cite CAD art. 52 (public data published without a licence are open data).

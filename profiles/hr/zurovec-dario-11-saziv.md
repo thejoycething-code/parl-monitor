@@ -1,35 +1,49 @@
 # Zurovec, Dario
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
-- **Party:** Dario Zurovec - NL; as listed, not party at the vote, X6
+- **Party:** HPN; as listed, not party at the vote, X6
 - **Constituency or region:** VI. izborna jedinica
 - **Status:** sitting, on the source's current list
 - **Source id:** `zurovec-dario-11-saziv`
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
+- **Terms in the source:** saziv 10, Fokus; saziv 11, HPN (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- Nezavisni: 27 September 2024 to 7 December 2024 (the Sabor's transcripts, seen in debate 4 time(s))
+- Fokus: 16 May 2024 to 10 July 2024 (the Sabor's transcripts, seen in debate 12 time(s))
+- Nezavisni: 20 September 2024 to 7 December 2024 (the Sabor's transcripts, seen in debate 6 time(s))
 - Dario Zurovec - NL: 11 February 2025 to 20 August 2026 (the Sabor's transcripts, seen in debate 22 time(s))
 
 ## Votes on our ground (5)
 
 Recorded positions (5): “for” 4, “against” 1.
 By area (every vote): sex-based rights: “against” 1; parental rights and education: “for” 1; free speech and civil liberties: “for” 1; marriage and family: “for” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Sep 2026 | for | Dario Zurovec - NL (as listed, not at the vote) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
-| 30 Apr 2026 | for | Dario Zurovec - NL (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-obiteljskog-zakona-prvo-citanje-pz-br-244-predlagatelj?t=159616&tid=214348) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · their vote meant: to reject 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) (the record says a Yes here rejects it) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 30 Apr 2026 | for | Dario Zurovec - NL (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-obiteljskog-zakona-prvo-citanje-pz-br-244-predlagatelj?t=159616&tid=214348) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **with us** (confirmed reading) · their vote meant: to reject 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) (the record says a Yes here rejects it) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 27 Mar 2026 | for | Dario Zurovec - NL (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) | marriage and family, tier 2 |
 | 27 Mar 2026 | against | Dario Zurovec - NL (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 6 Mar 2026 | for | Dario Zurovec - NL (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog?t=159362&tid=214304) · their vote meant: passing at second reading the government law that implements the EU European Media Freedom Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
+
+## Committees and groups (75)
+
+- **Committees:** Odbor za lokalnu i područnu (regionalnu) samoupravu (Potpredsjednik); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za pomorstvo, promet i infrastrukturu (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Albanija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Alžir (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Andora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Armenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Austrija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Azerbajdžan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Brazil (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bugarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Češka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Čile (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Danska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Egipat (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Estonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Filipini (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Grčka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Gruzija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indonezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Iran (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Island (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Južna Afrika (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Katar (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kazahstan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kolumbija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kosovo (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kuvajt (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Latvija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Litva (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malta (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Maroko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Moldavija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mongolija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Namibija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Njemačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Paragvaj (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Peru (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Portugal (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Rumunjska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - San Marino (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Sjeverna Makedonija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Šri Lanka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švedska (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Turkmenistan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Turska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Vijetnam (Članovi).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

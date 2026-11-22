@@ -1,28 +1,16 @@
 # Dominican Republic 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 86 readings waiting in `config/do_stance.yaml` (0 proposed, 58 procedural, 28 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-do-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-08, by rules, no AI call. **This list confirms nothing.** It ranks the 86 readings waiting in `config/do_stance.yaml` (0 proposed, 58 procedural, 28 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-do-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc do --confirm cd/22540 cd/22507 cd/21513 cd/21561 cd/22538 cd/22541 cd/22537 cd/22508 cd/22509 cd/21566 cd/22539 cd/22511 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc do --confirm cd/22540 cd/22507 cd/21513 cd/21561 cd/22538 cd/22541 cd/22508 cd/22537 cd/22509 cd/21566 cd/22511 cd/21564 --by 'Christopher Joyce'
 
 ## Top 20
 
-### 1. `cd/22540` Sometida a votación la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo 198, leída por el d
-
-- **Why first (47 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; contested: 48-38; split DXC-ALPAÍS, PRM (36 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-07-20; Cámara de Diputados; Sí 48, No 38
-- **On:** Sesión 042, Votación 020
-- **Area:** abortion, marriage and family
-- **Lobbies:** Sí: PRM 45, DXC-ALPAÍS 1, PLR-PCR 1, PLD 1. No: PRM 35, PRSC 1, DXC-ALPAÍS 1, INDEP 1
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Amendment to article 198 on unauthorised collection and use of personal data; data-protection criminal law with no C)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22540 --by 'Christopher Joyce'`
-
-### 2. `cd/21543` Sometida a votación la propuesta de modificación, leída por el diputado presidente, presentada por la diputada Kinsberly Taveras Duarte.
+### 1. `cd/21543` Sometida a votación la propuesta de modificación, leída por el diputado presidente, presentada por la diputada Kinsberly Taveras Duarte.
 
 - **Why first (43 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; contested: 50-38; split DXC-ALPAÍS, FP, PLD, PRM (30 against their group); meaning line quotes the source.
 - **When / result:** 2025-07-30; Cámara de Diputados; Sí 50, No 38
@@ -33,6 +21,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Proposed:** nothing: An amendment, an article or one point ('Sometida a votación la propuesta de modificación, leída por el diputado presidente, presentada por la diputada Kinsberly'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or )
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21543` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21543 --by 'Christopher Joyce'`
+
+### 2. `cd/22540` Sometida a votación la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo 198, leída por el d
+
+- **Why first (42 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; contested: 48-38; split DXC-ALPAÍS, PRM (36 against their group); meaning line quotes the source; this year.
+- **When / result:** 2026-07-20; Cámara de Diputados; Sí 48, No 38
+- **On:** Sesión 042, Votación 020
+- **Area:** abortion, marriage and family
+- **Lobbies:** Sí: PRM 45, DXC-ALPAÍS 1, PLR-PCR 1, PLD 1. No: PRM 35, PRSC 1, DXC-ALPAÍS 1, INDEP 1
+- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Amendment to article 198 on unauthorised collection and use of personal data; data-protection criminal law with no C)
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22540 --by 'Christopher Joyce'`
 
 ### 3. `cd/22507` Sometida a votación la modificación propuesta por los diputados Indhira Shary de Jesús Morla y otros diputados, leída por el presidente Alfr
 
@@ -70,31 +70,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/21561 --by 'Christopher Joyce'`
 
-### 6. `cd/22538` Sometida a votación, por segunda vez, la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, l
-
-- **Why first (39 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PRM, PRSC (21 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-07-20; Cámara de Diputados; Sí 25, No 73
-- **On:** Sesión 042, Votación 018
-- **Area:** abortion, marriage and family
-- **Lobbies:** Sí: PRM 20, DXC-ALPAÍS 2, PLD 1, PLR-PCR 1, PRSC 1. No: PRM 71, PRSC 1, INDEP 1
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la propuesta de modificación…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Second vote on the article 219 amendment on committing offences with a minor; general criminal law with no clear Cit)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22538 --by 'Christopher Joyce'`
-
-### 7. `cd/22541` Sometida a votación, por segunda vez, la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo 1
-
-- **Why first (39 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PLD, PRM (25 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-07-20; Cámara de Diputados; Sí 26, No 70
-- **On:** Sesión 042, Votación 021
-- **Area:** abortion, marriage and family
-- **Lobbies:** Sí: PRM 24, PLR-PCR 1, PLD 1. No: PRM 65, DXC-ALPAÍS 2, PRSC 1, PLD 1, INDEP 1
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la propuesta de modificación…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Second vote on the article 198 personal-data amendment; no CitizenGO stake.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22541 --by 'Christopher Joyce'`
-
-### 8. `cd/21540` Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 96: In
+### 6. `cd/21540` Sometida a votación la propuesta de modificación presentada por el diputado José David Báez Reinoso, que dice: “Modificar el artículo 96: In
 
 - **Why first (37 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; contested: 49-63; split PLD, PRM (22 against their group); meaning line quotes the source.
 - **When / result:** 2025-07-30; Cámara de Diputados; Sí 49, No 63
@@ -106,7 +82,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or )
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21540` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21540 --by 'Christopher Joyce'`
 
-### 9. `cd/21550` Sometida a votación la propuesta de modificación presentada por el diputado Elías Wessin Chávez, que dice: “Agregar una sección al capítulo 
+### 7. `cd/21550` Sometida a votación la propuesta de modificación presentada por el diputado Elías Wessin Chávez, que dice: “Agregar una sección al capítulo 
 
 - **Why first (37 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; contested: 54-77; split PLD, PRM (29 against their group); meaning line quotes the source.
 - **When / result:** 2025-07-30; Cámara de Diputados; Sí 54, No 77
@@ -118,19 +94,31 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or )
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21550` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21550 --by 'Christopher Joyce'`
 
-### 10. `cd/22537` Sometida a votación la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, leída por el diputa
+### 8. `cd/22538` Sometida a votación, por segunda vez, la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, l
 
-- **Why first (36 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PRM (20 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-07-20; Cámara de Diputados; Sí 23, No 69
-- **On:** Sesión 042, Votación 017
+- **Why first (34 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PRM, PRSC (21 against their group); meaning line quotes the source; this year.
+- **When / result:** 2026-07-20; Cámara de Diputados; Sí 25, No 73
+- **On:** Sesión 042, Votación 018
 - **Area:** abortion, marriage and family
-- **Lobbies:** Sí: PRM 20, DXC-ALPAÍS 2, PLD 1. No: PRM 65, PRSC 2, PLR-PCR 1, INDEP 1
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Amendment to article 219 on committing an offence accompanied by a minor; general criminal law with no clear Citizen)
+- **Lobbies:** Sí: PRM 20, DXC-ALPAÍS 2, PLD 1, PLR-PCR 1, PRSC 1. No: PRM 71, PRSC 1, INDEP 1
+- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la propuesta de modificación…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Second vote on the article 219 amendment on committing offences with a minor; general criminal law with no clear Cit)
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22537 --by 'Christopher Joyce'`
+- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22538 --by 'Christopher Joyce'`
 
-### 11. `cd/22508` Sometida a votación, por segunda vez, la modificación propuesta por los diputados Indhira Shary de Jesús Morla y otros diputados, leída por 
+### 9. `cd/22541` Sometida a votación, por segunda vez, la propuesta de modificación presentada por el diputado Abelardo Antonio Rutinel Arzeno, al artículo 1
+
+- **Why first (34 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PLD, PRM (25 against their group); meaning line quotes the source; this year.
+- **When / result:** 2026-07-20; Cámara de Diputados; Sí 26, No 70
+- **On:** Sesión 042, Votación 021
+- **Area:** abortion, marriage and family
+- **Lobbies:** Sí: PRM 24, PLR-PCR 1, PLD 1. No: PRM 65, DXC-ALPAÍS 2, PRSC 1, PLD 1, INDEP 1
+- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación, por segunda vez, la propuesta de modificación…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Second vote on the article 198 personal-data amendment; no CitizenGO stake.)
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22541 --by 'Christopher Joyce'`
+
+### 10. `cd/22508` Sometida a votación, por segunda vez, la modificación propuesta por los diputados Indhira Shary de Jesús Morla y otros diputados, leída por 
 
 - **Why first (34 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PLD, PRM (34 against their group); meaning line quotes the source; this year.
 - **When / result:** 2026-07-18; Cámara de Diputados; Sí 53, No 34
@@ -142,7 +130,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22508 --by 'Christopher Joyce'`
 
-### 12. `cd/21562` Sometida a votación la propuesta de modificación presentada por el diputado Pedro Antonio Martínez Moronta, que dice: ‘Modificar el Artículo
+### 11. `cd/21562` Sometida a votación la propuesta de modificación presentada por el diputado Pedro Antonio Martínez Moronta, que dice: ‘Modificar el Artículo
 
 - **Why first (32 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; split DXC-ALPAÍS, PLD, PRM (21 against their group); meaning line quotes the source.
 - **When / result:** 2025-07-31; Cámara de Diputados; Sí 21, No 119
@@ -153,6 +141,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Proposed:** nothing: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Pedro Antonio Martínez Moronta, que dice: ‘M'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Redrafts article 111 exemptions for interruption of pregnancy; full text truncated, so unclear whether it widens or narrows the abortion exc)
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21562` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21562 --by 'Christopher Joyce'`
+
+### 12. `cd/22537` Sometida a votación la propuesta de modificación presentada por la diputada Estamy Rafaela Colón Tatis, al artículo 219, leída por el diputa
+
+- **Why first (31 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PRM (20 against their group); meaning line quotes the source; this year.
+- **When / result:** 2026-07-20; Cámara de Diputados; Sí 23, No 69
+- **On:** Sesión 042, Votación 017
+- **Area:** abortion, marriage and family
+- **Lobbies:** Sí: PRM 20, DXC-ALPAÍS 2, PLD 1. No: PRM 65, PRSC 2, PLR-PCR 1, INDEP 1
+- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Amendment to article 219 on committing an offence accompanied by a minor; general criminal law with no clear Citizen)
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22537 --by 'Christopher Joyce'`
 
 ### 13. `cd/22509` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: “Modificar el párra
 
@@ -190,19 +190,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or )
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21539` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21539 --by 'Christopher Joyce'`
 
-### 16. `cd/22539` Sometida a votación la propuesta de modificación presentada por la diputada Tayluma Monserrat Calderón Fortuna, al artículo 354, leída por e
-
-- **Why first (30 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PRM (9 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-07-20; Cámara de Diputados; Sí 11, No 88
-- **On:** Sesión 042, Votación 019
-- **Area:** abortion, marriage and family
-- **Lobbies:** Sí: PRM 9, PLD 1, FP 1. No: PRM 82, PRSC 2, DXC-ALPAÍS 2, PLR-PCR 1, INDEP 1
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por la…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Amendment to article 354 area on false documents and certificates (falsedad); unrelated to CitizenGO areas.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22539 --by 'Christopher Joyce'`
-
-### 17. `cd/22516` Sometida a votación, la modificación propuesta por el diputado Pedro Antonio Martínez Moronta, que dice: “1. Modificar el artículo 110 de la
+### 16. `cd/22516` Sometida a votación, la modificación propuesta por el diputado Pedro Antonio Martínez Moronta, que dice: “1. Modificar el artículo 110 de la
 
 - **Why first (30 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split DXC-ALPAÍS, PLD, PRM (7 against their group); meaning line quotes the source; this year.
 - **When / result:** 2026-07-18; Cámara de Diputados; Sí 7, No 104
@@ -214,19 +202,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: abortion-related; text not found)
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/22516` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/22516 --by 'Christopher Joyce'`
 
-### 18. `cd/22543` Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, leída por el diputad
-
-- **Why first (29 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split PRM (6 against their group); meaning line quotes the source; recent.
-- **When / result:** 2026-07-20; Cámara de Diputados; Sí 6, No 99
-- **On:** Sesión 042, Votación 023
-- **Area:** abortion, marriage and family
-- **Lobbies:** Sí: PRM 6. No: PRM 93, DXC-ALPAÍS 2, PRSC 1, PLD 1, PLR-PCR 1, INDEP 1
-- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por el…”) on 06038-2024-2028-CD (Amends Ley 74-25, the Penal Code; promulgated as Ley 44-26); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por el diputado Nolberto Ortiz de la Cruz, al artículo 121, '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: text not found)
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/22543` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/22543 --by 'Christopher Joyce'`
-
-### 19. `cd/22511` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: "Eliminar el párraf
+### 17. `cd/22511` Sometida a votación la modificación propuesta por los diputados Carolin Mercedes de la Cruz y otros diputados, que dice: "Eliminar el párraf
 
 - **Why first (29 points):** amendment-level (lower); watched bill 06038-2024-2028-CD; split DXC-ALPAÍS, PRM (10 against their group); meaning line quotes the source; this year.
 - **When / result:** 2026-07-18; Cámara de Diputados; Sí 10, No 90
@@ -238,7 +214,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/22511 --by 'Christopher Joyce'`
 
-### 20. `cd/22519` Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta iniciativa con las iniciativas números 06026-2024-2028-
+### 18. `cd/22519` Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta iniciativa con las iniciativas números 06026-2024-2028-
 
 - **Why first (29 points):** watched bill 06038-2024-2028-CD; split PLD (2 against their group); this year.
 - **When / result:** 2026-07-18; Cámara de Diputados; Sí 109, No 13
@@ -250,14 +226,38 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Sometido a votación el informe presentado por la Comisión Bicameral que fusiona esta i))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/22519` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/22519 --by 'Christopher Joyce'`
 
+### 19. `cd/21558` Sometida a votación la propuesta de modificación presentada por los diputados Ydenia Doñé Tiburcio, Rafael Augusto Castillo Casado, Heribert
+
+- **Why first (29 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; split FP, PRM (20 against their group); meaning line quotes the source.
+- **When / result:** 2025-07-31; Cámara de Diputados; Sí 42, No 75
+- **On:** Sesión 003, Votación 032
+- **Area:** abortion
+- **Lobbies:** Sí: PRM 17, FP 12, PLD 7, DXC-ALPAÍS 2, PLR-PCR 2, PRD-PQDC 1, PRSC 1. No: PRM 72, FP 3
+- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la propuesta de modificación presentada por los…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Sometida a votación la propuesta de modificación presentada por los diputados Ydenia Doñé Tiburcio, Rafael Augusto Casti'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
+- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Full amendment text could not be retrieved (vote question truncated, SIL portal not machine-readable), so the effect on abortion, speech or )
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cd/21558` in config/do_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc do --confirm cd/21558 --by 'Christopher Joyce'`
+
+### 20. `cd/21564` Sometida a votación la modificación propuesta por el diputado Jorge Leonardo Tavárez Valdez, que dice: “Propuesta de Modificación al Artícul
+
+- **Why first (29 points):** amendment-level (lower); watched bill 04557-2024-2028-CD; split PLD, PLR-PCR, PRM (14 against their group); meaning line quotes the source.
+- **When / result:** 2025-07-31; Cámara de Diputados; Sí 42, No 96
+- **On:** Sesión 003, Votación 038
+- **Area:** abortion
+- **Lobbies:** Sí: FP 25, PRM 10, PLD 4, PRD-PQDC 2, PLR-PCR 1. No: PRM 90, PLD 3, DXC-ALPAÍS 2, PLR-PCR 1
+- Meaning: **Sí** = to adopt the amendment or part put to the vote (“Sometida a votación la modificación propuesta por el diputado Jorge…”) on 04557-2024-2028-CD (the vehicle of the long three causales fight); **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Dominican penal code amendment on a technical, criminal-procedure or non-CitizenGO matter (property, fraud, sexual-o)
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+- **Sign:** `python3 tools/country_5ca.py --cc do --confirm cd/21564 --by 'Christopher Joyce'`
+
 ## By area (rank in the whole list)
 
-- **abortion** (86 waiting): #1 `cd/22540` 2026-07-20, 47 pts; #2 `cd/21543` 2025-07-30, 43 pts; #3 `cd/22507` 2026-07-18, 42 pts
-- **sex-based rights** (1 waiting): #50 `cd/22506` 2026-07-18, 7 pts
+- **abortion** (86 waiting): #1 `cd/21543` 2025-07-30, 43 pts; #2 `cd/22540` 2026-07-20, 42 pts; #3 `cd/22507` 2026-07-18, 42 pts
+- **sex-based rights** (1 waiting): #43 `cd/22506` 2026-07-18, 7 pts
 - **free speech and civil liberties** (3 waiting): #38 `cd/22505` 2026-07-18, 18 pts; #54 `cd/22513` 2026-07-18, 3 pts; #75 `cd/21549` 2025-07-30, -2 pts
-- **religious freedom** (1 waiting): #49 `cd/22542` 2026-07-20, 8 pts
-- **marriage and family** (35 waiting): #1 `cd/22540` 2026-07-20, 47 pts; #3 `cd/22507` 2026-07-18, 42 pts; #6 `cd/22538` 2026-07-20, 39 pts
-- **migration** (2 waiting): #25 `cd/21552` 2025-07-30, 27 pts; #49 `cd/22542` 2026-07-20, 8 pts
+- **religious freedom** (1 waiting): #51 `cd/22542` 2026-07-20, 3 pts
+- **marriage and family** (35 waiting): #2 `cd/22540` 2026-07-20, 42 pts; #3 `cd/22507` 2026-07-18, 42 pts; #8 `cd/22538` 2026-07-20, 34 pts
+- **migration** (2 waiting): #22 `cd/21552` 2025-07-30, 27 pts; #51 `cd/22542` 2026-07-20, 3 pts
 
 ## How the points work
 

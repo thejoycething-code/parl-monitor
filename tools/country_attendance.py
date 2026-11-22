@@ -7,6 +7,7 @@
     python3 tools/country_attendance.py cl --db /tmp/cl.db     # a scratch store
     python3 tools/country_attendance.py --participation pl     # print the derived vote participation
     python3 tools/country_attendance.py pt --budget-seconds 600   # PT plenary rolls, a page per sitting
+    python3 tools/country_attendance.py ca --budget-seconds 600   # Senate of Canada: minutes + register; House committee minutes
 
 Who attended the committee and plenary sittings, from each parliament's own
 open data, into att_sittings / att_marks / att_referrals in the store: the
@@ -16,7 +17,11 @@ Kamer's committee-debate participants (NL, "took part", not a roll call),
 Colombia's plenary attendance already in co_attendance (CO), and the
 Assembleia's plenary roll, one page per sitting (PT, from 11 October 2026:
 at most PT_MAX_SITTINGS rolls and --budget-seconds a run, so the XVII
-legislature's backfill spreads over the first few weekly runs). The profiles
+legislature's backfill spreads over the first few weekly runs), and the
+Senate of Canada's committee minutes and Senators' Attendance register (CA,
+from 22 October 2026: at most CA_MAX_PAGES pages and --budget-seconds a run;
+and, from 9 November 2026, the House of Commons' key committee minutes, at
+most CA_HOUSE_MAX_PAGES a run). The profiles
 step that follows (tools/member_profiles.py) shows it, with the plenary vote
 participation derived from the stored votes where they list absences (IT,
 CH, PL, ES, AR, PE, DO, HU); the debate packs show who attended the
@@ -52,11 +57,11 @@ def main(argv=None):
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     ap.add_argument("--years", nargs="+", help="BR, CL: the years to read (default: this year)")
     ap.add_argument("--budget-seconds", type=float, default=None,
-                    help="PT: stop reading sitting rolls after this many seconds "
+                    help="PT, CA: stop reading sitting rolls / pages after this many seconds "
                          "(tools/collector_budget.sh); the rest are read next run")
     ap.add_argument("--max-sittings", type=int, default=None,
-                    help="PT: at most this many sitting rolls this run (default "
-                         "src/attendance.PT_MAX_SITTINGS)")
+                    help="PT, CA: at most this many sitting rolls / pages this run (default "
+                         "src/attendance.PT_MAX_SITTINGS, CA_MAX_PAGES)")
     ap.add_argument("--participation", action="store_true",
                     help="print each member's derived plenary vote participation; fetch nothing")
     args = ap.parse_args(argv)

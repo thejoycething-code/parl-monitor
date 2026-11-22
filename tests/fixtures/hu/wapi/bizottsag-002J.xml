@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bizottsag
+        nev="Agrár- és Élelmiszergazdasági Bizottság"
+        tipus="állandó"
+        letrehozas="2026.05.09.">
+    <fobizottsag
+            id=""
+            nev=""/>
+    <elerhetoseg
+            email="agb@parlament.hu"
+            telefon="36(1)441-5020,36(1)441-5022,36(1)441-5023,36(1)441-5025"/>
+        <elnok
+                p_azon="0038"
+                nev="Kovács Petra Judit"
+                frakcio="TISZA"/>
+    <alelnokok>
+                <alelnok
+                        p_azon="004W"
+                        nev="Papp Zsolt"
+                        frakcio="Fidesz"/>
+                <alelnok
+                        p_azon="0036"
+                        nev="Ráki Zsolt"
+                        frakcio="TISZA"/>
+                <alelnok
+                        p_azon="001H"
+                        nev="Varga Lőrinc Mihály"
+                        frakcio="TISZA"/>
+    </alelnokok>
+    <tagok>
+                <tag
+                        p_azon="d040"
+                        nev="Dócs Dávid"
+                        frakcio="Mi Hazánk"/>
+                <tag
+                        p_azon="003V"
+                        nev="Dr. Farkas Csongor"
+                        frakcio="TISZA"/>
+                <tag
+                        p_azon="004C"
+                        nev="Judák Zsolt"
+                        frakcio="TISZA"/>
+                <tag
+                        p_azon="p041"
+                        nev="Pócs János"
+                        frakcio="Fidesz"/>
+                <tag
+                        p_azon="003U"
+                        nev="Ujvári Szilvia"
+                        frakcio="TISZA"/>
+    </tagok>
+    <albizottsagok>
+                <albizottsag
+                        id="003E"
+                        nev="Ellenőrző Albizottság"/>
+    </albizottsagok>
+        <meghivo_datum></meghivo_datum>
+        <meghivo_URL></meghivo_URL>
+</bizottsag>

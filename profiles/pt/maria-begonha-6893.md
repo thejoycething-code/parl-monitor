@@ -1,6 +1,6 @@
 # Maria Begonha
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Lisboa
@@ -13,20 +13,55 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 26 August 2026 to 29 September 2026 (Assembleia da República; legislature XVII; PS); 25 October 2019 to 2 June 2025 (Assembleia da República; legislature XIV, XV, XVI; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
+Group spells, as the source dates them: PS (25 October 2019 to 13 November 2026).
 
-## Votes on our ground (3)
+## 5CA placement
 
-DERIVED positions (3, from the group's vote, X5; not recorded per member): “A Favor” 1, “Abstenção” 1, “Contra” 1.
-By area (every vote): free speech and civil liberties: “Contra” 1; marriage and family: “A Favor” 1, “Abstenção” 1.
+- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
-Every vote:
+## Votes on our ground (260)
+
+DERIVED positions (260, from the group's vote, X5; not recorded per member): “A Favor” 132, “Contra” 88, “Abstenção” 40.
+By area (every vote): abortion: “A Favor” 14, “Contra” 5, “Abstenção” 4; assisted dying: “A Favor” 25, “Contra” 18, “Abstenção” 8; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 36, “Contra” 7, “Abstenção” 5; parental rights and education: “Contra” 23, “A Favor” 22, “Abstenção” 1; free speech and civil liberties: “A Favor” 10, “Contra” 9, “Abstenção” 4; religious freedom: “A Favor” 3, “Contra” 2, “Abstenção” 1; marriage and family: “A Favor” 12, “Contra” 12, “Abstenção” 7; surrogacy and embryology: “A Favor” 13, “Abstenção” 9, “Contra” 2; prostitution and trafficking: “Contra” 17, “A Favor” 9, “Abstenção” 1.
+
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Sep 2026 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação final; on: Recomenda ao Governo que se oponha resolutamente à adopção do European Democracy Shield](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=357050) · **watched** · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties |
 | 18 Sep 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo a promoção do aumento da taxa de natalidade com base na tributação fiscal e parafiscal e nas…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356946) · bill's areas | marriage and family |
 | 18 Sep 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e da…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
+| 14 Mar 2025 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Reforça o valor do trabalho doméstico não remunerado na economia do casal e prevê critérios para a sua compens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314757) · bill's areas | marriage and family |
+| 14 Mar 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Alarga o âmbito da consulta de planeamento familiar, que passa a abranger a saúde sexual e reprodutiva, da puberd…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294139) · bill's areas | abortion |
+| 14 Mar 2025 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Requerimento avocação plenário: Requerimento, apresentado pelo BE, PCP, L e PAN de avocação pelo Plenário da votação na especialidade do Pr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=173175) · bill's areas | marriage and family |
+| 6 Mar 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final relativo ao Projeto de Resolução n.º 533/XVI/1.ª (PAN) apresentado pela Comissão de Saúde; on: Recomenda…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314510) · bill's areas | marriage and family |
+| 28 Feb 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda a adoção de medidas com vista à erradicação do casamento infantil em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314803) · bill's areas | marriage and family, prostitution and trafficking |
+| 28 Feb 2025 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que assegure condições para que as crianças e jovens não tenham de ser obrigados a partil…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314745) · bill's areas | sex-based rights |
+| 20 Feb 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Inclui o casamento infantil, precoce e/ou forçado no conjunto das categorias de perigo das comissões de proteção…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314519) · bill's areas | marriage and family, prostitution and trafficking |
+| 20 Feb 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Proíbe o casamento de menores para uma maior proteção dos direitos das crianças e dos jovens (Alteração ao Código…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314597) · bill's areas | marriage and family |
+| 14 Feb 2025 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo que adopte medidas de prevenção do suicídio nas forças de segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263884) · bill's areas | assisted dying |
+| 14 Feb 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Promover a educação para a cidadania e para o desenvolvimento](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314650) · bill's areas | parental rights and education |
+| 14 Feb 2025 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que reveja o conteúdo da disciplina de Cidadania e Desenvolvimento e retire o seu conteúd…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314646) · **watched** · bill's areas · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | parental rights and education |
+| 14 Feb 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento e implementação de um novo Referencial de Educação para o Bem-Estar Ani…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314628) · bill's areas | parental rights and education |
+| 14 Feb 2025 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e Desenvolvim…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304286) · **watched** · bill's areas · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | parental rights and education |
+| 14 Feb 2025 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Altera a Lei n.º 52/2012, de 5 de setembro (Lei de Bases dos Cuidados Paliativos), estabelecendo o número míni…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314652) · bill's areas | assisted dying |
+| 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que apele à República do Iraque que não legalize os casamentos infantis e não diminua os dire…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314562) · bill's areas | parental rights and education, marriage and family |
+| 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284074) · bill's areas | surrogacy and embryology |
+| 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284058) · bill's areas | surrogacy and embryology |
+
+240 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Sep 2024 | [Procede à 3.ª Alteração à Lei n.º 16/2007, de 17 de abril alterando alguns dos requisitos para a realização da interrupção voluntária da gr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284083) | XVI/J/264 | author | abortion, religious freedom, **watched** |
+| 31 Mar 2023 | [Proíbe práticas atentatórias contra pessoas LGBT+ através das denominadas «terapias de conversão sexual»](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152751) | XV/J/707 | author | conversion practices, sex-based rights, **watched** |
+| 28 Sep 2022 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=151969) | XV/J/332 | author | sex-based rights, parental rights and education, **watched** |
+| 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
+| 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
 
 ## Attendance
 

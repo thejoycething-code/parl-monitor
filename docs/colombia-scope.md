@@ -534,3 +534,305 @@ Reader: `src/gov_doc_sources/co.py` (TAXONOMIES taxonomy-es for Colombia), tests
 **Measured, live run 16 October 2026** (scratch store, `country_petitions` copied read-only from the laptop store, SUCOP last read 15 October): 51 drafts listed, 4 on our ground, 3 open (closing 30 October).
 
 **Examples (deadline rows)**: "Protocolo y/o guía para la protección de la libertad de prensa frente a actos de censura..." (regulation_draft, gobernacionboyaca, closes 30 October; area 7); "Protocolo y/o guía para la protección de mujeres y personas LGBTIQ+ periodistas..." (regulation_draft, gobernacionboyaca, closes 30 October; areas 5 and 7); the Justice Ministry's draft regulating Ley 2137 of 2021 (regulation_draft, minjusticia, closed 14 October; areas 5 and 12).
+
+## Written questions and answers: probed 20 October 2026 (branch `gaps-latam`), not built
+
+No general route. The Senate's Comisión Quinta publishes the answers to its
+control-político questionnaires as an RSS docman folder (www.senado.gov.co,
+Joomla, allowed): 20 answer files for the three debates of September 2026,
+on agriculture, environment, energy and mines, with no structured question
+or asking senator, so nothing for `pq_answers` to attach an answer to. The
+other Senate committees keep no current folder; the Cámara scatters
+questionnaires and "RTA" PDFs in its WordPress media library with no link
+between them; Congreso Visible's curated control-político records are an
+undocumented, slow API (the scope doc already rules it out); datos.gov.co
+holds no such dataset. A member's derecho de petición is not published.
+
+## Senate roll calls classified by their bill (21 October 2026, branch `ar-co-votes`)
+
+**Why no Colombian vote reached our ground.** The Senate's file (datos.gov.co
+`ucmr-52df`) names each question's bill by number only ("Proyecto de Ley
+número 152 de 2016 Senado, 262 de 2017 Cámara"). A division took its areas
+from `co_bills` by key, and `co_bills` holds only the live legislaturas
+(2025-2027), while the file runs from February 2017 to September 2024. So
+not one of the 241 divisions could inherit an area, whatever the taxonomy
+said.
+
+**The fix.** `tools/co_rollcalls.py` now looks each division's bill up once:
+
+- the Cámara's open register (`kcxp-nxum`, every legislatura since 2010, with
+  the nickname, title and objeto), one request for the legislaturas the
+  unlooked-up questions name, matched on the Senate number or the Cámara
+  number the question gives. The register repeats a Cámara number now and
+  then (004/2016C is both a card-fees bill and the Ley Orgánica on the FARC
+  spokesmen); the row whose kind the question names is taken, and two
+  different bills are never guessed between;
+- the Senate's own register (`search_pdly` / `search_pal`) for bills that
+  never reached the Cámara, at most eight searches a run.
+
+The title and objeto are stored on the division (`bill_title`,
+`bill_objeto`, `bill_source`; `''` means asked and found in neither), and
+the division is classified on them with taxonomy-es (`co` terms) and the
+watchlist by either number (`own_areas`, `matched_terms`, `tier`), plus any
+`co_bills` row's areas. `CO_RECLASSIFY=true` re-derives it offline. The
+Latam adapter shows the bill's title beside the question's number.
+
+**Measured, 21 October 2026** (scratch copy of store 309fb0a88efe, two live
+runs, 42 s and 16 s): 241 divisions; 219 titled from the Cámara register
+(one request), 15 from the Senate register (9 searches over two runs), 7 in
+neither. **10 divisions on our ground** before the edition's rules, and all
+10 pass them (`member_profiles.vote_items`):
+
+| Date | Bill | Areas | Terms |
+|---|---|---|---|
+| 2023-11-22 | 064/2023S, divorce by the sole will of either spouse | 9 | divorcio |
+| 2021-07-09 | 314/2020S, 220/2019C, early-warning system against sexual violence on children | 5, 12 | violencia sexual |
+| 2021-04-29 | 173/2020S, 618/2021C, protection of children in special vulnerability | 2 | enfermedad terminal |
+| 2021-04-14 | 129/2019S, breastfeeding (Ley Gloria Ochoa Parra) | 1, 9 | gestantes, lactancia materna |
+| 2021-04-14 | 012/2020S, 587/2021C, housing priority for women victims of gender violence | 5 | violencia de género |
+| 2019-07-09 | 231/2018S, 025/2017C, women's equity committees in councils | 5 | igualdad de género |
+| 2018-04-04, 05 | 58/2017S, the Budapest cybercrime convention | 7 | ciberdelincuencia |
+| 2018-03-20 | 123/2016S, 082/2015C, infertility as a disease | 10 | infertilidad |
+| 2017-06-14 | 044/2015S, 180/2015C, organ-donor consent on ID cards | 13 | donante* de órganos |
+
+All are tier 2 except the organ-donation bill (tier 1). Several are thin
+(the cybercrime convention, the child-protection bill matched on "enfermedad
+terminal"): the session judge reads them as it reads every tier-2 item.
+None is recent, so neither the monthly Latam edition nor the 14-day alerts
+see them; they reach the vote page, the profiles and the party line.
+
+**Is collection stale? No, the source is.** `ucmr-52df` was last updated on
+29 October 2024 (Socrata's `data_updated_at`), newest vote 25 September 2024
+(re-measured 21 October 2026). A datos.gov.co catalogue search for
+"votaciones" (23 results) holds no other chamber vote dataset. The weekly
+reads the file whole, so the day it moves the log's "latest" moves. The
+2026-2030 Congress's votes stay in the Gaceta as images (above, "Votes: the
+gap"); CO3 ("no votes for now") is unchanged for current votes.
+
+## Committee seats and the sittings ahead (21 October 2026, branch `co-committees`)
+
+UK-parity package 7 for Colombia: who sits on which committee, in both
+chambers, and what each chamber's plenary and committees sit on in the coming
+weeks. Every request goes through `src/robots_guard` (robots.txt asked at run
+time, every redirect hop checked); no key, no account, no bot check.
+
+**Committee seats** (`tools/member_intel.py co`, `src/member_intel.fetch_co`,
+into `mi_groups` as `co-camara-comisiones` and `co-senado-comisiones`):
+
+- **Cámara**: each committee's "Integrantes" page on www.camara.gov.co (found
+  through the site's WordPress search and pages API, `/wp-json/wp/v2/`)
+  loads its seats from `admin-ajax.php` (`action=cargar_contenido_legislatura`,
+  the page's `comision_id` and the legislatura it selects, 2026-2027). The
+  robots.txt disallows `/wp-admin/` but allows `admin-ajax.php` by name, the
+  route the bill register already uses. The reply carries each seat as
+  GeoJSON: name, cargo (Presidente, Vicepresidente, Integrante) and whether
+  the person is the committee's staff (left out). Telephones, e-mails and
+  offices are in the reply and are not read.
+- **Senate**: www.senado.gov.co's committee pages (`/index.php/comisiones/...`,
+  27 linked from the committee menu), the Mesa Directiva and the members as
+  each page prints them (five layouts; the bicameral committees print
+  "Honorable Representante a la Cámara" or "H.R." before the Cámara's
+  members, and those seats are matched to the Cámara's roster).
+- **Not used**: datos.gov.co's member files are stale (`sjwx-dr6n` senators
+  2018-2022 with their committees, `5pt5-nxdp` representatives 2024-2025 with
+  shifted columns); Congreso Visible is not built on (above).
+- **Member keys**: `co_members` keys a member by chamber and folded name. A
+  seat takes the key when exactly one member of that chamber has the name
+  (folded, the same words in any order, or every word of a printed name of
+  two words or more, `src/member_profiles.Roster`), otherwise `member_key`
+  is NULL and the printed name stands (the Cámara's seats also carry its
+  profile slug as `member_ref`).
+
+**Sittings ahead** (`tools/country_agenda.py co`, `src/agendas/co.py`, into
+`country_agenda`; the Latam monitor's countdown reads it, `src/latam_countdown.py`):
+
+- **Cámara**: the website's events calendar through WordPress REST
+  (`/wp-json/wp/v2/evento`, newest 100 to 300 events): each sitting's date and
+  time, committee or plenary, state (postponed and cancelled sittings left
+  out) and its attached order of the day (a PDF, read with pypdf for the
+  bills it lists and their quoted titles). Room bookings, ceremonies and
+  caucus meetings ('Eventos') are left out. Some orders of the day are scans
+  with no text layer: those points carry the event's title only.
+- **Senate**: the press office's weekly "Agenda Legislativa" PDF (one a week,
+  published by the Monday; www.senado.gov.co, `/index.php/documentos/
+  senado-prensa/agenda-legislativa-actual/<id>-.../file`), each sitting
+  under its day heading with its time and business. It reaches the end of
+  its week only, so the Thursday weekly sees the Senate's Thursday and
+  Friday sittings (and the next week's when the PDF is already out); the
+  Cámara posts its sittings a few days to a week ahead.
+- **Not read**: secretariasenado.gov.co (the plenary's orden del día linked in
+  the scoping): its robots.txt timed out on four tries for both host names
+  from the laptop on 21 October 2026, which the guard reads as Disallow: /,
+  so it is never fetched. The Senate's weekly agenda carries the plenary.
+  The Senate's committee pages list orders of the day from 2023 only.
+- **Refs**: '296 de 2026 Senado', '041/26 Cámara', 'P.L. 216-2026C' become
+  `co_bills` keys (`senado/2026/296`, `camara/2026/41`), matched by key and
+  against `config/watchlist-co.yaml`; a Gaceta number is never a bill. A
+  point is classified with taxonomy-es (`co`) on its title and the quoted
+  titles of the bills it lists.
+
+**Weekly** (`jobs/co-weekly.sh`, Thursdays 09:30 London on the Mini, GitHub
+as the backup, which now installs pypdf): both steps after the collector,
+which keeps five minutes back for them; each is skipped with a `[gap]` line
+when a minute or less is left, and a failure is a `[gap]` line (the agenda's
+also a `co-agenda` gaps row). Last week's rows stand.
+
+**Measured live, 21 October 2026** (laptop, scratch copy of store
+f02f7d518941: its `co_members` and `co_bills`):
+
+| | Read | Matched |
+|---|---|---|
+| Cámara committee seats | 317 on 17 of 21 committees (195 people) | 287 seats to a `co_members` key (173 members) |
+| Senate committee seats | 224 on 16 of 27 pages (189 people; 52 of them representatives' seats on bicameral committees) | 102 (57 senators' seats, 45 representatives') |
+| Sittings ahead, 21 to 29 October | 14 (Cámara 10, Senate 4; 11 committee, 3 hearings) | 6 name a bill found in `co_bills` |
+| On our ground or watched | 0 | |
+
+About 50 requests for the seats (two minutes) and 15 for the agenda (45
+seconds). Most of the 2026-2030 senators have no `co_members` key: its
+senators come from the 2017-2024 roll-call file, so their seats keep the
+printed name until a current Senate roster is collected. Eleven Senate pages
+and four Cámara committees list nobody this week (the member-intel
+docstring names them). No sitting on our ground was on either chamber's paper
+for 21 to 29 October; the classification was checked on fixtures (a
+watchlisted bill's key, "eutanasia" in a bill's title).
+
+## Senate roll calls since September 2024, from the Gaceta (13 November 2026)
+
+The audit of 13 November found Colombia's votes ending on 25 September 2024,
+where the Senate's open-data file (`ucmr-52df`) stops. Re-checked the same
+day: that file's newest vote is still 2024-09-25 (data last updated 29
+October 2024); the datos.gov.co catalogue lists no other Congress vote set;
+the Senate's open-data pages (Documentos, Analítica) carry no votes; the
+Cámara's site has no votes section; Congreso Visible shows chamber totals
+only, newest 2022. The plenary actas in the Gaceta del Congreso are the only
+per-member record.
+
+| | Senate plenary actas | Cámara plenary actas |
+|---|---|---|
+| Format of the vote | **text**: "Votación nominal a ..." + "Por el Sí" / "Por el No", one senator per line, surname first (same form as `ucmr-52df`) | the electronic register is a **scanned 1-bit picture** (about 1700x2800 px a page); text has only the hand votes and the totals |
+| Measured | Gaceta 769 of 2026 (Acta 74, 3 June 2025): 15 headings, 10 votes; Gaceta 815 (Acta 48, 7 April 2026): 1 vote | Gacetas 366, 464, 738 of 2026: 4 to 9 registers each |
+| Lag | 3 to 13 months (3 June 2025 printed 22 June 2026) | about 3 to 4 months |
+| Read by | `tools/co_gaceta.py` | `tools/co_camara_ocr.py` (OCR, on the Mini only; below) |
+
+**Source.** redjurista.com keeps every issue keyless at
+`/Compilaciones2018/gacetasCongreso/<year>/gc_<NNNN>_<year>.pdf` (robots.txt
+allows it; the 2026 folder was current to 12 November). The Imprenta's own
+index timed out from the home line. Years run to about 2,300 to 2,400 issues
+(2024: 2,269; 2025: 2,389). No index says what an issue holds, so each new
+number is classified from page 1, read from the first 256 KB and last 512 KB
+(two Range requests; pypdf needs the tail for the page tree). Only Senate
+actas are then fetched whole (15 to 130 MB) and their extracted text
+archived.
+
+**Rules.** Each side of a two-sided vote is printed as its own block under
+the same heading; the reader joins them. A vote is stored when its names add
+up to the Secretaría's totals, or fall exactly one short (the
+one-member-unknown rule, `tally_note` starting `*`: Gaceta 769 prints 82
+names under a total of 83). Anything else is a [gap] line. Sittings on or
+before 25 September 2024 are skipped (the open data holds them).
+
+**Running.** Measured on the Mini: classifying an issue takes 2.5 to 3.5 s
+(about 15 a minute); a Senate acta downloads at about 250 KB/s (25 MB in 100
+s, 98 MB in about 400 s). So the weekly (`jobs/co-weekly.sh`) only
+classifies the week's new issues (five minutes), and
+`jobs/co-gaceta-backfill.sh` runs nightly at 20:45 on the Mini (plist in
+`ops/launchd/`, to install by hand): it reads the owed Senate actas and,
+while it lasts, works through the backlog from September 2024 (about 5,000
+issues: some six hours of classifying plus the downloads, so a few nights),
+three hours a night. A night with nothing to do publishes nothing. A 404
+below a number that exists is asked again a week later (60 a run, the open
+years only): on 13 November 2026 the 21 numbers missing between 1748 and
+1782 of 2026 were the newest issues, not yet uploaded.
+
+**Measured on five actas (13 November 2026, Gacetas 769, 776, 778, 782,
+815 of 2026):** 22 nominal votes; 21 stored (3 under the asterisk rule: one
+name short, or one senator printed twice on a side), 1 refused (a senator
+printed on both sides). Two layout quirks handled: totals printed with or
+without a colon ("Por el Sí 28" in Acta 55), and "Honorables Senadores"
+repeated before the No list.
+
+**Names.** Senators are matched to the keys already stored: the office
+words the open-data file put in two keys ("2do Vicepresidente ...") are
+ignored, and a printed name matches a stored one when both surnames are
+within one letter and the first given names agree, provided exactly one
+stored senator fits. Measured on four actas: 89 of 109 printed names matched
+exactly; 14 of the other 20 were spelling variants of a stored senator.
+Senators seated after September 2024 (Muñoz Lopera, Andrade Serrano, Bitar
+Castilla, Ortega Narváez, ...) get keys of their own.
+
+## Cámara roll calls since September 2024, by OCR of the Gaceta (13 November 2026)
+
+The Cámara's plenary actas print each electronic register as a picture:
+"Nombre de la votación: PL.510/25 SUBSIDIO DE VIVIENDA ... / Inicio de la
+votación: 18/03/2026 14:05:45 / Resultados de la Votación: No 65 74,31% / Si
+22 25,29%", then one row per representative, "1 ACOSTA INFANTE YENICA SUGEIN
+Si", surnames first, alphabetical. `tools/co_camara_ocr.py` reads them with
+Tesseract (spa) on the Mini, through `tools/co_gaceta.py`: the nightly
+backfill downloads each Cámara acta it has classified and OCRs every
+picture in it (a machine without Tesseract leaves them owed and says so).
+
+**OCR.** Three readings a picture (psm 6 and psm 4 at native size, psm 4
+at twice the size by macOS `sips`), keeping the one with the most rows that
+end in a readable vote. Measured on the Mini: the shaded sheets (Gaceta
+738) read best at native size and lose rows when enlarged; a clean sheet
+(464) read 41 rows of about 45 enlarged against 34 native. About a second a
+picture. Hand-kept sheets ("TEMA A VOTAR", X marks in columns) are never
+stored: the OCR loses which column a mark is in.
+
+**Nothing is guessed.** A register is stored only when the totals are read
+(a count the OCR broke, "Si 2 25,29%", is restored from the other side's
+count and the percentages only when the result gives the printed percentage
+to the hundredth), every row read resolves to exactly one representative, no
+one appears twice, and the rows' tally equals the totals, or is exactly one
+short (stored with an asterisk note, as for the Senate). A unanimous register
+("si 109 100%") needs only the names. Everything else stays in
+`co_registers` with its reason, and every run settles the open ones again
+(no download) as the roster grows.
+
+**Who is who.** The store's Cámara roster (`co_members`, from the attendance
+file 48i3-vuny) is the 2026-2030 Cámara only, and no open list of the
+2022-2026 Cámara was found (datos.gov.co, camara.gov.co, 13 November 2026).
+So representatives are learned from the registers: a name printed
+identically in three registers is a representative, unless it is a stored
+member spelled another way ("John"/"Jhon") or a near spelling of a name
+printed three times as often. A row is matched by spelling similarity and
+must beat the next candidate clearly. A learned member gets a key of its own
+(`co_members.source = 'gaceta-ocr'`).
+
+**Assembly.** A register runs over several pictures (two columns, often
+continued on the next page). It is cut off by the next heading, a hand-kept
+sheet's heading (also as the OCR breaks it, "REGISTROMANYAL"), an attendance
+report (rows stamped with a time), or, after its footer
+("[734be843-...]"), a picture with no rows. pypdf lists a page's pictures by
+name as text (Im13 before Im2); they are read in drawing order.
+
+**Totals.** Read as printed when a count agrees with its percentage; a count
+the OCR broke is restored from the other count only when the result gives
+its printed percentage to the hundredth; with one side read, the total is
+the one whole number that gives that percentage to the hundredth, or the
+register's last row number when it agrees within 0.6 points; a 100% line
+with its side unreadable takes the side every readable vote cell shows.
+
+**Vote cells the OCR loses** (the shaded rows) are settled only when the
+totals leave no choice: 98 Sí and 2 No printed, 96 Sí and 2 No read, two
+names left, so both Sí. Otherwise the register is not stored.
+
+**Who is who.** The attendance report printed in every acta ("Reporte de
+la sesión ... Presentes ... Ausentes", rows stamped with the time) reads
+almost perfectly and is the main source of the 2022-2026 names; register
+rows count too. A name is matched on the stretch of the row that lines up
+with it (junk off the shading and a garbled row number cost nothing), which
+must start and end at a word break, and it must beat the next member by
+0.05. A printed name that is a stored name with a given name more or less
+("MOSQUERA TORRES JAMES") is that member. Known limit: a member printed
+differently in the 2026 attendance file and in the registers ("RODRIGUEZ
+BELTRAN CANCHIMBO EDISON" / "RODRIGUEZ CANCHIMBO EDINSON") gets two keys.
+
+**Measured on 14 actas (13 November 2026, Gacetas 309 to 1712 of 2026,
+readings in `tests/fixtures/co/gaceta/ocr-issues/`).** 62 electronic
+registers: **15 stored** (3 unanimous, 12 split; 7 with an asterisk; 22 vote
+cells settled by the totals). Of the rest, 22 lack a total or a date the
+OCR could read, and 25 lose too many vote cells on shaded rows (both
+sides open) or too many rows. Hand-checked: Gaceta 1712, PL.348/24 (98-2),
+both No votes; Gaceta 793, the order of the day of 26 March 2026 (40-50).
+Also 75 hand-kept sheets, never stored. About 2.5 minutes of OCR an acta.

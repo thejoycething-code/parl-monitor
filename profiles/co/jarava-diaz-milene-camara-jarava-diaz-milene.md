@@ -1,6 +1,6 @@
 # JARAVA DIAZ MILENE
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** PARTIDO DE LA U; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** SUCRE
@@ -11,6 +11,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 11 Aug 2025 | LEY CERO CACHO, CERO VIOLENCIA | camara/2025/212 | author | parental rights and education |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

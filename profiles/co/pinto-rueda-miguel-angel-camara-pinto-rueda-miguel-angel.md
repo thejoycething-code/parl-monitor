@@ -1,16 +1,23 @@
 # PINTO RUEDA MIGUEL ÁNGEL
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CENTRO DEMOCRÁTICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** SANTANDER
 - **Source id:** `camara/pinto rueda miguel angel`
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Sep 2026 | LEY OLIMPIA COLOMBIA | camara/2026/217 | author | sex-based rights |
+|  | RUTA POR LA VIDA | camara/2026/473 | author | abortion |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

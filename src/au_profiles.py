@@ -6,8 +6,9 @@ from the store alone.
 
 Christopher (9 October 2026) asked for member profiles and public vote pages
 for Ireland and Australia once the US version was merged. This is the US
-build (src/us_profiles.py) on the Australian store. tools/make_au_votes.py
-renders it into partner_site/au-votes.html; nothing here fetches, posts or
+build (src/us_profiles.py) on the Australian store. src/older_vote_pages.py
+gives it to the shared template, partner_site/au-votes.html (tools/make_au_votes.py
+rendered it on its own template until then) (23 October 2026: Chris, 'Move them onto the shared template'); nothing here fetches, posts or
 writes.
 
 WHAT A PROFILE HOLDS: identity (OpenAustralia person ID, the APH Handbook's
@@ -39,9 +40,25 @@ an unsigned division is emitted with NO direction fields at all. Every entry
 was drafted on 9 October 2026 and none is signed, so today the page labels
 nobody.
 
+AUTOMATIC VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher:
+"Apply scores for me based on our settled positions. No human check
+needed."). The hard rule above still holds for `direction`. A division with
+no signed reading may instead carry `automatic` ({ours, basis, conf, why}):
+which lobby was with us, read from config/settled_positions.yaml by rules
+or the free session judge, NEVER signed off. The page labels it
+"AUTOMATIC VERDICT, NOT SIGNED OFF" on the card and "WITH US*" / "AGAINST
+US*" (automatic, not signed off) on a member's vote; the drafted entry's
+own wording is still never shown.
+
 COMPACT VOTES. Positions are one string per division, one character per member
 in `members` order: Y Aye, N No, P Paired (side not published), O any other
 recorded answer, '.' not on that division.
+
+THE PARTY LINE (additive, 19 October 2026, branch country-member-records):
+each division's `against` lists the members whose Aye or No went against
+their party's majority on it, DERIVED from the division by
+src/party_line.py (no whip is published). The Registers of Members' and
+Senators' Interests are not read: aph.gov.au refuses our client (403).
 """
 
 from __future__ import annotations
@@ -91,7 +108,7 @@ def listed_areas(d, entries):
 
 
 def _table(conn, name):
-    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
                         (name,)).fetchone() is not None
 
 
@@ -99,6 +116,8 @@ def build(conn, entries, area_names, placements=None, today=None):
     """The page's data (module docstring). `placements` is
     {person_id: {area: {...}}} from SIGNED readings only (tools/make_au_votes.py
     builds it with tools/au_5ca.build_rows)."""
+    from src import vote_verdicts as vv
+    automatic = vv.page_automatic(conn, "au")
     today = today or datetime.date.today().isoformat()
     members = {r["person_id"]: dict(r) for r in conn.execute("SELECT * FROM au_members")}
     sitting = {k for k, m in members.items() if m["current"]}
@@ -141,8 +160,11 @@ def build(conn, entries, area_names, placements=None, today=None):
         vs = votes[d["division_key"]]
         codes = ["."] * len(listed)
         parties = {}
+        line_rows = []
         for pid, (position, party) in vs.items():
             code = POS_CODE.get(position or "", "O")
+            if pid in index:
+                line_rows.append((index[pid], party, code))
             if pid in index:
                 codes[index[pid]] = code
             p = parties.setdefault(party or "?", {"Y": 0, "N": 0, "P": 0, "O": 0})
@@ -162,10 +184,15 @@ def build(conn, entries, area_names, placements=None, today=None):
             "ayes": d["ayes"], "noes": d["noes"], "pairs": d["pairs"],
             "areas": d["_areas"], "parties": parties, "url": d["source_url"],
             "pos": "".join(codes), "reading": reading,
+            "against": derived_against(line_rows),
         }
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
             item["direction"] = direction
+        elif reading != "signed: evidence only" and d["division_key"] in automatic:
+            # AUTOMATIC verdicts (20 October 2026, src/vote_verdicts.py): from our
+            # settled positions, never signed off, and the page labels them so.
+            item["automatic"] = automatic[d["division_key"]]
         out_divs.append(item)
 
     speeches = {}
@@ -201,3 +228,12 @@ def build(conn, entries, area_names, placements=None, today=None):
                                                if d["reading"] == "awaiting sign-off"),
                      "file": r5.file_counts(entries)},
     }
+
+
+def derived_against(rows):
+    """Member indexes whose Y or N went against their party's majority on the
+    division, DERIVED from the roll call (src/party_line.py: parties of three
+    or more Yes/No votes, ties and members with no group line left out). The
+    party is the one the vote record names."""
+    from src import party_line as pl
+    return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))

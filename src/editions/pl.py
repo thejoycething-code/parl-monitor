@@ -31,6 +31,7 @@ import json
 import re
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 SEJM = "https://www.sejm.gov.pl/Sejm{0}.nsf"
@@ -291,7 +292,7 @@ def post_render(conn, country, today, text, wl):
 COUNTRY = ce.Country(
     cc="pl", name="Poland", chamber="Sejm", language="Polish",
     taxonomies=(("taxonomy-pl.yaml", "pl"),),
-    items=items, flag=":flag-pl:", post_render=post_render,
+    items=courts.with_rulings("pl", items), flag=":flag-pl:", post_render=post_render,
     week_ahead=agenda.week_ahead_fn("pl"), ahead_note=agenda.ahead_note_fn("pl"),
     members_note="Every deputy's position on every vote is stored, with the club at the vote",
     coverage=("The Senate is not collected (PL2: the gap is accepted).",

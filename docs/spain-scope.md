@@ -213,6 +213,17 @@ exception is Christopher's decision (as for business.senedd.wales and
 www.gov.wales), and probing with one would be working around the block
 before anyone has agreed to.
 
+**28 October 2026: the exception is authorised.** Chris chose "a per-host
+user-agent exception" on the decisions page (`config/decisions-es.yaml`
+`senado-access`), and `www.senado.es` is now the third entry in
+`src/http.py`'s `host_user_agents`, on the same terms as the two Welsh hosts:
+that one host only (the Congreso keeps the honest UA), GET, public pages, no
+login, the normal throttle and the breaker. Not yet probed under the new UA:
+this sandbox's proxy refuses the host, so the first request from the Mini is
+the test. If Akamai blocks by address rather than by UA, the 403s will
+continue, the breaker will close the host after three, and option (c) is what
+remains. No Senado collector exists yet; build it for the XVI (23 December).
+
 How much it matters: the Senado's decisions reach the Congreso floor. The
 XV Congreso voted **249 times on "Enmiendas del Senado"**, and a Senate veto
 must be lifted in the Congreso, so the outcome of every bill is visible from
@@ -627,3 +638,11 @@ Doc types: consulta pública previa = 'consultation'; audiencia e información p
 - igualdad: 1 in the window, 1 kept: "Audiencia e información pública del proyecto de Real Decreto por el que se regula la información previa al consentimiento en la interrupción voluntaria del embarazo y el comité clínico ...", regulation_draft, Ministerio de Igualdad, 7 to 19 October 2026 (area 1).
 - sanidad: 7 in the window, 1 kept: consulta pública previa on the "Proyecto de Real Decreto por el que se modifican el Real Decreto 1277/2003 ... y el Real Decreto 831/2010 ... de garantía de la calidad asistencial de la prestación a la interrupción voluntaria del embarazo", consultation, Ministerio de Sanidad, 1 to 20 October 2026 (area 1).
 - mpr 1, justicia 3 (Reglamento del Registro Civil, regulation_draft, closes 2 November 2026), educacion 10 (all FP curricula and school requirements; none on our ground, so no item page read).
+
+## Speeches and questions (21 October 2026, parity packages 10 and 11)
+
+Not built: the Cortes are dissolved until 23 December 2026. The Congreso's Diario de Sesiones and its preguntas (XVI legislature) are the sources to build from then.
+
+## Written questions every week (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+The weekly kept no written questions. `tools/es_history.py --questions --legislature 15 --recent 35` (a step of jobs/es-weekly.sh, Mini only) reads the Congreso's own search newest first (page 1 of the XV legislature began 184/044855; 44,849 in all) until a whole page was presented before the cut, keeping those on our ground in es_hist_questions; `src/country_home.own_questions` puts them on the questions page. Measured live: 3 pages (75 questions presented since 2 October), 1 on our ground (ley mordaza, area 7). The Government's answers are BOCG Serie D PDFs reached only through each question's record page: not read, a recorded gap. See docs/country-parity-handover.md, "Source the data where we are short".

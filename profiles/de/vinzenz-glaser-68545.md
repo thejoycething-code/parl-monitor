@@ -1,6 +1,6 @@
 # Vinzenz Glaser
 
-Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Germany members](index.md).
+Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Germany members](index.md).
 
 - **Party:** Die Linke; the Fraktion at the member's latest recorded vote, X6
 - **Constituency or region:** 281 - Freiburg
@@ -9,25 +9,40 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68545`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “no\_show” 3, “no” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (5): “no\_show” 2, “yes” 2, “no” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 12 Nov 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
 ## Committees and groups (2)
 
 - **Committees:** **Ausschuss für Menschenrechte und humanitäre Hilfe (stellvertretendes Mitglied)** (on our ground: the human rights committee); Verkehrsausschuss (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied des Vorstandes, ehrenamtlich (ab 22.11.2025), Rosa Luxemburg Stiftung Baden-Württemberg Forum für politische Bildung und Kultur e.V. |  |  |  |
+|  | Sozialarbeiter, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Christophorus Jugendwerk |  |  |  |
+| Einkommen im Jahr 2025 | Übernahme Reisekosten, Rosa-Luxemburg-Stiftung e.V. |  | income level 2 |  |
+| Einkommen im Jahr 2026 | Übernahme Reisekosten, Rosa-Luxemburg-Stiftung e.V. |  | income level 2 |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 23 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # Steiner Christoph
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 7B Innsbruck-Land (T)
@@ -14,10 +14,26 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (28 March 2018 to now).
 
-## Votes on our ground (69)
+## 5CA placement
 
-DERIVED positions (69, from the group's vote, X5; not recorded per member): “Dagegen” 37, “Dafür” 32.
-By area (every vote): abortion: “Dafür” 1, “Dagegen” 1; assisted dying: “Dafür” 4, “Dagegen” 1; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 11, “Dafür” 5; parental rights and education: “Dagegen” 1; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dafür” 9, “Dagegen” 2; marriage and family: “Dagegen” 19, “Dafür” 11; surrogacy and embryology: “Dagegen” 1; organ donation: “Dafür” 2.
+- assisted dying (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-22; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-06; weak (automatic verdict, not signed off)).
+- sex-based rights (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (70)
+
+DERIVED positions (70, from the group's vote, X5; not recorded per member): “Dagegen” 37, “Dafür” 33.
+By area (every vote): abortion: “Dafür” 1, “Dagegen” 1; assisted dying: “Dafür” 4, “Dagegen” 1; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 11, “Dafür” 5; parental rights and education: “Dagegen” 1; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dafür” 9, “Dagegen” 2; marriage and family: “Dagegen” 19, “Dafür” 12; surrogacy and embryology: “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,9 +60,9 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -54,7 +70,9 @@ The latest 20:
 | 11 Dec 2025 | [Kopftuchverbot für Lehrerinnen und Schulpersonal (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/650) | XXVIII/A/650 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
 | 11 Jul 2025 | [Kopftuchverbot an Österreichs Schulen (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/117) | XXVIII/UEA/117 | named on the item (Unselbständiger Entschließungsantrag) | religious freedom |
 | 10 Jul 2025 | [Kopftuchverbot an Österreichs Schulen (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/388) | XXVIII/A/388 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
-| 14 Jul 2022 | [Indexierung der Familienbeihilfe](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/585) | BR/UEA-BR/585 | named on the item (Unselbständiger Entschließungsantrag - BR) | marriage and family |
+| 14 Jul 2022 | [Indexierung der Familienbeihilfe (FPÖ)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/585) | BR/UEA-BR/585 | named on the item (Unselbständiger Entschließungsantrag - BR) | marriage and family |
+| 9 Jul 2019 | [Kinderbetreuungsgeldgesetz (Jungfamilienfondsgesetz](https://www.parlament.gv.at/gegenstand/BR/I-BR/10211) | BR/I-BR/10211 | named on the item (Ausschussbericht - BR) | marriage and family |
+| 18 Dec 2018 | [Patientenverfügungs-Gesetz (PatVG-Novelle 2018](https://www.parlament.gv.at/gegenstand/BR/I-BR/10118) | BR/I-BR/10118 | named on the item (Ausschussbericht - BR) | assisted dying |
 
 ## Questions on our ground (23)
 
@@ -79,7 +97,7 @@ The latest 20:
 | 25 Sep 2025 | [QueerCityPass "Sachen gibt's" bei den ÖBB - beantwortet durch 2926/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3416) | XXVIII/J/3416 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 11 Jul 2025 | [Kopftuchtrend an Österreichs Schulen - beantwortet durch 2435/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2918) | XXVIII/J/2918 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 9 Jul 2025 | ["Pride & Queereinsteiger:in bei den ÖBB" - beantwortet durch 2357/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2799) | XXVIII/J/2799 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 10 Jul 2024 | [Aufenthaltstitel von Imamen - beantwortet durch 3904/AB-BR/2024](https://www.parlament.gv.at/gegenstand/BR/J-BR/4213) | BR/J-BR/4213 | named on the item (Schriftliche Anfrage - BR) | religious freedom |
+| 10 Jul 2024 | [Aufenthaltstitel von Imamen - beantwortet durch 3904/AB-BR/2024 (FPÖ)](https://www.parlament.gv.at/gegenstand/BR/J-BR/4213) | BR/J-BR/4213 | named on the item (Schriftliche Anfrage - BR) | religious freedom |
 
 3 earlier item(s) are in the store.
 
@@ -88,6 +106,25 @@ The latest 20:
 - **Committees:** **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Schriftführer, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Arbeit und Soziales (Ersatzmitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Ersatzmitglied, since 26 February 2025); Ausschuss für Land- und Forstwirtschaft (Mitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 6 March 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 24 September 2025); Tourismusausschuss (Mitglied, since 26 February 2025); Tourismusausschuss (Obmann, since 26 February 2025); Umweltausschuss (Ersatzmitglied, since 26 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2024 |  | 2 (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2026 |  | 2 (von 1.151 bis 4.000 Euro) | 2026-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2025 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Schwaz | Bezirksparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Schwaz | Mitglied der Bezirksparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Landesparteiobmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Obmann der Talgruppe Zillertal | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Mitglied des Landesparteipräsidiums | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Mitglied des Landesparteivorstandes | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Med. Masseur und Heilmasseur | Med. Masseur und Heilmasseur | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

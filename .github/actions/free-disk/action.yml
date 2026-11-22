@@ -1,0 +1,13 @@
+name: Free runner disk
+description: >-
+  Remove toolchains no parl-monitor job uses (.NET, Android, GHC, CodeQL,
+  Docker images) from a GitHub-hosted runner before the store and the raw
+  archive are pulled, printing df -h before and after. Added 24 October 2026
+  (mx-weekly GitHub half ran out of disk). Use it right after
+  actions/checkout, before the first db_state.py or raw_state.py --pull.
+runs:
+  using: composite
+  steps:
+    - name: Free runner disk
+      shell: bash
+      run: bash tools/free_runner_disk.sh

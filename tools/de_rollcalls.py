@@ -214,6 +214,8 @@ def pull(conn, client, today, legislature=None, log=print, limit=None,
             conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) "
                          "VALUES (?,?,?)", (today, "de-rollcalls",
                                             "{0}: {1}".format(vote_id, exc)))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] poll {0}: {1}".format(vote_id, str(exc)[:70]))
             gaps += 1
             continue
@@ -278,6 +280,7 @@ def pull(conn, client, today, legislature=None, log=print, limit=None,
             conn.execute(
                 "INSERT OR REPLACE INTO de_votes (vote_id, person_id, position) "
                 "VALUES (?,?,?)", (vote_id, person, v.get("vote")))
+        conn.commit()
         new += 1
     conn.commit()
     if ours:

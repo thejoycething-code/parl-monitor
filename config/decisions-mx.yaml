@@ -1,0 +1,268 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the MEXICO monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Mexican campaigner or channel get the Mexican edition, or does it stay a DM to Chris alone?"
+    about: "Congreso de la Unión Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/mexico-scope.md:16 (\"delivered to Christopher alone (Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: nna-stance
+    decision: "What is CitizenGO's position on the reforms to the Ley General de los Derechos de Niñas, Niños y Adolescentes (66/1483 and others), so votes such as dip-66-280 can be scored?"
+    about: "Niñas, Niños y Adolescentes"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-18
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude drafts a direction per bill for Chris" on
+      the decisions page, 28 October 2026.
+    options:
+      - "Claude drafts a direction per bill for Chris"
+      - "mark them out of play"
+      - "leave them for a person"
+    recommended: "Claude drafts a direction per bill for Chris"
+    reason: "it is second on the shortlist (tier 1, four areas) and has no direction"
+    source: "config/mx_stance.yaml:175; docs/5ca-mx-shortlist.md (#2)"
+
+  - id: senate-robots
+    decision: "Is the Senate's robots.txt `Disallow: /#test` taken as written (Senate out, MX4), or does CitizenGO ask the Senate's comunicación social for permission?"
+    about: "Senado de la Rep"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "treat it as a typo" on the decisions page, 28
+      October 2026.
+    options:
+      - "take it as written"
+      - "ask the Senate for permission"
+      - "treat it as a typo"
+    recommended: "ask the Senate for permission, keeping it out until then"
+    reason: "MX4 kept it out, yet the scope still lists it as waiting on Chris (21 October)"
+    source: "docs/mexico-scope.md:399-403, 529; docs/country-decisions-2026-10-10.md:125"
+
+  - id: runner-probe
+    decision: "Does Chris dispatch a runner-side probe so Mexico's written questions (and the reservas reader) can be measured (sessions may not dispatch workflows)?"
+    about: "preguntas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "dispatch the probe" on the decisions page, 28
+      October 2026.
+    options:
+      - "dispatch the probe"
+      - "leave it as a gap"
+    recommended: "dispatch the probe"
+    reason: "nothing can be measured from the UK"
+    source: "docs/mexico-scope.md:501-522, 535"
+
+  - id: puebla-route
+    decision: "Puebla's Congress was never emailed (no verified address): use the PNT transparency platform, find an address, or rely on the SCJN route?"
+    about: "Puebla"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "the PNT formal route" on the decisions page, 28
+      October 2026.
+    options:
+      - "the PNT formal route"
+      - "find an address and email"
+      - "rely on the SCJN route"
+    recommended: "the PNT formal route"
+    reason: "it needs no address; the SCJN reader covers the gap meanwhile"
+    source: "docs/mexico-regions-scope.md:291, 378-382; docs/country-parity-handover.md:1209-1210"
+
+  - id: campeche-slp-replies
+    decision: "Campeche and San Luis Potosí have not answered the access emails of 12-13 October: chase them, or keep the gazette routes only?"
+    about: "Campeche"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "chase once" on the decisions page, 28 October 2026.
+    options:
+      - "chase once"
+      - "wait"
+      - "gazette routes only"
+    recommended: "chase once"
+    reason: "the gazette readers cover the gap meanwhile"
+    source: "docs/mexico-regions-scope.md:271-277"
+
+  - id: mexican-exit
+    decision: "Does the Mini use a Mexican address (a VPN exit) for the five state congresses unreachable from the UK (Veracruz, Guanajuato, Nuevo León, Michoacán, Zacatecas)?"
+    about: "Veracruz"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "wait for the GitHub runner, then the SCJN fallback"
+      on the decisions page, 28 October 2026.
+    options:
+      - "wait for the GitHub runner, then the SCJN fallback"
+      - "a VPN exit (paid, needs Chris)"
+    recommended: "wait for the GitHub runner, then the SCJN fallback"
+    reason: "no VPN exit without Chris, and the free routes are not exhausted"
+    source: "docs/mexico-regions-scope.md:278-280; docs/country-parity-handover.md:200-202, 1250"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Spanish (Mexico) term list as a native speaker, using the review pack of 20 October?"
+    about: "términos"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/mexico-scope.md:412-414 (CitizenGO Mexico \"the obvious reviewer\"); docs/taxonomy-review/mx.md:22; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: terms
+    decision: "Are the Mexican terms approved and what is in scope?"
+    about: "feminicidio"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Terms approved (MX1); feminicide in (MX2); political gender violence area 7 (MX3)."
+    source: "docs/country-decisions-2026-10-10.md:53, 72"
+
+  - id: runtime
+    decision: "How often does the Mexico edition run?"
+    about: "fortnight"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Fortnightly on GitHub Actions (X9)."
+    source: "docs/country-decisions-2026-10-10.md (X9)"
+
+  - id: watchlist
+    decision: "Is the Mexican watchlist approved?"
+    about: "watchlist"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "MX5 approved as drafted."
+    source: "docs/country-decisions-2026-10-10.md:83"
+
+  - id: blocked-states
+    decision: "Are the blocked state congresses asked for access?"
+    about: "state congress"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Email all three and prepare alternative methods too\"; on Puebla, \"Find an alternate method\"."
+    source: "docs/mexico-regions-scope.md:291-292, 328; PRs #155, #158"
+
+  - id: states-watchlist
+    decision: "How is the Mexican states' watchlist made?"
+    about: "estatal"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Seed from what's on our ground.\" (11 state items)."
+    source: "docs/country-decisions-2026-10-12.md:237, 259"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

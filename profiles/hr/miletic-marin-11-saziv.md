@@ -1,6 +1,6 @@
 # Miletić, Marin
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** Most; as listed, not party at the vote, X6
 - **Constituency or region:** VIII. izborna jedinica
@@ -9,12 +9,17 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
+- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; Most; the current unbroken run of periods, as the source dates them)
 - **Terms in the source:** saziv 10, Most; saziv 11, Most (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 27 September 2024 to 1 October 2026 (the Sabor's transcripts, seen in debate 148 time(s))
+- MOST: 16 May 2024 to 29 October 2026 (the Sabor's transcripts, seen in debate 170 time(s))
 
 ## Votes on our ground (8)
 
@@ -33,6 +38,13 @@ Every vote:
 | 14 Mar 2025 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2023. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2023-godinu-podnositeljica?t=152680&tid=213318) | parental rights and education, tier 2 |
 | 14 Mar 2025 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2023. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2023-godinu?t=152678&tid=213317) | sex-based rights, tier 2 |
 | 11 Oct 2024 | abstained | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) | free speech and civil liberties, tier 1 |
+
+## Committees and groups (7)
+
+- **Committees:** Odbor za europske poslove (Članovi); Odbor za Hrvate izvan Republike Hrvatske (Članovi); Odbor za obitelj, mlade i sport (Potpredsjednik); Odbor za obrazovanje, znanost i kulturu (Članovi); Odbor za zaštitu okoliša i prirode (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Voditelj).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

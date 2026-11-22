@@ -6,6 +6,10 @@
      on Saturdays, .github/workflows/br-weekly.yml) are the backup and skip
      themselves when this has run (the gate allows 300 minutes, because
      09:30 London is 08:30 UTC in summer, five hours before the 13:30 retry).
+     Time limit 75 minutes since 22 November 2026 (Chris: "Yes, raise it"): at
+     the default hour the job was cut off on 21 November before its last step,
+     the TSE's results by state (br_seat_events overdue). It collects outside
+     the writers' lock, so the longer limit holds nothing up.
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.br-weekly.plist -->
 <plist version="1.0">
@@ -18,6 +22,11 @@
     <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
     <string>br-weekly</string>
   </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>JOB_TIMEOUT</key>
+    <string>4500</string>
+  </dict>
   <key>StartCalendarInterval</key>
   <array>
     <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>30</integer></dict>

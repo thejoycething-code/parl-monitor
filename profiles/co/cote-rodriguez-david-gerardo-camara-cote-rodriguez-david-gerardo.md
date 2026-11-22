@@ -1,6 +1,6 @@
 # COTE RODRÍGUEZ DAVID GERARDO
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CENTRO DEMOCRÁTICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
@@ -18,6 +18,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 22 Jul 2026 | PROTECCIÓN DE LA VIDA DESDE LA FECUNDACIÓN | camara/2026/53 | author | abortion, **watched** |
 | 22 Jul 2026 | PROHIBICIÓN DE LA GESTACIÓN SUBROGADA | camara/2026/52 | author | abortion, surrogacy and embryology, prostitution and trafficking, **watched** |
 |  | LEY ÉL ES ÉL Y ELLA ES ELLA | camara/2026/367 | author | sex-based rights, parental rights and education, **watched** |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

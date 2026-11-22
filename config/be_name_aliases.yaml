@@ -1,0 +1,58 @@
+# Names the Chamber's vote lists print that no rule ties to its member list:
+# a formal forename where the list has the one the member uses, or one half
+# of a double surname. Read by tools/be_rollcalls.py (load_aliases); every
+# entry checked by hand against be_members on 29 October 2026, from the
+# legislature the name was printed in. A name not here and not matched stays
+# unresolved: never a guess between members.
+#
+# Left out on purpose (no member on the list is certainly them): "Collignon
+# Christophe", "Annane Jihane", "Ramaekers Jef" (printed in 53/001 and 53/061
+# annexes, on no member list of the 50th-55th; the Chamber's register of
+# political actors, data.lachambre.be/v0/actr, has Christophe Collignon as
+# actor 4401 and Jihane Annane as 5051, ids that are not member keys, and
+# its only Jef Ramaekers, 202, sat 1968-1987) and the bare "Somers" of the
+# 52nd (Bart and Ine both sat; the register has both, 858 and 4925).
+# "Marianne" (55/031) was a parsing fault, not a name: the record prints
+# "Verhaert, Marianne", and tools/be_rollcalls.py now reads it as one name.
+#
+# Added 13 November 2026, checked against the Chamber's member lists
+# (cvlist54.cfm?legis=N) and the record that printed the name: "Flahaux
+# André" and "Bihed Mathieu" are misprints of 55th members; Sybille de
+# Coster-Bauchau is printed "de Coster-Bauchau (M.,S.)" in 54/001; Dominica
+# Van Gool is sworn in as Antwerp's first substitute for Servais
+# Verherstraeten in 53/124 and the 53rd lists that seat's member only as
+# "Van Gool Nik" (06119), the name she uses.
+#
+# Added 13 November 2026 (later): "Dedry Marie" (54/012 and on) and "Dedrij
+# Marie" (54th, June 2014) are Anne Dedry, 06813: the 54th lists no other
+# Dedry, and the Chamber's register of political actors
+# (data.lachambre.be/v0/actr?name=Dedry) has one, Anne, actor 6813, the same
+# number as her member key. "Van Biesen Luc" (53/060, vote 2) is Luk Van
+# Biesen, 01139, on the 52nd, 53rd and 54th lists; no other Van Biesen sat.
+aliases:
+  - {printed: "Arens Joseph", member_key: "00866", member: "Arens Josy", seen: "53rd"}
+  - {printed: "Battheu Sabien", member_key: "01032", member: "Lahaye-Battheu Sabien", seen: "53rd, 54th"}
+  - {printed: "Fernandez Fernandez Julia", member_key: "01279", member: "Fernandez Fernandez Julie", seen: "53rd, 54th"}
+  - {printed: "Demol Elsa", member_key: "04665", member: "Demol Els", seen: "53rd"}
+  - {printed: "Calvo y Castañer Kristof", member_key: "06128", member: "Calvo Kristof", seen: "53rd, 54th"}
+  - {printed: "Caverenne Valérie", member_key: "06445", member: "Warzée-Caverenne Valérie", seen: "53rd"}
+  - {printed: "Wierinck Godelieve", member_key: "06244", member: "Wierinck Lieve", seen: "53rd"}
+  - {printed: "Van Noppen Florentinus", member_key: "01229", member: "Van Noppen Flor", seen: "53rd"}
+  - {printed: "De Ridder Min", member_key: "06146", member: "De Ridder Minneke", seen: "53rd"}
+  - {printed: "Rolin Myriam", member_key: "06201", member: "Delacroix-Rolin Myriam", seen: "53rd"}
+  - {printed: "Hugon Claire", member_key: "07108", member: "Hugon Lecharlier Claire", seen: "55th"}
+  - {printed: "Van Hees Marc", member_key: "06701", member: "Van Hees Marco", seen: "54th"}
+  - {printed: "De Coninck Ines", member_key: "06842", member: "De Coninck Inez", seen: "54th"}
+  - {printed: "Van Peel Valerie-Anne", member_key: "06589", member: "Van Peel Valerie", seen: "54th"}
+  - {printed: "Mailleux Caroline", member_key: "06385", member: "Cassart-Mailleux Caroline", seen: "54th"}
+  - {printed: "Geens Koenraad", member_key: "06850", member: "Geens Koen", seen: "54th"}
+  - {printed: "Wollants Ber", member_key: "06147", member: "Wollants Bert", seen: "55th"}
+  - {printed: "A ouasti Khalil", member_key: "07124", member: "Aouasti Khalil", seen: "55th"}
+  - {printed: "Flahaux André", member_key: "00761", member: "Flahaut André", seen: "55th"}
+  - {printed: "Bihed Mathieu", member_key: "07254", member: "Bihet Mathieu", seen: "55th"}
+  - {printed: "Bauchau Marie", member_key: "06286", member: "de Coster-Bauchau Sybille", seen: "54th"}
+  - {printed: "de Coster-Bauchau Marie", member_key: "06286", member: "de Coster-Bauchau Sybille", seen: "54th"}
+  - {printed: "Van Gool Dominica", member_key: "06119", member: "Van Gool Nik", seen: "53rd"}
+  - {printed: "Dedry Marie", member_key: "06813", member: "Dedry Anne", seen: "54th"}
+  - {printed: "Dedrij Marie", member_key: "06813", member: "Dedry Anne", seen: "54th"}
+  - {printed: "Van Biesen Luc", member_key: "01139", member: "Van Biesen Luk", seen: "53rd"}

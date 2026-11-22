@@ -1,6 +1,6 @@
 # Alain Marc
 
-France, senat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, senat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** UCI; latest seen in the member list
 - **Constituency or region:** Aveyron
@@ -9,23 +9,29 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (fr-amo30, 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+- Not in the service source read (fr-amo30, 14 November 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 21 July 2026).
+- Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 21 July 2026); UCI (first 13 October 2026, last 13 November 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “abstention” 24, “pour” 19, “nonVotant” 18, “contre” 12.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “abstention” 24, “nonVotant” 13, “pour” 2; gender medicine and children: “nonVotant” 4; sex-based rights: “pour” 4; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 5, “pour” 3; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “nonVotant” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 30, against it 1.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 9, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Jul 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux; on…](https://www.senat.fr/scrutin-public/2025/scr2025-337.html) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 7 Jul 2026 | pour | Les Indépendants (at the vote) | [sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la questio…](https://www.senat.fr/scrutin-public/2025/scr2025-328.html) · their vote meant: to declare there is no need to debate the assisted dying bill at this new reading, so the Senate ends its consideration of it without examining the articles (read by the free session judge) | assisted dying, tier 1 |
+| 21 Jul 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux; on…](https://www.senat.fr/scrutin-public/2025/scr2025-337.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 7 Jul 2026 | pour | Les Indépendants (at the vote) | [sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la questio…](https://www.senat.fr/scrutin-public/2025/scr2025-328.html) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to declare there is no need to debate the assisted dying bill at this new reading, so the Senate ends its consideration of it without examining the articles (read by the free session judge) | assisted dying, tier 1 |
 | 16 Jun 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France he…](https://www.senat.fr/scrutin-public/2025/scr2025-313.html) · their vote meant: to pass as a whole the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
 | 9 Jun 2026 | nonVotant | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir la neutralité financière du don d'organes et d'autres éléments et produits du cor…](https://www.senat.fr/scrutin-public/2025/scr2025-294.html) | organ donation, tier 1 |
 | 11 May 2026 | abstention | Les Indépendants (at the vote) | [sur l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture); on: Fin de vie](https://www.senat.fr/scrutin-public/2025/scr2025-265.html) · **watched** | assisted dying, tier 1 |
@@ -43,7 +49,7 @@ The latest 20:
 | 11 May 2026 | nonVotant | Les Indépendants (at the vote) | [sur l'amendement n° 201 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, à l'article 2 de la proposition de loi r…](https://www.senat.fr/scrutin-public/2025/scr2025-253.html) · **watched** | assisted dying, tier 1 |
 | 11 May 2026 | nonVotant | Les Indépendants (at the vote) | [sur les amendements identiques n° 79 rectifié quater, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, n° 118 rectifié…](https://www.senat.fr/scrutin-public/2025/scr2025-252.html) · **watched** | assisted dying, tier 1 |
 | 11 May 2026 | nonVotant | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** | assisted dying, tier 2 |
-| 5 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
+| 5 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **with us** (confirmed reading) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
 53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

@@ -1,6 +1,6 @@
 # Duzdar Muna, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (28 January 2010 to 18 November 2012); SPÖ (9 November 2017 to 22 October 2019); SPÖ (4 July 2023 to 23 October 2024); SPÖ (7 March 2025 to now).
 
-## Votes on our ground (78)
+## 5CA placement
 
-DERIVED positions (78, from the group's vote, X5; not recorded per member): “Dafür” 50, “Dagegen” 28.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dafür” 13, “Dagegen” 12; parental rights and education: “Dafür” 1; free speech and civil liberties: “Dafür” 1; religious freedom: “Dafür” 5, “Dagegen” 5; marriage and family: “Dafür” 21, “Dagegen” 7; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-02; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (134)
+
+DERIVED positions (134, from the group's vote, X5; not recorded per member): “Dafür” 91, “Dagegen” 43.
+By area (every vote): abortion: “Dafür” 4, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 2; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dafür” 3, “Dagegen” 1; sex-based rights: “Dafür” 21, “Dagegen” 17; parental rights and education: “Dagegen” 4, “Dafür” 2; free speech and civil liberties: “Dafür” 1; religious freedom: “Dafür” 10, “Dagegen” 5; marriage and family: “Dafür” 36, “Dagegen” 11; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,14 +59,36 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Feb 2018 | [Sonderstaatsanwaltschaften gegen Computerkriminalität und Hass im Netz - beantwortet durch 348/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/339) | XXVI/J/339 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 3 May 2012 | [Entwicklung der Vorratsdatenspeicherung auf europäischer Ebene (ÖVP)](https://www.parlament.gv.at/gegenstand/BR/M-BR/1813) | BR/M-BR/1813 | named on the item (Mündliche Anfrage - BR) | free speech and civil liberties |
+| 3 May 2012 | [Bekämpfung des Menschenhandels (SPÖ)](https://www.parlament.gv.at/gegenstand/BR/M-BR/1810) | BR/M-BR/1810 | named on the item (Mündliche Anfrage - BR) | prostitution and trafficking |
+| 1 Mar 2011 | [gemeinsame Obsorge - beantwortet durch 2591/AB-BR/2011 (SPÖ)](https://www.parlament.gv.at/gegenstand/BR/J-BR/2799) | BR/J-BR/2799 | named on the item (Schriftliche Anfrage - BR) | marriage and family |
+
+## Committees and groups (11)
 
 - **Committees:** **Justizausschuss (Mitglied, since 7 March 2025)** (on our ground: the justice committee); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 7 March 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 7 March 2025); Geschäftsordnungsausschuss (Mitglied, since 7 March 2025); Verfassungsausschuss (Mitglied, since 7 March 2025); Verfassungsausschuss (Obfrau, since 13 March 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 19 November 2025); Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Schriftführerin, since 20 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Donaustadt | stv. Schriftführerin | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Rechtsanwältin | Rechtsanwältin | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 11 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

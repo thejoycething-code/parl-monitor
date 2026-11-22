@@ -1,6 +1,6 @@
 # Tomás Pereira
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** L; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Lisboa
@@ -13,7 +13,13 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 12 March 2026 to 10 April 2026 (Assembleia da República; legislature XVII; L)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: L (25 October 2019 to 16 October 2026).
+Group spells, as the source dates them: L (25 October 2019 to 13 November 2026).
+
+## 5CA placement
+
+- gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (6)
 
@@ -36,6 +42,12 @@ Every vote:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 Mar 2026 | [Recomenda ao Governo o reforço da resposta humanitária à crise na Somália e o acolhimento de refugiados somalis, incluindo refugiados crist…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356388) | XVII/R/720 | author | religious freedom |
+
+## Attendance
+
+- **Plenary**: present at 12 of 12 sitting(s), 2026-03-12 to 2026-04-10.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

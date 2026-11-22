@@ -12,6 +12,7 @@ lists agree. sitl_est_2.html is the same page untouched.
 import importlib.util
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -364,12 +365,266 @@ class Votes(unittest.TestCase):
                                     .fetchone()[0]), [1])
 
 
+class LxivPeriods(unittest.TestCase):
+    def test_links_with_a_class_after_the_href(self):
+        # The LXIV's page of periods (raw archive, 15 November 2026).
+        page = ('<TD valign="bottom"><a href="votacionesxperiodonplxiv.php?pert=1" '
+                'class="linkVerde">Primer Per\u00edodo de Sesiones Ordinarias del Primer A\u00f1o</a> </TD>'
+                '<TD><a href="votacionesxperiodonplxiv.php?pert=3" class="linkVerde">'
+                'Periodo Extraordinario del Primer Receso del Primer A\u00f1o</a></TD>')
+        got = mxr.parse_periods(page)
+        self.assertEqual([p for p, _ in got], [1, 3])
+        self.assertTrue(got[0][1].startswith("Primer Per"))
+
+
+class LxivTotals(unittest.TestCase):
+    PAGE = ('<td colspan=7 class="Estilo51">DECRETO ... <br> 2-Abril-2019</td></tr><tr>'
+            '<td width="100" class="Estilo51">Grupo Parlamentario</td>'
+            '<td>A FAVOR</td><td>EN CONTRA</td><td>ABSTENCI\u00d3N</td><td>SOLO ASISTENCIA</td>'
+            '<td>AUSENTE</td><td>TOTAL</td></tr>'
+            '<tr bgcolor="#E3DAC1"><td width="100" class="textoNegro" align="center">'
+            '<a href="listados_votacionesnplxiv.php?partidot=14&amp;votaciont=102" '
+            'class="linkNegro">MORENA</a></td><td>228</td><td>2</td><td>1</td><td>1</td>'
+            '<td>26</td><td>258</td></tr>'
+            '<tr><td>TOTAL</td><td>228</td><td>2</td><td>1</td><td>1</td><td>26</td>'
+            '<td>258</td></tr>')
+
+    def test_mixed_case_header(self):
+        # The LXIV's totals page (raw archive, 15 November 2026): "Grupo
+        # Parlamentario", so every LXIV vote parsed to no lists.
+        est = mxr.parse_estadistico(self.PAGE)
+        self.assertEqual(est["lists"], [(14, "MORENA")])
+        self.assertEqual(est["total"], [228, 2, 1, 1, 26, 258])
+
+    def test_a_page_without_lists_is_a_gap_not_a_read(self):
+        conn = store()
+        routes = [(k, v) for k, v in vote_routes() if "estadistico" not in k]
+        routes.append(("estadistico_votacionnplxvi.php?votaciont=2", b"<html>no table</html>"))
+        new, read, _ours, gaps = mxr.pull_votes(conn, FakeClient(routes), "2026-10-10",
+                                                gaceta={}, log=lambda *a: None)
+        self.assertEqual((new, read, gaps), (1, 0, 1))
+        self.assertIsNone(conn.execute("SELECT positions FROM mx_divisions").fetchone()[0])
+
+    def test_a_vote_stored_with_zero_positions_is_read_again(self):
+        conn = store()
+        mxr.pull_votes(conn, FakeClient(vote_routes()), "2026-10-10", gaceta={},
+                       log=lambda *a: None)
+        conn.execute("DELETE FROM mx_votes")
+        conn.execute("UPDATE mx_divisions SET positions=0")
+        _new, read, _ours, _gaps = mxr.pull_votes(conn, FakeClient(vote_routes()), "2026-10-17",
+                                                  gaceta={}, log=lambda *a: None)
+        self.assertEqual(read, 1)
+        self.assertEqual(conn.execute("SELECT count(*) FROM mx_votes").fetchone()[0], 7)
+
+
+class LxivLists(unittest.TestCase):
+    # mx-rollcalls_sitl-64-list-162-1 (raw archive, 15 November 2026).
+    PAGE = ('<td width="20" valign="top" class="textoNegro"><span class="textoNegro"><b>1</B>'
+            '</span> </td>\n<td width="400" valign="top" align="left" class="textoNegro">'
+            '<span class="textoNegro"><a href="votaciones_por_pernplxiv.php?iddipt=476&pert=4" '
+            'class="linkVerde" >Acosta Pe\u00f1a Brasil Alberto</a></span></td>\n'
+            '<td width="280" valign="top" class="textoNegro"><span class="textoNegro"> Ausente'
+            '</span></td>\n'
+            '<td width="20" class="textoNegro"><span class="textoNegro"><b>2</B></span> </td>\n'
+            '<td class="textoNegro"><span class="textoNegro"><a href="votaciones_por_pernplxiv.php'
+            '?iddipt=477&pert=4" class="linkVerde" >Otra Persona</a></span></td>\n'
+            '<td class="textoNegro"><span class="textoNegro">A favor</span></td>')
+
+    def test_lxiv_list(self):
+        self.assertEqual(mxr.parse_listado(self.PAGE),
+                         [(476, "Acosta Pe\u00f1a Brasil Alberto", "Ausente"),
+                          (477, "Otra Persona", "A favor")])
+
+    def test_lxvi_list_still_reads(self):
+        rows = mxr.parse_listado(raw("sitl_list_2_14.html").decode("utf-8", "replace"))
+        self.assertTrue(rows)
+        self.assertEqual(rows[0][0], 274)
+        self.assertEqual(rows[0][2], "Ausente")
+
+    def test_lists_without_deputies_are_a_gap(self):
+        conn = store()
+        routes = [(k, (b"<html></html>" if "listados" in k or "partidot" in k else v))
+                  for k, v in vote_routes()]
+        _new, read, _ours, gaps = mxr.pull_votes(conn, FakeClient(routes), "2026-10-10",
+                                                 gaceta={}, log=lambda *a: None)
+        self.assertEqual((read, gaps), (0, 1))
+        self.assertIsNone(conn.execute("SELECT positions FROM mx_divisions").fetchone()[0])
+
+
+class Shards(unittest.TestCase):
+    """Side by side (15 November 2026): shard K/N reads only the votes whose
+    number is K mod N; every shard indexes them all."""
+
+    def test_a_shard_reads_only_its_share(self):
+        for shard, want in (((1, 2), 0), ((0, 2), 1)):
+            conn = store()
+            new, read, _ours, _gaps = mxr.pull_votes(conn, FakeClient(vote_routes()),
+                                                     "2026-10-10", gaceta={},
+                                                     log=lambda *a: None, shard=shard)
+            self.assertEqual((new, read), (want, want), shard)
+            # Another shard's vote is not even indexed: its row would be
+            # merged over the shard that read it.
+            self.assertEqual(conn.execute("SELECT count(*) FROM mx_divisions").fetchone()[0],
+                             want)
+
+    def test_parse_shard(self):
+        self.assertEqual(mxr.parse_shard("1/3"), (1, 3))
+        self.assertIsNone(mxr.parse_shard(""))
+        for bad in ("3/3", "x", "1/0"):
+            with self.assertRaises(Exception):
+                mxr.parse_shard(bad)
+
+    def test_wired_from_the_mini_to_the_runner(self):
+        def read(*parts):
+            with open(os.path.join(ROOT, *parts), encoding="utf-8") as fh:
+                return fh.read()
+        self.assertIn('-f shard="${MX_HISTORY_SHARD:-}"', read("jobs", "mx-history-backfill.sh"))
+        flow = read(".github", "workflows", "mx-history.yml")
+        self.assertIn("MX_HISTORY_SHARD: ${{ inputs.shard }}", flow)
+        # Only a stage_only run leaves the writers' group.
+        self.assertIn("inputs.stage_only == true && format('mx-history-stage-{0}', inputs.shard)"
+                      " || 'parl-monitor-state'", flow)
+        self.assertIn('--shard "$MX_HISTORY_SHARD"', read("jobs", "mx-history-collect.sh"))
+
+
+def hist(name):
+    return raw("gaceta_hist_{0}.html".format(name))
+
+
+# The LXIII's first table cut to two party cells (PRI favor 188, MORENA contra
+# 35), its Total column to match: the markup is the Gaceta's own
+# (gaceta_hist_tabla-63.html), the replies the probe's (run 44309836611).
+def two_cell_tabla():
+    page = hist("tabla-63").decode("latin-1")
+    keep = {"lola[11]": "188", "lola[12]": "35", "lola[21]": "188", "lola[62]": "35"}
+    page = re.sub(r'<input type="submit" name="(lola\[\d+\])" value="(\d+)">',
+                  lambda m: ('<input type="submit" name="{0}" value="{1}">'.format(
+                      m.group(1), keep[m.group(1)]) if m.group(1) in keep
+                      else '<INPUT TYPE=BUTTON BORDER="5" VALUE=" 0 ">'), page)
+    return page.encode("latin-1")
+
+
+class FakePostClient(FakeClient):
+    def __init__(self, routes, posts, fail=()):
+        super().__init__(routes, fail)
+        self.posts, self.sent = posts, []
+
+    def post_form(self, url, fields, feed, slug, **kw):
+        button = [k for k in fields if k.startswith("lola[")][0]
+        self.sent.append((url, button, fields))
+        if button not in self.posts:
+            raise FetchError(url, feed, slug, 1, "HTTP Error 500")
+        return self.posts[button].decode(kw.get("encoding") or "utf-8")
+
+
+def history_client(posts=None):
+    routes = [("gp_votaciones.html", hist("gaceta-votaciones")),
+              ("vot63_a1primero.html", hist("list-63")),
+              ("tabla1or1-1.php3", two_cell_tabla()),
+              ("/Votaciones/63/vot63_", b"")]  # the LXIII's seven other lists: empty
+    if posts is None:
+        posts = {"lola[21]": hist("post-63-21"), "lola[62]": hist("post-63-62")}
+    return FakePostClient(routes, posts)
+
+
+class GacetaHistory(unittest.TestCase):
+    """2009-18 (18 November 2026: Chris, "Fetch me 2009-18"): SITL has no
+    LXI-LXIII pages, so the votes come from the Gaceta's tables and the
+    deputies' names from the buttons of their form."""
+
+    def test_the_form_maps_buttons_to_party_and_position(self):
+        f = mxr.parse_gaceta_form(page("gaceta_hist_tabla-63.html"))
+        self.assertEqual(f["action"], "/voto63/ordi11/lanordi11.php3")
+        self.assertEqual(sorted(f["hidden"]), ["evento", "nomtit"])
+        self.assertEqual(f["date"], "2015-10-15")
+        self.assertTrue(f["title"].startswith("De la Comisión de Hacienda"))
+        self.assertEqual(f["total"], [419, 36, 0, 0, 43, 498])
+        self.assertEqual(f["groups"]["MORENA"], [0, 35, 0, 0, 0, 35])  # printed MRN
+        cells = {c[0]: c[1:] for c in f["cells"]}
+        self.assertEqual(cells["lola[21]"], (188, "PRI", "A favor"))
+        self.assertEqual(cells["lola[62]"], (35, "MORENA", "En contra"))
+        self.assertEqual(cells["lola[111]"], (1, "IND", "A favor"))  # column 11
+        self.assertEqual(cells["lola[25]"], (14, "PRI", "Ausente"))
+        self.assertNotIn("lola[11]", cells)  # the Total column is not asked
+
+    def test_every_legislature_prints_the_same_form(self):
+        for leg, total, parties in ((61, [380, 77, 9, 3, 31, 500], "CONV"),
+                                    (62, [409, 22, 0, 0, 68, 499], "SP")):
+            f = mxr.parse_gaceta_form(page("gaceta_hist_tabla-{0}.html".format(leg)))
+            self.assertEqual(f["total"], total)
+            self.assertIn(parties, f["parties"])
+            self.assertEqual(sum(c[1] for c in f["cells"]), total[5])
+
+    def test_the_reply_lists_every_name(self):
+        for cell, count, first in (("61-22", 4, "Ahued Bardahuil Ricardo"),
+                                   ("62-42", 7, "Bojórquez Javier Claudia Elizabeth"),
+                                   ("63-21", 188, "Abdala Carmona Yahleel")):
+            printed, names = mxr.parse_gaceta_lista(hist("post-" + cell).decode("latin-1"))
+            self.assertEqual((printed, len(names), names[0]), (count, count, first))
+
+    def test_vote_numbers_and_name_keys(self):
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/63/tabla1or1-1.php3"), 111001)
+        self.assertEqual(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/tabla2ex4-12.php3"), 224012)
+        self.assertIsNone(mxr.gaceta_votaciont("/Gaceta/Votaciones/62/votos.php3"))
+        self.assertEqual(mxr.name_key(63, "Álvarez López Jesús Emiliano"),
+                         "63/n:alvarez-lopez-jesus-emiliano")
+
+    def test_a_vote_is_stored_with_every_deputy(self):
+        conn, client = store(), history_client()
+        new, read, _ours, gaps = mxr.pull_gaceta_history(conn, client, "2026-11-18", 63,
+                                                         log=lambda *a: None, limit=1)
+        self.assertEqual((new, read, gaps), (53, 1, 0))
+        row = conn.execute("SELECT favor, contra, total, positions, date, gaceta_tabla, period "
+                           "FROM mx_divisions WHERE division_key='dip-63-111001'").fetchone()
+        row = tuple(row)
+        self.assertEqual(row, (188, 35, 223, 223, "2015-10-15",
+                               "/Gaceta/Votaciones/63/tabla1or1-1.php3", "a1primero"))
+        self.assertEqual(tuple(conn.execute(
+            "SELECT position, party FROM mx_votes WHERE member_key='63/n:abdala-dartigues-rodrigo'"
+        ).fetchone()), ("En contra", "MORENA"))
+        self.assertEqual(conn.execute("SELECT count(*) FROM mx_members WHERE legislature=63"
+                                      ).fetchone()[0], 223)
+        # Asked of the form's own action, with its hidden fields, as Latin-1.
+        url, _button, fields = client.sent[0]
+        self.assertEqual(url, "https://gaceta.diputados.gob.mx/voto63/ordi11/lanordi11.php3")
+        self.assertIsInstance(fields["nomtit"], bytes)
+        self.assertEqual(fields["evento"], b"1")
+
+    def test_a_list_short_of_its_count_is_a_gap(self):
+        conn = store()
+        client = history_client({"lola[21]": hist("post-63-21"), "lola[62]": hist("post-61-22")})
+        _new, read, _ours, gaps = mxr.pull_gaceta_history(conn, client, "2026-11-18", 63,
+                                                          log=lambda *a: None, limit=1)
+        self.assertEqual((read, gaps), (0, 1))
+        self.assertIsNone(conn.execute("SELECT positions FROM mx_divisions WHERE "
+                                       "division_key='dip-63-111001'").fetchone()[0])
+        self.assertEqual(conn.execute("SELECT count(*) FROM mx_votes").fetchone()[0], 0)
+
+    def test_a_failed_button_is_a_gap_and_read_again(self):
+        conn = store()
+        client = history_client({"lola[21]": hist("post-63-21")})
+        self.assertEqual(mxr.pull_gaceta_history(conn, client, "2026-11-18", 63,
+                                                 log=lambda *a: None, limit=1)[1:4:2], (0, 1))
+        client = history_client()
+        self.assertEqual(mxr.pull_gaceta_history(conn, client, "2026-11-18", 63,
+                                                 log=lambda *a: None, limit=1)[1], 1)
+
+    def test_shards_split_the_tables(self):
+        conn = store()
+        new, _read, _ours, _gaps = mxr.pull_gaceta_history(
+            conn, history_client(), "2026-11-18", 63, log=lambda *a: None, limit=0, shard=(1, 2))
+        vts = [v for (v,) in conn.execute("SELECT votaciont FROM mx_divisions")]
+        self.assertEqual(new, len(vts))
+        self.assertTrue(vts and all(v % 2 == 1 for v in vts))
+
+
 class Jobs(unittest.TestCase):
     def test_the_mini_job_is_a_clock_that_needs_no_store(self):
         with open(os.path.join(ROOT, "jobs", "mx-weekly.sh"), encoding="utf-8") as fh:
             src = fh.read()
         self.assertIn("\n# mini_run: no-store", src)
-        self.assertIn("gh workflow run mx-weekly.yml", src)
+        self.assertIn("github_half mx-weekly.yml", src)
+        self.assertIn("\n# mini_run: collect-outside-lock\n", src)
 
     def test_the_workflow_is_gated_and_runs_the_collect_job(self):
         with open(os.path.join(ROOT, ".github", "workflows", "mx-weekly.yml"),

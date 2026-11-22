@@ -55,7 +55,7 @@ areas:
 """
 
 
-def test_taxonomy():
+def make_taxonomy():
     fd, path = tempfile.mkstemp(suffix=".yaml")
     with os.fdopen(fd, "w", encoding="utf-8") as fh:
         fh.write(TEST_TAXONOMY)
@@ -65,7 +65,7 @@ def test_taxonomy():
         os.unlink(path)
 
 
-TAX = test_taxonomy()
+TAX = make_taxonomy()
 
 
 class FakeClient:
@@ -265,6 +265,51 @@ class ClassifyTests(unittest.TestCase):
         for boletin, (areas, why) in cl_store.watchlist().items():
             self.assertRegex(boletin, r"^\d{4,5}-\d{2}$")
             self.assertTrue(areas and why, boletin)
+
+
+BCN_REPLY = json.dumps({"head": {"vars": ["sen", "name", "given", "s1", "s2", "start", "end"]},
+                        "results": {"bindings": [
+    {"sen": {"value": "1507"}, "name": {"value": "Daniella Cicardini Milla"},
+     "given": {"value": "Daniella"}, "s1": {"value": "Cicardini"}, "s2": {"value": "Milla"},
+     "start": {"value": "2026-03-11"}, "end": {"value": "2034-03-10"}},
+    {"sen": {"value": "987"}, "name": {"value": "Ricardo Lagos Weber"},
+     "given": {"value": "Ricardo"}, "s1": {"value": "Lagos"}, "s2": {"value": "Weber"},
+     "start": {"value": "2022-03-11"}, "end": {"value": "2030-03-10"}},
+    {"sen": {"value": "987"}, "name": {"value": "Ricardo Lagos Weber"},
+     "start": {"value": "2022-03-11"}}]}}).encode("utf-8")
+
+
+class BcnSenatorTests(unittest.TestCase):
+    """www.senado.cl refuses us since 22 October 2026: the BCN's open data
+    names the sitting senators (15 November 2026)."""
+
+    def test_parse_keys_on_the_senate_id_with_name_parts(self):
+        got = clr.parse_bcn_senators(json.loads(BCN_REPLY))
+        self.assertEqual([s["member_key"] for s in got], ["S-1507", "S-987"])
+        self.assertEqual(got[0]["surname2"], "Milla")
+        self.assertIsNone(got[0]["party"])
+        self.assertIsNone(clr.parse_bcn_senators({"error": "x"}))
+
+    def test_refused_listing_falls_back_to_the_bcn_before_the_stale_list(self):
+        refused = FetchError(clr.SENATORS_PAGE, "cl-rollcalls", "x", 1, "403")
+        client = FakeClient({clr.SENATORS_PAGE: refused,
+                             clr.BCN_SPARQL.split("?")[0]: BCN_REPLY})
+        conn = store()
+        senators, gaps = clr.fetch_senators(conn, client, "2026-11-15", log=lambda *_: None)
+        self.assertEqual(gaps, 0)
+        self.assertEqual(len(senators), 2)
+        self.assertFalse(any("senadores_vigentes" in u for u in client.calls))
+        idx = clr.SenatorIndex(senators)
+        self.assertEqual(idx.resolve("Cicardini M., Daniella")["member_key"], "S-1507")
+
+    def test_bcn_down_too_uses_the_stale_list_as_a_gap(self):
+        refused = FetchError(clr.SENATORS_PAGE, "cl-rollcalls", "x", 1, "403")
+        client = FakeClient({clr.SENATORS_PAGE: refused,
+                             clr.SENATORS_VIGENTES: fx("senadores-vigentes.xml")})
+        conn = store()
+        senators, gaps = clr.fetch_senators(conn, client, "2026-11-15", log=lambda *_: None)
+        self.assertEqual(gaps, 1)
+        self.assertTrue(senators)
 
 
 class PullTests(unittest.TestCase):

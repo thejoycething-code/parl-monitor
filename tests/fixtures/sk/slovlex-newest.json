@@ -1,0 +1,55 @@
+{
+ "totalElements": 12147,
+ "number": 1,
+ "size": 200,
+ "legMaterialList": [
+  {
+   "uuid": "4aa70904-b8dd-47be-b19c-34cc7f9cde56",
+   "typNazov": "Poslanecký návrh zákona",
+   "cisloLegislativnehoMaterialu": "LP/2026/545",
+   "nazov": "Návrh poslancov Národnej rady Slovenskej republiky Karola Farkašovského, Andreja Danka a Adama Lučanského na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 595/2003 Z. z. o dani z príjmov v znení neskorších (tlač 1262)",
+   "stadium": {
+    "hodnota": "MPK",
+    "nazov": "Pripomienkové konanie"
+   },
+   "zaciatokStadia": "2026-10-16",
+   "datumUkonceniaPkMpk": "2026-10-26"
+  },
+  {
+   "uuid": "ea2bc455-687d-41db-ac6f-501a0c6ca986",
+   "typNazov": "Poslanecký návrh zákona",
+   "cisloLegislativnehoMaterialu": "LP/2026/543",
+   "nazov": "Návrh poslancov Národnej rady Slovenskej republiky Miroslava ČELLÁRA, Richarda ELIÁŠA a Štefana GAŠPAROVIČA na vydanie zákona, ktorým sa mení zákon č. 180/2014 Z. z. o podmienkach výkonu volebného práva a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (tlač 1441)",
+   "stadium": {
+    "hodnota": "MPK",
+    "nazov": "Pripomienkové konanie"
+   },
+   "zaciatokStadia": "2026-10-16",
+   "datumUkonceniaPkMpk": "2026-10-26"
+  },
+  {
+   "uuid": "eafec1fb-0f37-46e2-bc7d-5ac73d409026",
+   "typNazov": "Akt EÚ",
+   "cisloLegislativnehoMaterialu": "LPEU/2026/91",
+   "nazov": "COM(2025)984 Návrh NARIADENIE EURÓPSKEHO PARLAMENTU A RADY o urýchlení environmentálnych hodnotení",
+   "stadium": {
+    "hodnota": "MPK",
+    "nazov": "Pripomienkové konanie"
+   },
+   "zaciatokStadia": "2026-10-20",
+   "datumUkonceniaPkMpk": "2026-11-02"
+  },
+  {
+   "uuid": "0ebce2b7-2cdc-4d96-976c-a724042d1443",
+   "typNazov": "Vyhláška",
+   "cisloLegislativnehoMaterialu": "LP/2026/556",
+   "nazov": "Návrh vyhlášky Úradu pre územné plánovanie a výstavbu Slovenskej republiky o poskytovaní dotácií zo štátneho rozpočtu obciam na úhradu nákladov preneseného výkonu štátnej správy na úseku výstavby",
+   "stadium": {
+    "hodnota": "MPK",
+    "nazov": "Pripomienkové konanie"
+   },
+   "zaciatokStadia": "2026-10-20",
+   "datumUkonceniaPkMpk": "2026-11-09"
+  }
+ ]
+}

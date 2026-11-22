@@ -36,7 +36,9 @@ on a 429 throttle and retry after a short wait. Recorded in
 (`src/vote_brief_sources.DE`) read it through the guarded client, 2.5 s
 apart, a 429 retried after the backoff or its Retry-After
 (docs/robots-runtime.md, "Written permissions"). Sidejobs
-(Nebentätigkeiten) stay OFF: Chris's decision. This replaces the decision
+(Nebentätigkeiten) were OFF by Chris's decision of 16 October; since 19
+October 2026 they are read weekly (Chris's decision, branch
+country-member-records), five requests, 2.5 s apart. This replaces the decision
 of 13 October 2026 (read unguarded while permission was requested).
 
 * `parliament-periods?parliament=5&type=legislature` -- the legislature id.
@@ -411,8 +413,12 @@ reader adapter (`src/editions/de.py`); the German edition is still
   Nebentätigkeiten as data (MdB-Stammdaten has neither; the biography XML is
   under /xml/, disallowed). abgeordnetenwatch's sidejobs are data (CC0); its
   API is read under the written permission of 16 October 2026 (votes,
-  profiles, daily vote briefs), but sidejobs stay OFF by Chris's decision:
-  that reader is built and off (`DE_SIDEJOBS=1`).
+  profiles, daily vote briefs); sidejobs are read since 19 October 2026 by
+  Chris's decision (4,681 rows for 615 members of this term on that day;
+  `DE_SIDEJOBS=0` switches them off). The profiles also list each member's
+  co-signed motions and bills on our ground (de_authorship, the analogue of
+  the UK's EDM signatures) and their Anfragen, and a party line DERIVED from
+  each roll call by the listed Fraktion (src/party_line.py).
 - Member profiles: `profiles/de/`, this term's members (a mandate id is per
   term), positions labelled with the Fraktion as stored (X6), committee seats
   flagged on our ground by name (config/member-intel-groups.yaml, the German
@@ -459,3 +465,27 @@ Examples:
 - "Ministerin Prien wirbt in Brüssel für gemeinsame europäische Regeln zum Schutz von Kindern und Jugendlichen im Netz", `press_release`, BMBFSFJ, 16 July 2026 (area 7).
 
 Just outside the window on 16 October: BMG's Suizidpräventionsgesetz Referentenentwurf of 3 July 2026 (the listing's date); it would have been a `bill_draft` on our ground with no deadline printed.
+
+## Parity for the leaders: Verordnungen and the questions page (23 October 2026, branch `leaders-pq-secleg-de`)
+
+Chris, 23 October 2026: bring Germany to the UK's "Written questions and government answers" and "Secondary legislation with scrutiny stages", per the UK Parity audit of 21 October.
+
+**Before.** Secondary legislation: `sec_leg` held nothing for Germany (the `dip` source mirrored only the Rechtsverordnungen the document layer's title search had found: one, outside the year's window; "0 in the window"), and the edition's "Secondary legislation" table listed `de_vorgaenge` rows by stage word only. Questions: 441 answers in `pq_answers`, but the questions page (`partner_site/de/questions.html`) showed each Bundestag question from `de_vorgaenge` as unanswered and listed its answer again as a separate row (87 rows in six months, 37 of them duplicates).
+
+**After.**
+- `src/secondary_leg_sources/de.py`, source `dip`: every Vorgang of type Rechtsverordnung dated in the year is listed from DIP (`/vorgang?f.vorgangstyp=Rechtsverordnung`, guarded client, 100 a page), classified on its title, abstract and DIP's descriptors under the made-regulation gate (tier 1 or watched), and each kept one's positions (`/vorgangsposition`) give laid (Bundesrat or Bundestag, with the Drucksache, the ministry and the committees), the committees' recommendations, a Land's Plenarantrag, the plenary's consent ("Zustimmung", "Zustimmung/Änderungen": the Maßgabe procedure, verbatim) or refusal, and promulgation (ausgefertigt, verkündet in the BGBl, as the final instrument). No scrutiny deadline: none is printed as a date. `SL.got(listed=...)` lets the coverage line count what was read, not only what was kept.
+- `tools/de_monitor.py`: the countdown edition carries the UK-style block (`src/country_countdown.secondary_leg_block`) after the publications, replacing the older Reference table when it prints, and the coverage notes carry the secondary legislation line.
+- `src/country_home.question_rows` (minimal hook): a Bundestag question is joined to its `pq_answers` row on the Vorgang id, so it carries the answer, the ministry and the asker once.
+
+**Measured on a copy of store f71c0c8b0384 (dry run, nothing published).** DIP: 110 Rechtsverordnungen dated since 23 October 2025 (two requests), 0 on our ground: the only matches were migration (area 11, never shown: the Ukraine residence orders, the Aufenthaltsverordnung) and tier 2 (Kindergeld data exchange), which the gate keeps out, so the block stays empty this week and the coverage line says "111 in the window, 0 on our ground". Questions page: 87 rows (50 answered, 37 duplicates shown unanswered) became 52 rows, 51 answered.
+
+## Constituencies: the 299 Wahlkreise and their history (29 October 2026, branch `de-constituencies`)
+
+Chris, 29 October 2026: "fill all gaps we can": the UK's Constituencies page for Germany, as Canada's, Australia's and Brazil's.
+
+- `/de/constituencies.html` (src/de_constituencies.py): the 299 Wahlkreise of 2025 on the map, coloured by the party that won the first vote, by the second-vote leader or by the majority; Land tabs; the hemicycle of Wahlkreise by winner with the 23 that took no seat drawn open (Zweitstimmendeckung, the 2023 reform); the sitting members by the Wahlkreis each won or stood in (de_members, with profile links); search and the sortable table.
+- `/de/constituencies/<nnn-name>.html`: each Wahlkreis's results under the same name back to 1949, whatever its number then (linked by name as Canada's are; Chris, 29 October 2026: "Yes, link by name like Canada") (first and second votes by party, majority, turnout), the first-vote winner each time (2025: the Bundeswahlleiterin's members file; 1953-2021: the Bundestag's register, de_mdb_terms, by Wahlperiode and number; 1949's numbers were the Länder's own and are not joined), the change on 2021 as the Bundeswahlleiterin recalculated it onto 2025's lines, and whether 2025's winner took the seat.
+- Data: tools/pull_de_seat_results.py (src/de_seat_results.py), three files from www.bundeswahlleiterin.de (robots.txt a 404): btw_kerg.zip (every election to 2021, 2 MB), the 2025 kerg2.csv and gewaehlte_02.xml; read once per election, not archived, 2.5 s apart; tables de_seat_areas, de_seat_results (parties with 0.5% of a vote or more), de_seat_list, de_seat_events. Only names, parties and votes are kept, never the members file's birth year, birthplace, residence or occupation.
+- Boundaries: data/geo/de-wk.geojson, the Bundeswahlleiterin's generalised 2025 Wahlkreise in WGS84, by tools/fetch_boundaries.py --de (505 KB).
+- Licence: Datenlizenz Deutschland – Namensnennung – 2.0 for the results and the boundaries ("© Geobasis-DE / BKG 2024"), credited on every page.
+- Limits: the Wahlkreise are redrawn before most elections. A page's history follows the name back to the first election where no Wahlkreis, or more than one, bore it; each older result is on that election's boundaries and names the number it had then ("then Wahlkreis 93"), since a redraw that kept the name may have moved the area. The 2025 renumbering had left 192 Wahlkreise with only 2025 under the same number and name; 184 of those kept their name and now have their history (Köln I: 93 until 2021, 92 since). The 23 winners without a seat are named by party only: the candidates' file the Bundeswahlleiterin published was withdrawn on 15 September 2025.

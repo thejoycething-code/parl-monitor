@@ -1,0 +1,59 @@
+# Chudík, Peter
+
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
+
+- **Party:** -; latest seen in the member list
+- **Constituency or region:** Prešovský
+- **Elected on the list of:** SMER - sociálna demokracia
+- **Source id:** `219`
+
+## Length of service
+
+- **Terms in the source:** term 2, ĽS – HZDS; term 7, SMER – sociálna demokracia (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SMER - SD (first 18 April 2016, last 29 October 2019).
+
+## Votes on our ground (175)
+
+Recorded positions (175): “? (zdržal sa)” 73, “Z (za)” 62, “P (proti)” 20, “0 (neprítomný)” 18, “N (nehlasoval)” 2.
+By area (every vote): abortion: “? (zdržal sa)” 4, “Z (za)” 2; sex-based rights: “? (zdržal sa)” 3, “Z (za)” 2, “P (proti)” 1; parental rights and education: “Z (za)” 30, “? (zdržal sa)” 29, “0 (neprítomný)” 13, “P (proti)” 8; free speech and civil liberties: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 2; religious freedom: “Z (za)” 7, “P (proti)” 3, “N (nehlasoval)” 1; marriage and family: “? (zdržal sa)” 30, “Z (za)” 9, “P (proti)” 5, “0 (neprítomný)” 3, “N (nehlasoval)” 1; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 82, against it 2.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Oct 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Simony PETRÍK na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43327) | parental rights and education, tier 2 |
+| 28 Oct 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43300) | parental rights and education, tier 2 |
+| 17 Oct 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1, 4, 6, 8, 10 až 14 a 17 až 19. Návrh poslancov Národnej rady Slove…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43184) | parental rights and education, tier 2 |
+| 17 Oct 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Štefana VAVREKA a Ladislava BALÓDIHO na vydanie…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43186) | parental rights and education, tier 2 |
+| 16 Oct 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Návrh poslancov Národnej rady Slovenskej republiky Róberta M…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43154) | marriage and family, tier 1 |
+| 16 Oct 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Róberta MADEJA, Roberta FICA, Erika TOMÁŠA a Jur…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43156) | marriage and family, tier 1 |
+| 16 Oct 2019 | N (nehlasoval) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Vládny návrh zákona o finančnej podpore činnosti cirkví a ná…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43092) · **against their party's majority** (derived from the roll call) | religious freedom, tier 2 |
+| 16 Oct 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona o finančnej podpore činnosti cirkví a náboženských spoločností (tlač 1597) - tr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43094) | religious freedom, tier 2 |
+| 25 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42998) | abortion, tier 1 |
+| 25 Sep 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Milana KRAJNIAKA a J…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42997) · their vote meant: to pass the text “Návrh poslancov Národnej rady Slovenskej republiky Milana KRAJNIAKA a Jozefa LUKÁČA na…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 25 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Ras…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42996) | abortion, tier 1 |
+| 25 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Ota ŽARNAYA na vydani…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42992) | parental rights and education, tier 2 |
+| 25 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Ota ŽARNAYA na vydani…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42979) | parental rights and education, tier 2 |
+| 25 Sep 2019 | 0 (neprítomný) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Mil…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42988) | free speech and civil liberties, tier 2 |
+| 25 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Richarda VAŠEČKU na v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42995) | abortion, tier 1 |
+| 25 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43007) | marriage and family, tier 2 |
+| 20 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ondreja DOSTÁLA, Alo…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42965) | marriage and family, tier 1 |
+| 20 Sep 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Róberta MADEJA, Robe…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42962) | marriage and family, tier 1 |
+| 20 Sep 2019 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Petry KRIŠTÚFKOVEJ a…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42964) | marriage and family, tier 1 |
+| 19 Sep 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Štefana VAVREKA a La…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42931) | parental rights and education, tier 2 |
+
+155 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the vote page groups each member under (no club: independent). Positions are the Národná rada's codes, with its word beside each.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

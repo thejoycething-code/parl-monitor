@@ -1,17 +1,24 @@
 # QUIÑONES D'HARO PAOLA ANDREA
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** PACTO HISTÓRICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** VALLE DEL CAUCA
 - **Source id:** `camara/quinones d'haro paola andrea`
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 | 20 Jul 2026 | AMPLIACIÓN DE LA LICENCIA DE PATERNIDAD | camara/2026/14 | author | abortion, marriage and family |
+|  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

@@ -1,0 +1,334 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the LATIN AMERICA monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Latin American campaigner or channel get the Latin American edition, or does it stay a DM to Chris alone?"
+    about: "Latin America Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/country-decisions-2026-10-10.md:165-166 (\"to Chris alone by DM\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: gt-enmiendas-request
+    decision: "Guatemala: does Chris send the drafted public-information request to the Congreso's Unidad de Información Pública for the texts of amendments voted in plenary?"
+    about: "enmienda"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send it after checking the address" on the
+      decisions page, 28 October 2026.
+    options:
+      - "send it after checking the address"
+      - "don't send"
+    recommended: "send it after checking the address"
+    reason: "610 of 2,667 Guatemalan votes are on amendments with no readable text"
+    source: "docs/country-parity-handover.md:2371-2394 (\"Requests drafted for Chris (Spanish; not sent)\"); docs/guatemala-scope.md:450-453"
+
+  - id: bo-gaceta-request
+    decision: "Bolivia: does Chris send the drafted request to the Ministerio de la Presidencia (minpres@presidencia.gob.bo) about reaching the Gaceta Oficial from abroad?"
+    about: "Gaceta Oficial de Bolivia"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send it" on the decisions page, 28 October 2026.
+    options:
+      - "send it"
+      - "don't send"
+    recommended: "send it"
+    reason: "the host times out from both the laptop and the Mini"
+    source: "docs/country-parity-handover.md:2353, 2396-2408"
+
+  - id: ec-fiscalizacion-request
+    decision: "Ecuador: does Chris send the drafted request to the Asamblea for documented access to its information-request service, once the address is confirmed?"
+    about: "fiscaliz"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "confirm the address and send" on the decisions
+      page, 28 October 2026.
+    options:
+      - "confirm the address and send"
+      - "don't send"
+    recommended: "confirm the address and send"
+    reason: "credentials embedded in the site are never used (EC4), so a request is the only route"
+    source: "docs/country-parity-handover.md:2357, 2410-2422"
+
+  - id: gt-dca-probe
+    decision: "Guatemala: does Chris dispatch the runner probe (probe-hosts.yml) for the Diario de Centro América before a reader is built?"
+    about: "Diario de Centro Am"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "dispatch the probe" on the decisions page, 28
+      October 2026.
+    options:
+      - "dispatch the probe"
+      - "leave it as a gap"
+    recommended: "dispatch the probe"
+    reason: "the gazette answered GitHub's runners on 9 October"
+    source: "docs/guatemala-scope.md:454-464 (\"only Chris dispatches workflows\")"
+
+  - id: pe-tesseract
+    decision: "Peru: is Tesseract installed on the Mini (brew install tesseract tesseract-lang) so scan-only vote records are read (X7 approved it; it has not been done)?"
+    about: "Tesseract"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "install it" on the decisions page, 28 October 2026.
+    options:
+      - "install it"
+      - "leave the step skipping"
+    recommended: "install it"
+    reason: "approved, free, and the step skips until then"
+    source: "docs/peru-scope.md:406; docs/mac-mini.md:692-707; docs/country-decisions-2026-10-10.md:40"
+
+  - id: co-court-comunicados
+    decision: "Colombia: does Chris ask the Constitutional Court to publish its press-release list as open data (the listing API needs a key we may not use)?"
+    about: "comunicados"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send a request" on the decisions page, 28 October
+      2026.
+    options:
+      - "send a request"
+      - "accept the gap"
+    recommended: "send a request"
+    reason: "the rulings file already feeds the court section; this adds the summaries"
+    source: "docs/colombia-scope.md:470-476"
+
+  - id: access-replies
+    decision: "Are the unanswered access requests chased once: Paraguay SILpy (9 October), Uruguay open data, El Salvador's missing votes (SV6), Guatemala's Constitutional Court (12 October)?"
+    about: "SILpy"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "chase all once" on the decisions page, 28 October
+      2026.
+    options:
+      - "chase all once"
+      - "wait"
+      - "close them as gaps"
+    recommended: "chase all once"
+    reason: "none has a recorded reply after 11-14 days"
+    source: "docs/country-parity-handover.md:1198, 1202, 1203, 1206"
+
+  - id: cr-access
+    decision: "Costa Rica's access request bounced: ask a third party (acontecer.co.cr or delfino.cr) for permission, find a Costa Rican vantage point, or stay parked?"
+    about: "Costa Rica"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "ask a third party for permission" on the decisions
+      page, 28 October 2026.
+    options:
+      - "ask a third party for permission"
+      - "a partner's machine in Costa Rica"
+      - "stay parked"
+    recommended: "ask a third party for permission"
+    reason: "the ground is live (a life-from-conception reform and a conversion-practices ban were filed this autumn)"
+    source: "docs/country-parity-handover.md:1219; docs/costa-rica-scope.md:287-312"
+
+  - id: pa-watchlist
+    decision: "Panama: does the watchlist get entries (PA5 deferred; segLegis refused since 17 October)?"
+    about: "segLegis"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "wait for the reply to the 12 October request, then
+      seed" on the decisions page, 28 October 2026.
+    options:
+      - "wait for the reply to the 12 October request, then seed"
+      - "seed from what is on our ground now"
+      - "keep it empty"
+    recommended: "wait for the reply, then seed"
+    reason: "the source cannot be read until then"
+    source: "docs/country-decisions-2026-10-10.md:83; docs/country-parity-handover.md:1208, 2360-2363"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the shared Spanish (Latin America) term list as a native speaker, using the review pack of 20 October?"
+    about: "términos"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/co.md:22, cl.md:22, pe.md:22; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: structure
+    decision: "What shape is the Latin America edition?"
+    about: "monthly"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "One monthly edition with a section per country, to Chris alone by DM."
+    source: "docs/country-decisions-2026-10-10.md:14-21, 165-169"
+
+  - id: no-paid-judge
+    decision: "Is a judge used for the Latin America items?"
+    about: "free alternative"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "\"no judge yet, we need free alternatives\"; the free session judge approved the same day."
+    source: "docs/country-decisions-2026-10-10.md:188, 305; PR #23"
+
+  - id: auto-checks
+    decision: "How are the Latin American readings signed?"
+    about: "automate"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "\"Me for all, for now.\" and \"Automate the checks and we'll make it so teams can amend as and when errors come up.\""
+    source: "docs/country-decisions-2026-10-11.md:9, 61"
+
+  - id: gt-5376
+    decision: "Which side is Guatemala's bill 5376?"
+    about: "5376"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Against us."
+    source: "docs/country-decisions-2026-10-11.md:26; config/gt_stance.yaml:58"
+
+  - id: co-votes-court
+    decision: "Does Colombia get votes and a court section?"
+    about: "Corte Constitucional"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "\"Colombia: no votes for now (CO3); Court section yes (CO4).\""
+    source: "docs/country-decisions-2026-10-10.md:126"
+
+  - id: leave-flags
+    decision: "What happens to the Congreso Visible, DR Senate and Uruguay referendum flags?"
+    about: "Ley 20.431"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "\"S1, S2 ...: leave.\" and \"U1 (Uruguay Ley 20.431 referendum): ignore.\""
+    source: "docs/country-decisions-2026-10-10.md:423-424"
+
+  - id: portraits
+    decision: "Are Latin American MP photos used though licences are unclear?"
+    about: "portrait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Use the photos anyway where possible\"."
+    source: "docs/portraits-logos-licences.md:185"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"

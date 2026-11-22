@@ -1,6 +1,6 @@
 # Juvan Janos, Mag. (FH)
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -12,6 +12,10 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: NEOS (6 March 2025 to now).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (55)
 
@@ -45,11 +49,28 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
 - **Committees:** Ausschuss für Bauten und Wohnen (Mitglied, since 10 November 2025); Ausschuss für Bauten und Wohnen (Schriftführer, since 2 December 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 14 March 2025); Landesverteidigungsausschuss (Ersatzmitglied, since 14 March 2025); Sportausschuss (Mitglied, since 14 March 2025); Sportausschuss (Schriftführer, since 12 June 2025); Tourismusausschuss (Ersatzmitglied, since 14 March 2025); Unvereinbarkeitsausschuss (Mitglied, since 14 March 2025); Unvereinbarkeitsausschuss (Obmannstellvertreter, since 26 March 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Slowenien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 voraussichtlich (von 8.001 bis 12.000 Euro) für 2025 |  | 4 voraussichtlich (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 voraussichtlich (über 12.000 Euro) für 2026 |  | 5 voraussichtlich (über 12.000 Euro) | 2026-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS | Landessprecher Kärnten | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS | Mitglied des erweiterten Bundesvorstandes | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | EBH Group GmbH | Geschäftsführender Gesellschafter | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | OE Service GmbH (Klagenfurt, FN496886s) | Geschäftsführender Gesellschafter | Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Landeshauptstadt Klagenfurt | Gemeinderat | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

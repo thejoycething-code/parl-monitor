@@ -1,0 +1,431 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Immigration and Asylum Bill (First sitting) · Debate pack</title><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"><style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+.ptag{display:inline-block;font:900 .62rem/1.35 Roboto,-apple-system,sans-serif;letter-spacing:.01em;border-radius:5px;padding:.05rem .32rem;margin-right:.35rem;vertical-align:.08em;white-space:nowrap}
+.dp-lede { color:#5F6670; max-width:46rem; margin:-.4rem 0 1rem; font-size:.92rem; }
+.dp-latest { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.8rem; align-items:center; background:#fff;
+  border:2px solid var(--blue, #4285f4); border-radius:16px; padding:.9rem 1.1rem; margin-bottom:1rem; }
+.dp-latest .k { font:700 .7rem Roboto, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:#4285f4; }
+.dp-latest b { display:block; font-size:1.05rem; color:#20242a; }
+.dp-latest small { color:#5F6670; }
+.dp-filters { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin-bottom:.8rem; }
+.dp-filters button, .dp-filters select { border:1.5px solid #D6E4FD; border-radius:999px; padding:.35rem .8rem; font:700 .8rem Roboto, sans-serif;
+  color:#4285f4; background:#fff; cursor:pointer; }
+.dp-filters button.on { background:#4285f4; color:#fff; border-color:#4285f4; }
+.dp-wrap { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; overflow-x:auto; }
+table.dp { border-collapse:collapse; width:100%; font-size:.88rem; min-width:46rem; }
+.dp th { font:700 .66rem Roboto, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; text-align:left; padding:.7rem .8rem; border-bottom:1px solid #E3E8F0; }
+.dp td { padding:.75rem .8rem; border-bottom:1px solid #EEF1F6; vertical-align:middle; }
+.dp tr:last-child td { border-bottom:0; }
+.dp td.d { font:700 .8rem "Roboto Mono", ui-monospace, monospace; color:#5F6670; white-space:nowrap; }
+.dp td.t b { display:block; color:#20242a; }
+.dp td.t a, .dp-latest a { text-decoration:none; } .dp td.t a:hover b, .dp-latest a:hover b { color:#2F6FE0; text-decoration:underline; }
+.dp td.t span, .dp .mu { color:#8A9097; font-size:.78rem; }
+.dp td.n { font-variant-numeric:tabular-nums; }
+.pill { display:inline-block; font:700 .7rem/1 Roboto, sans-serif; padding:.35rem .55rem; border-radius:999px; background:#EEF1F6; color:#5F6670; white-space:nowrap; }
+.pill.ok { background:#DFF3E5; color:#1E6B34; } .pill.todo { background:#FFF3CD; color:#7A5B00; }
+.ic { display:flex; flex-wrap:wrap; gap:.25rem; max-width:15rem; }
+.dp td.ar { max-width:16rem; }
+.ic span { font:700 .66rem/1 Roboto, sans-serif; padding:.3rem .4rem; border-radius:5px; background:#F1F3F6; color:#A3AAB3; }
+.ic span.on { background:#E8F0FE; color:#2F6FE0; }
+.dp-empty { padding:1.2rem; color:#5F6670; }
+.dp-foot { color:#8A9097; font-size:.78rem; margin-top:.8rem; }
+
+.pk-meta { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin:-.3rem 0 1rem; }
+.pk-meta a.b { font:700 .78rem Roboto, sans-serif; color:#4285f4; border:1.5px solid #D6E4FD; border-radius:999px; padding:.32rem .75rem; background:#fff; text-decoration:none; }
+.pk-stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(8rem, 1fr)); gap:.6rem; margin-bottom:1rem; }
+.pk-stats div { background:#fff; border-radius:12px; box-shadow:0 1px 3px #2B2F3314; padding:.6rem .8rem; }
+.pk-stats b { display:block; font:900 1.35rem/1.1 Roboto, sans-serif; font-variant-numeric:tabular-nums; color:#20242a; }
+.pk-stats span { font-size:.76rem; color:#5F6670; }
+.pk-tabs { display:flex; flex-wrap:wrap; gap:.15rem; border-bottom:1px solid #E3E8F0; margin-bottom:1rem; position:sticky; top:0; background:#F4F7FC; z-index:30; }
+.pk-tabs button { border:0; background:none; font:700 .86rem Roboto, sans-serif; color:#5F6670; padding:.7rem .85rem; border-bottom:3px solid transparent; cursor:pointer; }
+.pk-tabs button.on { color:#4285f4; border-color:#4285f4; }
+.pk-tabs button em { font-style:normal; font-weight:500; color:#8A9097; margin-left:.25rem; }
+.pk-panel { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; padding:1.1rem 1.2rem; }
+.pk-panel + .pk-panel { margin-top:1rem; }
+.pk-panel h3 { font:900 1.1rem/1.2 Roboto, sans-serif; margin:0 0 .6rem; color:#20242a; }
+.pk-player { display:grid; grid-template-columns:minmax(0, 1fr) 19rem; gap:1rem; align-items:start; }
+.pk-frame { position:relative; aspect-ratio:16/9; background:#1C2330; border-radius:12px; overflow:hidden; }
+.pk-frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.pk-now { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem; font-size:.8rem; color:#5F6670; margin-top:.4rem; }
+.pk-now a { font-weight:700; color:#2F6FE0; text-decoration:none; }
+.pk-line { position:relative; height:1.9rem; background:#EEF1F6; border-radius:8px; margin-top:.7rem; overflow:hidden; }
+.pk-line button { position:absolute; top:.25rem; bottom:.25rem; border:0; border-radius:3px; padding:0; cursor:pointer; min-width:3px; }
+.pk-line button:hover, .pk-line button:focus-visible { outline:2px solid #20242a; outline-offset:1px; z-index:2; }
+.k-yes { background:#1B7F3B; } .k-no { background:#B80000; } .k-un { background:#C9CED6; } .k-min { background:#5B6770; }
+.pk-key { display:flex; flex-wrap:wrap; gap:.9rem; font-size:.74rem; color:#5F6670; margin-top:.4rem; }
+.pk-key i { display:inline-block; width:.65rem; height:.65rem; border-radius:3px; margin-right:.3rem; vertical-align:-.05rem; }
+.pk-rail { display:grid; gap:.45rem; max-height:31rem; overflow-y:auto; padding-right:.2rem; }
+.pk-rail .lab { font:700 .66rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#8A9097; }
+.pk-q { text-align:left; border:1.5px solid #E3E8F0; border-radius:10px; padding:.55rem .65rem; background:#fff; font:400 .82rem/1.4 Roboto, sans-serif; color:#20242a; cursor:pointer; }
+.pk-q:hover { border-color:#AECBFA; } .pk-q.on { border-color:#4285f4; box-shadow:0 0 0 1px #4285f4; }
+.pk-q small { display:block; font:700 .7rem "Roboto Mono", ui-monospace, monospace; color:#4285f4; margin-bottom:.2rem; }
+.pk-cuts { display:grid; grid-template-columns:repeat(auto-fill, minmax(17rem, 1fr)); gap:.5rem; }
+.pk-cut { display:grid; gap:.45rem; border:1px solid #E3E8F0; border-radius:10px; padding:.6rem .7rem; font-size:.84rem; }
+.pk-cut b { display:block; color:#20242a; } .pk-cut span { color:#8A9097; font-size:.74rem; }
+.pk-cut-a { display:flex; flex-wrap:wrap; gap:.3rem; }
+.pk-cut-a button, .pk-cut-a a { font:700 .72rem Roboto, sans-serif; color:#2F6FE0; background:#E8F0FE; border:0; border-radius:999px; padding:.32rem .65rem; cursor:pointer; text-decoration:none; }
+.pk-cut-a button { background:#4285f4; color:#fff; }
+.pk-cuts a { display:flex; gap:.6rem; align-items:center; border:1px solid #E3E8F0; border-radius:10px; padding:.55rem .65rem; color:#20242a; text-decoration:none; font-size:.84rem; font-weight:700; }
+.pk-cuts a::before { content:"\25B6"; display:grid; place-items:center; width:1.9rem; height:1.9rem; border-radius:50%; background:#E8F0FE; color:#2F6FE0; font-size:.7rem; flex:none; }
+.pk-cuts a span { display:block; font-weight:400; font-size:.74rem; color:#8A9097; }
+.pk-md { font-size:.93rem; line-height:1.6; color:#20242a; max-width:46rem; }
+.pk-md h3, .pk-md h4, .pk-md h5 { font-weight:900; margin:1.2rem 0 .4rem; }
+.pk-md blockquote { margin:.7rem 0; padding:.1rem 0 .1rem 1rem; border-left:3px solid #4285f4; color:#3C4248; }
+.pk-md .tw { overflow-x:auto; } .pk-md table { border-collapse:collapse; font-size:.82rem; } .pk-md th, .pk-md td { border-bottom:1px solid #EEF1F6; padding:.4rem .5rem; text-align:left; vertical-align:top; }
+.pk-md code { font:.8rem "Roboto Mono", ui-monospace, monospace; background:#F1F3F6; padding:.05rem .3rem; border-radius:4px; }
+.pk-quotes { display:grid; grid-template-columns:repeat(auto-fill, minmax(18rem, 1fr)); gap:.7rem; }
+.pk-quote { border:1px solid #E3E8F0; border-radius:12px; padding:.8rem .9rem; display:grid; gap:.5rem; align-content:space-between; }
+.pk-quote q { font-size:.9rem; line-height:1.45; color:#20242a; }
+.pk-quote .who { font-size:.78rem; color:#5F6670; }
+.pk-quote .acts { display:flex; flex-wrap:wrap; gap:.3rem; }
+.pk-quote .acts button, .pk-quote .acts a { font:700 .72rem Roboto, sans-serif; color:#2F6FE0; background:#E8F0FE; border:0; border-radius:999px; padding:.3rem .6rem; cursor:pointer; text-decoration:none; }
+table.pk-sp { border-collapse:collapse; width:100%; font-size:.86rem; min-width:40rem; }
+.pk-sp th { font:700 .66rem Roboto, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; text-align:left; padding:.55rem .5rem; border-bottom:1px solid #E3E8F0; }
+.pk-sp td { padding:.55rem .5rem; border-bottom:1px solid #EEF1F6; vertical-align:top; }
+.pk-sp td small { display:block; color:#8A9097; font-size:.74rem; }
+.v-yes { color:#1B7F3B; font-weight:700; } .v-no { color:#B80000; font-weight:700; } .v-un { color:#8A9097; }
+.pk-sp button { font:700 .72rem Roboto, sans-serif; color:#2F6FE0; background:none; border:0; cursor:pointer; padding:0; }
+.pk-files { display:grid; gap:.4rem; font-size:.86rem; }
+.pk-files a, .pk-files div { display:flex; justify-content:space-between; gap:.6rem; border:1px solid #E3E8F0; border-radius:8px; padding:.5rem .7rem; color:#20242a; text-decoration:none; }
+.pk-files span { color:#8A9097; font:.76rem "Roboto Mono", ui-monospace, monospace; }
+.pk-empty { color:#5F6670; font-size:.9rem; }
+.pk-ask { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.6rem 1rem; align-items:center; margin-bottom:1rem; }
+.pk-ask p { margin:0; font-size:.86rem; color:#5F6670; max-width:44rem; }
+.pk-asks { grid-column:1/-1; margin:0; padding-left:1rem; font-size:.8rem; color:#5F6670; }
+.pk-asks:empty { display:none; }
+.pk-btn { font:700 .84rem Roboto, sans-serif; background:#4285f4; color:#fff; border:0; border-radius:999px; padding:.6rem 1rem; cursor:pointer; }
+.pk-toast { position:fixed; left:50%; bottom:1.2rem; transform:translateX(-50%); background:#20242a; color:#fff; font-size:.84rem; padding:.6rem 1rem; border-radius:10px; z-index:99; }
+.pk-doc { background:#E8F0FE; border-radius:10px; padding:.55rem .8rem; font-size:.84rem; color:#3C4248; }
+.pk-doc a { font-weight:700; color:#2F6FE0; text-decoration:none; }
+.pk-note { font-size:.78rem; color:#8A9097; margin-top:.6rem; }
+@media (max-width: 980px) { .pk-player { grid-template-columns:1fr; } .pk-rail { max-height:none; } }
+
+.pk-res { display:grid; gap:.35rem; margin:-.2rem 0 1rem; }
+.pk-res div { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; border-radius:12px; padding:.6rem .9rem; font-size:.88rem; background:#fff; box-shadow:0 1px 3px #2B2F3314; }
+.pk-res .win { background:#DFF3E5; } .pk-res .loss { background:#FBE1DF; }
+.pk-res b.t { font:900 .72rem Roboto, sans-serif; letter-spacing:.08em; text-transform:uppercase; padding:.3rem .55rem; border-radius:999px; background:#20242a; color:#fff; }
+.pk-res .win b.t { background:#1B7F3B; } .pk-res .loss b.t { background:#B80000; }
+.pk-res a { font-weight:700; color:#2F6FE0; text-decoration:none; margin-left:auto; }
+.pk-sur { border:2px solid #C79A00; background:#FFF8DC; border-radius:14px; padding:.8rem 1rem; margin-bottom:1rem; }
+.pk-sur h3 { color:#6B5200; }
+.pk-sur-l { display:grid; grid-template-columns:repeat(auto-fill, minmax(15rem, 1fr)); gap:.5rem; }
+.pk-sur-l div { background:#fff; border-radius:10px; padding:.55rem .7rem; font-size:.84rem; display:grid; gap:.2rem; }
+.pk-sur-l span { color:#5F6670; font-size:.78rem; }
+.pk-sur-l button { justify-self:start; font:700 .72rem Roboto, sans-serif; color:#2F6FE0; background:#E8F0FE; border:0; border-radius:999px; padding:.25rem .55rem; cursor:pointer; }
+.pk-filt { display:flex; flex-wrap:wrap; gap:.35rem; margin-bottom:.7rem; align-items:center; }
+.pk-filt .lbl { font:700 .66rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#8A9097; margin-right:.2rem; }
+.pk-filt button { font:700 .76rem Roboto, sans-serif; border:1.5px solid #D6E4FD; background:#fff; color:#4285f4; border-radius:999px; padding:.3rem .7rem; cursor:pointer; }
+.pk-filt button.on { background:#4285f4; color:#fff; border-color:#4285f4; }
+.pk-filt button em { font-style:normal; opacity:.75; margin-left:.25rem; }
+tr.pk-hot td { background:#FFF8DC; } tr.pk-hot td:first-child { box-shadow:inset 4px 0 0 #C79A00; }
+.pk-flag { display:block; margin-top:.2rem; font:700 .7rem Roboto, sans-serif; color:#6B5200; }
+.pk-sq { display:inline-grid; place-items:center; min-width:2rem; height:1.35rem; border-radius:6px; font:900 .7rem Roboto, sans-serif; }
+.pk-sq.s2 { background:#1B7F3B; color:#fff; } .pk-sq.s1 { background:#DDF1DE; color:#1B7F3B; box-shadow:inset 0 0 0 2px #1B7F3B; } .pk-sq.s0 { background:#FBD85D; color:#2B2F33; }
+.pk-sq.sm1 { background:#FBE1DF; color:#B80000; box-shadow:inset 0 0 0 2px #B80000; } .pk-sq.sm2 { background:#B80000; color:#fff; } .pk-sq.sn { background:#C9CED6; color:#fff; }
+.v-good { color:#1B7F3B; font-weight:700; }
+a.plink { color:inherit; text-decoration:none; border-bottom:1px dotted #8A9097; } a.plink:hover { color:#2F6FE0; border-color:#2F6FE0; } .v-bad { color:#B80000; font-weight:700; } .v-none { color:#8A9097; }
+.pk-div { border-top:1px solid #EEF1F6; padding-top:.6rem; margin-top:.6rem; }
+.pk-div summary { cursor:pointer; font-weight:700; font-size:.92rem; list-style:none; display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
+.pk-div summary::-webkit-details-marker { display:none; }
+.pk-div summary::before { content:"\25B8"; color:#8A9097; } .pk-div[open] summary::before { content:"\25BE"; }
+.pk-lob { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin-top:.6rem; }
+.pk-lob > div { border-radius:12px; padding:.6rem .7rem; }
+.pk-lob .good { background:#EEF8F0; } .pk-lob .bad { background:#FDF0EF; } .pk-lob .neutral { background:#F4F6F9; }
+.pk-lob h5 { margin:0 0 .4rem; font:900 .86rem Roboto, sans-serif; }
+.pk-lob ul { list-style:none; margin:0; padding:0; columns:2 12rem; font-size:.8rem; }
+.pk-lob li { break-inside:avoid; padding:.12rem 0; }
+.pk-lob li.sp { font-weight:700; }
+.pk-lob li .pk-flag { display:inline; margin-left:.3rem; }
+@media (max-width: 760px) { .pk-lob { grid-template-columns:1fr; } }
+</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style><style>.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }</style></head><body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="cur" aria-current="page">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/" class=""><span class="nic">◉</span>Home</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/politicians.html" class=""><span class="nic">✓</span>Politician Profiles</a><a href="/constituencies.html" class=""><span class="nic">⌂</span>Constituencies &amp; Councils</a><a href="/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/debate-packs.html" class="on"><span class="nic">✦</span>Debate packs</a><h6>Parliament &amp; Government</h6><a href="/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/edms.html" class=""><span class="nic">✍</span>Early day motions</a><a href="/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + p.speakers + ' speakers &middot; pack ready</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt"><a class="b1" href="/debate-packs/today.html">Follow it live</a><a class="b2" href="/debate-packs.html#coming">Prep sheet</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/(index\.html|home\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page"><header class="b-head"><div class="b-ey">Debate pack · Commons · Public Bill Committee · Tuesday 15 September 2026</div><h1 class="b-h1">Immigration and Asylum Bill (First sitting)</h1></header><div class="pk-meta"><a class="b" href="/debate-packs.html">← All packs</a><a class="b" href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/" target="_blank" rel="noopener">Hansard ↗</a><a class="b" href="https://parliamentlive.tv/Event/Index/3f328b6e-c9d6-443a-9531-c6bcc09d1dad" target="_blank" rel="noopener">Parliament TV ↗</a><a class="b" href="https://drive.google.com/drive/folders/1WPI3sgKiaiJQvomUbbXCzEPQeyt2Tmq_" target="_blank" rel="noopener">Drive folder ↗</a></div><div class="pk-stats"><div><b>13</b><span>speakers</span></div><div><b>71</b><span>contributions</span></div><div><b>7</b><span>onside</span></div><div><b>1</b><span>key quotes</span></div><div><b>1h 57m</b><span>footage</span></div></div><nav class="pk-tabs" role="tablist" id="pk-tabs" data-pack="2026-09-15-immigration-and-asylum-bill-first-sitting"><button data-tab="video" role="tab">Video</button><button data-tab="summary" role="tab">Summary</button><button data-tab="report" role="tab">Report</button><button data-tab="quotes" role="tab">Key quotes<em>1</em></button><button data-tab="who" role="tab">Who spoke<em>13</em></button><button data-tab="social" role="tab">Social</button><button data-tab="files" role="tab">Files</button></nav><section data-pane="video"><div class="pk-panel"><div class="pk-player"><div><div class="pk-frame"><iframe id="pk-frame" title="Parliament footage of the debate" allow="autoplay; fullscreen" data-base="https://videoplayback.parliamentlive.tv/Player/Index/3f328b6e-c9d6-443a-9531-c6bcc09d1dad?audioOnly=False&amp;statsEnabled=False&amp;autoStart=True&amp;in=" src="https://videoplayback.parliamentlive.tv/Player/Index/3f328b6e-c9d6-443a-9531-c6bcc09d1dad?audioOnly=False&amp;statsEnabled=False&amp;autoStart=False&amp;in=00:02:35"></iframe></div><div class="pk-now"><span id="pk-now">Click a quote or a block on the bar to jump to that moment. Parliament's player sometimes says it's unavailable: click again in a moment.</span> <a id="pk-out" href="https://parliamentlive.tv/Event/Index/3f328b6e-c9d6-443a-9531-c6bcc09d1dad?in=00:02:35" data-base="https://parliamentlive.tv/Event/Index/3f328b6e-c9d6-443a-9531-c6bcc09d1dad?in=" target="_blank" rel="noopener">Open on Parliament TV ↗</a></div><div class="pk-line" aria-label="Who spoke when"><button class="k-min" style="left:2.21%;width:0.97%" data-at="155" data-label="The Chair, 09:27" title="The Chair, 09:27" aria-label="Play The Chair, 09:27"></button><button class="k-min" style="left:1.04%;width:0.34%" data-at="73" data-label="The Chair, 09:26" title="The Chair, 09:26" aria-label="Play The Chair, 09:26"></button><button class="k-min" style="left:1.91%;width:1.27%" data-at="134" data-label="The Chair, 09:27" title="The Chair, 09:27" aria-label="Play The Chair, 09:27"></button><button class="k-min" style="left:30.64%;width:0.30%" data-at="2152" data-label="The Chair, 10:01" title="The Chair, 10:01" aria-label="Play The Chair, 10:01"></button><button class="k-min" style="left:31.34%;width:0.30%" data-at="2201" data-label="The Chair, 10:01" title="The Chair, 10:01" aria-label="Play The Chair, 10:01"></button><button class="k-min" style="left:38.15%;width:0.31%" data-at="2679" data-label="The Chair, 10:09" title="The Chair, 10:09" aria-label="Play The Chair, 10:09"></button><button class="k-min" style="left:45.11%;width:0.33%" data-at="3168" data-label="The Chair, 10:17" title="The Chair, 10:17" aria-label="Play The Chair, 10:17"></button><button class="k-min" style="left:26.13%;width:0.30%" data-at="1835" data-label="The Chair, 09:55" title="The Chair, 09:55" aria-label="Play The Chair, 09:55"></button><button class="k-min" style="left:1.91%;width:1.42%" data-at="134" data-label="The Chair, 09:27" title="The Chair, 09:27" aria-label="Play The Chair, 09:27"></button><button class="k-min" style="left:84.49%;width:0.57%" data-at="5934" data-label="The Chair, 11:04" title="The Chair, 11:04" aria-label="Play The Chair, 11:04"></button><button class="k-min" style="left:85.06%;width:0.30%" data-at="5974" data-label="The Chair, 11:04" title="The Chair, 11:04" aria-label="Play The Chair, 11:04"></button><button class="k-min" style="left:85.53%;width:0.54%" data-at="6007" data-label="The Chair, 11:05" title="The Chair, 11:05" aria-label="Play The Chair, 11:05"></button><button class="k-min" style="left:99.69%;width:0.31%" data-at="7001" data-label="The Chair, 11:21" title="The Chair, 11:21" aria-label="Play The Chair, 11:21"></button><button class="k-yes" style="left:3.18%;width:0.51%" data-at="223" data-label="Matt Vickers, 09:28" title="Matt Vickers, 09:28" aria-label="Play Matt Vickers, 09:28"></button><button class="k-yes" style="left:8.29%;width:0.30%" data-at="582" data-label="Matt Vickers, 09:34" title="Matt Vickers, 09:34" aria-label="Play Matt Vickers, 09:34"></button><button class="k-yes" style="left:38.59%;width:0.30%" data-at="2710" data-label="Matt Vickers, 10:10" title="Matt Vickers, 10:10" aria-label="Play Matt Vickers, 10:10"></button><button class="k-yes" style="left:38.70%;width:0.30%" data-at="2718" data-label="Matt Vickers, 10:10" title="Matt Vickers, 10:10" aria-label="Play Matt Vickers, 10:10"></button><button class="k-yes" style="left:39.60%;width:0.30%" data-at="2781" data-label="Matt Vickers, 10:11" title="Matt Vickers, 10:11" aria-label="Play Matt Vickers, 10:11"></button><button class="k-yes" style="left:59.92%;width:0.43%" data-at="4208" data-label="Matt Vickers, 10:35" title="Matt Vickers, 10:35" aria-label="Play Matt Vickers, 10:35"></button><button class="k-yes" style="left:85.53%;width:0.54%" data-at="6007" data-label="Matt Vickers, 11:05" title="Matt Vickers, 11:05" aria-label="Play Matt Vickers, 11:05"></button><button class="k-yes" style="left:86.07%;width:0.34%" data-at="6045" data-label="Matt Vickers, 11:05" title="Matt Vickers, 11:05" aria-label="Play Matt Vickers, 11:05"></button><button class="k-min" style="left:8.63%;width:0.43%" data-at="606" data-label="Anna Turley, 09:35" title="Anna Turley, 09:35" aria-label="Play Anna Turley, 09:35"></button><button class="k-min" style="left:40.27%;width:0.74%" data-at="2828" data-label="Anna Turley, 10:12" title="Anna Turley, 10:12" aria-label="Play Anna Turley, 10:12"></button><button class="k-min" style="left:61.37%;width:0.54%" data-at="4310" data-label="Anna Turley, 10:37" title="Anna Turley, 10:37" aria-label="Play Anna Turley, 10:37"></button><button class="k-min" style="left:80.66%;width:0.54%" data-at="5665" data-label="Anna Turley, 10:59" title="Anna Turley, 10:59" aria-label="Play Anna Turley, 10:59"></button><button class="k-min" style="left:81.20%;width:0.30%" data-at="5703" data-label="Anna Turley, 11:00" title="Anna Turley, 11:00" aria-label="Play Anna Turley, 11:00"></button><button class="k-min" style="left:89.61%;width:0.43%" data-at="6293" data-label="Anna Turley, 11:10" title="Anna Turley, 11:10" aria-label="Play Anna Turley, 11:10"></button><button class="k-min" style="left:90.93%;width:0.30%" data-at="6386" data-label="Anna Turley, 11:11" title="Anna Turley, 11:11" aria-label="Play Anna Turley, 11:11"></button><button class="k-no" style="left:10.24%;width:0.30%" data-at="719" data-label="Mr Paul Kohler, 09:37" title="Mr Paul Kohler, 09:37" aria-label="Play Mr Paul Kohler, 09:37"></button><button class="k-no" style="left:41.52%;width:0.41%" data-at="2916" data-label="Mr Paul Kohler, 10:13" title="Mr Paul Kohler, 10:13" aria-label="Play Mr Paul Kohler, 10:13"></button><button class="k-no" style="left:41.93%;width:0.30%" data-at="2945" data-label="Mr Paul Kohler, 10:14" title="Mr Paul Kohler, 10:14" aria-label="Play Mr Paul Kohler, 10:14"></button><button class="k-no" style="left:61.91%;width:0.38%" data-at="4348" data-label="Mr Paul Kohler, 10:37" title="Mr Paul Kohler, 10:37" aria-label="Play Mr Paul Kohler, 10:37"></button><button class="k-no" style="left:62.30%;width:0.30%" data-at="4375" data-label="Mr Paul Kohler, 10:38" title="Mr Paul Kohler, 10:38" aria-label="Play Mr Paul Kohler, 10:38"></button><button class="k-yes" style="left:11.68%;width:0.57%" data-at="820" data-label="Joe Robertson, 09:38" title="Joe Robertson, 09:38" aria-label="Play Joe Robertson, 09:38"></button><button class="k-yes" style="left:12.25%;width:0.30%" data-at="860" data-label="Joe Robertson, 09:39" title="Joe Robertson, 09:39" aria-label="Play Joe Robertson, 09:39"></button><button class="k-yes" style="left:47.44%;width:0.36%" data-at="3332" data-label="Joe Robertson, 10:20" title="Joe Robertson, 10:20" aria-label="Play Joe Robertson, 10:20"></button><button class="k-yes" style="left:48.40%;width:0.43%" data-at="3399" data-label="Joe Robertson, 10:21" title="Joe Robertson, 10:21" aria-label="Play Joe Robertson, 10:21"></button><button class="k-yes" style="left:18.70%;width:0.43%" data-at="1313" data-label="Mr Paul Foster, 09:47" title="Mr Paul Foster, 09:47" aria-label="Play Mr Paul Foster, 09:47"></button><button class="k-yes" style="left:51.37%;width:0.40%" data-at="3608" data-label="Mr Paul Foster, 10:25" title="Mr Paul Foster, 10:25" aria-label="Play Mr Paul Foster, 10:25"></button><button class="k-yes" style="left:52.07%;width:0.30%" data-at="3657" data-label="Mr Paul Foster, 10:26" title="Mr Paul Foster, 10:26" aria-label="Play Mr Paul Foster, 10:26"></button><button class="k-no" style="left:19.79%;width:0.46%" data-at="1390" data-label="Siân Berry, 09:48" title="Siân Berry, 09:48" aria-label="Play Siân Berry, 09:48"></button><button class="k-no" style="left:30.87%;width:0.47%" data-at="2168" data-label="Siân Berry, 10:01" title="Siân Berry, 10:01" aria-label="Play Siân Berry, 10:01"></button><button class="k-no" style="left:46.12%;width:0.30%" data-at="3239" data-label="Siân Berry, 10:19" title="Siân Berry, 10:19" aria-label="Play Siân Berry, 10:19"></button><button class="k-no" style="left:46.36%;width:0.30%" data-at="3256" data-label="Siân Berry, 10:19" title="Siân Berry, 10:19" aria-label="Play Siân Berry, 10:19"></button><button class="k-no" style="left:46.53%;width:0.37%" data-at="3268" data-label="Siân Berry, 10:19" title="Siân Berry, 10:19" aria-label="Play Siân Berry, 10:19"></button><button class="k-no" style="left:46.96%;width:0.30%" data-at="3298" data-label="Siân Berry, 10:20" title="Siân Berry, 10:20" aria-label="Play Siân Berry, 10:20"></button><button class="k-no" style="left:47.19%;width:0.30%" data-at="3314" data-label="Siân Berry, 10:20" title="Siân Berry, 10:20" aria-label="Play Siân Berry, 10:20"></button><button class="k-no" style="left:52.24%;width:0.65%" data-at="3669" data-label="Siân Berry, 10:26" title="Siân Berry, 10:26" aria-label="Play Siân Berry, 10:26"></button><button class="k-no" style="left:52.90%;width:0.30%" data-at="3715" data-label="Siân Berry, 10:27" title="Siân Berry, 10:27" aria-label="Play Siân Berry, 10:27"></button><button class="k-no" style="left:34.71%;width:0.30%" data-at="2438" data-label="Siân Berry, 10:05" title="Siân Berry, 10:05" aria-label="Play Siân Berry, 10:05"></button><button class="k-no" style="left:98.90%;width:0.78%" data-at="6946" data-label="Siân Berry, 11:20" title="Siân Berry, 11:20" aria-label="Play Siân Berry, 11:20"></button><button class="k-yes" style="left:22.68%;width:0.30%" data-at="1593" data-label="Blake Stephenson, 09:51" title="Blake Stephenson, 09:51" aria-label="Play Blake Stephenson, 09:51"></button><button class="k-yes" style="left:26.47%;width:0.30%" data-at="1859" data-label="Blake Stephenson, 09:56" title="Blake Stephenson, 09:56" aria-label="Play Blake Stephenson, 09:56"></button><button class="k-yes" style="left:27.51%;width:0.30%" data-at="1932" data-label="Blake Stephenson, 09:57" title="Blake Stephenson, 09:57" aria-label="Play Blake Stephenson, 09:57"></button><button class="k-yes" style="left:44.68%;width:0.30%" data-at="3138" data-label="Blake Stephenson, 10:17" title="Blake Stephenson, 10:17" aria-label="Play Blake Stephenson, 10:17"></button><button class="k-yes" style="left:44.87%;width:0.30%" data-at="3151" data-label="Blake Stephenson, 10:17" title="Blake Stephenson, 10:17" aria-label="Play Blake Stephenson, 10:17"></button><button class="k-yes" style="left:76.95%;width:0.36%" data-at="5404" data-label="Blake Stephenson, 10:55" title="Blake Stephenson, 10:55" aria-label="Play Blake Stephenson, 10:55"></button><button class="k-yes" style="left:80.02%;width:0.30%" data-at="5620" data-label="Blake Stephenson, 10:58" title="Blake Stephenson, 10:58" aria-label="Play Blake Stephenson, 10:58"></button><button class="k-yes" style="left:97.86%;width:0.31%" data-at="6873" data-label="Blake Stephenson, 11:19" title="Blake Stephenson, 11:19" aria-label="Play Blake Stephenson, 11:19"></button><button class="k-yes" style="left:29.67%;width:0.97%" data-at="2084" data-label="Ben Goldsborough, 09:59" title="Ben Goldsborough, 09:59" aria-label="Play Ben Goldsborough, 09:59"></button><button class="k-yes" style="left:50.15%;width:0.38%" data-at="3522" data-label="Ben Goldsborough, 10:23" title="Ben Goldsborough, 10:23" aria-label="Play Ben Goldsborough, 10:23"></button><button class="k-yes" style="left:29.67%;width:0.97%" data-at="2084" data-label="Dr Zubir Ahmed, 09:59" title="Dr Zubir Ahmed, 09:59" aria-label="Play Dr Zubir Ahmed, 09:59"></button><button class="k-yes" style="left:92.31%;width:0.54%" data-at="6483" data-label="Dr Zubir Ahmed, 11:13" title="Dr Zubir Ahmed, 11:13" aria-label="Play Dr Zubir Ahmed, 11:13"></button><button class="k-un" style="left:29.67%;width:0.67%" data-at="2084" data-label="Tom Gordon, 09:59" title="Tom Gordon, 09:59" aria-label="Play Tom Gordon, 09:59"></button><button class="k-un" style="left:30.51%;width:0.30%" data-at="2143" data-label="Tom Gordon, 10:00" title="Tom Gordon, 10:00" aria-label="Play Tom Gordon, 10:00"></button><button class="k-un" style="left:48.98%;width:0.34%" data-at="3440" data-label="Tom Gordon, 10:22" title="Tom Gordon, 10:22" aria-label="Play Tom Gordon, 10:22"></button><button class="k-un" style="left:49.61%;width:0.30%" data-at="3484" data-label="Tom Gordon, 10:23" title="Tom Gordon, 10:23" aria-label="Play Tom Gordon, 10:23"></button><button class="k-un" style="left:50.53%;width:0.30%" data-at="3549" data-label="Tom Gordon, 10:24" title="Tom Gordon, 10:24" aria-label="Play Tom Gordon, 10:24"></button><button class="k-yes" style="left:43.70%;width:0.30%" data-at="3069" data-label="Mr Jonathan Brash, 10:16" title="Mr Jonathan Brash, 10:16" aria-label="Play Mr Jonathan Brash, 10:16"></button><button class="k-yes" style="left:73.50%;width:0.50%" data-at="5162" data-label="Mr Jonathan Brash, 10:51" title="Mr Jonathan Brash, 10:51" aria-label="Play Mr Jonathan Brash, 10:51"></button><button class="k-un" style="left:98.18%;width:0.73%" data-at="6895" data-label="Leigh Ingham, 11:20" title="Leigh Ingham, 11:20" aria-label="Play Leigh Ingham, 11:20"></button></div><div class="pk-key"><span><i class="k-yes"></i>Onside</span><span><i class="k-no"></i>Not onside</span><span><i class="k-un"></i>Not checked yet</span><span><i class="k-min"></i>Minister or chair</span></div></div><div class="pk-rail"><div class="lab">Key quotes · click to play</div><button class="pk-q" data-at="606" data-label="Anna Turley, 09:35"><small>09:35 · Anna Turley</small>More than a third of our charter returns that fail to go ahead have involved a modern slavery referral raised after the return arrangements have been made. Can you give us some indication of why you think that is and,…</button></div></div></div><div class="pk-panel"><h3>Cuts and speech clips</h3><p class="pk-empty">No cuts yet. The social cut and speech clips are made from the speakers scored onside.</p><p class="pk-note">Footage is Parliament's, licensed by the Parliamentary Recording Unit. Its terms restrict use in political campaigning and advertising: check them before a clip goes into anything public.</p></div></section><section data-pane="summary"><div class="pk-panel pk-md"><p><b>Who spoke:</b> 13 members, 71 contributions; opened by The Chair.</p>
+<p><b>The minister's line</b> (The Minister of State, Home Department (Anna Turley)): Thank you all for coming to give evidence to us. More than a third of our charter returns that fail to go ahead have involved a modern slavery referral raised after the return arrangements have been made. Can you give us some indication of why you think that is and, building on your previous answer, what would help to challenge that?</p></div></section><section data-pane="report"><div class="pk-panel pk-md"><p class="pk-doc"><a href="https://docs.google.com/document/d/1mxx9EEitCtZlIkJJKKcyDnFe0tzExipx-nrujp4oZUY/edit" target="_blank" rel="noopener">Open as a Google Doc ↗</a> · in this debate's Drive folder, for comments and sign-off. Edits there stay until the report itself is redrafted.</p><h3>MPs question witnesses on deterrence and genuine claims as Immigration and Asylum Bill committee opens</h3>
+<p>The Commons committee scrutinising the Immigration and Asylum Bill held its first sitting on 15 September 2026, hearing oral evidence from witnesses including the Refugee Council, the National Crime Agency and the Independent Anti-Slavery Commissioner. Conservative and Labour members pressed witnesses on deterring illegal crossings, on whether claims are genuine and on the drafting of the Bill's ouster clause.</p>
+<p>The sitting opened with the programme motion, moved by the Minister, <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-9B83E037-F666-47A5-8FC1-5872E77ECA82" target="_blank" rel="noopener">Anna Turley</a>. It provides for the committee to meet on further dates in October and November and to bring its proceedings to a conclusion at 5.00 pm on Tuesday 3 November. The Bill's provisions are not among CitizenGO's core issues, and this report records the questions put rather than any campaign position.</p>
+<p>Of the 13 contributions covered here, eight came from members marked as onside and five from others, including the Chair. For the Government, Ms Turley told the committee that deterrence "is one of the key things that we want to achieve in the Bill."</p>
+<p>The most direct question on the purpose of the Bill came from <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-462894DA-2934-4CAB-A64E-0768EE96FBBB" target="_blank" rel="noopener">Mr Jonathan Brash</a>, the Labour MP for Hartlepool, who asked whether it would discourage unfounded claims:</p>
+<blockquote><p>"Given the explosion in the number of people claiming asylum since 2021, it is fair to say that it is a widely held public view that a huge number of those are not genuine. This Bill aims to make it less attractive to people who do not qualify for protection. Does it, in your view? Which provisions specifically do you think make it less attractive to people who do not qualify for asylum?"</p></blockquote>
+<p><a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-24C9A9AD-53F8-479F-B1D9-C04FA3DE09AD" target="_blank" rel="noopener">Matt Vickers</a>, the Conservative MP for Stockton West, put the question of legal and illegal entry to the Refugee Council:</p>
+<blockquote><p>"Do you believe that someone who deliberately enters the UK illegally from a safe country should face a different immigration consequence from someone who enters using a legal route? If not, what alternative deterrents would the Refugee Council support to discourage people from making those dangerous crossings?"</p></blockquote>
+<p><a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-8174C30B-9B7A-47AB-97DA-8E4C81883785" target="_blank" rel="noopener">Dr Zubir Ahmed</a>, the Labour MP for Glasgow South West, spoke for a city with high need for asylum accommodation. He said: "We are a welcoming city and are proud of being so, but you can imagine that the welcome is being tested due to the infrastructure stresses that this is placing on us." <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-EAE17919-91C6-46F2-AB5D-5A9C488E64DF" target="_blank" rel="noopener">Blake Stephenson</a>, the Conservative MP for Mid Bedfordshire, returned to Professor Richard Ekins KC's criticism of clause 1(8), asking: "If it was better drafted, what would the constitutional and practical benefits be from that clause?" <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-DB535418-F4F5-4B6B-BEA8-4C30196047EF" target="_blank" rel="noopener">Joe Robertson</a>, the Conservative MP for Isle of Wight East, tested whether witnesses saw the problem as one of "the administration of that law" rather than the law itself. <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-D3F70068-06C4-4CB3-9C18-43092069E36D" target="_blank" rel="noopener">Ben Goldsborough</a>, the Labour MP for South Norfolk, asked about transparency on modern slavery in supply chains, and <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-55656CAB-9FEA-4CA4-BD1D-93DCA88EB5C4" target="_blank" rel="noopener">Mr Paul Foster</a>, the Labour MP for South Ribble, asked which parts of the Bill posed the greatest risk to refugee protection.</p>
+<p>Other members raised concerns from the opposite direction. <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-E47F8487-B2FD-4C22-9CC9-8C19B3CA47B3" target="_blank" rel="noopener">Tom Gordon</a>, the Liberal Democrat MP for Harrogate and Knaresborough, asked whether clause 36 would place "an additional burden of proof and onus on the victim to self-identify" as a victim of modern slavery. <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-839B3E2B-2774-4DA6-A96F-EF5D74A58551" target="_blank" rel="noopener">Siân Berry</a>, the Green MP for Brighton Pavilion, warned that repayment of asylum support could lead people to decline it and risk destitution or exploitation. <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-A38ACD81-616A-443C-98D0-F29C89A122E4" target="_blank" rel="noopener">Mr Paul Kohler</a>, the Liberal Democrat MP for Wimbledon, asked the National Crime Agency whether anything was missing from the Bill to help it break up smuggling gangs, and <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-1FD1B813-DAC4-4689-8C1A-6F4244671447" target="_blank" rel="noopener">Leigh Ingham</a>, the Labour MP for Stafford, asked about the use of article 8 in immigration claims.</p>
+<p>For the Government, Ms Turley thanked the National Crime Agency and set out the aim of early intervention: "It is critical that we intervene and prevent dangerous crossings as early as possible." She asked the agency how the Bill's measures would "help to deter people and make interventions earlier in the process of illegal immigration".</p>
+<p>Source: <a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/" target="_blank" rel="noopener">Hansard, Immigration and Asylum Bill (First sitting), 15 September 2026</a></p></div></section><section data-pane="quotes"><div class="pk-panel"><div class="pk-quotes"><div class="pk-quote"><q>More than a third of our charter returns that fail to go ahead have involved a modern slavery referral raised after the return arrangements have been made. Can you give us some indication of why you think that is and, building on your previous answer, what would help to challenge that? I pass on my thanks to everyone at the NCA for their excellent work. We know how important it is for disrupting the organised, industrial crime that is taking place across borders.</q><div class="who"><span class="ptag" style="background:#5B6770;color:#fff">Govt</span><a class="plink" href="/politicians/mps/4449.html">Anna Turley</a></div><div class="acts"><button data-copy="&quot;More than a third of our charter returns that fail to go ahead have involved a modern slavery referral raised after the return arrangements have been made. Can you give us some indication of why you think that is and, building on your previous answer, what would help to challenge that? I pass on my thanks to everyone at the NCA for their excellent work. We know how important it is for disrupting the organised, industrial crime that is taking place across borders.&quot; (Anna Turley, )">Copy</button><button data-at="606" data-label="Anna Turley, 09:35">▶ Play 09:35</button><button data-ask="card" data-quote="More than a third of our charter returns that fail to go ahead have involved a modern slavery referral raised after the return arrangements have been made. Can you give us some indication of why you think that is and, building on your previous answer, what would help to challenge that? I pass on my thanks to everyone at the NCA for their excellent work. We know how important it is for disrupting the organised, industrial crime that is taking place across borders." data-speaker="<a class="plink" href="/politicians/mps/4449.html">Anna Turley</a>" data-key="4449">Make a card</button><a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/#contribution-3DE2D91D-AA1B-4C49-A2E3-F4C64187DD16" target="_blank" rel="noopener">Hansard ↗</a></div></div></div><p class="pk-note">Whole sentences from speakers scored onside, each linked to its paragraph in Hansard.</p></div></section><section data-pane="who"><div class="pk-sur"><h3>7 surprises worth following up</h3><div class="pk-sur-l"><div><b><span class="ptag" style="background:#0087DC;color:#FFFFFF" title="Conservative">Con</span><a class="plink" href="/politicians/mps/4844.html">Matt Vickers</a></b><span>Spoke with us; the 5CA has them against us on prostitution</span><button data-at="223" data-label="Matt Vickers, 09:28">▶ 09:28</button></div><div><b><span class="ptag" style="background:#FAA61A;color:#2B2F33" title="Liberal Democrat">LD</span><a class="plink" href="/politicians/mps/5321.html">Mr Paul Kohler</a></b><span>Spoke with us; the 5CA has them against us on prostitution</span><button data-at="719" data-label="Mr Paul Kohler, 09:37">▶ 09:37</button></div><div><b><span class="ptag" style="background:#0087DC;color:#FFFFFF" title="Conservative">Con</span><a class="plink" href="/politicians/mps/5255.html">Joe Robertson</a></b><span>New voice: no 5CA record on prostitution</span><button data-at="820" data-label="Joe Robertson, 09:38">▶ 09:38</button></div><div><b><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><a class="plink" href="/politicians/mps/5074.html">Mr Paul Foster</a></b><span>New voice: no 5CA record on prostitution</span><button data-at="1313" data-label="Mr Paul Foster, 09:47">▶ 09:47</button></div><div><b><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><a class="plink" href="/politicians/mps/5205.html">Ben Goldsborough</a></b><span>New voice: no 5CA record on prostitution</span><button data-at="2084" data-label="Ben Goldsborough, 09:59">▶ 09:59</button></div><div><b><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><a class="plink" href="/politicians/mps/5213.html">Dr Zubir Ahmed</a></b><span>New voice: no 5CA record on prostitution</span><button data-at="2084" data-label="Dr Zubir Ahmed, 09:59">▶ 09:59</button></div><div><b><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><a class="plink" href="/politicians/mps/5045.html">Mr Jonathan Brash</a></b><span>New voice: no 5CA record on prostitution</span><button data-at="3069" data-label="Mr Jonathan Brash, 10:16">▶ 10:16</button></div></div></div><div class="pk-panel"><div class="pk-filt" data-scope="who"><span class="lbl">Who</span><button class="on" data-f="all">Everyone<em>13</em></button><button data-f="surprise">Surprises<em>7</em></button><button data-f="ministers">All ministers<em>1</em></button><button data-f="marginal">Marginal seats<em>7</em></button></div><div style="overflow-x:auto"><table class="pk-sp" id="pk-who"><thead><tr><th>Speaker</th><th>Rose</th><th>Contributions</th><th>On their feet</th><th>Said (stance pass)</th><th>5CA on prostitution</th><th>Onside (scored)</th><th>Footage</th></tr></thead><tbody><tr class="" data-g=""><td><span class="ptag" style="background:#5B6770;color:#fff">Govt</span><b>The Chair</b><small></small></td><td>09:27</td><td>13</td><td>8 min</td><td>Neutral or unclear</td><td></td><td><span class="v-un">Minister or chair</span></td><td><button data-at="155" data-label="The Chair, 09:27">▶ 09:27</button></td></tr><tr class="pk-hot" data-g="marginal surprise"><td><span class="ptag" style="background:#0087DC;color:#FFFFFF" title="Conservative">Con</span><b><a class="plink" href="/politicians/mps/4844.html">Matt Vickers</a></b><small>Stockton West</small><span class="pk-flag">⚑ Spoke with us; the 5CA has them against us on prostitution</span></td><td>09:28</td><td>8</td><td>3 min</td><td>With us</td><td><span class="pk-sq sm2">−−</span></td><td><span class="v-yes">Yes</span></td><td><button data-at="223" data-label="Matt Vickers, 09:28">▶ 09:28</button></td></tr><tr class="" data-g="ministers marginal"><td><span class="ptag" style="background:#5B6770;color:#fff">Govt</span><b><a class="plink" href="/politicians/mps/4449.html">Anna Turley</a></b><small></small></td><td>09:35</td><td>7</td><td>4 min</td><td>Neutral or unclear</td><td></td><td><span class="v-un">Minister or chair</span></td><td><button data-at="606" data-label="Anna Turley, 09:35">▶ 09:35</button></td></tr><tr class="pk-hot" data-g="surprise"><td><span class="ptag" style="background:#FAA61A;color:#2B2F33" title="Liberal Democrat">LD</span><b><a class="plink" href="/politicians/mps/5321.html">Mr Paul Kohler</a></b><small>Wimbledon</small><span class="pk-flag">⚑ Spoke with us; the 5CA has them against us on prostitution</span></td><td>09:37</td><td>5</td><td>2 min</td><td>With us</td><td><span class="pk-sq sm1">−</span></td><td><span class="v-no">No</span></td><td><button data-at="719" data-label="Mr Paul Kohler, 09:37">▶ 09:37</button></td></tr><tr class="pk-hot" data-g="marginal surprise"><td><span class="ptag" style="background:#0087DC;color:#FFFFFF" title="Conservative">Con</span><b><a class="plink" href="/politicians/mps/5255.html">Joe Robertson</a></b><small>Isle of Wight East</small><span class="pk-flag">⚑ New voice: no 5CA record on prostitution</span></td><td>09:38</td><td>4</td><td>2 min</td><td>Neutral or unclear</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-yes">Yes</span></td><td><button data-at="820" data-label="Joe Robertson, 09:38">▶ 09:38</button></td></tr><tr class="pk-hot" data-g="surprise"><td><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><b><a class="plink" href="/politicians/mps/5074.html">Mr Paul Foster</a></b><small>South Ribble</small><span class="pk-flag">⚑ New voice: no 5CA record on prostitution</span></td><td>09:47</td><td>3</td><td>1 min</td><td>Neutral or unclear</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-yes">Yes</span></td><td><button data-at="1313" data-label="Mr Paul Foster, 09:47">▶ 09:47</button></td></tr><tr class="" data-g=""><td><span class="ptag" style="background:#02A95B;color:#FFFFFF" title="Green Party">Green</span><b><a class="plink" href="/politicians/mps/5314.html">Siân Berry</a></b><small>Brighton Pavilion</small></td><td>09:48</td><td>11</td><td>4 min</td><td>Neutral or unclear</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-no">No</span></td><td><button data-at="1390" data-label="Siân Berry, 09:48">▶ 09:48</button></td></tr><tr class="" data-g="marginal"><td><span class="ptag" style="background:#0087DC;color:#FFFFFF" title="Conservative">Con</span><b><a class="plink" href="/politicians/mps/5100.html">Blake Stephenson</a></b><small>Mid Bedfordshire</small></td><td>09:51</td><td>8</td><td>2 min</td><td>Neutral or unclear</td><td><span class="pk-sq s2">++</span></td><td><span class="v-yes">Yes</span></td><td><button data-at="1593" data-label="Blake Stephenson, 09:51">▶ 09:51</button></td></tr><tr class="pk-hot" data-g="marginal surprise"><td><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><b><a class="plink" href="/politicians/mps/5205.html">Ben Goldsborough</a></b><small>South Norfolk</small><span class="pk-flag">⚑ New voice: no 5CA record on prostitution</span></td><td>09:59</td><td>2</td><td>2 min</td><td>Neutral or unclear</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-yes">Yes</span></td><td><button data-at="2084" data-label="Ben Goldsborough, 09:59">▶ 09:59</button></td></tr><tr class="pk-hot" data-g="marginal surprise"><td><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><b><a class="plink" href="/politicians/mps/5213.html">Dr Zubir Ahmed</a></b><small>Glasgow South West</small><span class="pk-flag">⚑ New voice: no 5CA record on prostitution</span></td><td>09:59</td><td>2</td><td>2 min</td><td>Neutral or unclear</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-yes">Yes</span></td><td><button data-at="2084" data-label="Dr Zubir Ahmed, 09:59">▶ 09:59</button></td></tr><tr class="" data-g=""><td><span class="ptag" style="background:#FAA61A;color:#2B2F33" title="Liberal Democrat">LD</span><b><a class="plink" href="/politicians/mps/5032.html">Tom Gordon</a></b><small>Harrogate and Knaresborough</small></td><td>09:59</td><td>5</td><td>2 min</td><td>Against us</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-no">No</span><small>by the stance pass (-1)</small></td><td><button data-at="2084" data-label="Tom Gordon, 09:59">▶ 09:59</button></td></tr><tr class="pk-hot" data-g="surprise"><td><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><b><a class="plink" href="/politicians/mps/5045.html">Mr Jonathan Brash</a></b><small>Hartlepool</small><span class="pk-flag">⚑ New voice: no 5CA record on prostitution</span></td><td>10:16</td><td>2</td><td>1 min</td><td>With us</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-yes">Yes</span></td><td><button data-at="3069" data-label="Mr Jonathan Brash, 10:16">▶ 10:16</button></td></tr><tr class="" data-g="marginal"><td><span class="ptag" style="background:#E41C3E;color:#FFFFFF" title="Labour">Lab</span><b><a class="plink" href="/politicians/mps/5290.html">Leigh Ingham</a></b><small>Stafford</small></td><td>11:20</td><td>1</td><td>1 min</td><td>Neutral or unclear</td><td><span class="pk-sq sn" title="No 5CA record on this issue">?</span></td><td><span class="v-no">No</span><small>by the stance pass (+0)</small></td><td><button data-at="6895" data-label="Leigh Ingham, 11:20">▶ 11:20</button></td></tr></tbody></table></div><p class="pk-note">Onside is scored by the monitor: by the vote where the debate ended in one, otherwise by the stance pass's reading of the member's own words. Only onside speakers are quoted or clipped. Highlighted rows are surprises: what they said, or how they voted, differs from their 5CA record.</p></div></section><section data-pane="social"><div class="pk-panel pk-ask"><div><h3>Ask for posts from this debate</h3><p>The content engine drafts posts and cards from the onside quotes. They arrive for approval after its next run (07:06 or 12:30); the clips, quotes and report here can be used straight away by anyone.</p></div><div><button class="pk-btn" data-ask="posts">Ask for posts</button></div><ul class="pk-asks" id="pk-asks"></ul></div><div class="pk-panel pk-md"><h4>Lead post</h4>
+<h5>X</h5>
+<p>The Immigration and Asylum Bill committee began taking evidence on 15 September. MPs pressed witnesses on deterring illegal crossings and on whether claims are genuine. [ACTION LINK]</p>
+<h5>Facebook</h5>
+<p>The Commons committee on the Immigration and Asylum Bill held its first sitting on 15 September, hearing from the Refugee Council, the National Crime Agency and others. Labour MP Jonathan Brash asked which provisions would make the system "less attractive to people who do not qualify for asylum", and Conservative MP Matt Vickers asked whether illegal entry from a safe country should carry a different consequence from a legal route. Report: [ACTION LINK]</p>
+<h5>Instagram</h5>
+<p>Immigration and Asylum Bill, first committee sitting, 15 September. MPs questioned witnesses on deterrence, genuine claims and the Bill's ouster clause. Full report at the link in bio. [ACTION LINK]</p>
+<h4>Per-speaker posts</h4>
+<p><b>Mr Jonathan Brash (Labour, Hartlepool)</b>: Jonathan Brash MP asked witnesses: "Which provisions specifically do you think make it less attractive to people who do not qualify for asylum?" [ACTION LINK]</p>
+<p><b>Matt Vickers (Conservative, Stockton West)</b>: Matt Vickers MP asked the Refugee Council what "alternative deterrents" it would support "to discourage people from making those dangerous crossings". [ACTION LINK]</p>
+<p><b>Dr Zubir Ahmed (Labour, Glasgow South West)</b>: Dr Zubir Ahmed MP said of Glasgow: "the welcome is being tested due to the infrastructure stresses that this is placing on us." [ACTION LINK]</p>
+<p><b>Blake Stephenson (Conservative, Mid Bedfordshire)</b>: Blake Stephenson MP asked what "the constitutional and practical benefits" of a better-drafted clause 1(8) would be. [ACTION LINK]</p>
+<p><b>Joe Robertson (Conservative, Isle of Wight East)</b>: Joe Robertson MP asked whether the problem lay with "the administration of that law" rather than its substance. [ACTION LINK]</p>
+<p><b>Ben Goldsborough (Labour, South Norfolk)</b>: Ben Goldsborough MP told the committee: "I think we can all agree that prevention is better than cure." [ACTION LINK]</p>
+<p><b>Mr Paul Foster (Labour, South Ribble)</b>: Paul Foster MP asked which aspects of the Bill "present the greatest risk to refugee protection". [ACTION LINK]</p>
+<p><b>Anna Turley (Minister)</b>: Anna Turley said of deterrence: "That is critical, and it is one of the key things that we want to achieve in the Bill." [ACTION LINK]</p>
+<h4>Thread</h4>
+<p>1. The Immigration and Asylum Bill committee held its first evidence sitting on 15 September. 2. Witnesses included the Refugee Council, the National Crime Agency and the Independent Anti-Slavery Commissioner. 3. Jonathan Brash MP (Labour) asked which provisions would make the system "less attractive to people who do not qualify for protection". 4. Matt Vickers MP (Conservative) asked whether illegal entry from a safe country should carry a different consequence from a legal route. 5. Blake Stephenson MP (Conservative) and Joe Robertson MP (Conservative) probed the drafting of the Bill and its ouster clause. 6. The Minister, Anna Turley, said deterrence is "one of the key things that we want to achieve in the Bill." 7. Full report: [ACTION LINK]</p></div></section><section data-pane="files"><div class="pk-panel"><div class="pk-files"><a href="https://hansard.parliament.uk/Commons/2026-09-15/debates/4b4a09da-7342-488c-9270-46619c9b354a/" target="_blank" rel="noopener">Hansard: the full debate<span>hansard.parliament.uk</span></a><a href="https://parliamentlive.tv/Event/Index/3f328b6e-c9d6-443a-9531-c6bcc09d1dad" target="_blank" rel="noopener">Parliament TV: the whole sitting<span>parliamentlive.tv</span></a><a href="https://drive.google.com/drive/folders/1WPI3sgKiaiJQvomUbbXCzEPQeyt2Tmq_" target="_blank" rel="noopener">Drive folder: every cut, clip and caption file<span>Parliamentary Monitor</span></a><a href="https://docs.google.com/document/d/1mxx9EEitCtZlIkJJKKcyDnFe0tzExipx-nrujp4oZUY/edit" target="_blank" rel="noopener">The report as a Google Doc<span>Google Docs</span></a></div></div></section><p class="pk-note">Pack generated 2026-09-17 17:16.</p><script>
+(function(){
+  var tabs = [].slice.call(document.querySelectorAll('.pk-tabs button')), panes = [].slice.call(document.querySelectorAll('[data-pane]'));
+  function show(id){ tabs.forEach(function(t){ t.classList.toggle('on', t.dataset.tab === id); });
+    panes.forEach(function(p){ p.hidden = p.dataset.pane !== id; });
+    try { history.replaceState(null, '', '#' + id); } catch (e) {} }
+  tabs.forEach(function(t){ t.onclick = function(){ show(t.dataset.tab); }; });
+  var start = (location.hash || '').slice(1);
+  show(tabs.some(function(t){ return t.dataset.tab === start; }) ? start : tabs[0].dataset.tab);
+  var frame = document.getElementById('pk-frame'), now = document.getElementById('pk-now');
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function hms(s){ return pad(Math.floor(s / 3600)) + ':' + pad(Math.floor(s % 3600 / 60)) + ':' + pad(s % 60); }
+  window.pkPlay = function(at, label){
+    if (!frame || at === '' || at == null) return;
+    show('video');
+    frame.src = frame.dataset.base + hms(+at);
+    if (now) now.textContent = 'Playing from ' + label + '.';
+    var out = document.getElementById('pk-out'); if (out) { out.href = out.dataset.base + hms(+at); out.textContent = 'Open on Parliament TV at ' + (label.split(', ').pop() || hms(+at)) + ' ↗'; }
+    [].forEach.call(document.querySelectorAll('.pk-q'), function(q){ q.classList.toggle('on', q.dataset.at === String(at)); });
+    frame.scrollIntoView({block: 'nearest', behavior: 'smooth'});
+  };
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-at]'); if (b) { e.preventDefault(); pkPlay(b.dataset.at, b.dataset.label || ''); return; }
+    var d = e.target.closest('[data-drive]');
+    if (d && frame) { e.preventDefault(); show('video'); frame.src = 'https://drive.google.com/file/d/' + d.dataset.drive + '/preview';
+      if (now) now.textContent = 'Playing ' + d.dataset.label + ' from Drive.'; frame.scrollIntoView({block: 'nearest', behavior: 'smooth'}); return; }
+    var a = e.target.closest('[data-ask]');
+    if (a) { save({type: 'request', kind: a.dataset.ask, quote: a.dataset.quote || '', speaker: a.dataset.speaker || '', key: a.dataset.key || ''}, function(ok){
+        toast(ok ? (a.dataset.ask === 'card' ? 'Asked for a card from this quote.' : 'Asked for posts from this debate.') + ' Drafts arrive after the next run (07:06 or 12:30).'
+                 : "Couldn't send that. Check you're online and try again."); }); return; }
+    var c = e.target.closest('[data-copy]');
+    if (c) { var t = c.dataset.copy, done = function(){ c.textContent = 'Copied'; setTimeout(function(){ c.textContent = 'Copy'; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function(){}); }
+  });
+  [].forEach.call(document.querySelectorAll('.pk-filt'), function(bar){
+    bar.addEventListener('click', function(ev){ var b = ev.target.closest('button[data-f]'); if (!b) return;
+      [].forEach.call(bar.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); });
+      var f = b.dataset.f, scope = bar.dataset.scope === 'who' ? document.getElementById('pk-who') : bar.parentNode.querySelector('.pk-lob');
+      [].forEach.call(scope.querySelectorAll(bar.dataset.scope === 'who' ? 'tbody tr' : 'li'), function(r){
+        r.hidden = f !== 'all' && (' ' + r.dataset.g + ' ').indexOf(' ' + f + ' ') < 0; }); }); });
+  [].forEach.call(document.querySelectorAll('[data-tab-link]'), function(a){ a.onclick = function(ev){ ev.preventDefault(); show(a.dataset.tabLink);
+    document.getElementById('pk-tabs').scrollIntoView({behavior: 'smooth'}); }; });
+  var pack = (document.getElementById('pk-tabs') || {}).dataset ? document.getElementById('pk-tabs').dataset.pack : '';
+  function toast(t){ var d = document.createElement('div'); d.className = 'pk-toast'; d.textContent = t; document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 4500); }
+  function paint(state){ if (!state) return;
+    var list = document.getElementById('pk-asks');
+    if (list && state.requests) list.innerHTML = state.requests.slice(0, 8).map(function(r){ return '<li>Asked for ' + (r.kind === 'card' ? 'a card' : 'posts') + ' · ' + String(r.at).slice(0, 10) + '</li>'; }).join(''); }
+  function save(payload, done){
+    fetch('/api/packs?pack=' + encodeURIComponent(pack), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload), credentials: 'same-origin'})
+      .then(function(r){ if (!r.ok) throw r; return r.json(); }).then(function(s){ paint(s); done(true); }).catch(function(){ done(false); }); }
+  if (pack) fetch('/api/packs?pack=' + encodeURIComponent(pack), {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(paint).catch(function(){});
+})();
+</script></div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

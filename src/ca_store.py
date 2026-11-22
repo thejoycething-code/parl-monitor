@@ -37,6 +37,69 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # The Ministry and the parliamentary secretaries (28 October 2026, the
+    # Canada "Ministers and departments" page; tools/pull_ca_ministers.py,
+    # src/country_ministers_page.py). ca_gov_posts is the House's own lists
+    # (ourcommons.ca /members/en/ministry/xml and /Members/en/parliamentary-secretaries/
+    # xml): one row per holder and title, keyed on the House's PersonId.
+    # started/ended are the House's dates (the Ministry only: the
+    # parliamentary secretaries' list has none, so their changes are dated by
+    # snapshot, first_seen and gone_seen, as the UK's gov_posts). Only a
+    # complete read of a list marks a holder it no longer lists gone; a
+    # refused week keeps every row as it was.
+    """CREATE TABLE IF NOT EXISTS ca_gov_posts (
+        kind         TEXT NOT NULL,      -- 'ministry' or 'parliamentary_secretary'
+        person_id    TEXT NOT NULL,      -- the House's PersonId (ca_members)
+        title        TEXT NOT NULL,      -- the House's title, verbatim
+        name         TEXT,
+        honorific    TEXT,               -- 'Hon.', 'Right Hon.'
+        precedence   INTEGER,            -- the Ministry's order of precedence
+        province     TEXT,
+        constituency TEXT,               -- parliamentary secretaries only
+        caucus       TEXT,               -- parliamentary secretaries only
+        started      TEXT,               -- FromDateTime, the House's
+        ended        TEXT,               -- ToDateTime, the House's
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,               -- the day a complete read no longer listed it
+        PRIMARY KEY (kind, person_id, title)
+    )""",
+    # The Prime Minister's Office's own pages (pm.gc.ca /en/cabinet,
+    # /en/secretaries-state, /en/parliamentary-secretaries; Crown copyright,
+    # non-commercial reproduction allowed): the fuller titles the House
+    # shortens ('Minister of Justice and Attorney General of Canada and
+    # Minister responsible for ...'), and who sits in Cabinet. No PersonId:
+    # person_id is matched by name (src/ca_ministers.match), NULL
+    # when no one fits, never a guess.
+    """CREATE TABLE IF NOT EXISTS ca_gov_pm_roles (
+        page         TEXT NOT NULL,      -- 'cabinet', 'secretaries-state', 'parliamentary-secretaries'
+        name         TEXT NOT NULL,      -- as printed, honorific dropped
+        role         TEXT,               -- as printed
+        position     INTEGER,            -- order on the page
+        person_id    TEXT,               -- matched by name, else NULL
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (page, name)
+    )""",
+    # The Official Opposition's shadow cabinet (28 October 2026: Chris
+    # approved the source the same day): the Conservative Party's own page,
+    # www.conservative.ca/team/shadow-cabinet/ (tools/pull_ca_ministers.py).
+    # One row per member and critic role; the member is matched to
+    # ca_members by riding and name as src/ca_wikidata.match does, unique or
+    # nothing: an entry no sitting member fits is a gap, never stored on a
+    # guess. No dates on the page: changes are first_seen / gone_seen.
+    """CREATE TABLE IF NOT EXISTS ca_shadow_posts (
+        person_id    TEXT NOT NULL,      -- the House's PersonId (ca_members)
+        role         TEXT NOT NULL,      -- as printed: 'Shadow Minister for Finance'
+        name         TEXT,               -- as printed, honorific dropped
+        riding       TEXT,               -- as printed (in the page's commented-out markup)
+        position     INTEGER,            -- order on the page
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (person_id, role)
+    )""",
     """CREATE TABLE IF NOT EXISTS ca_divisions (
         division_key TEXT PRIMARY KEY,   -- '<chamber>-<parl>-<session>-<number>'
         chamber      TEXT NOT NULL,      -- 'commons' or 'senate'
@@ -101,6 +164,16 @@ SCHEMA = (
         unresolved   INTEGER,            -- stored speeches with no person_id
         chars        INTEGER,
         read_at      TEXT
+    )""",
+    # The House's published sitting calendar (29 October 2026; tools/
+    # pull_ca_house_calendar.py, src/ca_calendar.py): one row per day the
+    # calendar marks as a sitting, per calendar year, replaced whole on each
+    # good read of that year. The Canada edition's Sitting calendar draws
+    # these days as expected and the gaps between them as recesses.
+    """CREATE TABLE IF NOT EXISTS ca_house_calendar (
+        date         TEXT PRIMARY KEY,   -- ISO day the calendar marks 'chamber-meeting'
+        year         INTEGER NOT NULL,   -- the calendar page it came from
+        last_seen    TEXT NOT NULL      -- the read that stored it
     )""",
     """CREATE TABLE IF NOT EXISTS ca_speeches (
         speech_id    TEXT PRIMARY KEY,   -- the Hansard Intervention id
@@ -363,7 +436,232 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS ca_petitions_presented ON ca_petitions (presented_number)",
     "CREATE INDEX IF NOT EXISTS ca_divisions_date ON ca_divisions (date)",
     "CREATE INDEX IF NOT EXISTS ca_votes_person ON ca_votes (person_id)",
+    # openparliament.ca's politicians, keyed by its slug (22 October 2026:
+    # Chris, openparliament.ca fallback while the House refuses us;
+    # tools/ca_openparliament.py). person_id is the House's PersonId (matched
+    # to ca_members by name and riding, or from the record's parl_mp_id),
+    # else 'openparliament:<slug>'; memberships maps each of the politician's
+    # membership URLs to its party, so a ballot is filed under the caucus it
+    # was cast in.
+    """CREATE TABLE IF NOT EXISTS ca_openparl_politicians (
+        slug         TEXT PRIMARY KEY,
+        person_id    TEXT,
+        parl_mp_id   TEXT,
+        name         TEXT,
+        riding       TEXT,
+        province     TEXT,
+        party        TEXT,               -- the current party openparliament.ca lists
+        memberships  TEXT,               -- JSON {membership url: party}
+        how          TEXT,               -- 'name+riding', 'name', 'parl_mp_id' or 'slug'
+        read_at      TEXT
+    )""",
+    # House committees and their meetings as openparliament.ca lists them
+    # (22 October 2026: Chris, more of the House from openparliament.ca while
+    # the House refuses us; tools/ca_openparliament.py). The committee's
+    # acronym for a session (HESA, JUST) is read once from its detail record,
+    # so a meeting keys as the House's does ('45-1-HESA-12'). A meeting row
+    # is what the list said on read_at: date, number, in camera, whether
+    # openparliament.ca holds its evidence. src/agendas/ca.py maps the
+    # meetings ahead into the week ahead when the House's own notices refuse
+    # us. No study titles: the API gives none.
+    """CREATE TABLE IF NOT EXISTS ca_openparl_committees (
+        slug         TEXT PRIMARY KEY,   -- 'health', 'justice'
+        name         TEXT,
+        short_name   TEXT,
+        parent_slug  TEXT,               -- a subcommittee's committee
+        acronyms     TEXT,               -- JSON {session: acronym}, from the detail record
+        read_at      TEXT,               -- the list
+        detail_read_at TEXT              -- the detail record
+    )""",
+    """CREATE TABLE IF NOT EXISTS ca_openparl_meetings (
+        url          TEXT PRIMARY KEY,   -- '/committees/health/45-1/12/'
+        committee    TEXT,               -- the slug
+        acronym      TEXT,               -- for the session, when known
+        session      TEXT,               -- '45-1'
+        number       INTEGER,
+        date         TEXT,
+        in_camera    INTEGER,
+        has_evidence INTEGER,
+        meeting_key  TEXT,               -- '45-1-HESA-12' when the acronym is known
+        first_seen   TEXT,
+        read_at      TEXT
+    )""",
+    # The study titles of each House committee meeting ahead, from the
+    # meeting's page on openparliament.ca's main site ("On the agenda": each
+    # activity's link and name), since the API gives none (22 October 2026:
+    # Chris, 'Build all 4'; tools/ca_openparliament.py part 'studies'). One
+    # row per meeting and activity; ca_openparl_meetings.studies_read_at says
+    # when the page was last read (at most daily).
+    """CREATE TABLE IF NOT EXISTS ca_openparl_meeting_studies (
+        meeting_url  TEXT NOT NULL,      -- '/committees/health/45-1/12/'
+        activity_id  TEXT NOT NULL,      -- openparliament.ca's /committees/activities/<id>/
+        title        TEXT NOT NULL,      -- verbatim
+        seq          INTEGER,            -- order on the page
+        read_at      TEXT,
+        PRIMARY KEY (meeting_url, activity_id)
+    )""",
+    # The Thursday "Business of the House" exchange in the Hansard (22
+    # October 2026: Chris, 'Build all 4'; tools/ca_openparliament.py part
+    # 'business'): every statement under the heading, from the speeches the
+    # weekly already reads (or one /speeches/ read for a Thursday read
+    # before). answer=1 marks the Government House Leader's (or their
+    # parliamentary secretary's) reply, which src/agendas/ca.py parses into
+    # the week ahead while the Projected Order of Business refuses us. bills
+    # is JSON [[session, number]] from the statement's own bill links.
+    """CREATE TABLE IF NOT EXISTS ca_house_business (
+        speech_id    TEXT PRIMARY KEY,
+        sitting_date TEXT NOT NULL,
+        sitting_key  TEXT,
+        seq          INTEGER,
+        speaker      TEXT,               -- the Hansard's attribution, verbatim
+        person_id    TEXT,
+        answer       INTEGER,
+        text         TEXT,
+        bills        TEXT,
+        url          TEXT,               -- the sitting on openparliament.ca
+        read_at      TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS ca_house_business_read (
+        sitting_date TEXT PRIMARY KEY,
+        url          TEXT,
+        read_at      TEXT,
+        found        INTEGER             -- statements under the heading
+    )""",
+    # Each sitting MP's ParlInfo person ID (the Library of Parliament,
+    # lop.parl.ca), from Wikidata's P6616 (22 October 2026: Chris, 'Build all
+    # 4'; tools/ca_parlinfo.py), and when ParlInfo was last asked for the
+    # MP's profile and what it answered. ParlInfo answers a Cloudflare bot
+    # check since 21 October 2026: nothing of a profile is stored.
+    """CREATE TABLE IF NOT EXISTS ca_parlinfo_ids (
+        person_id    TEXT PRIMARY KEY,   -- the House's PersonId (ca_members)
+        parlinfo_id  TEXT,               -- ParlInfo's personId, from Wikidata P6616
+        qid          TEXT,               -- the Wikidata item
+        matched_at   TEXT,
+        asked_at     TEXT,               -- the last ParlInfo request for this MP
+        answer       TEXT                -- 'challenge', 'refused', 'page (not parsed)'
+    )""",
+    # The written-question backfill's ledger (22 October 2026: Chris,
+    # backfill written questions and answers from earlier Parliaments;
+    # tools/ca_openparliament.py --backfill-questions). One row per sitting
+    # read to the end of its written questions: a rerun skips it. found is
+    # the questions (and bare numbers) the sitting printed, ours those on our
+    # ground. ca_openparl_qsessions says how many sittings openparliament.ca
+    # listed for a session, so a finished session is never listed again.
+    """CREATE TABLE IF NOT EXISTS ca_openparl_qbackfill (
+        sitting_date TEXT PRIMARY KEY,   -- '2023-09-18' (the House sits once a day)
+        session      TEXT,               -- '44-1'
+        url          TEXT,               -- '/debates/2023/9/18/'
+        done_at      TEXT,
+        found        INTEGER,
+        ours         INTEGER,
+        pages        INTEGER             -- /speeches/ pages read for it
+    )""",
+    """CREATE TABLE IF NOT EXISTS ca_openparl_qsessions (
+        session      TEXT PRIMARY KEY,
+        since        TEXT,               -- the --since it was listed from
+        sittings     INTEGER,
+        listed_at    TEXT
+    )""",
+    # The Elections page (28 October 2026, tools/ca_elections.py,
+    # src/country_elections_page.py): every election to come or just held,
+    # federal and provincial. Federal vacancies and by-elections from
+    # Elections Canada's news releases and elections index; general elections
+    # from config/ca_elections.yaml (fixed-date statutes), each date checked
+    # against its agency's page where robots.txt allows. poll_date is NULL for
+    # a vacancy whose by-election is not called yet.
+    """CREATE TABLE IF NOT EXISTS ca_elections (
+        election_key TEXT PRIMARY KEY,   -- 'fed-by-35015-2026-09-21', 'fed-ge', 'prov-ge-qc'
+        kind         TEXT NOT NULL,      -- 'fed-ge' | 'fed-by' | 'prov-ge' | 'prov-by'
+        jurisdiction TEXT NOT NULL,      -- 'ca' (federal) or a province/territory code ('qc')
+        district_number TEXT,            -- Elections Canada's five-digit code (federal seats)
+        district     TEXT,               -- the riding; the province or territory for a general election
+        province     TEXT,
+        status       TEXT NOT NULL,      -- 'scheduled' | 'vacant' | 'called' | 'held'
+        poll_date    TEXT,               -- ISO; NULL until a by-election is called
+        date_rule    TEXT,               -- 'on or before' for a fixed date a dissolution can bring forward
+        last_date    TEXT,               -- a general election's previous polling day
+        vacancy_date TEXT, call_from TEXT, call_by TEXT, earliest_poll TEXT,
+        statute      TEXT,
+        shift        TEXT,               -- what the statute says moves a fixed date (a federal clash)
+        verified     TEXT,               -- how the date was confirmed, or why it was not
+        source       TEXT, url TEXT,
+        last_seen    TEXT NOT NULL       -- the run that last read it
+    )""",
+    # Official results (Elections Canada's Official Voting Results, table 12,
+    # Open Government Licence - Canada): the 45th general election, for each
+    # seat's last result, and every by-election since. One row a candidate.
+    """CREATE TABLE IF NOT EXISTS ca_election_results (
+        election     TEXT NOT NULL,      -- 'ge45' | 'by-2026-04-13'
+        poll_date    TEXT,
+        district_number TEXT NOT NULL,
+        district     TEXT,
+        province     TEXT,
+        candidate    TEXT NOT NULL,
+        party        TEXT,               -- Elections Canada's English label ('NDP-New Democratic Party')
+        votes        INTEGER,
+        share        REAL,
+        majority     INTEGER,            -- the winner's row only
+        elected      INTEGER,            -- 1 for the most votes
+        incumbent    INTEGER,            -- '**' in the table
+        url          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (election, district_number, candidate)
+    )""",
+    # The Constituencies page (28 October 2026, tools/pull_ca_seat_results.py):
+    # every candidate's result at each election we hold for a riding, keyed on
+    # the riding of the 2023 Representation Order it is history for (its
+    # five-digit district number, never its name: 17 ridings were renamed
+    # after April 2025). One row per candidate; a notional result has one row
+    # per party. `link` says how an older riding reached today's:
+    # 'code' (the same 2023 district), 'transposition' (Elections Canada's
+    # 2021 result on the 2023 lines) or 'same name' (a riding of the 2013
+    # order with the same name in the same province). Official rows are
+    # source 'elections-canada'; nothing else may overwrite them.
+    """CREATE TABLE IF NOT EXISTS ca_seat_results (
+        current      TEXT NOT NULL,      -- 2023 district number, '12006'
+        election     TEXT NOT NULL,      -- '2025', '2021 notional', '2021', 'Apr 2026 by-election'
+        poll_date    TEXT,
+        seat         TEXT,               -- the riding's name at that election
+        seat_code    TEXT,               -- its district number at that election
+        candidate    TEXT NOT NULL,      -- the party's name for a notional row
+        party        TEXT,
+        votes        INTEGER,
+        share        REAL,
+        change       REAL,               -- points on the same party at the previous general election
+        position     INTEGER,
+        elected      INTEGER,
+        incumbent    INTEGER,            -- Elections Canada's ** mark
+        electorate   INTEGER,
+        turnout      INTEGER,            -- valid votes
+        majority     INTEGER,            -- on the winner's row
+        link         TEXT,
+        source       TEXT NOT NULL,      -- 'elections-canada'
+        url          TEXT,
+        rev          TEXT,               -- a source revision, where it has one
+        last_seen    TEXT,
+        PRIMARY KEY (current, election, position)
+    )""",
 )
+
+# Provenance (22 October 2026: Chris, openparliament.ca fallback while the
+# House refuses us). ca_divisions, ca_members, ca_sittings, ca_speeches, and
+# since the same day's second round ca_bills and ca_questions, carry
+# `source`: NULL is the House's (or the Senate's) own record, OPENPARLIAMENT a
+# row tools/ca_openparliament.py wrote from openparliament.ca's
+# republication. Pages that show a source credit OPENPARLIAMENT_CREDIT,
+# except MPs' contact details (22 October 2026: Chris, contact details are
+# freely available official information and are never credited to
+# openparliament.ca; the mi_contacts source key is internal provenance only).
+OPENPARLIAMENT = "openparliament"
+OPENPARLIAMENT_CREDIT = "openparliament.ca (republishing House of Commons data)"
+
+
+def from_openparliament(row):
+    """True when a store row (sqlite3.Row or dict) came from openparliament.ca."""
+    try:
+        return row["source"] == OPENPARLIAMENT
+    except (KeyError, IndexError):
+        return False
 
 
 # Columns added after a table first shipped. CREATE TABLE IF NOT EXISTS
@@ -423,6 +721,25 @@ ADDED_COLUMNS = (
     ("ca_bills", "introduced_at", "TEXT"),
     ("ca_bills", "last_stage", "TEXT"),
     ("ca_bills", "last_stage_at", "TEXT"),
+    # 22 October 2026: provenance, see OPENPARLIAMENT (after SCHEMA).
+    ("ca_divisions", "source", "TEXT"),
+    ("ca_members", "source", "TEXT"),
+    ("ca_sittings", "source", "TEXT"),
+    ("ca_speeches", "source", "TEXT"),
+    # 22 October 2026 (Chris, more of the House from openparliament.ca while
+    # the House refuses us): bills read from openparliament.ca while LEGISinfo
+    # refuses us, written questions found in the Hansard it republishes, and
+    # when each MP's contact details were last read there (read at most
+    # weekly). ca_questions is chamber_store's table, created after this
+    # module's: add_columns() runs again once it exists (src/db.init_db).
+    ("ca_bills", "source", "TEXT"),
+    ("ca_questions", "source", "TEXT"),
+    ("ca_openparl_politicians", "contacts_read_at", "TEXT"),
+    # 22 October 2026 (Chris, 'Build all 4'): when a meeting's page on
+    # openparliament.ca was last read for its study titles, and the time it
+    # gives ('11:00').
+    ("ca_openparl_meetings", "studies_read_at", "TEXT"),
+    ("ca_openparl_meetings", "time", "TEXT"),
 )
 
 
@@ -460,9 +777,16 @@ def speech_title(subject, bill_number=None, long_title=None):
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    return add_columns(conn)
+
+
+def add_columns(conn):
+    """ADDED_COLUMNS, each added if missing. A table not created yet (another
+    module's, as ca_questions) is skipped: src/db.init_db calls this again
+    once every module has made its tables."""
     for table, column, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
-        if column not in have:
+        if have and column not in have:
             conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, column, kind))
     conn.commit()
     return conn

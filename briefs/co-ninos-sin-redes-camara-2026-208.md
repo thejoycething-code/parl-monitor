@@ -35,13 +35,13 @@ Family & Education
 
 What: NIÑOS SIN REDES. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: Trámite en Comisión (last recorded event: 2026-08-12). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: NIÑOS SIN REDES (camara/2026/208)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
 - Stage: Trámite en Comisión (2026-08-12)
 - Next date: none published
-- 5CA summary: N/A: this parliament publishes no member votes, so there is no 5CA.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara: PACTO HISTÓRICO 40, CENTRO DEMOCRÁTICO 30, PARTIDO LIBERAL 24, CONSERVADOR 20, PARTIDO DE LA U 13, CAMBIO RADICAL 12, ALIANZA VERDE 9, DEMÓCRATA COLOMBIANO 2, PARTIDO ASI 2, NUEVO LIBERALISMO 2, CREEMOS 2, COLOMBIA RENACIENTE 2, PARTIDO MIRA 1, MOVIMIENTO LIBRE 1, SALVACIÓN NACIONAL 1, MOVIMIENTO UNIDAD EN MINGA POR COLOMBIA 1, CITREP 7-ASOPROCACAO 1, PARTIDO POLITICO LA FUERZA 1, CITREP 14 -ASOCIACIÓN DE PARCELEROS RETORNANTES DEL TESORO "ASODEPART" 1, CITREP 4 -ASOCIACIÓN DE VÍCTIMAS CAMINOS DE ESPERANZA LAS MERCEDES 1, CITREP 1 -RESGUARDO INDÍGENA DE TORIBIO 1, CITREP 3- ASOCIACIÓN DE VÍCTIMAS CONSTRUCTORAS DE PAZ 1, CITREP 16 YO SOY URABÁ 1, CITREP 10 -CORP RED DE CONSEJOS COMUNITARIOS DEL PACIFICO SUR-RECOMPAS 1, CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN 1, CITREP 5 -CIRCUNSCRIPCIÓN TRANSITORIA ESPECIAL DE PAZ 1, ART. 112 C.P. - PACTO HISTORICO 1, MAIS 1, CITREP 8 -ASOMONTEMARIA 1, CITREP 9- FUNDACIÓN RENACER SOCIAL DEL PACIFICO COLOMBIANO 1, CITREP 15 -ASOAMBEIMA 1, DEMÓCRATA COLOMBIANO - MOVIMIENTO LIBRE 1, CITREP 12 -ASOCIACIÓN PAZ ES VIDA 1, CITREP 11- CONSEJO COMUNITARIO LOS ANDES 1, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1. seats in the Senado: ? 201.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,8 +90,9 @@ All members of the Congreso de la República (congresistas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
-2. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
+1. **Vote arithmetic:** seats in the Cámara: PACTO HISTÓRICO 40, CENTRO DEMOCRÁTICO 30, PARTIDO LIBERAL 24, CONSERVADOR 20, PARTIDO DE LA U 13, CAMBIO RADICAL 12, ALIANZA VERDE 9, DEMÓCRATA COLOMBIANO 2, PARTIDO ASI 2, NUEVO LIBERALISMO 2, CREEMOS 2, COLOMBIA RENACIENTE 2, PARTIDO MIRA 1, MOVIMIENTO LIBRE 1, SALVACIÓN NACIONAL 1, MOVIMIENTO UNIDAD EN MINGA POR COLOMBIA 1, CITREP 7-ASOPROCACAO 1, PARTIDO POLITICO LA FUERZA 1, CITREP 14 -ASOCIACIÓN DE PARCELEROS RETORNANTES DEL TESORO "ASODEPART" 1, CITREP 4 -ASOCIACIÓN DE VÍCTIMAS CAMINOS DE ESPERANZA LAS MERCEDES 1, CITREP 1 -RESGUARDO INDÍGENA DE TORIBIO 1, CITREP 3- ASOCIACIÓN DE VÍCTIMAS CONSTRUCTORAS DE PAZ 1, CITREP 16 YO SOY URABÁ 1, CITREP 10 -CORP RED DE CONSEJOS COMUNITARIOS DEL PACIFICO SUR-RECOMPAS 1, CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN 1, CITREP 5 -CIRCUNSCRIPCIÓN TRANSITORIA ESPECIAL DE PAZ 1, ART. 112 C.P. - PACTO HISTORICO 1, MAIS 1, CITREP 8 -ASOMONTEMARIA 1, CITREP 9- FUNDACIÓN RENACER SOCIAL DEL PACIFICO COLOMBIANO 1, CITREP 15 -ASOAMBEIMA 1, DEMÓCRATA COLOMBIANO - MOVIMIENTO LIBRE 1, CITREP 12 -ASOCIACIÓN PAZ ES VIDA 1, CITREP 11- CONSEJO COMUNITARIO LOS ANDES 1, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1. seats in the Senado: ? 201.
+2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
+3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
@@ -150,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-N/A: this parliament publishes no member votes, so there is no 5CA.
+No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,8 +164,8 @@ Left blank at build time (rulebook cell 35).
 - Topic runner-up: Freedom.
 - Key dates: introduced 2026-08-12; last recorded event 2026-08-12; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
-- SIGN-OFF: no bill direction on file for `camara/2026/208` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/co_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc co --confirm-direction camara/2026/208 --by NAME`.
-- 5CA: none; the CO source publishes no member votes.
+- SIGN-OFF: no bill direction on file for `camara/2026/208`. Add a `bill_directions` line (direction with/against, why) to config/co_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc co --confirm-direction camara/2026/208 --by NAME`.
+- No watched or tier-1 vote on this bill in the store yet.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Colombia).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -173,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-11-05 tools/country_briefs.py refreshed by the builder

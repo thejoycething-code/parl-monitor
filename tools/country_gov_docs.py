@@ -12,7 +12,9 @@ country in src/gov_doc_sources/).
 Run as a step of the country's weekly job (jobs/<cc>-weekly.sh), after the
 petitions step and before the edition. Exit 0 when every source was read, 3
 when something was stored with gaps (gaps rows under '<cc>-govdocs-<source>'
-and [gap] lines), 1 when a country failed outright. The job turns any
+and [gap] lines), 1 when a country failed outright. A source that may not
+ask its host now (Austria's RIS readers outside RIS's hours) is a [skip]
+line, neither a gap nor a failure. The job turns any
 failure into a [gap] line: gov docs never cost the store or the edition.
 
 --daily (16 October 2026): for a country whose reader has a daily() (Portugal:
@@ -48,6 +50,8 @@ def main(argv=None):
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--date", help="read as if on this ISO date")
     ap.add_argument("--window-days", type=int, default=gov_docs.WINDOW_DAYS)
+    ap.add_argument("--sources", help="comma-separated source codes: read only these (the "
+                    "history backfill's Austrian BGBl periods: --sources bgbl)")
     ap.add_argument("--reclassify", action="store_true", help="re-derive areas, offline")
     ap.add_argument("--deadlines", action="store_true",
                     help="print the open consultations on our ground, offline")
@@ -76,15 +80,24 @@ def main(argv=None):
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=1.0), "country-gov-docs")
     rc = 0
     for cc in args.cc:
+        skips = []
         try:
-            listed, kept, gaps = gov_docs.collect(conn, cc, client, today,
-                                                  window_days=args.window_days)
+            listed, kept, gaps = gov_docs.collect(
+                conn, cc, client, today, window_days=args.window_days,
+                only=set(args.sources.split(",")) if args.sources else None, skips=skips)
         except Exception as exc:                            # noqa: BLE001
             print("  [gap] {0}-govdocs failed: {1}".format(cc, str(exc)[:200]))
             db.record_gap(conn, "{0}-govdocs".format(cc), "failed: {0}".format(str(exc)[:200]), today)
             rc = 1
             continue
         print("{0}-govdocs: {1} listed, {2} on our ground, {3} gap(s)".format(cc, listed, kept, gaps))
+        if skips:
+            # Not a gap and not a failure (27 October 2026, Chris approved): a
+            # source that may not ask its host now (Austria's RIS outside its
+            # hours). The words tell the history backfill the period is not
+            # done (src/history_backfill.UNFINISHED), so it is retried.
+            print("{0}-govdocs: {1} source(s) skipped, not asked now ({2}); they wait for next "
+                  "run".format(cc, len(skips), ", ".join(skips)))
         if gaps and rc == 0:
             rc = 3
     conn.close()

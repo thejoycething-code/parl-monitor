@@ -1,6 +1,6 @@
 # Karl Olive
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** EPR; latest seen in the member list
 - **Constituency or region:** Yvelines, circonscription 12
@@ -15,41 +15,49 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 4 November 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (38)
+## Votes on our ground (50)
 
-Recorded positions (38): “contre” 22, “abstention” 8, “pour” 8.
-By area (every vote): assisted dying: “contre” 20, “abstention” 8, “pour” 7; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “contre” 1.
+Recorded positions (50): “contre” 29, “pour” 13, “abstention” 8.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 24, “abstention” 8, “pour” 7; sex-based rights: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 32, against it 10.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 12, against us 14 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 30 Jun 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7638) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | contre | EPR (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 26 Jan 2026 | contre | EPR (at the vote) | [sur la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant à protéger les mineurs des risques auxque…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5156) · **watched** · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 30 Jun 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7638) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | contre | EPR (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [sur la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant à protéger les mineurs des risques auxque…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5156) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jun 2025 | contre | EPR (at the vote) | [l'amendement de suppression n° 1 de M. Christophle et les amendements identiques suivants à l'article 1er A de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2709) | marriage and family, tier 2 |
-| 27 May 2025 | contre | EPR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | pour | EPR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 27 May 2025 | contre | EPR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 May 2025 | pour | EPR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 260 de Mme Corneloup et les amendements identiques suivants à l'article 9 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2024) · **watched** | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 1670 de M. Bazin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2023) · **watched** | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 1788 de M. Delautrette à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2022) · **watched** | assisted dying, tier 1 |
 | 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2143 de M. Clouet à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2021) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 1846 de M. Allégret-Pilot à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2020) · **watched** | assisted dying, tier 1 |
-| 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1669 de M. Bazin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2017) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 556 de Mme Vidal à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2016) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1669 de M. Bazin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2017) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 May 2025 | contre | EPR (at the vote) | [l'amendement n° 556 de Mme Vidal à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2016) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 230 de Mme Lorho à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2015) · **watched** | assisted dying, tier 1 |
 | 23 May 2025 | abstention | EPR (at the vote) | [l'amendement n° 63 de M. Hetzel et les amendements identiques suivants à l'article 9 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2014) · **watched** | assisted dying, tier 1 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -92,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 60 of 182 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 61 of 187 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2024-10-09 to 2025-03-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 3 of 3 sitting(s), 2026-02-05 to 2026-03-31.

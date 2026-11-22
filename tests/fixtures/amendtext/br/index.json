@@ -1,0 +1,129 @@
+{
+ "urls": {
+  "https://dadosabertos.camara.leg.br/api/v2/votacoes/2613731-47": "944f5a53ae54",
+  "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625433": "b5a268929de5",
+  "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131533": "d91a7593304e",
+  "https://dadosabertos.camara.leg.br/api/v2/votacoes/2351506-108": "562f6dd322c0",
+  "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2628701": "2116fd217aae",
+  "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3138846": "da83f44d73cb",
+  "https://dadosabertos.camara.leg.br/api/v2/votacoes/2447259-99": "923ebee62cb2",
+  "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610975-23": "cbf558346f6b",
+  "https://legis.senado.leg.br/dadosabertos/processo?sigla=MPV&numero=1343&ano=2026": "297bde5d1b56",
+  "https://legis.senado.leg.br/dadosabertos/processo/emenda?codigoMateria=173212": "8f50e64b8082",
+  "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/d8d65e5e-2463-47f8-acff-d87fb04e3b00": "2cde4e2052d2",
+  "https://legis.senado.leg.br/dadosabertos/processo/emenda?codigoMateria=171683": "864fd1b91b76",
+  "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/1e93b878-ed2f-4465-a3ef-96f272e0e75b": "ef8c6bec3f95",
+  "https://dadosabertos.camara.leg.br/api/v2/votacoes/2357053-119": "077098781141",
+  "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2357053/relacionadas": "dcbd4b5afaae",
+  "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2371217": "505d13677aae",
+  "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2292726": "ee0e30933174"
+ },
+ "rows": {
+  "camara-2613731-47": {
+   "key": "camara-2613731-47",
+   "chamber": "camara",
+   "source_id": "2613731-47",
+   "date": "2026-05-20",
+   "description": "Rejeitada a Emenda de Plenário nº 2. Sim: 196; Não: 200; Abstenção: 1; Total: 397.",
+   "bill_key": "PL 1625/2026",
+   "senado_codigo": null,
+   "title": "Rejeitada a Emenda de Plenário nº 2. Sim: 196; Não: 200; Abstenção: 1; Total: 397. (PL 1625/2026)"
+  },
+  "camara-2351506-108": {
+   "key": "camara-2351506-108",
+   "chamber": "camara",
+   "source_id": "2351506-108",
+   "date": "2026-05-28",
+   "description": "Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457.",
+   "bill_key": "PEC 5/2023",
+   "senado_codigo": null,
+   "title": "Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457. (PEC 5/2023)"
+  },
+  "camara-2447259-99": {
+   "key": "camara-2447259-99",
+   "chamber": "camara",
+   "source_id": "2447259-99",
+   "date": "2026-05-06",
+   "description": "Mantido o texto. Sim: 343; Não: 97; Abstenção: 1; Total: 441.",
+   "bill_key": "PL 2780/2024",
+   "senado_codigo": null,
+   "title": "Mantido o texto. Sim: 343; Não: 97; Abstenção: 1; Total: 441. (PL 2780/2024)"
+  },
+  "camara-2610975-23": {
+   "key": "camara-2610975-23",
+   "chamber": "camara",
+   "source_id": "2610975-23",
+   "date": "2026-06-17",
+   "description": "Rejeitada a Emenda n° 102. Sim: 22; Não: 378; Abstenção: 1; Total: 401.",
+   "bill_key": "MPV 1343/2026",
+   "senado_codigo": null,
+   "title": "Rejeitada a Emenda n° 102. Sim: 22; Não: 378; Abstenção: 1; Total: 401. (MPV 1343/2026)"
+  },
+  "senado-7099": {
+   "key": "senado-7099",
+   "chamber": "senado",
+   "source_id": "7099",
+   "date": "2026-07-15",
+   "description": "Votação nominal da Emenda nº 2 ao Projeto de Lei Complementar nº 18, de 2021, destacada.",
+   "bill_key": "PLP 18/2021",
+   "senado_codigo": 171683,
+   "title": "Votação nominal da Emenda nº 2 ao Projeto de Lei Complementar nº 18, de 2021, destacada. (PLP 18/2021)"
+  },
+  "camara-2357053-119": {
+   "key": "camara-2357053-119",
+   "chamber": "camara",
+   "source_id": "2357053-119",
+   "date": "2023-08-22",
+   "description": "Rejeitada a Emenda nº 5 do Senado Federal. Sim: 176; não: 265; abstenção: 1; total: 442.",
+   "bill_key": "PLP 93/2023",
+   "senado_codigo": 157826,
+   "title": "Rejeitada a Emenda nº 5 do Senado Federal. Sim: 176; não: 265; abstenção: 1; total: 442. (PLP 93/2023)",
+   "camara_id": 2357053
+  }
+ },
+ "expected": {
+  "camara-2613731-47": {
+   "status": "ok",
+   "labels": [
+    "EMP 2"
+   ],
+   "gap": null
+  },
+  "camara-2351506-108": {
+   "status": "ok",
+   "labels": [
+    "destaque",
+    "EMA 3"
+   ],
+   "gap": null
+  },
+  "camara-2447259-99": {
+   "status": "ok",
+   "labels": [
+    "destaque"
+   ],
+   "gap": null
+  },
+  "camara-2610975-23": {
+   "status": "ok",
+   "labels": [
+    "EMENDA 102 - MPV 1343/2026"
+   ],
+   "gap": null
+  },
+  "senado-7099": {
+   "status": "ok",
+   "labels": [
+    "EMENDA 2 PLEN - PLP 18/2021"
+   ],
+   "gap": null
+  },
+  "camara-2357053-119": {
+   "status": "ok",
+   "labels": [
+    "Emenda nº 5 do Senado Federal"
+   ],
+   "gap": null
+  }
+ }
+}

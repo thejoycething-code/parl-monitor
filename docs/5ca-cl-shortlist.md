@@ -1,6 +1,6 @@
 # Chile 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 9 readings waiting in `config/cl_stance.yaml` (1 proposed, 2 procedural, 6 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-cl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-08, by rules, no AI call. **This list confirms nothing.** It ranks the 12 readings waiting in `config/cl_stance.yaml` (1 proposed, 2 procedural, 9 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-cl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -8,7 +8,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
     python3 tools/country_5ca.py --cc cl --confirm senado-16709-f5b00dd9443e camara-89307 camara-88946 --by 'Christopher Joyce'
 
-## Top 9
+## Top 12
 
 ### 1. `senado-16709-f5b00dd9443e` Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en prim
 
@@ -95,7 +95,29 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-86440` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-86440 --by 'Christopher Joyce'`
 
-### 8. `camara-42265` Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la partida 16, Ministerio de Salud:
+### 8. `camara-52745` Proyecto de Resolución N° 1363
+
+- **Why first (20 points):** tier 1; split IND, UDI (3 against their group); meaning line quotes the source.
+- **When / result:** 2025-03-04; Cámara; Aprobado; Afirmativo 66, En contra 27, Abstain 26
+- **Area:** religious freedom
+- **Lobbies:** Afirmativo: ? 36, FA 8, IND 7, PC 5, PS 5, RN 2, DC 1, PAH 1, UDI 1. En contra: ? 13, PREP 5, UDI 4, PSC 3, IND 2. Abstain: ? 15, IND 5, RN 3, UDI 1, PH 1, EVOP 1
+- Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1363”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1363'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1363'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-52745` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-52745 --by 'Christopher Joyce'`
+
+### 9. `camara-86760` Proyecto de Resolución N° 1571
+
+- **Why first (18 points):** tier 1; meaning line quotes the source; this year.
+- **When / result:** 2025-12-03; Cámara; Aprobado; Afirmativo 72, En contra 6, Abstain 14
+- **Area:** religious freedom
+- **Lobbies:** Afirmativo: ? 40, IND 9, UDI 5, RN 4, FA 4, PREP 4, PC 3, DEM 1, PNL 1, FRVS 1. En contra: ? 5, PS 1. Abstain: ? 5, IND 2, PC 2, PREP 2, FA 2, PS 1
+- Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1571”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1571'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1571'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-86760` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-86760 --by 'Christopher Joyce'`
+
+### 10. `camara-42265` Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la partida 16, Ministerio de Salud:
 
 - **Why first (16 points):** amendment-level (lower); tier 1; contested: 65-45; split IND (4 against their group); meaning line quotes the source.
 - **When / result:** 2024-11-14; Cámara; Aprobado; Afirmativo 65, En contra 45, Abstain 7
@@ -107,7 +129,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asocia))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-42265` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-42265 --by 'Christopher Joyce'`
 
-### 9. `camara-88946` Boletín N° 18216-05 Renovación de una indicación de la diputada Ana María Gazmuri para agregar un artículo nuevo permanente, de cuyo tenor d
+### 11. `camara-41979` Proyecto de Resolución N° 1167
+
+- **Why first (-7 points):** tier 1; near-unanimous (77-4, lower); meaning line quotes the source.
+- **When / result:** 2024-07-24; Cámara; Aprobado; Afirmativo 77, En contra 4, Abstain 32
+- **Area:** free speech and civil liberties
+- **Lobbies:** Afirmativo: ? 43, IND 10, FA 6, PS 5, PC 4, UDI 2, LIBERAL 2, PH 1, PPD 1, PSC 1, DC 1, EVOP 1. En contra: ? 2, PREP 2. Abstain: ? 15, PREP 6, IND 4, RN 4, UDI 2, PSC 1
+- Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1167”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1167'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1167'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-41979` in config/cl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc cl --confirm camara-41979 --by 'Christopher Joyce'`
+
+### 12. `camara-88946` Boletín N° 18216-05 Renovación de una indicación de la diputada Ana María Gazmuri para agregar un artículo nuevo permanente, de cuyo tenor d
 
 - **Why first (-60 points):** amendment-level (lower); tier 1; close-ish: 80-69; split IND, PDG, PSC, RN (12 against their group); meaning line quotes the source; this year; no longer on our ground in the store (reclassified): prune with tools/country_5ca.py --cc cl --prune-off-ground (lowest).
 - **When / result:** 2026-05-20; Cámara; Aprobado; Afirmativo 80, En contra 69, Abstain 4
@@ -121,11 +154,12 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (1 waiting): #9 `camara-88946` 2026-05-20, -60 pts
-- **gender medicine and children** (3 waiting): #3 `camara-86384` 2025-11-18, 40 pts; #6 `camara-86383` 2025-11-18, 28 pts; #8 `camara-42265` 2024-11-14, 16 pts
+- **abortion** (1 waiting): #12 `camara-88946` 2026-05-20, -60 pts
+- **gender medicine and children** (3 waiting): #3 `camara-86384` 2025-11-18, 40 pts; #6 `camara-86383` 2025-11-18, 28 pts; #10 `camara-42265` 2024-11-14, 16 pts
 - **sex-based rights** (3 waiting): #2 `camara-86576` 2025-11-25, 40 pts; #3 `camara-86384` 2025-11-18, 40 pts; #6 `camara-86383` 2025-11-18, 28 pts
 - **parental rights and education** (2 waiting): #1 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts; #3 `camara-86384` 2025-11-18, 40 pts
-- **free speech and civil liberties** (2 waiting): #4 `camara-90141` 2026-09-23, 38 pts; #7 `camara-86440` 2025-11-18, 21 pts
+- **free speech and civil liberties** (3 waiting): #4 `camara-90141` 2026-09-23, 38 pts; #7 `camara-86440` 2025-11-18, 21 pts; #11 `camara-41979` 2024-07-24, -7 pts
+- **religious freedom** (2 waiting): #8 `camara-52745` 2025-03-04, 20 pts; #9 `camara-86760` 2025-12-03, 18 pts
 - **marriage and family** (1 waiting): #5 `camara-89307` 2026-07-07, 31 pts
 - **surrogacy and embryology** (1 waiting): #1 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts
 - **migration** (1 waiting): #5 `camara-89307` 2026-07-07, 31 pts

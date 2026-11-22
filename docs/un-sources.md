@@ -13,7 +13,7 @@ client code that fetches it.
 | UPR Info Uwazi API | 2,331 recommendations: who asked, who was asked, Supported/Noted | `upr-info-database.uwazi.io/api`. Issue filter values must be **full UUIDs** from `/api/thesauris`; an abbreviated id returns `totalRows=0` with HTTP 200. `searchTerm` needs **quoted phrases** or it matches everything. |
 | UPR Info session list | UPR working group schedule to January 2031 | Month precision only. Used because OHCHR's own UPR pages are Cloudflare-challenged. |
 | OHCHR calls for input | 15 open consultations with deadlines | Listing only. **Detail pages return 403** to non-browser clients, so there is no description text to match on. **Since 13 Oct 2026 the listing itself is Cloudflare-challenged; no alternative route found (below).** |
-| ~~OHCHR HRC sessions page~~ HRC portal (13 Oct 2026) | Every HRC regular session from the 46th, with date range and a page per session | `hrcportal.ohchr.org/hrc-sessions-all` (`hrcmeetings.ohchr.org` now 301s there). Replaces `www.ohchr.org/en/hr-bodies/hrc/regular-sessions`, challenged since 13 Oct 2026, which stays as the fallback only. Drupal; robots.txt allows it, Crawl-delay 10 (one request a run). |
+| ~~OHCHR HRC sessions page~~ ~~HRC portal (13 Oct 2026)~~ **Indico.UN HRC sessions (28 Oct 2026)** | Every HRC regular session about a year ahead (64th 22 Feb–2 Apr 2027, 65th, 66th on 28 Oct 2026), with a registration page per session | `indico.un.org/category/885/events.ics`: the Council's category on UNOG's Indico.UN, the same system as the treaty body sessions. No robots.txt (404); through the robots guard. The export spans every HRC sub-category (UPR working group, Advisory Committee, forums), whose events are also "Nth session", so a regular session is a title of exactly "Nth session", not CANCELLED, 18 days or longer. `hrcportal.ohchr.org/hrc-sessions-all` (Cloudflare-challenged since 28 Oct 2026) and `www.ohchr.org` stay as fallbacks only. Check-log row `HRC sessions (Indico.UN; OHCHR)`. |
 | Treaty body master calendar | 49 reporting deadlines by country and committee | `MasterCalendar.aspx`. `SessionsList.aspx` is a Telerik postback grid that stays empty — that difference cost an hour. **Not fetched since 13 Oct 2026: `tbinternet.ohchr.org/robots.txt` is `Disallow: /`** (checked on every run; it resumes if that changes). |
 | Indico.UN treaty body sessions (13 Oct 2026) | CEDAW, CRC and CCPR plenary sessions about a year ahead, with the states under review where listed | `indico.un.org/category/{828,833,821}/events.ics`: UNOG's meeting registration system, its own calendar export. No robots.txt (404); requests still go through the robots guard. Sub-category working groups share the numbering, so plenaries are told apart by length (10 days or more) and CANCELLED events dropped. Sitting dates, **not** reporting deadlines. Replaces the master calendar in the check log (`Treaty bodies (Indico.UN; OHCHR)`). |
 | UN Women CSW pages | CSW session ranges (CSW71: 8–19 March 2027) | The landing page has almost no dates; the **per-session pages** carry them in prose ("from 8 to 19 March 2027"). |
@@ -342,3 +342,38 @@ word, with "..." (`un_checks.shorten`).
 **Draft text** has no permitted route. A permission request to the UN's
 documents team (ODS / DGACM) is drafted, for `documents.un.org/api/symbol/access`
 at about 20 requests a weekday under `CitizenGO-ParlMonitor/1.0`.
+
+
+## 28 October 2026: hrcportal challenged too; routes re-checked
+
+The check log of 28 October said 3 of 12 sources could not be read: HRC
+sessions, UN draft resolutions (docs.un.org) and OHCHR calls for input, with
+treaty body reporting deadlines unread inside the treaty body row. Every
+request below went out with the honest User-Agent, robots.txt first, seconds
+apart.
+
+| Tried | robots.txt | Result | Used? |
+|---|---|---|---|
+| `hrcportal.ohchr.org/hrc-sessions-all` | now Cloudflare's managed file: `User-agent: *` `Allow: /`, `Content-Signal: search=yes,ai-train=no,use=reference`, AI training crawlers disallowed; the robots.txt response itself carries `cf-mitigated: challenge` | `403`, `cf-mitigated: challenge`, "Just a moment..." | no (not defeated); kept as a fallback |
+| `indico.un.org/category/800/` (OHCHR) | 404 (no rules) | lists category 885 "HUMAN RIGHTS COUNCIL" beside the treaty bodies already read | led to 885 |
+| **`indico.un.org/category/885/events.ics`** | 404 | `200`, 96 events across the Council's sub-categories; four are regular sessions (63rd to 66th), told apart by title and length | **YES: HRC sessions, READ OK** |
+| `indico.un.org/category/869/events.ics` ("Human Rights Council Sessions") | 404 | holds a stray 5-day "63rd session" (16-20 Nov 2026) and a 3-day "64th session", but not the 64th regular session | no (885 is the complete one) |
+| `documents.un.org/robots.txt` | `Disallow: /doc`, `/access`, `/api`, unchanged | | no route to draft texts |
+| `igov.un.org/igov/api/meetings/getdocumentsbysession/81?body=GA` | (no rules) | `200`, now A/81/L.1/Rev.1 to **L.11**: the L.7 to L.11 titles that the check log named as unread texts are listed | already read (row `UN draft list (iGov)`) |
+| `papersmart.unmeetings.org` (robots.txt and the GA 81st session page) | no answer | connection failed, no HTTP response | no |
+| OHCHR calls for input | | no new route: the paths and hosts in the 13 October table were not re-hunted (a challenged host is not searched for an unchallenged door); the 15 October email is unanswered | no; follow-up drafted |
+| `tbinternet.ohchr.org` reporting deadlines | `Disallow: /`, as on 13 October | not fetched | no; request drafted |
+
+**So:** HRC sessions read OK again, further ahead than either OHCHR page gave.
+Draft texts, calls for input and treaty body reporting deadlines stay "could
+not read", with the reason, and the requests for Chris to send are drafted in
+`docs/un-access-requests.md` (not sent).
+
+**Bulletin wording.** The forward look and the UN DM printed "FIRST SIGNS ON
+OUR GROUND (0): none" while the draft texts were unread. When a source that
+feeds first signs (the Journal rows, PGA letters, docs.un.org, iGov) could not
+be read, the line now reads "(0 found; 1 source not read)", names the source,
+says first signs there are unknown, not zero, and an empty list is "none found
+in what was read" (`un_signals.render_top(unread=...)`,
+`un_forward.first_sign_gaps`). The DM's calls and drafts paragraphs point to the
+drafted requests.

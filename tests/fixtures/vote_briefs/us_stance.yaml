@@ -1,0 +1,35 @@
+# Test fixture for tests/test_vote_briefs.py: the draft readings as
+# config/us_stance.yaml held them before they were signed on 28 October
+# 2026 (#491), copied from 459109e4b^. The live file is signed and keeps
+# changing; these stay drafts so the tests can check a draft is never
+# rendered, only its status. Do not sign them.
+
+divisions:
+- key: senate-119-1-11
+  title: 'On Cloture on the Motion to Proceed S. 6: Born-Alive Abortion Survivors Protection Act'
+  dated: '2025-01-22'
+  result: Cloture on the Motion to Proceed Rejected 52-47
+  lobbies: 'Yea: R 52. Nay: D 45, I 2.'
+  motion: 'Motion to Invoke Cloture: Motion to Proceed to S.6 | A bill to amend title 18, United States Code, to prohibit a health care practitioner from failing to exercise the proper degree of care in the case of a child who survives an abortion or attempted abortion.'
+  aye_means: For invoking cloture on the motion to proceed to S. 6 (Born-Alive). 60 needed; it failed 52-47.
+  yea: 2
+  why_yea: Voted to let the Senate take up the Born-Alive Abortion Survivors Protection Act (cloture).
+  nay: -2
+  why_nay: Voted to keep the Born-Alive Abortion Survivors Protection Act from the Senate floor (against cloture).
+  flag: 'As for S. 9: cloture on the motion to proceed, drafted at +/-2 as the Senate''s only vote on the bill.'
+  draft: true
+  drafted: Claude, 9 October 2026
+- key: house-119-2-266
+  title: 'On Agreeing to the Amendment: National Defense Authorization Act for Fiscal Year 2027 (Boebert of Colorado Part A Amendment No. 18)'
+  dated: '2026-07-21'
+  result: Failed 212-217
+  lobbies: 'Yea: R 211, I 1. Nay: D 213, R 4.'
+  motion: An amendment numbered 18 printed in Part A of House Report 119-755 to codify Executive Order 14183, which implements a ban on transgender service members by requiring all personnel to serve in accordance with their biological sex, citing military readiness and discipline. | Amendment sought to codify Executive Order 14183, which implements a ban on transgender service members by requiring all personnel to serve in accordance with their biological sex, citing military readiness and discipline.
+  aye_means: 'For the Boebert amendment: codify Executive Order 14183, every service member to serve according to biological sex (the transgender service ban). It failed 212-217.'
+  yea: 1
+  why_yea: Voted to codify service by biological sex in the armed forces (EO 14183).
+  nay: -1
+  why_nay: Voted against codifying service by biological sex in the armed forces.
+  flag: 'Military personnel policy rather than a core CitizenGO ask: drafted at +/-1. Four Republicans voted Nay; strike it (placeable: false) if it is off our ground.'
+  draft: true
+  drafted: Claude, 9 October 2026

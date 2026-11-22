@@ -45,16 +45,30 @@ number measured on 12 October 2026), so each Land has its own reader here:
         page needs a postback, so a week with more than 30 new Vorlagen is
         a gap, never a silent cut.
 
+  tir-beg  Tirol's Landesregierung, its drafts in consultation
+        (Begutachtung), www.tirol.gv.at: one TYPO3 page listing every
+        current draft with its Fassung date and Begutachtungsfrist, keyed on
+        the Landtag's Geschäftszahl (gn/gj). Built 28 October 2026 (Chris:
+        "build it"); the Tiroler Landtag itself stays unread.
+
 NOT READ: Kärnten (www.ktn.gv.at disallows every robot but Google's and
 Bing's) and Tirol (lte.tirol.gv.at disallows every robot). RIS Landesrecht,
-the adopted Land laws of all nine: data.bka.gv.at disallows every robot and
-www.ris.bka.gv.at answers a bot check, so --ris asks robots.txt first and
-records the refusal as a gap; the parser (parse_ris) is tested on the one
-reply read while probing, before robots.txt was read.
+the adopted Land laws of all nine, is read only with --ris: RIS-IT Support's
+permission (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies) covers the
+API, but the weekly read we confirmed to them is the Bundesgesetzblatt and the
+Begutachtungsentwürfe; --ris obeys their hours and pace (src/ris_ogd.py).
 
 POLITENESS: the honest CitizenGO UA, at least 1.1 s between requests to a
 host (src/prov_fetch.Context), robots.txt read once per host and honoured
 (a disallowed URL is a gap, never fetched), lists archived to data/raw.
+
+LAND VOTES (phase 2, 28 October 2026, Chris: "build phase 2"): Oberösterreich
+and Steiermark print each decision with the Klubs for and against. Every
+decision is read, on our ground or not: Oberösterreich's from the page of
+every bill and motion (and of every open one stored in the last four months,
+until its decision appears), Steiermark's from every Landtagsbeschluss. Each
+is a row of atl_votes, the Landtag's words kept verbatim. Klub-level only: no
+Landtag publishes a member's own vote, so none becomes a member position.
 
 CLASSIFICATION: titles only, with config/taxonomy-atch.yaml for 'at' (the
 same list as the national edition), plus the `landtage` section of
@@ -96,6 +110,8 @@ LOOKBACK_DAYS = 21          # the dated searches re-read three weeks: upserts ar
 DETAIL_REFRESH_DAYS = 7     # an open item on our ground has its page re-read weekly
 DETAIL_MAX_AGE_DAYS = 120   # ...while it was listed in the last four months
 MAX_DETAILS = 60            # per Land per run; the clock is the real bound
+MAX_VOTE_DETAILS = 40       # phase 2: pages read for decisions off our ground, per Land per run
+VOTES_SINCE = "2026-10-28"  # phase 2 began: a page read before it is read once more for its votes
 WIEN_MAX_PAGES = {"wien": 25, "wien-gr": 40}    # INFODAT's 20-row pages per run
 WIEN_COMMITTEE = {"wien": "L", "wien-gr": "G"}  # Landtag, Gemeinderat
 
@@ -116,6 +132,12 @@ SBG = "https://service.salzburg.gv.at/lpi/"
 VBG = "https://suche.vorarlberg.at/VLR/vlr_gov.nsf/"
 VBG_VIEW = VBG + "8327314e714a8813c1257cb3004d46bb"
 BGLD = "https://ltmobil.bgld-landtag.at/vorlagen.nsf/VorlZahl_GP{0}.xsp".format(BGLD_GP)
+TIR_BEG = ("https://www.tirol.gv.at/buergerservice/landesgesetze-verordnungen-und-richtlinien/"
+           "gesetzentwuerfe-in-begutachtung/")
+DE_MONTHS = {m: i for i, m in enumerate(
+    ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September",
+     "Oktober", "November", "Dezember"), 1)}
+DE_MONTHS["Jänner"] = 1
 RIS = ("https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LgblAuth"
        "&Kundmachungsdatum.Periode=ZweiWochen&DokumenteProSeite=OneHundred"
        + "".join("&Bundesland.SucheIn{0}=true".format(b) for b in (
@@ -351,6 +373,56 @@ def parse_ooe_detail(page):
     return out
 
 
+# -- phase 2: decisions read as votes, by Klub (28 October 2026) ----------------
+
+def klub_list(text):
+    """'ÖVP, FPÖ und SPÖ' -> ['ÖVP', 'FPÖ', 'SPÖ'], as printed."""
+    return [k.strip(" .") for k in re.split(r",\s*|\s+und\s+|\s+sowie\s+", text or "")
+            if k.strip(" .")]
+
+
+def parse_ooe_votes(page):
+    """Every decision line on a Beilage's page -> [{date, result, unanimous,
+    for, against, recorded}]. LIS prints a decision as '09.07.2026 Antrag
+    angenommen - mehrstimmig - Dafür: ÖVP, FPÖ, SPÖ / Dagegen: GRÜNE, MFG,
+    NEOS'; one page can carry more than one (a motion and its amendment)."""
+    out = []
+    for m in re.finditer(r"(\d{2}\.\d{2}\.\d{4}) (Antrag (angenommen|abgelehnt)[^\d]*?)"
+                         r"(?= \d{2}\.\d{2}\.\d{4}| Impressum|$)", page_text(page)):
+        date, recorded, verdict = m.groups()
+        recorded = recorded.strip(" -")
+        parts = [p.strip() for p in re.split(r" - | / ", recorded)]
+        unanimous = (1 if "einstimmig" in parts else 0 if "mehrstimmig" in parts else None)
+        sides = {"Dafür": [], "Dagegen": []}
+        for p in parts:
+            side = re.match(r"(Dafür|Dagegen):\s*(.*)", p)
+            if side:
+                sides[side.group(1)] = klub_list(side.group(2))
+        out.append({"date": de_date(date), "recorded": recorded,
+                    "result": "adopted" if verdict == "angenommen" else "rejected",
+                    "unanimous": unanimous, "for": sides["Dafür"], "against": sides["Dagegen"]})
+    return out
+
+
+def parse_stmk_votes(page):
+    """A Landtagsbeschluss's page -> [the decision] or []. PALLAST prints 'Der
+    Beschluss wurde einstimmig (mit den Stimmen von FPÖ und ÖVP) angenommen.'
+    Only the Klubs it names are stored: 'einstimmig' with two Klubs named is
+    kept as printed, never filled in with the Klubs it leaves out."""
+    got = parse_stmk_detail(page)
+    if not got.get("outcome") or got.get("basis") != "decided":
+        return []
+    rec = got["outcome"]
+    m = re.search(r"mit den Stimmen (?:von |der )?(.*?)(?=\s*\)|\s+gegen die Stimmen|$)", rec)
+    against = re.search(r"gegen die Stimmen (?:von |der )?(.*?)(?=\s*\)|$)", rec)
+    unanimous = (1 if "einstimmig" in rec else
+                 0 if re.search(r"mehrheitlich|mehrstimmig|mit Mehrheit", rec) else None)
+    return [{"date": got["date"], "recorded": rec,
+             "result": "rejected" if rec.endswith("abgelehnt") else "adopted",
+             "unanimous": unanimous, "for": klub_list(m.group(1)) if m else [],
+             "against": klub_list(against.group(1)) if against else []}]
+
+
 def parse_wien_list(page, land="wien"):
     """INFODAT results -> (rows dated by the sitting, last page number).
     `land` is 'wien' (committees=L) or 'wien-gr' (committees=G, the
@@ -463,6 +535,59 @@ def parse_bgld_list(page):
         out.append(row("bgld", "bgld/{0}/{1}".format(BGLD_GP, zahl), text_of(title),
                        doc_type=doc_type, number="Zahl " + zahl, period=BGLD_GP,
                        url=BGLD))
+    return out
+
+
+def de_long_date(text):
+    """'8. Oktober 2026' (or 'Jänner') -> '2026-10-08'; None when there is none."""
+    m = re.search(r"\b(\d{1,2})\.\s*([A-Za-zÄÖÜäöü]+)\s+(\d{4})\b", text or "")
+    if not m or m.group(2) not in DE_MONTHS:
+        return None
+    try:
+        return datetime.date(int(m.group(3)), DE_MONTHS[m.group(2)], int(m.group(1))).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_tir_begutachtung(page):
+    """Tirol's 'Laufende Begutachtungsverfahren' (www.tirol.gv.at, TYPO3) -> rows,
+    one per draft law the Landesregierung has put out for consultation. Each is
+    an <h3> with the title and 'Fassung: 8. Oktober 2026 - Begutachtungsfrist:
+    5. November 2026', both linking to the Landtag's lte.tirol.gv.at (never
+    fetched: its robots.txt bars every robot); a draft sent on to the Landtag is
+    followed by '(in parlamentarischer Behandlung, ...)'. Keyed on the lte
+    Geschäftszahl and year (gn, gj), never the title."""
+    out = []
+    blocks = re.split(r'<ul class="item-listing[^"]*">', page or "")[1:]
+    for block in blocks:
+        h3 = re.search(r"<h3[^>]*>(.*?)</h3>", block, re.S)
+        if not h3:
+            continue
+        links = re.findall(r'<a href="([^"]*risLink\.xhtml\?gn=(\d+)&(?:amp;)?gj=(\d{4})[^"]*)"'
+                           r'[^>]*>(.*?)</a>', h3.group(1), re.S)
+        if not links:
+            continue
+        href, gn, gj, _ = links[0]
+        texts = [text_of(t) for *_x, t in links]
+        dates = next((t for t in texts if t.startswith("Fassung")), "")
+        title = next((t for t in texts if not t.startswith("Fassung")), None)
+        fassung = de_long_date(dates.split("Begutachtungsfrist", 1)[0])
+        frist = de_long_date(dates.split("Begutachtungsfrist", 1)[-1]) if "Begutachtungsfrist" \
+            in dates else None
+        # The status line sits after this draft's list, before the next draft.
+        after = text_of(block.split("</ul>", 1)[-1])
+        landtag = re.search(r"\((in parlamentarischer Behandlung[^)]*)\)", after)
+        if landtag:
+            status = landtag.group(1)
+        elif frist:
+            status = "Begutachtungsfrist: " + dates.split("Begutachtungsfrist:", 1)[-1].strip()
+        else:
+            status = None
+        out.append(row("tir-beg", "tir-beg/{0}/{1}".format(gj, gn), title,
+                       doc_type="Begutachtungsentwurf", kind="consultation",
+                       number="Zl. {0}/{1}".format(gn, gj), period=gj, date=fassung,
+                       date_basis="consultation", by_whom="Tiroler Landesregierung",
+                       status=status, url=html.unescape(href), source="begutachtung"))
     return out
 
 
@@ -627,8 +752,34 @@ def read_bgld(ctx, st):
     return rows
 
 
+def read_tir_beg(ctx, st):
+    """Tirol: the Landesregierung's drafts in consultation, one page, every
+    draft still listed (those gone to the Landtag stay on it, marked)."""
+    rows = parse_tir_begutachtung(ctx.text(TIR_BEG, "tir-beg-list", archive=True))
+    if not rows:
+        ctx.gap("tir-beg: the consultation-drafts page listed no draft")
+    return rows
+
+
 def read_ris(ctx, st):
-    raw = ctx.text(RIS, "ris-landesrecht", archive=True)
+    # RIS-IT Support's conditions (23 October 2026: RIS-IT Support / Cámara Unidad de
+    # Informática replies), enforced by src/ris_ogd: Vienna 20:00 to 05:00,
+    # weekends or Austrian public holidays only, 2 s apart, one at a time, the
+    # Mini only. Outside them RIS is not asked: a gap, and the next run reads.
+    from src import ris_ogd
+    rc = ris_ogd.wrap(ctx.client)
+    why = rc.refusal(RIS)
+    if why:
+        ctx.gap("ris: " + why)
+        return []
+    plain, ctx.client = ctx.client, rc
+    try:
+        raw = ctx.text(RIS, "ris-landesrecht", archive=True)
+    except ris_ogd.RisClosed as exc:
+        ctx.gap("ris: {0}".format(exc))
+        return []
+    finally:
+        ctx.client = plain
     if raw is None:
         return []
     try:
@@ -639,9 +790,16 @@ def read_ris(ctx, st):
 
 
 READERS = {"wien": read_wien, "wien-gr": read_wien_gr, "noe": read_noe, "ooe": read_ooe, "stmk": read_stmk,
-           "sbg": read_sbg, "vbg": read_vbg, "bgld": read_bgld, "ris": read_ris}
+           "sbg": read_sbg, "vbg": read_vbg, "bgld": read_bgld, "tir-beg": read_tir_beg,
+           "ris": read_ris}
 DETAILS = {"noe": parse_noe_detail, "stmk": parse_stmk_detail, "ooe": parse_ooe_detail,
            "vbg": parse_vbg_detail}
+# Phase 2: the decision lines on a document's own page, for atl_store.VOTES_READ.
+VOTES = {"ooe": parse_ooe_votes, "stmk": parse_stmk_votes}
+# The kinds whose page carries a decision: Oberösterreich prints it on the
+# bill's or motion's own Beilage; Steiermark makes each Landtagsbeschluss a
+# document of its own.
+VOTE_KINDS = {"ooe": ("bill", "motion"), "stmk": ("decision",)}
 
 
 # -- the store ---------------------------------------------------------------------
@@ -689,27 +847,77 @@ def store_rows(conn, rows, tax, wl, today, first_read, wl_path=None):
 
 
 def due_details(conn, land, rows, today):
-    """Rows on our ground whose own page is due: never read, or open and
-    listed lately and last read a week ago or more."""
+    """Rows whose own page is due: never read, or open and listed lately and
+    last read a week ago or more. Rows on our ground (or watched) first, up
+    to MAX_DETAILS; then, for a Land whose decisions are read as votes
+    (atl_store.VOTES_READ, phase 2), every other row whose page carries a
+    decision, and every open bill or motion stored in the last four months
+    whose decision may have come since (its stored url), up to MAX_VOTE_DETAILS."""
     detail_url = {r["item_key"]: r.get("detail") for r in rows if r.get("detail")}
-    if not detail_url:
+    votes = land in atl_store.VOTES_READ
+    if not detail_url and not votes:
         return []
-    week = (datetime.date.fromisoformat(today) - datetime.timedelta(days=DETAIL_REFRESH_DAYS)).isoformat()
-    out = []
-    for key, areas, read, kind, status in conn.execute(
-            "SELECT item_key, areas, detail_read, kind, status FROM atl_items WHERE land=? "
-            "AND source='landtag'", (land,)):
-        if key not in detail_url:
+    day = datetime.date.fromisoformat(today)
+    week = (day - datetime.timedelta(days=DETAIL_REFRESH_DAYS)).isoformat()
+    recent = (day - datetime.timedelta(days=DETAIL_MAX_AGE_DAYS)).isoformat()
+    voted = {k for (k,) in conn.execute("SELECT DISTINCT item_key FROM atl_votes WHERE land=?",
+                                        (land,))} if votes else set()
+    ours, rest = [], []
+    for key, areas, read, kind, status, url, first in conn.execute(
+            "SELECT item_key, areas, detail_read, kind, status, url, first_seen FROM atl_items "
+            "WHERE land=? AND source='landtag' ORDER BY item_key", (land,)):
+        mine = on_our_ground(json.loads(areas or "[]")) or key in atl_store.watchlist()
+        bears = votes and kind in VOTE_KINDS[land]
+        # A page read before phase 2 began, with no vote stored: read once more
+        # for its decision, however old or closed (an existing store's upgrade).
+        catch_up = bears and key not in voted and bool(url) and (read or "") < VOTES_SINCE
+        if key in detail_url:
+            url = detail_url[key]
+        elif not (catch_up or (bears and (first or "") >= recent and url)):
             continue
-        if not (on_our_ground(json.loads(areas or "[]")) or key in atl_store.watchlist()):
+        if not (mine or bears):
             continue
         # Only bills and motions move; a question, an answer, a report or a
         # decision is read once. An item the source calls done is not re-read.
         closed = kind not in ("bill", "motion") or bool(re.search(
             r"abgeschlossen|erledigt|100%|Landtagsbeschluss|dealt with", status or "", re.I))
-        if read is None or (not closed and read <= week):
-            out.append((key, detail_url[key]))
-    return out[:MAX_DETAILS]
+        if read is None or catch_up or (not closed and read <= week):
+            (ours if mine else rest).append((read or "", key, url))
+    # Least lately read first, so a backlog past the cap rotates, never starves.
+    ours.sort()
+    rest.sort()
+    ours = [(k, u) for _r, k, u in ours]
+    rest = [(k, u) for _r, k, u in rest]
+    return ours[:MAX_DETAILS] + rest[:MAX_VOTE_DETAILS]
+
+
+def vote_count(conn, land):
+    return conn.execute("SELECT COUNT(*) FROM atl_votes WHERE land=?", (land,)).fetchone()[0]
+
+
+def store_votes(conn, land, key, url, votes, today):
+    """Upsert a page's decisions into atl_votes; returns how many."""
+    d = atl_store.dumps
+    n = 0
+    per_day = {}
+    for v in votes:
+        if not v.get("date"):
+            continue
+        # Two decisions at one sitting (a motion and its amendment) keep two
+        # rows: the second is '<key>@<date>#2', in the page's order.
+        per_day[v["date"]] = per_day.get(v["date"], 0) + 1
+        nth = per_day[v["date"]]
+        conn.execute(
+            "INSERT INTO atl_votes (vote_key, item_key, land, date, result, unanimous, "
+            "klubs_for, klubs_against, recorded, url, first_seen, last_seen) VALUES "
+            "(?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(vote_key) DO UPDATE SET "
+            "result=excluded.result, unanimous=excluded.unanimous, "
+            "klubs_for=excluded.klubs_for, klubs_against=excluded.klubs_against, "
+            "recorded=excluded.recorded, url=excluded.url, last_seen=excluded.last_seen",
+            ("{0}@{1}{2}".format(key, v["date"], "" if nth == 1 else "#{0}".format(nth)),
+             key, land, v["date"], v["result"], v["unanimous"], d(v["for"]), d(v["against"]), v["recorded"], url, today, today))
+        n += 1
+    return n
 
 
 def read_details(ctx, conn, land, rows, today):
@@ -721,6 +929,8 @@ def read_details(ctx, conn, land, rows, today):
         if page is None:
             continue
         got = DETAILS[land](page)
+        if land in VOTES:
+            store_votes(conn, land, key, url, VOTES[land](page), today)
         conn.execute(
             "UPDATE atl_items SET date=COALESCE(?, date), "
             "date_basis=CASE WHEN ? IS NOT NULL THEN ? ELSE date_basis END, "
@@ -754,6 +964,7 @@ def run_land(conn, client, land, today, since, until, tax, wl, budget=None, log=
     """Read one Land (or 'ris'): list, store, own pages. Returns (seen, ours, gaps)."""
     ctx = Context(conn, client, land, feed=FEED, budget=budget, log=log)
     known = known_keys(conn, land)
+    n_votes = vote_count(conn, land)
     st = {"since": since, "until": until, "known": known}
     rows = READERS[land](ctx, st)
     ours = store_rows(conn, rows, tax, wl, today, first_read=not known, wl_path=wl_path)
@@ -767,6 +978,9 @@ def run_land(conn, client, land, today, since, until, tax, wl, budget=None, log=
         "own read; {5} gap(s)".format(land, len(rows),
                                       sum(1 for r in rows if r["item_key"] not in known), ours,
                                       details, len(ctx.gaps)))
+    if land in atl_store.VOTES_READ:
+        log("at-landtage: {0}: {1} new decision(s) by Klub, {2} stored".format(
+            land, vote_count(conn, land) - n_votes, vote_count(conn, land)))
     return len(rows), ours, ctx.gaps
 
 

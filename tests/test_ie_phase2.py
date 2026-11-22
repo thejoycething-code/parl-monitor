@@ -224,8 +224,8 @@ class DebateTests(unittest.TestCase):
         self.assertEqual(nolan["url"],
                          "https://www.oireachtas.ie/en/debates/debate/joint_committee_on_health/2026-09-30/2/")
         w = {r["feed"]: r for r in conn.execute("SELECT * FROM ie_windows")}
-        self.assertEqual(set(w), {"debates-house", "debates-committee"})
-        self.assertEqual(sum(r["items"] for r in w.values()), total)
+        self.assertEqual(set(w), {"debates-house", "debates-committee", "testimony-committee"})
+        self.assertEqual(w["debates-house"]["items"] + w["debates-committee"]["items"], total)
 
     def _sp(self, text, words=None, bill_key=None, title="Some Bill 2026: Second Stage"):
         return {"text": text, "words": words if words is not None else len(text.split()),
@@ -278,6 +278,98 @@ class DebateTests(unittest.TestCase):
         self.assertIsNone(self.bills.key("u", "dbsect_5", None))
         self.assertEqual(ied.bill_key_from_uri("https://data.oireachtas.ie/ie/oireachtas/bill/2026/34"),
                          "2026/34")
+
+
+# --- committee witnesses (internal only, 28 October 2026) -----------------------
+
+class WitnessTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = store()
+
+    def witnesses(self):
+        return [w for rec in DEBATES["results"] for w in ied.testimony_in(rec)]
+
+    def test_witnesses_are_the_unnamed_speakers_of_a_committee_only(self):
+        rows = self.witnesses()
+        self.assertEqual({w["witness"] for w in rows},
+                         {"Dr. Andrew O'Regan", "Dr. Kirsten Fuller", "Mr. Simon Fahey",
+                          "Ms Denise McCarthy"})
+        self.assertTrue(all(w["committee"] == "Joint Committee on Health" for w in rows))
+        oregan = next(w for w in rows if w["witness"] == "Dr. Andrew O'Regan")
+        self.assertFalse(oregan["text"].startswith("Dr."))     # the label is struck
+        self.assertGreater(oregan["turns"], 10)                 # one row per witness per section
+        # The Dáil's record has no witnesses.
+        house = [r for r in DEBATES["results"] if r["debateRecord"]["house"].get("chamberType") != "committee"]
+        self.assertEqual([w for r in house for w in ied.testimony_in(r)], [])
+
+    def test_the_clerk_and_collective_labels_are_not_witnesses(self):
+        for label in ("Clerk to the Committee", "An Cathaoirleach", "Members", "A Member",
+                      "Interpreter"):
+            self.assertTrue(ied.NOT_A_WITNESS.match(label), label)
+        self.assertIsNone(ied.NOT_A_WITNESS.match("Dr. Andrew O'Regan"))
+        self.assertIsNone(ied.NOT_A_WITNESS.match("Ms Membership Smith"))
+
+    def test_pull_stores_witnesses_on_our_ground_and_never_as_members(self):
+        conn = self.conn
+        ied.pull(conn, FakeClient(), TODAY, since="2026-10-05", tax=TAX, log=lambda *a: None)
+        rows = conn.execute("SELECT * FROM ie_testimony").fetchall()
+        self.assertEqual({r["witness"] for r in rows}, {"Dr. Andrew O'Regan", "Dr. Kirsten Fuller"})
+        for r in rows:
+            self.assertEqual(json.loads(r["areas"]), [1])
+            self.assertEqual(r["areas_from"], "own")
+            self.assertLessEqual(len(r["excerpt"]), ied.EXCERPT)
+            self.assertEqual(r["url"], "https://www.oireachtas.ie/en/debates/debate/"
+                                       "joint_committee_on_health/2026-09-30/2/")
+        speakers = {r["speaker"] for r in conn.execute("SELECT speaker FROM ie_speeches")}
+        self.assertFalse(speakers & {"Dr. Andrew O'Regan", "Dr. Kirsten Fuller"})
+        self.assertFalse(conn.execute("SELECT COUNT(*) FROM ie_speeches WHERE member_code IS NULL").fetchone()[0])
+        w = conn.execute("SELECT * FROM ie_windows WHERE feed='testimony-committee'").fetchone()
+        self.assertEqual((w["status"], w["items"], w["ours"]), ("read", 4, 2))
+        # Read again: stored once.
+        ied.pull(conn, FakeClient(), TODAY, since="2026-10-05", tax=TAX, log=lambda *a: None)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM ie_testimony").fetchone()[0], 2)
+
+    def test_committee_weeks_read_before_witnesses_are_read_again_for_them(self):
+        conn = self.conn
+        ie_store = ied.ie_store
+        for week in ("2026-09-21", "2026-09-28"):
+            for feed, _kind in ied.KINDS:     # not the witnesses' feed
+                ie_store.record_week(conn, feed, week, "read", 1, 1, 0, {}, "2026-10-01")
+        today = "2026-10-30"     # both weeks beyond the re-read fortnight
+        # Read for the members' speeches, so not due for them alone ...
+        self.assertNotIn("2026-09-21", ie_store.due_weeks(conn, "debates-committee", "2026-09-21",
+                                                          today, ied.REREAD_DAYS))
+        # ... but due for the witnesses, and one read serves both.
+        due = ied.due_weeks(conn, "debates-committee", "committee", "2026-09-21", today)
+        self.assertIn("2026-09-21", due)
+        self.assertIn("2026-09-28", due)
+        self.assertEqual(due, sorted(due, reverse=True))
+        self.assertNotIn("2026-09-21", ied.due_weeks(conn, "debates-house", "house", "2026-09-21", today))
+        self.assertNotIn("2026-09-21", ied.due_weeks(conn, "debates-committee", "committee",
+                                                     "2026-09-21", today, testimony=False))
+
+    def test_witnesses_stay_internal_off_the_edition_and_the_judge(self):
+        conn = self.conn
+        ied.pull(conn, FakeClient(), TODAY, since="2026-10-05", tax=TAX, log=lambda *a: None)
+        conn.execute("UPDATE ie_speeches SET date='2026-10-07'")
+        conn.execute("UPDATE ie_testimony SET date='2026-10-07'")
+        text = iem.render_edition(conn, TODAY) + iem.render_classic(conn, TODAY) + iem.dm_summary(conn, TODAY)
+        self.assertIn("Joint Committee on Health", text)
+        self.assertIn("collected for internal use only", text)
+        # The witnesses' names and words never appear (a member may name one).
+        self.assertNotIn("Kirsten Fuller", text)
+        for r in conn.execute("SELECT excerpt FROM ie_testimony"):
+            self.assertNotIn(r["excerpt"][:60], text)
+        self.assertFalse(any("Regan" in i.id or "Fuller" in i.id or i.id.startswith("ie_testimony")
+                             for i in iet.pending(conn)))
+
+    def test_reclassify_reaches_lent_testimony(self):
+        conn = self.conn
+        conn.execute("INSERT INTO ie_testimony (testimony_key, witness, bill_key, areas, areas_from) "
+                     "VALUES ('k', 'Dr. X', '2026/99', '[1]', 'bill')")
+        ied.reclassify(conn, tax=TAX, log=lambda *a: None)
+        r = conn.execute("SELECT areas, areas_from FROM ie_testimony WHERE testimony_key='k'").fetchone()
+        self.assertEqual((r["areas"], r["areas_from"]), ("[]", None))    # no such bill: nothing lent
 
 
 # --- the week ahead -------------------------------------------------------------
@@ -359,7 +451,7 @@ class EditionTests(unittest.TestCase):
 
     def test_questions_show_the_takeaway_and_link_never_the_answer(self):
         text = iem.render_edition(self.conn, TODAY)
-        self.assertIn("## Questions this week (", text)
+        self.assertIn("## Key questions · Questions this week (", text)   # promoted (19 October 2026)
         self.assertIn("of 6 asked", text)
         self.assertIn("https://www.oireachtas.ie/en/debates/question/2026-10-01/413/", text)
         self.assertIn("I have asked the HSE to respond", text)
@@ -376,8 +468,10 @@ class EditionTests(unittest.TestCase):
         self.assertIn("matched on own words", text)
         self.assertIn("**Debate:**", text)
 
+    # The classic Coming up (19 October 2026: the countdown edition drops it
+    # for its tables; render_classic keeps it, and the DM keeps its line).
     def test_coming_up_keys_bills_and_says_the_dail_is_not_posted(self):
-        text = iem.render_edition(self.conn, TODAY)
+        text = iem.render_classic(self.conn, TODAY)
         self.assertIn("## Coming up: 2026-10-10 to 2026-10-19", text)
         self.assertIn("No business posted yet for the coming days; it resumes on 2026-10-13", text)
         self.assertIn("[Media Regulation Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/19/)", text)
@@ -388,13 +482,13 @@ class EditionTests(unittest.TestCase):
         self.conn.execute("UPDATE ie_schedule_days SET status='none', note=NULL")
         self.conn.execute("UPDATE ie_schedule_days SET note='Dáil Éireann resumes on Tuesday, "
                           "13 January 2027' WHERE chamber='dail'")
-        text = iem.render_edition(self.conn, TODAY)
+        text = iem.render_classic(self.conn, TODAY)
         self.assertIn("**Dáil.** In recess: it resumes on 2027-01-13.", text)
         self.assertIn("Dáil: in recess to 2027-01-13", iem.dm_summary(self.conn, TODAY))
 
     def test_no_schedule_says_it_was_not_collected(self):
         conn = store()
-        self.assertIn("The week ahead was not collected", iem.render_edition(conn, TODAY))
+        self.assertIn("The week ahead was not collected", iem.render_classic(conn, TODAY))
 
     def test_no_em_dashes_and_the_dm_carries_the_new_lines(self):
         text = iem.render_edition(self.conn, TODAY)

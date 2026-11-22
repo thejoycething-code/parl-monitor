@@ -1,0 +1,94 @@
+[
+ {
+  "id": 13126,
+  "numero": 11,
+  "data": "2026-05-19",
+  "dataEsito": "2026-05-19",
+  "sedutaCR": 73,
+  "oggetto": "CRISI DELLO STABILIMENTO STELLANTIS DI CASSINO",
+  "nomiProponenti": "BATTISTI SARA, MAURA DANIELE",
+  "note": "SOTTOSCRITTO DA: CREA, CARTAGINESE, NERI, DELLA CASA, MAROTTA, BONAFONI, LA PENNA, CALIFANO, CIARLA, NOVELLI, DROGHEI, SAVO, CERA, PALAZZI, SAMBUCCI, MENEGALI ZELLI IACOBUZI E ZUCCALA' (19/05/2026)",
+  "proponentiOdgs": [],
+  "proponentis": [],
+  "stato": {
+   "id": 2,
+   "stato": "Concluso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": {
+   "id": 1,
+   "esito": "Approvata"
+  },
+  "testoProposto": {
+   "id": 13146,
+   "origNomeFile": null,
+   "nomeFile": null,
+   "url": null,
+   "tipoFile": null,
+   "dimensioniFile": null,
+   "posizioneFile": null,
+   "allegato": null,
+   "allegatoContentType": null,
+   "odg": null
+  },
+  "testoApprovato": {
+   "id": 13258,
+   "origNomeFile": null,
+   "nomeFile": null,
+   "url": null,
+   "tipoFile": null,
+   "dimensioniFile": null,
+   "posizioneFile": null,
+   "allegato": null,
+   "allegatoContentType": null,
+   "odg": null
+  },
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": null
+  }
+ },
+ {
+  "id": 12808,
+  "numero": 10,
+  "data": "2026-04-09",
+  "dataEsito": null,
+  "sedutaCR": null,
+  "oggetto": "SOSTEGNO ALLE ATTIVITÀ DI CONTRASTO ALLA PEDOFILIA, ALLA PEDOPORNOGRAFIA ONLINE E AL CYBERBULLISMO, A TUTELA DEI MINORI",
+  "nomiProponenti": "IANNARELLI MARIA CHIARA",
+  "note": null,
+  "proponentiOdgs": [],
+  "proponentis": [],
+  "stato": {
+   "id": 1,
+   "stato": "In corso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": null,
+  "testoProposto": {
+   "id": 12810,
+   "origNomeFile": null,
+   "nomeFile": null,
+   "url": null,
+   "tipoFile": null,
+   "dimensioniFile": null,
+   "posizioneFile": null,
+   "allegato": null,
+   "allegatoContentType": null,
+   "odg": null
+  },
+  "testoApprovato": null,
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": null
+  }
+ }
+]

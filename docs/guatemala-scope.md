@@ -435,3 +435,69 @@ What a Yes and a No meant, in English, for every watched and tier-1 vote (src/vo
 - Listed in the multi-country tracker (`partner_site/votes-countries.html`); watched bills in `partner_site/bill-timelines.html` with no stage in the store: votes only, agenda slots (`country_agenda`) and recorded votes.
 
 Length of service: **not built** (11 October 2026, branch `ukp2-service`): no source we reach gives a member's service; the profiles say nothing about it. See docs/country-parity-handover.md, section 3c.
+
+## Amendment text and the gazette: alternatives re-probed 20 October 2026 (branch `gaps-latam`)
+
+Neither gap closed; nothing was worked around.
+
+- **Enmiendas (610 votes: 202 sustitución total, 107 adición, 74
+  sustitución parcial, 39 supresión total, 16 supresión parcial, the rest
+  "con la enmienda incorporada"; 72 initiatives, 51 sessions).** The text is
+  only in the diario de sesiones, a PDF that robots.txt disallows
+  (`Disallow: *.pdf`, `/assets/uploads/`) even from a runner. No separate
+  access-to-information host exists (transparencia., infopublica., leyes.,
+  biblioteca.congreso.gob.gt do not resolve). The final decree carries the
+  amended wording only for passed and published decrees, cannot say which
+  enmienda produced it and gives nothing for a rejected one. Route: a request
+  to the Congreso's Unidad de Información Pública (draft in
+  docs/country-parity-handover.md, "Latin American gaps").
+- **Diario de Centro América.** dca.gob.gt, www.dca.gob.gt and
+  legal.dca.gob.gt answer the laptop with a Cloudflare block, so their
+  robots.txt is unread. No other official host republishes the acuerdos:
+  SGP, MINFIN, SAT, AGN and datos.gob.gt answer Cloudflare challenges, the
+  Organismo Judicial refuses (Radware) or times out, the Contraloría's pages
+  answer 403; ministries publish only their own acuerdos. The DCA answered
+  GitHub's runners on 9 October 2026; a runner probe
+  (`.github/workflows/probe-hosts.yml` with dca.gob.gt/robots.txt,
+  legal.dca.gob.gt/robots.txt, legal.dca.gob.gt/, dca.gob.gt/wp-sitemap.xml
+  and dca.gob.gt/sitemap_index.xml) must come first: only Chris dispatches
+  workflows. No reader is built blind.
+
+## Plenary speeches from the Diario de Sesiones (19 November 2026)
+
+The Diario de Sesiones is PDF only, which robots.txt disallows, so the store
+held no Guatemalan speech. Information request 727-2026 (asking for the
+amendments voted in plenary) was answered on 18 November 2026 (Resolución
+756-2026) with links to the "Diario Final" of the sessions since February
+2024. 59 of the 68 PDFs downloaded on the Mac Mini (43 distinct sessions; 9
+links need a Microsoft sign-in). `tools/gt_chamber.py` reads them from a
+folder into `gt_speeches` (Chris: "Yes please"); see docs/mac-mini.md,
+"Guatemala's Diario de Sesiones".
+
+What the Diario holds, measured on three whole Diarios
+(`tests/fixtures/gt/diario/`): every contribution under a capitals heading
+with the deputy's surnames ("EL R. CHIC CARDONA:"); the agenda points
+("PUNTO SEXTO:") and their items with initiative numbers ("(6 416)"); every
+amendment read out in full ("ENMIENDA POR SUSTITUCIÓN TOTAL ... del artículo
+4 de la iniciativa de ley 6 394"); each vote's tally ("A favor: 104"), but
+never the names and never the electronic vote's number. So the speeches are
+stored; the positions stay those of the vote pages.
+
+The texts voted on (built 19 November 2026; Chris: "Do what's best and we
+can always rework"). Every vote the Diario prints is a row of
+`gt_diario_votes`: its tally, the chair's outcome ("queda aprobado el
+artículo 2"), the debate, and everything read and said since the previous
+vote (the article, the enmienda or the motion in full; the roll-call
+boilerplate dropped; at most 20,000 characters, the end kept). A Diario vote
+carries no electronic vote number, so it is linked to its `gt_divisions` row
+by ORDER AND TALLIES: the day's divisions in session and question order,
+aligned with the Diario's votes as the longest common sequence on equal yes
+and no counts. A vote with no partner keeps `division_key` NULL; nothing in
+`gt_divisions` or `gt_votes` changes. If the rule proves wrong, it is one
+function (`tools/gt_chamber.align`) and a re-read.
+
+Passing mentions: a law named in a list of two or more ("como la Ley de
+atención integral del cáncer y la Ley de trasplante de órganos") is blanked
+before classifying, so a speech that only lists our law is not on our ground
+(22 October 2024, the Junta Directiva election). A speech that falls off our
+ground on a re-read is kept with empty areas, never deleted.

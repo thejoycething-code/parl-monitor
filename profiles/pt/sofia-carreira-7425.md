@@ -1,6 +1,6 @@
 # Sofia Carreira
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PSD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Leiria
@@ -13,12 +13,20 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 26 March 2024 to 1 March 2026 (Assembleia da República; legislature XVI, XVII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: PSD (29 March 2022 to 13 November 2026).
 
-## Votes on our ground (28)
+## 5CA placement
 
-DERIVED positions (28, from the group's vote, X5; not recorded per member): “Abstenção” 14, “Contra” 10, “A Favor” 4.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “Contra” 2, “A Favor” 1; parental rights and education: “Abstenção” 3, “Contra” 1; free speech and civil liberties: “Contra” 4, “A Favor” 2; religious freedom: “A Favor” 1; marriage and family: “Abstenção” 1, “Contra” 1; prostitution and trafficking: “Abstenção” 2.
+- abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-19; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-19; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-10-17; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
+## Votes on our ground (97)
+
+DERIVED positions (97, from the group's vote, X5; not recorded per member): “Contra” 50, “Abstenção” 27, “A Favor” 20.
+By area (every vote): abortion: “Contra” 17, “A Favor” 2; assisted dying: “Abstenção” 14, “Contra” 6, “A Favor” 3; sex-based rights: “A Favor” 1, “Abstenção” 1; parental rights and education: “Contra” 5, “A Favor” 4, “Abstenção” 3; free speech and civil liberties: “Contra” 5, “A Favor” 2; religious freedom: “Contra” 4, “A Favor” 1; marriage and family: “Contra” 13, “A Favor” 3, “Abstenção” 2; surrogacy and embryology: “A Favor” 5, “Abstenção” 3, “Contra” 3; prostitution and trafficking: “Abstenção” 4, “Contra” 3, “A Favor” 1.
 
 The latest 20:
 
@@ -45,7 +53,20 @@ The latest 20:
 | 17 Oct 2025 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo a adoção de orientações no que respeita às negociações europeias em curso sobre o Regulament…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315581) · bill's areas | prostitution and trafficking |
 | 17 Oct 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe a ocultação do rosto em espaços públicos salvo determinadas exceções](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315166) · **watched** · bill's areas · their vote meant: to approve XVII/J/47 (Chega bill banning face coverings in public places (the burqa ban); approved and published as law, final vote…) on the general principle (first stage) (by rule, from the vote's wording and the bill) | religious freedom |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Jul 2024 | [Recomenda ao Governo o reforço da acessibilidade das pessoas com diagnóstico de infertilidade às técnicas de procriação medicamente assisti…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273918) | XVI/R/207 | author | surrogacy and embryology |
+| 10 Jul 2024 | [Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e altera a Lei n.º 32/2006, de 26 de julho](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273917) | XVI/J/206 | author | surrogacy and embryology |
+
+## Attendance
+
+- **Plenary**: present at 48 of 59 sitting(s) (11 excused or with a reason given), 2025-06-03 to 2026-02-27.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

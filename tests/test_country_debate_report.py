@@ -357,9 +357,12 @@ class CheckTests(unittest.TestCase):
         self.assertFalse(cdr.verbatim("Nous devons protéger tout le monde.", "Nous devons protéger."))
 
     def test_countries_are_the_speech_collectors(self):
-        # HR, SK, PL and BR since their speeches (11 October 2026, gaps-speeches).
+        # HR, SK, PL and BR since their speeches (11 October 2026, gaps-speeches);
+        # IT, PT, AR and HU since theirs (21 October 2026, speeches-questions);
+        # Canada through its own source (22 October 2026, ca-debate-report);
+        # MX since its speeches (29 October 2026).
         self.assertEqual(set(cdr.COUNTRIES), {"nl", "ch", "at", "fr", "be", "hr", "sk", "pl",
-                                              "br"})
+                                              "br", "it", "pt", "ar", "hu", "mx", "ca", "do", "gt"})
 
 
 if __name__ == "__main__":

@@ -1,0 +1,59 @@
+# Tomanová, Viera
+
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
+
+- **Party:** -; latest seen in the member list
+- **Constituency or region:** Bratislavský
+- **Elected on the list of:** SMER - sociálna demokracia
+- **Source id:** `704`
+
+## Length of service
+
+- **Terms in the source:** term 4, SMER – SD; term 5, SMER – sociálna demokracia; term 6, SMER – sociálna demokracia (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SMER - SD (first 9 July 2010, last 21 December 2015).
+
+## Votes on our ground (128)
+
+Recorded positions (128): “Z (za)” 47, “? (zdržal sa)” 38, “P (proti)” 28, “0 (neprítomný)” 12, “N (nehlasoval)” 3.
+By area (every vote): abortion: “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 7, “0 (neprítomný)” 1, “? (zdržal sa)” 1, “P (proti)” 1; parental rights and education: “? (zdržal sa)” 24, “Z (za)” 22, “P (proti)” 15, “N (nehlasoval)” 2; religious freedom: “0 (neprítomný)” 1; marriage and family: “Z (za)” 18, “? (zdržal sa)” 12, “P (proti)” 12, “0 (neprítomný)” 9, “N (nehlasoval)” 1; prostitution and trafficking: “N (nehlasoval)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 76, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 10 Dec 2015 | 0 (neprítomný) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariá…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=37068) | abortion, tier 1 |
+| 6 Oct 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Martina POLlAČIKA na…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36507) | parental rights and education, tier 2 |
+| 2 Oct 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Daniela LIPŠICA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36494) | parental rights and education, tier 2 |
+| 2 Oct 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Daniela LIPŠICA a Ev…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36492) | parental rights and education, tier 2 |
+| 29 Sep 2015 | N (nehlasoval) | SMER - SD (at the vote) | [Hlasovanie o návrhu uznesenia. Návrh na vyslovenie súhlasu Národnej rady Slovenskej republiky s Dohovorom Rady Európy o ochrane detí pred s…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36390) · **against their party's majority** (derived from the roll call) | parental rights and education, prostitution and trafficking, tier 1 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Petra OSUSKÉHO a Luc…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36058) | marriage and family, tier 2 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Ľudovíta KANÍKA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36056) | marriage and family, tier 2 |
+| 30 Jun 2015 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body: 1 až 4, 6 až 15 a 17 až 21. Vládny návrh zákona, ktorým sa mení a d…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36035) | parental rights and education, tier 2 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - bod 5. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36036) | parental rights and education, tier 2 |
+| 30 Jun 2015 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - bod 16. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36037) | parental rights and education, tier 2 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Érsek, 2. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36038) | parental rights and education, tier 2 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Vörös. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36039) | parental rights and education, tier 2 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Fronc, 1. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36040) | parental rights and education, tier 2 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Fronc, 2. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36041) | parental rights and education, tier 2 |
+| 30 Jun 2015 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Poliačik, 1. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa záko…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36042) | parental rights and education, tier 2 |
+| 30 Jun 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Poliačik, 2. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa záko…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36043) | parental rights and education, tier 2 |
+| 30 Jun 2015 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Petrák, 1.návrh - body 1 a 3. Vládny návrh zákona, ktorým sa mení a d…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36044) | parental rights and education, tier 2 |
+| 30 Jun 2015 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Petrák, 1.návrh - bod 2. Vládny návrh zákona, ktorým sa mení a dopĺňa…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36045) | parental rights and education, tier 2 |
+| 30 Jun 2015 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Petrák, 2.návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36046) | parental rights and education, tier 2 |
+| 30 Jun 2015 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Érsek, návrh podaný v opätovne otvorenej rozprave. Vládny návrh zákon…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36047) | parental rights and education, tier 2 |
+
+108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the vote page groups each member under (no club: independent). Positions are the Národná rada's codes, with its word beside each.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -1,0 +1,71 @@
+[
+ {
+  "id": 13843,
+  "numero": 367,
+  "data": "2026-06-24",
+  "oggetto": "SUPERAMENTO BLOCCO PROCEDURE ACCREDITAMENTO ADI (ASSISTENZA DOMICILIARE INTEGRATA)",
+  "proponenti": "BONAFONI MARTA, LENA RODOLFO",
+  "dataApprovazione": "2026-06-24",
+  "sedutaCR": 74,
+  "note": null,
+  "proponentiOdgGRS": null,
+  "proponentis": null,
+  "testoProposto": {
+   "id": 13847,
+   "origNomeFile": "ODG 367.pdf",
+   "nomeFile": "13843_13847_ODG 367.pdf",
+   "url": "/uploads/atticrl/12/odggr/testoproposto/13843_13847_ODG 367.pdf",
+   "tipoFile": "application/pdf",
+   "dimensioniFile": "489 647 bytes",
+   "posizioneFile": "/uploads/atticrl/12/odggr/testoproposto",
+   "allegatoContentType": "application/pdf"
+  },
+  "testoApprovato": {
+   "id": 13846,
+   "origNomeFile": "OdG n. 367.pdf",
+   "nomeFile": "13843_13846_OdG n. 367.pdf",
+   "url": "/uploads/atticrl/12/odggr/testoapprovato/13843_13846_OdG n. 367.pdf",
+   "tipoFile": "application/pdf",
+   "dimensioniFile": "168 006 bytes",
+   "posizioneFile": "/uploads/atticrl/12/odggr/testoapprovato",
+   "allegatoContentType": "application/pdf"
+  },
+  "stato": {
+   "id": 2,
+   "stato": "Concluso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": {
+   "id": 1,
+   "esito": "Approvata"
+  },
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": true
+  },
+  "propostaCollegata": {
+   "id": 11782,
+   "tipoProposta": null,
+   "numeroAtto": 245,
+   "data": "2026-01-02",
+   "oggetto": "DISCIPLINA DEI SERVIZI E DELLE STRUTTURE SOCIOASSISTENZIALI",
+   "statoEsameAbbinato": false,
+   "altriSoggetti": null,
+   "numeroDeliberazioneGiunta": 1319,
+   "dataDeliberazioneGiunta": "2025-12-30",
+   "dataEsito": "2026-06-24",
+   "dataRitiro": null,
+   "numeroSedutaEsito": 74,
+   "dataLeggeRegionale": "2026-07-13",
+   "numeroLeggeRegionale": 16,
+   "dataPubblicazioneBUR": "2026-07-14",
+   "numeroPubblicazioneBUR": 56,
+   "pubblicazioneBURSO": null,
+   "note": null
+  }
+ }
+]

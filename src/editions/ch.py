@@ -52,6 +52,7 @@ import re
 
 from src import agenda
 from src import ch_store
+from src import courts
 from src import country_edition as ce
 
 CURIA = "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId={0}"
@@ -211,6 +212,19 @@ CANTON_NAMES = {"zh": "Kantonsrat Zürich", "be": "Grosser Rat Bern",
                 "ti": "Gran Consiglio ticinese", "sg": "Kantonsrat St. Gallen",
                 "bl": "Landrat Basel-Landschaft", "bs": "Grosser Rat Basel-Stadt",
                 "tg": "Grosser Rat Thurgau", "ag": "Kanton Aargau (Gesetzessammlung)"}
+# The cantons whose recorded votes come from OpenParlData.ch only (23 October
+# 2026: Chris, 'source the data where we are short'; tools/ch_cantons.py
+# OPD_VOTE_CANTONS, which also covers Zürich, Ticino, Vaud and Geneva).
+OPD_VOTE_NAMES = {"lu": "Kantonsrat Luzern", "ur": "Landrat Uri", "sz": "Kantonsrat Schwyz",
+                  "ow": "Kantonsrat Obwalden", "nw": "Landrat Nidwalden", "gl": "Landrat Glarus",
+                  "zg": "Kantonsrat Zug", "fr": "Grand Conseil fribourgeois",
+                  "so": "Kantonsrat Solothurn", "sh": "Kantonsrat Schaffhausen",
+                  "ar": "Kantonsrat Appenzell Ausserrhoden",
+                  "ai": "Grosser Rat Appenzell Innerrhoden", "gr": "Grosser Rat Graubünden",
+                  "vs": "Grand Conseil du Valais", "ne": "Grand Conseil neuchâtelois",
+                  "ju": "Parlement jurassien"}
+for _code, _name in OPD_VOTE_NAMES.items():
+    CANTON_NAMES.setdefault(_code, _name)
 CANTONS_READ = ("zh", "be", "sg", "bl", "bs", "tg", "ag", "ge", "vd", "ti")
 CANTONS_UNDATED = ("ge", "vd", "ti", "bs")
 CANTONS_DOC = ce.REPO + "docs/switzerland-cantons-scope.md"
@@ -259,14 +273,17 @@ OWN_EXPORTS = {
 # The host of an item's source_url, when it is a parliament's own page (the
 # licence line of OPEN_DATA does not apply to it).
 OWN_SOURCES = {"grosserrat.bs.ch": "Grosser Rat Basel-Stadt, from its Parlamentsdienst's "
-                                   "Geschäfte export"}
+                                   "Geschäfte export",
+               # 23 October 2026: the cantonal votes OpenParlData.ch republishes.
+               "api.openparldata.ch": "CC BY 4.0, Source: OpenParlData.ch"}
 CANTONS_BLOCKED = (
     "St. Gallen: its open-data portal's robots.txt disallows /api/ (not read); its "
     "parliament is read from its own business system instead (ratsinfo.sg.ch)",
     "Aargau: www.ag.ch's robots.txt disallows /grossrat (not read); only the acts published "
     "in the Aargauische Gesetzessammlung are read",
-    "Lucerne, Valais and the other sixteen cantons are not read yet ([scope]({0}))".format(
-        CANTONS_DOC),
+    "Lucerne, Valais and the other sixteen cantons' business is not read yet ([scope]({0})); "
+    "their recorded votes (totals as published) are read from OpenParlData.ch since 23 October "
+    "2026, as are Zürich's, Ticino's, Vaud's and Geneva's".format(CANTONS_DOC),
 )
 
 
@@ -452,7 +469,7 @@ def cantons(conn, since, until, wl):
 COUNTRY = ce.Country(
     cc="ch", name="Switzerland", chamber="Nationalrat and Ständerat", language="German or French",
     taxonomies=(("taxonomy-atch.yaml", "ch"), ("taxonomy-fr.yaml", "ch")),
-    items=items, watchlist=watchlist, flag=":flag-ch:",
+    items=courts.with_rulings("ch", items), watchlist=watchlist, flag=":flag-ch:",
     week_ahead=agenda.week_ahead_fn("ch"), ahead_note=agenda.ahead_note_fn("ch"),
     members_note=("Both councils record every member's position, with the Fraktion at the vote; "
                   "the Nationalrat's tallies are counted from those positions"),

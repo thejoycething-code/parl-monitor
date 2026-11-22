@@ -1,6 +1,6 @@
 # Bravo Quispe, Aldo Antonio
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** renovacion-popular; latest seen in the member list
 - **Constituency or region:** lima-metropolitana
@@ -13,14 +13,20 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Terms in the source:** 2026-2031, renovacion-popular (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RP (first 5 August 2026, last 6 October 2026).
+- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 10 November 2026, last 17 November 2026).
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS | 00785-2026-2031-CD | author | prostitution and trafficking |
+| 19 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORE… | 00609-2026-2031-CD | author | marriage and family |
 | 6 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y A… | 00522-2026-2031-CD | author | parental rights and education, **watched** |
 | 5 Oct 2026 | PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE RECONOCE EL DERECHO A LA ATENCIÓN PRIORITARIA Y DIGNA EN SALUD DE LAS PERSONAS CON EN… | 00506-2026-2031-CD | author | assisted dying |
 | 29 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE FORTALECE LA AUTORIDAD PEDAGÓGICA, LA DISCIPLINA Y LA CONVIVENCIA ESCOLAR. | 00455-2026-2031-CD | author | parental rights and education |
@@ -29,9 +35,9 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 16 of 17 recorded vote(s) (1 absent), 2026-08-05 to 2026-10-06.
+- **Plenary votes** (derived): cast a vote in 30 of 31 recorded vote(s) (1 absent), 2026-08-05 to 2026-11-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

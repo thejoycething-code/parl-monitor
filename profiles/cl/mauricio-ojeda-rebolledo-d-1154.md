@@ -1,18 +1,18 @@
 # Mauricio Ojeda Rebolledo
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `D-1154`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (53)
+## Votes on our ground (55)
 
-Recorded positions (53): “No Vota” 51, “En Contra” 2.
-By area (every vote): gender medicine and children: “No Vota” 3; sex-based rights: “No Vota” 8, “En Contra” 2; parental rights and education: “No Vota” 39; free speech and civil liberties: “No Vota” 1; marriage and family: “No Vota” 4; prostitution and trafficking: “No Vota” 1.
+Recorded positions (55): “No Vota” 52, “En Contra” 2, “Abstención” 1.
+By area (every vote): gender medicine and children: “No Vota” 3; sex-based rights: “No Vota” 8, “En Contra” 2; parental rights and education: “No Vota” 39; free speech and civil liberties: “Abstención” 1, “No Vota” 1; religious freedom: “No Vota” 1; marriage and family: “No Vota” 4; prostitution and trafficking: “No Vota” 1.
 
 The latest 20:
 
@@ -39,7 +39,7 @@ The latest 20:
 | 20 Jan 2026 | No Vota | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | No Vota | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

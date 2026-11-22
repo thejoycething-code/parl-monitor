@@ -1,6 +1,6 @@
 # Huliak, Rudolf
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Banskobystrický
@@ -12,14 +12,22 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 9, Slovenská národná strana (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SNS (first 8 December 2023, last 3 October 2024).
+- Recorded at votes in the store: SNS (first 14 November 2023, last 22 October 2024).
 
 ## Votes on our ground (556)
 
 Recorded positions (556): “P (proti)” 449, “Z (za)” 46, “0 (neprítomný)” 40, “? (zdržal sa)” 20, “N (nehlasoval)” 1.
-By area (every vote): abortion: “0 (neprítomný)” 14, “? (zdržal sa)” 4, “P (proti)” 2; gender medicine and children: “P (proti)” 9, “Z (za)” 6, “? (zdržal sa)” 4; sex-based rights: “? (zdržal sa)” 7, “0 (neprítomný)” 4, “P (proti)” 2, “Z (za)” 1; parental rights and education: “P (proti)” 27, “Z (za)” 21, “0 (neprítomný)” 18, “? (zdržal sa)” 8; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 3, “? (zdržal sa)” 2, “P (proti)” 2; religious freedom: “0 (neprítomný)” 21, “P (proti)” 15, “Z (za)” 6, “? (zdržal sa)” 3; marriage and family: “P (proti)” 423, “Z (za)” 27, “0 (neprítomný)” 15, “? (zdržal sa)” 9, “N (nehlasoval)” 1; surrogacy and embryology: “0 (neprítomný)” 4, “? (zdržal sa)” 2; organ donation: “0 (neprítomný)” 15, “Z (za)” 2, “? (zdržal sa)” 1.
+By area (every vote): abortion: “0 (neprítomný)” 14, “? (zdržal sa)” 4, “P (proti)” 2; sex-based rights: “? (zdržal sa)” 7, “0 (neprítomný)” 4, “P (proti)” 2, “Z (za)” 1; parental rights and education: “P (proti)” 27, “Z (za)” 21, “0 (neprítomný)” 18, “? (zdržal sa)” 8; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 3, “? (zdržal sa)” 2, “P (proti)” 2; religious freedom: “0 (neprítomný)” 21, “P (proti)” 15, “Z (za)” 6, “? (zdržal sa)” 3; marriage and family: “P (proti)” 423, “Z (za)” 27, “0 (neprítomný)” 15, “? (zdržal sa)” 9, “N (nehlasoval)” 1; surrogacy and embryology: “0 (neprítomný)” 4, “? (zdržal sa)” 2; organ donation: “0 (neprítomný)” 15, “Z (za)” 2, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 471 vote(s): with their party's majority 471, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1.
 
 The latest 20:
 

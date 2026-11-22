@@ -39,6 +39,11 @@ day). It is bounded (VACUUM_MAX_S; aborted, the store publishes as it was)
 and skipped with a warning when the disk lacks room for the copy, so it can
 never be the reason a run fails. DB_STATE_NO_VACUUM=1 skips it.
 
+Published as shards since the switch (11 November 2026, built switched off;
+docs/store-split-plan.md): see "The shard form" below. With DB_STATE_SHARDS=1,
+or once the sidecar is in that form, a push uploads only the country shards
+whose bytes changed, and a pull rebuilds the store from them.
+
 Auth. On Actions, `gh` is present and GITHUB_TOKEN authenticates it. Locally
 `gh` is usually absent, so the REST API is used with `github_token` from
 config/secrets.yaml -- a PAT with contents:write on this repo. Without one a
@@ -53,6 +58,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -69,7 +75,12 @@ ASSET = "parl-monitor.db"   # the legacy, uncompressed asset (read during the sw
 PREV = ASSET + ".prev"    # the copy kept aside while a new one uploads
 GZ_ASSET = ASSET + ".gz"  # what a push publishes since 11 October 2026
 GZ_PREV = GZ_ASSET + ".prev"
-STORE_ASSETS = (GZ_ASSET, ASSET)
+# The shard form (tools/store_shards.py; docs/store-split-plan.md): one
+# manifest asset names the shard assets that make up the current store.
+MANIFEST_ASSET = "parl-monitor.manifest.json"
+MANIFEST_PREV = MANIFEST_ASSET + ".prev"
+SHARD_PREFIX = "store-"           # store-<shard>-<gz sha>.db.gz, named by content
+STORE_ASSETS = (MANIFEST_ASSET, GZ_ASSET, ASSET)
 API = "https://api.github.com"
 
 # Level 4, measured on the laptop (11 October 2026). The real store of 9
@@ -386,17 +397,28 @@ def already_current(db=None, sidecar=None, pulled=None, log=print):
         return False
     try:
         with open(sidecar, encoding="utf-8") as handle:
-            want = (json.load(handle) or {}).get("sha256")
+            side = json.load(handle) or {}
         with open(pulled, encoding="utf-8") as handle:
             held = [ln.strip() for ln in handle if ln.strip()]
     except (OSError, ValueError):
         return False
+    want = side.get("sha256")
     if not want or not held or held[-1] != want:
         return False
     started = time.time()
-    if sha256(db) != want:
+    # The shard form names the store by its manifest id, which no file
+    # hashes to: what this copy's bytes hash to is in .store-local.json.
+    local = read_local(db).get(want) or want
+    if sha256(db) != local:
         log("  the working store does not hash to its record: pulling the published one")
         return False
+    # A publish of unchanged shards has the same store id but a new manifest
+    # (its own time), which is the live asset's digest: record it, store id
+    # last, or this copy's next push reads it as someone else's publish.
+    manifest = side.get("manifest_sha256")
+    if manifest and manifest not in held:
+        with open(pulled, "a", encoding="utf-8") as handle:
+            handle.write(manifest + "\n" + want + "\n")
     log("store already current (sha {0}, checked in {1:.0f}s): nothing to download."
         .format(want[:12], time.time() - started))
     return True
@@ -523,9 +545,12 @@ def pull_from_mirror(source, db=None, sidecar=None, pulled=None, log=print, run=
     run = run or subprocess.run
     try:
         with open(sidecar, encoding="utf-8") as handle:
-            want = (json.load(handle) or {}).get("sha256")
+            side = json.load(handle) or {}
     except (OSError, ValueError):
-        want = None
+        side = {}
+    # Shard form: the sidecar's sha256 is the manifest id; the bytes the
+    # publisher held hash to store_sha, and the Mini, which publishes, holds them.
+    want = side.get("store_sha") if side.get("shards") else side.get("sha256")
     if not want:
         return False
     got_path = db + ".download"
@@ -549,6 +574,11 @@ def pull_from_mirror(source, db=None, sidecar=None, pulled=None, log=print, run=
         os.remove(got_path)
         return False
     log("  copied from {0} in {1:.0f}s".format(source, time.time() - started))
+    if side.get("shards"):
+        # The manifest's sha too: it is the live asset's digest, which the
+        # next push's live-asset check must find among the held shas.
+        return install_rebuilt(got_path, side["sha256"], got, db=db, pulled=pulled, log=log,
+                               also_held=tuple(x for x in (side.get("manifest_sha256"),) if x)) == 0
     return install_download(got_path, db=db, sidecar=sidecar, pulled=pulled, log=log,
                             got_sha=got) == 0
 
@@ -561,6 +591,9 @@ def pull():
     if source and pull_from_mirror(source):
         return 0
     tok = token()
+    side = read_sidecar()
+    if side.get("shards"):
+        return pull_shards(side, tok)
     # The download lands BESIDE the working store and replaces it only once
     # verified. 14 Sept 2026: a refused download had already overwritten the
     # working copy, and with it a live re-score that then had to be paid for
@@ -666,6 +699,17 @@ def pull():
     return install_download(got_path)
 
 
+def disk_free_line(path):
+    """What is left beside the store once it is in, for the run's log
+    (24 October 2026: mx-weekly GitHub half ran out of disk, and the log
+    did not say how close the store pull had come)."""
+    try:
+        usage = shutil.disk_usage(os.path.dirname(os.path.abspath(path)))
+    except OSError:
+        return "disk: unknown"
+    return "disk: {0:.1f} GB free of {1:.1f} GB".format(usage.free / 1e9, usage.total / 1e9)
+
+
 def install_compressed(gz_path, got_path, db=None, sidecar=None, pulled=None, log=print):
     """Decompress a downloaded .gz beside the working store, then verify and
     install it as install_download does. A corrupt or truncated file leaves
@@ -711,6 +755,7 @@ def install_download(got_path, db=None, sidecar=None, pulled=None, log=print,
             handle.write(got + "\n")
         log("store pulled and verified ({0:.1f} MB, sha {1}).".format(
             os.path.getsize(db) / 1e6, got[:12]))
+        log("  " + disk_free_line(db))
     else:
         os.replace(got_path, db)
         log("store pulled ({0:.1f} MB); no sidecar to verify against yet."
@@ -720,13 +765,17 @@ def install_download(got_path, db=None, sidecar=None, pulled=None, log=print,
 
 def table_counts(path=None):
     """{table: rows} for every table in the store, not only db.TABLES: the
-    campaign-alignment and Looker tables live here too and are as easy to lose."""
+    campaign-alignment and Looker tables live here too and are as easy to lose.
+    Views count too: an interned vote table (src/vote_intern.py) is a view
+    under its old name, and its rows must not look lost."""
     import sqlite3
     conn = sqlite3.connect("file:{0}?mode=ro".format(path or DB), uri=True)
     try:
         names = [r[0] for r in conn.execute(
-            "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")]
-        return {n: conn.execute('SELECT count(*) FROM "{0}"'.format(n)).fetchone()[0] for n in names}
+            "SELECT name FROM sqlite_master WHERE type IN ('table', 'view') "
+            "AND name NOT LIKE 'sqlite_%'")]
+        import store_shards
+        return {n: store_shards._count(conn, n) for n in names}
     finally:
         conn.close()
 
@@ -838,7 +887,7 @@ def live_asset_is_ours(held, assets=None):
               "unchecked.")
         return True
     names = {a["name"]: a["digest"] for a in assets}
-    for prev in (PREV, GZ_PREV):
+    for prev in (PREV, GZ_PREV, MANIFEST_PREV):
         if prev in names:
             print("REFUSING TO PUBLISH: {0} is on the release, so another push "
                   "is part-way through (or failed part-way).\n  Fix: python3 "
@@ -1116,6 +1165,71 @@ RESTORE_RETRY_DELAYS = (10, 30)      # the rename back, if the listing lags
 _sleep = time.sleep                  # tests replace it
 
 
+# THE HOURLY API LIMIT (22 November 2026). On 15 November hand-started
+# backfills spent the account's 5,000 API calls an hour; from 17:19 to 18:15
+# UTC every call was refused, and editions-session-judge's three retries
+# (two minutes) all fell inside it. gh reports a spent limit on `release
+# upload` as "release not found". A failure that looks like that now asks
+# GitHub's rate_limit endpoint (which costs no call) and, when the limit is
+# spent, waits for it to reset before the next attempt, at most
+# RATE_LIMIT_MAX_WAIT in all for one process.
+RATE_LIMIT_MAX_WAIT = 1800           # seconds one push may spend waiting for a reset
+RATE_LIMIT_LOW = 50                  # calls left below which a push waits
+RATE_LIMIT_MARGIN = 15               # seconds past the reset time
+_RATE_LIMIT_HINT = re.compile(r"rate limit|HTTP 403|403 Forbidden|release not found", re.I)
+_rate_waited = [0]
+_now = time.time                     # tests replace it
+
+
+def rate_limit_status(api_tok=None):
+    """(calls left, reset as epoch seconds) for the core API, or None."""
+    try:
+        if have_gh():
+            out = subprocess.run(["gh", "api", "rate_limit", "--jq",
+                                  '.resources.core | "\\(.remaining) \\(.reset)"'],
+                                 capture_output=True, text=True, timeout=60)
+            if out.returncode:
+                return None
+            left, reset = out.stdout.split()
+        elif api_tok:
+            core = json.loads(_api("/rate_limit", api_tok))["resources"]["core"]
+            left, reset = core["remaining"], core["reset"]
+        else:
+            return None
+        return int(left), int(reset)
+    except Exception:                                     # noqa: BLE001 -- unknown is "don't wait"
+        return None
+
+
+_rate_limit_status = rate_limit_status     # tests replace it
+
+
+def wait_out_rate_limit(error, api_tok=None, log=print):
+    """After a failed call: if `error` may be a spent API limit and GitHub says
+    it is, sleep until it resets (within RATE_LIMIT_MAX_WAIT). True if it slept."""
+    if not _RATE_LIMIT_HINT.search(str(error or "")):
+        return False
+    got = _rate_limit_status(api_tok)
+    if not got:
+        return False
+    left, reset = got
+    if left >= RATE_LIMIT_LOW:
+        return False
+    wait = max(0, int(reset - _now())) + RATE_LIMIT_MARGIN
+    at = datetime.datetime.fromtimestamp(reset, datetime.timezone.utc).strftime("%H:%M")
+    budget = RATE_LIMIT_MAX_WAIT - _rate_waited[0]
+    if wait > budget:
+        log("  GitHub's API limit is spent ({0} call(s) left; gh may call this \"release not "
+            "found\"). It resets at {1} UTC, {2} min away, beyond this run's {3} min of "
+            "waiting.".format(left, at, wait // 60, max(budget, 0) // 60))
+        return False
+    log("  GitHub's API limit is spent ({0} call(s) left; gh may call this \"release not "
+        "found\"). Waiting {1} min for it to reset at {2} UTC.".format(left, (wait + 59) // 60, at))
+    _sleep(wait)
+    _rate_waited[0] += wait
+    return True
+
+
 def _failed_upload_state(asset, prev, kept, held, ours, api_tok=None):
     """After a failed upload, what does the release say? -> (state, detail).
 
@@ -1235,6 +1349,9 @@ def swap_in_asset(upload, api_tok=None, log=print, asset=ASSET, prev=PREV, verif
             break
         except Exception as exc:                            # noqa: BLE001
             log(str(exc))
+            # A spent API limit: wait for its reset first, or the race check
+            # below and every retry are refused too (15 November 2026).
+            wait_out_rate_limit(exc, api_tok, log=log)
             # 14 Sept 2026: a laptop push raced the Monday publish. The publish
             # uploaded its store while ours was in flight, ours got a 404, and
             # the failure path then DELETED the publish's fresh asset as "a
@@ -1281,10 +1398,81 @@ def swap_in_asset(upload, api_tok=None, log=print, asset=ASSET, prev=PREV, verif
     return True
 
 
+class publish_guard:
+    """While a publish runs, a file named by PUBLISH_GUARD (tools/mini_run.sh
+    sets it) holds this process's pid, and tools/timelimit.pl waits for it to
+    clear (up to PUBLISH_GRACE seconds) before stopping a job that ran out of
+    time (13 November 2026: sp-weekly hit its limit mid-publish, its manifest
+    went live without its sidecar, and every later publish refused)."""
+
+    def __enter__(self):
+        self.path = os.environ.get("PUBLISH_GUARD")
+        if self.path:
+            try:
+                with open(self.path, "w", encoding="utf-8") as handle:
+                    handle.write(str(os.getpid()))
+            except OSError:
+                self.path = None
+        return self
+
+    def __exit__(self, *exc):
+        if self.path:
+            try:
+                os.remove(self.path)
+            except OSError:
+                pass
+        return False
+
+
+def chain_deferred():
+    """True inside a chained Mini job (jobs/*-chain.sh, MINI_CHAIN_DEFER=1):
+    each member's publish waits for the chain's one publish at its end."""
+    return os.environ.get("MINI_CHAIN_DEFER") == "1"
+
+
+def collect_phase():
+    """True in a collect lane (tools/mini_run.sh step 0c, COLLECT_PHASE=collect):
+    the job's store is a copy with change capture on, never published; the
+    save phase merges its change into the latest store and publishes that."""
+    return os.environ.get("COLLECT_PHASE") == "collect"
+
+
+def has_capture(path=None):
+    """True when the store carries change capture (src/store_delta.begin): a
+    collect lane's copy, which must never be published."""
+    import sqlite3
+    try:
+        conn = sqlite3.connect("file:{0}?mode=ro".format(path or DB), uri=True)
+        try:
+            return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE name='_delta_meta'")
+                        .fetchone())
+        finally:
+            conn.close()
+    except sqlite3.Error:
+        return False
+
+
 def push():
     if not os.path.exists(DB):
         print("no store to publish at {0}".format(DB))
         return 1
+    if collect_phase():
+        stamp_heartbeat()
+        print("store publish deferred: collect phase; the save phase merges this run's "
+              "change into the latest store and publishes it ({0} stamped)".format(
+                  os.environ.get("GITHUB_WORKFLOW") or "local"))
+        return 0
+    if has_capture():
+        print("REFUSING TO PUBLISH: this store is a collect lane's copy (change capture "
+              "is on). Its change goes through tools/collect_stage.py save.")
+        return 1
+    if chain_deferred():
+        # The member's heartbeat goes in now, under its own pipeline name;
+        # the chain's own --push at its end publishes the bytes once.
+        stamp_heartbeat()
+        print("store publish deferred to the end of the chain ({0} stamped)".format(
+            os.environ.get("GITHUB_WORKFLOW") or "local"))
+        return 0
     if not check_lineage():
         return 1
     ok, counts = check_counts(accept_loss="--accept-loss" in sys.argv)
@@ -1297,6 +1485,8 @@ def push():
     if not have_gh() and not tok:
         print("CANNOT PUSH: no gh and no github_token in config/secrets.yaml.")
         return 1
+    if shards_wanted():
+        return _publish_shards(tok, counts, digest, size)
     gz_path = DB + ".gz"
     try:
         return _publish(tok, counts, digest, size, gz_path)
@@ -1409,11 +1599,505 @@ def _publish(tok, counts, digest, size, gz_path):
     return 0
 
 
+# ---------------------------------------------------------------------------
+# The shard form (11 November 2026; tools/store_shards.py and
+# docs/store-split-plan.md). The working store stays one file; a push
+# publishes it as country shards and uploads only those whose bytes changed,
+# so a job that touched one country uploads that country, the shared core
+# (about 21 MB compressed) and the heartbeat, not the whole 650 MB.
+#
+# The form is chosen at push: DB_STATE_SHARDS=1 publishes shards, =0 one
+# .gz; unset, a push keeps the form the last publish used (the sidecar has
+# "shards" or not), so one push switches every writer over and one push
+# switches it back. A pull follows whatever the sidecar names.
+#
+# Identity. In shard form the sidecar's sha256 is the MANIFEST ID (a hash of
+# the shard shas, tools/store_shards.manifest_id), not a file's sha: a store
+# rebuilt from shards is the same content but not the same bytes as the one
+# exported. So the lineage guard, which compares sha256 values, works
+# unchanged, and data/.store-local.json records, per id, the sha this copy's
+# file hashes to, which already_current checks. store_sha is the publisher's
+# own file, which a mirror copy from the Mini is checked against.
+# ---------------------------------------------------------------------------
+
+def read_sidecar(path=None):
+    try:
+        with open(path or SIDECAR, encoding="utf-8") as handle:
+            return json.load(handle) or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def local_path(db=None):
+    return os.path.join(os.path.dirname(db or DB), ".store-local.json")
+
+
+def read_local(db=None):
+    """{store id: sha256 of this copy's file}, or {}."""
+    try:
+        with open(local_path(db), encoding="utf-8") as handle:
+            data = json.load(handle)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def write_local(store_id, file_sha, db=None, keep=20):
+    data = read_local(db)
+    data.pop(store_id, None)
+    data[store_id] = file_sha
+    data = dict(list(data.items())[-keep:])
+    with open(local_path(db), "w", encoding="utf-8") as handle:
+        json.dump(data, handle, indent=2)
+        handle.write("\n")
+
+
+def shards_wanted(side=None, environ=None):
+    """Publish in shard form? DB_STATE_SHARDS decides when set; else the
+    form of the last publish."""
+    environ = os.environ if environ is None else environ
+    flag = (environ.get("DB_STATE_SHARDS") or "").strip()
+    if flag in ("0", "1"):
+        return flag == "1"
+    side = read_sidecar() if side is None else side
+    return bool(side.get("shards"))
+
+
+def install_rebuilt(got_path, store_id, file_sha, db=None, pulled=None, log=print, also_held=()):
+    """Make a verified store (rebuilt from shards, or mirrored) the working
+    store and record it: the ids in .store-pulled (the store id LAST, which
+    check_lineage reads as this copy) and its file sha in .store-local.json."""
+    db, pulled = db or DB, pulled or PULLED
+    os.replace(got_path, db)
+    write_local(store_id, file_sha, db)
+    with open(pulled, "a", encoding="utf-8") as handle:
+        for extra in also_held:
+            handle.write(extra + "\n")
+        handle.write(store_id + "\n")
+    log("store pulled and verified ({0:.1f} MB, store id {1}).".format(
+        os.path.getsize(db) / 1e6, store_id[:12]))
+    log("  " + disk_free_line(db))
+    return 0
+
+
+def _release_by_name(tok):
+    """{name: asset} on the release, or None if it cannot be read."""
+    if tok:
+        try:
+            return {a["name"]: a for a in release(tok).get("assets") or []}
+        except Exception as exc:                          # noqa: BLE001
+            print("could not read the release: {0}".format(str(exc)[:200]))
+            return None
+    out = subprocess.run(["gh", "api", "/repos/{0}/releases/tags/{1}".format(REPO, TAG)],
+                         capture_output=True, text=True)
+    if out.returncode:
+        print("gh could not read the release: {0}".format((out.stderr or "").strip()[:200]))
+        return None
+    try:
+        return {a["name"]: a for a in json.loads(out.stdout).get("assets") or []}
+    except ValueError:
+        return None
+
+
+def _fetch_asset(asset, dest, tok):
+    """Download one release asset to dest."""
+    size = asset.get("size") or 0
+    if size and (asset.get("url") or asset.get("browser_download_url")):
+        try:
+            return parallel_download(lambda: asset_location(asset, tok), size, dest,
+                                     parts=4 if size > 100_000_000 else 1,
+                                     log=lambda *_a: None)
+        except Exception as exc:                          # noqa: BLE001 -- one stream remains
+            print("  parallel download of {0} failed ({1}); one stream".format(
+                asset["name"], str(exc)[:160]))
+    if have_gh():
+        out = subprocess.run(["gh", "release", "download", TAG, "--repo", REPO, "--pattern",
+                              asset["name"], "--output", dest, "--clobber"],
+                             capture_output=True, text=True)
+        if out.returncode:
+            raise IOError("gh download of {0} failed: {1}".format(asset["name"], out.stderr.strip()))
+        return True
+    _api_download(asset["url"], tok, dest)
+    return True
+
+
+SHARD_PULL_WORKERS = 6
+
+
+def shard_cache_dir(db=None):
+    """Where a pull keeps the compressed shards it used (beside the store)."""
+    return os.path.join(os.path.dirname(db or DB), ".shard-cache")
+
+
+def _same_device(a, b):
+    try:
+        return os.stat(a).st_dev == os.stat(b).st_dev
+    except OSError:
+        return False
+
+
+def prune_shard_cache(cache, keep):
+    """Remove cached shards the current manifest no longer names."""
+    try:
+        names = os.listdir(cache)
+    except OSError:
+        return
+    for name in names:
+        if name not in keep:
+            try:
+                os.remove(os.path.join(cache, name))
+            except OSError:
+                pass
+
+
+def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
+    """Download the shards the sidecar names, verify each, rebuild the store
+    beside the working one and install it only once its row counts match the
+    sidecar's. Anything wrong leaves the working store untouched."""
+    import concurrent.futures
+    import store_shards
+    db, pulled = db or DB, pulled or PULLED
+    if not have_gh() and not tok and assets is None:
+        log("CANNOT PULL: no gh and no github_token in config/secrets.yaml. The working "
+            "copy is left untouched -- it may be STALE.")
+        return 1
+    assets = _release_by_name(tok) if assets is None else assets
+    if assets is None:
+        return 1
+    shards = side["shards"]
+    missing = sorted(m["asset"] for m in shards.values() if m["asset"] not in assets)
+    if missing:
+        log("CANNOT PULL: the release no longer holds {0} shard(s) this sidecar names "
+            "({1}). A newer store was published: git pull, then pull again. The working "
+            "copy is UNTOUCHED.".format(len(missing), ", ".join(missing[:3])))
+        return 1
+    work = db + ".shards-in"
+    shutil.rmtree(work, ignore_errors=True)
+    os.makedirs(work)
+    got_path = db + ".download"
+    # THE SHARD CACHE (13 November 2026, Chris: "Build all"): the compressed
+    # shards of the last pull stay beside the store, named by their content,
+    # so the next pull downloads only the shards that changed (usually 3 of
+    # 48) instead of all 579 MB. A cached shard is used only if it still
+    # hashes to the manifest's sha; the cache keeps only the current shards.
+    cache = shard_cache_dir(db)
+    os.makedirs(cache, exist_ok=True)
+    started = time.time()
+    fetched = []
+    try:
+        def fetch(shard):
+            meta = shards[shard]
+            dest = os.path.join(work, shard + ".db.gz")
+            kept = os.path.join(cache, meta["asset"])
+            if os.path.exists(kept) and sha256(kept) == meta["gz_sha256"]:
+                os.link(kept, dest) if _same_device(kept, work) else shutil.copyfile(kept, dest)
+                return shard
+            _fetch_asset(assets[meta["asset"]], dest, tok)
+            if sha256(dest) != meta["gz_sha256"]:
+                raise IOError("shard {0}: the download does not match its sha".format(shard))
+            fetched.append(shard)
+            return shard
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=SHARD_PULL_WORKERS) as pool:
+            for future in [pool.submit(fetch, s) for s in sorted(shards)]:
+                future.result()
+        total = sum(shards[s]["gz_bytes"] for s in fetched)
+        log("  downloaded {0} of {1} shards ({2} unchanged, from the cache), {3:.0f} MB, "
+            "in {4:.0f}s".format(len(fetched), len(shards), len(shards) - len(fetched),
+                                 total / 1e6, time.time() - started))
+
+        def prepare(shard):
+            gz = os.path.join(work, shard + ".db.gz")
+            path = os.path.join(work, shard + ".db")
+            got = store_shards.decompress(gz, path)
+            keep = os.path.join(cache, shards[shard]["asset"])
+            try:
+                os.replace(gz, keep)
+            except OSError:
+                os.remove(gz)
+            if got != shards[shard]["sha256"]:
+                raise IOError("shard {0}: decompressed to {1}, the manifest says {2}".format(
+                    shard, got[:12], shards[shard]["sha256"][:12]))
+            return path
+
+        store_shards.rebuild({s: None for s in shards}, got_path, prepare=prepare,
+                             done=lambda _s, path: os.remove(path))
+        want = side.get("tables") or {}
+        have = store_shards.table_rows(got_path)
+        wrong = sorted(t for t in set(want) | set(have) if want.get(t) != have.get(t))
+        if want and wrong:
+            log("REBUILT STORE DOES NOT MATCH: {0} table(s) differ from the sidecar's counts "
+                "({1}). The working copy is UNTOUCHED.".format(len(wrong), ", ".join(wrong[:5])))
+            return 1
+        log("  rebuilt the store from its shards in {0:.0f}s".format(time.time() - started))
+        prune_shard_cache(cache, {m["asset"] for m in shards.values()})
+        manifest = side.get("manifest_sha256")
+        return install_rebuilt(got_path, side["sha256"], sha256(got_path), db=db,
+                               pulled=pulled, log=log,
+                               also_held=(manifest,) if manifest else ())
+    except Exception as exc:                              # noqa: BLE001 -- reported, store untouched
+        log("SHARD PULL FAILED: {0}\n  The working copy is UNTOUCHED.".format(str(exc)[:300]))
+        return 1
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+        if os.path.exists(got_path):
+            os.remove(got_path)
+
+
+def _ensure_release(tok):
+    if have_gh():
+        out = subprocess.run(
+            ["gh", "release", "create", TAG, "--repo", REPO, "--prerelease",
+             "--title", "Store state", "--notes",
+             "Published by the weekly workflows. Derived state, not source."],
+            capture_output=True, text=True)
+        if out.returncode and "already exists" not in (out.stderr or ""):
+            print("gh release create: {0}".format(out.stderr.strip()))
+
+
+def _upload_file(path, name, tok, content_type="application/octet-stream"):
+    """Upload one file as a release asset (gh on Actions, the API elsewhere)."""
+    if have_gh():
+        # gh names an asset after the FILE ("path#text" sets only its label),
+        # so the file is linked under the asset's name first.
+        staged = path
+        if os.path.basename(path) != name:
+            staged = os.path.join(os.path.dirname(path), "upload", name)
+            os.makedirs(os.path.dirname(staged), exist_ok=True)
+            if os.path.exists(staged):
+                os.remove(staged)
+            try:
+                os.link(path, staged)
+            except OSError:
+                shutil.copyfile(path, staged)
+        try:
+            out = subprocess.run(["gh", "release", "upload", TAG, staged, "--repo", REPO],
+                                 capture_output=True, text=True)
+        finally:
+            if staged != path and os.path.exists(staged):
+                os.remove(staged)
+        if out.returncode:
+            raise RuntimeError("gh upload of {0} failed: {1}".format(name, out.stderr.strip()))
+        return
+    rel = release(tok)
+    with open(path, "rb") as handle:
+        _api(rel["upload_url"].split("{")[0] + "?name=" + name, tok, data=handle, method="POST",
+             headers={"Content-Type": content_type, "Content-Length": str(os.path.getsize(path))})
+
+
+def _upload_shard(path, name, gz_sha, gz_size, tok, api_tok, log=print):
+    """Upload one shard under its content name and verify it. Retried like a
+    store upload; a half-written asset under the name is ours (the name is
+    our bytes' sha), so it is deleted and sent again."""
+    for attempt in range(1 + len(UPLOAD_RETRY_DELAYS)):
+        if attempt:
+            _sleep(UPLOAD_RETRY_DELAYS[attempt - 1])
+            _delete_asset(name, api_tok)
+        try:
+            _upload_file(path, name, tok)
+        except Exception as exc:                          # noqa: BLE001 -- retried
+            log("  upload of {0} failed: {1}".format(name, str(exc)[:200]))
+            wait_out_rate_limit(exc, api_tok, log=log)
+            continue
+        if check_upload(name, gz_sha, gz_size, api_tok, log=log) is not False:
+            return True
+    return False
+
+
+def prune_shard_assets(keep, api_tok=None, log=print):
+    """Delete shard assets no manifest in `keep` names. The previous
+    publish's stay, for a reader part-way through pulling it."""
+    gone = []
+    for name, _ident in _assets(api_tok):
+        if name.startswith(SHARD_PREFIX) and name.endswith(".db.gz") and name not in keep:
+            _delete_asset(name, api_tok)
+            gone.append(name)
+    if gone:
+        log("  removed {0} shard asset(s) no current or previous store names".format(len(gone)))
+    return gone
+
+
+# A SAVE EXPORTS ONLY WHAT IT TOUCHED (14 November 2026). A save
+# (tools/collect_save.sh) starts from the store just pulled, which is the
+# published one, and changes it only by merging stages and stamping the
+# heartbeat. tools/collect_stage.py save lists the tables the merge wrote
+# (SAVE_TABLES, a JSON list); only the shards holding them, and "runs", are
+# exported; every other shard is the published one as it stands. Checked
+# after the export: a table in an untouched shard whose row count differs
+# from the published record, or that the record lacks, means something else
+# wrote the store, and every shard is exported after all.
+_layout_cache = {"layout": {}}
+
+
+def save_shards(store_shards, side, log=print):
+    """The shards to export for a save, or None (all)."""
+    _layout_cache["layout"] = {}
+    path = os.environ.get("SAVE_TABLES")
+    if not path or side.get("form") != "shards" or not side.get("shards"):
+        return None
+    try:
+        with open(path, encoding="utf-8") as handle:
+            names = json.load(handle)
+    except (OSError, ValueError):
+        return None
+    if not isinstance(names, list):
+        return None
+    try:
+        with open(PULLED, encoding="utf-8") as handle:
+            pulled = handle.read().split()
+    except OSError:
+        pulled = []
+    if not pulled or pulled[-1] != side.get("sha256"):
+        log("  save: the store was not pulled as the published one; exporting every shard")
+        return None
+    layout = store_shards.shard_tables(DB)
+    _layout_cache["layout"] = layout
+    only = store_shards.touched_shards(layout, names)
+    only |= {s for s in layout if s not in side["shards"]}   # a shard new since the publish
+    log("  save: exporting {0} of {1} shards ({2}); the rest stand as published".format(
+        len(only & set(layout)), len(layout), ", ".join(sorted(only & set(layout)))))
+    return only
+
+
+def skipped_moved(store_shards, only, side, counts):
+    """Tables in shards the save did not export whose rows differ from the
+    published record (or are not in it). Empty when all is as published."""
+    published = side.get("tables") or {}
+    out = []
+    for shard, tables in _layout_cache["layout"].items():
+        if shard in only:
+            continue
+        for t in sorted(tables):
+            if t not in published or published[t] != counts.get(t):
+                out.append(t)
+    return out
+
+
+def _publish_shards(tok, counts, digest, size, log=print):
+    """Export the store as shards, upload the changed ones, then the manifest
+    (swapped in like the single store, so the release always has one), then
+    write the sidecar."""
+    import store_shards
+    side = read_sidecar()
+    old = side.get("shards") or {}
+    work = DB + ".shards"
+    shutil.rmtree(work, ignore_errors=True)
+    started = time.time()
+    try:
+        only = save_shards(store_shards, side, log=log)
+        paths = store_shards.export(DB, work, only=only)
+        if sha256(DB) != digest:
+            log("REFUSING TO PUBLISH: the store changed while it was being exported. "
+                "Is another process writing it?")
+            return 1
+        # The counts a pull checks its rebuild against, taken from the bytes
+        # being published: push()'s were read before stamp_heartbeat, which
+        # may add a source_runs row or (init_db) a table.
+        counts = store_shards.table_rows(DB)
+        if only is not None:
+            moved = skipped_moved(store_shards, only, side, counts)
+            if moved:
+                log("  a shard the save did not touch changed ({0}); exporting all".format(
+                    ", ".join(moved[:5])))
+                only = None
+                paths = store_shards.export(DB, work)
+        shards = store_shards.describe(paths, old)
+        if only is not None:
+            # Untouched: the published shard stands as it is.
+            for shard in old:
+                if shard not in shards and shard in _layout_cache["layout"]:
+                    shards[shard] = dict(old[shard])
+        fresh = store_shards.changed(shards, old)
+        gz_total = sum(m["gz_bytes"] for m in shards.values())
+        sending = sum(shards[s]["gz_bytes"] for s in fresh)
+        log("  exported {0} shards in {1:.0f}s; {2} changed: {3:.1f} MB to upload of "
+            "{4:.1f} MB".format(len(shards), time.time() - started, len(fresh),
+                                sending / 1e6, gz_total / 1e6))
+        biggest = max(shards.values(), key=lambda m: m["gz_bytes"])
+        for line in size_warnings(size, biggest["gz_bytes"]):
+            warn(line)
+        if biggest["gz_bytes"] >= ASSET_LIMIT:
+            log("REFUSING TO PUBLISH: shard {0} is {1:.2f} GB compressed, over GitHub's "
+                "per-asset limit.".format(biggest["asset"], biggest["gz_bytes"] / 1e9))
+            return 1
+        _ensure_release(tok)
+        api_tok = tok if not have_gh() else None
+        present = {r["name"]: r for r in _asset_records(api_tok)}
+        for shard in sorted(shards):
+            meta = shards[shard]
+            rec = present.get(meta["asset"])
+            if (rec and rec.get("state") == "uploaded" and rec.get("size") == meta["gz_bytes"]
+                    and (not rec.get("digest") or rec["digest"] == meta["gz_sha256"])):
+                continue                                  # already there: nothing to send
+            if shard not in paths:                        # untouched by a save, asset missing
+                paths.update(store_shards.export(DB, work, only={shard}))
+            gz = paths[shard] + ".gz"
+            if not os.path.exists(gz):                    # unchanged, but its asset went missing
+                gz_sha, gz_size = store_shards.compress(paths[shard], gz)
+                meta.update(gz_sha256=gz_sha, gz_bytes=gz_size,
+                            asset=store_shards.asset_name(shard, gz_sha))
+                if meta["asset"] in present:
+                    continue
+            if not _upload_shard(gz, meta["asset"], meta["gz_sha256"], meta["gz_bytes"],
+                                 tok, api_tok, log=log):
+                log("REFUSING TO PUBLISH: shard {0} did not upload. The release still "
+                    "names the previous store; nothing was swapped.".format(shard))
+                return 1
+        store_id = store_shards.manifest_id(shards)
+        utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        manifest_path = os.path.join(work, "manifest.json")
+        store_shards.write_json(manifest_path, {
+            "id": store_id, "store_sha": digest, "bytes": size, "shards": shards,
+            "published_utc": utc})
+        msha, msize = sha256(manifest_path), os.path.getsize(manifest_path)
+
+        def _upload():
+            _upload_file(manifest_path, MANIFEST_ASSET, tok, "application/json")
+
+        if not swap_in_asset(_upload, api_tok, log=log, asset=MANIFEST_ASSET, prev=MANIFEST_PREV,
+                             verify=lambda: check_upload(MANIFEST_ASSET, msha, msize, api_tok),
+                             held=held_shas(), ours=msha):
+            return 1
+        prune_shard_assets({m["asset"] for m in shards.values()}
+                           | {m.get("asset") for m in old.values()}, api_tok, log=log)
+        with open(SIDECAR, "w", encoding="utf-8") as handle:
+            json.dump({"asset": "{0} release {1}".format(REPO, TAG),
+                       "form": "shards",
+                       # The store's id in shard form (store_shards.manifest_id):
+                       # what lineage compares and a pull records.
+                       "sha256": store_id,
+                       # The publisher's own file, which the Mini mirror holds.
+                       "store_sha": digest, "bytes": size,
+                       "asset_name": MANIFEST_ASSET, "manifest_sha256": msha,
+                       # The largest single asset (what GitHub's limit applies
+                       # to), and all of them together.
+                       "gz_bytes": biggest["gz_bytes"], "gz_total_bytes": gz_total,
+                       "shards": shards, "tables": counts,
+                       "published_at": os.environ.get("GITHUB_RUN_ID")
+                       and "run " + os.environ["GITHUB_RUN_ID"] or "local",
+                       "published_utc": utc,
+                       "note": ("Derived state, published as shards on the release; "
+                                "see tools/db_state.py and tools/store_shards.py.")},
+                      handle, indent=2, sort_keys=True)
+            handle.write("\n")
+        write_local(store_id, digest)
+        with open(PULLED, "a", encoding="utf-8") as handle:
+            handle.write(msha + "\n" + store_id + "\n")
+        log("store published as shards ({0:.1f} MB; {1} of {2} shards uploaded, {3:.1f} MB; "
+            "store id {4}) in {5:.0f}s; sidecar written -- COMMIT IT.".format(
+                size / 1e6, len(fresh), len(shards), sending / 1e6, store_id[:12],
+                time.time() - started))
+        return 0
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+
+
 def main():
     if "--pull" in sys.argv:
         return pull()
     if "--push" in sys.argv:
-        return push()
+        with publish_guard():
+            return push()
     if "--check" in sys.argv:
         ok, _counts = check_counts(accept_loss=False)
         try:

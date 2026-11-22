@@ -1,6 +1,6 @@
 # Ortiz González Graciela
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** PRI; latest seen in the member list
 - **Constituency or region:** Chihuahua, Circ. 1
@@ -9,24 +9,31 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 ## Length of service
 
 - **Terms in the source:** legislature 66, PRI (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the legislatures the store has read from SITL only; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRI (first 3 September 2024, last 6 October 2026).
+- Recorded at votes in the store: PRI (first 3 September 2024, last 21 October 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “A favor” 13, “Abstención” 1, “Ausente” 1.
-By area (every vote): sex-based rights: “A favor” 9, “Abstención” 1; parental rights and education: “A favor” 1; free speech and civil liberties: “A favor” 1; marriage and family: “A favor” 2; prostitution and trafficking: “A favor” 3, “Ausente” 1.
+Recorded positions (16): “A favor” 13, “Ausente” 2, “Abstención” 1.
+By area (every vote): sex-based rights: “A favor” 9, “Abstención” 1; parental rights and education: “A favor” 1; free speech and civil liberties: “A favor” 1; marriage and family: “A favor” 2; prostitution and trafficking: “A favor” 3, “Ausente” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | Ausente | PRI (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) | prostitution and trafficking, tier 1 |
 | 29 Apr 2026 | A favor | PRI (at the vote) | [DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 50 DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS ADOLESCENTES, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=286) | marriage and family, tier 2 |
 | 29 Apr 2026 | A favor | PRI (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=283) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 29 Apr 2026 | A favor | PRI (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=280) · their vote meant: to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | sex-based rights, parental rights and education, free speech and civil liberties, marriage and family, tier 1 |
+| 29 Apr 2026 | A favor | PRI (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=280) · their vote meant: to approve 66/1483 (Lead initiative of the April 2026 reform of the Ley General de los Derechos de Niñas, Niños y Adolescentes…) in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | sex-based rights, parental rights and education, free speech and civil liberties, marriage and family, tier 1 |
 | 21 Apr 2026 | A favor | PRI (at the vote) | [DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 73, FRACCIÓN XXI, INCISO A) DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATER…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=272) | sex-based rights, tier 2 |
 | 3 Mar 2026 | Ausente | PRI (at the vote) | [DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TURISMO, EN MATERIA DE TRATA DE PERSONAS (EN LO GENERAL Y EN LO…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=234) | prostitution and trafficking, tier 1 |
 | 17 Feb 2026 | A favor | PRI (at the vote) | [DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 64 QUÁTER Y 64 QUINTUS DE LA LEY GENERAL DE RESPONSABILIDADES ADMINISTRATIVAS, EN MATERIA DE…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=225) | prostitution and trafficking, tier 2 |

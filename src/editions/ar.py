@@ -36,6 +36,7 @@ import json
 import re
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 from src.filter import _fold
 
@@ -224,7 +225,10 @@ def items(conn, since, until, wl):
             if k in bills:
                 terms += ce.terms_of(bills[k]["matched_terms"])
                 refs.append(bills[k]["title"] or "")
-        take = "Senate, {0}".format(VOTE_TYPES.get((d["vote_type"] or "").upper(), "roll call"))
+        # A Diputados acta (chamber 'diputados', tools/ar_hcdn_actas.py, 21 October
+        # 2026) is stored only if HCDN's own actas turn out to carry each vote.
+        house = "Chamber of Deputies" if d["chamber"] == "diputados" else "Senate"
+        take = "{0}, {1}".format(house, VOTE_TYPES.get((d["vote_type"] or "").upper(), "roll call"))
         if d["majority"]:
             take += "; majority required: {0}".format(d["majority"].lower())
         if keys:
@@ -426,6 +430,36 @@ def provincial_section(conn, since, until, wl, config_dir=None):
     return out
 
 
+MAX_NEWS = 15
+
+
+def news_section(conn, since, until):
+    """Congress in the news (19 November 2026, tools/ar_news.py): the
+    Parlamentario.com headlines the filter matched on their own words
+    (title_areas; a summary-only match stays in the store), newest first, as a
+    headline and a link only (the site's terms). [] when there are none, so a
+    quiet week adds nothing."""
+    got = ce.rows(conn, "SELECT url, date, title, categories, title_areas AS areas FROM ar_news "
+                        "WHERE date > ? AND date <= ? AND title_areas IS NOT NULL "
+                        "AND title_areas <> '[]' "
+                        "ORDER BY date DESC, title", (since, until))
+    if not got:
+        return []
+    out = ["## Congress in the news", "",
+           "Headlines on our ground from Parlamentario.com, a parliamentary news site, while "
+           "the Cámara de Diputados' own sites are down; the article is the source, not this "
+           "line.", ""]
+    for r in got[:MAX_NEWS]:
+        cats = ", ".join(json.loads(r["categories"] or "[]")[:3])
+        out.append("- {0} · {1}{2} · [{3}]({4})".format(
+            ce.short_date(r["date"]), ce.area_text(json.loads(r["areas"])),
+            " · " + cats if cats else "", ce.clip(ce.clean(r["title"]), 200), r["url"]))
+    if len(got) > MAX_NEWS:
+        out.append("- _And {0} more; in the store._".format(len(got) - MAX_NEWS))
+    out.append("")
+    return out
+
+
 def _window(today, text=None, directory=None):
     """The edition's window, read back off its subtitle ('covering 3 October
     2026 to 9 October 2026') so the section matches the national sections;
@@ -446,8 +480,11 @@ def post_render(conn, country, today, text, wl):
     2026), before the Watchlist (or at the end of a quiet week). The
     provincial section is left out while the store has no provincial table."""
     parts = ["\n".join(lapse_section(conn, today, wl))]
+    since, until = _window(today, text)
+    news = news_section(conn, since, until)
+    if news:
+        parts.append("\n".join(news))
     if ce.rows(conn, "SELECT 1 FROM sqlite_master WHERE name='arp_reads'"):
-        since, until = _window(today, text)
         parts.append("\n".join(provincial_section(conn, since, until, wl)))
     section = "\n".join(parts)
     marker = "\n## Watchlist\n"
@@ -458,7 +495,7 @@ def post_render(conn, country, today, text, wl):
 
 COUNTRY = ce.Country(
     cc=CC, name="Argentina", chamber="Senado and Cámara de Diputados de la Nación",
-    language="Spanish", taxonomies=(("taxonomy-es.yaml", "ar"),), items=items,
+    language="Spanish", taxonomies=(("taxonomy-es.yaml", "ar"),), items=courts.with_rulings("ar", items),
     flag=":flag-ar:", post_render=post_render,
     week_ahead=agenda.week_ahead_fn(CC), ahead_note=agenda.ahead_note_fn(CC),
     members_note=("Senate roll calls carry every senator's position and bloc at the vote; "
@@ -469,12 +506,12 @@ COUNTRY = ce.Country(
         "and the Diputados register of expedientes, read gently (one month a request, a few "
         "requests a run) because datos.hcdn.gob.ar turns clients away.",
         "Blocked: Diputados roll calls (AR2: to be tried from the Mini).",
-        "Not yet collected: the full Senate register, the Chamber of Deputies' agenda and "
-        "committee dictámenes.",
+        "Not yet collected: the full Senate register and committee dictámenes.",
         "The provincial legislatures have their own section above, with its own coverage "
         "lines (docs/argentina-regions-scope.md).",
         "The week ahead is the Senate's agenda of activities (committee meetings and their "
-        "Temario, sessions), classified on its own words.",
+        "Temario, sessions) and the Chamber of Deputies' committee agenda (read by the "
+        "scheduled monitor), each classified on its own words.",
         "Lapse dates follow Ley 13.640 (AR7) and are computed, not printed by either chamber.",
     ),
 )

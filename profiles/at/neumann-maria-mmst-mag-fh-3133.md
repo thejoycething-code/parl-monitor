@@ -1,6 +1,6 @@
 # Neumann Maria, MMst. Mag. (FH)
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9 Wien (W)
@@ -13,10 +13,14 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: ÖVP (24 January 2018 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 127, “Dagegen” 58.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (241)
+
+DERIVED positions (241, from the group's vote, X5; not recorded per member): “Dafür” 160, “Dagegen” 81.
+By area (every vote): abortion: “Dafür” 4, “Dagegen” 2; assisted dying: “Dafür” 14, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 39, “Dagegen” 28; parental rights and education: “Dafür” 10, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 20, “Dagegen” 10; marriage and family: “Dafür” 48, “Dagegen” 30; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 5, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -43,14 +47,34 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Geschäftsordnungsausschuss (Obmannstellvertreterin, since 24 October 2024); Landesverteidigungsausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Mitglied, since 26 February 2025); Unvereinbarkeitsausschuss (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Obmannstellvertreterin, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Afrika südlich der Sahara (Mitglied); Parlamentarische Gruppe Österreich-Irland (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 22 October 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2024 |  | 2 (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Wien | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Wien (Margareten) | Mitglied des Bezirksparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Wien (Mariahilf) | Mitglied des Bezirksparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wirtschaftsbund Wien | Obmann-Stellvertreterin (bis 01.04.2025) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Margaretha Lupac-Stiftung | Ersatzmitglied des Kuratoriums (ab 08.01.2025) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Kuratorin WIFI Österreich (ab 07.11.2025) | Kuratorin WIFI Österreich (ab 07.11.2025) | Vermögensvorteile (lit. d) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Maria Smodics-Neumann | Unternehmerin | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Wirtschaftskammer Wien | Spartenobfrau (bis 31.12.2025) | Vermögensvorteile (lit. d) |  |
+
+From the declaration lodged with the the register on 13 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

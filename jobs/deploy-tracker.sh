@@ -1,0 +1,383 @@
+#!/bin/bash
+# Deploy tracker: rebuild the staff site from the store, run the suite as the
+# gate, deploy partner_site/ to Vercel ("CitizenGO Teammates", the project
+# serving parliamentary-monitor.vercel.app), then publish the raw archive.
+#
+# ON THE MAC MINI FIRST (22 October 2026: Chris, "go ahead with 1-3" -- repo
+# going private, Actions minutes). On a GitHub runner the suite alone took
+# 15-35 minutes of a 45-minute job, every deploy; on the Mini it costs no
+# minutes. Run by tools/mini_run.sh deploy-tracker: by hand, and by
+# jobs/monday-publish.after.sh once the Monday publish has landed (it queues
+# this job behind its own lock rather than running it inline). No plist: it
+# has no slot of its own.
+#
+# Called by .github/workflows/deploy-tracker.yml too, the manual fallback
+# (one script, two callers, so the two cannot drift). Each caller fetches the
+# store first and commits afterwards: mini_run.sh commits data/ and the
+# pages named below; the workflow its own list.
+#
+# READS the store and never writes it: no store publish, no sidecar.
+# Some builders open it through db.init_db, which may apply a migration the
+# published store does not have yet; on the Mini that would change the store
+# without publishing it, and mini_run.sh fails such a run. So the Mini keeps
+# an APFS clone of the store from before the build and puts it back after.
+#
+# THE SUITE IS THE GATE, after the build and before the deploy (29 Sept 2026):
+# it tests exactly the pages about to ship, and a red suite stops the deploy.
+# SKIP_SUITE=true skips it (the workflow's skip_suite input, 22 October 2026):
+# only for a GitHub retry of a deploy whose suite the Mini already ran.
+#
+# NEEDS, on the Mini (docs/mac-mini.md, "Deploy tracker on the Mini"):
+#     VERCEL_TOKEN in ~/runner/env      the Vercel token GitHub holds as the
+#                                       VERCEL_TOKEN secret ("parl-monitor-actions"
+#                                       in Vercel); secrets are write-only, so
+#                                       Chris copies it from Vercel himself
+#     VERCEL_ORG_ID, VERCEL_PROJECT_ID  in ~/runner/env too (optional: the
+#                                       defaults below are the workflow's)
+#     node + npx on PATH                brew install node
+#     pytest, pytest-xdist in the venv  ~/runner/venv/bin/pip install pytest==8.4.2 pytest-xdist==3.8.0
+# VERCEL_ORG_ID and VERCEL_PROJECT_ID are not secrets (the workflow carries
+# them in clear): ~/runner/env's values win, else the workflow's.
+# Each is checked before anything is built, so a missing one fails in seconds.
+#
+# mini_run: commit partner_site/uk-votes.html partner_site/sp-votes.html partner_site/sd-votes.html partner_site/ni-votes.html partner_site/eu-votes.html
+# mini_run: build-only
+# mini_run: own-lane deploy
+# (14 November 2026: the deploy publishes no store, so it no longer waits
+# behind the writers, nor they behind it; tools/mini_run.sh step 0a.)
+# (a failed deploy commits none of its pages, only the sidecars: mini_run.sh step 4)
+set -o pipefail
+cd "$(dirname "$0")/.."
+export PYTHONUNBUFFERED=1
+# Every step is timed (12 November 2026, Chris: "Do 1, 2, 4 and 5"): the
+# deploy took 35 to 55 minutes and its log could not say where. `t` runs a
+# step, prints "[time] Ns <step>" and keeps the line; the slowest steps are
+# listed before the upload and at the end. Exit codes pass through.
+STEP_TIMES="$(mktemp -t deploy-times.XXXXXX)"
+# The label is the command with any value after --token (and any argument
+# holding a secret's value) replaced by ***, so no credential reaches the log.
+t() {
+  local started=$SECONDS rc label= hide=
+  "$@"; rc=$?
+  for a in "$@"; do
+    if [ -n "$hide" ] || { [ -n "${VERCEL_TOKEN:-}" ] && [[ "$a" == *"$VERCEL_TOKEN"* ]]; }; then a='***'; fi
+    hide=; [ "$a" = "--token" ] && hide=1
+    case "$a" in --token=*) a='--token=***' ;; esac
+    label="$label${label:+ }$a"
+  done
+  printf '%5ds  %s\n' "$(( SECONDS - started ))" "${label:0:160}" | tee -a "$STEP_TIMES" | sed 's/^/  [time] /'
+  return $rc
+}
+# The UK feeds' --if-empty pulls (12 November 2026, Chris: "Build 4"). The
+# deploy's step timings showed them at 1,650 of its 2,550 seconds, and all the
+# page building under three minutes: the Sunday pull had not stored those
+# tables since 25 October, and the deploy never publishes the store, so every
+# deploy fetched them again and threw them away. They are the Sunday pull's
+# (and jobs/uk-fill-backfill.sh's) now; a page whose table is empty shows
+# what the store holds. DEPLOY_UK_PULLS=1 brings them back for one run.
+uk_pull() {
+  if [ "${DEPLOY_UK_PULLS:-0}" = 1 ]; then
+    t "$@"
+  else
+    echo "  skipped (the Sunday pull fills it): $2"
+  fi
+}
+slowest() {
+  echo "  slowest steps so far (of $(wc -l < "$STEP_TIMES" | tr -d ' '), ${SECONDS}s in all):"
+  sort -rn "$STEP_TIMES" | head -10 | sed 's/^/    /'
+}
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+export TRACKER_COUNTRIES="${TRACKER_COUNTRIES-all}"
+export VERCEL_ORG_ID="${VERCEL_ORG_ID:-team_rpnwoDBcJ5Wz1K5P8UCTGY2k}"
+export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr}"
+RUNNER="${RUNNER_HOME:-$HOME/runner}"
+# The CLI is pinned (13 November 2026): vercel@latest looked the newest one
+# up on npm every deploy and could change under us. Raise VERCEL_CLI on purpose.
+VERCEL_CLI="${VERCEL_CLI:-vercel@65.8.0}"
+
+# ~/runner/env holds plain assignments and tools/mini_run.sh sources it
+# without exporting (jobs/hu-weekly.sh, 21 October 2026), so read the token
+# from the file for this job's steps. Never echoed; on GitHub it is a secret.
+if [ -z "${VERCEL_TOKEN:-}" ] && [ -z "${GITHUB_ACTIONS:-}" ] && [ -r "$RUNNER/env" ]; then
+  set -a
+  # shellcheck disable=SC1091
+  . "$RUNNER/env"
+  set +a
+fi
+if [ -z "${VERCEL_TOKEN:-}" ]; then
+  echo "VERCEL_TOKEN is not set: nothing built, nothing deployed." >&2
+  echo "Add it to $RUNNER/env on the Mac Mini (a line VERCEL_TOKEN=..., the same token" >&2
+  echo "as the repo's VERCEL_TOKEN secret), or set the secret for the GitHub fallback." >&2
+  exit 1
+fi
+export VERCEL_TOKEN
+if ! command -v npx >/dev/null 2>&1; then
+  echo "npx is not on PATH: the Vercel CLI cannot run. On the Mini: brew install node" >&2
+  exit 1
+fi
+if [ "${SKIP_SUITE:-}" != "true" ] && ! python3 -c "import pytest, xdist" >/dev/null 2>&1; then
+  echo "pytest and pytest-xdist are missing: the suite cannot gate the deploy." >&2
+  echo "On the Mini: $RUNNER/venv/bin/pip install pytest==8.4.2 pytest-xdist==3.8.0" >&2
+  exit 1
+fi
+
+# A clean site to build into (Mini only; 23 October 2026: Chris, "Fix them
+# here and now"). A GitHub runner starts from a fresh checkout; the Mini's
+# clone kept the last deploy's output -- pages built after the suite (packs,
+# vote briefs, the wrap), the country folders, an unwrapped search.json --
+# and the next run's suite compared those leftovers with the committed pages
+# (UKUnchanged) and stopped the deploy. Everything under partner_site/ is
+# either committed or rebuilt by this job, so it goes back to HEAD first.
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  git checkout -q -- partner_site docs
+  git clean -q -fdx -- partner_site
+fi
+
+# The store as pulled, kept aside (Mini only; a clone costs no space on APFS,
+# but only on the store's own volume: since the SSD move, 15 November 2026,
+# ~/runner itself is on the internal disk, so the copy sits inside the
+# clone's .git, beside the store, never tracked).
+STORE=data/parl-monitor.db
+SNAP=
+if [ -z "${GITHUB_ACTIONS:-}" ] && [ -f "$STORE" ]; then
+  SNAP="$(git rev-parse --absolute-git-dir)/deploy-tracker.store"
+  rm -f "$SNAP"
+  cp -c -p "$STORE" "$SNAP" 2>/dev/null || cp -p "$STORE" "$SNAP" || SNAP=
+fi
+WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
+restore() {
+  rm -rf "$WORK"
+  rm -f -- "$STEP_TIMES"
+  if [ -n "$SNAP" ] && [ -f "$SNAP" ]; then
+    if [ "$STORE" -nt "$SNAP" ] || [ "$SNAP" -nt "$STORE" ]; then
+      echo "  the build touched the store; putting the pulled copy back (it is never published from here)"
+      mv -f "$SNAP" "$STORE" && rm -f "$STORE-journal" "$STORE-wal" "$STORE-shm"
+    else
+      rm -f "$SNAP"
+    fi
+  fi
+}
+trap restore EXIT
+
+# RAW_PULL_ARGS narrows the pull on a GitHub runner, where the whole
+# archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
+# "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
+# and pulls it all.
+t python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
+# The build's own raw files (a division payload fetched for a newly configured
+# id) are the only thing this job ever adds to the archive. Mark the moment the
+# pull ended, so the push at the end runs only when the build wrote something
+# (19 November 2026: every deploy re-sent the same four day folders whole,
+# about 1 GB and 9 minutes, though no file in them had changed).
+RAW_MARK="$WORK/raw-pulled"
+touch "$RAW_MARK"
+
+# Build the tracker, the country pages (the what-changed snapshots stay with
+# the Monday publish: --no-snapshot) and the countries' vote pages, so the
+# shared member card (src/member_cards.py) reaches them on every deploy.
+# The old partner vote trackers (make_vote_tracker, make_eu_tracker: mp-votes.html,
+# eu-votes.html of old) are gone (23 October 2026: Chris, 'Remove the partner vote trackers'); the UK's chambers and the EU
+# are built by make_country_votes on the shared template.
+t python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
+t python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good calendar stands"   # devolved sitting days for the live Home (26 Oct 2026)
+t python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
+t python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
+t python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
+# Canada's riding results (28 October 2026): the Canada weekly keeps them; until the
+# store first has them, read them here (about two minutes) for the Constituencies pages.
+t python3 tools/pull_ca_seat_results.py --if-empty || echo "Canada riding results not pulled; the ridings show MPs only"
+# Australia's division results (29 October 2026): the Australia weekly keeps them; until the
+# store first has them, read them here (about three minutes) for the Constituencies pages.
+t python3 tools/pull_au_seat_results.py --if-empty || echo "Australia division results not pulled; no Constituencies pages yet"
+# The US's districts (29 October 2026): the US weekly keeps them; until the store first has
+# them, read them here (about a minute: the FEC asks ten seconds between requests).
+t python3 tools/pull_us_seat_results.py --if-empty || echo "US district results not pulled; the districts show the roll only"
+# Brazil's state results (29 October 2026): the Brazil weekly keeps them; until the store
+# first has them, read them here (three years of TSE files, about 1.5 GB, some five minutes).
+t python3 tools/pull_br_seat_results.py --if-empty || echo "Brazil state results not pulled; no Constituencies pages yet"
+# France's circonscription results (29 October 2026): the France weekly keeps them; until the store
+# first has them, read them here (data.gouv.fr's tabular API, about 100 requests, some five minutes).
+t python3 tools/pull_fr_seat_results.py --if-empty || echo "France circonscription results not pulled; no Constituencies pages yet"
+# Switzerland's canton results (29 October 2026): the Switzerland weekly keeps them; until the store
+# first has them, read them here (five BFS files, about 105 MB, a minute).
+t python3 tools/pull_ch_seat_results.py --if-empty || echo "Switzerland canton results not pulled; no Constituencies pages yet"
+# Italy's collegi (29 October 2026): the Italy weekly keeps them; until the store first has
+# them, read them here (two 1.2 MB zips from the Ministero dell'Interno, under ten seconds).
+t python3 tools/pull_it_seat_results.py --if-empty || echo "Italy collegio results not pulled; no Constituencies pages yet"
+# Germany's Wahlkreis results (29 October 2026): the Germany weekly keeps them; until the store
+# first has them, read them here (three files, about 4 MB, ten seconds).
+t python3 tools/pull_de_seat_results.py --if-empty || echo "Germany Wahlkreis results not pulled; no Constituencies pages yet"
+t python3 tools/make_country_tracker.py --no-snapshot || exit 1
+# Germany's, the US's, Ireland's and Australia's pages too, from their data
+# adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.
+t python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
+
+# THE TEST GATE, in parallel (pytest-xdist, one process per worker; 20 October
+# 2026). Keep the whole log; on red show the verdict, the failing tests and
+# their assertions (18 Sept 2026: `| tail -3` hid the failure).
+# -p no:cacheprovider: no .pytest_cache in the tree the deploy commits.
+# The whole suite only when the CODE changed (13 November 2026, Chris: "Build
+# all"). The code's fingerprint is the git trees of src, tools, tests, config,
+# jobs and the top-level scripts; once the whole suite has passed on one, a
+# later deploy on the same code runs only the tests that read the built site
+# or the repo's data (partner_site, data/, profiles/), which are what a
+# day's new data can break. FULL_SUITE=1 runs it all regardless.
+SUITE_STAMP="$RUNNER/cache/suite-green"
+CODE_KEY=$( { for p in src tools tests config jobs; do git rev-parse "HEAD:$p" 2>/dev/null; done
+              git ls-files -s -- '*.py' ':!:*/*'; git diff HEAD -- src tools tests config jobs '*.py'; } \
+            | shasum | cut -c1-40)
+SUITE_TARGETS=tests
+if [ "${FULL_SUITE:-}" != 1 ] && [ -f "$SUITE_STAMP" ] && [ "$(cat "$SUITE_STAMP")" = "$CODE_KEY" ]; then
+  SUITE_TARGETS=$(grep -lE 'partner_site|"data"|'"'"'data'"'"'|data/|profiles/' tests/test_*.py | tr '\n' ' ')
+  echo "  code unchanged since the last green suite: the site and data tests only ($(echo $SUITE_TARGETS | wc -w | tr -d ' ') files)"
+fi
+if [ "${SKIP_SUITE:-}" = "true" ]; then
+  echo "test gate SKIPPED (SKIP_SUITE=true): the suite ran elsewhere on this commit"
+else
+  # shellcheck disable=SC2086
+  t python3 -m pytest -q -n auto -p no:cacheprovider --tb=short $SUITE_TARGETS > "$WORK/suite.log" 2>&1
+  rc=$?
+  if [ $rc -eq 0 ] && [ "$SUITE_TARGETS" = tests ]; then
+    mkdir -p "$(dirname "$SUITE_STAMP")" && echo "$CODE_KEY" > "$SUITE_STAMP"
+  fi
+  grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite.log" | tail -1
+  if [ $rc -ne 0 ]; then
+    echo "test gate red: nothing deployed"
+    grep -nE "^(FAILED|ERROR) |^E +|^(tests|tools|src)/[^ ]+:[0-9]+: " "$WORK/suite.log" | head -60
+    exit $rc
+  fi
+fi
+
+# The onside choices and requests made on the site (debate packs items 1 and
+# 2, 20 October 2026): partner_site/api/packs.js keeps them in the site's
+# private Blob store. Its key comes from the Vercel project's settings, stays
+# in this step's files and is never printed. A failure skips the copy; it
+# never stops a deploy.
+(
+  set +e
+  npx --yes "$VERCEL_CLI" env pull "$WORK/site.env" --environment=production --yes \
+    --token "$VERCEL_TOKEN" >/dev/null 2>&1
+  BLOB_READ_WRITE_TOKEN=$(grep '^BLOB_READ_WRITE_TOKEN=' "$WORK/site.env" 2>/dev/null | cut -d= -f2- | tr -d '"')
+  rm -f "$WORK/site.env"
+  if [ -z "$BLOB_READ_WRITE_TOKEN" ]; then echo "no Blob key in the site's settings: skipped"; exit 0; fi
+  [ -n "${GITHUB_ACTIONS:-}" ] && echo "::add-mask::$BLOB_READ_WRITE_TOKEN"
+  export BLOB_READ_WRITE_TOKEN
+  mkdir -p "$WORK/blobjs" && npm i --prefix "$WORK/blobjs" --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1
+  cp tools/pull_pack_inputs.mjs "$WORK/blobjs/" && node "$WORK/blobjs/pull_pack_inputs.mjs" "$PWD/data/packs" \
+    || echo "pull failed: skipped"
+  exit 0
+)
+
+# The Debate packs library and the UK Vote briefs page (the countries' are
+# built by make_country_tracker), the member photos packed one file per
+# country (never fatal: without them the cards show initials), then every
+# page wrapped in the staff site's sidebar (idempotent).
+t python3 tools/pack_thumbs.py || echo "[gap] pack thumbnails not made; cards keep a plain tile"
+t python3 tools/make_debate_packs.py partner_site || exit 1
+t python3 tools/make_vote_briefs.py partner_site || exit 1
+t python3 tools/make_campaign_briefs.py partner_site || exit 1   # the UK RF4 campaign briefs with their 5CA (18 Nov 2026)
+# Politician Profiles: every sitting MP, peer, MSP, MS and MLA (src/politicians.py,
+# 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
+t python3 tools/make_politicians.py partner_site || exit 1
+t python3 tools/make_petitions_page.py partner_site || exit 1
+# Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
+# the committees' calls; until the store first has them, fetch them here.
+uk_pull python3 tools/pull_calls_for_evidence.py --if-empty || echo "calls for evidence not pulled; the consultations page shows no committee calls"
+t python3 tools/make_consultations_page.py partner_site || exit 1
+# Early day motions (26 October 2026): the Sunday pull keeps them; until the store first has them, fetch them here (about five minutes).
+uk_pull python3 tools/pull_edms.py --if-empty || echo "early day motions not pulled; the EDM page shows what the store has"
+t python3 tools/make_edms_page.py partner_site || exit 1
+# Ministers and departments (26 October 2026): the Sunday pull keeps the posts;
+# until the store first has them, fetch them here (under a minute).
+uk_pull python3 tools/pull_ministers.py --if-empty || echo "ministers not pulled; the ministers page shows what the store has"
+t python3 tools/make_ministers_page.py partner_site || exit 1
+# The Bills section (src/bills_page.py, 26 October 2026): the Sunday pull keeps the
+# stages and SIs; until the store first has them, fetch them here (about a minute).
+uk_pull python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
+uk_pull python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
+t python3 tools/make_bills_page.py partner_site || exit 1
+# Statements and publications archive (26 October 2026): the Sunday pull keeps the
+# statements table; until the store first has it, fetch the history here (about 25 minutes).
+# Statements: the last 90 days here (a few minutes); the Sunday pull reads back to July 2024.
+uk_pull python3 tools/pull_statements.py --if-empty --since "$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=90))')" || echo "statements not pulled; the archive shows the weekly statements and GOV.UK only"
+t python3 tools/make_statements_page.py partner_site || exit 1
+# Courts and judgments (26 October 2026): the Sunday pull keeps the Supreme Court's cases;
+# until the store first has them, fetch them here (a few minutes, one request a second).
+uk_pull python3 tools/pull_judgments.py --if-empty || echo "Supreme Court cases not pulled; the courts page shows stored judgments only"
+t python3 tools/make_courts_page.py partner_site || exit 1
+# Committees (26 October 2026): the Sunday pull keeps the Committees API's business,
+# sessions and publications; until the store first has them, a quick title-only read here.
+uk_pull python3 tools/pull_committees.py --if-empty || echo "committees not pulled; the Committees page shows what the store holds"
+t python3 tools/make_committees_page.py partner_site || exit 1
+t python3 tools/make_questions_page.py partner_site || exit 1
+t python3 tools/make_site_index.py partner_site || exit 1
+# Seat results history (25 October 2026): the Sunday pull keeps it; until the
+# store first has it, fetch it here (about a minute). The map's shapes are data/geo.
+uk_pull python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
+uk_pull python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
+t python3 tools/make_constituencies.py partner_site || exit 1
+# Elections page (26 October 2026): Democracy Club's Every Election and Open Council
+# Data's by-elections; the Sunday pull keeps them, this fills an empty store once.
+uk_pull python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"
+t python3 tools/make_elections_page.py partner_site || exit 1
+t python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)
+t python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
+t python3 tools/wrap_site.py partner_site || exit 1
+
+# Vercel prints its labelled lines (Inspect, Production) to STDERR, so both
+# are kept (7 Sept 2026); the summary line never fails a deploy that happened.
+# --archive=tgz (25 October 2026): the site passed the CLI's 15,000-file limit
+# when the seat pages arrived (15,356); one archive upload has no file count.
+# Only the new files (13 November 2026, Chris: "Build all"):
+# tools/vercel_deploy.py sends Vercel the list of file shas and uploads only
+# what it lacks, instead of the 200 MB archive. VERCEL_API_DEPLOY in
+# ~/runner/env: unset or 0, the archive as before; "preview", the archive goes
+# live and the API deploys a preview beside it, a test that never fails the
+# deploy; 1, the API deploys production, and if Vercel refuses it before a
+# deployment exists (exit 3: a file limit, an API change) the archive goes up.
+archive_deploy() {
+  t npx --yes "$VERCEL_CLI" deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
+  [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
+}
+slowest
+case "${VERCEL_API_DEPLOY:-0}" in
+  1)
+    t python3 tools/vercel_deploy.py partner_site --prod 2>&1 | tee "$WORK/deploy.log"
+    rc=${PIPESTATUS[0]}
+    if [ "$rc" -eq 3 ]; then
+      echo "  [gap] Vercel refused the file-by-file deploy; the archive goes up instead"
+      archive_deploy
+    elif [ "$rc" -ne 0 ]; then
+      echo "vercel deploy failed"; exit 1
+    fi ;;
+  preview)
+    archive_deploy
+    # Vercel refuses a file-by-file deploy of more than 15,000 files; the site
+    # is over 45,000, so the preview only failed every run (19 November 2026).
+    n_files=$(find partner_site -type f | wc -l | tr -d ' ')
+    if [ "$n_files" -gt 15000 ]; then
+      echo "  file-by-file preview skipped: $n_files files, Vercel takes at most 15,000; the site is live from the archive"
+    else
+      t python3 tools/vercel_deploy.py partner_site 2>&1 | tee "$WORK/preview.log" \
+        || echo "  [gap] the file-by-file preview deploy did not finish (see above); the site is live from the archive"
+    fi ;;
+  *)
+    archive_deploy ;;
+esac
+grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
+# The vote pages' data back inline (tools/wrap_site.py share_data, 19 November
+# 2026): what this job commits is each page whole, as built.
+t python3 tools/wrap_site.py --inline-data partner_site || exit 1
+
+# A division payload fetched for a newly configured id lands here. Only the
+# day folders the build wrote into go up (20 November 2026: one new file in
+# today's folder sent five day folders whole, about 1.3 GB, because the lane's
+# copies of the older days differ slightly from the published ones).
+RAW_NEW="$(find data/raw -type f -newer "$RAW_MARK" 2>/dev/null | cut -d/ -f3 | sort -u | paste -sd, -)"
+if [ -n "$RAW_NEW" ]; then
+  t python3 tools/raw_state.py --push --only "$RAW_NEW" || exit 1
+else
+  echo "raw archive: the build added no raw files; nothing to publish"
+fi
+slowest

@@ -23,9 +23,10 @@ from src import db
 import make_briefs as mb
 
 
-# campaign_performance is created by tools/log_campaign_performance.py, not by
-# db.SCHEMA, so an in-memory store does not have it. Mirrored verbatim from the
-# live table rather than approximated, so a column rename upstream fails here.
+# campaign_performance and looker_campaigns are in db.SCHEMA (campaign-brief-
+# filler 0.1.2); store() drops them and builds these, so a test can leave the
+# Looker table out. Mirrored verbatim from the live table rather than
+# approximated, so a column rename upstream fails here.
 CREATE_PERF = (
     "CREATE TABLE campaign_performance (petition_id INTEGER PRIMARY KEY, "
     "name TEXT, launch_date TEXT, last_activity TEXT, new_members INTEGER, "
@@ -45,6 +46,8 @@ def store(perf, looker=(), with_looker=True):
     """perf: (pid, launch, sigs, new, reactivated, areas);
     looker: (pid, start, sigs, otd, md, areas[, list_name])."""
     conn = db.init_db(db.connect(":memory:"))
+    conn.execute("DROP TABLE campaign_performance")
+    conn.execute("DROP TABLE looker_campaigns")
     conn.execute(CREATE_PERF)
     if with_looker:
         conn.execute(LOOKER)

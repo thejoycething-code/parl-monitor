@@ -115,6 +115,10 @@ def division_key(voting_id):
 def _gap(conn, today, detail):
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                  (today, FEED, detail))
+    # A gap row stands alone: committed at once, so the detail loop's next
+    # request is never sent with it open (24 October 2026: Chris, "fix the
+    # Ecuador lock issue now").
+    conn.commit()
 
 
 def on_our_ground(areas):

@@ -1,0 +1,238 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the FRANCE monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a French campaigner or channel get the French edition, or does it stay a DM to Chris alone?"
+    about: "Assemblée nationale Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/france-scope.md:12 (\"Own edition, delivered to Christopher alone (Slack DM)\"); docs/country-decisions-2026-10-10.md:10; Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: reclassify-run
+    decision: "Is one France weekly run with FR_RECLASSIFY=true on the Mini, so taxonomy v0.4 takes the stray abortion area off eight assisted-dying divisions (an-17-2065, 2086, 5663, 5674, 5678, 7805-7807)?"
+    about: "aide à mourir"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
+    options:
+      - "run it once"
+      - "leave it"
+    recommended: "run it once"
+    reason: "it is a known wrong tag on stored rows; without the run it stays"
+    source: "docs/country-parity-handover.md:2171-2177; jobs/fr-weekly.sh:11-13, 37"
+
+  - id: watchlist-review
+    decision: "Is config/watchlist-fr.yaml accepted as drafted (France was not in the 10 October watchlist approvals)?"
+    about: "DLR5L17N"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept as drafted" on the decisions page, 28
+      October 2026.
+    options:
+      - "accept as drafted"
+      - "a French campaigner reviews it"
+    recommended: "accept as drafted"
+    reason: "it has run since 9 October; the header is the last thing calling it a draft"
+    source: "config/watchlist-fr.yaml:1-2; docs/country-decisions-2026-10-10.md:82-83"
+
+  - id: unclear-readings
+    decision: "What happens to the roughly 96 French readings marked \"side unclear\", mostly Sénat votes?"
+    about: "side unclear"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "leave them unscored" on the decisions page, 28
+      October 2026. His note: "Have Claude score them"
+    options:
+      - "leave them unscored"
+      - "a person reads them"
+      - "mark them not scored"
+    recommended: "leave them unscored"
+    reason: "the automatic sign-off already confirmed 913; automatic verdicts cover the rest"
+    source: "docs/country-parity-handover.md:205-207; docs/5ca-fr-readings.md"
+
+  - id: debate-day-net-task
+    decision: "Does Chris update the work account's debate-day-net scheduled task (STEP 1B: debate today for NL, CH, FR, BE)?"
+    about: "debate today"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "update it" on the decisions page, 28 October 2026.
+    options:
+      - "update it"
+      - "leave it"
+    recommended: "update it"
+    reason: "the French feed it needs was built in #320"
+    source: "docs/country-parity-handover.md:208-210; ops/scheduled-tasks/debate-day-net.md"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the French term list as a native speaker, using the review pack of 20 October?"
+    about: "terminologie"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/france-scope.md:423-425; docs/taxonomy-review/fr.md:24; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: terms-political-islam
+    decision: "Is the French term list approved, and is political Islam in scope?"
+    about: "political Islam"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Approved as drafted (FR1, X4); political Islam in area 8 (FR2). The record has no verbatim words."
+    source: "docs/country-decisions-2026-10-10.md:53-59"
+
+  - id: score-all-amendments
+    decision: "Are all French amendments scored?"
+    about: "amendement"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"score all amendments and reverse France's decision\" (12 October 2026)."
+    source: "docs/france-scope.md:490; docs/country-decisions-2026-10-12.md:128-131"
+
+  - id: minors-online
+    decision: "Which side is the minors-online bill DLR5L17N53187?"
+    about: "DLR5L17N53187"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Against us (11 October 2026); on 12 October \"Children online: same as France, against.\" became the theme for other countries."
+    source: "docs/country-decisions-2026-10-11.md:25"
+
+  - id: palliative-care-law
+    decision: "Which side is the palliative-care law?"
+    about: "soins palliatifs"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"with us (it does not legitimise assisted dying).\""
+    source: "docs/country-decisions-2026-10-12.md:178-183"
+
+  - id: islamist-entryism
+    decision: "Which side is the Islamist entryism bill DLR5L17N53936?"
+    about: "DLR5L17N53936"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"with us.\""
+    source: "docs/country-decisions-2026-10-12.md:186-188"
+
+  - id: photos-commons
+    decision: "Are French MP portraits used?"
+    about: "Commons"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-22
+    outcome: "Official photos: \"Not allowed stays off\" (12 October). On 22 October Chris extended the Commons route: Commons files \"are fine\"."
+    source: "docs/portraits-logos-licences.md:189-191, 371-375"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

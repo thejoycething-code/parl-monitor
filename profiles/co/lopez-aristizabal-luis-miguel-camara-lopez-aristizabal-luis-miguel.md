@@ -1,6 +1,6 @@
 # LOPEZ ARISTIZABAL LUIS MIGUEL
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CONSERVADOR; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** ANTIOQUIA
@@ -16,6 +16,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 1 Oct 2025 | REGULACIÓN Y USO DE LA IA | camara/2025/384 | author | parental rights and education, free speech and civil liberties |
 | 30 Jul 2025 | LEY VIENTRES LIBRES DE ALQUILER | camara/2025/131 | author | abortion, surrogacy and embryology |
 | 30 Jul 2025 | LEY INFANCIA SIN PORNOGRAFÍA | camara/2025/130 | author | free speech and civil liberties, prostitution and trafficking |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Segunda (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

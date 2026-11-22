@@ -6,29 +6,9 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc hr --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/hr_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 4 proposed, 0 procedural (evidence only), 1 need reading, 3 confirmed (0 automatically). 4 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0 automatically). 4 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
-
-### [ ] `hr-11-214348` PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a
-
-- **When / result:** 2026-04-30; Sabor; Na 10. sjednici, 30. travnja 2026. donesen je zaključak da se ne prihvaća Prijedlog zakona (78 glasova "za", 42 "protiv"; Za 78, Protiv 42, Abstain 2
-- **Lobbies:** Za: HDZ 55, NZ 8, DP 7, HSLS 2, HSU 1, stranka Nezavisni 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1. Protiv: SDP 26, Možemo! 10, Centar 2, IDS 2, GLAS 1, DO i SIP 1. Abstain: Most 2
-- Meaning: **Za** = to reject 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Za +2 (Voted Za on 11/244 (SDP amendment letting social services order parents of violent under-14s into parenting pr): for rejecting it, with CitizenGO's position.); Protiv -2 (Voted Protiv on 11/244 (SDP amendment letting social services order parents of violent under-14s into parenting pr): against rejecting it, against CitizenGO's position.)
-- **Reasoning:** Area 9 (marriage and family). Bill direction on file for 11/244 (CONFIRMED): passing it is AGAINST us -- SDP amendment letting social services order parents of violent under-14s into parenting programmes, with fines up to 2,000 euros or partial limits on parental care for refusal; expands state power ove. This vote is a vote whose Yes rejects the text (the record says so), so Za is with us.
-- **Flag for you:** The record says a Yes here REJECTS the text; check the question put.
-- **Auto-check:** left for a person: direction not settled (flagged for a person: The record says a Yes here REJECTS the text; check the question put.); 1 more
-
-### [ ] `hr-11-214147` PRIJEDLOG ZAKONA O DIGITALNOJ ZAŠTITI DJECE, prvo čitanje, P.Z. br. 213 - predlagatelj: Klub zastupnika Možemo!
-
-- **When / result:** 2026-03-06; Sabor; Na 9. sjednici, 6. ožujka 2026. donesen je zaključak da se ne prihvaća Prijedlog zakona (76 glasova "za", 44 "protiv", 4; Za 76, Protiv 44, Abstain 4
-- **Lobbies:** Za: HDZ 55, NZ 8, DP 7, HSLS 2, HSU 1, stranka Nezavisni 1, HNS 1, HDS 1. Protiv: SDP 28, Možemo! 10, Centar 2, NPS 1, GLAS 1, DO i SIP 1, Drito 1. Abstain: DOMINO 3, Hrvatski suverenisti 1
-- Meaning: **Za** = to reject 11/213 (Digital Protection of Children Act (Zakon o digitalnoj zastiti djece), Mozemo! club) (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Za +2 (Voted Za on 11/213 (Možemo! bill banning social media accounts under 15 without parental consent with mandator): for rejecting it, with CitizenGO's position.); Protiv -2 (Voted Protiv on 11/213 (Možemo! bill banning social media accounts under 15 without parental consent with mandator): against rejecting it, against CitizenGO's position.)
-- **Reasoning:** Area 6 (parental rights and education), 7 (free speech and civil liberties). Bill direction on file for 11/213 (CONFIRMED): passing it is AGAINST us -- Možemo! bill banning social media accounts under 15 without parental consent with mandatory age verification, and phones in classes; follows the French minors-online decision as against us. This vote is a vote whose Yes rejects the text (the record says so), so Za is with us.
-- **Flag for you:** The record says a Yes here REJECTS the text; check the question put.
-- **Auto-check:** left for a person: direction not settled (flagged for a person: The record says a Yes here REJECTS the text; check the question put.); 1 more
 
 ### [ ] `hr-11-213442` KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJEN
 
@@ -48,17 +28,27 @@ Counts: 4 proposed, 0 procedural (evidence only), 1 need reading, 3 confirmed (0
 - **Reasoning:** Area 7 (free speech and civil liberties). Bill direction on file for 11/53 (CONFIRMED): passing it is AGAINST us -- Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over illegal-content takedowns; consistent with Poland's DSA bills, it extends state-backed content moderation. This vote is a vote on the whole text or the motion itself, so Za is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Za 116, Protiv 0): it tells nobody apart)
 
-## Needs reading (no box: write the values first)
-
-- `hr-11-214240` 2026-03-27 PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE [other]: The kind of vote could not be read from its wording ('PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJ'): read the question put, then write yea/nay.
-  - Meaning: **Za** = to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…); **Protiv** = against adopting it. _(by rule, from the vote's wording and the bill)_
-
 ## Confirmed
+
+### [x] `hr-11-214348` PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a
+
+- Za +2 / Protiv -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Za** = to reject 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `hr-11-214240` PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI REZULTIRAJU VELIKIM BR
+
+- out of play: An inquiry into institutional failures on femicide: no CitizenGO stake. Not placeable (Chris, decisions page, 28 October 2026).; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Za** = to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…); **Protiv** = against adopting it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `hr-11-214304` KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI DIREKTIVE 2010/13/EU
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): EU Media Freedom Act implementation; no content powers; confirmed by Christopher Joyce on 2026-10-12
 - Meaning: **Za** = passing at second reading the government law that implements the EU European Media Freedom Act in Croatia; **Protiv** = voting against passing the government law that implements the EU European Media Freedom Act in Croatia. _(read by the free session judge)_
+
+### [x] `hr-11-214147` PRIJEDLOG ZAKONA O DIGITALNOJ ZAŠTITI DJECE, prvo čitanje, P.Z. br. 213 - predlagatelj: Klub zastupnika Možemo!
+
+- Za +2 / Protiv -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Za** = to reject 11/213 (Digital Protection of Children Act (Zakon o digitalnoj zastiti djece), Mozemo! club) (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `hr-11-214089` PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI DIREKTIVE 2010/13/EU (EUROPS
 

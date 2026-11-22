@@ -825,7 +825,10 @@ def main():
               "ground on their own text, {2} gap(s)".format(read, ours, g))
     summary(conn)
     conn.close()
-    return 1 if gaps else 0
+    # 3, not 1 (15 November 2026): gaps are recorded and the stored rows stand,
+    # as every other collector says it; 1 made the history drain count a
+    # budget-cut Dail 33 period as failed.
+    return 3 if gaps else 0
 
 
 if __name__ == "__main__":

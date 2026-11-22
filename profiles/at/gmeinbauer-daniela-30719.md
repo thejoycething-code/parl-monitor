@@ -1,6 +1,6 @@
 # Gmeinbauer Daniela
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6A Graz und Umgebung (St)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: ÖVP (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -52,11 +63,39 @@ The latest 20:
 | 11 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz](https://www.parlament.gv.at/gegenstand/XXVIII/I/603) | XXVIII/I/603 | named on the item (Ausschussbericht) | marriage and family |
 | 2 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz](https://www.parlament.gv.at/gegenstand/XXVIII/I/216) | XXVIII/I/216 | named on the item (Ausschussbericht) | marriage and family |
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Ersatzmitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Schriftführerin, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 23 September 2026); Kulturausschuss (Mitglied, since 19 February 2026); Tourismusausschuss (Mitglied, since 26 February 2025); Unvereinbarkeitsausschuss (Ersatzmitglied, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Ungarn (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (18)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2025 |  | 3 (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Andritz | Mitglied des Bezirksvorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Straßgang | Mitglied des Bezirksvorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Straßgang | gewähltes Mitglied der Mitarbeiterkonferenz | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | RAINBOWS Steiermark | Mitglied des Vorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Seniorenbund Graz - Innere Stadt | Organisationsreferentin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Steirische VP Frauen | Mitglied des Landesvorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Steirischer Seniorenbund Bezirksgruppe Graz | Bezirksobmann-Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wirtschaftsbund Graz | Stadtgruppenobfrau (bis 22.09.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wirtschaftsbund Steiermark | Landesgruppenobmann-Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wirtschaftsbund Straßgang | Bezirksgruppenobmann-Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Art & Fashion Team Events GmbH | Geschäftsführerin | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Graz Tourismus und Stadtmarketing GmbH | Aufsichtsrats-Vorsitzender Stellvertreterin | Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Oberlandesgericht Graz | Fachkundige Laienrichterin der Arbeitgeberinnen und Arbeitgeber | Vermögensvorteile (lit. e) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadt Graz | Gemeinderätin (bis 28.10.2024) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | WKO Steiermark (Fachgruppe der Freizeit und Sportbetriebe) | Obfrau | Vermögensvorteile (lit. d) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | WKO Steiermark (Sparte Tourismus und Freizeitwirtschaft) | Spartenobmann-Stellvertreterin (bis 12.05.2025) | Vermögensvorteile (lit. d) |  |
+
+From the declaration lodged with the the register on 22 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

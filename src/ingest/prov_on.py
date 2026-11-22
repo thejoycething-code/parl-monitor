@@ -45,8 +45,10 @@ its own (prov_fetch.Robots); every URL this module builds or reads is a path.
     two years ("Cuzzeto") is a reviewed misprint in config/prov_record.yaml.
   * TOTALS ONLY. A dilatory motion's division is printed as "Carried on the
     following division -- Ayes 74, Nays 30" (before 2022: "AYES - 19 NAYS -
-    42", a paragraph of its own under the result) with no names (they are in
-    Hansard, which is not read). Stored as recorded, positions_ok=0 and a
+    42", a paragraph of its own under the result) with no names. Hansard
+    does not name them either: members stand to be counted and the Clerk
+    reads the counts only (re-checked on 24 April 2012, Bill 13's dilatory
+    divisions, 10 November 2026). Stored as recorded, positions_ok=0 and a
     tally_note that says why, so it places nobody; it is not a gap, because
     no re-read of the V&P can ever resolve it.
   * VOICE. "Carried." / "Lost." after a reading of a bill, and the day's
@@ -473,7 +475,10 @@ def vp_events(html):
                         # Word) <p class="votesProceedingsDocdivisionHeader">
                         # closed inside a bordered div
                         r'<(?:h5 class="divisionHeader"|p class="votesProceedingsDocdivisionHeader")>'
-                        r'(.*?)</(?:h5|p)>(?:\s*</div>)?'
+                        # (since 28 October 2026 the h5 sits in its own
+                        # table cell: "</h5></td></tr></tbody></table>"
+                        # before the votesList table)
+                        r'(.*?)</(?:h5|p)>(?:\s*</(?:div|td|tr|tbody|table)>)*'
                         r'(?:\s*<table class="[^"]*\b(?:votesList|drum-table)\b[^"]*"[^>]*>(.*?)</table>)?',
                         re.S)
         for m in rx.finditer(html):
@@ -484,7 +489,14 @@ def vp_events(html):
             # A nil list ("Nays/contre (0)", late 2025) is a header with no table.
             names = [_cell_name(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", m.group(3) or "", re.S)]
             names = [n for n in names if n]
-            if h:
+            if h and int(h.group(2)) == 0 and names:
+                # "Nays/contre (0)" then a drum-table that is no list: on 28
+                # October 2026 it held the motion restated in a "datawrapper"
+                # div, read as one Nay name ("Nay: 1 name(s) read, 0
+                # printed"). A nil list takes no names; the text stays text.
+                events.append(("list", "Yea" if h.group(1).lower() == "ayes" else "Nay", 0, []))
+                events.extend(("p", n) for n in names)
+            elif h:
                 events.append(("list", "Yea" if h.group(1).lower() == "ayes" else "Nay",
                                int(h.group(2)), names))
             else:

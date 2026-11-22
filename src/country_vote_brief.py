@@ -86,8 +86,56 @@ and a vote whose positions did not arrive is held, not briefed bare. The
 Irish and Australian briefs do; the closing line names tools/ca_5ca.py, not
 the new countries' signing guide (SIGNING).
 
+THE EUROPEAN PARLIAMENT (additive, 22 October 2026, UK-parity package 11,
+branch eu-vote-briefs): plenary roll calls, through the reader adapter
+src/editions/eu.py (the EU edition itself stays tools/eu_monitor.py's).
+Daily from the Parliament's Open Data API (src/vote_brief_sources.EU, the
+collector tools/eu_rollcalls.py's parsing) and after the Saturday EU weekly
+(jobs/eu-weekly.sh). A report's split and amendment votes are ONE brief a
+day (grouped on the voted item's subject), the vote on the text as a whole
+first. Every MEP's position comes with the decision, so nothing is held.
+The 5CA line reads config/eu_divisions.yaml, the EU's own verdict file
+(signed_off per division by Christopher; tools/make_eu_5ca.py applies it),
+not a stance file.
+
+AFTER THE WEEKLY REVIEW (additive, 22 October 2026, branch eu-briefs-judged).
+Chris, 22 October 2026: "Yes, brief them after the weekly judge." EU roll
+calls are rarely tier 1 on their label (47 ever), so the shared rule above
+left out votes the EU judge (tools/eu_triage.py, Mondays in
+jobs/europe-session-judge.sh) scores 3 on a tier-2 label: the Muslim
+Brotherhood strategy of 8 October 2026 was one. run_judged() briefs them
+once the judge has read them: every voted item (a report's votes on one day,
+grouped as above) whose best EU judge score is 3, i.e. what the editions
+call "the judge says key" (src/edition_judge.leads: a judged item leads when
+it scores 3), in the last JUDGED_DAYS, at most JUDGED_MAX a run, newest
+first. Never twice: the same ledger (data/vote-briefs/<cc>.json) and the
+same keys, and an item already briefed that day by the same-day rule (any of
+its votes in the ledger) is never briefed again. The brief is the same brief,
+marked "Briefed after the weekly review; vote held <date>", with the judge's
+why-line. It reads the store only (tools/country_vote_briefs.py --country eu
+--after-review, a step in jobs/europe-session-judge.sh after the scores land;
+the job stays the store's only writer) and sends one DM to Chris alone. It
+never seeds a ledger: the cap keeps a first run small.
+
 Briefs are written to data/briefs/<cc>-votes-<date>-<key>.md: one per bill
 (or vote group) per day, its decisive vote first.
+
+SENT MEANS A BRIEF WAS WRITTEN (additive, 22 October 2026, branch
+briefs-commit-fix). The staff site's Vote briefs page (PR #347) showed fewer
+committed briefs than the ledgers' "sent" (Belgium 2/0, Canada 1/0, Hungary
+3/0, Poland 8/2, Netherlands 21/20). None was lost: a ledger counts VOTES and
+a brief holds every vote of its bill that day (Poland's 8 are two briefs of 6
+and 2), and the rest were the silent first pass, which put the votes it
+skipped under "sent" with no brief behind them (Belgium 10 Oct, Canada 16
+Oct, Hungary 21 Oct, one Dutch vote of 8 Oct). A first pass now records them
+under "seed"; "sent" holds only votes a written brief carries, and done()
+(sent or seed) is what every reader asks. Ledgers written before keep their
+old seed entries under "sent". The Mini's commit of a run whose store upload
+lost the race now takes data/briefs/ and data/vote-briefs/ together
+(tools/mini_run.sh): on 11 October the Dutch weekly sent its DM, lost the
+store race, kept both uncommitted, the next job's reset dropped the ledger
+and swept the briefs in, and the rerun briefed the same nine bills again
+(the -2 files).
 """
 
 from __future__ import annotations
@@ -109,7 +157,8 @@ CHRIS = vote_brief.CHRISTOPHER
 REPO = vote_brief.REPO
 
 EDITIONS = ("it", "ch", "fr", "nl", "be", "pl", "hr", "sk", "es", "br", "ar", "mx", "at", "pt",
-            "de", "ca")
+            "de", "ca", "hu",    # Hungary from 21 October 2026 (the W-API, branch day-sweep-more)
+            "eu")                # the European Parliament from 22 October 2026 (eu-vote-briefs)
 LATAM = ("cl", "pe", "ec", "do", "sv", "gt")
 COUNTRIES = EDITIONS + LATAM
 # Countries whose positions can arrive after the result: a vote without them
@@ -122,6 +171,14 @@ KEEP_DAYS = 400
 MAX_DM_BRIEFS = 8
 MAX_DM_VOTES = 3
 MAX_DM_REBELS = 12
+# After the weekly review (run_judged): the countries whose own judge scores
+# their votes in the store, the score that briefs, the window, the cap.
+JUDGED = ("eu",)
+JUDGED_FIELD = {"eu": ("eu_judge", "eu_judge_why")}     # src/editions/eu.items
+JUDGED_SCORE = 3
+JUDGED_DAYS = 28
+JUDGED_MAX = 6
+REVIEWED = "Briefed after the weekly review"
 
 LATAM_CHAMBER = {"cl": "Congreso Nacional", "pe": "Congreso", "ec": "Asamblea Nacional",
                  "do": "Cámara de Diputados", "sv": "Asamblea Legislativa", "gt": "Congreso"}
@@ -131,7 +188,14 @@ SIGNING = {"de": "config/de_stance.yaml is signed by a person (tools/de_stance.p
                  "tools/de_5ca.py builds the sheets from signed readings only)",
            # Canada's own 5CA (16 October 2026).
            "ca": "config/ca_stance.yaml is signed in that file (its header records how) "
-                 "and applied by tools/ca_5ca.py"}
+                 "and applied by tools/ca_5ca.py",
+           # The EP's own verdict file (22 October 2026).
+           "eu": "config/eu_divisions.yaml is signed off per division by Christopher "
+                 "(docs/5ca-eu-readings.md; tools/make_eu_5ca.py applies it)"}
+# A country whose readings live somewhere other than config/<cc>_stance.yaml.
+STANCE_FILE = {"eu": "config/eu_divisions.yaml"}
+# A country whose adapter's name reads badly at the head of a brief.
+BRIEF_NAMES = {"eu": "European Parliament"}
 X6 = "No member is named against their party until party history is sourced (X6)."
 
 # Latam: (name, group, position) per vote, read from the store. `None` for
@@ -162,6 +226,8 @@ NO = tuple(sorted(latam.NO))
 def country_name(cc):
     if cc in LATAM:
         return latam.NAMES.get(cc, cc)
+    if cc in BRIEF_NAMES:
+        return BRIEF_NAMES[cc]
     return ce.adapter(cc).name
 
 
@@ -293,13 +359,24 @@ def load(cc, directory=None):
     got.setdefault("seeded", None)
     got.setdefault("sent", {})
     got.setdefault("held", {})
+    got.setdefault("seed", {})
     return got
+
+
+def done(ledger):
+    """Every vote id the ledger has dealt with: briefed ("sent") or passed
+    over silently on the country's first pass ("seed")."""
+    return {**ledger.get("seed", {}), **ledger["sent"]}
 
 
 def save(ledger, today, directory=None):
     cut = (datetime.date.fromisoformat(today) - datetime.timedelta(days=KEEP_DAYS)).isoformat()
     ledger["sent"] = {k: v for k, v in ledger["sent"].items() if v >= cut}
     ledger["held"] = {k: v for k, v in ledger["held"].items() if v >= cut}
+    if ledger.get("seed"):
+        ledger["seed"] = {k: v for k, v in ledger["seed"].items() if v >= cut}
+    else:
+        ledger.pop("seed", None)          # no empty key in the ledgers written before
     path = ledger_path(ledger["cc"], directory)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:
@@ -319,7 +396,22 @@ _STANCES = {}
 
 
 def stance_path(cc):
-    return os.path.join(ROOT, "config", "{0}_stance.yaml".format(cc))
+    return os.path.join(ROOT, STANCE_FILE.get(cc) or os.path.join("config", "{0}_stance.yaml".format(cc)))
+
+
+def eu_divisions(path):
+    """{decision id: entry} from the EP verdict file (config/eu_divisions.yaml
+    keys its divisions by decision id; make_eu_5ca counts only signed_off)."""
+    import yaml
+    with open(path, encoding="utf-8") as fh:
+        return {str(k): v or {} for k, v in ((yaml.safe_load(fh) or {}).get("divisions") or {}).items()}
+
+
+def eu_status(entry):
+    """'confirmed' when signed off, 'draft' for anything else, 'none' when absent."""
+    if not entry:
+        return "none"
+    return "confirmed" if entry.get("signed_off") else "draft"
 
 
 def stance_status(cc, key):
@@ -329,9 +421,13 @@ def stance_status(cc, key):
     path = stance_path(cc)
     stamp = os.path.getmtime(path) if os.path.exists(path) else None
     if path not in _STANCES or _STANCES[path][0] != stamp:
-        _STANCES[path] = (stamp, r5.load_stance(path, "divisions") if stamp else {})
+        _STANCES[path] = (stamp, ({} if not stamp else eu_divisions(path) if cc in STANCE_FILE
+                                  else r5.load_stance(path, "divisions")))
     rel = os.path.relpath(path, ROOT)
-    status = r5.status(_STANCES[path][1].get(str(key)))
+    if cc in STANCE_FILE:
+        status = eu_status(_STANCES[path][1].get(str(key)))
+    else:
+        status = r5.status(_STANCES[path][1].get(str(key)))
     return {
         "none": "no 5CA reading for this vote yet ({0} has no entry).".format(rel),
         "draft": "reading awaiting sign-off (a draft in {0}).".format(rel),
@@ -408,19 +504,32 @@ def order(votes):
                                          it.get("title") or ""))
 
 
-def brief_markdown(cc, votes, reasons, generated=None, sample=False):
+def review_line(head, why=None):
+    """'Briefed after the weekly review; vote held 8 October 2026.' and the
+    judge's why-line, for a brief run_judged writes."""
+    line = "{0}; vote held {1}.".format(REVIEWED, ce.long_date(head["date"]))
+    return line + (" The EU judge's reading: {0}".format(ce.sentence(why)) if why else "")
+
+
+def brief_markdown(cc, votes, reasons, generated=None, sample=False, review=None):
+    """`review` (run_judged): the judge's why-line, or "" for none; None for a
+    brief under the same-day rule."""
     votes = order(votes)
     head = votes[0]
     topic = head.get("group_title") or head["title"] or head["key"]
     out = ["# {0}{1} vote brief: {2}".format("SAMPLE (never sent). " if sample else "",
                                              country_name(cc), ce.clip(topic, 160)), ""]
+    if review is not None:
+        out.append("**{0}**".format(review_line(head, review)))
+        out.append("")
     out.append("*{0}, {1}. {2} recorded vote{3} on our ground. Generated {4}. Facts of the "
                "record only: which side is CitizenGO's is a signed human reading "
-               "(config/{5}_stance.yaml), never this brief's; the meaning lines say only what "
+               "({5}), never this brief's; the meaning lines say only what "
                "each lobby voted for.*".format(
                    chamber(cc), ce.long_date(head["date"]), len(votes),
                    "" if len(votes) == 1 else "s",
-                   generated or datetime.datetime.now().isoformat(timespec="minutes"), cc))
+                   generated or datetime.datetime.now().isoformat(timespec="minutes"),
+                   STANCE_FILE.get(cc) or "config/{0}_stance.yaml".format(cc)))
     out.append("")
     reasons = sorted(set(reasons))
     out.append("**Why it is here:** {0}. Areas: {1}.{2}".format(
@@ -469,12 +578,14 @@ def brief_markdown(cc, votes, reasons, generated=None, sample=False):
     return vote_brief.house_style("\n".join(out) + "\n")
 
 
-def dm_entry(cc, votes, reasons, brief_url):
+def dm_entry(cc, votes, reasons, brief_url, review=False):
     votes = order(votes)
     head = votes[0]
     topic = head.get("group_title") or head["title"] or head["key"]
     lines = ["{0} *{1}, {2}: {3}*".format(flag(cc), country_name(cc), ce.short_date(head["date"]),
                                           ce.clip(topic, 200))]
+    if review:
+        lines.append("_{0}; vote held {1}._".format(REVIEWED, ce.long_date(head["date"])))
     lines.append("{0} · {1}".format(", ".join(sorted(set(reasons))), area_line(head)))
     for it in votes[:MAX_DM_VOTES]:
         tally = next((ln for ln in it["lines"] if ln.startswith("Tally:") or
@@ -517,9 +628,10 @@ def plan(conn, cc, since, until, today, ledger, config_dir=None, log=print):
     """The new votes to brief now, grouped: [(group key, [items], [reasons])].
     Updates the ledger's held votes in place."""
     fresh, groups = [], {}
+    seen = done(ledger)
     for it, reason in candidates(conn, cc, since, until, config_dir):
         vid = vote_id(it)
-        if vid in ledger["sent"]:
+        if vid in seen:
             continue
         if awaiting_positions(it) and _age(it, today) < HOLD_DAYS:
             ledger["held"].setdefault(vid, today)
@@ -557,7 +669,7 @@ def run(conn, countries, since, until, today=None, out_dir=BRIEFS, dm=True, secr
         if not ledger["seeded"]:
             for _k, votes, _r in planned:
                 for it in votes:
-                    ledger["sent"][vote_id(it)] = today
+                    ledger["seed"][vote_id(it)] = today      # no brief: never "sent"
                     ledger["held"].pop(vote_id(it), None)
             ledger["seeded"] = today
             log("{0}: seeded with {1} vote(s); nothing briefed on a first pass".format(
@@ -603,6 +715,86 @@ def run(conn, countries, since, until, today=None, out_dir=BRIEFS, dm=True, secr
                 "sent" if res.get("message_ts") or res.get("ok") else
                 res.get("skipped") or res.get("error") or "sent", len(entries)))
     return written
+
+
+# --- after the weekly review (22 October 2026) -------------------------------------
+
+def judged_plan(conn, cc, since, until, ledger, config_dir=None):
+    """[((group key, date), [items], score, why)] for the voted items the
+    country's own judge scored JUDGED_SCORE or more and nothing has briefed,
+    newest first. Every vote of the item on our ground that day goes in the
+    brief (the edition's reader and noise filters, as the same-day brief);
+    its score is the best of its votes' (an amendment vote unscored, the vote
+    on the text 3: the item is 3)."""
+    score_of, why_of = JUDGED_FIELD[cc]
+    country = ce.adapter(cc)
+    nz = ce.noise_for(country)
+    groups, seen = {}, done(ledger)
+    for it in ce.gather(conn, country, since, until, config_dir):
+        if it["kind"] != "vote" or nz.muted(it, config_dir):
+            continue
+        groups.setdefault((group_key(it), it["date"]), []).append(drop_independents(it))
+    out = []
+    for k, votes in groups.items():
+        if any(vote_id(it) in seen for it in votes):
+            continue                       # briefed already, whole or in part
+        scored = [it for it in votes if it.get(score_of) is not None]
+        if not scored:
+            continue
+        best = max(scored, key=lambda it: (it[score_of], bool(it.get(why_of)), it.get("final")))
+        if best[score_of] >= JUDGED_SCORE:
+            out.append((k, votes, best[score_of], best.get(why_of) or ""))
+    return sorted(out, key=lambda x: (x[0][1], x[0][0]), reverse=True)
+
+
+def run_judged(conn, cc, since, until, today=None, out_dir=BRIEFS, dm=True, secrets=None,
+               sender=None, directory=None, config_dir=None, generated=None, log=print,
+               sample=False, cap=JUDGED_MAX):
+    """Brief the voted items of `cc` in (since, until] its own judge scored 3
+    and nothing has briefed (see AFTER THE WEEKLY REVIEW), at most `cap`,
+    newest first. One DM. Returns the number of briefs written. With dm=False
+    nothing is sent and the ledger is not saved."""
+    if cc not in JUDGED:
+        raise ValueError("no judge-scored vote briefs for {0}".format(cc))
+    today = today or until
+    os.makedirs(out_dir, exist_ok=True)
+    ledger = load(cc, directory)
+    planned = judged_plan(conn, cc, since, until, ledger, config_dir)
+    entries = []
+    for (_g, date), votes, score, why_text in planned[:cap]:
+        head = order(votes)[0]
+        reasons = ["judge {0}/3 after the weekly review".format(score)]
+        path = brief_path(out_dir, cc, date, head.get("watch_key") or
+                          (head["group"] if isinstance(head.get("group"), str) else None)
+                          or head["key"])
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(brief_markdown(cc, votes, reasons, generated, sample, review=why_text))
+        rel = "data/briefs/" + os.path.basename(path)
+        log("  {0}: {1} vote(s), held {2}, judge {3}/3 -> {4}".format(cc, len(votes), date, score, rel))
+        entries.append(dm_entry(cc, votes, reasons,
+                                "https://github.com/{0}/blob/main/{1}".format(REPO, rel), review=True))
+        for it in votes:
+            ledger["sent"][vote_id(it)] = today
+            ledger["held"].pop(vote_id(it), None)
+    log("{0}: {1} voted item(s) the judge scored {2} not briefed yet; {3} briefed{4}".format(
+        cc, len(planned), JUDGED_SCORE, len(entries),
+        ", {0} wait for the next run (cap {1})".format(len(planned) - cap, cap)
+        if len(planned) > cap else ""))
+    if not entries:
+        return 0
+    if dm:
+        save(ledger, today, directory)
+    text = ":ballot_box_with_ballot: *{0} vote brief{1} after the weekly review: {2}*\n\n".format(
+        country_name(cc), "" if len(entries) == 1 else "s", len(entries)) + "\n\n".join(entries)
+    text = vote_brief.house_style(text)
+    if not dm:
+        log("DM not sent (no --send). It would read:\n" + text)
+    else:
+        res = send(text, secrets, sender)
+        log("DM: {0} ({1} brief(s))".format(
+            "sent" if res.get("message_ts") or res.get("ok") else
+            res.get("skipped") or res.get("error") or "sent", len(entries)))
+    return len(entries)
 
 
 def window_start(today, days):

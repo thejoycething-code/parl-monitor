@@ -19,7 +19,7 @@
 #     BO_PUBLISH=false      collect only. The GitHub workflow sets it and
 #                           publishes in its own steps, under the same
 #                           condition as its commit step, as every store
-#                           workflow there does (tests/test_vote_tracker_display.py
+#                           workflow there does (tests/test_workflow_guards.py
 #                           StorePublishGuardTests). On the Mini, publishing is
 #                           this script's last step, as mini_run.sh requires.
 #
@@ -32,6 +32,10 @@
 # BO_PUBLISH=false the collector's exit code is passed straight through, so a
 # gap turns the GitHub step red and the failure alert hears of it.
 # mini_run: commit briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on
@@ -57,6 +61,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/bo_questions.py "${qargs[@]}" \
     || echo "  [gap] bo-questions recorded gaps or failed; the next run retries"
 fi
+# The executive's replies to the Senate's written questions on our ground
+# (20 October 2026, tools/pq_answers.py, src/pq_answers_bo.py): the answer
+# bundle the Senate's API links, newest first within five minutes, the rest
+# next week. Exit 3 is gaps recorded; a failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pq_answers.py --cc bo --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || [ $? -eq 3 ] || echo "  [gap] bo-pq-answers failed; last week's answers stand"
+fi
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/bo.json (committed with data/). Never stops the run.
@@ -81,5 +93,6 @@ python3 tools/country_briefs.py --cc bo \
   || echo "  [gap] country-briefs failed for bo; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

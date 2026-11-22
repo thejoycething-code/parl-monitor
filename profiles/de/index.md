@@ -1,661 +1,714 @@
 # Germany: member profiles
 
-Store read 18 October 2026. 635 member(s) listed (sitting, or with a record), 635 with a record on our ground (a profile each); 31 vote(s) on our ground in the store.
+Store read 13 November 2026. 635 member(s) listed (sitting, or with a record), 635 with a record on our ground (a profile each); 34 vote(s) on our ground in the store.
+23 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
 |---|---|---|---|---|---|---|
-| [Aaron Valent](aaron-valent-68944.md) | Die Linke | Bundestag | 250 - Würzburg | 4 |  |  |
-| [Achim Köhler](achim-kohler-68679.md) | AfD | Bundestag | 277 - Rhein-Neckar | 4 |  |  |
-| [Adam Balten](adam-balten-68402.md) | AfD | Bundestag | 112 - Wesel I | 4 |  |  |
-| [Adis Ahmetović](adis-ahmetovic-68380.md) | SPD | Bundestag | 41 - Stadt Hannover I | 4 |  |  |
-| [Adrian Grasse](adrian-grasse-68553.md) | CDU/CSU | Bundestag | 78 - Berlin-Steglitz-Zehlendorf | 4 |  |  |
-| [Agnes Maria Conrad](agnes-maria-conrad-68472.md) | Die Linke | Bundestag | 249 - Schweinfurt | 4 |  |  |
-| [Agnieszka Brugger](agnieszka-brugger-68456.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 294 - Ravensburg | 4 |  |  |
-| [Alaa Alhamwi](alaa-alhamwi-68386.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 27 - Oldenburg - Ammerland | 4 |  |  |
-| [Albert Rupprecht](albert-rupprecht-68838.md) | CDU/CSU | Bundestag | 234 - Weiden | 4 |  |  |
-| [Albert Stegemann](albert-stegemann-68910.md) | CDU/CSU | Bundestag | 31 - Mittelems | 4 |  |  |
-| [Alexander Arpaschi](alexander-arpaschi-68391.md) | AfD | Bundestag | 273 - Rastatt | 4 |  |  |
-| [Alexander Dobrindt](alexander-dobrindt-68485.md) | CDU/CSU | Bundestag | 225 - Weilheim | 4 |  |  |
-| [Alexander Engelhard](alexander-engelhard-68507.md) | CDU/CSU | Bundestag | 254 - Neu-Ulm | 4 |  |  |
-| [Alexander Gauland](alexander-gauland-68537.md) | AfD | Bundestag | 161 - Chemnitz | 4 |  |  |
-| [Alexander Hoffmann](alexander-hoffmann-68606.md) | CDU/CSU | Bundestag | 248 - Main-Spessart | 4 |  |  |
-| [Alexander Jordan](alexander-jordan-68623.md) | CDU/CSU | Bundestag | 51 - Helmstedt - Wolfsburg | 4 |  |  |
-| [Alexander Radwan](alexander-radwan-68808.md) | CDU/CSU | Bundestag | 222 - Bad Tölz-Wolfratshausen - Miesbach | 4 |  |  |
-| [Alexander Throm](alexander-throm-68934.md) | CDU/CSU | Bundestag | 267 - Heilbronn | 4 |  |  |
-| [Alexander Wolf](alexander-wolf-68987.md) | AfD | Bundestag | 20 - Hamburg-Eimsbüttel | 4 |  |  |
-| [Alexis Giersch](alexis-giersch-69006.md) | AfD | Bundestag |  | 4 |  |  |
-| [Alice Weidel](alice-weidel-68967.md) | AfD | Bundestag | 293 - Bodensee | 4 |  |  |
-| [Alois Rainer](alois-rainer-68809.md) | CDU/CSU | Bundestag | 230 - Straubing | 4 |  |  |
-| [Andrea Lindholz](andrea-lindholz-68707.md) | CDU/CSU | Bundestag | 246 - Aschaffenburg | 4 |  |  |
-| [Andrea Lübcke](andrea-lubcke-69043.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 62 - Dahme-Spreewald - Teltow-Fläming III | 4 |  |  |
-| [Andreas Audretsch](andreas-audretsch-68394.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 81 - Berlin-Neukölln | 4 |  |  |
-| [Andreas Bleck](andreas-bleck-68429.md) | AfD | Bundestag | 196 - Neuwied | 4 |  |  |
-| [Andreas Jung](andreas-jung-68625.md) | CDU/CSU | Bundestag | 287 - Konstanz | 1 |  |  |
-| [Andreas Lenz](andreas-lenz-68703.md) | CDU/CSU | Bundestag | 212 - Erding - Ebersberg | 4 |  |  |
-| [Andreas Mattfeldt](andreas-mattfeldt-68726.md) | CDU/CSU | Bundestag | 34 - Osterholz - Verden | 4 |  |  |
-| [Andreas Mayer](andreas-mayer-68728.md) | AfD | Bundestag | 253 - Donau-Ries | 4 |  |  |
-| [Andreas Paul](andreas-paul-68784.md) | AfD | Bundestag | 27 - Oldenburg - Ammerland | 4 |  |  |
-| [Andreas Schwarz](andreas-schwarz-68885.md) | SPD | Bundestag | 235 - Bamberg | 4 |  |  |
-| [Anette Kramme](anette-kramme-68670.md) | SPD | Bundestag | 236 - Bayreuth | 4 |  |  |
-| [Angela Rudzka](angela-rudzka-68835.md) | AfD | Bundestag | 49 - Salzgitter - Wolfenbüttel | 4 |  |  |
-| [Angelika Glöckner](angelika-glockner-68547.md) | SPD | Bundestag | 209 - Pirmasens | 4 |  |  |
-| [Anja Karliczek](anja-karliczek-68635.md) | CDU/CSU | Bundestag | 127 - Steinfurt III | 4 |  |  |
-| [Anja Reinalter](anja-reinalter-68820.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 292 - Biberach | 4 |  |  |
-| [Anja Troff-Schaffarzyk](anja-troff-schaffarzyk-68938.md) | SPD | Bundestag | 25 - Unterems | 4 |  |  |
-| [Anja Weisgerber](anja-weisgerber-68969.md) | CDU/CSU | Bundestag | 249 - Schweinfurt | 4 |  |  |
-| [Anna Aeikens](anna-aeikens-68379.md) | CDU/CSU | Bundestag | 67 - Börde - Salzlandkreis | 4 |  |  |
-| [Anna Leonore Labitzke Rathert](anna-leonore-labitzke-rathert-68687.md) | AfD | Bundestag | 120 - Recklinghausen I | 4 |  |  |
-| [Anna Lührmann](anna-luhrmann-68717.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 180 - Main-Taunus | 4 |  |  |
-| [Anne Janssen](anne-janssen-68621.md) | CDU/CSU | Bundestag | 26 - Friesland - Wilhelmshaven - Wittmund | 4 |  |  |
-| [Anne König](anne-konig-68682.md) | CDU/CSU | Bundestag | 125 - Borken II | 4 |  |  |
-| [Anne Zerr](anne-zerr-68992.md) | Die Linke | Bundestag | 289 - Reutlingen | 4 |  |  |
-| [Anne-Mieke Bremer](anne-mieke-bremer-68450.md) | Die Linke | Bundestag | 40 - Nienburg II - Schaumburg | 4 |  |  |
-| [Annika Klose](annika-klose-68652.md) | SPD | Bundestag | 74 - Berlin-Mitte | 4 |  |  |
-| [Ansgar Heveling](ansgar-heveling-68600.md) | CDU/CSU | Bundestag | 109 - Krefeld I - Neuss II | 1 |  |  |
-| [Anton Hofreiter](anton-hofreiter-68608.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 220 - München-Land | 4 |  |  |
-| [Armand Zorn](armand-zorn-69002.md) | SPD | Bundestag | 181 - Frankfurt am Main I | 4 |  |  |
-| [Armin Grau](armin-grau-68554.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 206 - Ludwigshafen/Frankenthal | 4 |  |  |
-| [Armin Laschet](armin-laschet-68692.md) | CDU/CSU | Bundestag | 86 - Aachen I | 4 |  |  |
-| [Arne Onni Raue](arne-onni-raue-68811.md) | AfD | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 4 |  |  |
-| [Artur Auernhammer](artur-auernhammer-68395.md) | CDU/CSU | Bundestag | 240 - Ansbach | 4 |  |  |
-| [Astrid Timmermann-Fechter](astrid-timmermann-fechter-68935.md) | CDU/CSU | Bundestag | 117 - Mülheim - Essen I | 4 |  |  |
-| [Ates Gürpinar](ates-gurpinar-68568.md) | Die Linke | Bundestag | 221 - Rosenheim | 4 |  |  |
-| [Awet Tesfaiesus](awet-tesfaiesus-68928.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 168 - Werra-Meißner - Hersfeld-Rotenburg | 4 |  |  |
-| [Axel Knoerig](axel-knoerig-68657.md) | CDU/CSU | Bundestag | 33 - Diepholz - Nienburg I | 4 |  |  |
-| [Axel Müller](axel-muller-68755.md) | CDU/CSU | Bundestag | 294 - Ravensburg | 4 |  |  |
-| [Aydan Özoğuz](aydan-ozoguz-69005.md) | SPD | Bundestag | 22 - Hamburg-Wandsbek | 4 |  |  |
-| [Ayse Asar](ayse-asar-68392.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 177 - Rheingau-Taunus - Limburg | 4 |  |  |
-| [Bärbel Bas](barbel-bas-68407.md) | SPD | Bundestag | 114 - Duisburg I | 4 |  |  |
-| [Bärbel Kofler](barbel-kofler-68659.md) | SPD | Bundestag | 224 - Traunstein | 4 |  |  |
-| [Bastian Alfons Ernst](bastian-alfons-ernst-68510.md) | CDU/CSU | Bundestag | 28 - Delmenhorst - Wesermarsch - Oldenburg-Land | 4 |  |  |
-| [Bastian Treuheit](bastian-treuheit-68937.md) | AfD | Bundestag | 242 - Fürth | 4 |  |  |
-| [Beatrix von Storch](beatrix-von-storch-68919.md) | AfD | Bundestag | 85 - Berlin-Lichtenberg | 4 |  |  |
-| [Benedikt Büdenbender](benedikt-budenbender-68463.md) | CDU/CSU | Bundestag | 147 - Siegen-Wittgenstein | 4 |  |  |
-| [Bernd Baumann](bernd-baumann-68410.md) | AfD | Bundestag | 19 - Hamburg-Altona | 4 |  |  |
-| [Bernd Rützel](bernd-rutzel-68842.md) | SPD | Bundestag | 248 - Main-Spessart | 4 |  |  |
-| [Bernd Schattner](bernd-schattner-68848.md) | AfD | Bundestag | 210 - Südpfalz | 4 |  |  |
-| [Bernd Schuhmann](bernd-schuhmann-68879.md) | AfD | Bundestag | 249 - Schweinfurt | 4 |  |  |
-| [Bettina Hagedorn](bettina-hagedorn-68571.md) | SPD | Bundestag | 9 - Ostholstein - Stormarn-Nord | 4 |  |  |
-| [Bettina Lugk](bettina-lugk-68716.md) | SPD | Bundestag | 149 - Märkischer Kreis II | 4 |  |  |
-| [Birgit Bessin](birgit-bessin-68420.md) | AfD | Bundestag | 65 - Elbe-Elster - Oberspreewald-Lausitz | 4 |  |  |
-| [Björn Simon](bjorn-simon-68900.md) | CDU/CSU | Bundestag | 184 - Offenbach | 4 |  |  |
-| [Bodo Ramelow](bodo-ramelow-68810.md) | Die Linke | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 4 |  |  |
-| [Boris Gamanov](boris-gamanov-68534.md) | AfD | Bundestag | 296 - Saarbrücken | 4 |  |  |
-| [Boris Mijatović](boris-mijatovic-68746.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 167 - Kassel | 4 |  |  |
-| [Boris Pistorius](boris-pistorius-68794.md) | SPD | Bundestag | 42 - Stadt Hannover II | 4 |  |  |
-| [Britta Haßelmann](britta-hasselmann-68582.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 131 - Bielefeld - Gütersloh II | 4 |  |  |
-| [Cansın Köktürk](cansin-kokturk-68680.md) | Die Linke | Bundestag | 139 - Bochum I | 4 |  |  |
-| [Cansu Özdemir](cansu-ozdemir-69003.md) | Die Linke | Bundestag |  | 4 |  |  |
-| [Caren Lay](caren-lay-68696.md) | Die Linke | Bundestag | 155 - Bautzen I | 4 |  |  |
-| [Carina Schießl](carina-schiessl-68856.md) | AfD | Bundestag | 232 - Regensburg | 4 |  |  |
-| [Carl-Philipp Sassenrath](carl-philipp-sassenrath-68847.md) | CDU/CSU | Bundestag | 107 - Neuss I | 4 |  |  |
-| [Carmen Wegge](carmen-wegge-68966.md) | SPD | Bundestag | 223 - Starnberg - Landsberg am Lech | 4 |  |  |
-| [Carolin Bachmann](carolin-bachmann-68398.md) | AfD | Bundestag | 160 - Mittelsachsen | 4 |  |  |
-| [Carolin Wagner](carolin-wagner-68959.md) | SPD | Bundestag | 232 - Regensburg | 4 |  |  |
-| [Caroline Bosbach](caroline-bosbach-68440.md) | CDU/CSU | Bundestag | 99 - Rheinisch-Bergischer Kreis | 4 |  |  |
-| [Carsten Becker](carsten-becker-68413.md) | AfD | Bundestag | 297 - Saarlouis | 4 |  |  |
-| [Carsten Brodesser](carsten-brodesser-68453.md) | CDU/CSU | Bundestag | 98 - Oberbergischer Kreis | 4 |  |  |
-| [Carsten Körber](carsten-korber-68684.md) | CDU/CSU | Bundestag | 164 - Zwickau | 4 |  |  |
-| [Carsten Linnemann](carsten-linnemann-68708.md) | CDU/CSU | Bundestag | 136 - Paderborn | 4 |  |  |
-| [Carsten Müller](carsten-muller-68756.md) | CDU/CSU | Bundestag | 50 - Braunschweig | 4 |  |  |
-| [Carsten Schneider](carsten-schneider-69014.md) | SPD | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 4 |  |  |
-| [Carsten Träger](carsten-trager-68939.md) | SPD | Bundestag | 242 - Fürth | 1 |  |  |
-| [Catarina dos Santos-Wintz](catarina-dos-santos-wintz-68846.md) | CDU/CSU | Bundestag | 87 - Aachen II | 4 |  |  |
-| [Cem Ince](cem-ince-68618.md) | Die Linke | Bundestag | 49 - Salzgitter - Wolfenbüttel | 4 |  |  |
-| [Chantal Kopf](chantal-kopf-68663.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 281 - Freiburg | 4 |  |  |
-| [Charlotte Neuhäuser](charlotte-neuhauser-68767.md) | Die Linke | Bundestag | 136 - Paderborn | 4 |  |  |
-| [Christian Douglas](christian-douglas-68488.md) | AfD | Bundestag | 180 - Main-Taunus | 4 |  |  |
-| [Christian Görke](christian-gorke-68564.md) | Die Linke | Bundestag | 64 - Cottbus - Spree-Neiße | 4 |  |  |
-| [Christian Haase](christian-haase-68569.md) | CDU/CSU | Bundestag | 135 - Höxter - Gütersloh III - Lippe II | 4 |  |  |
-| [Christian Hirte](christian-hirte-68605.md) | CDU/CSU | Bundestag | 189 - Eisenach - Wartburgkreis - Unstrut-Hainich-Kreis | 4 |  |  |
-| [Christian Moser](christian-moser-68752.md) | CDU/CSU | Bundestag | 213 - Freising | 4 |  |  |
-| [Christian Reck](christian-reck-68812.md) | AfD | Bundestag | 154 - Meißen | 4 |  |  |
-| [Christian von Stetten](christian-von-stetten-68917.md) | CDU/CSU | Bundestag | 268 - Schwäbisch Hall - Hohenlohe | 4 |  |  |
-| [Christian Wirth](christian-wirth-68984.md) | AfD | Bundestag |  | 4 |  |  |
-| [Christian Zaum](christian-zaum-68990.md) | AfD | Bundestag | 147 - Siegen-Wittgenstein | 4 |  |  |
-| [Christiane Schenderlein](christiane-schenderlein-68852.md) | CDU/CSU | Bundestag | 150 - Nordsachsen | 4 |  |  |
-| [Christin Willnat](christin-willnat-68978.md) | Die Linke | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 4 |  |  |
-| [Christina Baum](christina-baum-68409.md) | AfD | Bundestag | 68 - Harz | 4 |  |  |
-| [Christina Stumpp](christina-stumpp-68924.md) | CDU/CSU | Bundestag | 264 - Waiblingen | 4 |  |  |
-| [Christoph Birghan](christoph-birghan-68427.md) | AfD | Bundestag | 224 - Traunstein | 4 |  |  |
-| [Christoph de Vries](christoph-de-vries-68953.md) | CDU/CSU | Bundestag | 18 - Hamburg-Mitte | 4 |  |  |
-| [Christoph Frauenpreiß](christoph-frauenpreiss-68527.md) | CDU/CSU | Bundestag | 29 - Cuxhaven - Stade II | 4 |  |  |
-| [Christoph Grimm](christoph-grimm-68557.md) | AfD | Bundestag | 13 - Ludwigslust-Parchim II - Nordwestmecklenburg II - Landkreis Rostock I | 4 |  |  |
+| [Aaron Valent](aaron-valent-68944.md) | Die Linke | Bundestag | 250 - Würzburg | 5 |  | 1 |
+| [Achim Köhler](achim-kohler-68679.md) | AfD | Bundestag | 277 - Rhein-Neckar | 5 | 4 | 2 |
+| [Adam Balten](adam-balten-68402.md) | AfD | Bundestag | 112 - Wesel I | 5 | 4 | 1 |
+| [Adis Ahmetović](adis-ahmetovic-68380.md) | SPD | Bundestag | 41 - Stadt Hannover I | 5 |  |  |
+| [Adrian Grasse](adrian-grasse-68553.md) | CDU/CSU | Bundestag | 78 - Berlin-Steglitz-Zehlendorf | 5 |  |  |
+| [Agnes Maria Conrad](agnes-maria-conrad-68472.md) | Die Linke | Bundestag | 249 - Schweinfurt | 5 | 1 |  |
+| [Agnieszka Brugger](agnieszka-brugger-68456.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 294 - Ravensburg | 5 |  |  |
+| [Alaa Alhamwi](alaa-alhamwi-68386.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 27 - Oldenburg - Ammerland | 5 |  |  |
+| [Albert Rupprecht](albert-rupprecht-68838.md) | CDU/CSU | Bundestag | 234 - Weiden | 5 |  |  |
+| [Albert Stegemann](albert-stegemann-68910.md) | CDU/CSU | Bundestag | 31 - Mittelems | 5 |  |  |
+| [Alexander Arpaschi](alexander-arpaschi-68391.md) | AfD | Bundestag | 273 - Rastatt | 5 | 7 |  |
+| [Alexander Dobrindt](alexander-dobrindt-68485.md) | CDU/CSU | Bundestag | 225 - Weilheim | 5 |  |  |
+| [Alexander Engelhard](alexander-engelhard-68507.md) | CDU/CSU | Bundestag | 254 - Neu-Ulm | 5 |  |  |
+| [Alexander Gauland](alexander-gauland-68537.md) | AfD | Bundestag | 161 - Chemnitz | 5 | 2 | 2 |
+| [Alexander Hoffmann](alexander-hoffmann-68606.md) | CDU/CSU | Bundestag | 248 - Main-Spessart | 5 | 1 |  |
+| [Alexander Jordan](alexander-jordan-68623.md) | CDU/CSU | Bundestag | 51 - Helmstedt - Wolfsburg | 5 |  |  |
+| [Alexander Radwan](alexander-radwan-68808.md) | CDU/CSU | Bundestag | 222 - Bad Tölz-Wolfratshausen - Miesbach | 5 |  |  |
+| [Alexander Throm](alexander-throm-68934.md) | CDU/CSU | Bundestag | 267 - Heilbronn | 5 |  |  |
+| [Alexander Wolf](alexander-wolf-68987.md) | AfD | Bundestag | 20 - Hamburg-Eimsbüttel | 5 |  | 7 |
+| [Alexis Giersch](alexis-giersch-69006.md) | AfD | Bundestag |  | 5 | 3 | 2 |
+| [Alice Weidel](alice-weidel-68967.md) | AfD | Bundestag | 293 - Bodensee | 5 |  |  |
+| [Alois Rainer](alois-rainer-68809.md) | CDU/CSU | Bundestag | 230 - Straubing | 5 |  |  |
+| [Andrea Lindholz](andrea-lindholz-68707.md) | CDU/CSU | Bundestag | 246 - Aschaffenburg | 5 | 1 |  |
+| [Andrea Lübcke](andrea-lubcke-69043.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 62 - Dahme-Spreewald - Teltow-Fläming III | 5 |  |  |
+| [Andreas Audretsch](andreas-audretsch-68394.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 81 - Berlin-Neukölln | 5 |  |  |
+| [Andreas Bleck](andreas-bleck-68429.md) | AfD | Bundestag | 196 - Neuwied | 5 |  | 1 |
+| [Andreas Jung](andreas-jung-68625.md) | CDU/CSU | Bundestag | 287 - Konstanz | 2 |  |  |
+| [Andreas Lenz](andreas-lenz-68703.md) | CDU/CSU | Bundestag | 212 - Erding - Ebersberg | 5 | 1 |  |
+| [Andreas Mattfeldt](andreas-mattfeldt-68726.md) | CDU/CSU | Bundestag | 34 - Osterholz - Verden | 5 |  |  |
+| [Andreas Mayer](andreas-mayer-68728.md) | AfD | Bundestag | 253 - Donau-Ries | 5 | 2 | 1 |
+| [Andreas Paul](andreas-paul-68784.md) | AfD | Bundestag | 27 - Oldenburg - Ammerland | 5 | 3 |  |
+| [Andreas Schwarz](andreas-schwarz-68885.md) | SPD | Bundestag | 235 - Bamberg | 5 |  |  |
+| [Anette Kramme](anette-kramme-68670.md) | SPD | Bundestag | 236 - Bayreuth | 5 |  |  |
+| [Angela Rudzka](angela-rudzka-68835.md) | AfD | Bundestag | 49 - Salzgitter - Wolfenbüttel | 5 | 2 | 3 |
+| [Angelika Glöckner](angelika-glockner-68547.md) | SPD | Bundestag | 209 - Pirmasens | 5 |  |  |
+| [Anja Karliczek](anja-karliczek-68635.md) | CDU/CSU | Bundestag | 127 - Steinfurt III | 5 |  |  |
+| [Anja Reinalter](anja-reinalter-68820.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 292 - Biberach | 5 | 1 |  |
+| [Anja Troff-Schaffarzyk](anja-troff-schaffarzyk-68938.md) | SPD | Bundestag | 25 - Unterems | 5 |  |  |
+| [Anja Weisgerber](anja-weisgerber-68969.md) | CDU/CSU | Bundestag | 249 - Schweinfurt | 5 | 1 |  |
+| [Anna Aeikens](anna-aeikens-68379.md) | CDU/CSU | Bundestag | 67 - Börde - Salzlandkreis | 5 |  |  |
+| [Anna Leonore Labitzke Rathert](anna-leonore-labitzke-rathert-68687.md) | AfD | Bundestag | 120 - Recklinghausen I | 5 | 4 | 6 |
+| [Anna Lührmann](anna-luhrmann-68717.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 180 - Main-Taunus | 5 |  | 2 |
+| [Anne Janssen](anne-janssen-68621.md) | CDU/CSU | Bundestag | 26 - Friesland - Wilhelmshaven - Wittmund | 5 | 1 |  |
+| [Anne König](anne-konig-68682.md) | CDU/CSU | Bundestag | 125 - Borken II | 5 | 1 |  |
+| [Anne Zerr](anne-zerr-68992.md) | Die Linke | Bundestag | 289 - Reutlingen | 5 |  |  |
+| [Anne-Mieke Bremer](anne-mieke-bremer-68450.md) | Die Linke | Bundestag | 40 - Nienburg II - Schaumburg | 5 | 2 | 1 |
+| [Annika Klose](annika-klose-68652.md) | SPD | Bundestag | 74 - Berlin-Mitte | 5 |  |  |
+| [Ansgar Heveling](ansgar-heveling-68600.md) | CDU/CSU | Bundestag | 109 - Krefeld I - Neuss II | 2 |  |  |
+| [Anton Hofreiter](anton-hofreiter-68608.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 220 - München-Land | 5 |  |  |
+| [Armand Zorn](armand-zorn-69002.md) | SPD | Bundestag | 181 - Frankfurt am Main I | 5 |  |  |
+| [Armin Grau](armin-grau-68554.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 206 - Ludwigshafen/Frankenthal | 5 | 1 |  |
+| [Armin Laschet](armin-laschet-68692.md) | CDU/CSU | Bundestag | 86 - Aachen I | 5 |  |  |
+| [Arne Onni Raue](arne-onni-raue-68811.md) | AfD | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 5 | 4 |  |
+| [Artur Auernhammer](artur-auernhammer-68395.md) | CDU/CSU | Bundestag | 240 - Ansbach | 5 |  |  |
+| [Astrid Timmermann-Fechter](astrid-timmermann-fechter-68935.md) | CDU/CSU | Bundestag | 117 - Mülheim - Essen I | 5 |  |  |
+| [Ates Gürpinar](ates-gurpinar-68568.md) | Die Linke | Bundestag | 221 - Rosenheim | 5 | 1 | 1 |
+| [Awet Tesfaiesus](awet-tesfaiesus-68928.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 168 - Werra-Meißner - Hersfeld-Rotenburg | 5 |  |  |
+| [Axel Knoerig](axel-knoerig-68657.md) | CDU/CSU | Bundestag | 33 - Diepholz - Nienburg I | 5 | 1 |  |
+| [Axel Müller](axel-muller-68755.md) | CDU/CSU | Bundestag | 294 - Ravensburg | 5 | 1 |  |
+| [Aydan Özoğuz](aydan-ozoguz-69005.md) | SPD | Bundestag | 22 - Hamburg-Wandsbek | 5 | 1 |  |
+| [Ayse Asar](ayse-asar-68392.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 177 - Rheingau-Taunus - Limburg | 5 | 1 |  |
+| [Bärbel Bas](barbel-bas-68407.md) | SPD | Bundestag | 114 - Duisburg I | 5 |  |  |
+| [Bärbel Kofler](barbel-kofler-68659.md) | SPD | Bundestag | 224 - Traunstein | 5 |  |  |
+| [Bastian Alfons Ernst](bastian-alfons-ernst-68510.md) | CDU/CSU | Bundestag | 28 - Delmenhorst - Wesermarsch - Oldenburg-Land | 5 |  |  |
+| [Bastian Treuheit](bastian-treuheit-68937.md) | AfD | Bundestag | 242 - Fürth | 5 | 1 |  |
+| [Beatrix von Storch](beatrix-von-storch-68919.md) | AfD | Bundestag | 85 - Berlin-Lichtenberg | 5 | 1 | 5 |
+| [Benedikt Büdenbender](benedikt-budenbender-68463.md) | CDU/CSU | Bundestag | 147 - Siegen-Wittgenstein | 5 | 1 |  |
+| [Bernd Baumann](bernd-baumann-68410.md) | AfD | Bundestag | 19 - Hamburg-Altona | 5 |  |  |
+| [Bernd Rützel](bernd-rutzel-68842.md) | SPD | Bundestag | 248 - Main-Spessart | 5 |  |  |
+| [Bernd Schattner](bernd-schattner-68848.md) | AfD | Bundestag | 210 - Südpfalz | 5 | 1 | 2 |
+| [Bernd Schuhmann](bernd-schuhmann-68879.md) | AfD | Bundestag | 249 - Schweinfurt | 5 | 3 | 1 |
+| [Bettina Hagedorn](bettina-hagedorn-68571.md) | SPD | Bundestag | 9 - Ostholstein - Stormarn-Nord | 5 |  |  |
+| [Bettina Lugk](bettina-lugk-68716.md) | SPD | Bundestag | 149 - Märkischer Kreis II | 5 |  |  |
+| [Birgit Bessin](birgit-bessin-68420.md) | AfD | Bundestag | 65 - Elbe-Elster - Oberspreewald-Lausitz | 5 | 2 | 4 |
+| [Björn Simon](bjorn-simon-68900.md) | CDU/CSU | Bundestag | 184 - Offenbach | 5 |  |  |
+| [Bodo Ramelow](bodo-ramelow-68810.md) | Die Linke | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 5 |  | 1 |
+| [Boris Gamanov](boris-gamanov-68534.md) | AfD | Bundestag | 296 - Saarbrücken | 5 | 5 | 1 |
+| [Boris Mijatović](boris-mijatovic-68746.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 167 - Kassel | 5 |  |  |
+| [Boris Pistorius](boris-pistorius-68794.md) | SPD | Bundestag | 42 - Stadt Hannover II | 5 |  |  |
+| [Britta Haßelmann](britta-hasselmann-68582.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 131 - Bielefeld - Gütersloh II | 5 |  |  |
+| [Cansın Köktürk](cansin-kokturk-68680.md) | Die Linke | Bundestag | 139 - Bochum I | 5 | 2 |  |
+| [Cansu Özdemir](cansu-ozdemir-69003.md) | Die Linke | Bundestag |  | 5 |  |  |
+| [Caren Lay](caren-lay-68696.md) | Die Linke | Bundestag | 155 - Bautzen I | 5 |  |  |
+| [Carina Schießl](carina-schiessl-68856.md) | AfD | Bundestag | 232 - Regensburg | 5 | 1 | 1 |
+| [Carl-Philipp Sassenrath](carl-philipp-sassenrath-68847.md) | CDU/CSU | Bundestag | 107 - Neuss I | 5 |  |  |
+| [Carmen Wegge](carmen-wegge-68966.md) | SPD | Bundestag | 223 - Starnberg - Landsberg am Lech | 5 |  |  |
+| [Carolin Bachmann](carolin-bachmann-68398.md) | AfD | Bundestag | 160 - Mittelsachsen | 5 | 1 |  |
+| [Carolin Wagner](carolin-wagner-68959.md) | SPD | Bundestag | 232 - Regensburg | 5 |  |  |
+| [Caroline Bosbach](caroline-bosbach-68440.md) | CDU/CSU | Bundestag | 99 - Rheinisch-Bergischer Kreis | 5 |  |  |
+| [Carsten Becker](carsten-becker-68413.md) | AfD | Bundestag | 297 - Saarlouis | 5 | 3 |  |
+| [Carsten Brodesser](carsten-brodesser-68453.md) | CDU/CSU | Bundestag | 98 - Oberbergischer Kreis | 5 | 1 |  |
+| [Carsten Körber](carsten-korber-68684.md) | CDU/CSU | Bundestag | 164 - Zwickau | 5 |  |  |
+| [Carsten Linnemann](carsten-linnemann-68708.md) | CDU/CSU | Bundestag | 136 - Paderborn | 5 |  |  |
+| [Carsten Müller](carsten-muller-68756.md) | CDU/CSU | Bundestag | 50 - Braunschweig | 5 |  |  |
+| [Carsten Schneider](carsten-schneider-69014.md) | SPD | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 5 |  |  |
+| [Carsten Träger](carsten-trager-68939.md) | SPD | Bundestag | 242 - Fürth | 2 |  |  |
+| [Catarina dos Santos-Wintz](catarina-dos-santos-wintz-68846.md) | CDU/CSU | Bundestag | 87 - Aachen II | 5 |  |  |
+| [Cem Ince](cem-ince-68618.md) | Die Linke | Bundestag | 49 - Salzgitter - Wolfenbüttel | 5 | 1 | 3 |
+| [Chantal Kopf](chantal-kopf-68663.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 281 - Freiburg | 5 |  |  |
+| [Charlotte Neuhäuser](charlotte-neuhauser-68767.md) | Die Linke | Bundestag | 136 - Paderborn | 5 | 1 |  |
+| [Christian Douglas](christian-douglas-68488.md) | AfD | Bundestag | 180 - Main-Taunus | 5 | 2 |  |
+| [Christian Görke](christian-gorke-68564.md) | Die Linke | Bundestag | 64 - Cottbus - Spree-Neiße | 5 | 2 |  |
+| [Christian Haase](christian-haase-68569.md) | CDU/CSU | Bundestag | 135 - Höxter - Gütersloh III - Lippe II | 5 | 1 |  |
+| [Christian Hirte](christian-hirte-68605.md) | CDU/CSU | Bundestag | 189 - Eisenach - Wartburgkreis - Unstrut-Hainich-Kreis | 5 | 1 |  |
+| [Christian Moser](christian-moser-68752.md) | CDU/CSU | Bundestag | 213 - Freising | 5 | 1 |  |
+| [Christian Reck](christian-reck-68812.md) | AfD | Bundestag | 154 - Meißen | 5 | 2 |  |
+| [Christian von Stetten](christian-von-stetten-68917.md) | CDU/CSU | Bundestag | 268 - Schwäbisch Hall - Hohenlohe | 5 |  |  |
+| [Christian Wirth](christian-wirth-68984.md) | AfD | Bundestag |  | 5 |  | 2 |
+| [Christian Zaum](christian-zaum-68990.md) | AfD | Bundestag | 147 - Siegen-Wittgenstein | 5 | 2 | 2 |
+| [Christiane Schenderlein](christiane-schenderlein-68852.md) | CDU/CSU | Bundestag | 150 - Nordsachsen | 5 |  |  |
+| [Christin Willnat](christin-willnat-68978.md) | Die Linke | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 5 |  | 1 |
+| [Christina Baum](christina-baum-68409.md) | AfD | Bundestag | 68 - Harz | 5 | 4 | 2 |
+| [Christina Stumpp](christina-stumpp-68924.md) | CDU/CSU | Bundestag | 264 - Waiblingen | 5 |  |  |
+| [Christoph Birghan](christoph-birghan-68427.md) | AfD | Bundestag | 224 - Traunstein | 5 | 7 | 3 |
+| [Christoph de Vries](christoph-de-vries-68953.md) | CDU/CSU | Bundestag | 18 - Hamburg-Mitte | 5 | 1 |  |
+| [Christoph Frauenpreiß](christoph-frauenpreiss-68527.md) | CDU/CSU | Bundestag | 29 - Cuxhaven - Stade II | 5 |  |  |
+| [Christoph Grimm](christoph-grimm-68557.md) | AfD | Bundestag | 13 - Ludwigslust-Parchim II - Nordwestmecklenburg II - Landkreis Rostock I | 5 | 1 |  |
 | [Christoph Naser](christoph-naser-70562.md) | CDU/CSU | Bundestag | 290 - Tübingen | 3 |  |  |
-| [Christoph Ploß](christoph-ploss-68795.md) | CDU/CSU | Bundestag | 21 - Hamburg-Nord | 4 |  |  |
-| [Christoph Schmid](christoph-schmid-68859.md) | SPD | Bundestag | 253 - Donau-Ries | 4 |  |  |
-| [Christopher Drößler](christopher-drossler-68491.md) | AfD | Bundestag | 188 - Eichsfeld - Nordhausen - Kyffhäuserkreis | 4 |  |  |
-| [Christos Pantazis](christos-pantazis-68782.md) | SPD | Bundestag | 50 - Braunschweig | 4 |  |  |
-| [Clara Bünger](clara-bunger-68465.md) | Die Linke | Bundestag | 159 - Dresden II - Bautzen II | 4 |  |  |
-| [Claudia Moll](claudia-moll-68750.md) | SPD | Bundestag | 87 - Aachen II | 4 |  |  |
-| [Claudia Müller](claudia-muller-68757.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 15 - Vorpommern-Rügen - Vorpommern-Greifswald I | 4 |  |  |
-| [Claudia Roth](claudia-roth-68829.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 251 - Augsburg-Stadt | 4 |  |  |
-| [Claudia Weiss](claudia-weiss-68970.md) | AfD | Bundestag | 69 - Magdeburg | 4 |  |  |
-| [Corinna Rüffer](corinna-ruffer-68841.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 202 - Trier | 4 |  |  |
-| [Cornell-Anette Babendererde](cornell-anette-babendererde-68397.md) | CDU/CSU | Bundestag | 36 - Harburg | 4 |  |  |
-| [Dagmar Schmidt](dagmar-schmidt-68861.md) | SPD | Bundestag | 171 - Lahn-Dill | 4 |  |  |
-| [Daniel Baldy](daniel-baldy-68401.md) | SPD | Bundestag | 204 - Mainz | 4 |  |  |
-| [Daniel Bettermann](daniel-bettermann-68421.md) | SPD | Bundestag | 167 - Kassel | 4 |  |  |
-| [Daniel Kölbl](daniel-kolbl-68681.md) | CDU/CSU | Bundestag | 7 - Pinneberg | 4 |  |  |
-| [Daniel Rinkert](daniel-rinkert-68825.md) | SPD | Bundestag | 107 - Neuss I | 4 |  |  |
-| [Daniel Walter](daniel-walter-68964.md) | SPD | Bundestag | 89 - Düren | 4 |  |  |
-| [Daniel Zerbin](daniel-zerbin-68991.md) | AfD | Bundestag | 140 - Herne - Bochum II | 4 |  |  |
-| [Daniela Ludwig](daniela-ludwig-68714.md) | CDU/CSU | Bundestag | 221 - Rosenheim | 4 |  |  |
-| [Daniela Rump](daniela-rump-68836.md) | SPD | Bundestag | 48 - Hildesheim | 4 |  |  |
-| [Danny Meiners](danny-meiners-68733.md) | AfD | Bundestag | 31 - Mittelems | 4 |  |  |
-| [Dario Seifert](dario-seifert-68895.md) | AfD | Bundestag | 15 - Vorpommern-Rügen - Vorpommern-Greifswald I | 4 |  |  |
-| [David Gregosz](david-gregosz-68555.md) | CDU/CSU | Bundestag | 188 - Eichsfeld - Nordhausen - Kyffhäuserkreis | 4 |  |  |
+| [Christoph Ploß](christoph-ploss-68795.md) | CDU/CSU | Bundestag | 21 - Hamburg-Nord | 5 |  |  |
+| [Christoph Schmid](christoph-schmid-68859.md) | SPD | Bundestag | 253 - Donau-Ries | 5 |  |  |
+| [Christopher Drößler](christopher-drossler-68491.md) | AfD | Bundestag | 188 - Eichsfeld - Nordhausen - Kyffhäuserkreis | 5 |  |  |
+| [Christos Pantazis](christos-pantazis-68782.md) | SPD | Bundestag | 50 - Braunschweig | 5 | 1 |  |
+| [Clara Bünger](clara-bunger-68465.md) | Die Linke | Bundestag | 159 - Dresden II - Bautzen II | 5 | 1 | 1 |
+| [Claudia Moll](claudia-moll-68750.md) | SPD | Bundestag | 87 - Aachen II | 5 | 1 |  |
+| [Claudia Müller](claudia-muller-68757.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 15 - Vorpommern-Rügen - Vorpommern-Greifswald I | 5 |  |  |
+| [Claudia Roth](claudia-roth-68829.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 251 - Augsburg-Stadt | 5 | 1 |  |
+| [Claudia Weiss](claudia-weiss-68970.md) | AfD | Bundestag | 69 - Magdeburg | 5 | 1 | 3 |
+| [Corinna Rüffer](corinna-ruffer-68841.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 202 - Trier | 5 | 1 |  |
+| [Cornell-Anette Babendererde](cornell-anette-babendererde-68397.md) | CDU/CSU | Bundestag | 36 - Harburg | 5 | 1 |  |
+| [Dagmar Schmidt](dagmar-schmidt-68861.md) | SPD | Bundestag | 171 - Lahn-Dill | 5 | 1 |  |
+| [Daniel Baldy](daniel-baldy-68401.md) | SPD | Bundestag | 204 - Mainz | 5 |  |  |
+| [Daniel Bettermann](daniel-bettermann-68421.md) | SPD | Bundestag | 167 - Kassel | 5 |  |  |
+| [Daniel Kölbl](daniel-kolbl-68681.md) | CDU/CSU | Bundestag | 7 - Pinneberg | 5 |  |  |
+| [Daniel Rinkert](daniel-rinkert-68825.md) | SPD | Bundestag | 107 - Neuss I | 5 | 1 |  |
+| [Daniel Walter](daniel-walter-68964.md) | SPD | Bundestag | 89 - Düren | 5 |  |  |
+| [Daniel Zerbin](daniel-zerbin-68991.md) | AfD | Bundestag | 140 - Herne - Bochum II | 5 | 3 | 1 |
+| [Daniela Ludwig](daniela-ludwig-68714.md) | CDU/CSU | Bundestag | 221 - Rosenheim | 5 | 1 |  |
+| [Daniela Rump](daniela-rump-68836.md) | SPD | Bundestag | 48 - Hildesheim | 5 |  |  |
+| [Danny Meiners](danny-meiners-68733.md) | AfD | Bundestag | 31 - Mittelems | 5 |  |  |
+| [Dario Seifert](dario-seifert-68895.md) | AfD | Bundestag | 15 - Vorpommern-Rügen - Vorpommern-Greifswald I | 5 |  |  |
+| [David Gregosz](david-gregosz-68555.md) | CDU/CSU | Bundestag | 188 - Eichsfeld - Nordhausen - Kyffhäuserkreis | 5 | 1 |  |
 | [David Mandrella](david-mandrella-70129.md) | SPD | Bundestag | 231 - Amberg | 3 |  |  |
-| [David Preisendanz](david-preisendanz-68800.md) | CDU/CSU | Bundestag | 261 - Esslingen | 4 |  |  |
-| [David Schliesing](david-schliesing-68858.md) | Die Linke | Bundestag | 67 - Börde - Salzlandkreis | 4 |  |  |
-| [Deborah Düring](deborah-during-68496.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 181 - Frankfurt am Main I | 4 |  |  |
-| [Denis Pauli](denis-pauli-68785.md) | AfD | Bundestag |  | 4 |  |  |
-| [Denise Loop](denise-loop-68710.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 4 |  |  |
-| [Dennis Rohde](dennis-rohde-68826.md) | SPD | Bundestag | 27 - Oldenburg - Ammerland | 4 |  |  |
-| [Derya Türk-Nachbaur](derya-turk-nachbaur-68941.md) | SPD | Bundestag | 286 - Schwarzwald-Baar | 4 |  |  |
-| [Desiree Becker](desiree-becker-68414.md) | Die Linke | Bundestag | 172 - Gießen | 4 |  |  |
-| [Detlef Seif](detlef-seif-68894.md) | CDU/CSU | Bundestag | 91 - Euskirchen - Rhein-Erft-Kreis II | 4 |  |  |
-| [Diana Herbstreuth](diana-herbstreuth-68593.md) | CDU/CSU | Bundestag | 194 - Saalfeld-Rudolstadt - Saale-Holzland-Kreis - Saale-Orla-Kreis | 4 |  |  |
-| [Diana Zimmer](diana-zimmer-68997.md) | AfD | Bundestag | 279 - Pforzheim | 4 |  |  |
-| [Dieter Stier](dieter-stier-68918.md) | CDU/CSU | Bundestag | 72 - Burgenland - Saalekreis | 4 |  |  |
-| [Dietmar Bartsch](dietmar-bartsch-68406.md) | Die Linke | Bundestag | 14 - Rostock - Landkreis Rostock II | 4 |  |  |
-| [Dirk Brandes](dirk-brandes-68445.md) | AfD | Bundestag | 43 - Hannover-Land I | 4 |  |  |
-| [Dirk Vöpel](dirk-vopel-68955.md) | SPD | Bundestag | 116 - Oberhausen - Wesel III | 4 |  |  |
-| [Dirk Wiese](dirk-wiese-68977.md) | SPD | Bundestag | 146 - Hochsauerlandkreis | 4 |  |  |
-| [Donata Vogtschmidt](donata-vogtschmidt-68950.md) | Die Linke | Bundestag | 188 - Eichsfeld - Nordhausen - Kyffhäuserkreis | 4 |  |  |
-| [Doris Achelwilm](doris-achelwilm-68378.md) | Die Linke | Bundestag | 54 - Bremen I | 4 |  |  |
-| [Dorothee Bär](dorothee-bar-68460.md) | CDU/CSU | Bundestag | 247 - Bad Kissingen | 4 |  |  |
-| [Dunja Kreiser](dunja-kreiser-68672.md) | SPD | Bundestag | 49 - Salzgitter - Wolfenbüttel | 4 |  |  |
-| [Edgar Naujok](edgar-naujok-68766.md) | AfD | Bundestag | 153 - Leipzig-Land | 4 |  |  |
-| [Elisabeth Kaiser](elisabeth-kaiser-68630.md) | SPD | Bundestag | 193 - Gera - Greiz - Altenburger Land | 4 |  |  |
-| [Elisabeth Winkelmeier-Becker](elisabeth-winkelmeier-becker-68981.md) | CDU/CSU | Bundestag | 96 - Rhein-Sieg-Kreis I | 4 |  |  |
-| [Ellen Demuth](ellen-demuth-68478.md) | CDU/CSU | Bundestag | 196 - Neuwied | 4 |  |  |
-| [Emmi Zeulner](emmi-zeulner-68993.md) | CDU/CSU | Bundestag | 239 - Kulmbach | 4 |  |  |
-| [Enrico Komning](enrico-komning-68661.md) | AfD | Bundestag | 16 - Mecklenburgische Seenplatte I - Vorpommern-Greifswald II | 4 |  |  |
-| [Erhard Brucker](erhard-brucker-68455.md) | AfD | Bundestag | 228 - Passau | 4 |  |  |
-| [Esra Limbacher](esra-limbacher-68704.md) | SPD | Bundestag | 299 - Homburg | 4 |  |  |
-| [Esther Dilcher](esther-dilcher-68482.md) | SPD | Bundestag | 166 - Waldeck | 4 |  |  |
-| [Evelyn Schötz](evelyn-schotz-68892.md) | Die Linke | Bundestag | 245 - Roth | 4 |  |  |
-| [Fabian Fahl](fabian-fahl-68515.md) | Die Linke | Bundestag | 86 - Aachen I | 4 |  |  |
-| [Fabian Gramling](fabian-gramling-68552.md) | CDU/CSU | Bundestag | 266 - Neckar-Zaber | 4 |  |  |
-| [Fabian Jacobi](fabian-jacobi-68619.md) | AfD | Bundestag | 92 - Köln I | 4 |  |  |
-| [Falko Droßmann](falko-drossmann-68489.md) | SPD | Bundestag | 18 - Hamburg-Mitte | 4 |  |  |
-| [Felix Banaszak](felix-banaszak-68403.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 115 - Duisburg II | 4 |  |  |
-| [Felix Döring](felix-doring-68494.md) | SPD | Bundestag | 172 - Gießen | 4 |  |  |
-| [Felix Schreiner](felix-schreiner-68875.md) | CDU/CSU | Bundestag | 288 - Waldshut | 4 |  |  |
-| [Ferat Koçak](ferat-kocak-68667.md) | Die Linke | Bundestag | 81 - Berlin-Neukölln | 4 |  |  |
-| [Filiz Polat](filiz-polat-68798.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 38 - Osnabrück-Land | 4 |  |  |
-| [Florian Bilic](florian-bilic-68426.md) | CDU/CSU | Bundestag | 209 - Pirmasens | 4 |  |  |
-| [Florian Dorn](florian-dorn-68487.md) | CDU/CSU | Bundestag | 255 - Memmingen - Unterallgäu | 4 |  |  |
-| [Florian Hahn](florian-hahn-68572.md) | CDU/CSU | Bundestag | 220 - München-Land | 4 |  |  |
-| [Florian Müller](florian-muller-68758.md) | CDU/CSU | Bundestag | 148 - Olpe - Märkischer Kreis I | 4 |  |  |
-| [Florian Oest](florian-oest-68774.md) | CDU/CSU | Bundestag | 156 - Görlitz | 4 |  |  |
-| [Florian Oßner](florian-ossner-68781.md) | CDU/CSU | Bundestag | 227 - Landshut | 4 |  |  |
+| [David Preisendanz](david-preisendanz-68800.md) | CDU/CSU | Bundestag | 261 - Esslingen | 5 | 1 |  |
+| [David Schliesing](david-schliesing-68858.md) | Die Linke | Bundestag | 67 - Börde - Salzlandkreis | 5 | 1 | 1 |
+| [Deborah Düring](deborah-during-68496.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 181 - Frankfurt am Main I | 5 |  |  |
+| [Denis Pauli](denis-pauli-68785.md) | AfD | Bundestag |  | 5 |  |  |
+| [Denise Loop](denise-loop-68710.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 5 | 2 | 3 |
+| [Dennis Rohde](dennis-rohde-68826.md) | SPD | Bundestag | 27 - Oldenburg - Ammerland | 5 |  |  |
+| [Derya Türk-Nachbaur](derya-turk-nachbaur-68941.md) | SPD | Bundestag | 286 - Schwarzwald-Baar | 5 | 1 |  |
+| [Desiree Becker](desiree-becker-68414.md) | Die Linke | Bundestag | 172 - Gießen | 5 | 1 | 1 |
+| [Detlef Seif](detlef-seif-68894.md) | CDU/CSU | Bundestag | 91 - Euskirchen - Rhein-Erft-Kreis II | 5 |  |  |
+| [Diana Herbstreuth](diana-herbstreuth-68593.md) | CDU/CSU | Bundestag | 194 - Saalfeld-Rudolstadt - Saale-Holzland-Kreis - Saale-Orla-Kreis | 5 |  |  |
+| [Diana Zimmer](diana-zimmer-68997.md) | AfD | Bundestag | 279 - Pforzheim | 5 | 1 |  |
+| [Dieter Stier](dieter-stier-68918.md) | CDU/CSU | Bundestag | 72 - Burgenland - Saalekreis | 5 |  |  |
+| [Dietmar Bartsch](dietmar-bartsch-68406.md) | Die Linke | Bundestag | 14 - Rostock - Landkreis Rostock II | 5 | 2 |  |
+| [Dirk Brandes](dirk-brandes-68445.md) | AfD | Bundestag | 43 - Hannover-Land I | 5 | 1 |  |
+| [Dirk Vöpel](dirk-vopel-68955.md) | SPD | Bundestag | 116 - Oberhausen - Wesel III | 5 |  |  |
+| [Dirk Wiese](dirk-wiese-68977.md) | SPD | Bundestag | 146 - Hochsauerlandkreis | 5 |  |  |
+| [Donata Vogtschmidt](donata-vogtschmidt-68950.md) | Die Linke | Bundestag | 188 - Eichsfeld - Nordhausen - Kyffhäuserkreis | 5 | 1 | 2 |
+| [Doris Achelwilm](doris-achelwilm-68378.md) | Die Linke | Bundestag | 54 - Bremen I | 5 | 2 | 2 |
+| [Dorothee Bär](dorothee-bar-68460.md) | CDU/CSU | Bundestag | 247 - Bad Kissingen | 5 |  |  |
+| [Dunja Kreiser](dunja-kreiser-68672.md) | SPD | Bundestag | 49 - Salzgitter - Wolfenbüttel | 5 |  |  |
+| [Edgar Naujok](edgar-naujok-68766.md) | AfD | Bundestag | 153 - Leipzig-Land | 5 | 3 | 2 |
+| [Elisabeth Kaiser](elisabeth-kaiser-68630.md) | SPD | Bundestag | 193 - Gera - Greiz - Altenburger Land | 5 |  |  |
+| [Elisabeth Winkelmeier-Becker](elisabeth-winkelmeier-becker-68981.md) | CDU/CSU | Bundestag | 96 - Rhein-Sieg-Kreis I | 5 | 1 |  |
+| [Ellen Demuth](ellen-demuth-68478.md) | CDU/CSU | Bundestag | 196 - Neuwied | 5 |  |  |
+| [Emmi Zeulner](emmi-zeulner-68993.md) | CDU/CSU | Bundestag | 239 - Kulmbach | 5 | 1 |  |
+| [Enrico Komning](enrico-komning-68661.md) | AfD | Bundestag | 16 - Mecklenburgische Seenplatte I - Vorpommern-Greifswald II | 5 |  |  |
+| [Erhard Brucker](erhard-brucker-68455.md) | AfD | Bundestag | 228 - Passau | 5 | 6 | 1 |
+| [Esra Limbacher](esra-limbacher-68704.md) | SPD | Bundestag | 299 - Homburg | 5 |  |  |
+| [Esther Dilcher](esther-dilcher-68482.md) | SPD | Bundestag | 166 - Waldeck | 5 |  |  |
+| [Evelyn Schötz](evelyn-schotz-68892.md) | Die Linke | Bundestag | 245 - Roth | 5 | 1 |  |
+| [Fabian Fahl](fabian-fahl-68515.md) | Die Linke | Bundestag | 86 - Aachen I | 5 |  |  |
+| [Fabian Gramling](fabian-gramling-68552.md) | CDU/CSU | Bundestag | 266 - Neckar-Zaber | 5 |  |  |
+| [Fabian Jacobi](fabian-jacobi-68619.md) | AfD | Bundestag | 92 - Köln I | 5 | 2 |  |
+| [Falko Droßmann](falko-drossmann-68489.md) | SPD | Bundestag | 18 - Hamburg-Mitte | 5 |  |  |
+| [Felix Banaszak](felix-banaszak-68403.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 115 - Duisburg II | 5 |  |  |
+| [Felix Döring](felix-doring-68494.md) | SPD | Bundestag | 172 - Gießen | 5 | 1 |  |
+| [Felix Schreiner](felix-schreiner-68875.md) | CDU/CSU | Bundestag | 288 - Waldshut | 5 |  |  |
+| [Ferat Koçak](ferat-kocak-68667.md) | Die Linke | Bundestag | 81 - Berlin-Neukölln | 5 |  | 1 |
+| [Filiz Polat](filiz-polat-68798.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 38 - Osnabrück-Land | 5 | 2 | 1 |
+| [Florian Bilic](florian-bilic-68426.md) | CDU/CSU | Bundestag | 209 - Pirmasens | 5 |  |  |
+| [Florian Dorn](florian-dorn-68487.md) | CDU/CSU | Bundestag | 255 - Memmingen - Unterallgäu | 5 |  |  |
+| [Florian Hahn](florian-hahn-68572.md) | CDU/CSU | Bundestag | 220 - München-Land | 5 |  |  |
+| [Florian Müller](florian-muller-68758.md) | CDU/CSU | Bundestag | 148 - Olpe - Märkischer Kreis I | 5 |  |  |
+| [Florian Oest](florian-oest-68774.md) | CDU/CSU | Bundestag | 156 - Görlitz | 5 |  |  |
+| [Florian Oßner](florian-ossner-68781.md) | CDU/CSU | Bundestag | 227 - Landshut | 5 |  |  |
 | [Frank Junge](frank-junge-68626.md) | SPD | Bundestag | 13 - Ludwigslust-Parchim II - Nordwestmecklenburg II - Landkreis Rostock I | 2 |  |  |
-| [Frank Schwabe](frank-schwabe-68883.md) | SPD | Bundestag | 120 - Recklinghausen I | 4 |  |  |
-| [Franziska Brantner](franziska-brantner-68448.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 274 - Heidelberg | 4 |  |  |
-| [Franziska Hoppermann](franziska-hoppermann-68611.md) | CDU/CSU | Bundestag | 22 - Hamburg-Wandsbek | 4 |  |  |
-| [Franziska Kersten](franziska-kersten-68641.md) | SPD | Bundestag | 67 - Börde - Salzlandkreis | 4 |  |  |
-| [Frauke Heiligenstadt](frauke-heiligenstadt-68585.md) | SPD | Bundestag | 52 - Goslar - Northeim - Göttingen II | 4 |  |  |
-| [Frederik Bouffier](frederik-bouffier-68442.md) | CDU/CSU | Bundestag | 172 - Gießen | 4 |  |  |
-| [Friedrich Merz](friedrich-merz-68737.md) | CDU/CSU | Bundestag | 146 - Hochsauerlandkreis | 4 |  |  |
-| [Fritz Güntzler](fritz-guntzler-68567.md) | CDU/CSU | Bundestag | 53 - Göttingen I | 4 |  |  |
-| [Gabriela Heinrich](gabriela-heinrich-68586.md) | SPD | Bundestag | 243 - Nürnberg-Nord | 4 |  |  |
-| [Georg Günther](georg-gunther-68566.md) | CDU/CSU | Bundestag | 15 - Vorpommern-Rügen - Vorpommern-Greifswald I | 4 |  |  |
-| [Georg Kippels](georg-kippels-68647.md) | CDU/CSU | Bundestag | 90 - Rhein-Erft-Kreis I | 4 |  |  |
-| [Georg Schroeter](georg-schroeter-68877.md) | AfD | Bundestag | 144 - Hamm - Unna II | 4 |  |  |
-| [Gereon Bollmann](gereon-bollmann-68437.md) | AfD | Bundestag | 4 - Rendsburg-Eckernförde | 4 |  |  |
-| [Gerhard Trabert](gerhard-trabert-68936.md) | Die Linke | Bundestag | 204 - Mainz | 4 |  |  |
-| [Gerold Otten](gerold-otten-68780.md) | AfD | Bundestag | 220 - München-Land | 4 |  |  |
-| [Gerrit Huy](gerrit-huy-68616.md) | AfD | Bundestag | 225 - Weilheim | 4 |  |  |
-| [Gitta Connemann](gitta-connemann-68471.md) | CDU/CSU | Bundestag | 25 - Unterems | 4 |  |  |
-| [Gökay Akbulut](gokay-akbulut-68381.md) | Die Linke | Bundestag | 275 - Mannheim | 4 |  |  |
-| [Gottfried Curio](gottfried-curio-68474.md) | AfD | Bundestag | 84 - Berlin-Marzahn-Hellersdorf | 4 |  |  |
-| [Götz Frömming](gotz-fromming-68531.md) | AfD | Bundestag | 56 - Prignitz - Ostprignitz-Ruppin - Havelland I | 4 |  |  |
-| [Gregor Gysi](gregor-gysi-68562.md) | Die Linke | Bundestag | 83 - Berlin-Treptow-Köpenick | 4 |  |  |
-| [Günter Baumgartner](gunter-baumgartner-68411.md) | CDU/CSU | Bundestag | 229 - Rottal-Inn | 4 |  |  |
-| [Günter Krings](gunter-krings-68675.md) | CDU/CSU | Bundestag | 108 - Mönchengladbach | 4 |  |  |
-| [Gunther Krichbaum](gunther-krichbaum-68673.md) | CDU/CSU | Bundestag | 279 - Pforzheim | 4 |  |  |
-| [Hakan Demir](hakan-demir-68477.md) | SPD | Bundestag | 81 - Berlin-Neukölln | 4 |  |  |
-| [Hanna Steinmüller](hanna-steinmuller-68915.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 74 - Berlin-Mitte | 4 |  |  |
-| [Hannes Gnauck](hannes-gnauck-68548.md) | AfD | Bundestag | 57 - Uckermark - Barnim I | 4 |  |  |
-| [Hans Koller](hans-koller-68660.md) | CDU/CSU | Bundestag | 228 - Passau | 4 |  |  |
-| [Hans Theiss](hans-theiss-68931.md) | CDU/CSU | Bundestag | 216 - München-Nord | 4 |  |  |
-| [Hans-Jürgen Goßner](hans-jurgen-gossner-68551.md) | AfD | Bundestag | 263 - Göppingen | 4 |  |  |
-| [Hansjörg Durz](hansjorg-durz-68492.md) | CDU/CSU | Bundestag | 252 - Augsburg-Land | 4 |  |  |
-| [Harald Ebner](harald-ebner-68499.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 268 - Schwäbisch Hall - Hohenlohe | 4 |  |  |
-| [Harald Orthey](harald-orthey-68775.md) | CDU/CSU | Bundestag | 203 - Montabaur | 4 |  |  |
-| [Hauke Finger](hauke-finger-68524.md) | AfD | Bundestag | 113 - Krefeld II - Wesel II | 4 |  |  |
-| [Heidi Reichinnek](heidi-reichinnek-68819.md) | Die Linke | Bundestag | 39 - Stadt Osnabrück | 4 |  |  |
-| [Heike Heubach](heike-heubach-68598.md) | SPD | Bundestag | 252 - Augsburg-Land | 4 |  |  |
-| [Heiko Hain](heiko-hain-68574.md) | CDU/CSU | Bundestag | 238 - Hof | 4 |  |  |
-| [Heinrich Koch](heinrich-koch-68658.md) | AfD | Bundestag | 275 - Mannheim | 4 |  |  |
-| [Helge Limburg](helge-limburg-68705.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 46 - Hameln-Pyrmont - Holzminden | 4 |  |  |
-| [Helge Lindh](helge-lindh-68706.md) | SPD | Bundestag | 101 - Wuppertal I | 4 |  |  |
-| [Helmut Kleebank](helmut-kleebank-68648.md) | SPD | Bundestag | 77 - Berlin-Spandau - Charlottenburg Nord | 4 |  |  |
-| [Hendrik Bollmann](hendrik-bollmann-68438.md) | SPD | Bundestag | 140 - Herne - Bochum II | 4 |  |  |
-| [Hendrik Hoppenstedt](hendrik-hoppenstedt-68610.md) | CDU/CSU | Bundestag | 43 - Hannover-Land I | 4 |  |  |
-| [Hendrik Streeck](hendrik-streeck-68923.md) | CDU/CSU | Bundestag | 95 - Bonn | 4 |  |  |
-| [Henning Rehbaum](henning-rehbaum-68814.md) | CDU/CSU | Bundestag | 129 - Warendorf | 4 |  |  |
-| [Henri Schmidt](henri-schmidt-68862.md) | CDU/CSU | Bundestag | 10 - Herzogtum Lauenburg - Stormarn-Süd | 4 |  |  |
-| [Hermann Färber](hermann-farber-68532.md) | CDU/CSU | Bundestag | 263 - Göppingen | 4 |  |  |
-| [Holger Mann](holger-mann-68722.md) | SPD | Bundestag | 151 - Leipzig I | 4 |  |  |
-| [Hubertus Heil](hubertus-heil-68584.md) | SPD | Bundestag | 45 - Gifhorn - Peine | 4 |  |  |
-| [Hülya Düber](hulya-duber-68495.md) | CDU/CSU | Bundestag | 250 - Würzburg | 4 |  |  |
-| [Ina Latendorf](ina-latendorf-68693.md) | Die Linke | Bundestag | 12 - Schwerin - Ludwigslust-Parchim I - Nordwestmecklenburg I | 4 |  |  |
-| [Ines Schwerdtner](ines-schwerdtner-68887.md) | Die Linke | Bundestag | 85 - Berlin-Lichtenberg | 4 |  |  |
-| [Inge Gräßle](inge-grassle-68559.md) | CDU/CSU | Bundestag | 269 - Backnang - Schwäbisch Gmünd | 4 |  |  |
-| [Ingo Hahn](ingo-hahn-68573.md) | AfD | Bundestag | 222 - Bad Tölz-Wolfratshausen - Miesbach | 4 |  |  |
-| [Ingo Vogel](ingo-vogel-68948.md) | SPD | Bundestag | 118 - Essen II | 4 |  |  |
-| [Irene Mihalic](irene-mihalic-68745.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 122 - Gelsenkirchen | 4 |  |  |
-| [Iris Nieland](iris-nieland-68769.md) | AfD | Bundestag | 209 - Pirmasens | 4 |  |  |
-| [Isabel Cademartori](isabel-cademartori-68466.md) | SPD | Bundestag | 275 - Mannheim | 4 |  |  |
-| [Isabel Mackensen-Geis](isabel-mackensen-geis-68721.md) | SPD | Bundestag | 207 - Neustadt - Speyer | 4 |  |  |
-| [Isabelle Vandre](isabelle-vandre-68945.md) | Die Linke | Bundestag | 61 - Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II | 4 |  |  |
-| [Jakob Blankenburg](jakob-blankenburg-68428.md) | SPD | Bundestag | 37 - Lüchow-Dannenberg - Lüneburg | 4 |  |  |
-| [Jamila Anna Schäfer](jamila-anna-schafer-68888.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 218 - München-Süd | 4 |  |  |
-| [Jan Dieren](jan-dieren-68480.md) | SPD | Bundestag | 113 - Krefeld II - Wesel II | 4 |  |  |
-| [Jan Feser](jan-feser-68520.md) | AfD | Bundestag | 177 - Rheingau-Taunus - Limburg | 4 |  |  |
-| [Jan Krampe](jan-krampe-68686.md) | Die Linke | Bundestag | 98 - Oberbergischer Kreis | 4 |  |  |
-| [Jan Metzler](jan-metzler-68738.md) | CDU/CSU | Bundestag | 205 - Worms | 4 |  |  |
-| [Jan Ralf Nolte](jan-ralf-nolte-68770.md) | AfD | Bundestag | 166 - Waldeck | 4 |  |  |
-| [Jan van Aken](jan-van-aken-68382.md) | Die Linke | Bundestag |  | 4 |  |  |
-| [Jan Wenzel Schmidt](jan-wenzel-schmidt-68863.md) | fraktionslos | Bundestag | 67 - Börde - Salzlandkreis | 4 |  |  |
-| [Jan-Marco Luczak](jan-marco-luczak-68713.md) | CDU/CSU | Bundestag | 80 - Berlin-Tempelhof-Schöneberg | 4 |  |  |
-| [Jan-Niclas Gesenhues](jan-niclas-gesenhues-68544.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 127 - Steinfurt III | 4 |  |  |
-| [Jan-Wilhelm Pohlmann](jan-wilhelm-pohlmann-68797.md) | CDU/CSU | Bundestag | 166 - Waldeck | 4 |  |  |
-| [Janina Böttger](janina-bottger-68462.md) | Die Linke | Bundestag | 71 - Halle | 4 |  |  |
-| [Janine Wissler](janine-wissler-68986.md) | Die Linke | Bundestag | 181 - Frankfurt am Main I | 4 |  |  |
-| [Janosch Dahmen](janosch-dahmen-68476.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 138 - Ennepe-Ruhr-Kreis II | 4 |  |  |
-| [Jasmina Hostert](jasmina-hostert-68613.md) | SPD | Bundestag | 260 - Böblingen | 4 |  |  |
-| [Jeanne Dillschneider](jeanne-dillschneider-68483.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 296 - Saarbrücken | 4 |  |  |
-| [Jens Behrens](jens-behrens-68416.md) | SPD | Bundestag | 145 - Soest | 4 |  |  |
-| [Jens Lehmann](jens-lehmann-68697.md) | CDU/CSU | Bundestag | 151 - Leipzig I | 4 |  |  |
-| [Jens Peick](jens-peick-68789.md) | SPD | Bundestag | 141 - Dortmund I | 4 |  |  |
-| [Jens Spahn](jens-spahn-68903.md) | CDU/CSU | Bundestag | 123 - Steinfurt I - Borken I | 4 |  |  |
-| [Joachim Bloch](joachim-bloch-68430.md) | AfD | Bundestag | 285 - Rottweil - Tuttlingen | 4 |  |  |
-| [Joachim Ebmeyer](joachim-ebmeyer-68498.md) | CDU/CSU | Bundestag | 132 - Herford - Minden-Lübbecke II | 4 |  |  |
-| [Jochen Haug](jochen-haug-68581.md) | AfD | Bundestag | 94 - Köln III | 4 |  |  |
-| [Johann Martel](johann-martel-68723.md) | AfD | Bundestag | 276 - Odenwald - Tauber | 4 |  |  |
-| [Johann Saathoff](johann-saathoff-68843.md) | SPD | Bundestag | 24 - Aurich - Emden | 4 |  |  |
-| [Johann Wadephul](johann-wadephul-68956.md) | CDU/CSU | Bundestag | 4 - Rendsburg-Eckernförde | 4 |  |  |
-| [Johannes Fechner](johannes-fechner-68516.md) | SPD | Bundestag | 283 - Emmendingen - Lahr | 4 |  |  |
-| [Johannes Rothenberger](johannes-rothenberger-68830.md) | CDU/CSU | Bundestag | 284 - Offenburg | 4 |  |  |
-| [Johannes Schätzl](johannes-schatzl-68890.md) | SPD | Bundestag | 228 - Passau | 4 |  |  |
-| [Johannes Schraps](johannes-schraps-68874.md) | SPD | Bundestag | 46 - Hameln-Pyrmont - Holzminden | 4 |  |  |
-| [Johannes Steiniger](johannes-steiniger-68914.md) | CDU/CSU | Bundestag | 207 - Neustadt - Speyer | 4 |  |  |
-| [Johannes Volkmann](johannes-volkmann-68951.md) | CDU/CSU | Bundestag | 171 - Lahn-Dill | 4 |  |  |
-| [Johannes Wagner](johannes-wagner-68960.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 237 - Coburg | 4 |  |  |
-| [Johannes Wiegelmann](johannes-wiegelmann-68974.md) | CDU/CSU | Bundestag | 174 - Main-Kinzig - Wetterau II - Schotten | 4 |  |  |
-| [Johannes Winkel](johannes-winkel-68980.md) | CDU/CSU | Bundestag | 106 - Düsseldorf II | 4 |  |  |
-| [Jonas Geissler](jonas-geissler-68541.md) | CDU/CSU | Bundestag | 237 - Coburg | 4 |  |  |
-| [Jörg Cezanne](jorg-cezanne-68469.md) | Die Linke | Bundestag | 183 - Groß-Gerau | 4 |  |  |
-| [Jörg Zirwes](jorg-zirwes-68999.md) | AfD | Bundestag | 199 - Mosel/Rhein-Hunsrück | 4 |  |  |
-| [Jörn König](jorn-konig-68683.md) | AfD | Bundestag | 41 - Stadt Hannover I | 4 |  |  |
-| [Jorrit Bosch](jorrit-bosch-68441.md) | Die Linke | Bundestag |  | 4 |  |  |
-| [Josef Oster](josef-oster-68777.md) | CDU/CSU | Bundestag | 198 - Koblenz | 4 |  |  |
-| [Josephine Ortleb](josephine-ortleb-68776.md) | SPD | Bundestag | 296 - Saarbrücken | 4 |  |  |
-| [Julia Klöckner](julia-klockner-68653.md) | CDU/CSU | Bundestag | 200 - Kreuznach | 4 |  |  |
-| [Julia Schneider](julia-schneider-68870.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 75 - Berlin-Pankow | 4 |  |  |
-| [Julia Verlinden](julia-verlinden-68946.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 37 - Lüchow-Dannenberg - Lüneburg | 4 |  |  |
-| [Julia-Christina Stange](julia-christina-stange-68907.md) | Die Linke | Bundestag | 205 - Worms | 4 |  |  |
-| [Julian Joswig](julian-joswig-68624.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 199 - Mosel/Rhein-Hunsrück | 4 |  |  |
-| [Julian Schmidt](julian-schmidt-68864.md) | AfD | Bundestag | 170 - Marburg | 4 |  |  |
-| [Jürgen Coße](jurgen-cosse-68473.md) | SPD | Bundestag | 127 - Steinfurt III | 4 |  |  |
-| [Jürgen Hardt](jurgen-hardt-68578.md) | CDU/CSU | Bundestag | 102 - Solingen - Remscheid - Wuppertal II | 4 |  |  |
-| [Jürgen Kögel](jurgen-kogel-68678.md) | AfD | Bundestag | 267 - Heilbronn | 4 |  |  |
-| [Kai Whittaker](kai-whittaker-68973.md) | CDU/CSU | Bundestag | 273 - Rastatt | 4 |  |  |
-| [Karl Bär](karl-bar-68461.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 222 - Bad Tölz-Wolfratshausen - Miesbach | 4 |  |  |
-| [Karl Lauterbach](karl-lauterbach-68695.md) | SPD | Bundestag | 100 - Leverkusen - Köln IV | 4 |  |  |
-| [Karoline Otte](karoline-otte-68779.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 52 - Goslar - Northeim - Göttingen II | 4 |  |  |
-| [Karsten Hilse](karsten-hilse-68604.md) | AfD | Bundestag | 155 - Bautzen I | 4 |  |  |
-| [Kassem Taher Saleh](kassem-taher-saleh-68844.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 158 - Dresden I | 4 |  |  |
-| [Katalin Gennburg](katalin-gennburg-68542.md) | Die Linke | Bundestag | 84 - Berlin-Marzahn-Hellersdorf | 4 |  |  |
-| [Katharina Beck](katharina-beck-68412.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 21 - Hamburg-Nord | 4 |  |  |
-| [Katharina Dröge](katharina-droge-68490.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 94 - Köln III | 4 |  |  |
-| [Kathrin Gebel](kathrin-gebel-68538.md) | Die Linke | Bundestag | 128 - Münster | 4 |  |  |
-| [Kathrin Michel](kathrin-michel-68741.md) | SPD | Bundestag | 155 - Bautzen I | 4 |  |  |
-| [Katja Mast](katja-mast-68725.md) | SPD | Bundestag | 279 - Pforzheim | 4 |  |  |
-| [Katja Strauss-Köster](katja-strauss-koster-68921.md) | CDU/CSU | Bundestag | 138 - Ennepe-Ruhr-Kreis II | 4 |  |  |
-| [Katrin Fey](katrin-fey-68522.md) | Die Linke | Bundestag | 147 - Siegen-Wittgenstein | 4 |  |  |
-| [Katrin Göring-Eckardt](katrin-goring-eckardt-68563.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 4 |  |  |
-| [Katrin Staffler](katrin-staffler-68906.md) | CDU/CSU | Bundestag | 214 - Fürstenfeldbruck | 4 |  |  |
-| [Katrin Uhlig](katrin-uhlig-68942.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 95 - Bonn | 4 |  |  |
-| [Katrin Zschau](katrin-zschau-70826.md) | SPD | Bundestag | 14 - Rostock - Landkreis Rostock II | 2 |  |  |
-| [Kay Gottschalk](kay-gottschalk-68550.md) | AfD | Bundestag | 110 - Viersen | 4 |  |  |
-| [Kay-Uwe Ziegler](kay-uwe-ziegler-68994.md) | AfD | Bundestag | 73 - Mansfeld | 4 |  |  |
-| [Kerstin Griese](kerstin-griese-68556.md) | SPD | Bundestag | 104 - Mettmann II | 4 |  |  |
-| [Kerstin Przygodda](kerstin-przygodda-68802.md) | AfD | Bundestag | 11 - Lübeck | 4 |  |  |
-| [Kerstin Radomski](kerstin-radomski-68807.md) | CDU/CSU | Bundestag | 113 - Krefeld II - Wesel II | 4 |  |  |
-| [Kerstin Vieregge](kerstin-vieregge-68947.md) | CDU/CSU | Bundestag | 134 - Lippe I | 4 |  |  |
-| [Kirsten Kappert-Gonther](kirsten-kappert-gonther-68633.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 54 - Bremen I | 4 |  |  |
-| [Klaus Mack](klaus-mack-68720.md) | CDU/CSU | Bundestag | 280 - Calw | 4 |  |  |
-| [Klaus Wiener](klaus-wiener-68976.md) | CDU/CSU | Bundestag | 103 - Mettmann I | 4 |  |  |
-| [Klaus-Peter Willsch](klaus-peter-willsch-68979.md) | CDU/CSU | Bundestag | 177 - Rheingau-Taunus - Limburg | 4 |  |  |
-| [Knut Abraham](knut-abraham-68377.md) | CDU/CSU | Bundestag | 65 - Elbe-Elster - Oberspreewald-Lausitz | 4 |  |  |
-| [Knuth Meyer-Soltau](knuth-meyer-soltau-68739.md) | AfD | Bundestag | 139 - Bochum I | 4 |  |  |
-| [Konrad Körner](konrad-korner-68685.md) | CDU/CSU | Bundestag | 241 - Erlangen | 4 |  |  |
-| [Konstantin von Notz](konstantin-von-notz-68771.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 10 - Herzogtum Lauenburg - Stormarn-Süd | 4 |  |  |
-| [Kurt Klaus Kleinschmidt](kurt-klaus-kleinschmidt-68650.md) | AfD | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 4 |  |  |
-| [Lamya Kaddor](lamya-kaddor-68629.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 114 - Duisburg I | 4 |  |  |
-| [Lars Castellucci](lars-castellucci-68468.md) | SPD | Bundestag | 277 - Rhein-Neckar | 4 |  |  |
-| [Lars Ehm](lars-ehm-68503.md) | CDU/CSU | Bundestag | 121 - Recklinghausen II | 4 |  |  |
-| [Lars Haise](lars-haise-68575.md) | AfD | Bundestag | 264 - Waiblingen | 4 |  |  |
-| [Lars Klingbeil](lars-klingbeil-68651.md) | SPD | Bundestag | 35 - Rotenburg I - Heidekreis | 4 |  |  |
-| [Lars Rohwer](lars-rohwer-68827.md) | CDU/CSU | Bundestag | 159 - Dresden II - Bautzen II | 4 |  |  |
-| [Lars Schieske](lars-schieske-68855.md) | AfD | Bundestag | 64 - Cottbus - Spree-Neiße | 4 |  |  |
-| [Lea Reisner](lea-reisner-68821.md) | Die Linke | Bundestag | 93 - Köln II | 4 |  |  |
-| [Leif Bodin](leif-bodin-68434.md) | CDU/CSU | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 4 |  |  |
-| [Leif-Erik Holm](leif-erik-holm-68609.md) | AfD | Bundestag | 12 - Schwerin - Ludwigslust-Parchim I - Nordwestmecklenburg I | 4 |  |  |
-| [Lena Gumnior](lena-gumnior-68560.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 34 - Osterholz - Verden | 4 |  |  |
-| [Leon Eckert](leon-eckert-68500.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 213 - Freising | 4 |  |  |
-| [Lina Seitzl](lina-seitzl-68897.md) | SPD | Bundestag | 287 - Konstanz | 4 |  |  |
-| [Linda Heitmann](linda-heitmann-68587.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 19 - Hamburg-Altona | 4 |  |  |
-| [Lisa Badum](lisa-badum-68399.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 235 - Bamberg | 4 |  |  |
-| [Lisa Paus](lisa-paus-68787.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 79 - Berlin-Charlottenburg-Wilmersdorf | 4 |  |  |
-| [Lisa Schubert](lisa-schubert-69045.md) | Die Linke | Bundestag | 106 - Düsseldorf II | 4 |  |  |
-| [Lorenz Gösta Beutin](lorenz-gosta-beutin-68422.md) | Die Linke | Bundestag | 1 - Flensburg - Schleswig | 4 |  |  |
-| [Luigi Pantisano](luigi-pantisano-68783.md) | Die Linke | Bundestag | 258 - Stuttgart I | 4 |  |  |
-| [Luise Amtsberg](luise-amtsberg-68389.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 5 - Kiel | 4 |  |  |
-| [Lukas Benner](lukas-benner-68417.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 86 - Aachen I | 4 |  |  |
-| [Lukas Krieger](lukas-krieger-68674.md) | CDU/CSU | Bundestag | 79 - Berlin-Charlottenburg-Wilmersdorf | 4 |  |  |
-| [Lukas Rehm](lukas-rehm-68815.md) | AfD | Bundestag | 215 - Ingolstadt | 4 |  |  |
-| [Luke Hoß](luke-hoss-68614.md) | Die Linke | Bundestag | 228 - Passau | 4 |  |  |
-| [Lutz Brinkmann](lutz-brinkmann-68452.md) | CDU/CSU | Bundestag | 38 - Osnabrück-Land | 4 |  |  |
-| [Macit Karaahmetoğlu](macit-karaahmetoglu-68634.md) | SPD | Bundestag | 265 - Ludwigsburg | 4 |  |  |
-| [Mahmut Özdemir](mahmut-ozdemir-69004.md) | SPD | Bundestag | 115 - Duisburg II | 4 |  |  |
-| [Maik Brückner](maik-bruckner-68458.md) | Die Linke | Bundestag | 48 - Hildesheim | 4 |  |  |
-| [Maja Wallstein](maja-wallstein-68963.md) | SPD | Bundestag | 64 - Cottbus - Spree-Neiße | 4 |  |  |
-| [Malte Kaufmann](malte-kaufmann-68636.md) | AfD | Bundestag | 274 - Heidelberg | 4 |  |  |
-| [Mandy Eißing](mandy-eissing-68505.md) | Die Linke | Bundestag | 194 - Saalfeld-Rudolstadt - Saale-Holzland-Kreis - Saale-Orla-Kreis | 4 |  |  |
-| [Manfred Schiller](manfred-schiller-68857.md) | AfD | Bundestag | 234 - Weiden | 4 |  |  |
-| [Manuel Johannes Krauthausen](manuel-johannes-krauthausen-68671.md) | AfD | Bundestag |  | 4 |  |  |
-| [Marc Bernhard](marc-bernhard-68418.md) | AfD | Bundestag | 271 - Karlsruhe-Stadt | 4 |  |  |
-| [Marc Biadacz](marc-biadacz-68424.md) | CDU/CSU | Bundestag | 260 - Böblingen | 4 |  |  |
-| [Marc Henrichmann](marc-henrichmann-68591.md) | CDU/CSU | Bundestag | 126 - Coesfeld - Steinfurt II | 4 |  |  |
-| [Marcel Bauer](marcel-bauer-68408.md) | Die Linke | Bundestag | 271 - Karlsruhe-Stadt | 4 |  |  |
-| [Marcel Emmerich](marcel-emmerich-68506.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 291 - Ulm | 4 |  |  |
-| [Marcel Queckemeyer](marcel-queckemeyer-68804.md) | AfD | Bundestag | 38 - Osnabrück-Land | 4 |  |  |
-| [Marcus Bühl](marcus-buhl-68464.md) | AfD | Bundestag | 191 - Gotha - Ilm-Kreis | 4 |  |  |
-| [Mareike Hermeier](mareike-hermeier-68594.md) | Die Linke | Bundestag | 123 - Steinfurt I - Borken I | 4 |  |  |
-| [Mareike Lotte Wulf](mareike-lotte-wulf-68988.md) | CDU/CSU | Bundestag | 46 - Hameln-Pyrmont - Holzminden | 4 |  |  |
-| [Maren Kaminski](maren-kaminski-68631.md) | Die Linke | Bundestag | 42 - Stadt Hannover II | 4 |  |  |
-| [Maria-Lena Weiss](maria-lena-weiss-68971.md) | CDU/CSU | Bundestag | 285 - Rottweil - Tuttlingen | 4 |  |  |
-| [Marja-Liisa Völlers](marja-liisa-vollers-68954.md) | SPD | Bundestag | 40 - Nienburg II - Schaumburg | 4 |  |  |
-| [Mark Helfrich](mark-helfrich-68589.md) | CDU/CSU | Bundestag | 3 - Steinburg - Dithmarschen Süd | 4 |  |  |
-| [Markus Frohnmaier](markus-frohnmaier-68530.md) | AfD | Bundestag | 260 - Böblingen | 4 |  |  |
-| [Markus Koob](markus-koob-68662.md) | CDU/CSU | Bundestag | 175 - Hochtaunus | 4 |  |  |
-| [Markus Matzerath](markus-matzerath-68727.md) | AfD | Bundestag |  | 4 |  |  |
-| [Markus Reichel](markus-reichel-68818.md) | CDU/CSU | Bundestag | 158 - Dresden I | 4 |  |  |
-| [Markus Töns](markus-tons-68940.md) | SPD | Bundestag | 122 - Gelsenkirchen | 4 |  |  |
-| [Marlene Schönberger](marlene-schonberger-68891.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 229 - Rottal-Inn | 4 |  |  |
-| [Marlon Bröhr](marlon-brohr-68457.md) | CDU/CSU | Bundestag | 199 - Mosel/Rhein-Hunsrück | 4 |  |  |
-| [Martin Erwin Renner](martin-erwin-renner-68822.md) | AfD | Bundestag | 103 - Mettmann I | 4 |  |  |
-| [Martin Gerster](martin-gerster-68543.md) | SPD | Bundestag | 292 - Biberach | 4 |  |  |
-| [Martin Hess](martin-hess-68596.md) | AfD | Bundestag | 265 - Ludwigsburg | 4 |  |  |
-| [Martin Kröber](martin-krober-68676.md) | SPD | Bundestag | 69 - Magdeburg | 4 |  |  |
-| [Martin Plum](martin-plum-68796.md) | CDU/CSU | Bundestag | 110 - Viersen | 4 |  |  |
-| [Martin Rabanus](martin-rabanus-68805.md) | SPD | Bundestag | 177 - Rheingau-Taunus - Limburg | 4 |  |  |
-| [Martin Reichardt](martin-reichardt-68816.md) | AfD | Bundestag | 72 - Burgenland - Saalekreis | 4 |  |  |
-| [Martin Sichert](martin-sichert-68898.md) | AfD | Bundestag | 26 - Friesland - Wilhelmshaven - Wittmund | 4 |  |  |
-| [Martina Englhardt-Kopf](martina-englhardt-kopf-68508.md) | CDU/CSU | Bundestag | 233 - Schwandorf | 4 |  |  |
-| [Martina Kempf](martina-kempf-68640.md) | AfD | Bundestag | 281 - Freiburg | 4 |  |  |
-| [Martina Uhr](martina-uhr-68943.md) | AfD | Bundestag | 25 - Unterems | 4 |  |  |
-| [Marvin Schulz](marvin-schulz-68880.md) | CDU/CSU | Bundestag | 76 - Berlin-Reinickendorf | 4 |  |  |
-| [Mathias Middelberg](mathias-middelberg-68742.md) | CDU/CSU | Bundestag | 39 - Stadt Osnabrück | 4 |  |  |
-| [Mathias Weiser](mathias-weiser-68968.md) | AfD | Bundestag | 165 - Vogtlandkreis | 4 |  |  |
-| [Matthias Gastel](matthias-gastel-68536.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 262 - Nürtingen | 4 |  |  |
-| [Matthias Hauer](matthias-hauer-68580.md) | CDU/CSU | Bundestag | 119 - Essen III | 4 |  |  |
-| [Matthias Helferich](matthias-helferich-68588.md) | AfD | Bundestag | 142 - Dortmund II | 4 |  |  |
-| [Matthias Hiller](matthias-hiller-68602.md) | CDU/CSU | Bundestag | 262 - Nürtingen | 4 |  |  |
-| [Matthias Miersch](matthias-miersch-68743.md) | SPD | Bundestag | 47 - Hannover-Land II | 4 |  |  |
-| [Matthias Mieves](matthias-mieves-68744.md) | SPD | Bundestag | 208 - Kaiserslautern | 4 |  |  |
-| [Matthias Moosdorf](matthias-moosdorf-68751.md) | AfD | Bundestag | 164 - Zwickau | 4 |  |  |
-| [Matthias Rentzsch](matthias-rentzsch-68823.md) | AfD | Bundestag | 159 - Dresden II - Bautzen II | 4 |  |  |
-| [Max Lucks](max-lucks-68712.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 139 - Bochum I | 4 |  |  |
-| [Maximilian Kneller](maximilian-kneller-68655.md) | AfD | Bundestag | 131 - Bielefeld - Gütersloh II | 4 |  |  |
-| [Maximilian Krah](maximilian-krah-68669.md) | AfD | Bundestag | 162 - Chemnitzer Umland - Erzgebirgskreis II | 4 |  |  |
-| [Mayra Vriesema](mayra-vriesema-69047.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag |  | 4 |  |  |
-| [Mechthild Heil](mechthild-heil-68583.md) | CDU/CSU | Bundestag | 197 - Ahrweiler | 4 |  |  |
-| [Mechthilde Wittmann](mechthilde-wittmann-68985.md) | CDU/CSU | Bundestag | 256 - Oberallgäu | 4 |  |  |
-| [Melanie Bernstein](melanie-bernstein-68419.md) | CDU/CSU | Bundestag | 8 - Segeberg - Stormarn-Mitte | 4 |  |  |
-| [Metin Hakverdi](metin-hakverdi-68576.md) | SPD | Bundestag | 23 - Hamburg-Bergedorf - Harburg | 4 |  |  |
-| [Micha Fehre](micha-fehre-68517.md) | AfD | Bundestag | 42 - Stadt Hannover II | 4 |  |  |
-| [Michael Blos](michael-blos-68431.md) | AfD | Bundestag | 283 - Emmendingen - Lahr | 4 |  |  |
-| [Michael Brand](michael-brand-68444.md) | CDU/CSU | Bundestag | 173 - Fulda | 4 |  |  |
+| [Frank Schwabe](frank-schwabe-68883.md) | SPD | Bundestag | 120 - Recklinghausen I | 5 |  |  |
+| [Franziska Brantner](franziska-brantner-68448.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 274 - Heidelberg | 5 |  |  |
+| [Franziska Hoppermann](franziska-hoppermann-68611.md) | CDU/CSU | Bundestag | 22 - Hamburg-Wandsbek | 5 | 1 |  |
+| [Franziska Kersten](franziska-kersten-68641.md) | SPD | Bundestag | 67 - Börde - Salzlandkreis | 5 | 1 |  |
+| [Frauke Heiligenstadt](frauke-heiligenstadt-68585.md) | SPD | Bundestag | 52 - Goslar - Northeim - Göttingen II | 5 | 1 |  |
+| [Frederik Bouffier](frederik-bouffier-68442.md) | CDU/CSU | Bundestag | 172 - Gießen | 5 |  |  |
+| [Friedrich Merz](friedrich-merz-68737.md) | CDU/CSU | Bundestag | 146 - Hochsauerlandkreis | 5 |  |  |
+| [Fritz Güntzler](fritz-guntzler-68567.md) | CDU/CSU | Bundestag | 53 - Göttingen I | 5 |  |  |
+| [Gabriela Heinrich](gabriela-heinrich-68586.md) | SPD | Bundestag | 243 - Nürnberg-Nord | 5 |  |  |
+| [Georg Günther](georg-gunther-68566.md) | CDU/CSU | Bundestag | 15 - Vorpommern-Rügen - Vorpommern-Greifswald I | 5 |  |  |
+| [Georg Kippels](georg-kippels-68647.md) | CDU/CSU | Bundestag | 90 - Rhein-Erft-Kreis I | 5 |  |  |
+| [Georg Schroeter](georg-schroeter-68877.md) | AfD | Bundestag | 144 - Hamm - Unna II | 5 | 4 |  |
+| [Gereon Bollmann](gereon-bollmann-68437.md) | AfD | Bundestag | 4 - Rendsburg-Eckernförde | 5 | 2 | 4 |
+| [Gerhard Trabert](gerhard-trabert-68936.md) | Die Linke | Bundestag | 204 - Mainz | 5 |  |  |
+| [Gerold Otten](gerold-otten-68780.md) | AfD | Bundestag | 220 - München-Land | 5 | 1 | 3 |
+| [Gerrit Huy](gerrit-huy-68616.md) | AfD | Bundestag | 225 - Weilheim | 5 | 1 | 1 |
+| [Gitta Connemann](gitta-connemann-68471.md) | CDU/CSU | Bundestag | 25 - Unterems | 5 |  |  |
+| [Gökay Akbulut](gokay-akbulut-68381.md) | Die Linke | Bundestag | 275 - Mannheim | 5 |  |  |
+| [Gottfried Curio](gottfried-curio-68474.md) | AfD | Bundestag | 84 - Berlin-Marzahn-Hellersdorf | 5 |  |  |
+| [Götz Frömming](gotz-fromming-68531.md) | AfD | Bundestag | 56 - Prignitz - Ostprignitz-Ruppin - Havelland I | 5 | 4 | 3 |
+| [Gregor Gysi](gregor-gysi-68562.md) | Die Linke | Bundestag | 83 - Berlin-Treptow-Köpenick | 5 |  | 1 |
+| [Günter Baumgartner](gunter-baumgartner-68411.md) | CDU/CSU | Bundestag | 229 - Rottal-Inn | 5 |  |  |
+| [Günter Krings](gunter-krings-68675.md) | CDU/CSU | Bundestag | 108 - Mönchengladbach | 5 |  |  |
+| [Gunther Krichbaum](gunther-krichbaum-68673.md) | CDU/CSU | Bundestag | 279 - Pforzheim | 5 |  |  |
+| [Hakan Demir](hakan-demir-68477.md) | SPD | Bundestag | 81 - Berlin-Neukölln | 5 |  |  |
+| [Hanna Steinmüller](hanna-steinmuller-68915.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 74 - Berlin-Mitte | 5 |  |  |
+| [Hannes Gnauck](hannes-gnauck-68548.md) | AfD | Bundestag | 57 - Uckermark - Barnim I | 5 |  |  |
+| [Hans Koller](hans-koller-68660.md) | CDU/CSU | Bundestag | 228 - Passau | 5 | 1 |  |
+| [Hans Theiss](hans-theiss-68931.md) | CDU/CSU | Bundestag | 216 - München-Nord | 5 | 1 |  |
+| [Hans-Jürgen Goßner](hans-jurgen-gossner-68551.md) | AfD | Bundestag | 263 - Göppingen | 5 | 2 |  |
+| [Hansjörg Durz](hansjorg-durz-68492.md) | CDU/CSU | Bundestag | 252 - Augsburg-Land | 5 |  |  |
+| [Harald Ebner](harald-ebner-68499.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 268 - Schwäbisch Hall - Hohenlohe | 5 |  |  |
+| [Harald Orthey](harald-orthey-68775.md) | CDU/CSU | Bundestag | 203 - Montabaur | 5 |  |  |
+| [Hauke Finger](hauke-finger-68524.md) | AfD | Bundestag | 113 - Krefeld II - Wesel II | 5 | 5 | 2 |
+| [Heidi Reichinnek](heidi-reichinnek-68819.md) | Die Linke | Bundestag | 39 - Stadt Osnabrück | 5 | 1 |  |
+| [Heike Heubach](heike-heubach-68598.md) | SPD | Bundestag | 252 - Augsburg-Land | 5 | 1 |  |
+| [Heiko Hain](heiko-hain-68574.md) | CDU/CSU | Bundestag | 238 - Hof | 5 |  |  |
+| [Heinrich Koch](heinrich-koch-68658.md) | AfD | Bundestag | 275 - Mannheim | 5 | 6 | 1 |
+| [Helge Limburg](helge-limburg-68705.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 46 - Hameln-Pyrmont - Holzminden | 5 |  | 2 |
+| [Helge Lindh](helge-lindh-68706.md) | SPD | Bundestag | 101 - Wuppertal I | 5 |  |  |
+| [Helmut Kleebank](helmut-kleebank-68648.md) | SPD | Bundestag | 77 - Berlin-Spandau - Charlottenburg Nord | 5 | 1 |  |
+| [Hendrik Bollmann](hendrik-bollmann-68438.md) | SPD | Bundestag | 140 - Herne - Bochum II | 5 | 1 |  |
+| [Hendrik Hoppenstedt](hendrik-hoppenstedt-68610.md) | CDU/CSU | Bundestag | 43 - Hannover-Land I | 5 | 1 |  |
+| [Hendrik Streeck](hendrik-streeck-68923.md) | CDU/CSU | Bundestag | 95 - Bonn | 5 |  |  |
+| [Henning Rehbaum](henning-rehbaum-68814.md) | CDU/CSU | Bundestag | 129 - Warendorf | 5 |  |  |
+| [Henri Schmidt](henri-schmidt-68862.md) | CDU/CSU | Bundestag | 10 - Herzogtum Lauenburg - Stormarn-Süd | 5 |  |  |
+| [Hermann Färber](hermann-farber-68532.md) | CDU/CSU | Bundestag | 263 - Göppingen | 5 |  |  |
+| [Holger Mann](holger-mann-68722.md) | SPD | Bundestag | 151 - Leipzig I | 5 |  |  |
+| [Hubertus Heil](hubertus-heil-68584.md) | SPD | Bundestag | 45 - Gifhorn - Peine | 5 |  |  |
+| [Hülya Düber](hulya-duber-68495.md) | CDU/CSU | Bundestag | 250 - Würzburg | 5 |  |  |
+| [Ina Latendorf](ina-latendorf-68693.md) | Die Linke | Bundestag | 12 - Schwerin - Ludwigslust-Parchim I - Nordwestmecklenburg I | 5 | 1 |  |
+| [Ines Schwerdtner](ines-schwerdtner-68887.md) | Die Linke | Bundestag | 85 - Berlin-Lichtenberg | 5 | 1 |  |
+| [Inge Gräßle](inge-grassle-68559.md) | CDU/CSU | Bundestag | 269 - Backnang - Schwäbisch Gmünd | 5 |  |  |
+| [Ingo Hahn](ingo-hahn-68573.md) | AfD | Bundestag | 222 - Bad Tölz-Wolfratshausen - Miesbach | 5 | 3 | 3 |
+| [Ingo Vogel](ingo-vogel-68948.md) | SPD | Bundestag | 118 - Essen II | 5 |  |  |
+| [Irene Mihalic](irene-mihalic-68745.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 122 - Gelsenkirchen | 5 | 1 | 1 |
+| [Iris Nieland](iris-nieland-68769.md) | AfD | Bundestag | 209 - Pirmasens | 5 | 5 | 1 |
+| [Isabel Cademartori](isabel-cademartori-68466.md) | SPD | Bundestag | 275 - Mannheim | 5 |  |  |
+| [Isabel Mackensen-Geis](isabel-mackensen-geis-68721.md) | SPD | Bundestag | 207 - Neustadt - Speyer | 5 | 1 |  |
+| [Isabelle Vandre](isabelle-vandre-68945.md) | Die Linke | Bundestag | 61 - Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II | 5 | 1 |  |
+| [Jakob Blankenburg](jakob-blankenburg-68428.md) | SPD | Bundestag | 37 - Lüchow-Dannenberg - Lüneburg | 5 |  |  |
+| [Jamila Anna Schäfer](jamila-anna-schafer-68888.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 218 - München-Süd | 5 | 1 |  |
+| [Jan Dieren](jan-dieren-68480.md) | SPD | Bundestag | 113 - Krefeld II - Wesel II | 5 | 1 |  |
+| [Jan Feser](jan-feser-68520.md) | AfD | Bundestag | 177 - Rheingau-Taunus - Limburg | 5 | 1 | 2 |
+| [Jan Krampe](jan-krampe-68686.md) | Die Linke | Bundestag | 98 - Oberbergischer Kreis | 5 |  |  |
+| [Jan Metzler](jan-metzler-68738.md) | CDU/CSU | Bundestag | 205 - Worms | 5 |  |  |
+| [Jan Ralf Nolte](jan-ralf-nolte-68770.md) | AfD | Bundestag | 166 - Waldeck | 5 |  |  |
+| [Jan van Aken](jan-van-aken-68382.md) | Die Linke | Bundestag |  | 5 |  |  |
+| [Jan Wenzel Schmidt](jan-wenzel-schmidt-68863.md) | fraktionslos | Bundestag | 67 - Börde - Salzlandkreis | 5 | 4 | 4 |
+| [Jan-Marco Luczak](jan-marco-luczak-68713.md) | CDU/CSU | Bundestag | 80 - Berlin-Tempelhof-Schöneberg | 5 |  |  |
+| [Jan-Niclas Gesenhues](jan-niclas-gesenhues-68544.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 127 - Steinfurt III | 5 |  |  |
+| [Jan-Wilhelm Pohlmann](jan-wilhelm-pohlmann-68797.md) | CDU/CSU | Bundestag | 166 - Waldeck | 5 | 1 |  |
+| [Janina Böttger](janina-bottger-68462.md) | Die Linke | Bundestag | 71 - Halle | 5 | 1 |  |
+| [Janine Wissler](janine-wissler-68986.md) | Die Linke | Bundestag | 181 - Frankfurt am Main I | 5 | 1 |  |
+| [Janosch Dahmen](janosch-dahmen-68476.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 138 - Ennepe-Ruhr-Kreis II | 5 |  |  |
+| [Jasmina Hostert](jasmina-hostert-68613.md) | SPD | Bundestag | 260 - Böblingen | 5 |  |  |
+| [Jeanne Dillschneider](jeanne-dillschneider-68483.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 296 - Saarbrücken | 5 |  |  |
+| [Jens Behrens](jens-behrens-68416.md) | SPD | Bundestag | 145 - Soest | 5 |  |  |
+| [Jens Lehmann](jens-lehmann-68697.md) | CDU/CSU | Bundestag | 151 - Leipzig I | 5 | 1 |  |
+| [Jens Peick](jens-peick-68789.md) | SPD | Bundestag | 141 - Dortmund I | 5 |  |  |
+| [Jens Spahn](jens-spahn-68903.md) | CDU/CSU | Bundestag | 123 - Steinfurt I - Borken I | 5 |  |  |
+| [Joachim Bloch](joachim-bloch-68430.md) | AfD | Bundestag | 285 - Rottweil - Tuttlingen | 5 | 7 | 1 |
+| [Joachim Ebmeyer](joachim-ebmeyer-68498.md) | CDU/CSU | Bundestag | 132 - Herford - Minden-Lübbecke II | 5 |  |  |
+| [Jochen Haug](jochen-haug-68581.md) | AfD | Bundestag | 94 - Köln III | 5 |  |  |
+| [Johann Martel](johann-martel-68723.md) | AfD | Bundestag | 276 - Odenwald - Tauber | 5 | 1 | 2 |
+| [Johann Saathoff](johann-saathoff-68843.md) | SPD | Bundestag | 24 - Aurich - Emden | 5 | 1 |  |
+| [Johann Wadephul](johann-wadephul-68956.md) | CDU/CSU | Bundestag | 4 - Rendsburg-Eckernförde | 5 |  |  |
+| [Johannes Fechner](johannes-fechner-68516.md) | SPD | Bundestag | 283 - Emmendingen - Lahr | 5 |  |  |
+| [Johannes Rothenberger](johannes-rothenberger-68830.md) | CDU/CSU | Bundestag | 284 - Offenburg | 5 |  |  |
+| [Johannes Schätzl](johannes-schatzl-68890.md) | SPD | Bundestag | 228 - Passau | 5 |  |  |
+| [Johannes Schraps](johannes-schraps-68874.md) | SPD | Bundestag | 46 - Hameln-Pyrmont - Holzminden | 5 |  |  |
+| [Johannes Steiniger](johannes-steiniger-68914.md) | CDU/CSU | Bundestag | 207 - Neustadt - Speyer | 5 |  |  |
+| [Johannes Volkmann](johannes-volkmann-68951.md) | CDU/CSU | Bundestag | 171 - Lahn-Dill | 5 | 1 |  |
+| [Johannes Wagner](johannes-wagner-68960.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 237 - Coburg | 5 | 1 |  |
+| [Johannes Wiegelmann](johannes-wiegelmann-68974.md) | CDU/CSU | Bundestag | 174 - Main-Kinzig - Wetterau II - Schotten | 5 | 1 |  |
+| [Johannes Winkel](johannes-winkel-68980.md) | CDU/CSU | Bundestag | 106 - Düsseldorf II | 5 |  |  |
+| [Jonas Geissler](jonas-geissler-68541.md) | CDU/CSU | Bundestag | 237 - Coburg | 5 | 1 |  |
+| [Jörg Cezanne](jorg-cezanne-68469.md) | Die Linke | Bundestag | 183 - Groß-Gerau | 5 | 1 |  |
+| [Jörg Zirwes](jorg-zirwes-68999.md) | AfD | Bundestag | 199 - Mosel/Rhein-Hunsrück | 5 | 4 | 1 |
+| [Jörn König](jorn-konig-68683.md) | AfD | Bundestag | 41 - Stadt Hannover I | 5 | 1 | 1 |
+| [Jorrit Bosch](jorrit-bosch-68441.md) | Die Linke | Bundestag |  | 5 | 1 |  |
+| [Josef Oster](josef-oster-68777.md) | CDU/CSU | Bundestag | 198 - Koblenz | 5 |  |  |
+| [Josephine Ortleb](josephine-ortleb-68776.md) | SPD | Bundestag | 296 - Saarbrücken | 5 |  |  |
+| [Julia Klöckner](julia-klockner-68653.md) | CDU/CSU | Bundestag | 200 - Kreuznach | 5 |  |  |
+| [Julia Schneider](julia-schneider-68870.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 75 - Berlin-Pankow | 5 | 1 |  |
+| [Julia Verlinden](julia-verlinden-68946.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 37 - Lüchow-Dannenberg - Lüneburg | 5 |  |  |
+| [Julia-Christina Stange](julia-christina-stange-68907.md) | Die Linke | Bundestag | 205 - Worms | 5 | 1 |  |
+| [Julian Joswig](julian-joswig-68624.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 199 - Mosel/Rhein-Hunsrück | 5 |  |  |
+| [Julian Schmidt](julian-schmidt-68864.md) | AfD | Bundestag | 170 - Marburg | 5 |  |  |
+| [Jürgen Coße](jurgen-cosse-68473.md) | SPD | Bundestag | 127 - Steinfurt III | 5 |  |  |
+| [Jürgen Hardt](jurgen-hardt-68578.md) | CDU/CSU | Bundestag | 102 - Solingen - Remscheid - Wuppertal II | 5 |  |  |
+| [Jürgen Kögel](jurgen-kogel-68678.md) | AfD | Bundestag | 267 - Heilbronn | 5 |  |  |
+| [Kai Whittaker](kai-whittaker-68973.md) | CDU/CSU | Bundestag | 273 - Rastatt | 5 |  |  |
+| [Karl Bär](karl-bar-68461.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 222 - Bad Tölz-Wolfratshausen - Miesbach | 5 |  |  |
+| [Karl Lauterbach](karl-lauterbach-68695.md) | SPD | Bundestag | 100 - Leverkusen - Köln IV | 5 |  |  |
+| [Karoline Otte](karoline-otte-68779.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 52 - Goslar - Northeim - Göttingen II | 5 |  |  |
+| [Karsten Hilse](karsten-hilse-68604.md) | AfD | Bundestag | 155 - Bautzen I | 5 | 2 |  |
+| [Kassem Taher Saleh](kassem-taher-saleh-68844.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 158 - Dresden I | 5 |  |  |
+| [Katalin Gennburg](katalin-gennburg-68542.md) | Die Linke | Bundestag | 84 - Berlin-Marzahn-Hellersdorf | 5 |  |  |
+| [Katharina Beck](katharina-beck-68412.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 21 - Hamburg-Nord | 5 |  |  |
+| [Katharina Dröge](katharina-droge-68490.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 94 - Köln III | 5 |  |  |
+| [Kathrin Gebel](kathrin-gebel-68538.md) | Die Linke | Bundestag | 128 - Münster | 5 | 1 | 2 |
+| [Kathrin Michel](kathrin-michel-68741.md) | SPD | Bundestag | 155 - Bautzen I | 5 | 1 |  |
+| [Katja Mast](katja-mast-68725.md) | SPD | Bundestag | 279 - Pforzheim | 5 | 1 |  |
+| [Katja Strauss-Köster](katja-strauss-koster-68921.md) | CDU/CSU | Bundestag | 138 - Ennepe-Ruhr-Kreis II | 5 |  |  |
+| [Katrin Fey](katrin-fey-68522.md) | Die Linke | Bundestag | 147 - Siegen-Wittgenstein | 5 |  | 1 |
+| [Katrin Göring-Eckardt](katrin-goring-eckardt-68563.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 5 | 1 |  |
+| [Katrin Staffler](katrin-staffler-68906.md) | CDU/CSU | Bundestag | 214 - Fürstenfeldbruck | 5 |  |  |
+| [Katrin Uhlig](katrin-uhlig-68942.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 95 - Bonn | 5 |  |  |
+| [Katrin Zschau](katrin-zschau-70826.md) | SPD | Bundestag | 14 - Rostock - Landkreis Rostock II | 3 |  |  |
+| [Kay Gottschalk](kay-gottschalk-68550.md) | AfD | Bundestag | 110 - Viersen | 5 | 2 | 1 |
+| [Kay-Uwe Ziegler](kay-uwe-ziegler-68994.md) | AfD | Bundestag | 73 - Mansfeld | 5 | 3 | 3 |
+| [Kerstin Griese](kerstin-griese-68556.md) | SPD | Bundestag | 104 - Mettmann II | 5 | 1 |  |
+| [Kerstin Przygodda](kerstin-przygodda-68802.md) | AfD | Bundestag | 11 - Lübeck | 5 | 3 | 4 |
+| [Kerstin Radomski](kerstin-radomski-68807.md) | CDU/CSU | Bundestag | 113 - Krefeld II - Wesel II | 5 |  |  |
+| [Kerstin Vieregge](kerstin-vieregge-68947.md) | CDU/CSU | Bundestag | 134 - Lippe I | 5 | 1 |  |
+| [Kirsten Kappert-Gonther](kirsten-kappert-gonther-68633.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 54 - Bremen I | 5 | 2 |  |
+| [Klaus Mack](klaus-mack-68720.md) | CDU/CSU | Bundestag | 280 - Calw | 5 |  |  |
+| [Klaus Wiener](klaus-wiener-68976.md) | CDU/CSU | Bundestag | 103 - Mettmann I | 5 |  |  |
+| [Klaus-Peter Willsch](klaus-peter-willsch-68979.md) | CDU/CSU | Bundestag | 177 - Rheingau-Taunus - Limburg | 5 |  |  |
+| [Knut Abraham](knut-abraham-68377.md) | CDU/CSU | Bundestag | 65 - Elbe-Elster - Oberspreewald-Lausitz | 5 | 1 |  |
+| [Knuth Meyer-Soltau](knuth-meyer-soltau-68739.md) | AfD | Bundestag | 139 - Bochum I | 5 | 3 | 5 |
+| [Konrad Körner](konrad-korner-68685.md) | CDU/CSU | Bundestag | 241 - Erlangen | 5 |  |  |
+| [Konstantin von Notz](konstantin-von-notz-68771.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 10 - Herzogtum Lauenburg - Stormarn-Süd | 5 | 1 | 1 |
+| [Kurt Klaus Kleinschmidt](kurt-klaus-kleinschmidt-68650.md) | AfD | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 5 | 6 | 2 |
+| [Lamya Kaddor](lamya-kaddor-68629.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 114 - Duisburg I | 5 |  | 1 |
+| [Lars Castellucci](lars-castellucci-68468.md) | SPD | Bundestag | 277 - Rhein-Neckar | 5 |  |  |
+| [Lars Ehm](lars-ehm-68503.md) | CDU/CSU | Bundestag | 121 - Recklinghausen II | 5 | 1 |  |
+| [Lars Haise](lars-haise-68575.md) | AfD | Bundestag | 264 - Waiblingen | 5 | 1 |  |
+| [Lars Klingbeil](lars-klingbeil-68651.md) | SPD | Bundestag | 35 - Rotenburg I - Heidekreis | 5 |  |  |
+| [Lars Rohwer](lars-rohwer-68827.md) | CDU/CSU | Bundestag | 159 - Dresden II - Bautzen II | 5 |  |  |
+| [Lars Schieske](lars-schieske-68855.md) | AfD | Bundestag | 64 - Cottbus - Spree-Neiße | 5 | 2 |  |
+| [Lea Reisner](lea-reisner-68821.md) | Die Linke | Bundestag | 93 - Köln II | 5 |  |  |
+| [Leif Bodin](leif-bodin-68434.md) | CDU/CSU | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 5 |  |  |
+| [Leif-Erik Holm](leif-erik-holm-68609.md) | AfD | Bundestag | 12 - Schwerin - Ludwigslust-Parchim I - Nordwestmecklenburg I | 5 |  |  |
+| [Lena Gumnior](lena-gumnior-68560.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 34 - Osterholz - Verden | 5 | 1 | 3 |
+| [Leon Eckert](leon-eckert-68500.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 213 - Freising | 5 |  | 1 |
+| [Lina Seitzl](lina-seitzl-68897.md) | SPD | Bundestag | 287 - Konstanz | 5 | 1 |  |
+| [Linda Heitmann](linda-heitmann-68587.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 19 - Hamburg-Altona | 5 | 2 |  |
+| [Lisa Badum](lisa-badum-68399.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 235 - Bamberg | 5 | 1 |  |
+| [Lisa Paus](lisa-paus-68787.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 79 - Berlin-Charlottenburg-Wilmersdorf | 5 | 1 |  |
+| [Lisa Schubert](lisa-schubert-69045.md) | Die Linke | Bundestag | 106 - Düsseldorf II | 5 | 1 |  |
+| [Lorenz Gösta Beutin](lorenz-gosta-beutin-68422.md) | Die Linke | Bundestag | 1 - Flensburg - Schleswig | 5 |  |  |
+| [Luigi Pantisano](luigi-pantisano-68783.md) | Die Linke | Bundestag | 258 - Stuttgart I | 5 |  |  |
+| [Luise Amtsberg](luise-amtsberg-68389.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 5 - Kiel | 5 |  |  |
+| [Lukas Benner](lukas-benner-68417.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 86 - Aachen I | 5 |  | 1 |
+| [Lukas Krieger](lukas-krieger-68674.md) | CDU/CSU | Bundestag | 79 - Berlin-Charlottenburg-Wilmersdorf | 5 |  |  |
+| [Lukas Rehm](lukas-rehm-68815.md) | AfD | Bundestag | 215 - Ingolstadt | 5 | 3 | 4 |
+| [Luke Hoß](luke-hoss-68614.md) | Die Linke | Bundestag | 228 - Passau | 5 |  | 1 |
+| [Lutz Brinkmann](lutz-brinkmann-68452.md) | CDU/CSU | Bundestag | 38 - Osnabrück-Land | 5 |  |  |
+| [Macit Karaahmetoğlu](macit-karaahmetoglu-68634.md) | SPD | Bundestag | 265 - Ludwigsburg | 5 |  |  |
+| [Mahmut Özdemir](mahmut-ozdemir-69004.md) | SPD | Bundestag | 115 - Duisburg II | 5 |  |  |
+| [Maik Brückner](maik-bruckner-68458.md) | Die Linke | Bundestag | 48 - Hildesheim | 5 | 1 | 18 |
+| [Maja Wallstein](maja-wallstein-68963.md) | SPD | Bundestag | 64 - Cottbus - Spree-Neiße | 5 |  |  |
+| [Malte Kaufmann](malte-kaufmann-68636.md) | AfD | Bundestag | 274 - Heidelberg | 5 | 3 | 4 |
+| [Mandy Eißing](mandy-eissing-68505.md) | Die Linke | Bundestag | 194 - Saalfeld-Rudolstadt - Saale-Holzland-Kreis - Saale-Orla-Kreis | 5 | 1 | 1 |
+| [Manfred Schiller](manfred-schiller-68857.md) | AfD | Bundestag | 234 - Weiden | 5 | 1 | 1 |
+| [Manuel Johannes Krauthausen](manuel-johannes-krauthausen-68671.md) | AfD | Bundestag |  | 5 |  |  |
+| [Marc Bernhard](marc-bernhard-68418.md) | AfD | Bundestag | 271 - Karlsruhe-Stadt | 5 | 1 | 2 |
+| [Marc Biadacz](marc-biadacz-68424.md) | CDU/CSU | Bundestag | 260 - Böblingen | 5 | 1 |  |
+| [Marc Henrichmann](marc-henrichmann-68591.md) | CDU/CSU | Bundestag | 126 - Coesfeld - Steinfurt II | 5 |  |  |
+| [Marcel Bauer](marcel-bauer-68408.md) | Die Linke | Bundestag | 271 - Karlsruhe-Stadt | 5 |  |  |
+| [Marcel Emmerich](marcel-emmerich-68506.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 291 - Ulm | 5 | 1 | 1 |
+| [Marcel Queckemeyer](marcel-queckemeyer-68804.md) | AfD | Bundestag | 38 - Osnabrück-Land | 5 |  | 1 |
+| [Marcus Bühl](marcus-buhl-68464.md) | AfD | Bundestag | 191 - Gotha - Ilm-Kreis | 5 | 5 |  |
+| [Mareike Hermeier](mareike-hermeier-68594.md) | Die Linke | Bundestag | 123 - Steinfurt I - Borken I | 5 | 1 |  |
+| [Mareike Lotte Wulf](mareike-lotte-wulf-68988.md) | CDU/CSU | Bundestag | 46 - Hameln-Pyrmont - Holzminden | 5 |  |  |
+| [Maren Kaminski](maren-kaminski-68631.md) | Die Linke | Bundestag | 42 - Stadt Hannover II | 5 | 1 |  |
+| [Maria-Lena Weiss](maria-lena-weiss-68971.md) | CDU/CSU | Bundestag | 285 - Rottweil - Tuttlingen | 5 |  |  |
+| [Marja-Liisa Völlers](marja-liisa-vollers-68954.md) | SPD | Bundestag | 40 - Nienburg II - Schaumburg | 5 |  |  |
+| [Mark Helfrich](mark-helfrich-68589.md) | CDU/CSU | Bundestag | 3 - Steinburg - Dithmarschen Süd | 5 |  |  |
+| [Markus Frohnmaier](markus-frohnmaier-68530.md) | AfD | Bundestag | 260 - Böblingen | 5 |  | 1 |
+| [Markus Koob](markus-koob-68662.md) | CDU/CSU | Bundestag | 175 - Hochtaunus | 5 |  |  |
+| [Markus Matzerath](markus-matzerath-68727.md) | AfD | Bundestag |  | 5 | 3 | 1 |
+| [Markus Reichel](markus-reichel-68818.md) | CDU/CSU | Bundestag | 158 - Dresden I | 5 | 1 |  |
+| [Markus Töns](markus-tons-68940.md) | SPD | Bundestag | 122 - Gelsenkirchen | 5 |  |  |
+| [Marlene Schönberger](marlene-schonberger-68891.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 229 - Rottal-Inn | 5 | 1 | 2 |
+| [Marlon Bröhr](marlon-brohr-68457.md) | CDU/CSU | Bundestag | 199 - Mosel/Rhein-Hunsrück | 5 |  |  |
+| [Martin Erwin Renner](martin-erwin-renner-68822.md) | AfD | Bundestag | 103 - Mettmann I | 5 | 2 | 1 |
+| [Martin Gerster](martin-gerster-68543.md) | SPD | Bundestag | 292 - Biberach | 5 | 1 |  |
+| [Martin Hess](martin-hess-68596.md) | AfD | Bundestag | 265 - Ludwigsburg | 5 |  | 2 |
+| [Martin Kröber](martin-krober-68676.md) | SPD | Bundestag | 69 - Magdeburg | 5 |  |  |
+| [Martin Plum](martin-plum-68796.md) | CDU/CSU | Bundestag | 110 - Viersen | 5 | 1 |  |
+| [Martin Rabanus](martin-rabanus-68805.md) | SPD | Bundestag | 177 - Rheingau-Taunus - Limburg | 5 |  |  |
+| [Martin Reichardt](martin-reichardt-68816.md) | AfD | Bundestag | 72 - Burgenland - Saalekreis | 5 | 5 | 8 |
+| [Martin Sichert](martin-sichert-68898.md) | AfD | Bundestag | 26 - Friesland - Wilhelmshaven - Wittmund | 5 | 1 | 2 |
+| [Martina Englhardt-Kopf](martina-englhardt-kopf-68508.md) | CDU/CSU | Bundestag | 233 - Schwandorf | 5 |  |  |
+| [Martina Kempf](martina-kempf-68640.md) | AfD | Bundestag | 281 - Freiburg | 5 | 4 | 3 |
+| [Martina Uhr](martina-uhr-68943.md) | AfD | Bundestag | 25 - Unterems | 5 | 7 |  |
+| [Marvin Schulz](marvin-schulz-68880.md) | CDU/CSU | Bundestag | 76 - Berlin-Reinickendorf | 5 |  |  |
+| [Mathias Middelberg](mathias-middelberg-68742.md) | CDU/CSU | Bundestag | 39 - Stadt Osnabrück | 5 |  |  |
+| [Mathias Weiser](mathias-weiser-68968.md) | AfD | Bundestag | 165 - Vogtlandkreis | 5 | 1 |  |
+| [Matthias Gastel](matthias-gastel-68536.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 262 - Nürtingen | 5 |  |  |
+| [Matthias Hauer](matthias-hauer-68580.md) | CDU/CSU | Bundestag | 119 - Essen III | 5 |  |  |
+| [Matthias Helferich](matthias-helferich-68588.md) | AfD | Bundestag | 142 - Dortmund II | 5 | 2 | 1 |
+| [Matthias Hiller](matthias-hiller-68602.md) | CDU/CSU | Bundestag | 262 - Nürtingen | 5 |  |  |
+| [Matthias Miersch](matthias-miersch-68743.md) | SPD | Bundestag | 47 - Hannover-Land II | 5 |  |  |
+| [Matthias Mieves](matthias-mieves-68744.md) | SPD | Bundestag | 208 - Kaiserslautern | 5 |  |  |
+| [Matthias Moosdorf](matthias-moosdorf-68751.md) | AfD | Bundestag | 164 - Zwickau | 5 |  | 1 |
+| [Matthias Rentzsch](matthias-rentzsch-68823.md) | AfD | Bundestag | 159 - Dresden II - Bautzen II | 5 |  | 1 |
+| [Max Lucks](max-lucks-68712.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 139 - Bochum I | 5 | 2 |  |
+| [Maximilian Kneller](maximilian-kneller-68655.md) | AfD | Bundestag | 131 - Bielefeld - Gütersloh II | 5 | 2 |  |
+| [Maximilian Krah](maximilian-krah-68669.md) | AfD | Bundestag | 162 - Chemnitzer Umland - Erzgebirgskreis II | 5 | 1 |  |
+| [Mayra Vriesema](mayra-vriesema-69047.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag |  | 5 |  |  |
+| [Mechthild Heil](mechthild-heil-68583.md) | CDU/CSU | Bundestag | 197 - Ahrweiler | 5 |  |  |
+| [Mechthilde Wittmann](mechthilde-wittmann-68985.md) | CDU/CSU | Bundestag | 256 - Oberallgäu | 5 | 1 |  |
+| [Melanie Bernstein](melanie-bernstein-68419.md) | CDU/CSU | Bundestag | 8 - Segeberg - Stormarn-Mitte | 5 | 1 |  |
+| [Metin Hakverdi](metin-hakverdi-68576.md) | SPD | Bundestag | 23 - Hamburg-Bergedorf - Harburg | 5 |  |  |
+| [Micha Fehre](micha-fehre-68517.md) | AfD | Bundestag | 42 - Stadt Hannover II | 5 | 1 |  |
+| [Michael Blos](michael-blos-68431.md) | AfD | Bundestag | 283 - Emmendingen - Lahr | 5 | 5 | 2 |
+| [Michael Brand](michael-brand-68444.md) | CDU/CSU | Bundestag | 173 - Fulda | 5 | 1 |  |
 | [Michael Breilmann](michael-breilmann-70563.md) | CDU/CSU | Bundestag | 120 - Recklinghausen I | 3 |  |  |
-| [Michael Donth](michael-donth-68486.md) | CDU/CSU | Bundestag | 289 - Reutlingen | 4 |  |  |
-| [Michael Espendiller](michael-espendiller-68513.md) | AfD | Bundestag | 125 - Borken II | 4 |  |  |
-| [Michael Frieser](michael-frieser-68529.md) | CDU/CSU | Bundestag | 244 - Nürnberg-Süd | 4 |  |  |
-| [Michael Hose](michael-hose-68612.md) | CDU/CSU | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 4 |  |  |
-| [Michael Kaufmann](michael-kaufmann-68637.md) | AfD | Bundestag | 194 - Saalfeld-Rudolstadt - Saale-Holzland-Kreis - Saale-Orla-Kreis | 4 |  |  |
-| [Michael Kellner](michael-kellner-68638.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 57 - Uckermark - Barnim I | 4 |  |  |
-| [Michael Kießling](michael-kiessling-68646.md) | CDU/CSU | Bundestag | 223 - Starnberg - Landsberg am Lech | 4 |  |  |
-| [Michael Meister](michael-meister-68735.md) | CDU/CSU | Bundestag | 187 - Bergstraße | 4 |  |  |
-| [Michael Schrodi](michael-schrodi-68876.md) | SPD | Bundestag | 214 - Fürstenfeldbruck | 4 |  |  |
-| [Michael Thews](michael-thews-68932.md) | SPD | Bundestag | 144 - Hamm - Unna II | 4 |  |  |
-| [Michael „Moses“ Arndt](michael-moses-arndt-68390.md) | Die Linke | Bundestag | 299 - Homburg | 4 |  |  |
-| [Mirco Hanker](mirco-hanker-68577.md) | AfD | Bundestag | 50 - Braunschweig | 4 |  |  |
-| [Mirze Edis](mirze-edis-68502.md) | Die Linke | Bundestag | 114 - Duisburg I | 4 |  |  |
-| [Misbah Khan](misbah-khan-68644.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 207 - Neustadt - Speyer | 4 |  |  |
-| [Moritz Heuberger](moritz-heuberger-68599.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 80 - Berlin-Tempelhof-Schöneberg | 4 |  |  |
-| [Nadine Heselhaus](nadine-heselhaus-68595.md) | SPD | Bundestag | 125 - Borken II | 4 |  |  |
-| [Nancy Faeser](nancy-faeser-68514.md) | SPD | Bundestag | 180 - Main-Taunus | 4 |  |  |
-| [Natalie Pawlik](natalie-pawlik-68788.md) | SPD | Bundestag | 176 - Wetterau I | 4 |  |  |
-| [Nicklas Kappe](nicklas-kappe-68632.md) | CDU/CSU | Bundestag | 124 - Bottrop - Recklinghausen III | 4 |  |  |
-| [Nicolas Zippelius](nicolas-zippelius-68998.md) | CDU/CSU | Bundestag | 272 - Karlsruhe-Land | 4 |  |  |
-| [Nicole Gohlke](nicole-gohlke-68549.md) | Die Linke | Bundestag | 219 - München-West/Mitte | 4 |  |  |
-| [Nicole Hess](nicole-hess-68597.md) | AfD | Bundestag |  | 4 |  |  |
-| [Nicole Höchst](nicole-hochst-68617.md) | AfD | Bundestag | 200 - Kreuznach | 4 |  |  |
-| [Niklas Wagener](niklas-wagener-68957.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 246 - Aschaffenburg | 4 |  |  |
-| [Nils Schmid](nils-schmid-68860.md) | SPD | Bundestag | 262 - Nürtingen | 4 |  |  |
-| [Nina Scheer](nina-scheer-68850.md) | SPD | Bundestag | 10 - Herzogtum Lauenburg - Stormarn-Süd | 4 |  |  |
-| [Nina Warken](nina-warken-68965.md) | CDU/CSU | Bundestag | 276 - Odenwald - Tauber | 4 |  |  |
-| [Nora Seitz](nora-seitz-68896.md) | CDU/CSU | Bundestag | 161 - Chemnitz | 4 |  |  |
-| [Norbert Maria Altenkamp](norbert-maria-altenkamp-68387.md) | CDU/CSU | Bundestag | 180 - Main-Taunus | 4 |  |  |
-| [Norbert Röttgen](norbert-rottgen-68839.md) | CDU/CSU | Bundestag | 97 - Rhein-Sieg-Kreis II | 4 |  |  |
-| [Nyke Slawik](nyke-slawik-68901.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 100 - Leverkusen - Köln IV | 4 |  |  |
-| [Olaf Hilmer](olaf-hilmer-68603.md) | AfD | Bundestag |  | 4 |  |  |
-| [Olaf Scholz](olaf-scholz-68873.md) | SPD | Bundestag | 61 - Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II | 4 |  |  |
-| [Olav Gutting](olav-gutting-68561.md) | CDU/CSU | Bundestag | 278 - Bruchsal - Schwetzingen | 4 |  |  |
-| [Oliver Kaczmarek](oliver-kaczmarek-68628.md) | SPD | Bundestag | 143 - Unna I | 4 |  |  |
-| [Oliver Pöpsel](oliver-popsel-68803.md) | CDU/CSU | Bundestag | 145 - Soest | 4 |  |  |
-| [Oliver Vogt](oliver-vogt-68949.md) | CDU/CSU | Bundestag | 133 - Minden-Lübbecke I | 4 |  |  |
-| [Omid Nouripour](omid-nouripour-68772.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 182 - Frankfurt am Main II | 4 |  |  |
-| [Ophelia Nick](ophelia-nick-68768.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 104 - Mettmann II | 4 |  |  |
-| [Ottilie Klein](ottilie-klein-68649.md) | CDU/CSU | Bundestag | 81 - Berlin-Neukölln | 4 |  |  |
-| [Otto Strauß](otto-strauss-68922.md) | AfD | Bundestag |  | 4 |  |  |
-| [Parsa Marvi](parsa-marvi-68724.md) | SPD | Bundestag | 271 - Karlsruhe-Stadt | 4 |  |  |
-| [Pascal Meiser](pascal-meiser-68734.md) | Die Linke | Bundestag | 82 - Berlin-Friedrichshain-Kreuzberg - Prenzlauer Berg Ost | 4 |  |  |
-| [Pascal Reddig](pascal-reddig-68813.md) | CDU/CSU | Bundestag | 179 - Hanau | 4 |  |  |
-| [Patricia Lips](patricia-lips-68709.md) | CDU/CSU | Bundestag | 186 - Odenwald | 4 |  |  |
-| [Patrick Schnieder](patrick-schnieder-68871.md) | CDU/CSU | Bundestag | 201 - Bitburg | 4 |  |  |
-| [Paul Schmidt](paul-schmidt-68865.md) | AfD | Bundestag |  | 4 |  |  |
-| [Paul Ziemiak](paul-ziemiak-68995.md) | CDU/CSU | Bundestag | 149 - Märkischer Kreis II | 4 |  |  |
-| [Paula Piechotta](paula-piechotta-68792.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 152 - Leipzig II | 4 |  |  |
-| [Peter Aumer](peter-aumer-68396.md) | CDU/CSU | Bundestag | 232 - Regensburg | 4 |  |  |
-| [Peter Beyer](peter-beyer-68423.md) | CDU/CSU | Bundestag | 104 - Mettmann II | 4 |  |  |
-| [Peter Boehringer](peter-boehringer-68435.md) | AfD | Bundestag | 231 - Amberg | 4 |  |  |
-| [Peter Bohnhof](peter-bohnhof-68436.md) | AfD | Bundestag |  | 4 |  |  |
-| [Peter Felser](peter-felser-68519.md) | AfD | Bundestag |  | 4 |  |  |
-| [Philip Hoffmann](philip-hoffmann-68607.md) | CDU/CSU | Bundestag | 297 - Saarlouis | 4 |  |  |
-| [Philipp Amthor](philipp-amthor-68388.md) | CDU/CSU | Bundestag | 16 - Mecklenburgische Seenplatte I - Vorpommern-Greifswald II | 4 |  |  |
-| [Philipp Rottwilm](philipp-rottwilm-68832.md) | SPD | Bundestag | 169 - Schwalm-Eder | 4 |  |  |
-| [Pierre Lamely](pierre-lamely-68689.md) | AfD | Bundestag | 173 - Fulda | 4 |  |  |
-| [Raimond Scheirich](raimond-scheirich-68851.md) | AfD | Bundestag | 251 - Augsburg-Stadt | 4 |  |  |
-| [Rainer Galla](rainer-galla-68533.md) | AfD | Bundestag | 63 - Frankfurt (Oder) - Oder-Spree | 4 |  |  |
-| [Rainer Gross](rainer-gross-68558.md) | AfD | Bundestag |  | 4 |  |  |
-| [Rainer Kraft](rainer-kraft-68668.md) | AfD | Bundestag |  | 4 |  |  |
-| [Rainer Rothfuß](rainer-rothfuss-68831.md) | AfD | Bundestag | 256 - Oberallgäu | 4 |  |  |
-| [Ralf Stegner](ralf-stegner-68911.md) | SPD | Bundestag | 7 - Pinneberg | 4 |  |  |
-| [Ralph Brinkhaus](ralph-brinkhaus-68451.md) | CDU/CSU | Bundestag | 130 - Gütersloh I | 4 |  |  |
-| [Ralph Edelhäußer](ralph-edelhausser-68501.md) | CDU/CSU | Bundestag | 245 - Roth | 4 |  |  |
-| [Rasha Nasr](rasha-nasr-68765.md) | SPD | Bundestag | 158 - Dresden I | 4 |  |  |
-| [Rebecca Lenhard](rebecca-lenhard-68701.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 243 - Nürnberg-Nord | 4 |  |  |
-| [Reem Alabali Radovan](reem-alabali-radovan-68384.md) | SPD | Bundestag | 12 - Schwerin - Ludwigslust-Parchim I - Nordwestmecklenburg I | 4 |  |  |
-| [Reinhard Brandl](reinhard-brandl-68446.md) | CDU/CSU | Bundestag | 215 - Ingolstadt | 4 |  |  |
-| [Reinhard Mixl](reinhard-mixl-68749.md) | AfD | Bundestag | 233 - Schwandorf | 4 |  |  |
-| [René Bochmann](rene-bochmann-68432.md) | AfD | Bundestag | 150 - Nordsachsen | 4 |  |  |
-| [René Springer](rene-springer-68904.md) | AfD | Bundestag | 59 - Märkisch-Oderland - Barnim II | 4 |  |  |
-| [Reza Asghari](reza-asghari-69042.md) | CDU/CSU | Bundestag | 49 - Salzgitter - Wolfenbüttel | 4 |  |  |
-| [Ricarda Lang](ricarda-lang-68690.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 269 - Backnang - Schwäbisch Gmünd | 4 |  |  |
-| [Rita Schwarzelühr-Sutter](rita-schwarzeluhr-sutter-68886.md) | SPD | Bundestag | 288 - Waldshut | 4 |  |  |
-| [Robert Teske](robert-teske-68929.md) | AfD | Bundestag | 195 - Suhl - Schmalkalden-Meiningen - Hildburghausen - Sonneberg | 4 |  |  |
-| [Robin Jünger](robin-junger-68627.md) | AfD | Bundestag | 172 - Gießen | 4 |  |  |
-| [Robin Wagener](robin-wagener-68958.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 134 - Lippe I | 4 |  |  |
-| [Rocco Kever](rocco-kever-68643.md) | AfD | Bundestag | 40 - Nienburg II - Schaumburg | 4 |  |  |
-| [Roderich Kiesewetter](roderich-kiesewetter-68645.md) | CDU/CSU | Bundestag | 270 - Aalen - Heidenheim | 4 |  |  |
-| [Roland Theis](roland-theis-68930.md) | CDU/CSU | Bundestag | 298 - St. Wendel | 4 |  |  |
-| [Rolf Mützenich](rolf-mutzenich-68762.md) | SPD | Bundestag | 94 - Köln III | 4 |  |  |
-| [Ronald Gläser](ronald-glaser-68546.md) | AfD | Bundestag | 75 - Berlin-Pankow | 4 |  |  |
-| [Ronja Kemmer](ronja-kemmer-68639.md) | CDU/CSU | Bundestag | 291 - Ulm | 1 |  |  |
-| [Ruben Rupp](ruben-rupp-68837.md) | AfD | Bundestag | 269 - Backnang - Schwäbisch Gmünd | 4 |  |  |
-| [Rüdiger Lucassen](rudiger-lucassen-68711.md) | AfD | Bundestag | 91 - Euskirchen - Rhein-Erft-Kreis II | 4 |  |  |
-| [Ruppert Stüwe](ruppert-stuwe-68925.md) | SPD | Bundestag | 78 - Berlin-Steglitz-Zehlendorf | 4 |  |  |
-| [Sabine Dittmar](sabine-dittmar-68484.md) | SPD | Bundestag | 247 - Bad Kissingen | 4 |  |  |
-| [Sabine Poschmann](sabine-poschmann-68799.md) | SPD | Bundestag | 142 - Dortmund II | 4 |  |  |
-| [Sahra Mirow](sahra-mirow-68748.md) | Die Linke | Bundestag | 274 - Heidelberg | 4 |  |  |
-| [Sanae Abdi](sanae-abdi-68376.md) | SPD | Bundestag | 92 - Köln I | 4 |  |  |
-| [Sandra Carstensen](sandra-carstensen-68467.md) | CDU/CSU | Bundestag | 6 - Plön - Neumünster | 4 |  |  |
-| [Sandra Detzer](sandra-detzer-68479.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 265 - Ludwigsburg | 4 |  |  |
-| [Sandra Stein](sandra-stein-68912.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 146 - Hochsauerlandkreis | 4 |  |  |
-| [Sara Nanni](sara-nanni-68764.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 106 - Düsseldorf II | 4 |  |  |
-| [Sarah Vollath](sarah-vollath-68952.md) | Die Linke | Bundestag | 215 - Ingolstadt | 4 |  |  |
-| [Sascha Lensing](sascha-lensing-68702.md) | AfD | Bundestag | 115 - Duisburg II | 4 |  |  |
-| [Sascha Müller](sascha-muller-68759.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 244 - Nürnberg-Süd | 4 |  |  |
-| [Sascha van Beek](sascha-van-beek-68415.md) | CDU/CSU | Bundestag | 112 - Wesel I | 4 |  |  |
-| [Sascha Wagner](sascha-wagner-68961.md) | Die Linke | Bundestag | 116 - Oberhausen - Wesel III | 4 |  |  |
-| [Saskia Esken](saskia-esken-68512.md) | SPD | Bundestag | 280 - Calw | 4 |  |  |
-| [Saskia Ludwig](saskia-ludwig-68715.md) | CDU/CSU | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 4 |  |  |
-| [Schahina Gambir](schahina-gambir-68535.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 133 - Minden-Lübbecke I | 4 |  |  |
-| [Sebastian Fiedler](sebastian-fiedler-68523.md) | SPD | Bundestag | 117 - Mülheim - Essen I | 4 |  |  |
-| [Sebastian Hartmann](sebastian-hartmann-68579.md) | SPD | Bundestag | 96 - Rhein-Sieg-Kreis I | 4 |  |  |
-| [Sebastian Maack](sebastian-maack-68718.md) | AfD | Bundestag | 76 - Berlin-Reinickendorf | 4 |  |  |
-| [Sebastian Münzenmaier](sebastian-munzenmaier-68761.md) | AfD | Bundestag | 208 - Kaiserslautern | 4 |  |  |
-| [Sebastian Roloff](sebastian-roloff-68828.md) | SPD | Bundestag | 218 - München-Süd | 4 |  |  |
-| [Sebastian Schäfer](sebastian-schafer-68889.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 261 - Esslingen | 4 |  |  |
-| [Sebastian Schmidt](sebastian-schmidt-68866.md) | CDU/CSU | Bundestag | 9 - Ostholstein - Stormarn-Nord | 4 |  |  |
-| [Sebastian Steineke](sebastian-steineke-68913.md) | CDU/CSU | Bundestag | 56 - Prignitz - Ostprignitz-Ruppin - Havelland I | 4 |  |  |
-| [Sepp Müller](sepp-muller-68760.md) | CDU/CSU | Bundestag | 70 - Anhalt - Dessau - Wittenberg | 4 |  |  |
-| [Serap Güler](serap-guler-68565.md) | CDU/CSU | Bundestag | 92 - Köln I | 4 |  |  |
-| [Serdar Yüksel](serdar-yuksel-68989.md) | SPD | Bundestag | 139 - Bochum I | 4 |  |  |
-| [Sergej Minich](sergej-minich-68747.md) | AfD | Bundestag | 54 - Bremen I | 4 |  |  |
-| [Siegfried Walch](siegfried-walch-68962.md) | CDU/CSU | Bundestag | 224 - Traunstein | 4 |  |  |
-| [Sieghard Knodel](sieghard-knodel-68656.md) | fraktionslos | Bundestag |  | 4 |  |  |
-| [Siemtje Möller](siemtje-moller-68753.md) | SPD | Bundestag | 26 - Friesland - Wilhelmshaven - Wittmund | 4 |  |  |
-| [Silke Launert](silke-launert-68694.md) | CDU/CSU | Bundestag | 236 - Bayreuth | 4 |  |  |
-| [Silvia Breher](silvia-breher-68449.md) | CDU/CSU | Bundestag | 32 - Cloppenburg - Vechta | 4 |  |  |
-| [Simone Borchardt](simone-borchardt-68439.md) | CDU/CSU | Bundestag | 13 - Ludwigslust-Parchim II - Nordwestmecklenburg II - Landkreis Rostock I | 4 |  |  |
-| [Simone Fischer](simone-fischer-68525.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 258 - Stuttgart I | 4 |  |  |
-| [Sonja Eichwede](sonja-eichwede-68504.md) | SPD | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 4 |  |  |
-| [Sonja Lemke](sonja-lemke-68699.md) | Die Linke | Bundestag | 142 - Dortmund II | 4 |  |  |
-| [Sören Bartol](soren-bartol-68405.md) | SPD | Bundestag | 170 - Marburg | 4 |  |  |
-| [Sören Pellmann](soren-pellmann-68790.md) | Die Linke | Bundestag | 152 - Leipzig II | 4 |  |  |
+| [Michael Donth](michael-donth-68486.md) | CDU/CSU | Bundestag | 289 - Reutlingen | 5 | 1 |  |
+| [Michael Espendiller](michael-espendiller-68513.md) | AfD | Bundestag | 125 - Borken II | 5 |  |  |
+| [Michael Frieser](michael-frieser-68529.md) | CDU/CSU | Bundestag | 244 - Nürnberg-Süd | 5 | 1 |  |
+| [Michael Hose](michael-hose-68612.md) | CDU/CSU | Bundestag | 192 - Erfurt - Weimar - Weimarer Land II | 5 |  |  |
+| [Michael Kaufmann](michael-kaufmann-68637.md) | AfD | Bundestag | 194 - Saalfeld-Rudolstadt - Saale-Holzland-Kreis - Saale-Orla-Kreis | 5 | 3 |  |
+| [Michael Kellner](michael-kellner-68638.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 57 - Uckermark - Barnim I | 5 | 1 |  |
+| [Michael Kießling](michael-kiessling-68646.md) | CDU/CSU | Bundestag | 223 - Starnberg - Landsberg am Lech | 5 |  |  |
+| [Michael Meister](michael-meister-68735.md) | CDU/CSU | Bundestag | 187 - Bergstraße | 5 |  |  |
+| [Michael Schrodi](michael-schrodi-68876.md) | SPD | Bundestag | 214 - Fürstenfeldbruck | 5 |  |  |
+| [Michael Thews](michael-thews-68932.md) | SPD | Bundestag | 144 - Hamm - Unna II | 5 |  |  |
+| [Michael „Moses“ Arndt](michael-moses-arndt-68390.md) | Die Linke | Bundestag | 299 - Homburg | 5 | 1 |  |
+| [Mirco Hanker](mirco-hanker-68577.md) | AfD | Bundestag | 50 - Braunschweig | 5 | 1 | 1 |
+| [Mirze Edis](mirze-edis-68502.md) | Die Linke | Bundestag | 114 - Duisburg I | 5 | 1 |  |
+| [Misbah Khan](misbah-khan-68644.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 207 - Neustadt - Speyer | 5 | 2 | 1 |
+| [Moritz Heuberger](moritz-heuberger-68599.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 80 - Berlin-Tempelhof-Schöneberg | 5 |  |  |
+| [Nadine Heselhaus](nadine-heselhaus-68595.md) | SPD | Bundestag | 125 - Borken II | 5 | 1 |  |
+| [Nancy Faeser](nancy-faeser-68514.md) | SPD | Bundestag | 180 - Main-Taunus | 5 |  |  |
+| [Natalie Pawlik](natalie-pawlik-68788.md) | SPD | Bundestag | 176 - Wetterau I | 5 | 1 |  |
+| [Nicklas Kappe](nicklas-kappe-68632.md) | CDU/CSU | Bundestag | 124 - Bottrop - Recklinghausen III | 5 |  |  |
+| [Nicolas Zippelius](nicolas-zippelius-68998.md) | CDU/CSU | Bundestag | 272 - Karlsruhe-Land | 5 |  |  |
+| [Nicole Gohlke](nicole-gohlke-68549.md) | Die Linke | Bundestag | 219 - München-West/Mitte | 5 | 1 |  |
+| [Nicole Hess](nicole-hess-68597.md) | AfD | Bundestag |  | 5 | 5 | 2 |
+| [Nicole Höchst](nicole-hochst-68617.md) | AfD | Bundestag | 200 - Kreuznach | 5 | 5 | 12 |
+| [Niklas Wagener](niklas-wagener-68957.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 246 - Aschaffenburg | 5 |  |  |
+| [Nils Schmid](nils-schmid-68860.md) | SPD | Bundestag | 262 - Nürtingen | 5 | 1 |  |
+| [Nina Scheer](nina-scheer-68850.md) | SPD | Bundestag | 10 - Herzogtum Lauenburg - Stormarn-Süd | 5 |  |  |
+| [Nina Warken](nina-warken-68965.md) | CDU/CSU | Bundestag | 276 - Odenwald - Tauber | 5 |  |  |
+| [Nora Seitz](nora-seitz-68896.md) | CDU/CSU | Bundestag | 161 - Chemnitz | 5 | 1 |  |
+| [Norbert Maria Altenkamp](norbert-maria-altenkamp-68387.md) | CDU/CSU | Bundestag | 180 - Main-Taunus | 5 | 1 |  |
+| [Norbert Röttgen](norbert-rottgen-68839.md) | CDU/CSU | Bundestag | 97 - Rhein-Sieg-Kreis II | 5 |  |  |
+| [Nyke Slawik](nyke-slawik-68901.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 100 - Leverkusen - Köln IV | 5 | 3 | 5 |
+| [Olaf Hilmer](olaf-hilmer-68603.md) | AfD | Bundestag |  | 5 | 1 |  |
+| [Olaf Scholz](olaf-scholz-68873.md) | SPD | Bundestag | 61 - Potsdam - Potsdam-Mittelmark II - Teltow-Fläming II | 5 |  |  |
+| [Olav Gutting](olav-gutting-68561.md) | CDU/CSU | Bundestag | 278 - Bruchsal - Schwetzingen | 5 |  |  |
+| [Oliver Kaczmarek](oliver-kaczmarek-68628.md) | SPD | Bundestag | 143 - Unna I | 5 |  |  |
+| [Oliver Pöpsel](oliver-popsel-68803.md) | CDU/CSU | Bundestag | 145 - Soest | 5 |  |  |
+| [Oliver Vogt](oliver-vogt-68949.md) | CDU/CSU | Bundestag | 133 - Minden-Lübbecke I | 5 |  |  |
+| [Omid Nouripour](omid-nouripour-68772.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 182 - Frankfurt am Main II | 5 |  | 1 |
+| [Ophelia Nick](ophelia-nick-68768.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 104 - Mettmann II | 5 |  |  |
+| [Ottilie Klein](ottilie-klein-68649.md) | CDU/CSU | Bundestag | 81 - Berlin-Neukölln | 5 |  |  |
+| [Otto Strauß](otto-strauss-68922.md) | AfD | Bundestag |  | 5 | 2 | 4 |
+| [Parsa Marvi](parsa-marvi-68724.md) | SPD | Bundestag | 271 - Karlsruhe-Stadt | 5 | 1 |  |
+| [Pascal Meiser](pascal-meiser-68734.md) | Die Linke | Bundestag | 82 - Berlin-Friedrichshain-Kreuzberg - Prenzlauer Berg Ost | 5 | 1 |  |
+| [Pascal Reddig](pascal-reddig-68813.md) | CDU/CSU | Bundestag | 179 - Hanau | 5 | 1 |  |
+| [Patricia Lips](patricia-lips-68709.md) | CDU/CSU | Bundestag | 186 - Odenwald | 5 | 1 |  |
+| [Patrick Schnieder](patrick-schnieder-68871.md) | CDU/CSU | Bundestag | 201 - Bitburg | 5 |  |  |
+| [Paul Schmidt](paul-schmidt-68865.md) | AfD | Bundestag |  | 5 | 4 | 1 |
+| [Paul Ziemiak](paul-ziemiak-68995.md) | CDU/CSU | Bundestag | 149 - Märkischer Kreis II | 5 |  |  |
+| [Paula Piechotta](paula-piechotta-68792.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 152 - Leipzig II | 5 |  | 1 |
+| [Peter Aumer](peter-aumer-68396.md) | CDU/CSU | Bundestag | 232 - Regensburg | 5 |  |  |
+| [Peter Beyer](peter-beyer-68423.md) | CDU/CSU | Bundestag | 104 - Mettmann II | 5 |  |  |
+| [Peter Boehringer](peter-boehringer-68435.md) | AfD | Bundestag | 231 - Amberg | 5 | 1 |  |
+| [Peter Bohnhof](peter-bohnhof-68436.md) | AfD | Bundestag |  | 5 | 2 | 2 |
+| [Peter Felser](peter-felser-68519.md) | AfD | Bundestag |  | 5 | 1 | 1 |
+| [Philip Hoffmann](philip-hoffmann-68607.md) | CDU/CSU | Bundestag | 297 - Saarlouis | 5 |  |  |
+| [Philipp Amthor](philipp-amthor-68388.md) | CDU/CSU | Bundestag | 16 - Mecklenburgische Seenplatte I - Vorpommern-Greifswald II | 5 | 1 |  |
+| [Philipp Rottwilm](philipp-rottwilm-68832.md) | SPD | Bundestag | 169 - Schwalm-Eder | 5 |  |  |
+| [Pierre Lamely](pierre-lamely-68689.md) | AfD | Bundestag | 173 - Fulda | 5 | 2 |  |
+| [Raimond Scheirich](raimond-scheirich-68851.md) | AfD | Bundestag | 251 - Augsburg-Stadt | 5 |  | 2 |
+| [Rainer Galla](rainer-galla-68533.md) | AfD | Bundestag | 63 - Frankfurt (Oder) - Oder-Spree | 5 | 3 |  |
+| [Rainer Gross](rainer-gross-68558.md) | AfD | Bundestag |  | 5 | 4 |  |
+| [Rainer Kraft](rainer-kraft-68668.md) | AfD | Bundestag |  | 5 |  |  |
+| [Rainer Rothfuß](rainer-rothfuss-68831.md) | AfD | Bundestag | 256 - Oberallgäu | 5 | 4 | 13 |
+| [Ralf Stegner](ralf-stegner-68911.md) | SPD | Bundestag | 7 - Pinneberg | 5 |  |  |
+| [Ralph Brinkhaus](ralph-brinkhaus-68451.md) | CDU/CSU | Bundestag | 130 - Gütersloh I | 5 | 1 |  |
+| [Ralph Edelhäußer](ralph-edelhausser-68501.md) | CDU/CSU | Bundestag | 245 - Roth | 5 |  |  |
+| [Rasha Nasr](rasha-nasr-68765.md) | SPD | Bundestag | 158 - Dresden I | 5 |  |  |
+| [Rebecca Lenhard](rebecca-lenhard-68701.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 243 - Nürnberg-Nord | 5 |  | 1 |
+| [Reem Alabali Radovan](reem-alabali-radovan-68384.md) | SPD | Bundestag | 12 - Schwerin - Ludwigslust-Parchim I - Nordwestmecklenburg I | 5 |  |  |
+| [Reinhard Brandl](reinhard-brandl-68446.md) | CDU/CSU | Bundestag | 215 - Ingolstadt | 5 |  |  |
+| [Reinhard Mixl](reinhard-mixl-68749.md) | AfD | Bundestag | 233 - Schwandorf | 5 | 6 | 1 |
+| [René Bochmann](rene-bochmann-68432.md) | AfD | Bundestag | 150 - Nordsachsen | 5 | 5 |  |
+| [René Springer](rene-springer-68904.md) | AfD | Bundestag | 59 - Märkisch-Oderland - Barnim II | 5 | 1 | 1 |
+| [Reza Asghari](reza-asghari-69042.md) | CDU/CSU | Bundestag | 49 - Salzgitter - Wolfenbüttel | 5 |  |  |
+| [Ricarda Lang](ricarda-lang-68690.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 269 - Backnang - Schwäbisch Gmünd | 5 | 1 |  |
+| [Rita Schwarzelühr-Sutter](rita-schwarzeluhr-sutter-68886.md) | SPD | Bundestag | 288 - Waldshut | 5 |  |  |
+| [Robert Teske](robert-teske-68929.md) | AfD | Bundestag | 195 - Suhl - Schmalkalden-Meiningen - Hildburghausen - Sonneberg | 5 |  |  |
+| [Robin Jünger](robin-junger-68627.md) | AfD | Bundestag | 172 - Gießen | 5 | 2 | 1 |
+| [Robin Wagener](robin-wagener-68958.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 134 - Lippe I | 5 |  |  |
+| [Rocco Kever](rocco-kever-68643.md) | AfD | Bundestag | 40 - Nienburg II - Schaumburg | 5 | 3 | 2 |
+| [Roderich Kiesewetter](roderich-kiesewetter-68645.md) | CDU/CSU | Bundestag | 270 - Aalen - Heidenheim | 5 |  |  |
+| [Roland Theis](roland-theis-68930.md) | CDU/CSU | Bundestag | 298 - St. Wendel | 5 |  |  |
+| [Rolf Mützenich](rolf-mutzenich-68762.md) | SPD | Bundestag | 94 - Köln III | 5 |  |  |
+| [Ronald Gläser](ronald-glaser-68546.md) | AfD | Bundestag | 75 - Berlin-Pankow | 5 | 2 | 2 |
+| [Ronja Kemmer](ronja-kemmer-68639.md) | CDU/CSU | Bundestag | 291 - Ulm | 2 |  |  |
+| [Ruben Rupp](ruben-rupp-68837.md) | AfD | Bundestag | 269 - Backnang - Schwäbisch Gmünd | 5 | 2 | 1 |
+| [Rüdiger Lucassen](rudiger-lucassen-68711.md) | AfD | Bundestag | 91 - Euskirchen - Rhein-Erft-Kreis II | 5 |  |  |
+| [Ruppert Stüwe](ruppert-stuwe-68925.md) | SPD | Bundestag | 78 - Berlin-Steglitz-Zehlendorf | 5 |  |  |
+| [Sabine Dittmar](sabine-dittmar-68484.md) | SPD | Bundestag | 247 - Bad Kissingen | 5 |  |  |
+| [Sabine Poschmann](sabine-poschmann-68799.md) | SPD | Bundestag | 142 - Dortmund II | 5 |  |  |
+| [Sahra Mirow](sahra-mirow-68748.md) | Die Linke | Bundestag | 274 - Heidelberg | 5 |  |  |
+| [Sanae Abdi](sanae-abdi-68376.md) | SPD | Bundestag | 92 - Köln I | 5 |  |  |
+| [Sandra Carstensen](sandra-carstensen-68467.md) | CDU/CSU | Bundestag | 6 - Plön - Neumünster | 5 | 1 |  |
+| [Sandra Detzer](sandra-detzer-68479.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 265 - Ludwigsburg | 5 |  |  |
+| [Sandra Stein](sandra-stein-68912.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 146 - Hochsauerlandkreis | 5 |  |  |
+| [Sara Nanni](sara-nanni-68764.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 106 - Düsseldorf II | 5 |  |  |
+| [Sarah Vollath](sarah-vollath-68952.md) | Die Linke | Bundestag | 215 - Ingolstadt | 5 | 2 |  |
+| [Sascha Lensing](sascha-lensing-68702.md) | AfD | Bundestag | 115 - Duisburg II | 5 |  | 4 |
+| [Sascha Müller](sascha-muller-68759.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 244 - Nürnberg-Süd | 5 |  | 3 |
+| [Sascha van Beek](sascha-van-beek-68415.md) | CDU/CSU | Bundestag | 112 - Wesel I | 5 | 1 |  |
+| [Sascha Wagner](sascha-wagner-68961.md) | Die Linke | Bundestag | 116 - Oberhausen - Wesel III | 5 | 2 | 1 |
+| [Saskia Esken](saskia-esken-68512.md) | SPD | Bundestag | 280 - Calw | 5 |  |  |
+| [Saskia Ludwig](saskia-ludwig-68715.md) | CDU/CSU | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 5 |  |  |
+| [Schahina Gambir](schahina-gambir-68535.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 133 - Minden-Lübbecke I | 5 |  | 1 |
+| [Sebastian Fiedler](sebastian-fiedler-68523.md) | SPD | Bundestag | 117 - Mülheim - Essen I | 5 |  |  |
+| [Sebastian Hartmann](sebastian-hartmann-68579.md) | SPD | Bundestag | 96 - Rhein-Sieg-Kreis I | 5 |  |  |
+| [Sebastian Maack](sebastian-maack-68718.md) | AfD | Bundestag | 76 - Berlin-Reinickendorf | 5 | 3 | 7 |
+| [Sebastian Münzenmaier](sebastian-munzenmaier-68761.md) | AfD | Bundestag | 208 - Kaiserslautern | 5 |  |  |
+| [Sebastian Roloff](sebastian-roloff-68828.md) | SPD | Bundestag | 218 - München-Süd | 5 |  |  |
+| [Sebastian Schäfer](sebastian-schafer-68889.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 261 - Esslingen | 5 | 1 |  |
+| [Sebastian Schmidt](sebastian-schmidt-68866.md) | CDU/CSU | Bundestag | 9 - Ostholstein - Stormarn-Nord | 5 | 1 |  |
+| [Sebastian Steineke](sebastian-steineke-68913.md) | CDU/CSU | Bundestag | 56 - Prignitz - Ostprignitz-Ruppin - Havelland I | 5 |  |  |
+| [Sepp Müller](sepp-muller-68760.md) | CDU/CSU | Bundestag | 70 - Anhalt - Dessau - Wittenberg | 5 |  |  |
+| [Serap Güler](serap-guler-68565.md) | CDU/CSU | Bundestag | 92 - Köln I | 5 |  |  |
+| [Serdar Yüksel](serdar-yuksel-68989.md) | SPD | Bundestag | 139 - Bochum I | 5 |  |  |
+| [Sergej Minich](sergej-minich-68747.md) | AfD | Bundestag | 54 - Bremen I | 5 | 1 | 1 |
+| [Siegfried Walch](siegfried-walch-68962.md) | CDU/CSU | Bundestag | 224 - Traunstein | 5 | 1 |  |
+| [Sieghard Knodel](sieghard-knodel-68656.md) | fraktionslos | Bundestag |  | 5 |  |  |
+| [Siemtje Möller](siemtje-moller-68753.md) | SPD | Bundestag | 26 - Friesland - Wilhelmshaven - Wittmund | 5 | 1 |  |
+| [Silke Launert](silke-launert-68694.md) | CDU/CSU | Bundestag | 236 - Bayreuth | 5 |  |  |
+| [Silvia Breher](silvia-breher-68449.md) | CDU/CSU | Bundestag | 32 - Cloppenburg - Vechta | 5 |  |  |
+| [Simone Borchardt](simone-borchardt-68439.md) | CDU/CSU | Bundestag | 13 - Ludwigslust-Parchim II - Nordwestmecklenburg II - Landkreis Rostock I | 5 | 1 |  |
+| [Simone Fischer](simone-fischer-68525.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 258 - Stuttgart I | 5 | 2 | 1 |
+| [Sonja Eichwede](sonja-eichwede-68504.md) | SPD | Bundestag | 60 - Brandenburg an der Havel - Potsdam-Mittelmark I - Havelland III - Teltow-Fläming I | 5 |  |  |
+| [Sonja Lemke](sonja-lemke-68699.md) | Die Linke | Bundestag | 142 - Dortmund II | 5 | 1 | 2 |
+| [Sören Bartol](soren-bartol-68405.md) | SPD | Bundestag | 170 - Marburg | 5 |  |  |
+| [Sören Pellmann](soren-pellmann-68790.md) | Die Linke | Bundestag | 152 - Leipzig II | 5 | 2 |  |
 | [Stefan Glaser](stefan-glaser-70561.md) | CDU/CSU | Bundestag | 282 - Lörrach - Müllheim | 3 |  |  |
-| [Stefan Henze](stefan-henze-68592.md) | AfD | Bundestag | 47 - Hannover-Land II | 4 |  |  |
-| [Stefan Keuter](stefan-keuter-68642.md) | AfD | Bundestag | 119 - Essen III | 4 |  |  |
-| [Stefan Korbach](stefan-korbach-68664.md) | CDU/CSU | Bundestag | 178 - Wiesbaden | 4 |  |  |
-| [Stefan Möller](stefan-moller-68754.md) | AfD | Bundestag | 189 - Eisenach - Wartburgkreis - Unstrut-Hainich-Kreis | 4 |  |  |
-| [Stefan Nacke](stefan-nacke-68763.md) | CDU/CSU | Bundestag | 128 - Münster | 4 |  |  |
-| [Stefan Rouenhoff](stefan-rouenhoff-68833.md) | CDU/CSU | Bundestag | 111 - Kleve | 4 |  |  |
-| [Stefan Schmidt](stefan-schmidt-68867.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 232 - Regensburg | 4 |  |  |
-| [Stefan Schröder](stefan-schroder-68878.md) | AfD | Bundestag | 190 - Jena - Sömmerda - Weimarer Land I | 4 |  |  |
-| [Stefan Schwartze](stefan-schwartze-68884.md) | SPD | Bundestag | 132 - Herford - Minden-Lübbecke II | 4 |  |  |
-| [Stefan Seidler](stefan-seidler-68893.md) | fraktionslos | Bundestag | 1 - Flensburg - Schleswig | 4 |  |  |
-| [Stefan Zierke](stefan-zierke-68996.md) | SPD | Bundestag | 57 - Uckermark - Barnim I | 4 |  |  |
-| [Steffen Bilger](steffen-bilger-68425.md) | CDU/CSU | Bundestag | 265 - Ludwigsburg | 4 |  |  |
-| [Steffen Janich](steffen-janich-68620.md) | AfD | Bundestag | 157 - Sächsische Schweiz-Osterzgebirge | 4 |  |  |
-| [Steffen Kotré](steffen-kotre-68666.md) | AfD | Bundestag | 62 - Dahme-Spreewald - Teltow-Fläming III | 4 |  |  |
-| [Steffi Lemke](steffi-lemke-68700.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 70 - Anhalt - Dessau - Wittenberg | 4 |  |  |
-| [Stella Merendino](stella-merendino-68736.md) | Die Linke | Bundestag | 74 - Berlin-Mitte | 4 |  |  |
-| [Stephan Albani](stephan-albani-68385.md) | CDU/CSU | Bundestag | 27 - Oldenburg - Ammerland | 4 |  |  |
-| [Stephan Brandner](stephan-brandner-68447.md) | AfD | Bundestag | 193 - Gera - Greiz - Altenburger Land | 4 |  |  |
-| [Stephan Mayer](stephan-mayer-68729.md) | CDU/CSU | Bundestag | 211 - Altötting | 4 |  |  |
-| [Stephan Pilsinger](stephan-pilsinger-68793.md) | CDU/CSU | Bundestag | 219 - München-West/Mitte | 4 |  |  |
-| [Stephan Protschka](stephan-protschka-68801.md) | AfD | Bundestag | 229 - Rottal-Inn | 4 |  |  |
-| [Stephan Stracke](stephan-stracke-68920.md) | CDU/CSU | Bundestag | 257 - Ostallgäu | 4 |  |  |
-| [Susanne Hierl](susanne-hierl-68601.md) | CDU/CSU | Bundestag | 231 - Amberg | 4 |  |  |
-| [Sven Lehmann](sven-lehmann-68698.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 93 - Köln II | 4 |  |  |
-| [Sven Wendorf](sven-wendorf-68972.md) | AfD | Bundestag | 8 - Segeberg - Stormarn-Mitte | 4 |  |  |
-| [Svenja Schulze](svenja-schulze-68882.md) | SPD | Bundestag | 128 - Münster | 4 |  |  |
-| [Svenja Stadler](svenja-stadler-68905.md) | SPD | Bundestag | 36 - Harburg | 4 |  |  |
-| [Swantje Michaelsen](swantje-michaelsen-68740.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 42 - Stadt Hannover II | 4 |  |  |
-| [Sylvia Rietenberg](sylvia-rietenberg-68824.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 128 - Münster | 4 |  |  |
-| [Tamara Mazzi](tamara-mazzi-68732.md) | Die Linke | Bundestag | 5 - Kiel | 4 |  |  |
-| [Tanja Machalet](tanja-machalet-68719.md) | SPD | Bundestag | 203 - Montabaur | 4 |  |  |
-| [Tarek Al-Wazir](tarek-al-wazir-68383.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 184 - Offenbach | 4 |  |  |
-| [Thomas Bareiß](thomas-bareiss-68404.md) | CDU/CSU | Bundestag | 295 - Zollernalb - Sigmaringen | 4 |  |  |
-| [Thomas Dietz](thomas-dietz-68481.md) | AfD | Bundestag | 163 - Erzgebirgskreis I | 4 |  |  |
-| [Thomas Erndl](thomas-erndl-68509.md) | CDU/CSU | Bundestag | 226 - Deggendorf | 4 |  |  |
-| [Thomas Fetsch](thomas-fetsch-68521.md) | AfD | Bundestag | 187 - Bergstraße | 4 |  |  |
-| [Thomas Gebhart](thomas-gebhart-68540.md) | CDU/CSU | Bundestag | 210 - Südpfalz | 4 |  |  |
-| [Thomas Jarzombek](thomas-jarzombek-68622.md) | CDU/CSU | Bundestag | 105 - Düsseldorf I | 4 |  |  |
-| [Thomas Korell](thomas-korell-68665.md) | AfD | Bundestag | 66 - Altmark - Jerichower Land | 4 |  |  |
-| [Thomas Ladzinski](thomas-ladzinski-68688.md) | AfD | Bundestag | 158 - Dresden I | 4 |  |  |
-| [Thomas Pauls](thomas-pauls-68786.md) | CDU/CSU | Bundestag | 176 - Wetterau I | 4 |  |  |
-| [Thomas Rachel](thomas-rachel-68806.md) | CDU/CSU | Bundestag | 89 - Düren | 4 |  |  |
-| [Thomas Röwekamp](thomas-rowekamp-68840.md) | CDU/CSU | Bundestag | 54 - Bremen I | 4 |  |  |
-| [Thomas Silberhorn](thomas-silberhorn-68899.md) | CDU/CSU | Bundestag | 235 - Bamberg | 4 |  |  |
-| [Thomas Stephan](thomas-stephan-68916.md) | AfD | Bundestag | 207 - Neustadt - Speyer | 4 |  |  |
-| [Thorsten Frei](thorsten-frei-68528.md) | CDU/CSU | Bundestag | 286 - Schwarzwald-Baar | 4 |  |  |
-| [Thorsten Rudolph](thorsten-rudolph-68834.md) | SPD | Bundestag | 198 - Koblenz | 4 |  |  |
-| [Tijen Ataoğlu](tijen-ataoglu-68393.md) | CDU/CSU | Bundestag | 137 - Hagen - Ennepe-Ruhr-Kreis I | 4 |  |  |
-| [Till Steffen](till-steffen-68908.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 20 - Hamburg-Eimsbüttel | 4 |  |  |
-| [Tilman Kuban](tilman-kuban-68677.md) | CDU/CSU | Bundestag | 47 - Hannover-Land II | 4 |  |  |
-| [Tim Klüssendorf](tim-klussendorf-68654.md) | SPD | Bundestag | 11 - Lübeck | 4 |  |  |
-| [Timon Dzienus](timon-dzienus-68493.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 41 - Stadt Hannover I | 4 |  |  |
-| [Tina Winklmann](tina-winklmann-68983.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 233 - Schwandorf | 4 |  |  |
-| [Tino Chrupalla](tino-chrupalla-68470.md) | AfD | Bundestag | 156 - Görlitz | 4 |  |  |
-| [Tino Sorge](tino-sorge-68902.md) | CDU/CSU | Bundestag | 69 - Magdeburg | 4 |  |  |
-| [Tobias Ebenberger](tobias-ebenberger-68497.md) | AfD | Bundestag | 96 - Rhein-Sieg-Kreis I | 4 |  |  |
-| [Tobias Matthias Peterka](tobias-matthias-peterka-68791.md) | AfD | Bundestag | 236 - Bayreuth | 4 |  |  |
-| [Tobias Teich](tobias-teich-68927.md) | AfD | Bundestag | 217 - München-Ost | 4 |  |  |
-| [Tobias Winkler](tobias-winkler-68982.md) | CDU/CSU | Bundestag | 242 - Fürth | 4 |  |  |
-| [Torben Braga](torben-braga-68443.md) | AfD | Bundestag |  | 4 |  |  |
-| [Truels Reichardt](truels-reichardt-68817.md) | SPD | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 4 |  |  |
-| [Udo Hemmelgarn](udo-hemmelgarn-68590.md) | AfD | Bundestag | 134 - Lippe I | 4 |  |  |
-| [Ulle Schauws](ulle-schauws-68849.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 113 - Krefeld II - Wesel II | 4 |  |  |
-| [Ulrich Lange](ulrich-lange-68691.md) | CDU/CSU | Bundestag | 253 - Donau-Ries | 4 |  |  |
-| [Ulrich Thoden](ulrich-thoden-68933.md) | Die Linke | Bundestag | 127 - Steinfurt III | 4 |  |  |
-| [Ulrich von Zons](ulrich-von-zons-69001.md) | AfD | Bundestag | 145 - Soest | 4 |  |  |
-| [Ulrike Schielke-Ziesing](ulrike-schielke-ziesing-68854.md) | AfD | Bundestag | 17 - Mecklenburgische Seenplatte II - Landkreis Rostock III | 4 |  |  |
-| [Uwe Feiler](uwe-feiler-68518.md) | CDU/CSU | Bundestag | 58 - Oberhavel - Havelland II | 4 |  |  |
-| [Uwe Schmidt](uwe-schmidt-68868.md) | SPD | Bundestag | 55 - Bremen II - Bremerhaven | 4 |  |  |
-| [Uwe Schulz](uwe-schulz-68881.md) | AfD | Bundestag |  | 4 |  |  |
-| [Vanessa-Kim Zobel](vanessa-kim-zobel-69000.md) | CDU/CSU | Bundestag | 30 - Stade I - Rotenburg II | 4 |  |  |
-| [Verena Hubertz](verena-hubertz-68615.md) | SPD | Bundestag | 202 - Trier | 4 |  |  |
-| [Victoria Broßart](victoria-brossart-68454.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 221 - Rosenheim | 4 |  |  |
-| [Vinzenz Glaser](vinzenz-glaser-68545.md) | Die Linke | Bundestag | 281 - Freiburg | 4 |  |  |
-| [Violetta Bock](violetta-bock-68433.md) | Die Linke | Bundestag | 167 - Kassel | 4 |  |  |
-| [Vivian Tauschwitz](vivian-tauschwitz-68926.md) | CDU/CSU | Bundestag | 35 - Rotenburg I - Heidekreis | 4 |  |  |
-| [Volker Mayer-Lay](volker-mayer-lay-68731.md) | CDU/CSU | Bundestag | 293 - Bodensee | 4 |  |  |
-| [Volker Scheurell](volker-scheurell-68853.md) | AfD | Bundestag | 70 - Anhalt - Dessau - Wittenberg | 4 |  |  |
-| [Wiebke Esdar](wiebke-esdar-68511.md) | SPD | Bundestag | 131 - Bielefeld - Gütersloh II | 4 |  |  |
-| [Wilfried Oellers](wilfried-oellers-68773.md) | CDU/CSU | Bundestag | 88 - Heinsberg | 4 |  |  |
-| [Wilhelm Gebhard](wilhelm-gebhard-68539.md) | CDU/CSU | Bundestag | 168 - Werra-Meißner - Hersfeld-Rotenburg | 4 |  |  |
-| [Wolfgang Dahler](wolfgang-dahler-68475.md) | CDU/CSU | Bundestag | 292 - Biberach | 4 |  |  |
-| [Wolfgang Stefinger](wolfgang-stefinger-68909.md) | CDU/CSU | Bundestag | 217 - München-Ost | 4 |  |  |
-| [Wolfgang Wiehle](wolfgang-wiehle-68975.md) | AfD | Bundestag | 218 - München-Süd | 4 |  |  |
-| [Yannick Bury](yannick-bury-68459.md) | CDU/CSU | Bundestag | 283 - Emmendingen - Lahr | 4 |  |  |
-| [Zada Salihović](zada-salihovic-68845.md) | Die Linke | Bundestag |  | 4 |  |  |
-| [Zoe Mayer](zoe-mayer-68730.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 271 - Karlsruhe-Stadt | 4 |  |  |
+| [Stefan Henze](stefan-henze-68592.md) | AfD | Bundestag | 47 - Hannover-Land II | 5 | 2 |  |
+| [Stefan Keuter](stefan-keuter-68642.md) | AfD | Bundestag | 119 - Essen III | 5 |  | 8 |
+| [Stefan Korbach](stefan-korbach-68664.md) | CDU/CSU | Bundestag | 178 - Wiesbaden | 5 |  |  |
+| [Stefan Möller](stefan-moller-68754.md) | AfD | Bundestag | 189 - Eisenach - Wartburgkreis - Unstrut-Hainich-Kreis | 5 | 5 | 2 |
+| [Stefan Nacke](stefan-nacke-68763.md) | CDU/CSU | Bundestag | 128 - Münster | 5 | 1 |  |
+| [Stefan Rouenhoff](stefan-rouenhoff-68833.md) | CDU/CSU | Bundestag | 111 - Kleve | 5 |  |  |
+| [Stefan Schmidt](stefan-schmidt-68867.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 232 - Regensburg | 5 | 1 |  |
+| [Stefan Schröder](stefan-schroder-68878.md) | AfD | Bundestag | 190 - Jena - Sömmerda - Weimarer Land I | 5 | 1 |  |
+| [Stefan Schwartze](stefan-schwartze-68884.md) | SPD | Bundestag | 132 - Herford - Minden-Lübbecke II | 5 | 1 |  |
+| [Stefan Seidler](stefan-seidler-68893.md) | fraktionslos | Bundestag | 1 - Flensburg - Schleswig | 5 |  |  |
+| [Stefan Zierke](stefan-zierke-68996.md) | SPD | Bundestag | 57 - Uckermark - Barnim I | 5 |  |  |
+| [Steffen Bilger](steffen-bilger-68425.md) | CDU/CSU | Bundestag | 265 - Ludwigsburg | 5 | 1 |  |
+| [Steffen Janich](steffen-janich-68620.md) | AfD | Bundestag | 157 - Sächsische Schweiz-Osterzgebirge | 5 | 4 |  |
+| [Steffen Kotré](steffen-kotre-68666.md) | AfD | Bundestag | 62 - Dahme-Spreewald - Teltow-Fläming III | 5 |  |  |
+| [Steffi Lemke](steffi-lemke-68700.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 70 - Anhalt - Dessau - Wittenberg | 5 |  |  |
+| [Stella Merendino](stella-merendino-68736.md) | Die Linke | Bundestag | 74 - Berlin-Mitte | 5 | 1 |  |
+| [Stephan Albani](stephan-albani-68385.md) | CDU/CSU | Bundestag | 27 - Oldenburg - Ammerland | 5 |  |  |
+| [Stephan Brandner](stephan-brandner-68447.md) | AfD | Bundestag | 193 - Gera - Greiz - Altenburger Land | 5 | 4 | 4 |
+| [Stephan Mayer](stephan-mayer-68729.md) | CDU/CSU | Bundestag | 211 - Altötting | 5 |  |  |
+| [Stephan Pilsinger](stephan-pilsinger-68793.md) | CDU/CSU | Bundestag | 219 - München-West/Mitte | 5 | 1 |  |
+| [Stephan Protschka](stephan-protschka-68801.md) | AfD | Bundestag | 229 - Rottal-Inn | 5 |  |  |
+| [Stephan Stracke](stephan-stracke-68920.md) | CDU/CSU | Bundestag | 257 - Ostallgäu | 5 | 1 |  |
+| [Susanne Hierl](susanne-hierl-68601.md) | CDU/CSU | Bundestag | 231 - Amberg | 5 | 1 |  |
+| [Sven Lehmann](sven-lehmann-68698.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 93 - Köln II | 5 |  | 1 |
+| [Sven Wendorf](sven-wendorf-68972.md) | AfD | Bundestag | 8 - Segeberg - Stormarn-Mitte | 5 | 7 | 3 |
+| [Svenja Schulze](svenja-schulze-68882.md) | SPD | Bundestag | 128 - Münster | 5 |  |  |
+| [Svenja Stadler](svenja-stadler-68905.md) | SPD | Bundestag | 36 - Harburg | 5 |  |  |
+| [Swantje Michaelsen](swantje-michaelsen-68740.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 42 - Stadt Hannover II | 5 | 1 |  |
+| [Sylvia Rietenberg](sylvia-rietenberg-68824.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 128 - Münster | 5 | 2 |  |
+| [Tamara Mazzi](tamara-mazzi-68732.md) | Die Linke | Bundestag | 5 - Kiel | 5 | 1 |  |
+| [Tanja Machalet](tanja-machalet-68719.md) | SPD | Bundestag | 203 - Montabaur | 5 | 1 |  |
+| [Tarek Al-Wazir](tarek-al-wazir-68383.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 184 - Offenbach | 5 |  |  |
+| [Thomas Bareiß](thomas-bareiss-68404.md) | CDU/CSU | Bundestag | 295 - Zollernalb - Sigmaringen | 5 |  |  |
+| [Thomas Dietz](thomas-dietz-68481.md) | AfD | Bundestag | 163 - Erzgebirgskreis I | 5 | 3 | 2 |
+| [Thomas Erndl](thomas-erndl-68509.md) | CDU/CSU | Bundestag | 226 - Deggendorf | 5 |  |  |
+| [Thomas Fetsch](thomas-fetsch-68521.md) | AfD | Bundestag | 187 - Bergstraße | 5 | 4 | 3 |
+| [Thomas Gebhart](thomas-gebhart-68540.md) | CDU/CSU | Bundestag | 210 - Südpfalz | 5 |  |  |
+| [Thomas Jarzombek](thomas-jarzombek-68622.md) | CDU/CSU | Bundestag | 105 - Düsseldorf I | 5 |  |  |
+| [Thomas Korell](thomas-korell-68665.md) | AfD | Bundestag | 66 - Altmark - Jerichower Land | 5 | 1 | 1 |
+| [Thomas Ladzinski](thomas-ladzinski-68688.md) | AfD | Bundestag | 158 - Dresden I | 5 |  | 1 |
+| [Thomas Pauls](thomas-pauls-68786.md) | CDU/CSU | Bundestag | 176 - Wetterau I | 5 |  |  |
+| [Thomas Rachel](thomas-rachel-68806.md) | CDU/CSU | Bundestag | 89 - Düren | 5 |  |  |
+| [Thomas Röwekamp](thomas-rowekamp-68840.md) | CDU/CSU | Bundestag | 54 - Bremen I | 5 |  |  |
+| [Thomas Silberhorn](thomas-silberhorn-68899.md) | CDU/CSU | Bundestag | 235 - Bamberg | 5 |  |  |
+| [Thomas Stephan](thomas-stephan-68916.md) | AfD | Bundestag | 207 - Neustadt - Speyer | 5 | 2 |  |
+| [Thorsten Frei](thorsten-frei-68528.md) | CDU/CSU | Bundestag | 286 - Schwarzwald-Baar | 5 |  |  |
+| [Thorsten Rudolph](thorsten-rudolph-68834.md) | SPD | Bundestag | 198 - Koblenz | 5 |  |  |
+| [Tijen Ataoğlu](tijen-ataoglu-68393.md) | CDU/CSU | Bundestag | 137 - Hagen - Ennepe-Ruhr-Kreis I | 5 |  |  |
+| [Till Steffen](till-steffen-68908.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 20 - Hamburg-Eimsbüttel | 5 |  |  |
+| [Tilman Kuban](tilman-kuban-68677.md) | CDU/CSU | Bundestag | 47 - Hannover-Land II | 5 |  |  |
+| [Tim Klüssendorf](tim-klussendorf-68654.md) | SPD | Bundestag | 11 - Lübeck | 5 |  |  |
+| [Timon Dzienus](timon-dzienus-68493.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 41 - Stadt Hannover I | 5 |  |  |
+| [Tina Winklmann](tina-winklmann-68983.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 233 - Schwandorf | 5 |  | 1 |
+| [Tino Chrupalla](tino-chrupalla-68470.md) | AfD | Bundestag | 156 - Görlitz | 5 |  |  |
+| [Tino Sorge](tino-sorge-68902.md) | CDU/CSU | Bundestag | 69 - Magdeburg | 5 |  |  |
+| [Tobias Ebenberger](tobias-ebenberger-68497.md) | AfD | Bundestag | 96 - Rhein-Sieg-Kreis I | 5 | 7 | 5 |
+| [Tobias Matthias Peterka](tobias-matthias-peterka-68791.md) | AfD | Bundestag | 236 - Bayreuth | 5 | 7 | 2 |
+| [Tobias Teich](tobias-teich-68927.md) | AfD | Bundestag | 217 - München-Ost | 5 | 3 | 3 |
+| [Tobias Winkler](tobias-winkler-68982.md) | CDU/CSU | Bundestag | 242 - Fürth | 5 | 1 |  |
+| [Torben Braga](torben-braga-68443.md) | AfD | Bundestag |  | 5 | 1 | 1 |
+| [Truels Reichardt](truels-reichardt-68817.md) | SPD | Bundestag | 2 - Nordfriesland - Dithmarschen Nord | 5 |  |  |
+| [Udo Hemmelgarn](udo-hemmelgarn-68590.md) | AfD | Bundestag | 134 - Lippe I | 5 |  |  |
+| [Ulle Schauws](ulle-schauws-68849.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 113 - Krefeld II - Wesel II | 5 | 2 | 1 |
+| [Ulrich Lange](ulrich-lange-68691.md) | CDU/CSU | Bundestag | 253 - Donau-Ries | 5 |  |  |
+| [Ulrich Thoden](ulrich-thoden-68933.md) | Die Linke | Bundestag | 127 - Steinfurt III | 5 |  |  |
+| [Ulrich von Zons](ulrich-von-zons-69001.md) | AfD | Bundestag | 145 - Soest | 5 | 9 | 2 |
+| [Ulrike Schielke-Ziesing](ulrike-schielke-ziesing-68854.md) | AfD | Bundestag | 17 - Mecklenburgische Seenplatte II - Landkreis Rostock III | 5 |  |  |
+| [Uwe Feiler](uwe-feiler-68518.md) | CDU/CSU | Bundestag | 58 - Oberhavel - Havelland II | 5 |  |  |
+| [Uwe Schmidt](uwe-schmidt-68868.md) | SPD | Bundestag | 55 - Bremen II - Bremerhaven | 5 |  |  |
+| [Uwe Schulz](uwe-schulz-68881.md) | AfD | Bundestag |  | 5 |  | 5 |
+| [Vanessa-Kim Zobel](vanessa-kim-zobel-69000.md) | CDU/CSU | Bundestag | 30 - Stade I - Rotenburg II | 5 |  |  |
+| [Verena Hubertz](verena-hubertz-68615.md) | SPD | Bundestag | 202 - Trier | 5 |  |  |
+| [Victoria Broßart](victoria-brossart-68454.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 221 - Rosenheim | 5 |  |  |
+| [Vinzenz Glaser](vinzenz-glaser-68545.md) | Die Linke | Bundestag | 281 - Freiburg | 5 |  |  |
+| [Violetta Bock](violetta-bock-68433.md) | Die Linke | Bundestag | 167 - Kassel | 5 |  |  |
+| [Vivian Tauschwitz](vivian-tauschwitz-68926.md) | CDU/CSU | Bundestag | 35 - Rotenburg I - Heidekreis | 5 |  |  |
+| [Volker Mayer-Lay](volker-mayer-lay-68731.md) | CDU/CSU | Bundestag | 293 - Bodensee | 5 |  |  |
+| [Volker Scheurell](volker-scheurell-68853.md) | AfD | Bundestag | 70 - Anhalt - Dessau - Wittenberg | 5 | 2 | 1 |
+| [Wiebke Esdar](wiebke-esdar-68511.md) | SPD | Bundestag | 131 - Bielefeld - Gütersloh II | 5 | 1 |  |
+| [Wilfried Oellers](wilfried-oellers-68773.md) | CDU/CSU | Bundestag | 88 - Heinsberg | 5 | 1 |  |
+| [Wilhelm Gebhard](wilhelm-gebhard-68539.md) | CDU/CSU | Bundestag | 168 - Werra-Meißner - Hersfeld-Rotenburg | 5 |  |  |
+| [Wolfgang Dahler](wolfgang-dahler-68475.md) | CDU/CSU | Bundestag | 292 - Biberach | 5 |  |  |
+| [Wolfgang Stefinger](wolfgang-stefinger-68909.md) | CDU/CSU | Bundestag | 217 - München-Ost | 5 |  |  |
+| [Wolfgang Wiehle](wolfgang-wiehle-68975.md) | AfD | Bundestag | 218 - München-Süd | 5 |  | 1 |
+| [Yannick Bury](yannick-bury-68459.md) | CDU/CSU | Bundestag | 283 - Emmendingen - Lahr | 5 |  |  |
+| [Zada Salihović](zada-salihovic-68845.md) | Die Linke | Bundestag |  | 5 | 3 |  |
+| [Zoe Mayer](zoe-mayer-68730.md) | BÜNDNIS 90/DIE GRÜNEN | Bundestag | 271 - Karlsruhe-Stadt | 5 |  |  |
+
+## Votes against their party's majority on our ground
+
+DERIVED from each roll call, as the UK's whip lists are read: a party's line is the side most of its members who voted Yes or No took (parties of three or more, ties left out, members with no group line never counted). A free vote or an allowed split looks the same, so this is a record to read, never a verdict.
+
+| Member | Party | Against | Of votes with a line | Latest |
+|---|---|---|---|---|
+| [Andreas Mayer](andreas-mayer-68728.md) | AfD | 2 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Bernd Schattner](bernd-schattner-68848.md) | AfD | 2 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Carina Schießl](carina-schiessl-68856.md) | AfD | 2 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Christian Wirth](christian-wirth-68984.md) | AfD | 2 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Christian Zaum](christian-zaum-68990.md) | AfD | 2 | 4 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Kay Gottschalk](kay-gottschalk-68550.md) | AfD | 2 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Kerstin Przygodda](kerstin-przygodda-68802.md) | AfD | 2 | 3 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Martin Erwin Renner](martin-erwin-renner-68822.md) | AfD | 2 | 4 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Maximilian Krah](maximilian-krah-68669.md) | AfD | 2 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Michael Kaufmann](michael-kaufmann-68637.md) | AfD | 2 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Sebastian Münzenmaier](sebastian-munzenmaier-68761.md) | AfD | 2 | 4 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Arne Onni Raue](arne-onni-raue-68811.md) | AfD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Esther Dilcher](esther-dilcher-68482.md) | SPD | 1 | 4 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Gerold Otten](gerold-otten-68780.md) | AfD | 1 | 4 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Janosch Dahmen](janosch-dahmen-68476.md) | BÜNDNIS 90/DIE GRÜNEN | 1 | 5 | 8 Oct 2026: Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) |
+| [Kerstin Griese](kerstin-griese-68556.md) | SPD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Lars Haise](lars-haise-68575.md) | AfD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Leif-Erik Holm](leif-erik-holm-68609.md) | AfD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Markus Frohnmaier](markus-frohnmaier-68530.md) | AfD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Metin Hakverdi](metin-hakverdi-68576.md) | SPD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Michael Meister](michael-meister-68735.md) | CDU/CSU | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Rainer Kraft](rainer-kraft-68668.md) | AfD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [René Bochmann](rene-bochmann-68432.md) | AfD | 1 | 4 | 8 Oct 2026: Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) |
+| [Sabine Dittmar](sabine-dittmar-68484.md) | SPD | 1 | 4 | 8 Oct 2026: Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) |
+| [Saskia Ludwig](saskia-ludwig-68715.md) | CDU/CSU | 1 | 5 | 6 Nov 2025: Änderung der internationalen Gesundheitsvorschriften |
+| [Stefan Schröder](stefan-schroder-68878.md) | AfD | 1 | 4 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Steffen Kotré](steffen-kotre-68666.md) | AfD | 1 | 5 | 8 Oct 2026: Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) |
+| [Tamara Mazzi](tamara-mazzi-68732.md) | Die Linke | 1 | 5 | 8 Oct 2026: Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) |
+| [Tobias Teich](tobias-teich-68927.md) | AfD | 1 | 3 | 8 Oct 2026: Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) |
+| [Torben Braga](torben-braga-68443.md) | AfD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
+| [Victoria Broßart](victoria-brossart-68454.md) | BÜNDNIS 90/DIE GRÜNEN | 1 | 5 | 8 Oct 2026: Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT) |
+| [Wiebke Esdar](wiebke-esdar-68511.md) | SPD | 1 | 5 | 8 Oct 2026: Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag) |
 
 ## Groups on our ground
 
 Committees, cross-party groups and declared interests whose NAME the config reads as on our ground (config/member-intel-groups.yaml), with the members the parliament records in them. Membership is not a stance.
 
-- **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend** (committee; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 75 member(s)): [Angela Rudzka](angela-rudzka-68835.md), [Anja Reinalter](anja-reinalter-68820.md), [Anja Weisgerber](anja-weisgerber-68969.md), [Anna Leonore Labitzke Rathert](anna-leonore-labitzke-rathert-68687.md), [Anne König](anne-konig-68682.md), [Astrid Timmermann-Fechter](astrid-timmermann-fechter-68935.md), [Beatrix von Storch](beatrix-von-storch-68919.md), [Birgit Bessin](birgit-bessin-68420.md), [Cansın Köktürk](cansin-kokturk-68680.md), [Carolin Wagner](carolin-wagner-68959.md), [Carsten Brodesser](carsten-brodesser-68453.md), [Christian Zaum](christian-zaum-68990.md), [Christoph Naser](christoph-naser-70562.md), [Claudia Weiss](claudia-weiss-68970.md), [Corinna Rüffer](corinna-ruffer-68841.md), [Dagmar Schmidt](dagmar-schmidt-68861.md), [Daniela Rump](daniela-rump-68836.md), [David Mandrella](david-mandrella-70129.md), [Denise Loop](denise-loop-68710.md), [Emmi Zeulner](emmi-zeulner-68993.md), [Felix Döring](felix-doring-68494.md), [Felix Schreiner](felix-schreiner-68875.md), [Florian Bilic](florian-bilic-68426.md), [Gereon Bollmann](gereon-bollmann-68437.md), [Götz Frömming](gotz-fromming-68531.md), [Harald Orthey](harald-orthey-68775.md), [Heidi Reichinnek](heidi-reichinnek-68819.md), [Hendrik Bollmann](hendrik-bollmann-68438.md), [Hülya Düber](hulya-duber-68495.md), [Jan Feser](jan-feser-68520.md), [Jasmina Hostert](jasmina-hostert-68613.md), [Johann Martel](johann-martel-68723.md), [Josephine Ortleb](josephine-ortleb-68776.md), [Kathrin Gebel](kathrin-gebel-68538.md), [Katrin Staffler](katrin-staffler-68906.md), [Katrin Zschau](katrin-zschau-70826.md), [Kerstin Przygodda](kerstin-przygodda-68802.md), [Klaus-Peter Willsch](klaus-peter-willsch-68979.md), [Konrad Körner](konrad-korner-68685.md), [Lars Ehm](lars-ehm-68503.md), [Lars Rohwer](lars-rohwer-68827.md), [Lina Seitzl](lina-seitzl-68897.md), [Lukas Rehm](lukas-rehm-68815.md), [Maik Brückner](maik-bruckner-68458.md), [Mandy Eißing](mandy-eissing-68505.md), [Mareike Hermeier](mareike-hermeier-68594.md), [Maren Kaminski](maren-kaminski-68631.md), [Markus Koob](markus-koob-68662.md), [Martin Reichardt](martin-reichardt-68816.md), [Martina Kempf](martina-kempf-68640.md), [Marvin Schulz](marvin-schulz-68880.md), [Mayra Vriesema](mayra-vriesema-69047.md), [Michael Breilmann](michael-breilmann-70563.md), [Michael Hose](michael-hose-68612.md), [Misbah Khan](misbah-khan-68644.md), [Nicole Gohlke](nicole-gohlke-68549.md), [Nicole Höchst](nicole-hochst-68617.md), [Nyke Slawik](nyke-slawik-68901.md), [Oliver Kaczmarek](oliver-kaczmarek-68628.md), [Oliver Pöpsel](oliver-popsel-68803.md), [Otto Strauß](otto-strauss-68922.md), [Ralph Edelhäußer](ralph-edelhausser-68501.md), [Sabine Dittmar](sabine-dittmar-68484.md), [Saskia Esken](saskia-esken-68512.md), [Sebastian Maack](sebastian-maack-68718.md), [Simone Borchardt](simone-borchardt-68439.md), [Simone Fischer](simone-fischer-68525.md), [Stefan Nacke](stefan-nacke-68763.md), [Stephan Albani](stephan-albani-68385.md), [Sven Lehmann](sven-lehmann-68698.md), [Tina Winklmann](tina-winklmann-68983.md), [Tobias Ebenberger](tobias-ebenberger-68497.md), [Truels Reichardt](truels-reichardt-68817.md), [Ulle Schauws](ulle-schauws-68849.md), [Wolfgang Dahler](wolfgang-dahler-68475.md).
+- **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend** (committee; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 76 member(s)): [Angela Rudzka](angela-rudzka-68835.md), [Anja Reinalter](anja-reinalter-68820.md), [Anja Weisgerber](anja-weisgerber-68969.md), [Anna Leonore Labitzke Rathert](anna-leonore-labitzke-rathert-68687.md), [Anne König](anne-konig-68682.md), [Astrid Timmermann-Fechter](astrid-timmermann-fechter-68935.md), [Beatrix von Storch](beatrix-von-storch-68919.md), [Birgit Bessin](birgit-bessin-68420.md), [Cansın Köktürk](cansin-kokturk-68680.md), [Carolin Wagner](carolin-wagner-68959.md), [Carsten Brodesser](carsten-brodesser-68453.md), [Christian Zaum](christian-zaum-68990.md), [Christoph Naser](christoph-naser-70562.md), [Claudia Weiss](claudia-weiss-68970.md), [Corinna Rüffer](corinna-ruffer-68841.md), [Dagmar Schmidt](dagmar-schmidt-68861.md), [Daniela Rump](daniela-rump-68836.md), [David Mandrella](david-mandrella-70129.md), [Denise Loop](denise-loop-68710.md), [Emmi Zeulner](emmi-zeulner-68993.md), [Felix Döring](felix-doring-68494.md), [Felix Schreiner](felix-schreiner-68875.md), [Florian Bilic](florian-bilic-68426.md), [Gereon Bollmann](gereon-bollmann-68437.md), [Götz Frömming](gotz-fromming-68531.md), [Harald Orthey](harald-orthey-68775.md), [Heidi Reichinnek](heidi-reichinnek-68819.md), [Hendrik Bollmann](hendrik-bollmann-68438.md), [Hülya Düber](hulya-duber-68495.md), [Jan Feser](jan-feser-68520.md), [Jasmina Hostert](jasmina-hostert-68613.md), [Johann Martel](johann-martel-68723.md), [Josephine Ortleb](josephine-ortleb-68776.md), [Kathrin Gebel](kathrin-gebel-68538.md), [Katrin Staffler](katrin-staffler-68906.md), [Katrin Zschau](katrin-zschau-70826.md), [Kerstin Przygodda](kerstin-przygodda-68802.md), [Kerstin Vieregge](kerstin-vieregge-68947.md), [Klaus-Peter Willsch](klaus-peter-willsch-68979.md), [Konrad Körner](konrad-korner-68685.md), [Lars Ehm](lars-ehm-68503.md), [Lars Rohwer](lars-rohwer-68827.md), [Lina Seitzl](lina-seitzl-68897.md), [Lukas Rehm](lukas-rehm-68815.md), [Maik Brückner](maik-bruckner-68458.md), [Mandy Eißing](mandy-eissing-68505.md), [Mareike Hermeier](mareike-hermeier-68594.md), [Maren Kaminski](maren-kaminski-68631.md), [Markus Koob](markus-koob-68662.md), [Martin Reichardt](martin-reichardt-68816.md), [Martina Kempf](martina-kempf-68640.md), [Marvin Schulz](marvin-schulz-68880.md), [Mayra Vriesema](mayra-vriesema-69047.md), [Michael Breilmann](michael-breilmann-70563.md), [Michael Hose](michael-hose-68612.md), [Misbah Khan](misbah-khan-68644.md), [Nicole Gohlke](nicole-gohlke-68549.md), [Nicole Höchst](nicole-hochst-68617.md), [Nyke Slawik](nyke-slawik-68901.md), [Oliver Kaczmarek](oliver-kaczmarek-68628.md), [Oliver Pöpsel](oliver-popsel-68803.md), [Otto Strauß](otto-strauss-68922.md), [Ralph Edelhäußer](ralph-edelhausser-68501.md), [Sabine Dittmar](sabine-dittmar-68484.md), [Saskia Esken](saskia-esken-68512.md), [Sebastian Maack](sebastian-maack-68718.md), [Simone Borchardt](simone-borchardt-68439.md), [Simone Fischer](simone-fischer-68525.md), [Stefan Nacke](stefan-nacke-68763.md), [Stephan Albani](stephan-albani-68385.md), [Sven Lehmann](sven-lehmann-68698.md), [Tina Winklmann](tina-winklmann-68983.md), [Tobias Ebenberger](tobias-ebenberger-68497.md), [Truels Reichardt](truels-reichardt-68817.md), [Ulle Schauws](ulle-schauws-68849.md), [Wolfgang Dahler](wolfgang-dahler-68475.md).
 - **Ausschuss für Recht und Verbraucherschutz** (committee; the legal affairs committee (sex-based rights, free speech, family law, surrogacy); 75 member(s)): [Aaron Valent](aaron-valent-68944.md), [Agnes Maria Conrad](agnes-maria-conrad-68472.md), [Andrea Lindholz](andrea-lindholz-68707.md), [Andreas Paul](andreas-paul-68784.md), [Anette Kramme](anette-kramme-68670.md), [Awet Tesfaiesus](awet-tesfaiesus-68928.md), [Axel Müller](axel-muller-68755.md), [Bodo Ramelow](bodo-ramelow-68810.md), [Caren Lay](caren-lay-68696.md), [Carl-Philipp Sassenrath](carl-philipp-sassenrath-68847.md), [Carmen Wegge](carmen-wegge-68966.md), [Carsten Müller](carsten-muller-68756.md), [Christian Moser](christian-moser-68752.md), [Christian Wirth](christian-wirth-68984.md), [Christin Willnat](christin-willnat-68978.md), [Christoph Birghan](christoph-birghan-68427.md), [Christoph Grimm](christoph-grimm-68557.md), [Clara Bünger](clara-bunger-68465.md), [Daniel Rinkert](daniel-rinkert-68825.md), [David Preisendanz](david-preisendanz-68800.md), [Elisabeth Winkelmeier-Becker](elisabeth-winkelmeier-becker-68981.md), [Esra Limbacher](esra-limbacher-68704.md), [Fabian Jacobi](fabian-jacobi-68619.md), [Frank Schwabe](frank-schwabe-68883.md), [Frederik Bouffier](frederik-bouffier-68442.md), [Gereon Bollmann](gereon-bollmann-68437.md), [Gregor Gysi](gregor-gysi-68562.md), [Günter Krings](gunter-krings-68675.md), [Hakan Demir](hakan-demir-68477.md), [Hanna Steinmüller](hanna-steinmuller-68915.md), [Helge Limburg](helge-limburg-68705.md), [Helge Lindh](helge-lindh-68706.md), [Jan Dieren](jan-dieren-68480.md), [Jan-Marco Luczak](jan-marco-luczak-68713.md), [Jochen Haug](jochen-haug-68581.md), [Johannes Fechner](johannes-fechner-68516.md), [Johannes Rothenberger](johannes-rothenberger-68830.md), [Johannes Wiegelmann](johannes-wiegelmann-68974.md), [Katharina Beck](katharina-beck-68412.md), [Knuth Meyer-Soltau](knuth-meyer-soltau-68739.md), [Konrad Körner](konrad-korner-68685.md), [Konstantin von Notz](konstantin-von-notz-68771.md), [Lena Gumnior](lena-gumnior-68560.md), [Lukas Benner](lukas-benner-68417.md), [Lukas Krieger](lukas-krieger-68674.md), [Luke Hoß](luke-hoss-68614.md), [Macit Karaahmetoğlu](macit-karaahmetoglu-68634.md), [Mahmut Özdemir](mahmut-ozdemir-69004.md), [Marlon Bröhr](marlon-brohr-68457.md), [Martin Plum](martin-plum-68796.md), [Martina Kempf](martina-kempf-68640.md), [Mechthild Heil](mechthild-heil-68583.md), [Michael Breilmann](michael-breilmann-70563.md), [Michael Frieser](michael-frieser-68529.md), [Nadine Heselhaus](nadine-heselhaus-68595.md), [Olav Gutting](olav-gutting-68561.md), [Patrick Schnieder](patrick-schnieder-68871.md), [Peter Bohnhof](peter-bohnhof-68436.md), [Rainer Galla](rainer-galla-68533.md), [Sascha Lensing](sascha-lensing-68702.md), [Sebastian Steineke](sebastian-steineke-68913.md), [Sonja Eichwede](sonja-eichwede-68504.md), [Stefan Möller](stefan-moller-68754.md), [Stefan Schmidt](stefan-schmidt-68867.md), [Stephan Brandner](stephan-brandner-68447.md), [Susanne Hierl](susanne-hierl-68601.md), [Svenja Schulze](svenja-schulze-68882.md), [Thomas Fetsch](thomas-fetsch-68521.md), [Thomas Silberhorn](thomas-silberhorn-68899.md), [Tijen Ataoğlu](tijen-ataoglu-68393.md), [Till Steffen](till-steffen-68908.md), [Timon Dzienus](timon-dzienus-68493.md), [Tobias Matthias Peterka](tobias-matthias-peterka-68791.md), [Ulrich von Zons](ulrich-von-zons-69001.md), [Wilfried Oellers](wilfried-oellers-68773.md).
 - **Ausschuss für Gesundheit** (committee; the health committee (abortion, assisted dying, gender medicine, embryology); 74 member(s)): [Adis Ahmetović](adis-ahmetovic-68380.md), [Adrian Grasse](adrian-grasse-68553.md), [Albert Rupprecht](albert-rupprecht-68838.md), [Albert Stegemann](albert-stegemann-68910.md), [Alexis Giersch](alexis-giersch-69006.md), [Angelika Glöckner](angelika-glockner-68547.md), [Anne Janssen](anne-janssen-68621.md), [Armin Grau](armin-grau-68554.md), [Astrid Timmermann-Fechter](astrid-timmermann-fechter-68935.md), [Ates Gürpinar](ates-gurpinar-68568.md), [Axel Knoerig](axel-knoerig-68657.md), [Axel Müller](axel-muller-68755.md), [Birgit Bessin](birgit-bessin-68420.md), [Carina Schießl](carina-schiessl-68856.md), [Christina Baum](christina-baum-68409.md), [Christoph Birghan](christoph-birghan-68427.md), [Christoph Naser](christoph-naser-70562.md), [Christos Pantazis](christos-pantazis-68782.md), [Claudia Moll](claudia-moll-68750.md), [Claudia Weiss](claudia-weiss-68970.md), [Dagmar Schmidt](dagmar-schmidt-68861.md), [Emmi Zeulner](emmi-zeulner-68993.md), [Evelyn Schötz](evelyn-schotz-68892.md), [Franziska Kersten](franziska-kersten-68641.md), [Gereon Bollmann](gereon-bollmann-68437.md), [Hans Theiss](hans-theiss-68931.md), [Hendrik Streeck](hendrik-streeck-68923.md), [Janosch Dahmen](janosch-dahmen-68476.md), [Jens Peick](jens-peick-68789.md), [Joachim Bloch](joachim-bloch-68430.md), [Johannes Wagner](johannes-wagner-68960.md), [Julia-Christina Stange](julia-christina-stange-68907.md), [Kathrin Gebel](kathrin-gebel-68538.md), [Katrin Fey](katrin-fey-68522.md), [Katrin Staffler](katrin-staffler-68906.md), [Kay-Uwe Ziegler](kay-uwe-ziegler-68994.md), [Kerstin Przygodda](kerstin-przygodda-68802.md), [Kirsten Kappert-Gonther](kirsten-kappert-gonther-68633.md), [Lars Ehm](lars-ehm-68503.md), [Lina Seitzl](lina-seitzl-68897.md), [Linda Heitmann](linda-heitmann-68587.md), [Maik Brückner](maik-bruckner-68458.md), [Maria-Lena Weiss](maria-lena-weiss-68971.md), [Martin Sichert](martin-sichert-68898.md), [Martina Kempf](martina-kempf-68640.md), [Matthias Hiller](matthias-hiller-68602.md), [Michael „Moses“ Arndt](michael-moses-arndt-68390.md), [Nicole Hess](nicole-hess-68597.md), [Nora Seitz](nora-seitz-68896.md), [Ophelia Nick](ophelia-nick-68768.md), [Pascal Reddig](pascal-reddig-68813.md), [Paul Schmidt](paul-schmidt-68865.md), [Paula Piechotta](paula-piechotta-68792.md), [Peter Aumer](peter-aumer-68396.md), [Sabine Dittmar](sabine-dittmar-68484.md), [Sascha van Beek](sascha-van-beek-68415.md), [Saskia Ludwig](saskia-ludwig-68715.md), [Sebastian Schmidt](sebastian-schmidt-68866.md), [Sepp Müller](sepp-muller-68760.md), [Serdar Yüksel](serdar-yuksel-68989.md), [Simone Borchardt](simone-borchardt-68439.md), [Simone Fischer](simone-fischer-68525.md), [Stefan Möller](stefan-moller-68754.md), [Stefan Schwartze](stefan-schwartze-68884.md), [Stella Merendino](stella-merendino-68736.md), [Stephan Albani](stephan-albani-68385.md), [Stephan Pilsinger](stephan-pilsinger-68793.md), [Svenja Stadler](svenja-stadler-68905.md), [Sylvia Rietenberg](sylvia-rietenberg-68824.md), [Tanja Machalet](tanja-machalet-68719.md), [Thomas Dietz](thomas-dietz-68481.md), [Thomas Fetsch](thomas-fetsch-68521.md), [Thomas Pauls](thomas-pauls-68786.md), [Tobias Ebenberger](tobias-ebenberger-68497.md).
 - **Ausschuss für Menschenrechte und humanitäre Hilfe** (committee; the human rights committee; 28 member(s)): [Achim Köhler](achim-kohler-68679.md), [Andreas Paul](andreas-paul-68784.md), [Anja Troff-Schaffarzyk](anja-troff-schaffarzyk-68938.md), [Boris Mijatović](boris-mijatovic-68746.md), [Carsten Brodesser](carsten-brodesser-68453.md), [Derya Türk-Nachbaur](derya-turk-nachbaur-68941.md), [Diana Herbstreuth](diana-herbstreuth-68593.md), [Elisabeth Winkelmeier-Becker](elisabeth-winkelmeier-becker-68981.md), [Falko Droßmann](falko-drossmann-68489.md), [Filiz Polat](filiz-polat-68798.md), [Gabriela Heinrich](gabriela-heinrich-68586.md), [Jonas Geissler](jonas-geissler-68541.md), [Kassem Taher Saleh](kassem-taher-saleh-68844.md), [Katrin Fey](katrin-fey-68522.md), [Knut Abraham](knut-abraham-68377.md), [Lars Castellucci](lars-castellucci-68468.md), [Martin Sichert](martin-sichert-68898.md), [Max Lucks](max-lucks-68712.md), [Maximilian Krah](maximilian-krah-68669.md), [Mechthild Heil](mechthild-heil-68583.md), [Norbert Maria Altenkamp](norbert-maria-altenkamp-68387.md), [Norbert Röttgen](norbert-rottgen-68839.md), [Rainer Rothfuß](rainer-rothfuss-68831.md), [Ralf Stegner](ralf-stegner-68911.md), [Sascha van Beek](sascha-van-beek-68415.md), [Stefan Möller](stefan-moller-68754.md), [Thomas Erndl](thomas-erndl-68509.md), [Vinzenz Glaser](vinzenz-glaser-68545.md).
 - **Kinderkommission - Kommission zur Wahrnehmung der Belange der Kinder** (committee; the Kinderkommission, the children's commission of the family committee; 10 member(s)): [Angela Rudzka](angela-rudzka-68835.md), [Anna Leonore Labitzke Rathert](anna-leonore-labitzke-rathert-68687.md), [Cansın Köktürk](cansin-kokturk-68680.md), [Daniela Rump](daniela-rump-68836.md), [Emmi Zeulner](emmi-zeulner-68993.md), [Mareike Hermeier](mareike-hermeier-68594.md), [Michael Hose](michael-hose-68612.md), [Nyke Slawik](nyke-slawik-68901.md), [Simone Fischer](simone-fischer-68525.md), [Truels Reichardt](truels-reichardt-68817.md).
+- **Beteiligung, Gerd und Stefanie Sassenrath Familiengesellschaft GbR** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Carl-Philipp Sassenrath](carl-philipp-sassenrath-68847.md).
+- **Leiterin des Jugend-, Familien-, und Sozialreferates, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Stadt Würzburg** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Hülya Düber](hulya-duber-68495.md).
+- **Mitglied des Ausschusses für Familien, Schule, Jugend, Senioren, Soziales, Vereine, Sport, Ehrenamt, Kultur und Partnerschaft, Gemeinde Nümbrecht** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Jan Krampe](jan-krampe-68686.md).
+- **Mitglied des Kuratoriums, Deutsches Institut für Menschenrechte e.V. (DIMR)** (declared interest; the human rights committee; 1 member(s)): [Derya Türk-Nachbaur](derya-turk-nachbaur-68941.md).
+- **Mitglied des Kuratoriums, von Amts wegen (bis 28.05.2025), Deutsches Institut für Menschenrechte e.V. (DIMR)** (declared interest; the human rights committee; 1 member(s)): [Luise Amtsberg](luise-amtsberg-68389.md).
+- **Mitglied des Kuratoriums, von Amts wegen, Deutsches Institut für Menschenrechte e.V. (DIMR)** (declared interest; the human rights committee; 1 member(s)): [Jonas Geissler](jonas-geissler-68541.md).
+- **Mitglied des Vorstandes, RheinEnergieStiftung Familie** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Serap Güler](serap-guler-68565.md).
+- **Regierungsrätin, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Zentrum Bayern Familie und Soziales, München,** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Carmen Wegge](carmen-wegge-68966.md).
+- **Stellv. Mitglied des Ausschusses für Soziales und Familie, Oberbergischer Kreis** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Jan Krampe](jan-krampe-68686.md).
+- **Vorsitzende der Evangelischen Familienerholung, ehrenamtlich, Evangelisches Werk für Diakonie und Entwicklung e.V. (EWDE)** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Lina Seitzl](lina-seitzl-68897.md).
+- **Vorsitzende des Vorstandes (ab 09.11.2025), Katholischer Arbeitskreis für Familienerholung e.V. (KAFE e.V.)** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Catarina dos Santos-Wintz](catarina-dos-santos-wintz-68846.md).
+- **Vorsitzende des Vorstandes (ab 10.11.2025), Bundesarbeitsgemeinschaft Familienerholung (BAG FE)** (declared interest; the family committee (Bildung, Familie, Senioren, Frauen und Jugend); 1 member(s)): [Catarina dos Santos-Wintz](catarina-dos-santos-wintz-68846.md).
 
 ## Notes
 
 - On our ground means what the Germany edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
 - Party: abgeordnetenwatch names each member's Fraktion at every vote; the store keeps the latest one, so a vote line shows that Fraktion, labelled as listed (X6). Positions are abgeordnetenwatch's codes (yes, no, abstain, no_show). This term's votes only: abgeordnetenwatch gives a member a new mandate id each term.
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
-- No verdicts: which way a vote cut for our side is a signed judgement (5CA) that this country does not have yet.
+- No verdicts: which way a vote cut for our side is a signed judgement (5CA) or an automatic verdict from our settled positions, and no vote here has either yet.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-de.yaml (which wins); it is what the vote did, never whose side it was on.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; de-ausschuesse read 2026-10-18 (1806 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 28 row(s) named no listed member and are not shown.
+- Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; the party is the one listed for the member (X6), so a member who changed group is read by their latest. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; de-ausschuesse read 2026-11-13 (1804 row(s)); de-nebentaetigkeiten read 2026-11-13 (4763 row(s)); de-parlamentariergruppen read 2026-11-13 (229 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 30 row(s) named no listed member and are not shown. Declared interests in Germany: the Nebentätigkeiten MPs must report to the Bundestag, as abgeordnetenwatch.de's API publishes them (CC0), read under its written permission of 16 October 2026.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

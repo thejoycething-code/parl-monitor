@@ -43,6 +43,25 @@ Portugal's opening report and its dispositivo.
 CONTEXT ONLY. A ruling never places a member and never enters a 5CA. No
 verdict is drawn here; the edition prints the court's own words.
 
+THE OTHER EDITIONS (parity package 6, 21 October 2026). The UK-parity audit
+found courts in Canada, the US, Germany and the EU (their own tables) and in
+Portugal and the Latam monitor (this shape), and nothing for sixteen other
+editions. Those are now collected by ONE tool, tools/country_courts.py <cc>,
+with one reader per country in src/court_sources/<cc>.py (the
+src/gov_doc_sources pattern): each reader turns its court's official open
+data or listing into rows of this shape, and the tool classifies, stores
+and records gaps. Same table shape, `<cc>_rulings`, still created by the
+country's store module and written only by that tool for that country. What
+each reader reads, and which courts had no legitimate source, is in
+src/court_sources/__init__.py.
+
+TAXONOMIES. co, ec, pe and pt keep the single list they always had
+(load_taxonomy returns one compiled taxonomy). Every other country is
+classified with its edition adapter's list (src/petitions.taxonomies: two
+for Belgium and Switzerland, the English list for Ireland and Australia),
+and classify() takes the union over the list, as the petitions and gov docs
+layers do.
+
 Read and write helpers only; no network here.
 """
 
@@ -116,11 +135,26 @@ def clip(text, n=SUMMARY_CHARS):
 
 # --- classification -----------------------------------------------------------------
 
+# The four countries built first (X8) classify with one list each.
+SINGLE = ("co", "ec", "pe", "pt")
+
+
 def load_taxonomy(cc, path=None):
-    """The country's taxonomy: taxonomy-pt for Portugal, taxonomy-es for the
-    rest, with the country's own [only:] terms kept. None when the file is
-    missing (the row is stored unclassified, never dropped)."""
+    """The country's taxonomy: taxonomy-pt for Portugal, taxonomy-es for
+    Colombia, Ecuador and Peru, with the country's own [only:] terms kept;
+    None when the file is missing (the row is stored unclassified, never
+    dropped). Any other country with an edition adapter (parity package 6):
+    the LIST of the adapter's taxonomies, which classify() unions; an empty
+    list stores the row unclassified. A country with no adapter (the Latam
+    monitor's others) keeps taxonomy-es."""
     from src import filter as filt
+    if path is None and cc not in SINGLE:
+        from src import agenda, petitions
+        country = petitions._adapter(cc)
+        if country is not None:
+            return list(agenda.taxonomies(country))
+        # A Latam country with no edition of its own (Bolivia, Uruguay ...):
+        # taxonomy-es, as before.
     path = path or os.path.join(CONFIG, "taxonomy-pt.yaml" if cc == "pt" else "taxonomy-es.yaml")
     if not os.path.exists(path):
         return None
@@ -149,8 +183,20 @@ def classify(tax, title, *texts):
         return [], [], None
     from src import filter as filt
     fields = [title or ""] + [t for t in texts if t]
-    res = filt.filter_item(tax, empty_watchlist(), *fields)
-    return sorted(set(res.issue_areas or [])), list(res.matched_terms or []), res.tier
+    if not isinstance(tax, (list, tuple)):
+        res = filt.filter_item(tax, empty_watchlist(), *fields)
+        return sorted(set(res.issue_areas or [])), list(res.matched_terms or []), res.tier
+    # Several lists (Belgium's Dutch and French, Switzerland's German and
+    # French): the union of what each finds, the strongest tier.
+    areas, terms, tiers = set(), [], set()
+    for one in tax:
+        res = filt.filter_item(one, empty_watchlist(), *fields)
+        if res.issue_areas:
+            areas.update(res.issue_areas)
+            terms += [t for t in res.matched_terms or [] if t not in terms]
+            if res.tier:
+                tiers.add(res.tier)
+    return sorted(areas), terms, (min(tiers) if tiers and areas else None)
 
 
 # --- store -----------------------------------------------------------------------------
@@ -231,6 +277,52 @@ def news_rows(conn, cc, since, until, late_days=LATE_DAYS):
     except sqlite3.OperationalError:
         return []
     return [r for r in got if on_ground(r["areas"])]
+
+
+def items(conn, cc, since, until):
+    """The rulings on our ground in an edition's window as country-edition
+    items of kind "ruling" (src/country_edition.SECTIONS: "Constitutional
+    court"), in the court's own words: the shape src/editions/pt.py has drawn
+    since X8, for every edition that collects its court (parity package 6)."""
+    from src import country_edition as ce
+    out = []
+    for r in news_rows(conn, cc, since, until):
+        out.append(ce.item(cc, "ruling", r["ruling_key"], r["date"], r["title"],
+                           ce.areas_of(r["areas"]), r["tier"], False, url=r["url"],
+                           lines=lines(r), terms=r["matched_terms"],
+                           body=r["summary"], takeaway=takeaway(r)))
+    return out
+
+
+def with_rulings(cc, items_fn):
+    """An edition adapter's items() with the country's rulings added (parity
+    package 6): `items=courts.with_rulings("fr", items)` in its Country."""
+    def both(conn, since, until, wl):
+        return items_fn(conn, since, until, wl) + items(conn, cc, since, until)
+    both.__name__ = getattr(items_fn, "__name__", "items")
+    both.__doc__ = items_fn.__doc__
+    return both
+
+
+def section_lines(conn, cc, since, until, heading="Court rulings", limit=15):
+    """A markdown section of the rulings on our ground in the window, for an
+    edition that renders its own document (Ireland's tools/ie_monitor.py):
+    the heading carries the count and the word "court", which
+    src/country_home.courts looks for. Area 11 stays hidden (on_ground)."""
+    got = news_rows(conn, cc, since, until)
+    out = ["## {0} ({1})".format(heading, len(got)), ""]
+    if not got:
+        return out + ["*No ruling on our ground was published this week.*", ""]
+    for r in got[:limit]:
+        title = clip(re.sub(r"\s+", " ", r["title"] or r["ruling_key"]), 300)
+        link = "[{0}]({1})".format(title, r["url"]) if r["url"] else title
+        out.append("- {0} · {1}".format(r["date"] or "undated", link))
+        out.append("  {0}".format(takeaway(r)))
+        for line in lines(r):
+            out.append("  {0}".format(line))
+    if len(got) > limit:
+        out.append("- *and {0} more in the store ({1}).*".format(len(got) - limit, table(cc)))
+    return out + [""]
 
 
 KIND_WORDS = {"ruling": "Ruling", "exhortation": "Exhortation to the legislature",

@@ -1,6 +1,6 @@
 # Luis Alberto Cuello Peña y Lillo
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** PC; latest seen in the member list
 - **Source id:** `D-1122`
@@ -15,17 +15,24 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PC (Partido Comunista): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - PC (Partido Comunista): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (99)
+## Votes on our ground (107)
 
-Recorded positions (99): “Afirmativo” 83, “En Contra” 10, “No Vota” 5, “Abstención” 1.
-By area (every vote): gender medicine and children: “En Contra” 4, “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 6, “En Contra” 4, “No Vota” 4; parental rights and education: “Afirmativo” 58, “En Contra” 2; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; marriage and family: “Afirmativo” 2, “No Vota” 2, “Abstención” 1, “En Contra” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 12, “En Contra” 1.
+Recorded positions (107): “Afirmativo” 91, “En Contra” 10, “No Vota” 5, “Abstención” 1.
+By area (every vote): gender medicine and children: “En Contra” 4, “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 8, “En Contra” 4, “No Vota” 4; parental rights and education: “Afirmativo” 58, “En Contra” 2; free speech and civil liberties: “Afirmativo” 4, “En Contra” 1; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 4, “No Vota” 2, “Abstención” 1, “En Contra” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 12, “En Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 101, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Nov 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al t… | marriage and family, tier 1 |
+| 10 Nov 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 07 - Cap 02 - Prog 01 Indicación Para incorporar una glosa X nueva a la Partida 0… | sex-based rights, tier 2 |
+| 10 Nov 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 03 - Cap 01 - Prog 01 - Sub 21 Para incorporar una glosa X nueva a la Partida 03,… | sex-based rights, tier 2 |
+| 27 Oct 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
+| 20 Oct 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
-| 23 Sep 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 23 Sep 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
 | 7 Sep 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16708-11 | surrogacy and embryology |
 | 7 Jul 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16743-04 Indicación renovada, de la diputada Emilia Schneider, que agrega el siguiente número 4 nuevo al artículo primero del pr… · their vote meant: to adopt a renewed amendment by Emilia Schneider adding a new article on how potential demand must be estimated, to the bill that makes it easier to create new schools (read by the free session judge) | marriage and family, tier 1 |
@@ -39,17 +46,30 @@ The latest 20:
 | 16 Jun 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16857-07 Indicación de la diputada Urrutia y del diputado Salinas que reemplaza íntegramente los artículos 1 y 2 del proyecto. | prostitution and trafficking |
 | 16 Jun 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16857-07 | prostitution and trafficking |
 | 21 Apr 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18156-04 Artículo transitorio nuevo propuesto por la indicación renovada, del siguiente tenor: “Artículo transitorio.- Dentro de… | parental rights and education, tier 2 |
-| 21 Apr 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
-| 21 Apr 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… | parental rights and education, tier 2 |
-| 21 Apr 2026 | Abstención | PC (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
-| 26 Jan 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | PC (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: ABOGADO |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: ABOGADO; Fecha inicio: 11-03-2018; Clasificación: REMUNERADA; Nombre o Razón Social: CAMARA DE DIPUTADOS |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: REGULARIZADORA Y CONSULTORA LEGAL MBS LIMITADA; Cantidad / Porcentaje: 33.3; Giro registrado en SII: CONSULTORA; Fecha de adquisición: 28-05-2008; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1831084).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 98 of 98 sitting(s), 2026-01-05 to 2026-10-07.
+- **Plenary**: present at 112 of 112 sitting(s), 2026-01-05 to 2026-11-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

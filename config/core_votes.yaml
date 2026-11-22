@@ -1,0 +1,109 @@
+# Disqualifying votes: Chris's two 5CA rules on core issues, applied to
+# every parliament's sheets (src/core_votes.py, 27 October 2026).
+#
+# The UK sheets have applied both since August and October 2026
+# (config/stance_overrides.yaml `caps:` and `floors:`), keyed on Commons
+# divisions. Chris, 27 October 2026: "Comb all of our documentation for our
+# view and 5CA logic and apply the learnings." Both rules are stated as
+# rules about ANY member, not about one bill, so they are carried to the
+# other parliaments here, on the votes below and nothing else:
+#
+#   abortion-decriminalisation (area 1, floor --): Chris, 22 Oct 2026: "If any
+#     MP voted for abortion decrim they are -- regardless of other votes."
+#     (config/stance_overrides.yaml, floors).
+#   assisted-suicide (area 2, cap -): Chris, 15 Nov 2026: "If they voted for
+#     decrim or in favour of assisted suicide I made it clear that would put
+#     them at a -. ... If they switched at Third Reading then that's a mixed
+#     vote and we should put them at 0 despite the change of heart." Asked
+#     whether this should go to every parliament, he said "Yes" (15 Nov). It
+#     replaces the 12 Sept cap at + ("no one who previously voted in favour
+#     of assisted suicide can be a ++"). A member already at -- stays --.
+#
+# WHAT COUNTS. A member's own recorded vote (never a group vote derived for
+# X5) on a vote listed below, in the lobby the reading scores AGAINST us: the
+# Yes on passing a listed bill, the No on a motion to reject it. Signed
+# readings and automatic verdicts both count, since the bill's direction is
+# on file either way. Amendments to a listed bill do not count.
+#
+# Listed by `divisions` (exact division keys, for stores that key votes one
+# by one: Canada, the provinces, Germany) or `bills` (the stance file's bill
+# key; the bill's whole-text, final, reject and inverted votes count).
+# Every bill here is one the stance files already record as legalising or
+# extending assisted suicide or euthanasia, or as taking abortion out of the
+# criminal law; the quoted why line is the stance file's own.
+#
+# To take a vote out, delete its line; to add one, quote its stance-file
+# why line the same way. A rule's `scope` note says what it never covers.
+
+rules:
+  - id: abortion-decriminalisation
+    area: 1
+    effect: floor
+    column: "--"
+    quote: "If any MP voted for abortion decrim they are -- regardless of other votes."
+    source: "config/stance_overrides.yaml floors (Chris, 22 October 2026)"
+    note: "FIXED at --: voted to decriminalise abortion"
+    scope: "Bills that take abortion out of the criminal law, in whole or in part. Not bills that only widen access, set time limits or write a right into a constitution."
+    bills:
+      pl:
+        - {key: "10/176", why: "Kodeks karny: decriminalises abortion up to 12 weeks with the woman's consent."}
+        - {key: "10/611", why: "Kodeks karny: partial decriminalisation of abortion and of helping a woman to one."}
+      mx:
+        - {key: "66/62", why: "Código Penal Federal, the crime of abortion: reform and repeal (Morena, Benítez Tiburcio)."}
+        - {key: "66/1130", why: "Interrupción legal del embarazo: Código Penal Federal articles 329, 332 and a new 331 Bis (PT, Lilia Aguilar Gil)."}
+        - {key: "66/1244", why: "Interrupción legal del embarazo: Código Penal Federal articles 329 and 330 (PT, Rojo Pimentel)."}
+        - {key: "66/1956", why: "Decriminalisation of abortion in the Código Penal Federal and the Ley General de Salud (Morena, Ealy Díaz)."}
+      nl:
+        - {key: "37027", why: "Wet Abortus is zorg (Vliegenthart, initiative bill, 28 September 2026): removes abortion from the Criminal Code."}
+      be:
+        - {key: "56/270", why: "Bill to remove abortion from the criminal law entirely and relax its conditions."}
+
+  - id: assisted-suicide
+    area: 2
+    effect: cap
+    column: "-"
+    switch_column: "0"
+    quote: "If they voted for decrim or in favour of assisted suicide I made it clear that would put them at a -."
+    source: "config/stance_overrides.yaml floors (Chris, 15 November 2026; applied to every parliament the same day: \"Yes\")"
+    note: "AT MOST -: voted in favour of assisted suicide or euthanasia"
+    switch_note: "FIXED at 0: voted in favour of assisted suicide or euthanasia, then against it at a later vote (a mixed vote, despite the change of heart)"
+    scope: "Bills that legalise, extend or bring into force assisted suicide or euthanasia. Not palliative-care laws, referendums, leave around a death, or procedure."
+    bills:
+      ar:
+        - {key: "dip/2721-D-2026", why: "Regulación de la eutanasia y la asistencia médica para morir: a euthanasia bill."}
+      at:
+        - {key: "XXVIII/I/525", why: "Lets assisted-suicide declarations be renewed for five years by a simplified doctor's confirmation; passing it makes assisted suicide easier to access."}
+      be:
+        - {key: "56/183", why: "Euthanasia law of 28 May 2002: extends the advance euthanasia declaration to people who have lost capacity, i.e. dementia."}
+      cl:
+        - {key: "7736-11", why: "Euthanasia, the matrix bill: 'asistencia médica con el objeto de acelerar la muerte'"}
+        - {key: "9644-11", why: "Euthanasia, merged into 7736-11"}
+        - {key: "11745-11", why: "Euthanasia, merged into 7736-11"}
+        - {key: "11577-11", why: "Euthanasia, merged into 7736-11; its title is a patients' rights amendment"}
+      fr:
+        - {key: "DLR5L17N51670", why: "Droit a l'aide a mourir (dossier 'Fin de vie')."}
+      mx:
+        - {key: "66/6709", why: "Decriminalisation and regulation of euthanasia, Ley General de Salud and Código Penal Federal."}
+      nl:
+        - {key: "35534", why: "Wet toetsing levenseindebegeleiding van ouderen op verzoek: the 'voltooid leven' initiative bill (Podt)."}
+      pt:
+        - {key: "XV/J/5", why: "BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida)."}
+        - {key: "XV/J/74", why: "PS euthanasia bill merged into Lei 22/2023."}
+        - {key: "XV/J/83", why: "PAN euthanasia bill merged into Lei 22/2023."}
+        - {key: "XV/J/111", why: "IL euthanasia bill merged into Lei 22/2023."}
+        - {key: "XVI/R/290", why: "Calls for the regulations that would make the euthanasia law (Lei 22/2023) operative."}
+    divisions:
+      ca:
+        - {key: "commons-42-1-49", why: "2nd reading of Bill C-14 (MAID legalized)"}
+        - {key: "commons-42-1-76", why: "3rd reading of Bill C-14 (MAID legalized)"}
+        - {key: "senate-42-1-432564", why: "C-14 -- Senate third reading (as amended: end-of-life requirement struck)"}
+        - {key: "senate-42-1-433010", why: "C-14 -- Senate: concur in the Commons amendments, do not insist (final passage)"}
+        - {key: "commons-43-2-15", why: "2nd reading of Bill C-7 (MAID: end of the reasonably-foreseeable-death requirement)"}
+        - {key: "commons-43-2-39", why: "3rd reading of Bill C-7 (MAID beyond the end of life)"}
+        - {key: "commons-43-2-72", why: "Motion respecting Senate amendments to Bill C-7 (accept MAID for mental illness after two years)"}
+        - {key: "senate-43-2-554941", why: "C-7 -- Senate third reading (as amended: mental-illness sunset, advance requests)"}
+        - {key: "senate-43-2-555864", why: "C-7 -- Senate: do not insist; concur in the Commons amendments (final passage)"}
+      prov:
+        - {key: "qc-41-1-2014-06-05-10", why: "Bill 52 (41-1), Loi concernant les soins de fin de vie (medical aid in dying) -- adoption (third reading)"}
+      de:
+        - {key: "5098", why: "Suizidhilfegesetz (Helling-Plesner group bill, the liberal one)"}

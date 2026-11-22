@@ -1,0 +1,4632 @@
+{
+ "members": {
+  "10/1": {
+   "name": "Andrzej Adamczyk",
+   "route": "sejm",
+   "file": "b64a25903e7d2cbd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/1/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=001&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4371,
+   "sitting": true
+  },
+  "10/10": {
+   "name": "Urszula Augustyn",
+   "route": "sejm",
+   "file": "40462c9c0b8b9769.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/10/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=010&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4544,
+   "sitting": true
+  },
+  "10/100": {
+   "name": "Piotr Gliński",
+   "route": "sejm",
+   "file": "31a0de3ce1c16314.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/100/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=100&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4361,
+   "sitting": true
+  },
+  "10/101": {
+   "name": "Tomasz Głogowski",
+   "route": "sejm",
+   "file": "037f0bd6d9c5fcc6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/101/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=101&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4499,
+   "sitting": true
+  },
+  "10/102": {
+   "name": "Piotr Głowski",
+   "route": "sejm",
+   "file": "99bf07aa81b7d389.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/102/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=102&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5192,
+   "sitting": true
+  },
+  "10/103": {
+   "name": "Marta Golbik",
+   "route": "sejm",
+   "file": "329794ed71914b8b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/103/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=103&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5196,
+   "sitting": true
+  },
+  "10/104": {
+   "name": "Małgorzata Golińska",
+   "route": "sejm",
+   "file": "9f048c95ab07ace8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/104/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=104&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4164,
+   "sitting": true
+  },
+  "10/105": {
+   "name": "Kazimierz Gołojuch",
+   "route": "sejm",
+   "file": "3f5cf4a47503983e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/105/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=105&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4375,
+   "sitting": true
+  },
+  "10/106": {
+   "name": "Adam Gomoła",
+   "route": "sejm",
+   "file": "aeb43a6a2171d04e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/106/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=106&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4367,
+   "sitting": true
+  },
+  "10/107": {
+   "name": "Robert Gontarz",
+   "route": "sejm",
+   "file": "c18b5061619e735a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/107/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=107&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4374,
+   "sitting": true
+  },
+  "10/108": {
+   "name": "Stanisław Gorczyca",
+   "route": "sejm",
+   "file": "cc9c3836a0da6321.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/108/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=108&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3801,
+   "sitting": true
+  },
+  "10/109": {
+   "name": "Mariusz Gosek",
+   "route": "sejm",
+   "file": "b4428b538d2cab36.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/109/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=109&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4726,
+   "sitting": true
+  },
+  "10/11": {
+   "name": "Piotr Babinetz",
+   "route": "sejm",
+   "file": "129db5ed87031c39.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/11/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=011&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4598,
+   "sitting": true
+  },
+  "10/110": {
+   "name": "Daria Gosek-Popiołek",
+   "route": "sejm",
+   "file": "2c05235d111ece92.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/110/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=110&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5020,
+   "sitting": true
+  },
+  "10/112": {
+   "name": "Piotr Górnikiewicz",
+   "route": "sejm",
+   "file": "6e9fdc6205c53b8f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/112/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=112&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4014,
+   "sitting": true
+  },
+  "10/113": {
+   "name": "Agnieszka Górska",
+   "route": "sejm",
+   "file": "ec21791994e95b50.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/113/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=113&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4289,
+   "sitting": true
+  },
+  "10/114": {
+   "name": "Krzysztof Grabczuk",
+   "route": "sejm",
+   "file": "647f653a6a213976.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/114/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=114&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4520,
+   "sitting": true
+  },
+  "10/115": {
+   "name": "Jan Grabiec",
+   "route": "sejm",
+   "file": "e24090b39bfed26e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/115/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=115&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4542,
+   "sitting": true
+  },
+  "10/116": {
+   "name": "Marcin Grabowski",
+   "route": "sejm",
+   "file": "650c31010c59ba66.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/116/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=116&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4345,
+   "sitting": true
+  },
+  "10/117": {
+   "name": "Michał Gramatyka",
+   "route": "sejm",
+   "file": "3391547528e5404e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/117/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=117&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4408,
+   "sitting": true
+  },
+  "10/118": {
+   "name": "Małgorzata Gromadzka",
+   "route": "sejm",
+   "file": "588912c41123daac.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/118/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=118&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3796,
+   "sitting": true
+  },
+  "10/119": {
+   "name": "Marek Gróbarczyk",
+   "route": "sejm",
+   "file": "683286757f3f7820.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/119/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=119&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5014,
+   "sitting": true
+  },
+  "10/12": {
+   "name": "Ryszard Bartosik",
+   "route": "sejm",
+   "file": "a408bd026bec5569.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/12/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=012&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4341,
+   "sitting": true
+  },
+  "10/120": {
+   "name": "Andrzej Grzyb",
+   "route": "sejm",
+   "file": "1631adb3e77ff2f2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/120/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=120&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3826,
+   "sitting": true
+  },
+  "10/121": {
+   "name": "Andrzej Gut-Mostowy",
+   "route": "sejm",
+   "file": "20fa88ab19a940fe.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/121/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=121&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3959,
+   "sitting": true
+  },
+  "10/122": {
+   "name": "Kazimierz Gwiazdowski",
+   "route": "sejm",
+   "file": "7a9729eefa638337.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/122/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=122&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3919,
+   "sitting": true
+  },
+  "10/123": {
+   "name": "Marcin Gwóźdź",
+   "route": "sejm",
+   "file": "73a0333550262103.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/123/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=123&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4264,
+   "sitting": true
+  },
+  "10/124": {
+   "name": "Marek Gzik",
+   "route": "sejm",
+   "file": "057379d2f37f6c8b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/124/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=124&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4507,
+   "sitting": true
+  },
+  "10/125": {
+   "name": "Krzysztof Habura",
+   "route": "sejm",
+   "file": "229a4f1ae72f2cc5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/125/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=125&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4532,
+   "sitting": true
+  },
+  "10/126": {
+   "name": "Agnieszka Hanajczyk",
+   "route": "sejm",
+   "file": "1c1e32e12c11c933.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/126/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=126&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4374,
+   "sitting": true
+  },
+  "10/127": {
+   "name": "Iwona Hartwich",
+   "route": "sejm",
+   "file": "f3f6e4e5e13a7985.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/127/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=127&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4685,
+   "sitting": true
+  },
+  "10/128": {
+   "name": "Paulina Hennig-Kloska",
+   "route": "sejm",
+   "file": "ae306438edb7bf3e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/128/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=128&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4124,
+   "sitting": true
+  },
+  "10/13": {
+   "name": "Władysław Bartoszewski",
+   "route": "sejm",
+   "file": "a2b020b38c3efea9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/13/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=013&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4039,
+   "sitting": true
+  },
+  "10/130": {
+   "name": "Czesław Hoc",
+   "route": "sejm",
+   "file": "3049f5635dc482b5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/130/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=130&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4185,
+   "sitting": true
+  },
+  "10/131": {
+   "name": "Zbigniew Hoffmann",
+   "route": "sejm",
+   "file": "8a490ab6d05e74c4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/131/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=131&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4489,
+   "sitting": true
+  },
+  "10/132": {
+   "name": "Marek Tomasz Hok",
+   "route": "sejm",
+   "file": "e876079b6d569073.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/132/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=132&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4076,
+   "sitting": true
+  },
+  "10/133": {
+   "name": "Szymon Hołownia",
+   "route": "sejm",
+   "file": "fc3dd445619b0171.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/133/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=133&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4122,
+   "sitting": true
+  },
+  "10/134": {
+   "name": "Marcin Horała",
+   "route": "sejm",
+   "file": "719d8e7a3b6a5da8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/134/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=134&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4706,
+   "sitting": true
+  },
+  "10/135": {
+   "name": "Łukasz Horbatowski",
+   "route": "sejm",
+   "file": "f35be2dba6e7e8a9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/135/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=135&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3688,
+   "sitting": true
+  },
+  "10/136": {
+   "name": "Paweł Hreniak",
+   "route": "sejm",
+   "file": "ef41539cc5f95c00.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/136/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=136&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4215,
+   "sitting": true
+  },
+  "10/137": {
+   "name": "Paweł Jabłoński",
+   "route": "sejm",
+   "file": "60d180100035ad7c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/137/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=137&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4271,
+   "sitting": true
+  },
+  "10/138": {
+   "name": "Klaudia Jachira",
+   "route": "sejm",
+   "file": "9c214ff9e802930b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/138/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=138&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5113,
+   "sitting": true
+  },
+  "10/139": {
+   "name": "Marek Jakubiak",
+   "route": "sejm",
+   "file": "8cf974c8340c6bd9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/139/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=139&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4409,
+   "sitting": true
+  },
+  "10/14": {
+   "name": "Barbara Bartuś",
+   "route": "sejm",
+   "file": "d87af489e27c4dbe.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/14/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=014&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4481,
+   "sitting": true
+  },
+  "10/140": {
+   "name": "Maria Małgorzata Janyska",
+   "route": "sejm",
+   "file": "d6a2c3b8702464ac.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/140/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=140&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4695,
+   "sitting": true
+  },
+  "10/141": {
+   "name": "Michał Jaros",
+   "route": "sejm",
+   "file": "801bd4da2371cbe9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/141/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=141&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3628,
+   "sitting": true
+  },
+  "10/142": {
+   "name": "Patryk Jaskulski",
+   "route": "sejm",
+   "file": "374dfd7da5ed0402.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/142/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=142&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4581,
+   "sitting": true
+  },
+  "10/143": {
+   "name": "Danuta Jazłowiecka",
+   "route": "sejm",
+   "file": "788f00fc4364ac61.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/143/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=143&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4174,
+   "sitting": true
+  },
+  "10/145": {
+   "name": "Marcin Józefaciuk",
+   "route": "sejm",
+   "file": "289ab65473e19068.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/145/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=145&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4931,
+   "sitting": true
+  },
+  "10/146": {
+   "name": "Norbert Jakub Kaczmarczyk",
+   "route": "sejm",
+   "file": "9cb9576ca267b942.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/146/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=146&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4589,
+   "sitting": true
+  },
+  "10/147": {
+   "name": "Filip Kaczyński",
+   "route": "sejm",
+   "file": "f1864a360b97ae84.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/147/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=147&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4554,
+   "sitting": true
+  },
+  "10/148": {
+   "name": "Jarosław Kaczyński",
+   "route": "sejm",
+   "file": "8e1d417578b2337b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/148/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=148&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4427,
+   "sitting": true
+  },
+  "10/149": {
+   "name": "Piotr Kaleta",
+   "route": "sejm",
+   "file": "16e3aaac3fc4d260.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/149/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=149&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4423,
+   "sitting": true
+  },
+  "10/15": {
+   "name": "Paweł Bejda",
+   "route": "sejm",
+   "file": "655a210696faea7d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/15/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=015&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4116,
+   "sitting": true
+  },
+  "10/150": {
+   "name": "Sebastian Kaleta",
+   "route": "sejm",
+   "file": "f08cdce456681908.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/150/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=150&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4020,
+   "sitting": true
+  },
+  "10/151": {
+   "name": "Mariusz Kałużny",
+   "route": "sejm",
+   "file": "e038452949a349e4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/151/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=151&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4201,
+   "sitting": true
+  },
+  "10/153": {
+   "name": "Piotr Kandyba",
+   "route": "sejm",
+   "file": "6cb85fccc11fd1cf.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/153/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=153&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4184,
+   "sitting": true
+  },
+  "10/154": {
+   "name": "Jan Kanthak",
+   "route": "sejm",
+   "file": "e45e8c25d8e801ce.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/154/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=154&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4282,
+   "sitting": true
+  },
+  "10/155": {
+   "name": "Fryderyk Sylwester Kapinos",
+   "route": "sejm",
+   "file": "6a1fe139c66f1946.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/155/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=155&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4484,
+   "sitting": true
+  },
+  "10/156": {
+   "name": "Jacek Karnowski",
+   "route": "sejm",
+   "file": "0ed4bdbf2fee98fc.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/156/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=156&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4480,
+   "sitting": true
+  },
+  "10/157": {
+   "name": "Iwona Karolewska",
+   "route": "sejm",
+   "file": "1938144b77a660a6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/157/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=157&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4928,
+   "sitting": true
+  },
+  "10/158": {
+   "name": "Rafał Kasprzyk",
+   "route": "sejm",
+   "file": "aceb7c91a64a5d76.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/158/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=158&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4167,
+   "sitting": true
+  },
+  "10/159": {
+   "name": "Henryk Kiepura",
+   "route": "sejm",
+   "file": "aea4638a97da6858.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/159/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=159&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4102,
+   "sitting": true
+  },
+  "10/16": {
+   "name": "Konrad Berkowicz",
+   "route": "sejm",
+   "file": "0b424b4a5482b00a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/16/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=016&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4125,
+   "sitting": true
+  },
+  "10/161": {
+   "name": "Katarzyna Kierzek-Koperska",
+   "route": "sejm",
+   "file": "30a63795742c32b8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/161/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=161&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3594,
+   "sitting": true
+  },
+  "10/162": {
+   "name": "Dariusz Klimczak",
+   "route": "sejm",
+   "file": "688a629066fd887c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/162/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=162&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4428,
+   "sitting": true
+  },
+  "10/163": {
+   "name": "Joanna Kluzik-Rostkowska",
+   "route": "sejm",
+   "file": "0d7a72107fbcaf68.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/163/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=163&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3991,
+   "sitting": true
+  },
+  "10/164": {
+   "name": "Agnieszka Maria Kłopotek",
+   "route": "sejm",
+   "file": "3198cfe676d0435b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/164/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=164&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4967,
+   "sitting": true
+  },
+  "10/165": {
+   "name": "Łukasz Kmita",
+   "route": "sejm",
+   "file": "474b3bfb594c5597.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/165/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=165&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4722,
+   "sitting": true
+  },
+  "10/167": {
+   "name": "Maria Koc",
+   "route": "sejm",
+   "file": "59b7efa64ee2cd37.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/167/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=167&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4475,
+   "sitting": true
+  },
+  "10/168": {
+   "name": "Ewa Kołodziej",
+   "route": "sejm",
+   "file": "8afe3c60ce7b7200.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/168/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=168&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4617,
+   "sitting": true
+  },
+  "10/169": {
+   "name": "Magdalena Małgorzata Kołodziejczak",
+   "route": "sejm",
+   "file": "9a9bfb2b63459b49.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/169/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=169&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4519,
+   "sitting": true
+  },
+  "10/17": {
+   "name": "Sylwia Bielawska",
+   "route": "sejm",
+   "file": "fa6771122364570c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/17/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=017&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4622,
+   "sitting": true
+  },
+  "10/170": {
+   "name": "Michał Kołodziejczak",
+   "route": "sejm",
+   "file": "ae19dfc1013485fd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/170/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=170&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4618,
+   "sitting": true
+  },
+  "10/171": {
+   "name": "Rafał Komarewicz",
+   "route": "sejm",
+   "file": "bdcde7821a309a0f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/171/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=171&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4555,
+   "sitting": true
+  },
+  "10/172": {
+   "name": "Maciej Konieczny",
+   "route": "sejm",
+   "file": "5eaf774677adbd0b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/172/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=172&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4120,
+   "sitting": true
+  },
+  "10/173": {
+   "name": "Zbigniew Konwiński",
+   "route": "sejm",
+   "file": "687a6a5bc85311e4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/173/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=173&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3966,
+   "sitting": true
+  },
+  "10/174": {
+   "name": "Władysław Kosiniak-Kamysz",
+   "route": "sejm",
+   "file": "11573a561cd253a3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/174/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=174&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4560,
+   "sitting": true
+  },
+  "10/175": {
+   "name": "Tomasz Kostuś",
+   "route": "sejm",
+   "file": "ad86b40fbe622088.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/175/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=175&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4521,
+   "sitting": true
+  },
+  "10/176": {
+   "name": "Andrzej Kosztowniak",
+   "route": "sejm",
+   "file": "07faa7e5bc5d636e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/176/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=176&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4051,
+   "sitting": true
+  },
+  "10/177": {
+   "name": "Katarzyna Kotula",
+   "route": "sejm",
+   "file": "a1f7bc7078189aae.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/177/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=177&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4489,
+   "sitting": true
+  },
+  "10/178": {
+   "name": "Paweł Kowal",
+   "route": "sejm",
+   "file": "a28d378b108758d6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/178/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=178&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4373,
+   "sitting": true
+  },
+  "10/179": {
+   "name": "Henryk Kowalczyk",
+   "route": "sejm",
+   "file": "629eba0f37fe3957.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/179/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=179&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4098,
+   "sitting": true
+  },
+  "10/18": {
+   "name": "Marek Biernacki",
+   "route": "sejm",
+   "file": "37888a1bc309ce56.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/18/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=018&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4532,
+   "sitting": true
+  },
+  "10/180": {
+   "name": "Janusz Kowalski",
+   "route": "sejm",
+   "file": "efe0e87b88fe3875.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/180/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=180&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4051,
+   "sitting": true
+  },
+  "10/181": {
+   "name": "Bartosz Józef Kownacki",
+   "route": "sejm",
+   "file": "e3d531b58db1d971.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/181/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=181&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4318,
+   "sitting": true
+  },
+  "10/182": {
+   "name": "Iwona Maria Kozłowska",
+   "route": "sejm",
+   "file": "fe19df7c5f2e9777.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/182/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=182&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4798,
+   "sitting": true
+  },
+  "10/183": {
+   "name": "Stefan Krajewski",
+   "route": "sejm",
+   "file": "7f8c62cda0864bb1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/183/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=183&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4228,
+   "sitting": true
+  },
+  "10/184": {
+   "name": "Wiesław Krajewski",
+   "route": "sejm",
+   "file": "5aa2788acf1218de.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/184/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=184&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4201,
+   "sitting": true
+  },
+  "10/185": {
+   "name": "Leonard Krasulski",
+   "route": "sejm",
+   "file": "6d0a64f6f53ad412.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/185/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=185&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4319,
+   "sitting": true
+  },
+  "10/186": {
+   "name": "Iwona Małgorzata Krawczyk",
+   "route": "sejm",
+   "file": "85fd7b2f51f32c3c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/186/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=186&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3590,
+   "sitting": true
+  },
+  "10/187": {
+   "name": "Michał Krawczyk",
+   "route": "sejm",
+   "file": "7cd5a23bb55f11ef.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/187/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=187&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4059,
+   "sitting": true
+  },
+  "10/188": {
+   "name": "Robert Kropiwnicki",
+   "route": "sejm",
+   "file": "977580f03ba988f1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/188/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=188&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4362,
+   "sitting": true
+  },
+  "10/189": {
+   "name": "Piotr Król",
+   "route": "sejm",
+   "file": "f008804ffcb0f2fe.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/189/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=189&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4764,
+   "sitting": true
+  },
+  "10/19": {
+   "name": "Paweł Bliźniuk",
+   "route": "sejm",
+   "file": "8c32def7c9da3c69.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/19/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=019&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3882,
+   "sitting": true
+  },
+  "10/190": {
+   "name": "Wojciech Król",
+   "route": "sejm",
+   "file": "7e8fb55540419216.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/190/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=190&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4257,
+   "sitting": true
+  },
+  "10/191": {
+   "name": "Anna Krupka",
+   "route": "sejm",
+   "file": "c0e8dc7771b99850.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/191/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=191&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5086,
+   "sitting": true
+  },
+  "10/192": {
+   "name": "Andrzej Kryj",
+   "route": "sejm",
+   "file": "2c014f7301091677.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/192/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=192&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4312,
+   "sitting": true
+  },
+  "10/193": {
+   "name": "Mariusz Krystian",
+   "route": "sejm",
+   "file": "1339042b9fe779ba.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/193/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=193&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4271,
+   "sitting": true
+  },
+  "10/194": {
+   "name": "Marek Krząkała",
+   "route": "sejm",
+   "file": "a67ba5f210e8525a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/194/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=194&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4246,
+   "sitting": true
+  },
+  "10/195": {
+   "name": "Adam Krzemiński",
+   "route": "sejm",
+   "file": "5bc2cd0657fcbca2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/195/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=195&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4685,
+   "sitting": true
+  },
+  "10/196": {
+   "name": "Henryka Krzywonos-Strycharska",
+   "route": "sejm",
+   "file": "a2d39800f3f7edb8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/196/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=196&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4504,
+   "sitting": true
+  },
+  "10/197": {
+   "name": "Krzysztof Kubów",
+   "route": "sejm",
+   "file": "2e46178b032cfe6f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/197/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=197&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4210,
+   "sitting": true
+  },
+  "10/198": {
+   "name": "Anita Kucharska-Dziedzic",
+   "route": "sejm",
+   "file": "63581c2287c70624.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/198/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=198&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5712,
+   "sitting": true
+  },
+  "10/199": {
+   "name": "Marek Kuchciński",
+   "route": "sejm",
+   "file": "9cba4d2179eca8fa.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/199/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=199&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4054,
+   "sitting": true
+  },
+  "10/2": {
+   "name": "Piotr Adamowicz",
+   "route": "sejm",
+   "file": "4fe85ed41248e29a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/2/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=002&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4678,
+   "sitting": true
+  },
+  "10/20": {
+   "name": "Mariusz Błaszczak",
+   "route": "sejm",
+   "file": "ca6442938ac31d7f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/20/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=020&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4179,
+   "sitting": true
+  },
+  "10/200": {
+   "name": "Paweł Kukiz",
+   "route": "sejm",
+   "file": "ec94b9008a9f1fcd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/200/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=200&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4307,
+   "sitting": true
+  },
+  "10/201": {
+   "name": "Marcin Kulasek",
+   "route": "sejm",
+   "file": "7874f7604de1c1e1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/201/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=201&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4348,
+   "sitting": true
+  },
+  "10/202": {
+   "name": "Maria Kurowska",
+   "route": "sejm",
+   "file": "8292fb1a0ef4f8c7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/202/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=202&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4820,
+   "sitting": true
+  },
+  "10/203": {
+   "name": "Władysław Kurowski",
+   "route": "sejm",
+   "file": "20d6d094b0279e7f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/203/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=203&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4087,
+   "sitting": true
+  },
+  "10/204": {
+   "name": "Zbigniew Krzysztof Kuźmiuk",
+   "route": "sejm",
+   "file": "b2a4c2e55f966be1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/204/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=204&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4808,
+   "sitting": true
+  },
+  "10/205": {
+   "name": "Anna Kwiecień",
+   "route": "sejm",
+   "file": "112fd7df19d2f6a9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/205/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=205&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4530,
+   "sitting": true
+  },
+  "10/206": {
+   "name": "Piotr Lachowicz",
+   "route": "sejm",
+   "file": "60ad4c65bdf8e5f3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/206/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=206&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4248,
+   "sitting": true
+  },
+  "10/207": {
+   "name": "Stanisław Lamczyk",
+   "route": "sejm",
+   "file": "317d3c7fbcc50309.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/207/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=207&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4168,
+   "sitting": true
+  },
+  "10/208": {
+   "name": "Maciej Lasek",
+   "route": "sejm",
+   "file": "977258f2355a266a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/208/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=208&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4309,
+   "sitting": true
+  },
+  "10/209": {
+   "name": "Gabriela Lenartowicz",
+   "route": "sejm",
+   "file": "8a821c7c2d695dd5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/209/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=209&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4908,
+   "sitting": true
+  },
+  "10/21": {
+   "name": "Mateusz Bochenek",
+   "route": "sejm",
+   "file": "d56d4892ffedce8c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/21/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=021&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4701,
+   "sitting": true
+  },
+  "10/210": {
+   "name": "Ewa Leniart",
+   "route": "sejm",
+   "file": "51dee2411ac75c88.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/210/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=210&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4772,
+   "sitting": true
+  },
+  "10/211": {
+   "name": "Aleksandra Leo",
+   "route": "sejm",
+   "file": "15dfb89904aafcb3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/211/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=211&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4558,
+   "sitting": true
+  },
+  "10/212": {
+   "name": "Izabela Leszczyna",
+   "route": "sejm",
+   "file": "1d304fe986c7edae.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/212/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=212&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4868,
+   "sitting": true
+  },
+  "10/213": {
+   "name": "Joanna Lichocka",
+   "route": "sejm",
+   "file": "d09bc4f8edb82522.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/213/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=213&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4380,
+   "sitting": true
+  },
+  "10/214": {
+   "name": "Krzysztof Lipiec",
+   "route": "sejm",
+   "file": "d0490f8c1469a77f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/214/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=214&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4191,
+   "sitting": true
+  },
+  "10/216": {
+   "name": "Grzegorz Lorek",
+   "route": "sejm",
+   "file": "aa548856b7a4a502.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/216/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=216&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4972,
+   "sitting": true
+  },
+  "10/217": {
+   "name": "Radosław Lubczyk",
+   "route": "sejm",
+   "file": "bd10db3258281f2b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/217/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=217&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4448,
+   "sitting": true
+  },
+  "10/218": {
+   "name": "Katarzyna Anna Lubnauer",
+   "route": "sejm",
+   "file": "8354551a1e4662bf.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/218/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=218&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4261,
+   "sitting": true
+  },
+  "10/219": {
+   "name": "Adam Luboński",
+   "route": "sejm",
+   "file": "a26d5aa74b5960a8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/219/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=219&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3948,
+   "sitting": true
+  },
+  "10/22": {
+   "name": "Rafał Bochenek",
+   "route": "sejm",
+   "file": "f5f272489f9eabfb.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/22/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=022&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4118,
+   "sitting": true
+  },
+  "10/220": {
+   "name": "Artur Jarosław Łącki",
+   "route": "sejm",
+   "file": "1ec99c6197b9674f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/220/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=220&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4271,
+   "sitting": true
+  },
+  "10/221": {
+   "name": "Alicja Łepkowska-Gołaś",
+   "route": "sejm",
+   "file": "6996584f421319c9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/221/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=221&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5085,
+   "sitting": true
+  },
+  "10/222": {
+   "name": "Dorota Łoboda",
+   "route": "sejm",
+   "file": "3cead816862c2570.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/222/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=222&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4304,
+   "sitting": true
+  },
+  "10/223": {
+   "name": "Krystian Łuczak",
+   "route": "sejm",
+   "file": "da3f395b2086a4e1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/223/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=223&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4521,
+   "sitting": true
+  },
+  "10/224": {
+   "name": "Sebastian Łukaszewicz",
+   "route": "sejm",
+   "file": "53508fb75fdef185.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/224/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=224&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4414,
+   "sitting": true
+  },
+  "10/225": {
+   "name": "Marzena Anna Machałek",
+   "route": "sejm",
+   "file": "5ef27fd76b230a18.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/225/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=225&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4555,
+   "sitting": true
+  },
+  "10/226": {
+   "name": "Antoni Macierewicz",
+   "route": "sejm",
+   "file": "129cda74e92d523a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/226/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=226&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4204,
+   "sitting": true
+  },
+  "10/228": {
+   "name": "Ewa Malik",
+   "route": "sejm",
+   "file": "259ea3f5d036f2d0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/228/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=228&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4561,
+   "sitting": true
+  },
+  "10/229": {
+   "name": "Mirosław Maliszewski",
+   "route": "sejm",
+   "file": "23678d2f49644b14.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/229/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=229&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4068,
+   "sitting": true
+  },
+  "10/23": {
+   "name": "Izabela Bodnar",
+   "route": "sejm",
+   "file": "ea15dfeb468804a0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/23/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=023&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4632,
+   "sitting": true
+  },
+  "10/230": {
+   "name": "Maciej Małecki",
+   "route": "sejm",
+   "file": "88a3e5613ac67dd3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/230/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=230&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4300,
+   "sitting": true
+  },
+  "10/231": {
+   "name": "Arkadiusz Marchewka",
+   "route": "sejm",
+   "file": "383cf373e4499844.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/231/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=231&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4194,
+   "sitting": true
+  },
+  "10/233": {
+   "name": "Dorota Marek",
+   "route": "sejm",
+   "file": "4e3ababc75a7cc0e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/233/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=233&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4860,
+   "sitting": true
+  },
+  "10/234": {
+   "name": "Dariusz Matecki",
+   "route": "sejm",
+   "file": "09e64255483de44a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/234/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=234&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4381,
+   "sitting": true
+  },
+  "10/235": {
+   "name": "Jerzy Materna",
+   "route": "sejm",
+   "file": "40629b68f34730ee.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/235/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=235&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4616,
+   "sitting": true
+  },
+  "10/236": {
+   "name": "Grzegorz Matusiak",
+   "route": "sejm",
+   "file": "d89aa7eb41cd0354.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/236/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=236&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4615,
+   "sitting": true
+  },
+  "10/237": {
+   "name": "Katarzyna Matusik-Lipiec",
+   "route": "sejm",
+   "file": "1252e4caeebbde5e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/237/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=237&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4118,
+   "sitting": true
+  },
+  "10/238": {
+   "name": "Marek Matuszewski",
+   "route": "sejm",
+   "file": "08c356720fbbf4bf.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/238/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=238&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4566,
+   "sitting": true
+  },
+  "10/239": {
+   "name": "Paulina Matysiak",
+   "route": "sejm",
+   "file": "b1bea664461707fd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/239/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=239&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4752,
+   "sitting": true
+  },
+  "10/24": {
+   "name": "Jacek Bogucki",
+   "route": "sejm",
+   "file": "099af4448a56e7b1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/24/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=024&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4130,
+   "sitting": true
+  },
+  "10/240": {
+   "name": "Łukasz Mejza",
+   "route": "sejm",
+   "file": "afcd42f7f9f80093.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/240/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=240&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4257,
+   "sitting": true
+  },
+  "10/241": {
+   "name": "Sławomir Mentzen",
+   "route": "sejm",
+   "file": "b39737b7ba0644a5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/241/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=241&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4630,
+   "sitting": true
+  },
+  "10/242": {
+   "name": "Anna Milczanowska",
+   "route": "sejm",
+   "file": "730d03139b2256ba.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/242/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=242&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4995,
+   "sitting": true
+  },
+  "10/243": {
+   "name": "Daniel Milewski",
+   "route": "sejm",
+   "file": "0dacb69a2153499a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/243/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=243&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4179,
+   "sitting": true
+  },
+  "10/246": {
+   "name": "Mateusz Morawiecki",
+   "route": "sejm",
+   "file": "4cca5bf62a0bde42.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/246/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=246&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4427,
+   "sitting": true
+  },
+  "10/247": {
+   "name": "Jan Mosiński",
+   "route": "sejm",
+   "file": "68aa75437c55b237.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/247/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=247&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4506,
+   "sitting": true
+  },
+  "10/248": {
+   "name": "Michał Moskal",
+   "route": "sejm",
+   "file": "0cb9b0fdeedcf592.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/248/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=248&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4367,
+   "sitting": true
+  },
+  "10/249": {
+   "name": "Czesław Mroczek",
+   "route": "sejm",
+   "file": "f780cce706a49d50.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/249/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=249&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4210,
+   "sitting": true
+  },
+  "10/250": {
+   "name": "Aleksander Mikołaj Mrówczyński",
+   "route": "sejm",
+   "file": "6ce96a9bd101159f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/250/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=250&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4259,
+   "sitting": true
+  },
+  "10/252": {
+   "name": "Joanna Mucha",
+   "route": "sejm",
+   "file": "68cf9b054d93a988.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/252/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=252&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4779,
+   "sitting": true
+  },
+  "10/254": {
+   "name": "Krzysztof Mulawa",
+   "route": "sejm",
+   "file": "dd0b63eb97f00305.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/254/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=254&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4473,
+   "sitting": true
+  },
+  "10/256": {
+   "name": "Arkadiusz Myrcha",
+   "route": "sejm",
+   "file": "c3daf8ae44117898.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/256/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=256&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4373,
+   "sitting": true
+  },
+  "10/257": {
+   "name": "Grzegorz Napieralski",
+   "route": "sejm",
+   "file": "dcb8e3dc8f7ee5e0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/257/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=257&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3946,
+   "sitting": true
+  },
+  "10/258": {
+   "name": "Dorota Niedziela",
+   "route": "sejm",
+   "file": "80d142e67d0fdd00.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/258/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=258&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3806,
+   "sitting": true
+  },
+  "10/259": {
+   "name": "Jacek Niedźwiedzki",
+   "route": "sejm",
+   "file": "31e2b78fa1c6ae78.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/259/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=259&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4230,
+   "sitting": true
+  },
+  "10/26": {
+   "name": "Krzysztof Bojarski",
+   "route": "sejm",
+   "file": "f579a423ed8d745d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/26/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=026&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4104,
+   "sitting": true
+  },
+  "10/260": {
+   "name": "Małgorzata Niemczyk",
+   "route": "sejm",
+   "file": "cbd4dbc703844ff5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/260/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=260&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4283,
+   "sitting": true
+  },
+  "10/261": {
+   "name": "Jolanta Niezgodzka",
+   "route": "sejm",
+   "file": "6dff178ac79cf5a9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/261/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=261&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4096,
+   "sitting": true
+  },
+  "10/262": {
+   "name": "Sławomir Nitras",
+   "route": "sejm",
+   "file": "0bbb5f9cecca0832.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/262/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=262&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4078,
+   "sitting": true
+  },
+  "10/263": {
+   "name": "Barbara Nowacka",
+   "route": "sejm",
+   "file": "b206384f641df83a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/263/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=263&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4356,
+   "sitting": true
+  },
+  "10/264": {
+   "name": "Maja Ewa Nowak",
+   "route": "sejm",
+   "file": "78be76fd7178ba93.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/264/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=264&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4524,
+   "sitting": true
+  },
+  "10/265": {
+   "name": "Tomasz Piotr Nowak",
+   "route": "sejm",
+   "file": "8d1429efb064e697.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/265/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=265&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4199,
+   "sitting": true
+  },
+  "10/266": {
+   "name": "Wanda Nowicka",
+   "route": "sejm",
+   "file": "8fe9f869eb3856c9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/266/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=266&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4091,
+   "sitting": true
+  },
+  "10/267": {
+   "name": "Urszula Nowogórska",
+   "route": "sejm",
+   "file": "1ed8d42405b6c502.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/267/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=267&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4323,
+   "sitting": true
+  },
+  "10/269": {
+   "name": "Marcin Ociepa",
+   "route": "sejm",
+   "file": "538100ffbe3c7f36.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/269/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=269&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4335,
+   "sitting": true
+  },
+  "10/27": {
+   "name": "Joanna Borowiak",
+   "route": "sejm",
+   "file": "ffc34bd01d12a292.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/27/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=027&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4592,
+   "sitting": true
+  },
+  "10/270": {
+   "name": "Marzena Okła-Drewnowicz",
+   "route": "sejm",
+   "file": "18df907563fb7ea8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/270/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=270&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4607,
+   "sitting": true
+  },
+  "10/271": {
+   "name": "Barbara Okuła",
+   "route": "sejm",
+   "file": "97bd16b5adaf37a0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/271/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=271&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4541,
+   "sitting": true
+  },
+  "10/272": {
+   "name": "Barbara Oliwiecka",
+   "route": "sejm",
+   "file": "41df0225135ac83c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/272/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=272&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4285,
+   "sitting": true
+  },
+  "10/273": {
+   "name": "Dorota Olko",
+   "route": "sejm",
+   "file": "ae38d88951c72436.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/273/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=273&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4912,
+   "sitting": true
+  },
+  "10/274": {
+   "name": "Paweł Olszewski",
+   "route": "sejm",
+   "file": "5a949f2628758e27.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/274/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=274&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4333,
+   "sitting": true
+  },
+  "10/275": {
+   "name": "Mirosław Adam Orliński",
+   "route": "sejm",
+   "file": "7f30078aee22ed56.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/275/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=275&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4112,
+   "sitting": true
+  },
+  "10/276": {
+   "name": "Łukasz Osmalak",
+   "route": "sejm",
+   "file": "17ac98b14beb0f27.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/276/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=276&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4175,
+   "sitting": true
+  },
+  "10/277": {
+   "name": "Katarzyna Osos",
+   "route": "sejm",
+   "file": "ac8a81b26f38cba7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/277/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=277&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4178,
+   "sitting": true
+  },
+  "10/278": {
+   "name": "Jacek Osuch",
+   "route": "sejm",
+   "file": "a3990e77ee223f73.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/278/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=278&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3763,
+   "sitting": true
+  },
+  "10/28": {
+   "name": "Kamil Bortniczuk",
+   "route": "sejm",
+   "file": "4675f362a0c74cf1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/28/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=028&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5117,
+   "sitting": true
+  },
+  "10/280": {
+   "name": "Teresa Pamuła",
+   "route": "sejm",
+   "file": "205f43c349291824.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/280/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=280&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4290,
+   "sitting": true
+  },
+  "10/281": {
+   "name": "Paweł Papke",
+   "route": "sejm",
+   "file": "08cc4c811c17bff7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/281/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=281&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4388,
+   "sitting": true
+  },
+  "10/282": {
+   "name": "Urszula Pasławska",
+   "route": "sejm",
+   "file": "1c8b5466c7275bfc.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/282/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=282&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4498,
+   "sitting": true
+  },
+  "10/283": {
+   "name": "Krzysztof Paszyk",
+   "route": "sejm",
+   "file": "8fdeed4dde9ad0e3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/283/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=283&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3826,
+   "sitting": true
+  },
+  "10/284": {
+   "name": "Karolina Pawliczak",
+   "route": "sejm",
+   "file": "ea774e9f5625b1f1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/284/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=284&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5049,
+   "sitting": true
+  },
+  "10/285": {
+   "name": "Bartłomiej Pejo",
+   "route": "sejm",
+   "file": "6a040d28c13a7559.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/285/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=285&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4410,
+   "sitting": true
+  },
+  "10/286": {
+   "name": "Ryszard Petru",
+   "route": "sejm",
+   "file": "7197e1d3b774971b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/286/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=286&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4310,
+   "sitting": true
+  },
+  "10/287": {
+   "name": "Małgorzata Pępek",
+   "route": "sejm",
+   "file": "5b7436db92fa672f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/287/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=287&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4000,
+   "sitting": true
+  },
+  "10/288": {
+   "name": "Bolesław Piecha",
+   "route": "sejm",
+   "file": "491b1d66febb33f2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/288/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=288&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4296,
+   "sitting": true
+  },
+  "10/289": {
+   "name": "Grzegorz Piechowiak",
+   "route": "sejm",
+   "file": "9f688f592a4a9161.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/289/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=289&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4365,
+   "sitting": true
+  },
+  "10/29": {
+   "name": "Piotr Borys",
+   "route": "sejm",
+   "file": "83b42a0ac693f484.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/29/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=029&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4227,
+   "sitting": true
+  },
+  "10/290": {
+   "name": "Anna Pieczarka",
+   "route": "sejm",
+   "file": "aef95ec3acd3a318.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/290/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=290&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 7250,
+   "sitting": true
+  },
+  "10/291": {
+   "name": "Katarzyna Maria Piekarska",
+   "route": "sejm",
+   "file": "f6da526766ca5acd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/291/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=291&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5274,
+   "sitting": true
+  },
+  "10/292": {
+   "name": "Norbert Pietrykowski",
+   "route": "sejm",
+   "file": "1e7cf33a560f1ea4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/292/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=292&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4237,
+   "sitting": true
+  },
+  "10/293": {
+   "name": "Lucjan Marek Pietrzczyk",
+   "route": "sejm",
+   "file": "759f90a222882eec.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/293/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=293&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4018,
+   "sitting": true
+  },
+  "10/294": {
+   "name": "Dariusz Piontkowski",
+   "route": "sejm",
+   "file": "e9b748f5eb02f12a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/294/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=294&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4350,
+   "sitting": true
+  },
+  "10/295": {
+   "name": "Kazimierz Plocke",
+   "route": "sejm",
+   "file": "8b4393ac4e6cba7d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/295/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=295&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4697,
+   "sitting": true
+  },
+  "10/296": {
+   "name": "Grzegorz Płaczek",
+   "route": "sejm",
+   "file": "e20a31980b02ae85.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/296/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=296&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4163,
+   "sitting": true
+  },
+  "10/297": {
+   "name": "Kacper Płażyński",
+   "route": "sejm",
+   "file": "420ad8940aa6b29e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/297/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=297&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4046,
+   "sitting": true
+  },
+  "10/298": {
+   "name": "Szymon Pogoda",
+   "route": "sejm",
+   "file": "35be639dd5e5d410.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/298/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=298&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4228,
+   "sitting": true
+  },
+  "10/299": {
+   "name": "Jerzy Polaczek",
+   "route": "sejm",
+   "file": "3e7e7fa811da7871.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/299/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=299&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4553,
+   "sitting": true
+  },
+  "10/30": {
+   "name": "Bożena Borys-Szopa",
+   "route": "sejm",
+   "file": "3f24163b5372c4d7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/30/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=030&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4136,
+   "sitting": true
+  },
+  "10/300": {
+   "name": "Elżbieta Anna Polak",
+   "route": "sejm",
+   "file": "ce06d95e598dc6b0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/300/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=300&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4772,
+   "sitting": true
+  },
+  "10/301": {
+   "name": "Piotr Polak",
+   "route": "sejm",
+   "file": "2cd8202d16796826.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/301/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=301&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4273,
+   "sitting": true
+  },
+  "10/302": {
+   "name": "Agnieszka Pomaska",
+   "route": "sejm",
+   "file": "dc25695ee3eb4b60.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/302/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=302&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4401,
+   "sitting": true
+  },
+  "10/303": {
+   "name": "Marcin Porzucek",
+   "route": "sejm",
+   "file": "72c78fa7dbf5062f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/303/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=303&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4247,
+   "sitting": true
+  },
+  "10/306": {
+   "name": "Grzegorz Puda",
+   "route": "sejm",
+   "file": "61ce53b29ef977e2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/306/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=306&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4599,
+   "sitting": true
+  },
+  "10/307": {
+   "name": "Michał Pyrzyk",
+   "route": "sejm",
+   "file": "eb75faf52f6cad0c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/307/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=307&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3654,
+   "sitting": true
+  },
+  "10/308": {
+   "name": "Renata Rak",
+   "route": "sejm",
+   "file": "90723e0ca0d62178.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/308/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=308&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4700,
+   "sitting": true
+  },
+  "10/309": {
+   "name": "Ireneusz Raś",
+   "route": "sejm",
+   "file": "7458f78195449ada.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/309/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=309&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4641,
+   "sitting": true
+  },
+  "10/31": {
+   "name": "Marcin Bosacki",
+   "route": "sejm",
+   "file": "6605984c371e0623.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/31/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=031&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4889,
+   "sitting": true
+  },
+  "10/310": {
+   "name": "Zbigniew Rau",
+   "route": "sejm",
+   "file": "fbaca61abd3e312c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/310/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=310&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4554,
+   "sitting": true
+  },
+  "10/311": {
+   "name": "Marcin Romanowski",
+   "route": "sejm",
+   "file": "e8885742cc5330d5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/311/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=311&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4546,
+   "sitting": true
+  },
+  "10/312": {
+   "name": "Bartosz Romowicz",
+   "route": "sejm",
+   "file": "8afb2186d66b0f08.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/312/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=312&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 6865,
+   "sitting": true
+  },
+  "10/313": {
+   "name": "Monika Rosa",
+   "route": "sejm",
+   "file": "453f83110b01eaac.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/313/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=313&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4975,
+   "sitting": true
+  },
+  "10/314": {
+   "name": "Wiesław Różyński",
+   "route": "sejm",
+   "file": "61b262df19e4d8a9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/314/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=314&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4227,
+   "sitting": true
+  },
+  "10/315": {
+   "name": "Urszula Rusecka",
+   "route": "sejm",
+   "file": "890ca612b303c64f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/315/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=315&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4490,
+   "sitting": true
+  },
+  "10/317": {
+   "name": "Jakub Rutnicki",
+   "route": "sejm",
+   "file": "cd8da6eaf2da813f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/317/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=317&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4345,
+   "sitting": true
+  },
+  "10/318": {
+   "name": "Paweł Rychlik",
+   "route": "sejm",
+   "file": "832c9767ec00b9c6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/318/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=318&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4327,
+   "sitting": true
+  },
+  "10/319": {
+   "name": "Marek Rząsa",
+   "route": "sejm",
+   "file": "959db1831792b2c6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/319/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=319&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4299,
+   "sitting": true
+  },
+  "10/32": {
+   "name": "Karina Anna Bosak",
+   "route": "sejm",
+   "file": "a242960050ef22c3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/32/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=032&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4516,
+   "sitting": true
+  },
+  "10/320": {
+   "name": "Jarosław Rzepa",
+   "route": "sejm",
+   "file": "6182e45a0a5ac107.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/320/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=320&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4552,
+   "sitting": true
+  },
+  "10/321": {
+   "name": "Jarosław Sachajko",
+   "route": "sejm",
+   "file": "ac2a6bc5dade988a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/321/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=321&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4398,
+   "sitting": true
+  },
+  "10/322": {
+   "name": "Paweł Sałek",
+   "route": "sejm",
+   "file": "e2ad12767f09de67.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/322/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=322&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4399,
+   "sitting": true
+  },
+  "10/324": {
+   "name": "Tadeusz Samborski",
+   "route": "sejm",
+   "file": "9113197ecd137f07.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/324/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=324&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4076,
+   "sitting": true
+  },
+  "10/325": {
+   "name": "Jacek Sasin",
+   "route": "sejm",
+   "file": "31695aecad973bc6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/325/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=325&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4130,
+   "sitting": true
+  },
+  "10/326": {
+   "name": "Marek Sawicki",
+   "route": "sejm",
+   "file": "b6b0e1dd60c235a5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/326/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=326&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4302,
+   "sitting": true
+  },
+  "10/327": {
+   "name": "Ewa Schädler",
+   "route": "sejm",
+   "file": "be65bfe61cfd5cf0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/327/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=327&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5116,
+   "sitting": true
+  },
+  "10/329": {
+   "name": "Anna Schmidt",
+   "route": "sejm",
+   "file": "f65d932442a745c9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/329/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=329&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3956,
+   "sitting": true
+  },
+  "10/33": {
+   "name": "Krzysztof Bosak",
+   "route": "sejm",
+   "file": "79f7074e95ae4b75.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/33/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=033&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4266,
+   "sitting": true
+  },
+  "10/330": {
+   "name": "Łukasz Schreiber",
+   "route": "sejm",
+   "file": "1c3b681622ef622b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/330/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=330&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4465,
+   "sitting": true
+  },
+  "10/331": {
+   "name": "Jarosław Sellin",
+   "route": "sejm",
+   "file": "f42b06131cea27ac.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/331/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=331&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4062,
+   "sitting": true
+  },
+  "10/332": {
+   "name": "Olga Ewa Semeniuk-Patkowska",
+   "route": "sejm",
+   "file": "90c26c058ed1b426.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/332/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=332&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5039,
+   "sitting": true
+  },
+  "10/333": {
+   "name": "Edward Siarka",
+   "route": "sejm",
+   "file": "2a53a05384d1f214.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/333/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=333&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4492,
+   "sitting": true
+  },
+  "10/334": {
+   "name": "Krystyna Sibińska",
+   "route": "sejm",
+   "file": "08b4335acbf5d895.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/334/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=334&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4509,
+   "sitting": true
+  },
+  "10/335": {
+   "name": "Czesław Siekierski",
+   "route": "sejm",
+   "file": "bf005085af1ab48d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/335/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=335&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4094,
+   "sitting": true
+  },
+  "10/336": {
+   "name": "Rafał Siemaszko",
+   "route": "sejm",
+   "file": "e7b8cd864f4a585c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/336/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=336&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4280,
+   "sitting": true
+  },
+  "10/337": {
+   "name": "Tomasz Siemoniak",
+   "route": "sejm",
+   "file": "cb45b73d8d05c255.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/337/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=337&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4072,
+   "sitting": true
+  },
+  "10/339": {
+   "name": "Arkadiusz Sikora",
+   "route": "sejm",
+   "file": "53f782ecfcae87b6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/339/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=339&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4418,
+   "sitting": true
+  },
+  "10/340": {
+   "name": "Włodzimierz Skalik",
+   "route": "sejm",
+   "file": "8e1537932622c122.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/340/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=340&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4339,
+   "sitting": true
+  },
+  "10/341": {
+   "name": "Marcin Skonieczka",
+   "route": "sejm",
+   "file": "19e0bd941bc0bb71.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/341/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=341&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4383,
+   "sitting": true
+  },
+  "10/342": {
+   "name": "Krystyna Skowrońska",
+   "route": "sejm",
+   "file": "b08b69bafc782487.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/342/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=342&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4130,
+   "sitting": true
+  },
+  "10/343": {
+   "name": "Sławomir Skwarek",
+   "route": "sejm",
+   "file": "8a86f967ad5be905.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/343/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=343&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4257,
+   "sitting": true
+  },
+  "10/344": {
+   "name": "Waldemar Sługocki",
+   "route": "sejm",
+   "file": "21706df721313fcf.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/344/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=344&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3970,
+   "sitting": true
+  },
+  "10/345": {
+   "name": "Weronika Smarduch",
+   "route": "sejm",
+   "file": "469a98d1c107636b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/345/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=345&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3976,
+   "sitting": true
+  },
+  "10/346": {
+   "name": "Kazimierz Smoliński",
+   "route": "sejm",
+   "file": "fe70caea5d7fc671.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/346/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=346&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4449,
+   "sitting": true
+  },
+  "10/347": {
+   "name": "Anna Sobolak",
+   "route": "sejm",
+   "file": "88beca1f74709822.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/347/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=347&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4541,
+   "sitting": true
+  },
+  "10/348": {
+   "name": "Krzysztof Sobolewski",
+   "route": "sejm",
+   "file": "a7f9efa25141947a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/348/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=348&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4724,
+   "sitting": true
+  },
+  "10/350": {
+   "name": "Agnieszka Anna Soin",
+   "route": "sejm",
+   "file": "104084fa1c198665.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/350/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=350&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4285,
+   "sitting": true
+  },
+  "10/351": {
+   "name": "Zbigniew Sosnowski",
+   "route": "sejm",
+   "file": "24e43c3b1d57759b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/351/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=351&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3876,
+   "sitting": true
+  },
+  "10/352": {
+   "name": "Marek Sowa",
+   "route": "sejm",
+   "file": "d308c96b00319c40.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/352/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=352&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4229,
+   "sitting": true
+  },
+  "10/353": {
+   "name": "Katarzyna Sójka",
+   "route": "sejm",
+   "file": "4f441fab2e470c35.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/353/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=353&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4312,
+   "sitting": true
+  },
+  "10/354": {
+   "name": "Magdalena Sroka",
+   "route": "sejm",
+   "file": "2aacafcbeeaeb887.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/354/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=354&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4649,
+   "sitting": true
+  },
+  "10/355": {
+   "name": "Mirosława Stachowiak-Różecka",
+   "route": "sejm",
+   "file": "943214e032f360d0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/355/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=355&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3908,
+   "sitting": true
+  },
+  "10/356": {
+   "name": "Dariusz Stefaniuk",
+   "route": "sejm",
+   "file": "ff542c693a55e745.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/356/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=356&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4471,
+   "sitting": true
+  },
+  "10/357": {
+   "name": "Franciszek Sterczewski",
+   "route": "sejm",
+   "file": "8422897e0b564df8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/357/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=357&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 6475,
+   "sitting": true
+  },
+  "10/358": {
+   "name": "Piotr Paweł Strach",
+   "route": "sejm",
+   "file": "7a8b261e500cfd2b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/358/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=358&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4306,
+   "sitting": true
+  },
+  "10/359": {
+   "name": "Mirosław Suchoń",
+   "route": "sejm",
+   "file": "e662fabcf71bc767.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/359/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=359&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4474,
+   "sitting": true
+  },
+  "10/36": {
+   "name": "Agnieszka Buczyńska",
+   "route": "sejm",
+   "file": "c5599cb3473d8138.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/36/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=036&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5130,
+   "sitting": true
+  },
+  "10/360": {
+   "name": "Marek Suski",
+   "route": "sejm",
+   "file": "66252071c0a1a8ba.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/360/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=360&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4141,
+   "sitting": true
+  },
+  "10/361": {
+   "name": "Paweł Suski",
+   "route": "sejm",
+   "file": "7afa24cc2b6f9511.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/361/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=361&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4148,
+   "sitting": true
+  },
+  "10/362": {
+   "name": "Artur Szałabawka",
+   "route": "sejm",
+   "file": "16323a339de16804.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/362/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=362&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4670,
+   "sitting": true
+  },
+  "10/363": {
+   "name": "Wojciech Szarama",
+   "route": "sejm",
+   "file": "70c7f83c3d771deb.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/363/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=363&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4293,
+   "sitting": true
+  },
+  "10/364": {
+   "name": "Wiesław Szczepański",
+   "route": "sejm",
+   "file": "a88629fcbcec8180.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/364/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=364&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4417,
+   "sitting": true
+  },
+  "10/366": {
+   "name": "Krzysztof Szczucki",
+   "route": "sejm",
+   "file": "ed646a64f5e852c6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/366/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=366&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4455,
+   "sitting": true
+  },
+  "10/367": {
+   "name": "Józefa Szczurek-Żelazko",
+   "route": "sejm",
+   "file": "115c771b727bbbdf.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/367/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=367&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4184,
+   "sitting": true
+  },
+  "10/369": {
+   "name": "Andrzej Szejna",
+   "route": "sejm",
+   "file": "ead90a08abce2fb3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/369/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=369&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4344,
+   "sitting": true
+  },
+  "10/370": {
+   "name": "Andrzej Szewiński",
+   "route": "sejm",
+   "file": "1cdd0829bc04bbfc.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/370/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=370&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4096,
+   "sitting": true
+  },
+  "10/371": {
+   "name": "Adam Szłapka",
+   "route": "sejm",
+   "file": "dc64dd649668dbc2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/371/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=371&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4070,
+   "sitting": true
+  },
+  "10/372": {
+   "name": "Henryk Szopiński",
+   "route": "sejm",
+   "file": "4d2ff3ba74b201f2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/372/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=372&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4317,
+   "sitting": true
+  },
+  "10/373": {
+   "name": "Paweł Szrot",
+   "route": "sejm",
+   "file": "8c9bdfb5a4061b1f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/373/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=373&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4342,
+   "sitting": true
+  },
+  "10/374": {
+   "name": "Krystyna Szumilas",
+   "route": "sejm",
+   "file": "8df5cbe71fb08055.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/374/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=374&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4922,
+   "sitting": true
+  },
+  "10/375": {
+   "name": "Stanisław Szwed",
+   "route": "sejm",
+   "file": "73ccda81b55175ae.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/375/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=375&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4272,
+   "sitting": true
+  },
+  "10/376": {
+   "name": "Ewa Szymanowska",
+   "route": "sejm",
+   "file": "98027ded60abe772.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/376/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=376&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4572,
+   "sitting": true
+  },
+  "10/377": {
+   "name": "Tomasz Szymański",
+   "route": "sejm",
+   "file": "90bc0a8f4ce4d6a3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/377/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=377&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4157,
+   "sitting": true
+  },
+  "10/378": {
+   "name": "Szymon Szynkowski vel Sęk",
+   "route": "sejm",
+   "file": "6da7da8b7b55d0fd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/378/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=378&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4359,
+   "sitting": true
+  },
+  "10/379": {
+   "name": "Łukasz Ściebiorowski",
+   "route": "sejm",
+   "file": "51f7f8e076eb2455.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/379/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=379&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4199,
+   "sitting": true
+  },
+  "10/380": {
+   "name": "Agnieszka Ścigaj",
+   "route": "sejm",
+   "file": "d1ea2e667066310b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/380/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=380&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4592,
+   "sitting": true
+  },
+  "10/381": {
+   "name": "Andrzej Śliwka",
+   "route": "sejm",
+   "file": "1836a4069e37bb2c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/381/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=381&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4574,
+   "sitting": true
+  },
+  "10/382": {
+   "name": "Paweł Śliz",
+   "route": "sejm",
+   "file": "38ef2bcf47253bd8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/382/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=382&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4493,
+   "sitting": true
+  },
+  "10/384": {
+   "name": "Jacek Świat",
+   "route": "sejm",
+   "file": "286c36c8dbdf36de.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/384/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=384&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4175,
+   "sitting": true
+  },
+  "10/385": {
+   "name": "Apoloniusz Tajner",
+   "route": "sejm",
+   "file": "b2cc622c81f91149.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/385/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=385&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4399,
+   "sitting": true
+  },
+  "10/386": {
+   "name": "Krzysztof Tchórzewski",
+   "route": "sejm",
+   "file": "4b0c35a141a060bb.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/386/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=386&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3919,
+   "sitting": true
+  },
+  "10/387": {
+   "name": "Robert Telus",
+   "route": "sejm",
+   "file": "39760d65ec387a25.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/387/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=387&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4562,
+   "sitting": true
+  },
+  "10/388": {
+   "name": "Ryszard Terlecki",
+   "route": "sejm",
+   "file": "bae9e5386853fa2a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/388/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=388&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4293,
+   "sitting": true
+  },
+  "10/389": {
+   "name": "Tadeusz Tomaszewski",
+   "route": "sejm",
+   "file": "9a4b976141b117a4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/389/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=389&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4475,
+   "sitting": true
+  },
+  "10/39": {
+   "name": "Elżbieta Burkiewicz",
+   "route": "sejm",
+   "file": "f17e810755911b4b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/39/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=039&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5477,
+   "sitting": true
+  },
+  "10/390": {
+   "name": "Jacek Tomczak",
+   "route": "sejm",
+   "file": "3f2fe421f1555961.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/390/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=390&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3855,
+   "sitting": true
+  },
+  "10/391": {
+   "name": "Wioleta Tomczak",
+   "route": "sejm",
+   "file": "9dd6934467ff0072.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/391/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=391&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 7625,
+   "sitting": true
+  },
+  "10/392": {
+   "name": "Cezary Tomczyk",
+   "route": "sejm",
+   "file": "036af050922ee2f1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/392/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=392&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4181,
+   "sitting": true
+  },
+  "10/393": {
+   "name": "Stanisław Tomczyszyn",
+   "route": "sejm",
+   "file": "6bb1978aecd63b89.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/393/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=393&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4180,
+   "sitting": true
+  },
+  "10/394": {
+   "name": "Małgorzata Tracz",
+   "route": "sejm",
+   "file": "64b1edf9902e0c38.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/394/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=394&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4853,
+   "sitting": true
+  },
+  "10/395": {
+   "name": "Tomasz Trela",
+   "route": "sejm",
+   "file": "10d55493deffede4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/395/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=395&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 7222,
+   "sitting": true
+  },
+  "10/396": {
+   "name": "Krzysztof Truskolaski",
+   "route": "sejm",
+   "file": "4d573583c90bfbdd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/396/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=396&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4348,
+   "sitting": true
+  },
+  "10/397": {
+   "name": "Krzysztof Tuduj",
+   "route": "sejm",
+   "file": "56e5a2da179342ff.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/397/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=397&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4585,
+   "sitting": true
+  },
+  "10/398": {
+   "name": "Sylwester Tułajew",
+   "route": "sejm",
+   "file": "b37efcac4ed888a8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/398/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=398&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4374,
+   "sitting": true
+  },
+  "10/399": {
+   "name": "Witold Tumanowicz",
+   "route": "sejm",
+   "file": "c7dc02e49791ec8f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/399/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=399&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4672,
+   "sitting": true
+  },
+  "10/4": {
+   "name": "Waldemar Andzel",
+   "route": "sejm",
+   "file": "e064d04049694f44.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/4/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=004&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4448,
+   "sitting": true
+  },
+  "10/40": {
+   "name": "Lidia Burzyńska",
+   "route": "sejm",
+   "file": "7e91720a454fbfb6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/40/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=040&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4429,
+   "sitting": true
+  },
+  "10/400": {
+   "name": "Donald Tusk",
+   "route": "sejm",
+   "file": "23b7a440632de465.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/400/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=400&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3839,
+   "sitting": true
+  },
+  "10/402": {
+   "name": "Katarzyna Ueberhan",
+   "route": "sejm",
+   "file": "cd1d339dc05ec579.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/402/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=402&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4658,
+   "sitting": true
+  },
+  "10/403": {
+   "name": "Jarosław Urbaniak",
+   "route": "sejm",
+   "file": "4c051c05635bb20a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/403/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=403&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4676,
+   "sitting": true
+  },
+  "10/404": {
+   "name": "Piotr Uruski",
+   "route": "sejm",
+   "file": "df65c89552c6b1e6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/404/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=404&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4505,
+   "sitting": true
+  },
+  "10/405": {
+   "name": "Piotr Uściński",
+   "route": "sejm",
+   "file": "85640ac172888531.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/405/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=405&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4680,
+   "sitting": true
+  },
+  "10/406": {
+   "name": "Jarosław Wałęsa",
+   "route": "sejm",
+   "file": "c62e1fda3c049f1f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/406/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=406&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4022,
+   "sitting": true
+  },
+  "10/407": {
+   "name": "Marcin Warchoł",
+   "route": "sejm",
+   "file": "6f5c11a1a8a8e464.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/407/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=407&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4482,
+   "sitting": true
+  },
+  "10/408": {
+   "name": "Robert Wardzała",
+   "route": "sejm",
+   "file": "f520b734838417ad.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/408/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=408&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3744,
+   "sitting": true
+  },
+  "10/409": {
+   "name": "Robert Warwas",
+   "route": "sejm",
+   "file": "6eb59d38ca40ab73.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/409/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=409&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4324,
+   "sitting": true
+  },
+  "10/41": {
+   "name": "Marek Jan Chmielewski",
+   "route": "sejm",
+   "file": "56f25115d1625ac5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/41/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=041&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4252,
+   "sitting": true
+  },
+  "10/410": {
+   "name": "Jan Warzecha",
+   "route": "sejm",
+   "file": "6397eccda09425f1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/410/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=410&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4382,
+   "sitting": true
+  },
+  "10/411": {
+   "name": "Małgorzata Wassermann",
+   "route": "sejm",
+   "file": "9ef80a4d282be195.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/411/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=411&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4553,
+   "sitting": true
+  },
+  "10/412": {
+   "name": "Michał Wawer",
+   "route": "sejm",
+   "file": "80c851482a8e7669.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/412/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=412&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3919,
+   "sitting": true
+  },
+  "10/415": {
+   "name": "Rafał Weber",
+   "route": "sejm",
+   "file": "eb2f9993ca77a5e8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/415/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=415&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4094,
+   "sitting": true
+  },
+  "10/416": {
+   "name": "Marek Wesoły",
+   "route": "sejm",
+   "file": "b128b4a94ae617d1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/416/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=416&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4601,
+   "sitting": true
+  },
+  "10/417": {
+   "name": "Joanna Wicha",
+   "route": "sejm",
+   "file": "f0924bb477e48eef.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/417/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=417&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5135,
+   "sitting": true
+  },
+  "10/418": {
+   "name": "Patryk Wicher",
+   "route": "sejm",
+   "file": "c3e50b36d160fad6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/418/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=418&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4498,
+   "sitting": true
+  },
+  "10/419": {
+   "name": "Dariusz Wieczorek",
+   "route": "sejm",
+   "file": "0ef01a160e85f6f9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/419/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=419&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4357,
+   "sitting": true
+  },
+  "10/42": {
+   "name": "Zbigniew Chmielowiec",
+   "route": "sejm",
+   "file": "2266bf159f4ae073.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/42/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=042&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4485,
+   "sitting": true
+  },
+  "10/420": {
+   "name": "Jarosław Wiesław Wieczorek",
+   "route": "sejm",
+   "file": "50b2e78710c0059a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/420/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=420&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4402,
+   "sitting": true
+  },
+  "10/421": {
+   "name": "Monika Wielichowska",
+   "route": "sejm",
+   "file": "36b9b7fa0cb46c56.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/421/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=421&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5303,
+   "sitting": true
+  },
+  "10/422": {
+   "name": "Ryszard Wilk",
+   "route": "sejm",
+   "file": "ffe6be15b7cd4592.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/422/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=422&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4191,
+   "sitting": true
+  },
+  "10/423": {
+   "name": "Teresa Wilk",
+   "route": "sejm",
+   "file": "8e0617edb9b44d67.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/423/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=423&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4217,
+   "sitting": true
+  },
+  "10/424": {
+   "name": "Przemysław Wipler",
+   "route": "sejm",
+   "file": "e3993bcaadfb331f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/424/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=424&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4364,
+   "sitting": true
+  },
+  "10/425": {
+   "name": "Aleksandra Karolina Uznańska-Wiśniewska",
+   "route": "sejm",
+   "file": "3267fa439dedbc68.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/425/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=425&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4247,
+   "sitting": true
+  },
+  "10/426": {
+   "name": "Adrian Witczak",
+   "route": "sejm",
+   "file": "da4f31060e39bf65.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/426/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=426&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4482,
+   "sitting": true
+  },
+  "10/427": {
+   "name": "Mariusz Witczak",
+   "route": "sejm",
+   "file": "28be049b14cd6958.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/427/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=427&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4245,
+   "sitting": true
+  },
+  "10/428": {
+   "name": "Elżbieta Witek",
+   "route": "sejm",
+   "file": "3b1fe89b8ec1c7bb.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/428/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=428&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5782,
+   "sitting": true
+  },
+  "10/429": {
+   "name": "Przemysław Witek",
+   "route": "sejm",
+   "file": "a816cc82bcffc7ed.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/429/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=429&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4398,
+   "sitting": true
+  },
+  "10/43": {
+   "name": "Artur Chojecki",
+   "route": "sejm",
+   "file": "c4d5ee06eacbe74e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/43/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=043&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4692,
+   "sitting": true
+  },
+  "10/430": {
+   "name": "Kamil Wnuk",
+   "route": "sejm",
+   "file": "e3d429dfb3c1668a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/430/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=430&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4463,
+   "sitting": true
+  },
+  "10/431": {
+   "name": "Anna Wojciechowska",
+   "route": "sejm",
+   "file": "a82b9f07f02d76b4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/431/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=431&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5138,
+   "sitting": true
+  },
+  "10/432": {
+   "name": "Agnieszka Wojciechowska van Heukelom",
+   "route": "sejm",
+   "file": "3407ce11f012ce79.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/432/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=432&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 7250,
+   "sitting": true
+  },
+  "10/433": {
+   "name": "Agata Wojtyszek",
+   "route": "sejm",
+   "file": "26486b949d3e2076.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/433/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=433&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4959,
+   "sitting": true
+  },
+  "10/434": {
+   "name": "Bogusław Wołoszański",
+   "route": "sejm",
+   "file": "a92466e15161d515.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/434/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=434&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4298,
+   "sitting": true
+  },
+  "10/435": {
+   "name": "Michał Woś",
+   "route": "sejm",
+   "file": "02c34a1a429be1e4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/435/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=435&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 7314,
+   "sitting": true
+  },
+  "10/436": {
+   "name": "Grzegorz Woźniak",
+   "route": "sejm",
+   "file": "1470490b166b02a9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/436/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=436&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4500,
+   "sitting": true
+  },
+  "10/437": {
+   "name": "Tadeusz Woźniak",
+   "route": "sejm",
+   "file": "48cafcbb314e8577.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/437/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=437&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4576,
+   "sitting": true
+  },
+  "10/438": {
+   "name": "Michał Wójcik",
+   "route": "sejm",
+   "file": "1a886904eea281f4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/438/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=438&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5095,
+   "sitting": true
+  },
+  "10/439": {
+   "name": "Maciej Wróbel",
+   "route": "sejm",
+   "file": "63cd41d8732b510c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/439/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=439&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4673,
+   "sitting": true
+  },
+  "10/44": {
+   "name": "Kazimierz Bogusław Choma",
+   "route": "sejm",
+   "file": "fe0298ee76a74f94.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/44/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=044&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4435,
+   "sitting": true
+  },
+  "10/440": {
+   "name": "Bartłomiej Wróblewski",
+   "route": "sejm",
+   "file": "c131103d667167bb.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/440/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=440&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3946,
+   "sitting": true
+  },
+  "10/441": {
+   "name": "Paweł Zalewski",
+   "route": "sejm",
+   "file": "775c544002e4c2f0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/441/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=441&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 6694,
+   "sitting": true
+  },
+  "10/442": {
+   "name": "Adrian Zandberg",
+   "route": "sejm",
+   "file": "51cf9ddf2fc2d369.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/442/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=442&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4057,
+   "sitting": true
+  },
+  "10/443": {
+   "name": "Andrzej Tomasz Zapałowski",
+   "route": "sejm",
+   "file": "644c0038b572b59c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/443/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=443&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4762,
+   "sitting": true
+  },
+  "10/444": {
+   "name": "Bartosz Zawieja",
+   "route": "sejm",
+   "file": "95262fbff083a569.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/444/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=444&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4014,
+   "sitting": true
+  },
+  "10/445": {
+   "name": "Marcelina Zawisza",
+   "route": "sejm",
+   "file": "ae52bf7978a0a364.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/445/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=445&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5082,
+   "sitting": true
+  },
+  "10/446": {
+   "name": "Sławomir Zawiślak",
+   "route": "sejm",
+   "file": "edce9f1f66583bf7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/446/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=446&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4171,
+   "sitting": true
+  },
+  "10/448": {
+   "name": "Witold Zembaczyński",
+   "route": "sejm",
+   "file": "7eedbc688466f77c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/448/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=448&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4010,
+   "sitting": true
+  },
+  "10/449": {
+   "name": "Piotr Zgorzelski",
+   "route": "sejm",
+   "file": "b56c030f27d7e5dc.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/449/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=449&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4249,
+   "sitting": true
+  },
+  "10/45": {
+   "name": "Dominika Chorosińska",
+   "route": "sejm",
+   "file": "f1bd03add6573080.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/45/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=045&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4144,
+   "sitting": true
+  },
+  "10/450": {
+   "name": "Zbigniew Ziejewski",
+   "route": "sejm",
+   "file": "76b3ab99244685d3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/450/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=450&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4625,
+   "sitting": true
+  },
+  "10/451": {
+   "name": "Urszula Sara Zielińska",
+   "route": "sejm",
+   "file": "405a53131ac76bf3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/451/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=451&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5349,
+   "sitting": true
+  },
+  "10/452": {
+   "name": "Jarosław Zieliński",
+   "route": "sejm",
+   "file": "f4304b5b27e22ea6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/452/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=452&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3981,
+   "sitting": true
+  },
+  "10/453": {
+   "name": "Tomasz Zieliński",
+   "route": "sejm",
+   "file": "fa9a1128c7a91202.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/453/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=453&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4221,
+   "sitting": true
+  },
+  "10/454": {
+   "name": "Jolanta Zięba-Gzik",
+   "route": "sejm",
+   "file": "21e753d9710d2e5b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/454/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=454&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3591,
+   "sitting": true
+  },
+  "10/455": {
+   "name": "Tomasz Zimoch",
+   "route": "sejm",
+   "file": "2ef4e8e84010d534.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/455/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=455&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4173,
+   "sitting": true
+  },
+  "10/456": {
+   "name": "Zbigniew Ziobro",
+   "route": "sejm",
+   "file": "884eeca0fc26a60e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/456/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=456&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4434,
+   "sitting": true
+  },
+  "10/457": {
+   "name": "Wojciech Michał Zubowski",
+   "route": "sejm",
+   "file": "656c7f771d3826e4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/457/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=457&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4420,
+   "sitting": true
+  },
+  "10/458": {
+   "name": "Ireneusz Zyska",
+   "route": "sejm",
+   "file": "4349bde41ac38b72.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/458/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=458&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4273,
+   "sitting": true
+  },
+  "10/459": {
+   "name": "Bożena Żelazowska",
+   "route": "sejm",
+   "file": "4597da3f28b82396.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/459/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=459&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4365,
+   "sitting": true
+  },
+  "10/46": {
+   "name": "Tadeusz Chrzan",
+   "route": "sejm",
+   "file": "a398187669d3cf14.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/46/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=046&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4288,
+   "sitting": true
+  },
+  "10/460": {
+   "name": "Anna Maria Żukowska",
+   "route": "sejm",
+   "file": "75e2d73d464e98c2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/460/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=460&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4696,
+   "sitting": true
+  },
+  "10/461": {
+   "name": "Anna Baluch",
+   "route": "sejm",
+   "file": "c10a0c36e9e46d8a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/461/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=461&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4627,
+   "sitting": true
+  },
+  "10/462": {
+   "name": "Magdalena Łośko",
+   "route": "sejm",
+   "file": "8f08cc5d8f702c95.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/462/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=462&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4565,
+   "sitting": true
+  },
+  "10/463": {
+   "name": "Monika Pawłowska",
+   "route": "sejm",
+   "file": "8897e2c6b504ae06.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/463/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=463&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5383,
+   "sitting": true
+  },
+  "10/464": {
+   "name": "Alicja Łuczak",
+   "route": "sejm",
+   "file": "8df69c3f6e6d20b2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/464/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=464&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4435,
+   "sitting": true
+  },
+  "10/465": {
+   "name": "Dominik Jaśkowiec",
+   "route": "sejm",
+   "file": "ebfa8102baa149f6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/465/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=465&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4332,
+   "sitting": true
+  },
+  "10/466": {
+   "name": "Paweł Masełko",
+   "route": "sejm",
+   "file": "b85272c740ed8dd9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/466/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=466&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4501,
+   "sitting": true
+  },
+  "10/467": {
+   "name": "Katarzyna Stachowicz",
+   "route": "sejm",
+   "file": "a4654d6d9cb1eda0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/467/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=467&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3416,
+   "sitting": true
+  },
+  "10/468": {
+   "name": "Lidia Czechak",
+   "route": "sejm",
+   "file": "891a88c0fbdfeba8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/468/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=468&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4220,
+   "sitting": true
+  },
+  "10/469": {
+   "name": "Barbara Grygorcewicz",
+   "route": "sejm",
+   "file": "05535bacb2986398.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/469/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=469&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4015,
+   "sitting": true
+  },
+  "10/47": {
+   "name": "Alicja Chybicka",
+   "route": "sejm",
+   "file": "1cc1a5c9e0e54015.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/47/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=047&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4426,
+   "sitting": true
+  },
+  "10/470": {
+   "name": "Bożenna Hołownia",
+   "route": "sejm",
+   "file": "5ced31b70474ba9e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/470/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=470&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5068,
+   "sitting": true
+  },
+  "10/471": {
+   "name": "Urszula Koszutska",
+   "route": "sejm",
+   "file": "6b6e0a2b7b95abe3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/471/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=471&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4625,
+   "sitting": true
+  },
+  "10/472": {
+   "name": "Piotr Kowal",
+   "route": "sejm",
+   "file": "ccd0d4772d060504.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/472/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=472&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4558,
+   "sitting": true
+  },
+  "10/473": {
+   "name": "Michał Kowalski",
+   "route": "sejm",
+   "file": "34cea02b01ce476d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/473/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=473&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4303,
+   "sitting": true
+  },
+  "10/474": {
+   "name": "Maria Joanna Koźlakiewicz",
+   "route": "sejm",
+   "file": "566b3814fb81afc3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/474/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=474&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5295,
+   "sitting": true
+  },
+  "10/475": {
+   "name": "Katarzyna Królak",
+   "route": "sejm",
+   "file": "2de051c6124d843d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/475/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=475&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4994,
+   "sitting": true
+  },
+  "10/476": {
+   "name": "Wioletta Maria Kulpa",
+   "route": "sejm",
+   "file": "f8bb0fc8d7af7cd2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/476/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=476&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5029,
+   "sitting": true
+  },
+  "10/477": {
+   "name": "Grzegorz Macko",
+   "route": "sejm",
+   "file": "b9906f3d277613fa.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/477/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=477&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4388,
+   "sitting": true
+  },
+  "10/478": {
+   "name": "Jerzy Meysztowicz",
+   "route": "sejm",
+   "file": "be43ad65aaa95dbe.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/478/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=478&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4517,
+   "sitting": true
+  },
+  "10/479": {
+   "name": "Krzysztof Mieszkowski",
+   "route": "sejm",
+   "file": "e393ea18e9d8c2a4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/479/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=479&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4355,
+   "sitting": true
+  },
+  "10/48": {
+   "name": "Anna Ewa Cicholska",
+   "route": "sejm",
+   "file": "3eff5c412b5471bc.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/48/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=048&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4822,
+   "sitting": true
+  },
+  "10/480": {
+   "name": "Anna Paluch",
+   "route": "sejm",
+   "file": "8c24cb2eac58f762.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/480/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=480&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4546,
+   "sitting": true
+  },
+  "10/481": {
+   "name": "Krzysztof Piątkowski",
+   "route": "sejm",
+   "file": "4fe4623c26681e1d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/481/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=481&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4271,
+   "sitting": true
+  },
+  "10/482": {
+   "name": "Mariusz Popielarz",
+   "route": "sejm",
+   "file": "1baa2d6836e2ee3d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/482/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=482&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4612,
+   "sitting": true
+  },
+  "10/483": {
+   "name": "Magdalena Roguska",
+   "route": "sejm",
+   "file": "0a20d9f90ec65c00.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/483/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=483&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4692,
+   "sitting": true
+  },
+  "10/484": {
+   "name": "Marta Stożek",
+   "route": "sejm",
+   "file": "849f995ada48f975.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/484/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=484&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5028,
+   "sitting": true
+  },
+  "10/485": {
+   "name": "Krzysztof Szymański",
+   "route": "sejm",
+   "file": "8d46a8f37a01e5b4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/485/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=485&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4577,
+   "sitting": true
+  },
+  "10/486": {
+   "name": "Włodzimierz Tomaszewski",
+   "route": "sejm",
+   "file": "4e975ec8c585251d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/486/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=486&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4167,
+   "sitting": true
+  },
+  "10/487": {
+   "name": "Maciej Tomczykiewicz",
+   "route": "sejm",
+   "file": "193e4c60506057b7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/487/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=487&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4526,
+   "sitting": true
+  },
+  "10/488": {
+   "name": "Jarosław Krajewski",
+   "route": "sejm",
+   "file": "b176ed38be17ede1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/488/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=488&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4217,
+   "sitting": true
+  },
+  "10/489": {
+   "name": "Bożena Lisowska",
+   "route": "sejm",
+   "file": "5a4d792fb0b7ca65.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/489/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=489&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4025,
+   "sitting": true
+  },
+  "10/49": {
+   "name": "Janusz Cichoń",
+   "route": "sejm",
+   "file": "c00a901b4a34049a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/49/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=049&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4794,
+   "sitting": true
+  },
+  "10/490": {
+   "name": "Michał Połuboczek",
+   "route": "sejm",
+   "file": "196333dc9b2c2d09.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/490/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=490&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 7166,
+   "sitting": true
+  },
+  "10/491": {
+   "name": "Aleksandra Kot",
+   "route": "sejm",
+   "file": "1d2595eb7ff16139.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/491/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=491&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4264,
+   "sitting": true
+  },
+  "10/492": {
+   "name": "Rafał Romanowski",
+   "route": "sejm",
+   "file": "a2e8ec61411d2346.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/492/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=492&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4468,
+   "sitting": true
+  },
+  "10/493": {
+   "name": "Henryk Smolarz",
+   "route": "sejm",
+   "file": "31a09b7b29f4579e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/493/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=493&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3917,
+   "sitting": true
+  },
+  "10/494": {
+   "name": "Robert Jagła",
+   "route": "sejm",
+   "file": "ae49b52702faf137.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/494/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=494&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4175,
+   "sitting": true
+  },
+  "10/495": {
+   "name": "Michał Jach",
+   "route": "sejm",
+   "file": "45bce42307802875.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/495/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=495&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4419,
+   "sitting": true
+  },
+  "10/496": {
+   "name": "Bogumiła Olbryś",
+   "route": "sejm",
+   "file": "dc6b909038cbc3e5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/496/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=496&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4712,
+   "sitting": true
+  },
+  "10/497": {
+   "name": "Tomasz Rzymkowski",
+   "route": "sejm",
+   "file": "a020ae020c0388d2.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/497/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=497&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4023,
+   "sitting": true
+  },
+  "10/498": {
+   "name": "Marek Subocz",
+   "route": "sejm",
+   "file": "b3c03e70d18c5b05.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/498/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=498&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4720,
+   "sitting": true
+  },
+  "10/499": {
+   "name": "Bożena Borowiec",
+   "route": "sejm",
+   "file": "8e39ac8f909594f7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/499/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=499&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5100,
+   "sitting": true
+  },
+  "10/5": {
+   "name": "Dorota Arciszewska-Mielewczyk",
+   "route": "sejm",
+   "file": "7c5e0ffb2eb19a13.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/5/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=005&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5413,
+   "sitting": true
+  },
+  "10/50": {
+   "name": "Krzysztof Ciecióra",
+   "route": "sejm",
+   "file": "7ed625e6b2d0c62f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/50/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=050&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4359,
+   "sitting": true
+  },
+  "10/51": {
+   "name": "Janusz Cieszyński",
+   "route": "sejm",
+   "file": "39760d68a2067e68.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/51/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=051&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4175,
+   "sitting": true
+  },
+  "10/52": {
+   "name": "Michał Cieślak",
+   "route": "sejm",
+   "file": "d560c39a099b0891.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/52/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=052&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4880,
+   "sitting": true
+  },
+  "10/53": {
+   "name": "Żaneta Cwalina-Śliwowska",
+   "route": "sejm",
+   "file": "29913bb06acab9d8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/53/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=053&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4376,
+   "sitting": true
+  },
+  "10/54": {
+   "name": "Krzysztof Czarnecki",
+   "route": "sejm",
+   "file": "098c49910ffad102.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/54/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=054&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4327,
+   "sitting": true
+  },
+  "10/55": {
+   "name": "Witold Wojciech Czarnecki",
+   "route": "sejm",
+   "file": "2cdc94f1fe78fc8a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/55/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=055&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4405,
+   "sitting": true
+  },
+  "10/56": {
+   "name": "Przemysław Czarnek",
+   "route": "sejm",
+   "file": "a60236a37f78fc78.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/56/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=056&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4624,
+   "sitting": true
+  },
+  "10/57": {
+   "name": "Arkadiusz Czartoryski",
+   "route": "sejm",
+   "file": "d9c1df5924a56537.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/57/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=057&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4744,
+   "sitting": true
+  },
+  "10/58": {
+   "name": "Włodzimierz Czarzasty",
+   "route": "sejm",
+   "file": "ced2b0bc64b1a982.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/58/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=058&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4368,
+   "sitting": true
+  },
+  "10/59": {
+   "name": "Jacek Czerniak",
+   "route": "sejm",
+   "file": "d9db17a945e96d80.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/59/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=059&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4049,
+   "sitting": true
+  },
+  "10/6": {
+   "name": "Jan Krzysztof Ardanowski",
+   "route": "sejm",
+   "file": "166d3178e861b1b4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/6/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=006&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4144,
+   "sitting": true
+  },
+  "10/60": {
+   "name": "Zofia Czernow",
+   "route": "sejm",
+   "file": "e8b1b008b06c9c2e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/60/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=060&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4137,
+   "sitting": true
+  },
+  "10/61": {
+   "name": "Anita Czerwińska",
+   "route": "sejm",
+   "file": "cc136043ceb3b24c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/61/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=061&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4446,
+   "sitting": true
+  },
+  "10/62": {
+   "name": "Katarzyna Czochara",
+   "route": "sejm",
+   "file": "ac8761311cd9248e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/62/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=062&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4349,
+   "sitting": true
+  },
+  "10/63": {
+   "name": "Sławomir Ćwik",
+   "route": "sejm",
+   "file": "d37ba58d05f4a67e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/63/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=063&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4506,
+   "sitting": true
+  },
+  "10/64": {
+   "name": "Władysław Dajczak",
+   "route": "sejm",
+   "file": "52dd89c6ee242c52.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/64/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=064&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3953,
+   "sitting": true
+  },
+  "10/65": {
+   "name": "Anna Dąbrowska-Banaszek",
+   "route": "sejm",
+   "file": "2443f0fc3be7dbfd.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/65/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=065&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4744,
+   "sitting": true
+  },
+  "10/66": {
+   "name": "Zbigniew Dolata",
+   "route": "sejm",
+   "file": "a8ac24796cb908a1.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/66/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=066&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4230,
+   "sitting": true
+  },
+  "10/67": {
+   "name": "Barbara Dolniak",
+   "route": "sejm",
+   "file": "af98b12ff7a53562.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/67/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=067&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4651,
+   "sitting": true
+  },
+  "10/68": {
+   "name": "Andrzej Domański",
+   "route": "sejm",
+   "file": "5b513cafd55ffa37.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/68/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=068&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4327,
+   "sitting": true
+  },
+  "10/69": {
+   "name": "Bartłomiej Dorywalski",
+   "route": "sejm",
+   "file": "67c50b60824fe807.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/69/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=069&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4392,
+   "sitting": true
+  },
+  "10/7": {
+   "name": "Iwona Ewa Arent",
+   "route": "sejm",
+   "file": "61fa0ad2a3e26c7f.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/7/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=007&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4906,
+   "sitting": true
+  },
+  "10/70": {
+   "name": "Robert Dowhan",
+   "route": "sejm",
+   "file": "9aef371723346a7e.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/70/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=070&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3969,
+   "sitting": true
+  },
+  "10/71": {
+   "name": "Przemysław Drabek",
+   "route": "sejm",
+   "file": "f96ee429aca58bf9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/71/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=071&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4262,
+   "sitting": true
+  },
+  "10/72": {
+   "name": "Elżbieta Duda",
+   "route": "sejm",
+   "file": "9373d1193da52b38.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/72/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=072&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5016,
+   "sitting": true
+  },
+  "10/74": {
+   "name": "Adam Dziedzic",
+   "route": "sejm",
+   "file": "ca77b7d455539ee0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/74/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=074&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4342,
+   "sitting": true
+  },
+  "10/75": {
+   "name": "Jan Michał Dziedziczak",
+   "route": "sejm",
+   "file": "49e4372b9b077b41.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/75/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=075&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4488,
+   "sitting": true
+  },
+  "10/76": {
+   "name": "Agnieszka Dziemianowicz-Bąk",
+   "route": "sejm",
+   "file": "6e213b03c96093bf.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/76/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=076&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4489,
+   "sitting": true
+  },
+  "10/77": {
+   "name": "Magdalena Filiks",
+   "route": "sejm",
+   "file": "eb649c4f99977588.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/77/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=077&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4622,
+   "sitting": true
+  },
+  "10/78": {
+   "name": "Magdalena Filipek-Sobczak",
+   "route": "sejm",
+   "file": "eb0b0bb603b1b405.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/78/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=078&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4754,
+   "sitting": true
+  },
+  "10/79": {
+   "name": "Radosław Fogiel",
+   "route": "sejm",
+   "file": "d13913531132d2a8.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/79/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=079&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4361,
+   "sitting": true
+  },
+  "10/80": {
+   "name": "Bronisław Foltyn",
+   "route": "sejm",
+   "file": "515db069be8a8673.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/80/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=080&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 3913,
+   "sitting": true
+  },
+  "10/81": {
+   "name": "Roman Fritz",
+   "route": "sejm",
+   "file": "c8246458a17c2bed.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/81/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=081&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4326,
+   "sitting": true
+  },
+  "10/82": {
+   "name": "Joanna Frydrych",
+   "route": "sejm",
+   "file": "8c781d6e15af79ef.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/82/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=082&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 5206,
+   "sitting": true
+  },
+  "10/83": {
+   "name": "Konrad Frysztak",
+   "route": "sejm",
+   "file": "330cb98bf74b940b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/83/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=083&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4573,
+   "sitting": true
+  },
+  "10/84": {
+   "name": "Patryk Gabriel",
+   "route": "sejm",
+   "file": "c029305af54696e5.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/84/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=084&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4090,
+   "sitting": true
+  },
+  "10/85": {
+   "name": "Krzysztof Gadowski",
+   "route": "sejm",
+   "file": "b03e03f9c42a9201.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/85/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=085&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4212,
+   "sitting": true
+  },
+  "10/86": {
+   "name": "Aleksandra Gajewska",
+   "route": "sejm",
+   "file": "93ae97da73d38569.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/86/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=086&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4374,
+   "sitting": true
+  },
+  "10/87": {
+   "name": "Kinga Gajewska",
+   "route": "sejm",
+   "file": "9a6230411c026558.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/87/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=087&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 6621,
+   "sitting": true
+  },
+  "10/88": {
+   "name": "Elżbieta Gapińska",
+   "route": "sejm",
+   "file": "bae920bf58927268.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/88/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=088&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4388,
+   "sitting": true
+  },
+  "10/9": {
+   "name": "Marek Ast",
+   "route": "sejm",
+   "file": "44dfd9d403bcad09.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/9/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=009&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4383,
+   "sitting": true
+  },
+  "10/90": {
+   "name": "Krzysztof Gawkowski",
+   "route": "sejm",
+   "file": "7c0ab4bd59636f6b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/90/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=090&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4254,
+   "sitting": true
+  },
+  "10/91": {
+   "name": "Zdzisław Gawlik",
+   "route": "sejm",
+   "file": "f0ef7f1a23810974.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/91/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=091&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4511,
+   "sitting": true
+  },
+  "10/92": {
+   "name": "Andrzej Gawron",
+   "route": "sejm",
+   "file": "c9226188583cf101.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/92/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=092&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4629,
+   "sitting": true
+  },
+  "10/93": {
+   "name": "Grzegorz Gaża",
+   "route": "sejm",
+   "file": "52a6219aa7abb7ae.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/93/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=093&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4569,
+   "sitting": true
+  },
+  "10/94": {
+   "name": "Elżbieta Gelert",
+   "route": "sejm",
+   "file": "51da62843fa3e01a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/94/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=094&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4429,
+   "sitting": true
+  },
+  "10/95": {
+   "name": "Anna Gembicka",
+   "route": "sejm",
+   "file": "8001a6111014d2d9.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/95/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=095&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4183,
+   "sitting": true
+  },
+  "10/96": {
+   "name": "Artur Daniel Gierada",
+   "route": "sejm",
+   "file": "a0084317bda6050d.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/96/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=096&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4099,
+   "sitting": true
+  },
+  "10/97": {
+   "name": "Roman Giertych",
+   "route": "sejm",
+   "file": "f3a60c02c842406c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/97/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=097&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 7473,
+   "sitting": true
+  },
+  "10/98": {
+   "name": "Włodzisław Giziński",
+   "route": "sejm",
+   "file": "db825d98de27573b.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/98/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=098&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4307,
+   "sitting": true
+  },
+  "10/99": {
+   "name": "Szymon Giżyński",
+   "route": "sejm",
+   "file": "d63db051c1d3f909.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/99/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=099&type=A",
+   "fetched": "2026-10-22",
+   "bytes": 4310,
+   "sitting": true
+  }
+ },
+ "missing": {},
+ "country": "pl",
+ "routes": [
+  {
+   "route": "sejm",
+   "chamber": "Sejm",
+   "legislature": "X kadencja",
+   "licence_class": "unclear_used",
+   "licence": "no terms found for the API photos",
+   "terms_url": "https://api.sejm.gov.pl/",
+   "credit": "Sejm RP (official portrait)",
+   "fetched": true,
+   "hold": null
+  },
+  {
+   "route": "sejm-wikimedia-commons",
+   "chamber": "Sejm (Wikimedia Commons)",
+   "legislature": "X kadencja",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
+  }
+ ]
+}

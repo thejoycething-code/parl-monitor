@@ -68,6 +68,10 @@ class Base(unittest.TestCase):
 
     def run_(self, ccs=("pl", "at"), **kw):
         kw.setdefault("today", "2026-10-11")
+        # A new canvas is made only when asked (23 October 2026: Chris, "Don't
+        # send me 5CA canvases unless requested or built elsewhere"); these
+        # tests exercise creation, so they ask. NoCreateTests cover the default.
+        kw.setdefault("create", True)
         return cp.run(list(ccs), {"pl": self.pl_db, "at": self.at_db}, "/no/such.db", self.cfg,
                       self.state, secrets=dict(SECRETS), transport=self.slack, log=QUIET, **kw)
 
@@ -173,7 +177,7 @@ class ConfirmedTests(Base):
         out = io.StringIO()
         with redirect_stdout(out):
             done, _ = cp.run(["pl"], {"pl": self.pl_db}, "/no", self.cfg, self.state,
-                             dry_run=True, transport=self.slack, today="2026-10-11")
+                             dry_run=True, transport=self.slack, today="2026-10-11", create=True)
         self.assertEqual(len(done), 1)
         self.assertEqual(self.slack.calls, [])
         self.assertFalse(os.path.exists(self.state))
@@ -210,11 +214,49 @@ class ConfirmedTests(Base):
 
     def test_cli(self):
         rc = tool.main(["--cc", "pl", "--db-map", self.map(), "--config-dir", self.cfg,
-                        "--state", self.state, "--today", "2026-10-11"],
+                        "--state", self.state, "--today", "2026-10-11", "--create"],
                        transport=self.slack, secrets=dict(SECRETS))
         self.assertEqual(rc, 0)
         self.assert_chris_alone()
         self.assertIn("canvases.create", self.slack.names())
+
+    # --- no new canvas unless asked (23 October 2026: Chris, "Don't send me 5CA
+    # canvases unless requested or built elsewhere") ------------------------------
+
+    def test_without_create_no_canvas_is_made_and_nothing_is_sent(self):
+        done, gaps = self.run_(create=False)
+        self.assertEqual(done, [])
+        self.assertEqual(gaps, [])
+        self.assertEqual(self.slack.calls, [])
+        self.assertFalse(os.path.exists(self.state))
+
+    def test_without_create_an_existing_canvas_is_still_rewritten(self):
+        self.run_()                                        # made by hand, with --create
+        made = self.saved()
+        self.slack.calls = []
+        done, _ = self.run_(create=False)                  # a rerun (not --refresh): rewrites
+        self.assertTrue(done)
+        self.assertNotIn("canvases.create", self.slack.names())
+        self.assertIn("canvases.edit", self.slack.names())
+        self.assertEqual({k: v["canvas_id"] for k, v in self.saved().items()},
+                         {k: v["canvas_id"] for k, v in made.items()})
+
+    def test_the_tool_needs_create_to_make_a_canvas(self):
+        rc = tool.main(["--cc", "pl", "--db-map", self.map(), "--config-dir", self.cfg,
+                        "--state", self.state, "--today", "2026-10-11"],
+                       transport=self.slack, secrets=dict(SECRETS))
+        self.assertEqual(rc, 0)
+        self.assertNotIn("canvases.create", self.slack.names())
+        self.assertEqual(self.slack.calls, [])
+
+    def test_no_scheduled_job_creates_canvases(self):
+        import glob
+        for path in glob.glob(os.path.join(ROOT, "jobs", "*.sh")) + \
+                glob.glob(os.path.join(ROOT, ".github", "workflows", "*.yml")):
+            with open(path, encoding="utf-8") as h:
+                for line in h:
+                    if "country_5ca_post.py" in line and not line.lstrip().startswith("#"):
+                        self.assertNotIn("--create", line, path)
 
     def map(self):
         path = os.path.join(self.tmp.name, "stores.txt")

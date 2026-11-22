@@ -92,19 +92,31 @@ def load_watchlist(prov, path=None):
         areas = list((spec.get("areas") if isinstance(spec, dict) else None) or [])
         pattern, cs = filt._compile_term(term)
         guards = [filt._compile_term(g) for g in ((spec.get("with") if isinstance(spec, dict) else None) or [])]
-        entities.append((term, _Guarded(pattern, cs, guards), cs, areas, False))
+        not_before = spec.get("not_before") if isinstance(spec, dict) else None
+        entities.append((term, _Guarded(pattern, cs, guards, not_before), cs, areas, False))
     return filt.Watchlist(entities=entities, bill_titles=[], act_shorts=[])
 
 
 class _Guarded:
     """A compiled term that matches only with one of its guards in the same
-    passage -- the taxonomy's {term, with: [...]} form, for watchlist terms."""
+    passage -- the taxonomy's {term, with: [...]} form, for watchlist terms.
 
-    def __init__(self, pattern, cs, guards):
+    not_before: a regex; a hit the text right after it matches is not a hit.
+    "notwithstanding clause (a), the rights of the members" (Saskatchewan's
+    Co-operatives Act, 2025, Bill 44) is a cross-reference to the clause above,
+    not the Charter's s.33; read in full texts since #511, it tagged the bill."""
+
+    def __init__(self, pattern, cs, guards, not_before=None):
         self.pattern, self.cs, self.guards = pattern, cs, guards
+        self.not_before = re.compile(not_before) if not_before else None
 
     def search(self, text):
-        hit = self.pattern.search(text)
+        hit = None
+        for m in self.pattern.finditer(text):
+            if self.not_before and self.not_before.match(text, m.end()):
+                continue
+            hit = m
+            break
         if not hit or not self.guards:
             return hit
         low = text.lower()

@@ -49,7 +49,10 @@ passage, never terms scattered across a page). A match is stored with
 matched_in='text', tier 1 and the passage as its excerpt, and the edition
 quotes it. PDFs are not opened. Pages are read without a raw-archive copy
 (archive=False): the store keeps the excerpt and terms, and the URL is the
-provenance.
+provenance. A reader that had to read an entry's own page to list it (no
+listing gives title and date) hands the text over as the entry's
+'page_text' (20 October 2026, Ireland's Department of Enterprise): the
+same matching, no second request.
 
 DEADLINES. `deadline_rows()` is the contract with the country countdown: a
 row of a DEADLINE_TYPES type, on our ground, whose closing_date falls in the
@@ -107,7 +110,56 @@ TEXT_TYPES = ("press_release", "publication", "report", "guidance", "statistics"
 TEXT_SKIP_TERMS = frozenset({"transition", "transition*", "Fristenregelung*"})
 EXCERPT_CAP = 300
 
-Fetched = collections.namedtuple("Fetched", "entries note gaps")
+# `answered` (20 October 2026): the source answered and parsed, but nothing in
+# it is a document (Ireland's AHRRA: both posts staff recruitment). Without
+# it an empty reply reads as a layout change.
+# `skipped` (27 October 2026: Chris approved the Slovak/Austrian follow-up):
+# a source that may not ask its host now (Austria's RIS readers 'bgbl' and
+# 'begut' outside RIS-IT Support's hours or on GitHub's runners,
+# src/ris_ogd.refusal) says why in `note` and is logged as a skip: no run
+# row (its next run in the window reads on from its last ok run), no gap,
+# as src/secondary_leg.Got's `skipped`.
+Fetched = collections.namedtuple("Fetched", "entries note gaps answered skipped",
+                                 defaults=(False, False))
+
+
+# CATCH-UP (21 October 2026, the parity audit's package 3). The gazette
+# readers look back only as far as a weekly run needs (the Journal officiel
+# 21 days, the BOE 31, the Staatsblad 35, the DOF 62), and gov_docs keeps
+# only what is on our ground, so a reader that started on 16 October never
+# held the rest of the WINDOW_DAYS window, and the secondary-legislation
+# mirror (src/secondary_leg.from_gov_docs, a year's window) had nothing to
+# mirror. Measured on 21 October 2026: reading the Journal officiel back 92
+# days instead of 21 found 4 acts on our ground where the weekly read found
+# none (an arrêté on embryos and gametes, a décret on filiation, the aide à
+# mourir and social-networks laws); the BOE back 92 days found 2 where 31
+# found none. So a Source with catch_up=True reads back the whole window ONCE:
+# on a run where it has no ok run that already did (a note with CATCH_UP_MARK)
+# and none old enough to have covered it. catch_up_days() is what such a
+# reader asks for its lookback; it is the reader's own number on every other
+# run.
+CATCH_UP_MARK = "catch-up"
+CATCH_UP_DAYS = None
+
+
+def catch_up_days(days):
+    """The lookback a catch_up reader uses this run: its own `days`, or the
+    window when collect() is catching it up."""
+    return max(days, CATCH_UP_DAYS or 0)
+
+
+def needs_catch_up(conn, cc, source, today, window_days=None):
+    """True when no ok run of the source caught up, and none is old enough
+    to have read the window's start in its own lookback."""
+    start = window_start(today, window_days or WINDOW_DAYS)
+    try:
+        row = conn.execute(
+            "SELECT 1 FROM gov_doc_runs WHERE cc = ? AND source = ? AND ok = 1 AND run_date < ? "
+            "AND (run_date <= ? OR note LIKE ?) LIMIT 1",
+            (cc, source, today, start, "%" + CATCH_UP_MARK + "%")).fetchone()
+    except Exception:                                   # noqa: BLE001 - table absent: nothing ran
+        return True
+    return row is None
 
 
 @dataclasses.dataclass
@@ -117,10 +169,25 @@ class Source:
     fetch: Optional[Callable] = None
     url: str = ""
     mirror: Optional[Callable] = None     # fn(conn, cc, today) -> fetched(...)
+    catch_up: bool = False                # the reader honours catch_up_days() (CATCH-UP above)
+    # 22 October 2026: False for a reader whose listing IS the document's
+    # record (the Netherlands' SRU readers): its pages are not text-read, so a
+    # run asks the source only for the listing.
+    read_text: bool = True
+    # fn(conn, cc, entries) -> entries: a reader that sees the same document
+    # as another source drops it, or keeps its first-seen date, against the
+    # store (the internetconsultatie RSS feed, which carries no dates, against
+    # the Wetgevingskalender's consultations; 22 October 2026).
+    settle: Optional[Callable] = None
+    # 23 October 2026 (RIS-IT Support / Cámara Unidad de Informática replies): a reader
+    # that asks the store what it last read (Austria's RIS readers take the
+    # History query from their last ok run) is called fetch(client, today,
+    # log, conn=conn, window_days=window_days).
+    wants_conn: bool = False
 
 
-def fetched(entries, note=None, gaps=()):
-    return Fetched(list(entries), note, list(gaps))
+def fetched(entries, note=None, gaps=(), answered=False, skipped=False):
+    return Fetched(list(entries), note, list(gaps), answered, skipped)
 
 
 _TAG = re.compile(r"<[^>]+>")
@@ -420,6 +487,11 @@ def store(conn, cc, entries, today):
 
 
 def record_run(conn, cc, source, today, ok, listed, kept, note):
+    # A history backfill run (PM_BACKFILL=1, 23 October 2026: Chris,
+    # "backfill everyone back to 2010") is not the weekly's run: its row
+    # would say the weekly's step ran. src/db.step_heartbeat, for run tables.
+    if os.environ.get("PM_BACKFILL") == "1":
+        return
     conn.execute(
         "INSERT INTO gov_doc_runs (cc, source, run_date, ok, listed, kept, note) VALUES "
         "(?,?,?,?,?,?,?) ON CONFLICT(cc, source, run_date) DO UPDATE SET ok=excluded.ok, "
@@ -433,11 +505,15 @@ def feed_name(cc, code):
 
 
 def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, window_days=WINDOW_DAYS,
-            read_text=True):
+            read_text=True, only=None, skips=None):
     """One country's gov docs: fetch (or mirror), classify, read the text of
     what title and summary missed (read_text; off in the readers' own tests,
     whose fixture clients serve listings, not documents), keep what is on our
-    ground, store. Returns (listed, kept, gaps)."""
+    ground, store. Returns (listed, kept, gaps). A source that skipped
+    (Fetched.skipped) is logged '[skip]' and, when `skips` is a list, its
+    code is appended to it (tools/country_gov_docs.py says so to the history
+    backfill, which then retries the period)."""
+    global CATCH_UP_DAYS
     from src import db
     mod = mod or module(cc)
     taxes = taxonomies(cc, config_dir, mod)
@@ -446,18 +522,40 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
     wl = watchlist(cc, config_dir)
     total = kept_total = gaps_total = 0
     for src in mod.SOURCES:
+        if only and src.code not in only:
+            continue
         feed = feed_name(cc, src.code)
         started = time.monotonic()
+        catching = (src.catch_up and src.mirror is None
+                    and needs_catch_up(conn, cc, src.code, today, window_days))
+        CATCH_UP_DAYS = window_days if catching else None
+        if catching:
+            log("  {0}: catch-up run, reading back {1} days (src/gov_docs.py CATCH-UP)".format(
+                feed, window_days))
         try:
             if src.mirror is not None:
                 result = src.mirror(conn, cc, today)
+            elif src.wants_conn:
+                result = src.fetch(client, today, log, conn=conn, window_days=window_days)
             else:
                 result = src.fetch(client, today, log)
         except Exception as exc:                        # noqa: BLE001
             result = fetched([], gaps=["read failed: {0}: {1}".format(
                 type(exc).__name__, str(exc)[:200])])
+        finally:
+            CATCH_UP_DAYS = None
+        if result.skipped:
+            log("  [skip] {0}: {1}".format(feed, result.note or "not read this run"))
+            if skips is not None:
+                skips.append(src.code)
+            continue
+        if catching:
+            result = result._replace(note="{0}{1} run: read back {2} days".format(
+                (result.note + "; ") if result.note else "", CATCH_UP_MARK, window_days))
+        if src.settle is not None and result.entries:
+            result = result._replace(entries=src.settle(conn, cc, result.entries), answered=True)
         gaps = list(result.gaps)
-        if not result.entries and not gaps and src.mirror is None:
+        if not result.entries and not gaps and src.mirror is None and not result.answered:
             gaps.append("answered but nothing parsed (layout changed?)")
         for g in gaps:
             db.record_gap(conn, feed, g, today)       # prints the [gap] line too
@@ -472,10 +570,16 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
         # and credited both with a third one's abortion passage.
         counts = collections.Counter(e.get("url") for e in got if e.get("url"))
         shared = frozenset(u for u, n in counts.items() if n > 1)
-        unread = [e for e in got if read_text and src.mirror is None and wants_text(conn, cc, e, client, shared)]
+        unread = [e for e in got if read_text and src.read_text and src.mirror is None
+                  and wants_text(conn, cc, e, client, shared)]
         unread.sort(key=lambda e: e.get("published") or "", reverse=True)
         unread = unread[:TEXT_READS_PER_SOURCE] if time.monotonic() - started < SOURCE_SECONDS else []
-        texts = read_texts(client, feed, unread) if unread else {}
+        # A reader that already read an entry's own page to list it (Ireland's
+        # DETE pages, 20 October 2026) hands the text over as page_text: no
+        # second request for the same page.
+        texts = {e["doc_id"]: e["page_text"] for e in unread if e.get("page_text")}
+        rest = [e for e in unread if not e.get("page_text")]
+        texts.update(read_texts(client, feed, rest) if rest else {})
         in_text = 0
         for e in unread:
             page = texts.get(e["doc_id"])

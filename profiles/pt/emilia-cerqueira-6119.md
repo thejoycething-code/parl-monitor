@@ -1,0 +1,70 @@
+# Emília Cerqueira
+
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
+
+- **Party:** PSD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
+- **Constituency or region:** Viana do Castelo
+- **Status:** sitting, on the source's current list
+- **Source id:** `6119`
+
+## Length of service
+
+- **Last period ended:** 2 June 2025
+- **Periods:** 23 October 2015 to 2 June 2025 (Assembleia da República; legislature XIII, XIV, XV, XVI; PSD)
+- **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: PSD (23 October 2015 to 2 June 2025).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+
+## Votes on our ground (410)
+
+Recorded positions (26): “Contra” 20, “A Favor” 6.
+DERIVED positions (384, from the group's vote, X5; not recorded per member): “A Favor” 203, “Contra” 109, “Abstenção” 72.
+By area (every vote): abortion: “Contra” 19, “A Favor” 14, “Abstenção” 5; assisted dying: “Contra” 29, “A Favor” 18, “Abstenção” 11; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 42, “Contra” 28, “Abstenção” 14; parental rights and education: “A Favor” 28, “Contra” 17, “Abstenção” 16; free speech and civil liberties: “A Favor” 13, “Abstenção” 5, “Contra” 5; religious freedom: “Contra” 5, “A Favor” 4; marriage and family: “A Favor” 51, “Contra” 18, “Abstenção” 9; surrogacy and embryology: “A Favor” 46, “Contra” 9, “Abstenção” 5; prostitution and trafficking: “A Favor” 12, “Contra” 11, “Abstenção” 8; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 25, against it 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 14 Mar 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Reforça o valor do trabalho doméstico não remunerado na economia do casal e prevê critérios para a sua compens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314757) · bill's areas | marriage and family |
+| 14 Mar 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global; on: Alarga o âmbito da consulta de planeamento familiar, que passa a abranger a saúde sexual e reprodutiva, da puberd…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=294139) · bill's areas | abortion |
+| 14 Mar 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento avocação plenário: Requerimento, apresentado pelo BE, PCP, L e PAN de avocação pelo Plenário da votação na especialidade do Pr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=173175) · bill's areas | marriage and family |
+| 6 Mar 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final relativo ao Projeto de Resolução n.º 533/XVI/1.ª (PAN) apresentado pela Comissão de Saúde; on: Recomenda…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314510) · bill's areas | marriage and family |
+| 28 Feb 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda a adoção de medidas com vista à erradicação do casamento infantil em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314803) · bill's areas | marriage and family, prostitution and trafficking |
+| 28 Feb 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que assegure condições para que as crianças e jovens não tenham de ser obrigados a partil…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314745) · bill's areas | sex-based rights |
+| 20 Feb 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global; on: Inclui o casamento infantil, precoce e/ou forçado no conjunto das categorias de perigo das comissões de proteção…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314519) · bill's areas | marriage and family, prostitution and trafficking |
+| 20 Feb 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global; on: Proíbe o casamento de menores para uma maior proteção dos direitos das crianças e dos jovens (Alteração ao Código…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314597) · bill's areas | marriage and family |
+| 14 Feb 2025 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo que adopte medidas de prevenção do suicídio nas forças de segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263884) · bill's areas | assisted dying |
+| 14 Feb 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Promover a educação para a cidadania e para o desenvolvimento](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314650) · bill's areas | parental rights and education |
+| 14 Feb 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que reveja o conteúdo da disciplina de Cidadania e Desenvolvimento e retire o seu conteúd…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314646) · **watched** · bill's areas · their vote meant: to approve XVI/R/611 (Remove ideological content from Cidadania e Desenvolvimento; approved on generality 14 February 2025) on the general principle (first stage) (by rule, from the vote's wording and the bill) | parental rights and education |
+| 14 Feb 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento e implementação de um novo Referencial de Educação para o Bem-Estar Ani…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314628) · bill's areas | parental rights and education |
+| 14 Feb 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e Desenvolvim…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=304286) · **watched** · bill's areas · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | parental rights and education |
+| 14 Feb 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Altera a Lei n.º 52/2012, de 5 de setembro (Lei de Bases dos Cuidados Paliativos), estabelecendo o número míni…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314652) · bill's areas | assisted dying |
+| 31 Jan 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que apele à República do Iraque que não legalize os casamentos infantis e não diminua os dire…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314562) · bill's areas | parental rights and education, marriage and family |
+| 31 Jan 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284074) · bill's areas | surrogacy and embryology |
+| 31 Jan 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284058) · bill's areas | surrogacy and embryology |
+| 31 Jan 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284048) · bill's areas | surrogacy and embryology |
+| 31 Jan 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273918) · bill's areas | surrogacy and embryology |
+| 31 Jan 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe o casamento de menores para uma maior proteção dos direitos das crianças e dos jovens (Alteração ao Cód…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314597) · bill's areas | marriage and family |
+
+390 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 20 Jun 2024 | [Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263857) | XVI/R/162 | author | free speech and civil liberties |
+| 7 Mar 2023 | [Recomenda ao Governo a aprovação dos Planos de Ação que integram a Estratégia Nacional para a Igualdade e a Não Discriminação 2018-2030 e d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152623) | XV/R/538 | author | prostitution and trafficking |
+| 5 Dec 2022 | [Propõe a realização de um referendo sobre a não punibilidade da morte medicamente assistida quando praticada ou ajudada por profissionais d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152124) | XV/R/311 | author | abortion, assisted dying |
+| 3 Dec 2018 | [Primeira alteração ao Decreto-Lei n.º 156/2015 de 10 de agosto para atribuição de um subsídio para o arrendamento para famílias numerosas e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43193) | XIII/J/1044 | author | marriage and family |
+| 4 May 2018 | [Recomenda ao Governo que crie um subsídio para o arrendamento para famílias numerosas e monoparentais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42584) | XIII/R/1589 | author | marriage and family |
+
+## Notes
+
+- Party: Portugal votes by group: a deputy is named only when they broke from it. Named positions are recorded facts; every other position is DERIVED from the group's vote (X5), by the deputy's latest group, sitting deputies only. Since 11 October 2026, where the parliament dates a member's seats and group (src/member_service.py), a DERIVED position is given only for a day the member sat, by the group they were in that day; otherwise by the latest group, as labelled.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

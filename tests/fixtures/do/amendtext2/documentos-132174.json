@@ -1,0 +1,51 @@
+{
+ "page": 1,
+ "pageSize": 10,
+ "total": 4,
+ "results": [
+  {
+   "id": 164837,
+   "documento": "Minuta sesión 16 del miércoles 26 de octubre de 2022",
+   "descripcion": "Minuta acta 16 del miércoles 26 de octubre de 2022",
+   "extension": "pdf",
+   "cargado": "2023-08-18T11:28:59.5635936",
+   "orden": null,
+   "ruta": null,
+   "tagKey": 132174,
+   "tipoAgenda": null
+  },
+  {
+   "id": 164950,
+   "documento": "Votaciones verificadas sesión 16 del miércoles 26 de octubre de 2022",
+   "descripcion": "Transcripción de las mociones sometidas a votación en la sesión 16 del miércoles 26 de octubre de 2022.",
+   "extension": "pdf",
+   "cargado": "2022-10-27T14:46:38.9345704",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 132174,
+   "tipoAgenda": null
+  },
+  {
+   "id": 164842,
+   "documento": "Sesión 16 del miércoles 26 de octubre de 2022",
+   "descripcion": "Orden del día conocido por el Pleno en la sesión 16 del miércoles 26 de octubre de 2022. ",
+   "extension": "pdf",
+   "cargado": "2022-10-26T16:57:40.8073376",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 132174,
+   "tipoAgenda": null
+  },
+  {
+   "id": 164743,
+   "documento": "AGE-16-SLO-2022-2020-2024-CD MIÉRCOLES",
+   "descripcion": "Orden del día presentado para la sesión correspondiente al miércoles 26 de octubre de 2022.",
+   "extension": "pdf",
+   "cargado": "2022-10-25T16:52:23.9105307",
+   "orden": 99,
+   "ruta": null,
+   "tagKey": 132174,
+   "tipoAgenda": null
+  }
+ ]
+}

@@ -598,3 +598,11 @@ Examples:
 - "Projekt ustawy o zmianie ustawy - Prawo oświatowe oraz niektórych innych ustaw" (UD452), bill_draft, ME (Izabela Ziętka, Podsekretarz Stanu: education), entered 12 August 2026, no closing date published.
 - "Projekt rozporządzenia Rady Ministrów w sprawie określenia Programu Bonu Senioralnego" (RD324), regulation_draft, Pełnomocnik Rządu do spraw Polityki Senioralnej, entered 3 August 2026.
 - "Poselski projekt ustawy o zmianie ustawy - Kodeks karny" (RPW/33663/2026), bill_draft, Sejm, consultation closes 7 November 2026.
+
+## Parity for the leaders: interpellations and written questions back to the term's start (23 October 2026, branch `leaders-pq-secleg-pl`)
+
+Chris, 23 October 2026: bring Poland to the UK's "Written questions and government answers", per the UK Parity audit of 21 October. `src/chamber_store.QUESTIONS_TERM_FROM` takes Poland's questions back to the 10th term's start (13 November 2023), once, by the questions' backfill rule; `tools/pl_chamber.py` may read up to `BACKFILL_PAGES` (150) pages a list for it, about 125 needed (about four minutes at 1.9 s a page). The answers drain newest first five minutes a week, or sooner with the by-hand Mini job `jobs/questions-term-backfill.sh`.
+
+**Measured (dry run, 45 Sejm API pages, nothing stored):** since 23 October 2025, 7,490 interpellations and 1,276 written questions, **451 on our ground** (47 were stored, from September); the whole term is about two and a half times that (an estimate from the year's rate, not a read).
+
+Secondary legislation is unchanged: rozporządzenia go before no parliamentary procedure, the Dziennik Ustaw (the Sejm's ELI API) and the government's register of draft regulations are already read, and the edition prints the block; on 21 October one draft regulation was on our ground (the made ones matched at tier 2 only).

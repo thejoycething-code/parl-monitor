@@ -44,5 +44,17 @@ class EnglishLabelTests(unittest.TestCase):
         self.assertNotEqual(eulabel.normalise_title(a), eulabel.normalise_title("An EU cardiovascular diseases strategy"))
 
 
+class ListLabels(unittest.TestCase):
+    """14 November 2026: 2020 sittings carry a label as a list of strings."""
+
+    def test_list_values(self):
+        from src import eulabel
+        self.assertEqual(eulabel.english_label({"en": ["Motion for a resolution", "B9-0001/2020"]}),
+                         ("Motion for a resolution B9-0001/2020", False))
+        self.assertEqual(eulabel.english_label({"mul": ["Rapport - Report on the budget - Bericht"]}),
+                         ("Report on the budget", True))
+        self.assertEqual(eulabel.english_label({"fr": ["Rapport"]}, any_language=True), ("Rapport", True))
+
+
 if __name__ == "__main__":
     unittest.main()

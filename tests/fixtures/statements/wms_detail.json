@@ -1,0 +1,13 @@
+{"101": {"value": {"id": 101, "member": {"name": "Stephen Kinnock"}, "memberRole": "Minister of State for Care", "uin": "HCWS10",
+  "dateMade": "2026-10-13T00:00:00", "answeringBodyName": "Department of Health and Social Care", "house": "Commons",
+  "title": "Assisted dying: implementation update",
+  "text": "<p>I wish to update the House on implementation of the Act.</p><p>The assisted dying service will not open before the safeguards are in place.</p>",
+  "linkedStatements": [{"linkedStatementId": 102, "linkType": "JointStatement"}]}},
+ "102": {"value": {"id": 102, "member": {"name": "Baroness Merron"}, "memberRole": "Parliamentary Under-Secretary of State", "uin": "HLWS9",
+  "dateMade": "2026-10-14T00:00:00", "answeringBodyName": "Department of Health and Social Care", "house": "Lords",
+  "title": "Assisted dying: implementation update",
+  "text": "<p>My Honourable Friend has made the following statement: the assisted dying service will not open before the safeguards are in place.</p>",
+  "linkedStatements": [{"linkedStatementId": 101, "linkType": "JointStatement"}]}},
+ "103": {"value": {"id": 103, "member": {"name": "Lilian Greenwood"}, "memberRole": "Minister for Roads", "uin": "HCWS11",
+  "dateMade": "2026-10-13T00:00:00", "answeringBodyName": "Department for Transport", "house": "Commons",
+  "title": "Road maintenance funding", "text": "<p>Local highway authorities will receive more for potholes.</p>", "linkedStatements": null}}}

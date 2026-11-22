@@ -340,6 +340,18 @@ class NewReaderTests(unittest.TestCase):
         self.assertTrue(all(i["kind"] == "new" for i in got))
         self.assertTrue(any("/" in i["key"] for i in got))     # keyed on the bill, as the edition
 
+    def test_hr_empty_new_acts_list_is_not_a_changed_page(self):
+        # 17 November 2026: the list's container, empty; 0 acts, not a gap.
+        client = FakeClient([("novi-akti", _fix("day-sweep", "hr-novi-akti-empty.html.gz"))])
+        conn = scratch()
+        n = sources.HR.collect(conn, client, "2026-11-12", "2026-11-17", log=lambda *a: None)
+        self.assertEqual(n, 0)
+
+    def test_hr_page_without_the_list_still_fails(self):
+        client = FakeClient([("novi-akti", b"<html><main>Odr\xc5\xbeavanje</main></html>")])
+        with self.assertRaisesRegex(ValueError, "has changed"):
+            sources.HR.collect(scratch(), client, "2026-11-12", "2026-11-17", log=lambda *a: None)
+
     def test_be_dossiers_opened_in_the_window(self):
         client = FakeClient([("language=nl", _fix("day-sweep", "be-recent-nl.html.gz")),
                              ("LastDocument", _fix("day-sweep", "be-recent-fr.html.gz"))])

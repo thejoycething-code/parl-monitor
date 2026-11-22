@@ -1,37 +1,100 @@
 {
+ "sk-navrh-poslancov-narodnej-rady-slovenskej-republi-61-21126": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-11-10 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "4929b6c24defe568df861f8f23f1f47bddff072a9d15855c06e0a7462ac4c4b9",
+  "generated": "2026-10-21",
+  "key": "61-21126",
+  "ready": false,
+  "sha": "4a1ae7b3daf0a79135f39979947633d7c7440adc29601dfb58d35dfb95487392",
+  "title": "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov (tlač 1528) - prvé čítanie."
+ },
  "sk-navrh-poslancov-narodnej-rady-slovenskej-republi-9-1252": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-13 tools/country_briefs.py refreshed by the builder"
+   "2026-10-13 tools/country_briefs.py refreshed by the builder",
+   "2026-10-20 tools/country_briefs.py refreshed by the builder",
+   "2026-10-27 tools/country_briefs.py refreshed by the builder",
+   "2026-11-03 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a48f55356f933b9d1326f3a4943b949496f60f9ff131fb9d7e1d159ea3111099",
+  "content": "2d364dbc572bfbef634a70ef635e982078e5b2f5b09649b4cb7f1da8e93afc9b",
   "generated": "2026-10-12",
   "key": "9/1252",
   "ready": false,
-  "sha": "161d82758025585a6ae948984543c742f3e34bc3448f0b83f120a7ec0aa7b67f",
+  "sha": "0f18a898ab048ceaf10723db3f571e78172cb03522b5a171fd64ab861cb9cae4",
   "title": "Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov"
  },
  "sk-navrh-poslancov-narodnej-rady-slovenskej-republi-9-1528": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-20 tools/country_briefs.py refreshed by the builder",
+   "2026-10-27 tools/country_briefs.py refreshed by the builder",
+   "2026-11-03 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5aa57cc44c8ced9c76c7b3fdce0271f020ff8038f7a1f589eb3b2adfa36de387",
+  "content": "ac4b7ad3378bdec26ccbef5337a2249f8057a65974b46022ccf3c566ebbdc382",
   "generated": "2026-10-12",
   "key": "9/1528",
   "ready": false,
-  "sha": "8ccbaf7e82f594244fbcefdaa6691a90385ab5fcc192a1e31f95b0780485b7a5",
+  "sha": "d1aa5576ae249ff23cc8bf722f0f9c24b3502efe268c9eff870d2ad6064af159",
   "title": "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine v znení neskorších predpisov a ktorým sa mení a dopĺňa zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov"
+ },
+ "sk-navrh-poslankyn-narodnej-rady-slovenskej-republi-9-1576": {
+  "changelog": [
+   "2026-11-10 tools/country_briefs.py drafted every cell",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "dc546cce9ee42756dcc83056b01f3828fa2fad18152312988d2068b88f8ae6df",
+  "generated": "2026-11-10",
+  "key": "9/1576",
+  "ready": false,
+  "sha": "65c4023893008e75782f2b084a8acfcf7f409f49fcba650f01b569507e354dd7",
+  "title": "Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ, Simony PETRÍK a Veroniky VESLÁROVEJ na vydanie zákona, ktorým sa dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov"
+ },
+ "sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-61-21249": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-11-10 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "69c022c9ff4a88fe965c3abcbdfe340b3745287f0b74dc3e5c96c24e37d529c3",
+  "generated": "2026-10-21",
+  "key": "61-21249",
+  "ready": false,
+  "sha": "55037228fab45a8eb0f6bf983a21edd72040b6e04918d0e342a094c5f769d4c9",
+  "title": "Návrh poslankyne Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ na prijatie uznesenia Národnej rady Slovenskej republiky k potrebe otvorenia rokovaní so Svätou stolicou o úprave Zmluvy medzi Slovenskou republikou a Svätou stolicou (tlač 1363)."
  },
  "sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-9-1254": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-13 tools/country_briefs.py refreshed by the builder"
+   "2026-10-13 tools/country_briefs.py refreshed by the builder",
+   "2026-10-20 tools/country_briefs.py refreshed by the builder",
+   "2026-10-27 tools/country_briefs.py refreshed by the builder",
+   "2026-11-03 tools/country_briefs.py refreshed by the builder; now READY (stances confirmed)",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "fd43f0e31234dd96162e5a54c19673a1d266bad0eff056ba732593fec311e487",
+  "content": "70551fdf1c184a19ef9120aa63c08fe236f1ed26f04c010d934997fdd4814c91",
   "generated": "2026-10-12",
   "key": "9/1254",
-  "ready": false,
-  "sha": "ef5d9fe509ea22e3b65c46e9d86c16bcb68763d6c8e59ab22ac6cc655cfd48fd",
+  "ready": true,
+  "sha": "bb28500bc3e4a568a23e105992d593eef3b814381afd26fdbe7ac3f1e48da407",
   "title": "Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov"
+ },
+ "sk-navrh-skupiny-poslancov-narodnej-rady-slovenskej-61-21241": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-11-10 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "2e27bb5a07b4e62a69a3484ec33a7c7bc7e81f10b54f2c37625a794f3ec8c9e8",
+  "generated": "2026-10-21",
+  "key": "61-21241",
+  "ready": false,
+  "sha": "8a14472d3911925074e4f49061543f69a8c52424b8b663ece9827697616bc6bf",
+  "title": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k politickým útokom a nenávistným prejavom proti verejnému ochrancovi práv (tlač 1397)."
  }
 }

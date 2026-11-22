@@ -1,0 +1,67 @@
+# Valérie Rabault
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA609590`
+
+## Length of service
+
+- **Last period ended:** 9 June 2024
+- **Periods:** 20 June 2012 to 9 June 2024 (Assemblée nationale; legislature 14, 15, 16)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 11 September 2018); SOC (12 September 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SRC (first 19 July 2012, last 25 June 2014); SER (first 21 June 2016, last 21 June 2016); NG (first 4 July 2017, last 1 August 2018); SOC (first 14 September 2018, last 23 February 2022); SOC (first 19 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 7 June 2024).
+
+## Votes on our ground (39)
+
+Recorded positions (39): “pour” 24, “contre” 7, “abstention” 4, “nonVotant” 4.
+By area (every vote): abortion: “pour” 5; assisted dying: “pour” 8, “contre” 7, “nonVotant” 4; conversion practices: “pour” 1; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 2; religious freedom: “abstention” 1; surrogacy and embryology: “pour” 8, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 7 Jun 2024 | pour | SOC-A (at the vote) | [l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4097) | assisted dying, tier 2 |
+| 7 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 2214 de M. Guedj à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4094) | assisted dying, tier 2 |
+| 7 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 2341 de M. Le Gendre à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4093) | assisted dying, tier 2 |
+| 7 Jun 2024 | pour | SOC-A (at the vote) | [le sous-amendement n° 3532 de Mme Leboucher à l'amendement n° 2341 de M. Le Gendre à l'article 6 du projet de loi relatif à l'accompagnemen…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4092) | assisted dying, tier 2 |
+| 7 Jun 2024 | pour | SOC-A (at the vote) | [le sous-amendement n° 3531 de Mme Leboucher à l'amendement n° 1449 de Mme Frédérique Meunier à l'article 6 du projet de loi relatif à l'acc…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4091) | assisted dying, tier 2 |
+| 7 Jun 2024 | pour | SOC-A (at the vote) | [le sous-amendement n° 3519 de M. Gernigon à l'amendement n° 1449 de Mme Frédérique Meunier à l'article 6 du projet de loi relatif à l'accom…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4090) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | SOC-A (at the vote) | [l'amendement n° 825 de M. Juvin à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4087) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | SOC-A (at the vote) | [l'amendement n° 252 de M. Hetzel à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4086) | assisted dying, tier 2 |
+| 7 Jun 2024 | nonVotant | SOC-A (at the vote) | [l'amendement n° 156 de M. Hetzel et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4085) | assisted dying, tier 2 |
+| 7 Jun 2024 | nonVotant | SOC-A (at the vote) | [l'amendement n° 75 de M. Bazin et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4084) | assisted dying, tier 2 |
+| 6 Jun 2024 | nonVotant | SOC-A (at the vote) | [l'amendement n° 3308 de Mme Maillart-Méhaignerie de rédaction globale de l'article 5 bis du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4068) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | SOC-A (at the vote) | [l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4067) | assisted dying, tier 2 |
+| 6 Jun 2024 | nonVotant | SOC-A (at the vote) | [l'amendement n° 2467 de Mme Simonnet à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4066) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | SOC-A (at the vote) | [l'amendement n° 147 de M. Hetzel et l'amendement identique suivant à l'article 5 du projet de loi relatif à l'accompagnement des malades et…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4065) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | SOC-A (at the vote) | [l'amendement n° 2379 de Mme Genevard à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4064) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | SOC-A (at the vote) | [l'amendement n° 2853 de Mme Gatel à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4063) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | SOC-A (at the vote) | [l'amendement n° 555 de Mme Petex et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4062) | assisted dying, tier 2 |
+| 30 Jan 2024 | pour | SOC (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · their vote meant: to pass the text “Liberté de recourir à l’interruption volontaire de grossesse” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | SOC (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · their vote meant: to adopt amendment 231 to the text “l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+
+19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Apr 2024 | [Reconnaître l’existence de pratiques illicites dans l’adoption internationale en France et mettre en place des mesures de réparation à dest…](https://www.assemblee-nationale.fr/dyn/16/dossiers/pratiques_illicites_adoption_intern) | DLR5L16N49846 | first author (initiator of the dossier) | marriage and family |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -45,6 +45,10 @@ read again (a debate can continue). Each page read is also handed to the
 party history's own store (hr_transcripts, hr_party_seen), so the profiles'
 walk never fetches it twice; this step runs before it in the weekly.
 
+QUESTIONS (19 October 2026): the members' questions (zastupnička pitanja),
+e-Doc question cards by their sequential id, newest first, into hr_questions;
+see questions() below and src/pq_answers_hr.py, which reads the answers.
+
 ROLES. A speaker matched to exactly one hr_members name of the 11th Sabor is
 a member, with that slug as person_id; a member whose mandate is on hold
 ('U mirovanju': a minister, as a rule) is 'Government (mandate on hold)', and
@@ -63,6 +67,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import chamber_store as cs  # noqa: E402
+from src import pq_answers_hr as pqa_hr  # noqa: E402
 from src.http import FetchError  # noqa: E402
 import hr_party_history as hph  # noqa: E402
 
@@ -214,7 +219,61 @@ def candidates(run, newest):
     return out
 
 
+# EARLIER SAZIVI (the history backfill, --until; 23 October 2026: Chris,
+# "backfill everyone back to 2010"). Transcript ids (tdrid) run below the
+# 11th Sabor's first (hph.START) through the earlier sazivi. A backfill run
+# walks down from the lowest id an earlier backfill run reached (the read
+# 'fonogrami-floor', its id in `segments`), TD_MAX_BACKFILL ids a run, keeps
+# transcripts of any saziv whose days fall between --since and --until, and
+# ends when TD_OLD_STREAK transcripts in a row predate --since.
+TD_MAX_BACKFILL = 1500
+TD_OLD_STREAK = 40
+TD_FLOOR_DOC = "fonogrami-floor"
+
+
+def past_speeches(run):
+    members = roster(run.conn)
+    row = run.conn.execute("SELECT segments FROM hr_record_reads WHERE doc_id=?",
+                           (TD_FLOOR_DOC,)).fetchone()
+    top = int(row[0]) - 1 if row and row[0] else hph.START - 1
+    low, old, walked = top + 1, 0, 0
+    for tdrid in range(top, max(0, top - TD_MAX_BACKFILL), -1):
+        if run.out_of_time("transcripts", walked):
+            break
+        low = tdrid
+        walked += 1
+        try:
+            page = run.client.get_text(hph.VIEW.format(tdrid), FEED, "fonogram-{0}".format(tdrid))
+        except FetchError as exc:
+            if cs.not_found(exc):
+                continue
+            run.gap("transcript {0} unreadable: {1}".format(tdrid, str(exc)[:100]))
+            if getattr(exc, "host_skipped", False):
+                break
+            continue
+        got = turns_of(page)
+        if got is None or not got["turns"]:
+            continue
+        days = sorted(t["date"] for t in got["turns"] if t["date"])
+        if days and days[-1] < run.since:
+            old += 1
+            if old >= TD_OLD_STREAK:
+                break
+            continue
+        old = 0
+        if days and days[0] > run.until:
+            continue
+        process(run, tdrid, got, members)
+    if not run.dry_run:
+        cs.mark_read(run.conn, CC, TD_FLOOR_DOC, "speeches", run.today, None, low, 0, 0,
+                     run.today)
+    if old < TD_OLD_STREAK and low > 1:
+        run.log("  [fonogrami] walked down to id {0}; the rest next run".format(low))
+
+
 def speeches(run):
+    if getattr(run, "until", None):
+        return past_speeches(run)
     run.client.enable_gzip(HOST)
     members = roster(run.conn)
     party_roster = hph.members(run.conn) if members else {}
@@ -291,5 +350,101 @@ def process(run, tdrid, got, members):
                             matched))
 
 
+# --- questions (19 October 2026) -------------------------------------------------------
+
+Q_LIST = "https://edoc.sabor.hr/ZastupnickaPitanja.aspx"
+Q_VIEW = pqa_hr.VIEW
+Q_FEED = "hr-questions"
+Q_LOOKAHEAD = 15            # ids above the list's newest, asked in case the list lags
+Q_OLD_STREAK = 25           # consecutive ids dated before --since: the walk stops
+Q_MAX = 1500                # ids walked at most in one run (the 11th Sabor: about 1,150)
+parse_question = pqa_hr.parse_question     # one card -> record (src/pq_answers_hr.py)
+# THE HISTORY BACKFILL (--until, 23 October 2026: Chris, "backfill everyone
+# back to 2010"): the walk resumes below the lowest id an earlier backfill run
+# reached (kept as the read 'pitanja-floor', its id in `segments`), up to
+# Q_MAX_BACKFILL ids a run, and ends when Q_OLD_STREAK ids in a row were
+# tabled before --since. Cards tabled after --until are walked, not stored.
+Q_MAX_BACKFILL = 3000
+Q_FLOOR_DOC = "pitanja-floor"
+
+
+def q_frontier(page):
+    ids = [int(x) for x in re.findall(r"ZastupnickoPitanjeKarticaView\.aspx\?id=(\d+)", page or "")]
+    return max(ids) if ids else None
+
+
+def questions(run):
+    """Members' questions (zastupnička pitanja) from e-Doc, newest first.
+
+    The list (ZastupnickaPitanja.aspx) pages by ASP.NET postback, so only its
+    first page is read, for the newest id; the cards are plain GETs by their
+    sequential id (Views/ZastupnickoPitanjeKarticaView.aspx?id=<n>), walked
+    down from just above it until Q_OLD_STREAK ids in a row were tabled
+    before --since. Classified on the question's own subject line ("vezano
+    uz ..."), as Poland's and Portugal's titles are; the Sabor's policy fields
+    ("Obrazovanje i znanost") are context, never matched. Whether and when it
+    was answered is recorded; the answer is read by src/pq_answers_hr.py."""
+    run.client.enable_gzip(HOST)
+    try:
+        newest = q_frontier(run.client.get_text(Q_LIST, Q_FEED, "pitanja"))
+    except FetchError as exc:
+        run.gap("question list unreadable: {0}".format(str(exc)[:100]))
+        return
+    if not newest:
+        run.gap("question list: no question ids on the first page")
+        return
+    walked, stored, matched, old, top = 0, 0, 0, 0, newest + Q_LOOKAHEAD
+    until = getattr(run, "until", None)
+    cap = Q_MAX
+    if until:
+        row = run.conn.execute("SELECT segments FROM hr_record_reads WHERE doc_id=?",
+                               (Q_FLOOR_DOC,)).fetchone()
+        if row and row[0]:
+            top = int(row[0]) - 1
+        cap = Q_MAX_BACKFILL
+    low = top + 1
+    for qid in range(top, max(0, top - cap), -1):
+        if run.out_of_time("questions", walked):
+            break
+        low = qid
+        walked += 1
+        try:
+            page = run.client.get_text(Q_VIEW.format(qid), Q_FEED, "pitanje-{0}".format(qid))
+        except FetchError as exc:
+            if cs.not_found(exc):
+                continue
+            run.gap("question {0} unreadable: {1}".format(qid, str(exc)[:100]))
+            continue
+        q = parse_question(page, qid)
+        if q is None:
+            continue
+        if q["date"] and q["date"] < run.since:
+            old += 1
+            if old >= Q_OLD_STREAK:
+                break
+            continue
+        old = 0
+        if until and q["date"] and q["date"] > until:
+            continue
+        stored += 1
+        m = cs.classify_question(run.taxes, q["title"])
+        if not m:
+            continue
+        matched += 1
+        run.question(q, m)
+        if not run.dry_run:
+            run.conn.commit()           # never hold the store's write lock across the walk
+    if until and not run.dry_run:
+        cs.mark_read(run.conn, CC, Q_FLOOR_DOC, "questions", run.today, None, low, 0, 0,
+                     run.today)
+        if old < Q_OLD_STREAK and low > 1:
+            run.log("  [pitanja] walked down to id {0}; the rest next run".format(low))
+    run.read("pitanja:{0}:{1}".format(run.since, run.today), "questions", run.today, None,
+             stored, matched, 0)
+    run.log("  [pitanja] ids {0} down: {1} card(s) read, {2} tabled since {3}, {4} on our "
+            "ground".format(top, walked, stored, run.since, matched))
+
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"speeches": speeches}, doc=__doc__))
+    # Questions first: a few dozen small cards, before the transcripts' long walk.
+    sys.exit(cs.main(CC, {"questions": questions, "speeches": speeches}, doc=__doc__))

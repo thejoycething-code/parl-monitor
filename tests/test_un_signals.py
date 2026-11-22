@@ -105,6 +105,19 @@ class AlertTests(unittest.TestCase):
         self.assertIn("Mon 12 Oct 2026  in 4d", text)
         self.assertNotIn("—", text)
 
+    def test_no_first_signs_with_a_source_unread_is_not_none(self):
+        """28 October 2026: "FIRST SIGNS (0): none" while draft texts were
+        unread read as a finding of nothing."""
+        unread = ["UN draft resolutions (docs.un.org)"]
+        text = "\n".join(un_signals.render_top([], [], self.day, unread=unread))
+        self.assertIn("FIRST SIGNS ON OUR GROUND (0 found; 1 source not read):", text)
+        self.assertIn("could not read UN draft resolutions (docs.un.org), so first signs "
+                      "there are unknown, not zero", text)
+        self.assertIn("none found in what was read", text)
+        self.assertNotIn("\n  none\n", text + "\n")
+        plain = "\n".join(un_signals.render_top([], [], self.day))
+        self.assertIn("FIRST SIGNS ON OUR GROUND (0):\n  none", plain)
+
     def test_signals_round_trip_through_the_store(self):
         """Second run: nothing new, so nothing is a first sign twice."""
         conn = db.init_db(db.connect(":memory:"))

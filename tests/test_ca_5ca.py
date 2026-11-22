@@ -89,6 +89,20 @@ class StatusTests(unittest.TestCase):
 
 
 class PlacementTests(unittest.TestCase):
+    def test_a_taxonomy_false_positive_is_left_off_the_sheet(self):
+        conn = store()
+        entries = dict(ENTRIES)
+        entries["commons-44-1-900"] = {"key": "commons-44-1-900", "placeable": False,
+                                       "reason": "TAXONOMY FALSE POSITIVE (title words). Not our ground."}
+        rows, divisions, _ = c5.build_rows(conn, 2, "commons", entries, {}, today="2026-09-26")
+        self.assertNotIn("commons-44-1-900", [d["division_key"] for d in divisions])
+        lines = " ".join(c for r in rows for c in r["comments"])
+        self.assertNotIn("A later decisive MAID vote", lines)
+        # A procedural entry that is NOT a false positive still shows as evidence.
+        entries["commons-44-1-900"] = {"key": "commons-44-1-900", "placeable": False, "reason": "Procedure."}
+        rows, divisions, _ = c5.build_rows(conn, 2, "commons", entries, {}, today="2026-09-26")
+        self.assertIn("commons-44-1-900", [d["division_key"] for d in divisions])
+
     def test_a_draft_file_places_nobody(self):
         drafts = {k: dict(v, draft=True) for k, v in ENTRIES.items()}
         rows, _ = rows_by_id(store(), entries=drafts)
@@ -142,7 +156,9 @@ class PlacementTests(unittest.TestCase):
     def test_a_sign_conflict_is_flagged_never_averaged(self):
         votes = dict(VOTES, **{"commons-44-1-646": {"1": "Yea", "2": "Yea", "3": "Yea"}})
         rows, _ = rows_by_id(store(votes=votes))
-        self.assertEqual(rows["2"]["column"], "--", "-2 and +1 is a flagged -2, not -0.5")
+        # Never averaged; since 13 November 2026 a mixed voting record is + or -
+        # by the most recent vote, never ++ or -- (stance.mixed_record).
+        self.assertEqual(rows["2"]["column"], "-", "a mixed record is + or -, never --")
         self.assertTrue(rows["2"]["comments"][0].startswith("MIXED RECORD"))
 
     def test_bill_sponsorship_places_only_when_confirmed(self):
@@ -390,3 +406,162 @@ class RoxannesLawSheetTests(unittest.TestCase):
         self.assertEqual(divs2, [])
         self.assertTrue(any("C-510" in c for c in {r["person_id"]: r for r in rows1}["1"]["comments"]))
         self.assertFalse(any("C-510" in c for r in rows2 for c in r["comments"]))
+
+
+class SpeechReadingPlacementTests(unittest.TestCase):
+    """Speech and written-question readings place members like Germany's
+    (22 October 2026), under every signed reading (config/ca_stance.yaml)."""
+
+    def _speech(self, conn, sid, date, pid, value, why="read", area=2):
+        from src import stance
+        stance.ensure_table(conn)
+        conn.execute("INSERT INTO ca_speeches (speech_id, sitting_key, date, subject, person_id, "
+                     "areas, excerpt) VALUES (?,?,?,?,?,?,?)",
+                     (sid, "45-1-142", date, "Criminal Code", pid, json.dumps([area]), "words"))
+        if value is not None:
+            conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?,?,?,?,?)",
+                         ("ca-speech:" + sid, value, why, "claude-code-session", "2026-10-22"))
+
+    def _question(self, conn, qid, date, pid, value):
+        from src import stance
+        stance.ensure_table(conn)
+        conn.execute("INSERT INTO ca_questions (question_id, kind, date, title, text, asker, url, "
+                     "areas, matched_terms, tier) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                     (qid, "written", date, "With regard to MAID", "With regard to MAID...",
+                      "Silent Member", "https://example.org", "[2]", "[]", 1))
+        conn.execute("INSERT INTO pq_answers (cc, question_key, status, asker_id, fetched_at) "
+                     "VALUES ('ca', ?, 'answered', ?, '2026-10-22')", (qid, pid))
+        conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?,?,?,?,?)",
+                     ("ca-question:" + qid, value, "asked", "claude-code-session", "2026-10-22"))
+
+    def test_one_speech_reading_places_an_unsigned_member(self):
+        conn = store()
+        self._speech(conn, "s1", "2026-09-23", "5", 2, "against MAID for mental illness")
+        rows, _ = rows_by_id(conn)
+        r = rows["5"]
+        self.assertEqual(r["column"], "++")
+        self.assertTrue(r["speech_reading"])
+        self.assertIn("[SPEECH READING]", r["decision_maker"])
+        self.assertTrue(r["based_on"].startswith("a speech reading (stance pass, signed off automatically"))
+        self.assertEqual(r["confidence"], "thin (only 1 evidence item on record)")
+        self.assertTrue(any("stance pass +2" in c and "a reading, signed off automatically" in c
+                            for c in r["comments"]))
+
+    def test_an_unread_speech_still_places_nobody(self):
+        conn = store()
+        self._speech(conn, "s1", "2026-09-23", "5", None)
+        rows, _ = rows_by_id(conn)
+        self.assertEqual(rows["5"]["column"], "0")
+        self.assertFalse(rows["5"]["speech_reading"])
+
+    def test_a_signed_reading_always_wins_and_the_reading_is_flagged(self):
+        conn = store()
+        self._speech(conn, "s1", "2026-09-23", "1", -2)     # Ally: signed ++ on votes
+        rows, _ = rows_by_id(conn)
+        r = rows["1"]
+        self.assertEqual(r["column"], "++")
+        self.assertFalse(r["speech_reading"])
+        self.assertTrue(r["conflict"])
+        self.assertTrue(r["comments"][0].startswith("MIXED RECORD"))
+
+    def test_a_reading_outranks_an_automatic_verdict(self):
+        conn = store()
+        auto = {"commons-44-1-423": {"side": "yes", "basis": "rules", "reason": "x",
+                                     "automatic": True}}
+        self._speech(conn, "s1", "2026-09-23", "2", 1)       # Opponent voted Nay: auto -1
+        rows, _, _ = c5.build_rows(conn, 2, "commons", {}, {}, today="2026-09-26", automatic=auto)
+        r = {x["person_id"]: x for x in rows}["2"]
+        self.assertEqual(r["column"], "+")
+        self.assertIn("[SPEECH READING]", r["decision_maker"])
+        self.assertNotIn("[AUTOMATIC]", r["decision_maker"])
+        self.assertTrue(r["conflict"])
+        self.assertTrue(r["confidence"].startswith("conflicting"))
+
+    def test_germanys_side_rule_two_more_events_else_the_latest(self):
+        conn = store()
+        # Three readings for us on three days, then one against: 3 events to 1.
+        for i, d in enumerate(("2026-01-10", "2026-02-10", "2026-03-10")):
+            self._speech(conn, "a%d" % i, d, "5", 2 if i == 0 else 1)
+        self._speech(conn, "a9", "2026-04-10", "5", -1)
+        # Three for us on ONE day (one event), then one against, later: 1 to 1.
+        for i in range(3):
+            self._speech(conn, "b%d" % i, "2026-01-10", "2", 1)
+        self._speech(conn, "b9", "2026-02-10", "2", -1)
+        rows, _ = rows_by_id(conn, entries={})
+        self.assertEqual(rows["5"]["column"], "++")      # the strongest on the winning side
+        self.assertEqual(rows["2"]["column"], "-")       # the latest decides a near tie
+
+    def test_a_speech_outranks_a_written_question(self):
+        conn = store()
+        self._speech(conn, "s1", "2026-01-10", "5", 1)
+        self._question(conn, "45-1/q-1", "2026-09-10", "5", -2)
+        rows, _ = rows_by_id(conn)
+        self.assertEqual(rows["5"]["column"], "+")
+        self.assertTrue(rows["5"]["conflict"])
+
+    def test_a_question_reading_alone_places(self):
+        conn = store()
+        self._question(conn, "45-1/q-1", "2026-09-10", "5", -1)
+        rows, _ = rows_by_id(conn)
+        self.assertEqual(rows["5"]["column"], "-")
+        self.assertTrue(rows["5"]["based_on"].startswith("a written question reading"))
+
+    def test_a_neutral_speech_is_a_stance_a_neutral_question_is_not(self):
+        conn = store()
+        self._speech(conn, "s1", "2026-09-23", "5", 0)
+        rows, _ = rows_by_id(conn)
+        self.assertEqual(rows["5"]["column"], "0")
+        self.assertEqual(rows["5"]["confidence"], "neutral (spoke, no stance)")
+        conn = store()
+        self._question(conn, "45-1/q-1", "2026-09-10", "5", 0)
+        rows, _ = rows_by_id(conn)
+        self.assertFalse(rows["5"]["speech_reading"])
+
+    def test_the_sheet_says_which_rows_rest_on_readings(self):
+        conn = store()
+        self._speech(conn, "s1", "2026-09-23", "5", 2)
+        with tempfile.TemporaryDirectory() as d:
+            path = c5.run(conn, 2, "commons", ENTRIES, {}, {2: "Assisted dying"}, d, log=lambda *a: None)
+            with open(path, encoding="utf-8") as fh:
+                sheet = list(csv.reader(fh))
+        self.assertTrue(any("[SPEECH READING]" in row[0] for row in sheet[1:-2]))
+        self.assertIn("1 sitting row(s) rest on speech readings", sheet[-1][0])
+
+
+class ProfilePlacementTests(unittest.TestCase):
+    """The profiles say which Canadian placements rest on speech readings
+    (src/member_profiles.py, 22 October 2026)."""
+
+    def test_the_profile_and_index_mark_speech_reading_placements(self):
+        from src import member_profiles as mp
+        conn = store()
+        conn.execute("INSERT INTO ca_senators (person_id, name, affiliation, province) "
+                     "VALUES ('senator-9', 'Doe, Jane', 'ISG', 'Ontario')")
+        conn.commit()
+        with tempfile.TemporaryDirectory() as d:
+            for chamber, rows in (("commons", [
+                    ["Ally Member (Conservative) - Riding One", "1", "", "", "", ""],
+                    ["Silent Member (Liberal) - Riding Five [SPEECH READING]", "", "", "", "1", ""],
+                    ["Opponent Member (Liberal) - Riding Two", "", "", "1", "", ""]]),
+                    ("senate", [["Doe, Jane (ISG) - Ontario [AUTOMATIC]", "", "1", "", "", ""]])):
+                with open(os.path.join(d, "ca-5ca-{0}-assisted-dying.csv".format(chamber)), "w",
+                          newline="", encoding="utf-8") as fh:
+                    w = csv.writer(fh)
+                    w.writerow(c5.HEADER)
+                    for r in rows:
+                        w.writerow(r + ["", "a speech reading (stance pass, not signed off), last week",
+                                        "thin (only 1 evidence item on record)", 1, "", "", "", ""])
+                    w.writerow(["Totals - 3 sitting decision-makers", 1, 0, 1, 1, 0] + [""] * 8)
+            ros = type("R", (), {"by_key": {"1": None, "5": None, "2": None, "senator-9": None}})()
+            got, meta = mp._ca_placement(conn, ros, d)
+        self.assertEqual(set(got), {"1", "5", "senator-9"})      # a 0 without a reading is left out
+        self.assertEqual((meta["speech"], meta["automatic"]), (1, 1))
+        silent = type("M", (), {"placement": got["5"]})()
+        text = "\n".join(mp.render_placement({"placement": meta}, silent))
+        self.assertIn("**-** (against us): SPEECH READING", text)
+        self.assertIn("1 of these 1 rest on speech readings", text)
+        ally = type("M", (), {"placement": got["1"]})()
+        self.assertIn("a named person signed off", "\n".join(mp.render_placement({"placement": meta}, ally)))
+        nobody = type("M", (), {"placement": None})()
+        self.assertIn("Not placed on any 5CA sheet",
+                      "\n".join(mp.render_placement({"placement": meta}, nobody)))

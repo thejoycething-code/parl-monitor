@@ -1,8 +1,8 @@
 # Éric Ciotti
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
-- **Party:** UDDPLR; latest seen in the member list
+- **Party:** UDR; latest seen in the member list
 - **Constituency or region:** Alpes-Maritimes, circonscription 1
 - **Status:** sitting, on the source's current list
 - **Source id:** `PA330240`
@@ -15,25 +15,34 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UMP (27 June 2007 to 19 June 2012); UMP (26 June 2012 to 27 November 2012); Rassemblement-UMP (27 November 2012 to 15 January 2013); UMP (16 January 2013 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); AD (19 July 2024 to 11 September 2024); UDR (12 September 2024 to now); 1 earlier.
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 13 October 2026).
+- Recorded at votes in the store: UMP (first 8 April 2013, last 5 June 2014); LES-REP (first 26 January 2016, last 8 February 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 3 June 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 12 November 2026).
 
-## Votes on our ground (42)
+## Votes on our ground (90)
 
-Recorded positions (42): “contre” 35, “pour” 7.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 4, “pour” 2; free speech and civil liberties: “pour” 1; marriage and family: “contre” 31, “pour” 3.
+Recorded positions (90): “pour” 43, “contre” 41, “abstention” 6.
+By area (every vote): abortion: “pour” 4; assisted dying: “pour” 7, “contre” 4; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 21, “abstention” 4, “contre” 3; marriage and family: “contre” 31, “pour” 3; surrogacy and embryology: “abstention” 2, “contre” 2, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 83, against it 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Jul 2026 | pour | UDDPLR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Jul 2026 | contre | UDDPLR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 30 Jun 2026 | contre | UDDPLR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | UDDPLR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | UDDPLR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 5 Dec 2025 | pour | UDDPLR (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas · their vote meant: to adopt amendment 525 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 21 Jul 2026 | pour | UDR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Jul 2026 | contre | UDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 30 Jun 2026 | contre | UDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | UDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | UDR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 5 Dec 2025 | pour | UDR (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 525 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Jun 2025 | pour | UDR (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | UDR (at the vote) | [l'amendement n° 20 de Mme Balage El Mariky à l'article 1er B de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2743) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | UDR (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
@@ -49,7 +58,21 @@ The latest 20:
 | 26 Jun 2025 | contre | UDR (at the vote) | [le sous-amendement n° 195 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2730) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | UDR (at the vote) | [le sous-amendement n° 194 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2729) | marriage and family, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Mar 2024 | [Garantir la liberté d'expression dans les médias](https://www.assemblee-nationale.fr/dyn/16/dossiers/liberte_expression_medias) | DLR5L16N49517 | first author (initiator of the dossier) | free speech and civil liberties |
+| 22 Oct 2019 | [Inclusion des sorties scolaires dans la loi de 2004 sur le port de signes ou de tenues manifestant une appartenance religieuse dans les éco…](https://www.assemblee-nationale.fr/dyn/15/dossiers/inclusion_loi_laicite_15-mars-2004_sorties_scolaires) | DLR5L15N37874 | first author (initiator of the dossier) | religious freedom |
+| 30 May 2018 | [Extension du principe de laïcité à l'enseignement supérieur](https://www.assemblee-nationale.fr/dyn/15/dossiers/principe_laicite_enseignement_superieur_extension) | DLR5L15N36662 | first author (initiator of the dossier) | religious freedom |
+| 17 Oct 2017 | [Renforcement de l'état d'urgence et réarmement de la France](https://www.assemblee-nationale.fr/dyn/15/dossiers/renforcement_etat_urgence) | DLR5L15N36007 | first author (initiator of the dossier) | religious freedom |
+| 24 Jun 2016 | [Extension du principe de laïcité aux entreprises privées et aux usagers du service public](https://www.assemblee-nationale.fr/dyn/14/dossiers/laicite_entreprises_privees_usagers_service_public) | DLR5L14N35009 | first author (initiator of the dossier) | religious freedom |
+| 21 Jun 2016 | [Pouvoirs exceptionnels aux autorités de l'Etat en matière de terrorisme islamiste](https://www.assemblee-nationale.fr/dyn/14/dossiers/pouvoirs_exceptionnels_etat_terrorisme_islamiste) | DLR5L14N34989 | first author (initiator of the dossier) | religious freedom |
+| 6 May 2016 | [Inscription de la "Laïcité" dans la devise de la République](https://www.assemblee-nationale.fr/dyn/14/dossiers/inscription_laicite_devise_republique) | DLR5L14N34889 | first author (initiator of the dossier) | religious freedom |
+| 18 Feb 2015 | [Extension du principe de laïcité à l'enseignement supérieur](https://www.assemblee-nationale.fr/dyn/14/dossiers/extension_principe_laicite_enseignement_superieur) | DLR5L14N33764 | first author (initiator of the dossier) | religious freedom |
+| 22 Oct 2014 | [Inclusion des sorties scolaires dans la loi sur le port de signes ou de tenues manifestant une appartenance religieuse dans les écoles, col…](https://www.assemblee-nationale.fr/dyn/14/dossiers/interdiction_signes_tenues_religieuses_sorties_scolaires) | DLR5L14N33504 | first author (initiator of the dossier) | religious freedom |
 
 ## Committees and groups (8)
 
@@ -82,7 +105,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 33 of 164 sitting(s) (52 excused or with a reason given), 2024-10-30 to 2026-05-28.
-- **Commission des affaires étrangères**: attended 7 of 51 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 7 of 57 sitting(s) (49 excused or with a reason given), 2024-07-20 to 2026-11-10.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2026-05-20 to 2026-05-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

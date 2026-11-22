@@ -1,0 +1,35 @@
+{
+ "au-criminal-code-amendment-equal-access-to-voluntar-s1505": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "96ce7533b89ca002ba02f74dfd636edf3c32c0299dc736197dc1e21e47acae7d",
+  "generated": "2026-10-21",
+  "key": "s1505",
+  "ready": false,
+  "sha": "f8c5a1978dfc4269db04c88aaf70c4d01930f966cb57ebc4d65aadbb30d15c54",
+  "title": "Criminal Code Amendment (Equal Access to Voluntary Assisted Dying) Bill 2026"
+ },
+ "au-human-rights-children-born-alive-protection-bill-r7511": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c4dffc7d2aa72476fc208d0d60bf40d2740f832e5e10d0cfbfc3dec099e5cdd7",
+  "generated": "2026-10-21",
+  "key": "r7511",
+  "ready": false,
+  "sha": "3ee3a1d9361ec1e5bfb27bb85db54a9b31ec5c39d72304afe7ec4fd7def8a4cf",
+  "title": "Human Rights (Children Born Alive Protection) Bill 2026"
+ },
+ "au-migration-amendment-overseas-organ-transplant-di-s1511": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "57beea9d169077d9955d238b5049e46e632fe0f3a7cabbbb0b9da41ccd7718ef",
+  "generated": "2026-10-21",
+  "key": "s1511",
+  "ready": false,
+  "sha": "8a5edeee34ff7663a5664ce061a920c390940002df3b72c386002495f861e1c9",
+  "title": "Migration Amendment (Overseas Organ Transplant Disclosure) Bill 2026"
+ }
+}

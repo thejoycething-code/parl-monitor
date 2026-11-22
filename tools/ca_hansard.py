@@ -68,7 +68,7 @@ CURRENT_SESSION = "45-1"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
 SITTING = "https://www.ourcommons.ca/Content/House/{0}{1}/Debates/{2:03d}/HAN{2:03d}-E.XML"
-ROSTER = "https://www.ourcommons.ca/members/en/search/xml?parliament={0}"
+ROSTER = "https://www.ourcommons.ca/Members/en/search/xml?parliament={0}"
 DEFAULT_LIMIT = 10          # a sitting week is four days; ten covers a missed week
 HIDDEN_AREAS = (11,)        # migration: collated, never campaigned
 
@@ -193,7 +193,36 @@ def refresh_members(conn, client, today, first=40, last=None, log=print):
     return moved
 
 
-CURRENT_ROSTER = "https://www.ourcommons.ca/members/en/search/xml"
+CURRENT_ROSTER = "https://www.ourcommons.ca/Members/en/search/xml"
+
+
+def roster_or_gap(conn, client, parliament, today, feed=FEED, log=print):
+    """load_roster, or None with ONE [gap] line and a gaps row when the House
+    will not give the roster (22 October 2026: www.ourcommons.ca answered 403
+    to everything from the Mini, and ca_hansard and ca_committees both died
+    on this one request with a traceback, losing the run's committee
+    evidence). The members already stored stand; speeches still resolve
+    against them."""
+    try:
+        return load_roster(conn, client, parliament, today)
+    except (FetchError, ET.ParseError) as exc:
+        db.record_gaps(conn, feed, ["House roster {0} unreadable: {1}".format(parliament, exc)],
+                       edition=today)
+        log("  [gap] {0}: the House roster ({1}) unreadable: {2}; the members stored "
+            "stand".format(feed, parliament, str(exc)[:120]))
+        return None
+
+
+def sitting_or_gap(conn, client, today, log=print):
+    """mark_sitting, or None with ONE [gap] line (as roster_or_gap)."""
+    try:
+        return mark_sitting(conn, client, today)
+    except (FetchError, ET.ParseError, ValueError) as exc:
+        db.record_gaps(conn, FEED, ["current House roster unreadable: {0}".format(exc)],
+                       edition=today)
+        log("  [gap] {0}: the current House roster unreadable: {1}; last run's sitting "
+            "flags stand".format(FEED, str(exc)[:120]))
+        return None
 
 
 def mark_sitting(conn, client, today):
@@ -309,6 +338,12 @@ def attribute(conn, roster, roles, iv, today):
     """(person_id, party) for one intervention. Learns the DbId when a label
     carrying a riding resolves it."""
     name, riding, party = parse_label(iv["label"])
+    if iv.get("person_id"):
+        # Already resolved by its source (tools/ca_openparliament.py: the
+        # politician openparliament.ca names, keyed to the House's PersonId;
+        # 22 October 2026: Chris, openparliament.ca fallback while the House
+        # refuses us). The House's own XML never sets it.
+        return iv["person_id"], party
     db_id = iv["db_id"]
     if db_id and db_id in roles:
         return roles[db_id], party
@@ -528,10 +563,11 @@ def main():
         print("ca-hansard: {0} sitting now".format(mark_sitting(conn, client, today)))
         conn.close()
         return 0
-    members = load_roster(conn, client, parl, today)
-    sitting = mark_sitting(conn, client, today)
+    members = roster_or_gap(conn, client, parl, today)
+    sitting = sitting_or_gap(conn, client, today) if members is not None else None
     print("ca-hansard: {0}, roster of {1} member(s), {2} sitting now".format(
-        args.session, members, sitting))
+        args.session, "?" if members is None else members, "?" if sitting is None else sitting))
+    roster_gaps = int(members is None or sitting is None)
     if args.backfill:
         read, stored, gaps = backfill(conn, client, today, session=args.session,
                                       limit=args.limit, budget=drain.Budget(args.budget_seconds))
@@ -540,6 +576,7 @@ def main():
         read, stored, gaps, frontier = pull(
             conn, client, today, session=args.session, start=args.start, limit=args.limit,
             budget=drain.Budget(args.budget_seconds), dry_run=args.dry_run)
+    gaps += roster_gaps
     print("ca-hansard: {0} sitting(s) read, {1} speech(es) on our ground, {2} gap(s){3}.".format(
         read, stored, gaps,
         "; sitting {0} is not published yet".format(frontier) if frontier else ""))
@@ -551,7 +588,8 @@ def main():
                   n("SELECT COUNT(*) FROM ca_speeches WHERE person_id IS NULL"),
                   n("SELECT COUNT(*) FROM ca_speaker_roles")))
     conn.close()
-    return 1 if gaps else 0
+    # 3 = stored what it could, with gaps (the house pattern, 22 October 2026).
+    return 3 if gaps else 0
 
 
 if __name__ == "__main__":

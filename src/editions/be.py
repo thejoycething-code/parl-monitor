@@ -34,6 +34,7 @@ import json
 
 from src import agenda
 from src import be_regions_store as ber
+from src import courts
 from src import country_edition as ce
 
 HOST = "https://www.lachambre.be"
@@ -242,7 +243,7 @@ def regions(conn, since, until, wl):
 COUNTRY = ce.Country(
     cc="be", name="Belgium", chamber="Chamber of Representatives", language="Dutch (with the French)",
     taxonomies=(("taxonomy-nl.yaml", "be"), ("taxonomy-fr.yaml", "be")),
-    items=items, flag=":flag-be:",
+    items=courts.with_rulings("be", items), flag=":flag-be:",
     week_ahead=agenda.week_ahead_fn("be"), ahead_note=agenda.ahead_note_fn("be"),
     members_note=("Every plenary vote records every member by name; the group shown is the "
                   "member's group when the vote was stored, since the record prints none"),
@@ -250,6 +251,7 @@ COUNTRY = ce.Country(
               "those deposited in the week.",
               "The week ahead is the Chamber's plenary and committee agendas (eMeeting), "
               "published about a week ahead.",
-              "The Senate and written questions are not collected yet."),
+              "The Senate is not collected yet. Written questions are listed by their titles; "
+              "the minister's answer is read from the question's own page."),
     extra_sections=regions,
 )

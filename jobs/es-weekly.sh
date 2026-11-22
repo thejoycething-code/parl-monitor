@@ -24,6 +24,10 @@
 # published, and this script exits 0 so the caller commits the sidecars with
 # it. Any other failure publishes NOTHING and exits non-zero.
 # mini_run: commit editions profiles briefs reviews
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -106,12 +110,54 @@ if [ "$rc" -ne 0 ] && [ "$rc" -ne 3 ]; then
   exit "$rc"
 fi
 [ "$rc" -eq 3 ] && echo "es-rollcalls recorded gaps; publishing what it stored"
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /es/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py es --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] es-ministers recorded gaps or failed; the Ministers page shows the last read"
+# Court rulings (tools/country_courts.py, src/court_sources/es.py; parity
+# package 6, 21 October 2026): the constitutional or supreme court's new
+# decisions into es_rulings, before the edition, which shows those on our
+# ground. At most five minutes of what the hour leaves
+# (tools/collector_budget.sh); robots.txt asked for every request; exit 3
+# is gaps recorded. Never fatal: a failure is a [gap] line.
+python3 tools/country_courts.py es --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] es-courts recorded gaps or failed; the next run retries"
+# Written questions to the Government (23 October 2026: Chris, "source the
+# data where we are short"; tools/es_history.py THE WEEKLY STEP): the XV
+# legislature's newest questions from the Congreso's own search (robots.txt
+# allows it; 3 s a request), back 35 days, those on our ground into
+# es_hist_questions for the questions page. Skipped on GitHub (the Mini's
+# next run catches up). At most five minutes; never fatal.
+if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+  python3 tools/es_history.py --questions --legislature 15 --recent 35 \
+    --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] es-questions recorded gaps or failed; the next run retries"
+  # The Government's answers to those questions (23 October 2026: Chris, "Do
+  # whatever else is possible for parity"; tools/pq_answers.py,
+  # src/pq_answers_es.py): each question's record page on www.congreso.es and
+  # the reply the BOCG Serie D lists for it, 3 s a request, newest first, at
+  # most five minutes; the rest next week. Exit 3 is gaps recorded.
+  r=0
+  python3 tools/pq_answers.py --cc es --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] es-pq-answers exited $r; last week's reads stand"
+  fi
+fi
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh es
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh es
 # The weekly edition (src/country_edition.py, tools/es_monitor.py), to Chris
 # alone by DM, archived to editions/. Once a day: an edition already
 # committed for today is rewritten, not resent. A failed render never stops
@@ -136,7 +182,16 @@ fi
 # failure is a [gap] line and never costs the store.
 python3 tools/country_briefs.py --cc es \
   || echo "  [gap] country-briefs failed for es; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, from the store as it stands; sends nothing, no social clips. A
+# failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc es \
+  || echo "  [gap] debate packs failed for es; last week's packs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

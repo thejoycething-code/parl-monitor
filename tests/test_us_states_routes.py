@@ -206,6 +206,68 @@ class Arkansas(unittest.TestCase):
         self.assertEqual(sum("date=" in u for u in client.asked), 0)
 
 
+class ArkansasBackfill(unittest.TestCase):
+    """--ar-backfill (19 November 2026): every roll call of the AR bills on our
+    ground already stored, Open States' rows included (it gives AR no votes)."""
+
+    def store_os_bill(self, conn):
+        session_row(conn, "ar", "2025", "2025-01-13", "2025-04-11")
+        b = os_bill("ar", "2025", "SB 591", "TO PROHIBIT RACE-SELECTION ABORTION",
+                    [act("2025-03-01", "Filed", ["introduction"], "upper")])
+        ust.store_bill(conn, b, ust.classify(TAX, WL, b), "2025-04-01")
+        return b["id"]
+
+    def test_codes(self):
+        self.assertEqual([usr.ar_code(s) for s in ("2025", "2026F", "2026S1", "2027")],
+                         ["2025/2025R", "2025/2026F", "2025/2026S1", "2027/2027R"])
+
+    def test_every_roll_call_once(self):
+        conn = store()
+        bill_id = self.store_os_bill(conn)
+        client = Arkansas().client()
+        c = usr.ar_backfill(conn, client, TAX, WL, "2026-11-19", drain.Budget(600))
+        self.assertEqual(c.result["merged"], 1)
+        # All three roll calls, though older than LIVE_DAYS; one bill page asked.
+        self.assertEqual(q(conn, "SELECT COUNT(*) FROM uss_votes WHERE bill_id=?", (bill_id,)),
+                         [(3,)])
+        self.assertEqual(sum("Detail?id=SB591" in u for u in client.asked), 1)
+        self.assertIn("2025/2025R", [u for u in client.asked if "Detail" in u][0].replace("%2F", "/"))
+        people = q(conn, "SELECT COUNT(*) FROM uss_vote_people")[0][0]
+        self.assertGreater(people, 60 * 3 - 1)
+        # Done: the bill is not asked again, and nothing is stored twice.
+        client2 = Arkansas().client()
+        usr.ar_backfill(conn, client2, TAX, WL, "2026-11-20", drain.Budget(600))
+        self.assertEqual(client2.asked, [])
+        self.assertEqual(q(conn, "SELECT COUNT(*) FROM uss_vote_people")[0][0], people)
+
+    def test_off_ground_and_other_sessions_left_alone(self):
+        conn = store()
+        session_row(conn, "ar", "2023", "2023-01-09", "2023-05-01")
+        b = os_bill("ar", "2023", "SB 591", "TO PROHIBIT RACE-SELECTION ABORTION",
+                    [act("2023-03-01", "Filed", ["introduction"], "upper")])
+        ust.store_bill(conn, b, ust.classify(TAX, WL, b), "2023-04-01")
+        client = Arkansas().client()
+        c = usr.ar_backfill(conn, client, TAX, WL, "2026-11-19", drain.Budget(600))
+        self.assertEqual((c.read, client.asked), (0, []))
+
+    def test_two_roll_calls_of_one_source_on_one_day_both_kept(self):
+        conn = store()
+        bill_id = self.store_os_bill(conn)
+        b = os_bill("ar", "2025", "SB 591", "TO PROHIBIT RACE-SELECTION ABORTION", [])
+        v = {"id": "ar-arkleg:rcs=1", "date": "2025-04-16", "motion": "amendment",
+             "motion_classification": [], "result": "pass", "chamber": "lower",
+             "counts": {"yes": 1}, "url": "u", "people": []}
+        b["votes"] = [v, dict(v, id="ar-arkleg:rcs=2", motion="passage")]
+        ust.merge_into(conn, bill_id, b, ust.classify(TAX, WL, b), "2026-11-19")
+        self.assertEqual(q(conn, "SELECT COUNT(*) FROM uss_votes WHERE bill_id=?", (bill_id,)),
+                         [(2,)])
+        # Another source's vote that day still is not stored twice.
+        b["votes"] = [dict(v, id="other:x")]
+        ust.merge_into(conn, bill_id, b, ust.classify(TAX, WL, b), "2026-11-19")
+        self.assertEqual(q(conn, "SELECT COUNT(*) FROM uss_votes WHERE bill_id=?", (bill_id,)),
+                         [(2,)])
+
+
 class Edition(unittest.TestCase):
 
     def test_sources_named_and_cover(self):

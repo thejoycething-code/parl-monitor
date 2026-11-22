@@ -1,0 +1,61 @@
+# Anne-Christine Lang
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA643205`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 21 June 2017 to 21 June 2022 (Assemblée nationale; legislature 15); 10 May 2014 to 17 June 2017 (Assemblée nationale; legislature 14)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: SRC (10 May 2014 to 24 May 2016); SER (25 May 2016 to 17 June 2017); NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SRC (first 24 June 2014, last 24 June 2014); SER (first 28 June 2016, last 28 June 2016); LAREM (first 4 July 2017, last 24 February 2022).
+
+## Votes on our ground (92)
+
+Recorded positions (92): “pour” 51, “contre” 40, “abstention” 1.
+By area (every vote): abortion: “pour” 7, “contre” 4; assisted dying: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 27, “contre” 10; surrogacy and embryology: “contre” 24, “pour” 15, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 83, against it 7.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4405) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | pour | LAREM (at the vote) | [l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforcer le droi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4404) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 5 to the text “l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | pour | LAREM (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4402) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à renforcer le…”) on the text “l'article premier de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 2 Dec 2021 | contre | LAREM (at the vote) | [la proposition de résolution visant à lutter contre la banalisation des discours de haine dans le débat public (article 34-1 de la Constitu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4223) | free speech and civil liberties, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4204) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avorteme…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4203) · their vote meant: to adopt article 2 of the text “l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 4 de M. Bazin et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4202) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 29 Nov 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par M. Son-Forget, de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4198) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 1 Jul 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (nouvelle lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3866) · bill's areas | religious freedom |
+| 30 Jun 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 21 de M. Breton et les amendements identiques suivants à l'article 6 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3862) · bill's areas | religious freedom |
+| 29 Jun 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 28 Jun 2021 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Valérie Rabault, du projet de loi confortant le respect des principes de la République (nouve…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3853) · bill's areas | religious freedom |
+| 7 Jun 2021 | contre | LAREM (at the vote) | [l'amendement n° 324 de Mme Pinel à l'article premier du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3799) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
+| 8 Apr 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 2 de M. Bazin et les amendements identiques suivants à l'article premier de la proposition de loi donnant le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3570) | assisted dying, tier 2 |
+| 16 Feb 2021 | pour | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 25 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3408) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 25 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3407) · bill's areas | religious freedom |
+
+72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

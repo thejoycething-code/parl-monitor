@@ -1,0 +1,336 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the UNITED STATES monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a US campaigner or channel get the US edition, or does it stay a DM to Chris alone?"
+    about: "US Congress"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/us-scope.md:21 (\"The US edition goes to Christopher alone until it is good\"), :913; Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: five-ca-readings
+    decision: "Are the 49 drafted US Congress 5CA readings signed, after the flagged ones (S. 9 and S. 6 cloture; S.J.Res. 103, where a Yea is against us) are settled?"
+    about: "Born-Alive"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "amend the flagged ones, then sign" on the decisions
+      page, 28 October 2026.
+    options:
+      - "sign as drafted"
+      - "amend the flagged ones, then sign"
+      - "leave them to automatic verdicts"
+    recommended: "amend the flagged ones, then sign"
+    reason: "no automatic sign-off covers the US; the sheets still end \"NO SIGNED READINGS\""
+    source: "config/us_stance.yaml:9-15; docs/5ca-us-readings.md:3-7, 42, 67, 209"
+
+  - id: watchlist-review
+    decision: "Are the federal watchlist (Equality Act H.R. 15 and S. 1503, Kids Off Social Media Act) and the 46-entry state watchlist accepted as drafted?"
+    about: "Equality Act"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept both" on the decisions page, 28 October
+      2026.
+    options:
+      - "accept both"
+      - "accept federal only"
+      - "amend"
+    recommended: "accept both"
+    reason: "both have run unchanged since 9 October with no reported noise"
+    source: "config/watchlist-us.yaml:1-2; config/watchlist-us-states.yaml:1-2; docs/us-states-scope.md:789-790"
+
+  - id: rekey-120th
+    decision: "Who re-keys the US watchlists when the 120th Congress convenes on 3 January 2027 and bills return under new numbers?"
+    about: "120th Congress"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude, on a dated task" on the decisions page, 28
+      October 2026.
+    options:
+      - "Claude, on a dated task"
+      - "Chris"
+      - "nobody (entries lapse)"
+    recommended: "Claude, on a dated task"
+    reason: "every key lapses on that day otherwise"
+    source: "config/watchlist-us.yaml:10-12"
+
+  - id: reclassify-run
+    decision: "Is US_RECLASSIFY run once more for taxonomy v1.26-v1.30 (the last run was 14 October)?"
+    about: "reclassif"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
+    options:
+      - "run it once"
+      - "wait"
+    recommended: "run it once"
+    reason: "MAiD tier 1 and the vetoes (20 October) have not reached stored rows"
+    source: "jobs/us-weekly.sh:46, 86-91; commit e33dc590e (us-reclassify-once, 14 October)"
+
+  - id: states-noise-guard
+    decision: "Are \"foster care\", \"child protection\" and \"human trafficking\" guarded for the states (areas 6 and 12), or left to the judge?"
+    about: "foster care"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "guard them for the states" on the decisions page,
+      28 October 2026.
+    options:
+      - "guard them for the states"
+      - "leave them to the judge"
+    recommended: "guard them for the states"
+    reason: "the federal area-12 guard (v1.18) is the precedent"
+    source: "docs/us-states-scope.md:791-793"
+
+  - id: states-judge
+    decision: "Does a judge score the state items (107; about $2-4 a week on the paid route)?"
+    about: "state legislature"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "free session judge" on the decisions page, 28
+      October 2026.
+    options:
+      - "free session judge"
+      - "paid judge"
+      - "no judge"
+    recommended: "free session judge"
+    reason: "the 9 October default for the US; no paid scoring without opt-in"
+    source: "docs/us-states-scope.md:794-795"
+
+  - id: states-store-size
+    decision: "Keep every state member position (about +67 MB a session cycle), or only votes on tier-1 bills?"
+    about: "member position"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "keep all" on the decisions page, 28 October 2026.
+    options:
+      - "keep all"
+      - "tier-1 bills only"
+    recommended: "keep all"
+    reason: "X15, \"Store every member position\" (docs/country-decisions-2026-10-10.md:47)"
+    source: "docs/us-states-scope.md:796-797"
+
+  - id: states-order
+    decision: "Are states printed alphabetically or by salience (live fights first)?"
+    about: "States section"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "by salience" on the decisions page, 28 October
+      2026.
+    options:
+      - "alphabetical"
+      - "by salience"
+    recommended: "by salience"
+    reason: "a one-line change that puts live fights first"
+    source: "docs/us-states-scope.md:798-800"
+
+  - id: congress-key-mini
+    decision: "Is CONGRESS_API_KEY set in ~/runner/env on the Mini, where one doc says it is there and another says it is not?"
+    about: "Congress.gov"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-21
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "check and add it if missing" on the decisions page,
+      28 October 2026.
+    options:
+      - "check and add it if missing"
+      - "leave"
+    recommended: "check and add it if missing"
+    reason: "same-day House amendment purposes need it"
+    source: "docs/us-scope.md:941; docs/mac-mini.md:443"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the US (English) term list as a native speaker, using the review pack of 20 October?"
+    about: "word list"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/us.md; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: edition-dm-only
+    decision: "Who reads the US edition?"
+    about: "US edition"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-09
+    outcome: "\"The US edition goes to Christopher alone until it is good.\""
+    source: "docs/us-scope.md:8-21"
+
+  - id: scope-contraception-dei
+    decision: "Is contraception in scope, and are antisemitism and DEI terms of their own?"
+    about: "contraception"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-09
+    outcome: "\"Contraception is a life issue (area 1). Antisemitism is out. DEI is not a term of its own.\""
+    source: "docs/us-scope.md:16-19 (open question 4 at :922 is stale)"
+
+  - id: legiscan-dropped
+    decision: "Is LegiScan used for the states?"
+    about: "Legiscan"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "No: \"Legiscan needs an API for each state so look for other methods.\"; \"Add the GitHub step, skip NY\"."
+    source: "docs/us-states-scope.md:384-386, 446, 788"
+
+  - id: puberty-blocker-audit
+    decision: "Are the four puberty-blocker readings signed?"
+    about: "puberty blocker"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "Signed off by Christopher, 13 October 2026."
+    source: "config/us_stance.yaml:411, 424-464"
+
+  - id: secondary-legislation
+    decision: "Does the US get the UK's \"Secondary legislation with scrutiny stages\" section?"
+    about: "scrutiny stage"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "Yes (23 October 2026, PR #387)."
+    source: "docs/us-scope.md:945; PR #387"
+
+  - id: settled-positions-verdicts
+    decision: "Are US votes with no signed reading given an automatic verdict?"
+    about: "automatic verdict"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-20
+    outcome: "Yes: \"Apply scores for me based on our settled positions. No human check needed.\""
+    source: "config/settled_positions.yaml:4-5; src/vote_verdicts.py"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

@@ -67,9 +67,14 @@ def message(env=None):
     return "\n".join(lines)
 
 
-def main():
-    secrets = publish.load_secrets()
-    text = message()
+def send(text):
+    """DM `text` to Chris; never raises (the stall watch, tools/stall_check.py,
+    20 October 2026, sends its own text through this)."""
+    try:
+        secrets = publish.load_secrets()
+    except Exception as exc:                                # noqa: BLE001
+        print("alert could not be sent ({0}); the message was:\n{1}".format(exc, text))
+        return 0
     try:
         result = publish.slack_dm(secrets, text)
     except Exception as exc:                                # noqa: BLE001
@@ -82,6 +87,10 @@ def main():
     else:
         print("failure alert sent.")
     return 0
+
+
+def main():
+    return send(message())
 
 
 if __name__ == "__main__":

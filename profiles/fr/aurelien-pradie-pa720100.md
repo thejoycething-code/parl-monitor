@@ -1,6 +1,6 @@
 # Aurélien Pradié
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** NI; latest seen in the member list
 - **Constituency or region:** Lot, circonscription 1
@@ -15,41 +15,54 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: NI (first 31 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 6 June 2024); NI (first 31 October 2024, last 4 November 2026).
 
-## Votes on our ground (38)
+## Votes on our ground (90)
 
-Recorded positions (38): “abstention” 17, “contre” 11, “pour” 10.
-By area (every vote): assisted dying: “abstention” 17, “contre” 11, “pour” 10.
+Recorded positions (90): “pour” 34, “abstention” 30, “contre” 26.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “abstention” 24, “contre” 22, “pour” 18; conversion practices: “pour” 1; sex-based rights: “pour” 9, “abstention” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “abstention” 2, “pour” 2, “contre” 1; surrogacy and embryology: “abstention” 2, “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 40, against it 11.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Jul 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 30 Jun 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | contre | NI (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | pour | NI (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 15 Jul 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 30 Jun 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | NI (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 May 2025 | contre | NI (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 May 2025 | pour | NI (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 1818 de Mme Colin-Oesterlé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1937) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 151 de M. Le Fur et les amendements identiques suivants à l'article 5 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1936) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 2399 de M. Bernhardt à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1935) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 609 de Mme Dogor-Such à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1934) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | contre | NI (at the vote) | [l'amendement n° 1547 de M. Verny à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1933) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 May 2025 | contre | NI (at the vote) | [l'amendement n° 1547 de M. Verny à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1933) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 216 de Mme Lorho à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1932) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 716 de M. Portier à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1931) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 602 de Mme Thiébault-Martinez à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1930) · **watched** · their vote meant: to adopt amendment 602 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | contre | NI (at the vote) | [l'amendement n° 97 de M. Di Filippo et les amendements identiques suivants à l'article 5 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1929) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 May 2025 | contre | NI (at the vote) | [l'amendement n° 97 de M. Di Filippo et les amendements identiques suivants à l'article 5 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1929) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 1627 de M. Bazin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1928) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 2119 de Mme Leboucher à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1927) · **watched** · their vote meant: to adopt amendment 2119 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 1799 de Mme Battistel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1926) · **watched** · their vote meant: to adopt amendment 1799 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 339 de Mme Runel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1925) · **watched** · their vote meant: to adopt amendment 339 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 2119 de Mme Leboucher à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1927) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 2119 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 1799 de Mme Battistel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1926) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1799 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 May 2025 | pour | NI (at the vote) | [l'amendement n° 339 de Mme Runel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1925) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 339 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 1803 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1924) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | abstention | NI (at the vote) | [l'amendement n° 2007 de M. Trébuchet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1922) · **watched** | assisted dying, tier 1 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Oct 2020 | [Violences au sein de la famille](https://www.assemblee-nationale.fr/dyn/15/dossiers/Violences_faites_aux_femmes) | DLR5L15N37702 | first author (initiator of the dossier) | sex-based rights |
 
 ## Committees and groups (7)
 
@@ -80,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 25 of 185 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 25 of 190 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s) (3 excused or with a reason given), 2026-09-07 to 2026-10-01.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.

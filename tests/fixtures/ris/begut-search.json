@@ -1,0 +1,59 @@
+{
+ "OgdSearchResult": {
+  "OgdDocumentResults": {
+   "Hits": {
+    "@pageNumber": "1",
+    "@pageSize": "100",
+    "#text": "2"
+   },
+   "OgdDocumentReference": [
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BEGUT_TEST_1",
+        "Applikation": "Begut",
+        "Organ": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)"
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_TEST_1"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "TEST: Embryonenschutz-Verordnung",
+        "Titel": "TEST ROW, not a real draft: Entwurf einer Verordnung über den Embryonenschutz",
+        "Begut": {
+         "EinbringendeStelle": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)",
+         "BeginnBegutachtungsfrist": "2026-10-16",
+         "EndeBegutachtungsfrist": "2026-11-27"
+        }
+       }
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BEGUT_TEST_2",
+        "Applikation": "Begut",
+        "Organ": "BMJ (Bundesministerium für Justiz)"
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_TEST_2"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Fortpflanzungsmedizingesetz, Änderung (TEST ROW, not a real draft)",
+        "Titel": "same draft as the Parliament's ME 999",
+        "Begut": {
+         "EinbringendeStelle": "BMJ (Bundesministerium für Justiz)",
+         "BeginnBegutachtungsfrist": "2026-10-01",
+         "EndeBegutachtungsfrist": "2026-11-20"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

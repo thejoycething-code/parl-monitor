@@ -1,0 +1,84 @@
+# Mathias Reynard
+
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
+
+- **Party:** SP; latest seen in the member list
+- **Constituency or region:** Wallis
+- **Parliamentary group (latest):** S
+- **Status:** not on the source's current list
+- **Source id:** `4091`
+
+## Length of service
+
+- **Last period ended:** 31 May 2021
+- **Periods:** 5 December 2011 to 31 May 2021 (Nationalrat; S)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: S (5 December 2011 to 31 May 2021).
+
+Party spells, as the source dates them: SP (5 December 2011 to 31 May 2021).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: S (first 2 December 2019, last 31 May 2021).
+
+## Votes on our ground (217)
+
+Recorded positions (217): “Ja” 134, “Nein” 65, “Nicht teilgenommen” 17, “Entschuldigt” 1.
+By area (every vote): abortion: “Ja” 2; assisted dying: “Ja” 1; gender medicine and children: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 6, “Nein” 1; sex-based rights: “Ja” 11, “Nein” 5, “Nicht teilgenommen” 3; parental rights and education: “Ja” 3; free speech and civil liberties: “Entschuldigt” 1, “Ja” 1; religious freedom: “Ja” 7, “Nein” 2, “Entschuldigt” 1; marriage and family: “Ja” 102, “Nein” 57; prostitution and trafficking: “Ja” 2; organ donation: “Nicht teilgenommen” 13, “Ja” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 199 vote(s): with their party's majority 199, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 31 May 2021 | Ja | S (at the vote) | [Annahme der Motion; on: Individualbesteuerung endlich auch in der Schweiz einführen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193630) · bill's areas | marriage and family |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: Homo mensura. Der Mann, das Mass in Forschung und Medizin?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193577) · bill's areas | gender medicine and children |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204452) · bill's areas | sex-based rights |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Annahme der Motion; on: 24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204451) · bill's areas | sex-based rights |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 2; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Gesamtabstimmung; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 18 Abs. 1 Bst. d; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 10a Abs. 7; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 10a Abs. 6; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 10 Abs. 1; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 8b Sachüberschrift; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 8 Abs. 5; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 8 Abs. 3; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 8 Abs. 3; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 8 Abs. 2 (gilt auch für Art. 8abis, Art. 8b Abs. 1, 3 und 4, Art. 10a Abs. 1 2. Teilsatz und Art. 61 Abs. 2 Bst. a); on: Organspende f…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Art. 7a (gilt auch für Art. 10a Abs. 5 Bst. c); on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 5 May 2021 | Nicht teilgenommen | S (at the vote) | [Eintreten; on: Organspende fördern - Leben retten. Volksinitiative. Transplantationsgesetz. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200090) | organ donation, tier 1 |
+| 19 Mar 2021 | Ja | S (at the vote) | [Schlussabstimmung; on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) · bill's areas | marriage and family |
+| 19 Mar 2021 | Ja | S (at the vote) | [Schlussabstimmung; on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) | marriage and family, tier 2 |
+| 18 Mar 2021 | Ja | S (at the vote) | [Dringlichkeitsklausel; on: Covid-19-Gesetz. Änderung und Zusatzkredit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210016) · bill's areas | marriage and family |
+
+197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (14)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Dec 2020 | [Keine Besteuerung von Entschädigungen, die infolge einer Diskriminierung oder einer missbräuchlichen Kündigung empfangen wurden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204614) | 20.4614 | submitted by | sex-based rights |
+| 8 Dec 2020 | [Gibt es bald konkrete Massnahmen für den Kampf gegen sexistische und sexuelle Übergriffe?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204422) | 20.4422 | submitted by | sex-based rights, free speech and civil liberties |
+| 25 Sep 2020 | [Verlässliche Daten zur häuslichen Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204229) | 20.4229 | submitted by | sex-based rights |
+| 24 Sep 2020 | [Recht auf Schwangerschaftsabbruch. Eine bevormundende Gesetzgebung ändern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204140) | 20.4140 | submitted by | abortion |
+| 19 Jun 2020 | [Norm gegen die Homophobie. Bemühungen fortsetzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203903) | 20.3903 | submitted by | sex-based rights |
+| 19 Jun 2020 | [Elternurlaub. Die Zukunft unserer Familienpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203873) | 20.3873 | submitted by | marriage and family |
+| 3 Jun 2020 | [65 Millionen Franken für die familienergänzende Kinderbetreuung. Nur für die Deutschschweiz?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20205305) | 20.5305 | submitted by | marriage and family |
+| 20 Dec 2019 | [Nationaler Berichterstatter oder nationale Berichterstatterin zur Bekämpfung des Menschenhandels](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194589) | 19.4589 | submitted by | prostitution and trafficking |
+| 20 Dec 2019 | [Menschenhandel. Bilanz und zukünftige Strategie](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194588) | 19.4588 | submitted by | prostitution and trafficking |
+| 10 Dec 2019 | [Strafrechtliches Instrumentarium gegen häusliche Gewalt verstärken](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194418) | 19.4418 | submitted by | sex-based rights |
+| 10 Dec 2019 | [Aktionsplan gegen häusliche Gewalt und Gewalt gegen Frauen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20194417) | 19.4417 | submitted by | sex-based rights, prostitution and trafficking |
+| 19 Jun 2019 | [Gleicher Lohn für Frau und Mann. Ein griffiges Gesetz für die Mehrheit der Arbeitnehmenden tut not!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190453) | 19.453 | submitted by | sex-based rights |
+| 19 Jun 2019 | [Schwarze Liste für Unternehmen, die sich nicht an die Lohngleichheit von Frau und Mann halten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190452) | 19.452 | submitted by | sex-based rights |
+| 21 Mar 2019 | [Förderung des Zugangs zu Verhütungsmitteln für junge Menschen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193197) | 19.3197 | submitted by | abortion |
+
+## Notes
+
+- Party: Party is the member's party; the vote record names the parliamentary group (Fraktion) at each vote, which is what each vote line shows.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

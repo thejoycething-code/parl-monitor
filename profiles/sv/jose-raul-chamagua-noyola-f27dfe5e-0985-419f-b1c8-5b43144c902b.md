@@ -1,6 +1,6 @@
 # José Raúl Chamagua Noyola
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** NI; latest seen in the member list
 - **Constituency or region:** Sonsonate
@@ -9,17 +9,19 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 15 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 14 October 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 15 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 4 November 2026).
 
-## Votes on our ground (20)
+## Votes on our ground (45)
 
-Recorded positions (20): “SI” 20.
-By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 16; marriage and family: “SI” 2.
+Recorded positions (45): “SI” 44, “No Votado” 1.
+By area (every vote): abortion: “SI” 2; assisted dying: “SI” 4; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 30, “No Votado” 1; religious freedom: “SI” 2; marriage and family: “SI” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #269 FAVORABLE: a la solicitud del ministro de Hacienda, en el sentido se apruebe…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2A187655-09C6-481D-A56C-40343FBE9B3E.pdf) | abortion, tier 2 |
 | 9 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |
@@ -39,7 +41,8 @@ Every vote:
 | 24 Feb 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1B80455A-A907-4560-94D0-83D51A6C3EFB.pdf) | free speech and civil liberties, tier 2 |
 | 23 Dec 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6C87D735-74B2-4E4B-B05E-37A6175DD8DE.pdf) | free speech and civil liberties, tier 2 |
 | 23 Dec 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/137FD4A8-5475-497F-B000-BC7907F2EB83.pdf) | free speech and civil liberties, tier 2 |
-| 18 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
+
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

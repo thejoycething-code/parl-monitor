@@ -35,13 +35,13 @@ Family & Education
 
 What: Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-15). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 88 with us, 71 against, 24 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ) (XXVIII/A/1120)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: ? (2026-10-15)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+- 5CA summary: 88 with us, 71 against, 24 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Abgeordneten).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 56; allies (++): 56; firm opponents (--): 71, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Nationalrat (Abgeordneten).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+1. **Vote arithmetic:** 88 with us, 71 against, 24 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Nationalrat): ++ x56  + x32  0 x24  - x0  -- x71. Targets (Y): 56. The sheet is beside this file: at-mehr-transparenz-bei-der-schulischen-sexualerzie-xxviii-a-1120-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -162,10 +163,12 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the AT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XXVIII/A/1120`, https://www.parlament.gv.at/gegenstand/XXVIII/A/1120, areas 6 (parental rights and education).
 - Store takeaway: Motion for a resolution (Entschließungsantrag), 1120/A(E); in progress (stage 3 of 5)
+- Session judge: The FPÖ wants more transparency in school sex education, which is directly about parents' right to know what children are taught. A friendly motion worth featuring and tracking through committee.
 - Key dates: introduced 2026-10-15; last recorded event 2026-10-15; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XXVIII/A/1120`. Add a `bill_directions` line (direction with/against, why) to config/at_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc at --confirm-direction XXVIII/A/1120 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: NR parental rights and education, from CONFIRMED readings only. Readings for area 6: 1 signed, 5 unsigned; 5 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -173,3 +176,6 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

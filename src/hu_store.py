@@ -212,13 +212,133 @@ SCHEMA = (
         loaded_at    TEXT,
         counts       TEXT                -- JSON {members, papers, divisions, positions}
     )""",
+    # The W-API (20 October 2026, tools/hu_rollcalls.py): a paper's events, as
+    # the iromany service lists them, rewritten whole at each read.
+    """CREATE TABLE IF NOT EXISTS hu_paper_events (
+        paper_key    TEXT NOT NULL,      -- a hu_papers key
+        seq          INTEGER NOT NULL,   -- the event's place in the record's list
+        date         TEXT,
+        description  TEXT,               -- the record's words: 'általános vita megkezdve'
+        related      TEXT,               -- the committee or body it names
+        note         TEXT,
+        speech       TEXT,               -- '15/169': sitting day / speech number
+        source       TEXT NOT NULL,
+        as_of        TEXT,
+        PRIMARY KEY (paper_key, seq)
+    ) WITHOUT ROWID""",
+    # The sitting days of the term (the ulesnap service).
+    """CREATE TABLE IF NOT EXISTS hu_sittings (
+        date         TEXT PRIMARY KEY,   -- '2026-10-19'
+        day_no       INTEGER,            -- the term's sitting-day number (ulnap)
+        weekday      TEXT,               -- 'hétfő', verbatim
+        session      TEXT,               -- '2026. őszi'
+        kind         TEXT,               -- 'Rendes', 'Rendkívüli'
+        note         TEXT,
+        votes_read   TEXT,               -- when its votes (szavazasok) were last read
+        source       TEXT NOT NULL,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    # Every mandate of every term (20 October 2026, the earlier-terms fill,
+    # tools/hu_rollcalls.py step 1b): the kepviselo record's valasztasok, one
+    # row a mandate, rewritten whole for a member at each read of their record.
+    """CREATE TABLE IF NOT EXISTS hu_mandates (
+        member_id    TEXT NOT NULL,      -- a hu_members key (p_azon)
+        ciklus       TEXT NOT NULL,      -- the record's term: '2022-2026', '2026-'
+        start        TEXT NOT NULL,      -- mandatum_kezdete, ISO; '' when the record gives none
+        term         INTEGER,            -- the House's number for it: 42 (src/hu_wapi.TERM_NUMBERS)
+        end          TEXT,               -- mandatum_vege; NULL while sitting
+        elected_on   TEXT,               -- megvalasztas_napja: the election (or list) day
+        district     TEXT,               -- valasztokerulet, verbatim: 'Vas 2. OEVK', 'Országos lista'
+        kind         TEXT,               -- 'egyeni', 'teruleti_lista', 'orszagos_lista',
+                                         -- 'nemzetisegi_lista'; NULL when the name says neither
+        source       TEXT NOT NULL,
+        as_of        TEXT,
+        PRIMARY KEY (member_id, ciklus, start)
+    ) WITHOUT ROWID""",
+    # The parliamentary group for each dated stretch of each term (the same
+    # record's kepvcsop-tagsagok): the group at the vote for any day since 1990.
+    """CREATE TABLE IF NOT EXISTS hu_group_spells (
+        member_id    TEXT NOT NULL,
+        ciklus       TEXT NOT NULL,
+        grp          TEXT NOT NULL,      -- kepvcsop, verbatim: 'Fidesz', 'független'
+        start        TEXT NOT NULL,      -- tol_datum, ISO; '' when the record gives none
+        term         INTEGER,
+        end          TEXT,               -- ig_datum; NULL while it lasts
+        source       TEXT NOT NULL,
+        as_of        TEXT,
+        PRIMARY KEY (member_id, ciklus, start, grp)
+    ) WITHOUT ROWID""",
+    # The committees and sub-committees of the term (21 October 2026, UK-parity
+    # package 7, tools/hu_rollcalls.py step 4b: the W-API's bizottsagok and
+    # bizottsag). The seats themselves go to the shared mi_groups table
+    # (src/member_intel.py, source 'hu-bizottsagok'), which the profiles read.
+    """CREATE TABLE IF NOT EXISTS hu_committees (
+        committee_id TEXT PRIMARY KEY,   -- the W-API's id: '002J'
+        name         TEXT NOT NULL,      -- verbatim
+        kind         TEXT,               -- tipus, verbatim: 'állandó', 'vizsgáló', 'Albizottság'
+        parent_id    TEXT,               -- a sub-committee's committee
+        created      TEXT,               -- letrehozas, ISO
+        seats        INTEGER,            -- chair, vice-chairs and members listed
+        next_meeting TEXT,               -- the invitation's date as last read, ISO
+        source       TEXT NOT NULL,
+        first_seen   TEXT,
+        last_seen    TEXT                -- the run that last listed it
+    )""",
+    # Every meeting invitation the API has shown (it shows only the next one):
+    # the agenda's committee points (src/agendas/hu.py).
+    """CREATE TABLE IF NOT EXISTS hu_committee_meetings (
+        committee_id TEXT NOT NULL,
+        date         TEXT NOT NULL,      -- ISO
+        time         TEXT NOT NULL,      -- '14:00'; '' when the record gives none
+        name         TEXT,               -- the committee's name when seen
+        url          TEXT,               -- the invitation's page on parlament.hu
+        source       TEXT NOT NULL,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (committee_id, date, time)
+    ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS hu_divisions_date ON hu_divisions (date)",
     "CREATE INDEX IF NOT EXISTS hu_divisions_paper ON hu_divisions (paper_key)",
     "CREATE INDEX IF NOT EXISTS hu_papers_submitted ON hu_papers (submitted_on)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py hu.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("hu")
+
 TABLES = ("hu_gazette_issues", "hu_gazette_entries", "hu_members", "hu_papers",
-          "hu_divisions", "hu_votes", "hu_sources")
+          "hu_divisions", "hu_votes", "hu_sources", "hu_paper_events", "hu_sittings",
+          "hu_mandates", "hu_group_spells", "hu_committees", "hu_committee_meetings",
+          "hu_rulings")
+
+# Columns added after a table was first created (the W-API, 20 October 2026):
+# ensure_schema adds the ones a store lacks.
+ADDED_COLUMNS = (
+    ("hu_papers", "status_kind", "TEXT"),       # iromanyok: 'folyamatban', 'lezárt', verbatim
+    ("hu_papers", "page_url", "TEXT"),          # the paper's page on parlament.hu
+    ("hu_papers", "details_at", "TEXT"),        # when its iromany record was last read
+    ("hu_papers", "last_sub", "INTEGER"),       # the highest sub-document number it lists
+    ("hu_divisions", "note", "TEXT"),           # Megjegyzés: whom an election vote elected
+    ("hu_divisions", "motion_by", "TEXT"),      # JSON: the motion's submitters, verbatim
+    ("hu_divisions", "positions_read", "INTEGER"),  # 1 once szavazas was read
+    ("hu_members", "image_url", "TEXT"),
+    # When the member's kepviselo record (every term's mandates) was last
+    # read, and what it gave (20 October 2026): tools/hu_rollcalls.mandates_queue.
+    ("hu_members", "mandates_read", "TEXT"),
+    ("hu_members", "mandates_found", "INTEGER"),
+    # The invitation as the public pages give it (15 November 2026,
+    # tools/hu_felicitas.py invitations_step): its id, the room, the agenda
+    # (JSON list of the items, verbatim), the time's footnote, and the day a
+    # listed invitation was no longer listed (withdrawn; the agenda skips it).
+    ("hu_committee_meetings", "invitation_id", "TEXT"),
+    ("hu_committee_meetings", "place", "TEXT"),
+    ("hu_committee_meetings", "agenda", "TEXT"),
+    ("hu_committee_meetings", "note", "TEXT"),
+    ("hu_committee_meetings", "withdrawn", "TEXT"),
+)
 
 # The six positions the record carries, plus an excused absence (igazoltan
 # távol), which karzat also records; abstention is a political act here.
@@ -243,6 +363,148 @@ KARZAT_ATTRIBUTION = ("Votes, papers and members before the parliament's own fee
 
 def is_karzat(source):
     return bool(source) and str(source).startswith(KARZAT + "@")
+
+
+# THE W-API (20 October 2026, tools/hu_rollcalls.py, src/hu_wapi.py): the
+# House's own record, read with the token the Office issued (HU1). Its rows
+# carry source = 'wapi' and win over karzat's: a W-API upsert overwrites a
+# karzat row, keeping only what the API does not give (a member's mandate
+# dates, a paper's Act number), and karzat's loader never touches a W-API row.
+WAPI = "wapi"
+WAPI_NAME = "the Országgyűlés's W-API (www.parlament.hu/cgi-bin/web-api-pub/)"
+
+
+def is_wapi(source):
+    return source == WAPI
+
+# The W-API's words for a member's position (szavazas, by name), measured on
+# 20 October 2026, and the store's (POSITIONS above, karzat's codes).
+WAPI_POSITIONS = {"igen": "igen", "nem": "nem", "tart.": "tartozkodott",
+                  "tartózkodik": "tartozkodott", "tartózkodott": "tartozkodott",
+                  "tartózkodás": "tartozkodott",
+                  "jelen, nem szav.": "jelen_nem_szavazott",
+                  "jelen, nem szavazott": "jelen_nem_szavazott", "nem szav.": "nem_szavazott",
+                  "nem szavazott": "nem_szavazott",
+                  "előre bejelentett hiányzó": "bejelentett_hianyzo",
+                  "ig.távol": "igazoltan_tavol", "igazoltan távol": "igazoltan_tavol"}
+
+
+def wapi_position(word):
+    """The store's position for the record's word; an unknown word is kept
+    verbatim (and reported by the collector), never guessed."""
+    w = " ".join((word or "").split()).lower()
+    return WAPI_POSITIONS.get(w, word)
+
+
+# Szavazási mód (the vote's mode) -> (majority, secret, kind). Measured on the
+# term's 431 votes to 19 October 2026; an unknown mode keeps majority None.
+MODES = {
+    "Listás": ("egyszeru", 0, "dontes"),
+    "Listás az összes képviselő felével": ("abszolut", 0, "dontes"),
+    "Listás a jelenlevők 2/3-ával": ("ketharmad_jelenlevo", 0, "dontes"),
+    "Listás az összes képviselő 2/3-ával": ("ketharmad_osszes", 0, "dontes"),
+    "Listás a jelenlevők 4/5-ével": ("negyotod_jelenlevo", 0, "dontes"),
+    "Listás az összes képviselő 4/5-ével": ("negyotod_osszes", 0, "dontes"),
+    "Titkos": ("egyszeru", 1, "dontes"),
+    "Titkos az összes képviselő 2/3-ával": ("ketharmad_osszes", 1, "dontes"),
+    "Titkos az összes képviselő felével": ("abszolut", 1, "dontes"),
+    "Jelenlét megállapítás": (None, 0, "jelenlet"),
+}
+
+
+def mode_of(mode):
+    """(majority, secret, kind) from the record's Szavazási mód."""
+    m = " ".join((mode or "").split())
+    if m in MODES:
+        return MODES[m]
+    secret = 1 if m.lower().startswith("titkos") else 0
+    return None, secret, "jelenlet" if "jelenlét" in m.lower() else "dontes"
+
+
+def passed_of(result):
+    r = (result or "").strip().lower()
+    if r.startswith("elfogad"):
+        return 1
+    if r.startswith("elutas") or r.startswith("elvet"):
+        return 0
+    return None
+
+
+# --- classification (shared by the karzat loader and the W-API collector) ----
+
+TAXONOMY = os.path.join(ROOT, "config", "taxonomy-hu.yaml")
+INTERPELLATION_ANSWER = "interpellációs választ"   # "... az interpellációs választ elfogadta"
+
+
+def load_taxonomy(path=None):
+    from src import filter as filt
+    return filt.load_taxonomy(path or TAXONOMY, country="hu")
+
+
+def is_amendment(title):
+    return bool(AMENDMENT.search(norm(title)))
+
+
+def classify_title(tax, title):
+    """(areas, terms, tier) from a Hungarian title alone."""
+    from src import filter as filt
+    res = filt.filter_item(tax, filt.Watchlist(entities=[], bill_titles=[], act_shorts=[]),
+                           title or "")
+    return sorted(set(res.issue_areas or [])), list(res.matched_terms or []), res.tier
+
+
+def classify_paper(tax, wl, key, title):
+    """(areas, terms, tier, rule, watched): the title, HU4, the watchlist by key."""
+    areas, terms, tier = classify_title(tax, title)
+    rule = "HU4" if is_amendment(title) else None
+    entry = wl.get(key)
+    watched = entry is not None
+    if watched:
+        areas = sorted(set(areas) | {int(a) for a in (entry.get("areas") or [])})
+        tier = tier or 2
+    return areas, terms, tier, rule, watched
+
+
+def classify_division(tax, wl, paper_key, title, motion_kind, outcome):
+    """A vote takes its paper's classification; HU4 for an amendment to the
+    Fundamental Law, HU5 for a vote on an interpellation answer."""
+    areas, terms, tier, rule, watched = classify_paper(tax, wl, paper_key, title)
+    if rule is None and (motion_kind == "I" or INTERPELLATION_ANSWER in (outcome or "")):
+        rule = "HU5"
+    return areas, terms, tier, rule, watched
+
+
+def paper_of(motion, by_izon):
+    """The paper key a motion names: 'T/324' as it is, '324/14' by izon."""
+    m = MOTION.match(norm(motion))
+    if not m:
+        return None
+    letter, izon, _ = m.groups()
+    if letter:
+        return "{0}/{1}".format(letter, izon)
+    return by_izon.get(izon)
+
+
+def motion_kind(motion):
+    """karzat's convention, kept so both sources read alike: the paper's
+    letter for a motion that is the paper itself ('T/324' -> 'T', 'I/49' ->
+    'I'), 'amendment' for a sub-document ('324/14', '324/5': an amendment,
+    a summary amendment or the consolidated text; the outcome says which),
+    None when there is no motion."""
+    m = MOTION.match(norm(motion))
+    if not m:
+        return None
+    letter, _, sub = m.groups()
+    if letter:
+        return letter
+    return "amendment" if sub else None
+
+
+def is_amendment_vote(outcome):
+    """A vote on an amendment's own text: the outcome names a 'módosító
+    javaslat' (an MP's maintained amendment, a summary amendment, an
+    out-of-scope amendment, an amendment before the final vote)."""
+    return "módosító" in (outcome or "")
 
 TYPE_NAMES = {
     "act": "Act",
@@ -273,6 +535,10 @@ MOTION = re.compile(r"^(?:([A-Z])/)?(\d+)(?:/(\d+))?$")
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    for table, col, kind in ADDED_COLUMNS:
+        have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
+        if col not in have:
+            conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, col, kind))
     conn.commit()
     return conn
 

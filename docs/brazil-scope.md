@@ -616,3 +616,263 @@ Reader: `src/gov_doc_sources/br.py`, tests `tests/test_gov_docs_br.py`, fixtures
 **Measured, live run 16 October 2026** (scratch store; the laptop store held no `bp` rows, so the petitions step's `bp` source was run into the scratch store first): legislation 151 listed in the window, 3 on our ground, all area 14 (gambling); Brasil Participativo 61 listed, 0 on our ground. About 30 s.
 
 **Examples (on our ground)**: Medida Provisória nº 1.394 de 25/09/2026, "Proíbe a exploração, a oferta, a intermediação e a publicidade de loterias de apostas de quota fixa..." (law, Presidência da República); Decreto nº 13.128 de 28/09/2026, the committee policing illegal fixed-odds betting (regulation); Lei nº 15.480 de 30/07/2026 (law; betting receipts for the Federal Police fund).
+
+## Amendment text: what an emenda vote is ON (19 October 2026, branch `amendtext-latam`)
+
+The country amendment-text design (`src/amendtext.py`, `tools/amendment_text.py`;
+see docs/country-parity-handover.md, "What a vote is ON") extended to Brazil,
+the first Latin American reader: `src/amendtext_br.py`, a step of
+`jobs/br-weekly.sh` after the collector (the GitHub backup runs the same
+script), `tools/amendment_text.py --cc br`.
+
+**What it reads.** A Câmara vote whose description names an emenda ("Rejeitada
+a Emenda de Plenário nº 85") or is a destaque ("Mantido o texto.", "Rejeitado o
+Destaque."), and a Senate vote on "Emenda nº N" to the bill it is recorded
+under. The link is by the chambers' own identifiers only: the votação detail
+(`/api/v2/votacoes/<id>`: the chair's opening words, `descUltimaAberturaVotacao`,
+and `objetosPossiveis`, the proposições that could be put at that sitting) gives
+the one EMP / EMC / EMA / EMS of that number, whose `urlInteiroTeor` PDF is read;
+a Câmara vote on an emenda to a medida provisória falls back to the Congress's
+emendas in the Senate's record of the MPV; a Senate vote uses
+`/dadosabertos/processo/emenda?codigoMateria=` (the code stored on the bill, or
+`/processo?sigla&numero&ano`). A destaque keeps the chair's words as a text,
+whose purpose is only what they quote ("da expressão "..."").
+
+**Not read** (whole texts or blocks, read with the bill): Subemenda Substitutiva
+Global, Substitutivo, a Senate "Emenda nº N (Substitutivo)", "Emendas ...
+ressalvados os destaques", Proposta de Emenda à Constituição votes.
+
+**Purpose for the ledger gate:** the emenda's operative words, from its LAST
+heading before the JUSTIFICAÇÃO (a Câmara paper prints a cover with the bill's
+ementa first), 350 characters, plus the JUSTIFICAÇÃO's opening, 300 (the
+Spanish reader's rule). Taxonomy-pt for `br`, the collector's own.
+
+**Measured live on the scratch store (sha 6875186d5594, 19 October 2026).**
+357 stored votes named a text at first; after excluding the substitutes and a
+request that only cited an emenda, 332: 302 Câmara (about 110 emenda votes,
+193 destaques) and 30 Senate. All were fetched in one 16-minute run (the
+Câmara's API answers slowly: about 3 s a vote, handshake timeouts retried):
+**320 read, 12 gaps**, every gap a real one: Emendas do Senado Federal voted in
+the Câmara (EMS are not among the Câmara's objects and the Senate's own list
+numbers its amendments differently), "Emenda nº N" with no kind and no match,
+and a committee emenda to an MPV whose number appears twice in the Congress's
+list. Of the 133 emendas read, 122 have a purpose; of the 193 destaques, 42
+quote words. No paper was image-only.
+
+**Result: 24 matched in the text, 3 passed the gate, none gained an area it
+lacked** (Senate emendas 139 and 147 and Câmara EMP 34 to PL 3626/2023, the
+betting law, already area 14). Brazil's nominal emenda votes in this
+legislature are mostly fiscal, and the bill already lends the area where an
+emenda is on our ground. The 21 gated to review only include the honest
+borderline cases the gate is for: EMP 1 to PL 6256/2019 (simple language in
+public administration, 2023-12-05) bans "new forms of gender inflection" in
+its operative words and names "linguagem neutra" only deep in the
+justification, so it stays review only; "censura" in EMP 1 to PRC 86/2025 is
+the Chamber's disciplinary "censura escrita"; "inseminação artificial" in EMP
+7 to PL 5809/2025 is cattle husbandry. `tools/amendment_text.py --cc br
+--report` lists them.
+
+**Cost each week:** the new votes only (a vote is read once; gaps are retried),
+within 300 s. The backlog: run `jobs/amendtext-backfill.sh` once with
+`AMENDTEXT_CC=br` (about 16 minutes).
+
+## Amendment text, the other Latam parliaments (19 October 2026)
+
+Measured on the same store, for every Latam country whose roll calls are
+stored (Bolivia, Honduras and Panama store none):
+
+| Country | Votes naming a separate text | Legitimate machine-readable source of it? |
+|---|---|---|
+| Chile | Cámara indicaciones (about 1,400 votes) already carry the indicación's own words in the open data (`cl_divisions.text`), and the collector matches them. 544 Proyectos de Resolución and 56 Proyectos de Acuerdo carry only their number | **Read since 20 October 2026, by the legitimate alternative route.** www.camara.cl refuses us (Cloudflare) and opendata.camara.cl has no resolutions, but the BCN's session diaries (datos.bcn.cl SPARQL) read each one's title in full: `src/amendtext_cl.py`, docs/chile-scope.md, "Resolutions and agreements". 476 read, 4 newly flagged |
+| Guatemala | 610 of 2,667 votes are "APROBACIÓN DE ENMIENDA POR ADICIÓN ..." | **Gap.** The Congreso publishes no amendment documents; the only record is the session diary, a PDF (robots.txt disallows *.pdf) on a host that refuses the laptop (Incapsula). Re-probed 20 October 2026: no other official copy; a request to the Unidad de Información Pública is drafted (docs/guatemala-scope.md) |
+| Dominican Republic | 182 "modificaciones, leídas por Secretaría, propuestas por los diputados ..." | **Built 20 October 2026** (branch `gaps-latam`, `src/amendtext_do.py`): the sitting's acta in the SIL prints the modifications read out before each "Votación NNN"; linked by the session id and the vote number, tallies checked. Actas come two to nine months late (docs/country-parity-handover.md, "Latin American gaps") |
+| Mexico | "en lo particular los artículos reservados": the reservas are named by no number | **Built 20 October 2026, GitHub side, unmeasured** (branch `gaps-latam`, `tools/mx_reservas.py`): the Gaceta's Proyecto de Acta narrates each reserva and the reserved-articles vote with its counts; tied by date and tally (docs/mexico-scope.md) |
+| Argentina | Senate "EN PARTICULAR" votes on a Título or Artículo of the bill | Not an amendment: the bill's own words, which the bill's classification already reads |
+| Peru | about 25 of 51 votes are on mociones (admission, texto sustitutorio) | Not built: the vote's subject is the motion's own summary ("QUE PROPONE CONFORMAR LA COMISIÓN ...") |
+| Colombia, Ecuador, El Salvador, Uruguay | Colombia's questions name only the bill; Ecuador's `proposal` already describes the motion or resolution in its own words; El Salvador's votes are on dictámenes and piezas already linked; Uruguay's Diario votes carry no member positions | Nothing to read |
+
+## Constituencies page, 29 October 2026 (branch `br-constituencies`)
+
+`/br/constituencies.html` and `/br/constituencies/<uf>.html`, the UK's
+Constituencies page (src/constituencies.py) for the federal edition, as
+Canada's (#514) and Australia's (#524): the same styles, hemicycle, side
+panel, table and seat-page chart, drawn by `src/br_constituencies.py` and
+linked in the sidebar wherever the file exists (`country_site._has`). Chris
+asked on 29 October 2026 to "fill all gaps we can".
+
+**The state is the constituency.** The 513 federal deputies are elected by
+open-list proportional representation, each of the 27 federative units one
+constituency of 8 to 70 seats (Constitution art. 45, Lei Complementar
+78/1993). So a state's history is seats per party at each election and the
+deputies elected, never a single member's seat: both pages say so. The
+senators, the governor and the President's result in the state are majority
+races, shown with every candidate (both rounds where there was a second).
+
+**Boundaries** `data/geo/br-uf.geojson` (219 KB, 27 states), from the IBGE's
+Malha Municipal 2024 state file (geoftp.ibge.gov.br/organizacao_do_territorio/
+malhas_territoriais/malhas_municipais/municipio_2024/Brasil/BR_UF_2024.zip,
+14.7 MB, SIRGAS 2000 degrees; robots.txt a 404), by `tools/fetch_boundaries.py
+--br`: the pure-Python reader, sinusoidal metres, the topology-aware
+simplification at 1,200 m. Run by hand from the Mini (through robots_guard);
+the result is byte-identical to the offline `--br-zip` run.
+
+**Collector** `tools/pull_br_seat_results.py` (logic in
+`src/br_seat_results.py`, the TSE files' shape in `src/br_tse.py`), a step of
+the Brazil weekly after the debate packs. Three zips a year from
+cdn.tse.jus.br (robots.txt a 404), 2.5 s apart, not archived, each read into
+memory and its all-states CSV streamed:
+
+| File | 2026 (measured from the Mini, 29 October 2026) | Used for |
+|---|---|---|
+| consulta_cand | 3 MB | the outcome (ELEITO POR QP / POR MÉDIA, SUPLENTE, 2º TURNO), federation |
+| votacao_partido_munzona | 23 MB | each party's nominal and list votes for federal deputy |
+| votacao_candidato_munzona | 455 MB (6.4 GB of CSV) | each candidate's votes |
+
+summed over every municipality and zone into `br_seat_results` (every
+candidate for President, governor and senator; the elected federal deputies
+only), `br_seat_parties` (votes, share and seats per party and state) and
+`br_seat_events` (one row a year read). Only the ballot name, party,
+federation, office, state, votes and outcome are kept: never the CPF, title,
+birth date, e-mail or the rest of consulta_cand.
+
+**Counts** (one-off on the Mini into a scratch store): 2026 1,399 result rows
+and 611 party rows; 2022 1,327 and 725; 2018 1,461 and 877; 513 federal
+deputies each year, the seat sums per state matching LC 78/1993 (SP 70 ... the
+eight-seat states). Seats 2026: PL 121, PT 70, União 46, PSD 43,
+Republicanos 41, PP 41, MDB 36, Podemos 27. 2022 reads PL 98 (99 on election
+night): the TSE's current file, as later rulings left it. 2018: PT 56, PSL 52.
+
+**Cost.** The first run reads three years: 5 min 21 s, 1.15 GB of memory at
+most, about 1.5 GB downloaded. 2018 and 2022 are then never read again; 2026
+is re-read every run until `SETTLE` (5 January 2027, the President's
+inauguration under EC 111/2021, after the diplomas by 19 December), because
+the TSE rewrites its files as candidacies are judged: about 480 MB and 105 s
+a run until then, nothing after. A refused or unreadable file is a `[gap]`
+(feed `br-seat-results`) that keeps the year's rows (exit 3, never the
+run's); a year whose files elect fewer than 500 deputies is stored and a gap.
+Data health watches `br_seat_events` (re-stamped every run the step
+completes); the results tables are exempt (quiet between elections).
+`jobs/deploy-tracker.sh` runs it `--if-empty`.
+
+**The pages.** Index: region tabs (Brazil, Norte, Nordeste, Centro-Oeste,
+Sudeste, Sul), the map coloured by the party with the most federal deputies
+elected in each state (ties marked) or by the governor's party, the 513
+seats by party, a panel per state (seats by party, most-voted deputies,
+governor, senators, President in the state, the largest party at each
+election) and a sortable table. State page: federal-deputy vote share by
+party since 2018 (the UK chart), seats per party at each election, the
+deputies elected in 2026 by votes, the party votes, and the governor,
+Senate and President races. Parties show under the sigla of their day (PSL
+and DEM in 2018; 'PC do B' and 'PCDOB' are one party), merged and renamed
+parties footnoted (src/br_parties.FORMER). An elected deputy links to their
+profile where one sitting Câmara member of that state has the same name
+(274 of 513 on the 24 October laptop store; never guessed). The 2026
+deputies take their seats on 1 February 2027. About 65 KB for the index and
+70-90 KB a state page (2 MB in all). Not used: resultados.tse.jus.br (down
+since the 24-25 October outage), the TSE portal's /api/.
+
+## Elections page, 29 October 2026 (branch `br-elections`)
+
+`/br/elections.html`, the UK's Elections page layout for the Brazil edition,
+as Canada's (#513) and Australia's (#523): drawn by
+`src/country_elections_page.py` (`br_page_html`), linked under Tools before
+5CA wherever the file exists (`country_site._has`). Chris asked on 29 October
+2026 to "fill all gaps we can".
+
+**Collector** `tools/pull_br_elections.py` (logic in `src/br_elections.py`,
+the TSE files' shape in `src/br_tse.py`), a step of the Brazil weekly
+(`jobs/br-weekly.sh`, after secondary legislation, at most five minutes).
+Three files a year from the TSE's CDN (robots.txt a 404), through
+`src/robots_guard` and the project's User-Agent, 2.5 s apart, not archived
+(the URL is the provenance; only aggregates are stored):
+
+| File (cdn.tse.jus.br/estatistica/sead/odsele/...) | 2026 size | What we keep | Table |
+|---|---|---|---|
+| consulta_cand_<year>.zip | 3 MB | each candidacy's ballot name, number, party, office, state and outcome (DS_SIT_TOT_TURNO); never CPF, title, birth date, e-mail, gender, race, education, occupation | seats counted into `br_election_results` |
+| votacao_partido_munzona_<year>.zip | 23 MB | votes per party, office, state and round, summed over municipalities and zones (the Chamber's: nominal plus list votes) | `br_election_results` |
+| detalhe_votacao_munzona_<year>.zip | 4 MB | electorate, turnout, abstentions, valid, blank and null votes per office, state and round | `br_election_totals` |
+
+Measured on the Mac Mini into a scratch store (29 October 2026): 2026, 2022
+and 2018 read in 35 s (102 MB), 5,006 result rows and 461 total rows; a
+second run reads 2026 only (30 MB, 12 s). The page is 73 KB. The 2026 files
+(rewritten 29 October) carry the second round of 25 October: the President
+and six governors (AC, AM, DF, ES, RN, TO). 513 federal deputies elected in
+each year; 54 senators in 2026, 27 in 2022, 53 in 2018 (Mato Grosso's
+second 2018 seat: Selma Arruda's mandate was annulled and the TSE's file no
+longer counts her elected).
+
+**Rules.** A past year is read once; the current cycle every run until
+`reread_until` in config/br_elections.yaml (2 January 2027: the diplomação
+plus two weeks), then once more, then never. A year's rows are replaced
+whole, only when all three files parsed and at least 400 federal deputies
+are elected in them (a truncated file is a `[gap]`, feed `br-elections`,
+and keeps the rows). Only the ordinary election is counted
+(CD_TIPO_ELEICAO 2): the 2022 files also carry a June 2026 supplementary
+election. A presidential or gubernatorial candidate's votes are their
+party's in votacao_partido (the ballot number is the party's; one candidate
+per party in a race); senators are stored by party (two seats a state in
+2026, so a party may run two). Data health watches `br_elections` (7 days,
+a week's grace); the results and totals are exempt (read once).
+
+**The page.** Coming up: the 2026 cycle's milestones still ahead (the
+diplomação, mid-December; the President on 5 January and governors on 6
+January 2027 under EC 111/2021; the 58th Legislature from 1 February 2027,
+CF art. 57), then the 2028 municipal (1 and 29 October) and 2030 general
+elections (6 and 27 October), worked out from the first-Sunday and
+last-Sunday rule (`br_tse.polling_days`). Congress has no by-elections
+(suplentes fill vacancies): the page says so. Recent results: the
+President's two rounds nationally and by state (and abroad), the Chamber's
+513 seats and the Senate's seats filled by party, each state's governor with
+the run-offs marked. At a glance: 2018, 2022, 2026.
+
+**For Chris: not read in the text this week.** www.planalto.gov.br reset
+our connection, the Câmara's LegIn answered 403, and www.tse.jus.br (with its
+2026 election calendar) answered 403 Access Denied, so the milestones are
+the rules as we know them, marked "check by hand" on the page
+(`checked: false` in the config): especially the diplomação date (not
+confirmed) and EC 111/2021's 5 and 6 January inaugurations. Not used:
+dadosabertos.tse.jus.br at run time (its dataset page was read once, by hand,
+for the file paths; /api/ and ?q= are disallowed, Crawl-delay 10),
+resultados.tse.jus.br (down, 503).
+
+## Ministers and departments page, 29 October 2026 (branch `br-ministers`)
+
+`/br/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, as Canada's (#512) and Australia's (#522): the same shell,
+drawn by `src/country_ministers_page.py` (`BUILDERS["br"]`), linked in the
+sidebar's Parliament & Government group wherever the file exists. Chris asked
+on 29 October 2026 to "fill all gaps we can".
+
+**Collector** `tools/pull_br_ministers.py` (logic in `src/br_ministers.py`), a
+step of the Brazil weekly (`jobs/br-weekly.sh`, after the court rulings). One
+request a run, through `src/robots_guard` and the project's User-Agent:
+
+| Request | What (measured from the Mini, 29 October 2026) | Table |
+|---|---|---|
+| www.gov.br/planalto/pt-br/conheca-a-presidencia/ministros-e-ministras/ministros-1 (robots.txt allows; 138 KB) | 38 posts, each a bold title and the holder's full civil name, in the Planalto's order: 5 ministers of the Presidency, the AGU and the CGU, 31 ministries; "Atualizado em 05/05/2026" | `br_gov_posts` |
+
+**No dates.** The page gives no date of appointment, so a holder first listed
+or no longer listed is dated by the weekly read ("the day our weekly read
+noticed"), as Canada's parliamentary secretaries; the first read is the
+baseline. The Diário Oficial da União would date them, but in.gov.br's
+robots.txt is `Disallow: /`: not used. Wikidata is not an approved source.
+
+**Members of Congress.** A minister is joined to `br_members` only when one
+person's parliamentary name fits the full civil name (its words in order,
+sharing the first or last name, Filho/Júnior/Neto aside): 'Alexandre Padilha'
+in 'Alexandre Rocha Santos Padilha'. The page then shows the party and state
+the Câmara or the Senate last listed, the profile link and photo. Two
+different names that fit are no match, never a guess.
+
+**Rules.** A refused, challenged or unreadable page (or one with under ten
+posts) is a `[gap]` (feed `br-ministers`) that keeps the stored rows and marks
+nobody gone; exit 3, never the run's. A read shorter than half the open posts
+last listed marks nobody gone either. Data health watches `br_gov_posts` (7
+days plus a week's grace).
+
+**The page.** Tabs: Presidency, Ministries (AGU and CGU first, as the Planalto
+orders them), Recent changes (120 days). Brazil has no shadow cabinet, and
+none is shown. The Câmara's and the Senate's government and opposition
+leaders are not in the store (the Câmara's `/legislaturas/{id}/lideres` would
+give them, with dates): a possible later tab, not built. The President and
+Vice-President are not on the Planalto's list and are not shown.

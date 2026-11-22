@@ -1,0 +1,306 @@
+"""Mexico's GitHub half widened (tools/mx_gaceta.py, src/agendas/mx.py; 23
+October 2026: Chris, 'Try everything here now'). No network.
+
+Fixtures (tests/fixtures/mx_gaceta/): day issues of the Gaceta Parlamentaria
+from the raw archive of the 21 October 2026 runner run (day-*.html, as
+fetched, ISO-8859-1), and Wayback copies of an orden del día (20251202-O),
+an Anexo III index (20251202-III), a group's proposiciones (20250423-III-2)
+and a SITL curricula (curricula-102, e-mail, telephone and birth date
+removed)."""
+
+import datetime
+import os
+import sqlite3
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import mx_gaceta as g  # noqa: E402
+from src import agenda, chamber_store as cs, mx_store  # noqa: E402
+from src.agendas import mx  # noqa: E402
+from src.http import FetchError  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "mx_gaceta")
+
+
+def page(name):
+    with open(os.path.join(FIX, name), "rb") as f:
+        return mx.decode(f.read())
+
+
+def raw(name):
+    with open(os.path.join(FIX, name), "rb") as f:
+        return f.read()
+
+
+class AgendaParsers(unittest.TestCase):
+    def test_day_issue_anexos(self):
+        got = mx.anexos(page("day-2026-10-13.html"))
+        codes = [c for c, _h, _t in got]
+        self.assertIn("O", codes)
+        self.assertIn("OV", codes)
+        self.assertIn("III", codes)
+        o = [x for x in got if x[0] == "O"][0]
+        self.assertEqual(o[1], "/Gaceta/66/2026/oct/20261013-O.html")
+        self.assertIn("martes 13 de octubre de 2026", o[2])
+
+    def test_convocatorias_are_dated_committee_points(self):
+        pts = mx.convocatorias(page("day-2026-10-13.html"), "2026-10-13", "U")
+        self.assertTrue(pts)
+        first = pts[0]
+        self.assertEqual(first["kind"], "committee")
+        self.assertEqual(first["date"], "2026-10-13")
+        self.assertEqual(first["time"], "10:00")
+        self.assertEqual(first["body"], "Comisión de Medio Ambiente y Recursos Naturales")
+        self.assertIn("Orden del Día", first["text"])
+        self.assertTrue(first["url"].endswith("#Convocatoria1"))
+        self.assertTrue(any(p["date"] == "2026-10-14" for p in pts))
+
+    def test_spanish_dates(self):
+        self.assertEqual(mx.spanish_date("el martes 13 de octubre", "2026-10-09"), "2026-10-13")
+        self.assertEqual(mx.spanish_date("el lunes 5 de enero", "2026-12-28"), "2027-01-05")
+        self.assertEqual(mx.spanish_date("martes 2 de diciembre de 2025"), "2025-12-02")
+        self.assertIsNone(mx.spanish_date("sin fecha"))
+
+    def test_orden_del_dia(self):
+        sitting, pts = mx.orden(page("20251202-O.html"), "U")
+        self.assertEqual(sitting, "2025-12-02")
+        kinds = {p["detail"] for p in pts}
+        self.assertIn("Minutas", kinds)
+        self.assertIn("Declaratoria de publicidad de dictámenes", kinds)
+        self.assertEqual(sum(1 for p in pts if p["detail"] == "Iniciativas"), 383)
+        self.assertNotIn("Actas de las sesiones anteriores", kinds)
+        mins = [p for p in pts if p["detail"] == "Minutas"]
+        self.assertTrue(mins[0]["title"].startswith("Con Proyecto de Decreto"))
+        self.assertNotIn("Turno a Comisión", mins[0]["title"])
+        self.assertEqual(mins[0]["status"], "Turno a Comisión")
+        # Numbers and the Gaceta date mark are not part of the words.
+        ini = [p for p in pts if p["detail"] == "Iniciativas"][0]
+        self.assertTrue(ini["title"].startswith("Que "), ini["title"][:40])
+        self.assertEqual(len({p["item_id"] for p in pts}), len(pts))
+
+    def test_fetch_walks_issues_and_keeps_them(self):
+        pages = {mx.day_url("2026-10-13"): raw("day-2026-10-13.html"),
+                 mx.BASE + "/Gaceta/66/2026/oct/20261013-O.html": raw("20251202-O.html")}
+
+        def get_bytes(url, feed, slug, **_):
+            if url in pages:
+                return pages[url]
+            if url.endswith("-OV.html"):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 500")
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        client = mock.Mock(get_bytes=get_bytes)
+        got = mx.fetch(client, "2026-10-13", 63, log=lambda *a: None)
+        self.assertIn("2026-10-13", mx.ISSUES)
+        self.assertEqual(len(mx.ISSUES), 1)
+        self.assertTrue(any(p["kind"] == "committee" for p in got.points))
+        self.assertTrue(any(p["kind"] == "plenary" for p in got.points))
+        self.assertEqual(len(got.gaps), 1)                 # the OV that answered 500
+        self.assertIn("OV", got.gaps[0])
+
+    def test_points_store_in_the_shared_table(self):
+        conn = sqlite3.connect(":memory:")
+        agenda.ensure_schema(conn)
+        pts = mx.convocatorias(page("day-2026-10-13.html"), "2026-10-13", "U")
+        got = agenda.classify(conn, mx, pts, agenda.taxonomies(
+            agenda.adapter_or_latam("mx")), agenda._empty_watchlist())
+        agenda.store(conn, "mx", got, "2026-10-13")
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM country_agenda WHERE cc='mx'")
+                         .fetchone()[0], len(pts))
+
+
+class Proposiciones(unittest.TestCase):
+    def test_group_page(self):
+        got = g.proposiciones(page("20250423-III-2.html"), "2025-04-23", "U")
+        self.assertEqual(len(got), 1)
+        p = got[0]
+        self.assertEqual(p["asker"], "Ma. Lorena García Jimeno Alcocer")
+        self.assertEqual(p["party"], "PAN")
+        self.assertTrue(p["title"].startswith("Con punto de acuerdo, por el que se exhorta"))
+        self.assertIn("Consideraciones", p["text"])
+        self.assertEqual(p["url"], "U#Proposicion1")
+
+    def test_index_lists_group_pages(self):
+        got = g.sub_pages(page("20251202-III.html"))
+        self.assertEqual([c for c, _h, _t in got], ["III-1", "III-2", "III-5", "III-6"])
+
+    def test_stored_on_ground_as_proposicion(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        issue = page("day-2026-10-13.html")
+        pages = {mx.BASE + "/Gaceta/66/2026/oct/20261013-III.html": raw("20251202-III.html")}
+        body = raw("20250423-III-2.html").replace(
+            b"derechos de ni", b"derechos de las personas por nacer y contra el aborto de ni", 1)
+
+        def get_bytes(url, feed, slug, **_):
+            if url in pages:
+                return pages[url]
+            if url.endswith("-III-2.html"):
+                return body
+            return raw("20250423-III-2.html").replace(b"Proposicion1", b"Nada1")
+        run = cs.Run("mx", conn, mock.Mock(), "2026-10-13", "2026-10-13",
+                     mock.Mock(exhausted=lambda: False), cs.load_taxonomies("mx"),
+                     log=lambda *a: None)
+        g.read_proposiciones(run, mock.Mock(get_bytes=get_bytes),
+                             {"2026-10-13": (mx.day_url("2026-10-13"), issue)})
+        rows = conn.execute("SELECT question_id, kind, asker, party, answered FROM mx_questions"
+                            ).fetchall()
+        self.assertEqual(len(rows), 1, rows)
+        self.assertEqual(rows[0][1:], ("proposicion", "Ma. Lorena García Jimeno Alcocer", "PAN",
+                                       "untracked"))
+        self.assertTrue(rows[0][0].startswith("66/prop/20251202-III-2#"))
+        reads = conn.execute("SELECT doc_id, feed, segments, matched FROM mx_record_reads"
+                             ).fetchall()
+        self.assertEqual(reads, [("prop/2026-10-13", "questions", 1, 1)])
+
+
+class Backlog(unittest.TestCase):
+    """The older issues' proposiciones (13 November 2026): newest first, each
+    day once, a day with no issue remembered, stopped by its own clock."""
+
+    def run_for(self, conn, today, exhausted=lambda: False):
+        return cs.Run("mx", conn, mock.Mock(), today, today, mock.Mock(exhausted=lambda: False),
+                      cs.load_taxonomies("mx"), log=lambda *a: None)
+
+    def test_reads_back_to_the_floor_once(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        today = "2026-10-30"
+        first = (datetime.date(2026, 10, 30) - datetime.timedelta(days=mx.LOOKBACK_DAYS + 1))
+        issue_day = (first - datetime.timedelta(days=1)).isoformat()
+        floor = (first - datetime.timedelta(days=3)).isoformat()
+        issue = raw("day-2026-10-13.html")
+        pages = {mx.day_url(issue_day): issue}
+        asked = []
+
+        def get_bytes(url, feed, slug, **_):
+            asked.append(url)
+            if url in pages:
+                return pages[url]
+            if "-III" in url:
+                return raw("20251202-III.html") if url.endswith("-III.html") else raw(
+                    "20250423-III-2.html")
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        client = mock.Mock(get_bytes=get_bytes)
+        run = self.run_for(conn, today)
+        n = g.read_backlog(run, client, mock.Mock(exhausted=lambda: False), floor=floor)
+        self.assertEqual(n, 4)                                  # floor..first, inclusive
+        days = [u for u in asked if "-III" not in u]
+        self.assertEqual(days, [mx.day_url((first - datetime.timedelta(days=i)).isoformat())
+                                for i in range(4)])
+        reads = dict(conn.execute("SELECT doc_id, version FROM mx_record_reads").fetchall())
+        self.assertEqual(reads["prop/" + first.isoformat()], "no issue")
+        self.assertIn("prop/" + issue_day, reads)
+        # The next run asks nothing: every day is remembered.
+        asked.clear()
+        self.assertEqual(g.read_backlog(self.run_for(conn, today), client,
+                                        mock.Mock(exhausted=lambda: False), floor=floor), 0)
+        self.assertEqual(asked, [])
+
+    def test_stops_on_its_own_clock_and_restores_the_runs(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = self.run_for(conn, "2026-10-30")
+        main_budget = run.budget
+        client = mock.Mock(get_bytes=mock.Mock(side_effect=AssertionError("no fetch")))
+        self.assertEqual(g.read_backlog(run, client, mock.Mock(exhausted=lambda: True)), 0)
+        self.assertIs(run.budget, main_budget)
+        self.assertTrue(run.stopped)
+
+
+class SeatChanges(unittest.TestCase):
+    def test_oaths(self):
+        ev = g.seat_events(page("day-2026-04-08.html"), "U")
+        oaths = [(e["name"], e["effective"], e["seat"]) for e in ev if e["event"] == "protesta"]
+        self.assertIn(("Severiano Roberto Hernández Ríos", "2026-04-07",
+                       "primer distrito electoral del estado de Chihuahua"), oaths)
+        self.assertIn(("Alfonso Armando Vidales Vargas Ochoa", "2026-04-07",
+                       "quinta circunscripción plurinominal"), oaths)
+
+    def test_leave_and_return_with_spelled_out_days(self):
+        ev = g.seat_events(page("day-2025-12-03.html"), "U")
+        leave = [e for e in ev if e["event"] == "licencia"][0]
+        self.assertEqual((leave["name"], leave["effective"], leave["sitting"]),
+                         ("María Josefina Gamboa Torales", "2025-12-30", "2025-12-02"))
+        self.assertEqual(leave["seat"], "cuarto distrito electoral del estado de Veracruz")
+        listed = g.seat_events(page("day-2026-04-15.html"), "U")
+        back = {(e["name"], e["effective"]) for e in listed if e["event"] == "reincorporacion"}
+        self.assertEqual(back, {("Daniel Murguía Lardizábal", "2026-04-10"),
+                                ("David Alejandro Cortés Mendoza", "2026-04-10")})
+
+    def test_names_match_sitl_surnames_first(self):
+        self.assertEqual(g.name_key("Hernández Ríos Severiano Roberto"),
+                         g.name_key("Severiano Roberto Hernández Ríos"))
+        self.assertEqual(g.spoken_date("quince de septiembre del año en curso", "2026"),
+                         "2026-09-15")
+        self.assertEqual(g.spoken_date("25 de febrero", "2026"), "2026-02-25")
+
+    def test_stored_and_dated_for_length_of_service(self):
+        from src import member_service as ms
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        conn.execute("INSERT INTO mx_members (member_key, legislature, dipt, name, party, last_seen) "
+                     "VALUES ('66/501', 66, 501, 'Hernández Ríos Severiano Roberto', 'MORENA', "
+                     "'2026-10-21'), ('66/12', 66, 12, 'Acosta Islas Anabel', 'MORENA', '2026-10-21')")
+        ev = g.seat_events(page("day-2026-04-08.html"), "U")
+        g.store_seat_events(conn, ev, g.members_by_name(conn), "2026-10-23")
+        got = conn.execute("SELECT member_key, effective FROM mx_seat_events WHERE event='protesta' "
+                           "AND member_key IS NOT NULL").fetchall()
+        self.assertEqual(got, [("66/501", "2026-04-07")])
+        periods = ms.from_mx_store(conn, None, "2026-10-23", log=lambda *a: None)["mx-sitl"][0]
+        by = {p["member_key"]: p for p in periods}
+        self.assertEqual((by["66/501"]["start"], by["66/501"]["precision"]), ("2026-04-07", "day"))
+        self.assertEqual(by["66/12"]["precision"], "term")
+
+
+class Profiles(unittest.TestCase):
+    def test_curricula(self):
+        got = g.curricula(raw("curricula-102.html").decode("utf-8", "replace"))
+        self.assertEqual(got["principio"], "Mayoría Relativa")
+        self.assertEqual((got["entidad"], got["distrito"], got["curul"]), ("Hidalgo", "5", "K-407"))
+        self.assertEqual(got["suplente"], "Isamar Chávez Pérez")
+        self.assertEqual(got["commissions"][0], {"name": "Justicia", "role": "Secretaría",
+                                                 "comt": 32})
+        self.assertEqual(len(got["commissions"]), 3)
+
+    def test_read_profiles_stops_on_a_changed_layout(self):
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        for d in (1, 2, 3, 4):
+            conn.execute("INSERT INTO mx_members (member_key, legislature, dipt, name, last_seen) "
+                         "VALUES (?, 66, ?, 'X', '2026-10-21')", ("66/{0}".format(d), d))
+        client = mock.Mock(get_bytes=lambda *a, **k: b"<html>nothing</html>")
+        read, listed, gaps = g.read_profiles(conn, client, "2026-10-23",
+                                             mock.Mock(exhausted=lambda: False))
+        self.assertEqual((read, listed, len(gaps)), (0, 4, 3))
+
+    def test_profiles_due_every_28_days(self):
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        self.assertTrue(g.profiles_due(conn, "2026-10-23"))
+        conn.execute("INSERT INTO mx_profiles (member_key, read_on) VALUES ('66/1', '2026-10-10')")
+        self.assertFalse(g.profiles_due(conn, "2026-10-23"))
+        self.assertTrue(g.profiles_due(conn, "2026-11-07"))
+
+
+class Wiring(unittest.TestCase):
+    def test_collect_job_runs_it_before_length_of_service(self):
+        src = open(os.path.join(ROOT, "jobs", "mx-collect.sh"), encoding="utf-8").read()
+        self.assertLess(src.index("tools/mx_gaceta.py"), src.index("tools/member_service.py mx"))
+
+    def test_no_new_schedule(self):
+        wf = open(os.path.join(ROOT, ".github", "workflows", "mx-weekly.yml"),
+                  encoding="utf-8").read()
+        self.assertNotIn("\n  schedule:", wf.split("jobs:")[0])
+
+    def test_edition_has_the_week_ahead(self):
+        from src.editions import mx as ed
+        self.assertIsNotNone(ed.COUNTRY.week_ahead)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Parliamentary Monitor - w/c 2026-10-19</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* CitizenGO brand: Roboto; principal palette #4285f4 / #FFFFFF / #EEEEEE / #52575C;
+   secondary palette (#DB544F, #55B159, #FFEBAD) reserved for UX elements (tags). */
+body { font: 16px/1.6 Roboto, -apple-system, "Segoe UI", sans-serif; color: #52575C;
+       background: #FFFFFF; max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 2rem; }
+.masthead { display: flex; align-items: center; gap: .6rem; padding: 1.1rem 0;
+             border-bottom: 4px solid #4285f4; margin-bottom: 1.2rem; }
+.masthead .logo { height: 2.6rem; width: auto; }
+.masthead .product { font-size: 1.05rem; font-weight: 500; color: #52575C; }
+h1 { font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4rem; }
+h2 { font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }
+h3 { font-weight: 500; color: #52575C; }
+.banner { background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.banner p { margin: .35rem 0; }
+.key { font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }
+.tag { display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
+        padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }
+.tag.act { background: #DB544F; color: #FFFFFF; }
+.tag.watch { background: #FFEBAD; color: #52575C; }
+.tag.note { background: #EEEEEE; color: #52575C; }
+.kind { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .05em;
+        border-radius: 3px; padding: .14em .5em; white-space: nowrap; }
+.kind.consult { background: #4285f4; color: #FFFFFF; }
+.kind.evidence { background: #FFFFFF; color: #4285f4; border: 1px solid #4285f4; }
+.due { display: inline-block; font-weight: 700; font-size: .85em; padding: .2em .65em;
+       border-radius: 4px; white-space: nowrap; }
+.due.far { background: #EEEEEE; color: #52575C; }
+.due.mid { background: #FFEBAD; color: #52575C; }
+.due.soon { background: #DB544F; color: #FFFFFF; }
+.kindchip { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .04em;
+            border-radius: 999px; padding: .1em .6em; background: #4285f4; color: #FFFFFF;
+            white-space: nowrap; vertical-align: .09em; }
+.proc { display: inline-block; font-size: .78em; font-weight: 700; color: #4285f4;
+        border: 1px solid #4285f4; border-radius: 3px; padding: .08em .45em;
+        white-space: nowrap; cursor: help; border-bottom-style: dotted; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #EEEEEE; padding: .5rem .65rem; text-align: left;
+          vertical-align: top; }
+th { background: #4285f4; color: #FFFFFF; font-weight: 500; }
+tr:nth-child(even) { background: #EEEEEE44; }
+a { color: #4285f4; }
+hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
+nav { margin: .8rem 0 1.6rem; font-size: .9em; }
+ul { padding-left: 1.3rem; }
+li { margin: .45rem 0; }
+</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style><style>.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="cur" aria-current="page">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/" class=""><span class="nic">◉</span>Home</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/politicians.html" class=""><span class="nic">✓</span>Politician Profiles</a><a href="/constituencies.html" class=""><span class="nic">⌂</span>Constituencies &amp; Councils</a><a href="/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><h6>Parliament &amp; Government</h6><a href="/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/edms.html" class=""><span class="nic">✍</span>Early day motions</a><a href="/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + p.speakers + ' speakers &middot; pack ready</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt"><a class="b1" href="/debate-packs/today.html">Follow it live</a><a class="b2" href="/debate-packs.html#coming">Prep sheet</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/(index\.html|home\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page">
+<div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
+<h1>Parliamentary Monitor</h1>
+<h3>Edition 10 · Monday 19 October 2026 · Westminster, Holyrood, the Senedd and Northern Ireland</h3>
+<blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
+<p><em>Sitting this week:</em> Commons and Lords sitting · Holyrood in recess until Sun 25 Oct · Senedd sitting (Plenary Tue 20 and Wed 21 Oct) · NI Assembly sitting, in recess from Sat 24 Oct</p>
+<h2>Big dates</h2>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Monday 19 October</strong> · NI ASSEMBLY · Conversion practices</p><p><strong>Extension of Committee Stage: Conversion Practices (Criminalisation) Bill (NIA Bill 45/22-27)</strong>, plenary.</p><p><em>Context:</em> the last Assembly vote on this bill was at Second Stage on 28 September.</p></blockquote>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Thursday 22 October</strong> · LORDS · Gender medicine (children)</p><p><strong><a href="https://whatson.parliament.uk/event/cal56747">Age it would be considered appropriate for an individual to be able to consent to the administration of puberty blockers and cross-sex hormones</a></strong>, short debate, Baroness Deech.</p><p><em>Context:</em> the last Commons vote on this issue was <a href="https://votes.parliament.uk/Votes/Commons/Division/2421">Health Bill: Report Stage: New Clause 142</a>, rejected 108 to 357 on 8 September.</p></blockquote>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Tuesday 27 October</strong> · LORDS · Parental rights and education · Marriage and family</p><p><strong><a href="https://whatson.parliament.uk/event/cal56695">Courts and Tribunals Bill - second reading</a></strong>, Lord Lemos.</p><p><em>Context:</em> the last Commons vote on this issue was <a href="https://votes.parliament.uk/Votes/Commons/Division/2338">Children's Wellbeing and Schools Bill: motion to insist on Amendment 38J and disagree with Lords Amendments 38V to 38X</a>, carried 260 to 161 on 22 April.</p></blockquote>
+<h2>This week · Mon 19 to Sun 25 October</h2>
+<div class="tablewrap"><table>
+<tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
+<tr><td>Mon 19 Oct</td><td>JOINT COMMITTEE</td><td><a href="https://whatson.parliament.uk/event/cal28398">Draft Conversion Practices Bill (Joint Committee)</a>, private meeting. <em>Private meeting of the Joint Committee scrutinising the draft Conversion Practices Bill. It sets the committee's direction on therapy, parental and religious freedom, so we should watch for its evidence calls and report.</em></td><td>Conversion practices</td></tr>
+<tr><td>Mon 19 Oct</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal56542">Provision for the teaching of citizenship (dinner break business)</a>, short debate, Lord Norton of Louth. <em>Citizenship teaching debate touches curriculum content parents may contest, linked to national identity and cohesion.</em></td><td>Migration</td></tr>
+<tr><td><strong>Mon 19 Oct · BIG DATE</strong></td><td>NI ASSEMBLY</td><td><strong>Extension of Committee Stage: Conversion Practices (Criminalisation) Bill (NIA Bill 45/22-27)</strong>, plenary</td><td>Conversion practices</td></tr>
+<tr><td>Wed 21 Oct</td><td>NI ASSEMBLY</td><td>Marriage and Civil Partnership Bill - Written briefing from General Register Office (GRO), Committee for Finance</td><td>Marriage and family</td></tr>
+<tr><td>Thu 22 Oct</td><td>NI ASSEMBLY</td><td>Conversion Practices (Criminalisation) Bill - Examiner of Statutory Rules advice on delegated powers, Committee for Communities</td><td>Conversion practices</td></tr>
+<tr><td>Thu 22 Oct</td><td>NI ASSEMBLY</td><td>Conversion Practices (Criminalisation) Bill - Convention Rights Memorandum Briefing from Legal Services, Committee for Communities</td><td>Conversion practices</td></tr>
+<tr><td><strong>Thu 22 Oct · BIG DATE</strong></td><td>LORDS</td><td><strong><a href="https://whatson.parliament.uk/event/cal56747">Age it would be considered appropriate for an individual to be able to consent to the administration of puberty blockers and cross-sex hormones</a></strong>, short debate, Baroness Deech. <em>Lords debate on consent age for puberty blockers and cross-sex hormones goes to the heart of paediatric transition safeguards.</em></td><td>Gender medicine (children)</td></tr>
+<tr><td>All week</td><td>COMMONS</td><td><a href="https://bills.parliament.uk/bills/4254">Immigration and Asylum Bill</a> (5 amendments tabled) and <a href="https://bills.parliament.uk/bills/4176">Child-like Sexual Abuse Dolls (Offences) Bill</a>, both in committee</td><td>Migration · Parental rights and education</td></tr>
+<tr><td>All week</td><td>NI ASSEMBLY</td><td>Conversion Practices (Criminalisation) Bill, Committee for Communities</td><td>Conversion practices</td></tr>
+<tr><td>All week</td><td>NI ASSEMBLY</td><td>Marriage and Civil Partnership Bill, Committee for Finance</td><td>Marriage and family</td></tr>
+</table></div>
+<p class="key">Senedd: forward business not collected yet.</p>
+<h2>Further afield · Mon 26 October to 20 December</h2>
+<div class="tablewrap"><table>
+<tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
+<tr><td>Tue 27 Oct</td><td>COMMONS</td><td><a href="https://whatson.parliament.uk/event/cal28457">Immigration and Asylum Bill</a>, Public Bill Committee, then Thu 29 Oct, Tue 3 Nov. <em>Morning committee sitting on the Immigration and Asylum Bill. Amendments on family life, religious conversion claims and free speech may be reached, so we should monitor what changes.</em></td><td>Migration</td></tr>
+<tr><td><strong>Tue 27 Oct · BIG DATE</strong></td><td>LORDS</td><td><strong><a href="https://whatson.parliament.uk/event/cal56695">Courts and Tribunals Bill - second reading</a></strong>, Lord Lemos. <em>Lords second reading of the Courts and Tribunals Bill. Clause 17 would repeal the presumption of both parents' involvement, so this is the moment to brief peers on parental rights.</em></td><td>Parental rights and education · Marriage and family</td></tr>
+<tr><td>Wed 28 Oct</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal56696">Health Bill - committee stage (day 1)</a>, Baroness Merron, then Tue 3 Nov, Mon 9 Nov, Wed 11 Nov, Tue 17 Nov and 2 more. <em>First Lords committee day on the Health Bill, where puberty blocker and single-sex amendments can be tabled again. This is the lobbying window: brief peers and mobilise supporters now.</em></td><td>Gender medicine (children) · Sex-based rights</td></tr>
+<tr><td>Thu 29 Oct</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal56733">Ofcom's register of categorised services and the Online Safety Act</a>, oral questions, Baroness Morgan of Cotes. <em>Parliamentary scrutiny of Ofcom's Online Safety Act register could affect how speech and platform regulation develops.</em></td><td>Free speech and online safety</td></tr>
+<tr><td>Mon 2 Nov</td><td>COMMONS</td><td><a href="https://petition.parliament.uk/petitions/757233">e-petition 757233: Do not ban social media for under 16s</a>, Westminster Hall petition debate. <em>217,682 signatures.</em></td><td>Parental rights and education</td></tr>
+<tr><td>Wed 4 Nov</td><td>OFCOM</td><td>Ofcom, <a href="https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/a-safer-life-online-for-women-and-girls-report-call-for-evidence">Call for Evidence: A Safer Life Online for Women and Girls</a>, call for evidence closes</td><td>Free speech and online safety</td></tr>
+<tr><td>Thu 19 Nov</td><td>NI GOVT</td><td><a href="https://consultations.nidirect.gov.uk/de/measures-to-support-mobile-free-schools/">Public Consultation on Measures to Support Mobile Phone-Free Schools in Northern Ireland</a>, consultation closes</td><td>Parental rights and education</td></tr>
+<tr><td>Fri 27 Nov</td><td>COMMONS</td><td><a href="https://whatson.parliament.uk/event/cal55903">Hospice Funding Bill: Second Reading</a>, Mr Paul Foster. <em>Hospice funding debate touches end-of-life care capacity, relevant background to assisted dying discussions but not directly on the issue.</em></td><td>Assisted dying</td></tr>
+<tr><td>Fri 4 Dec</td><td>COMMONS</td><td><a href="https://whatson.parliament.uk/event/cal55905">Relationships and Sex Education (Further Education Sector) Bill: Second Reading</a>, Alistair Strathern. <em>Extending RSE regulation into further education could shape how sexual and gender content is taught to 16-18 year olds, raising same parental oversight concerns as schools.</em></td><td>Parental rights and education</td></tr>
+</table></div>
+<h2>Key questions</h2>
+<p class="key">The most important questions on our issues answered since the last edition, several from one member on one day as one row.</p>
+<div class="tablewrap"><table>
+<tr><th>Answered</th><th>Where</th><th>Question</th><th>What the answer said / why it matters</th></tr>
+<tr><td>Fri 2 Oct</td><td>LORDS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-17/HL3714">HL3710–HL3714</a>, Baroness Maclean of Redditch: Gender Dysphoria: Hormone Treatments; Prescriptions; Gender Dysphoria: Clinics; and more</td><td>Reveals gaps letting overseas prescribers supply puberty blockers to UK children, undermining the ban CitizenGO campaigned for.</td></tr>
+<tr><td>Mon 28 Sep</td><td>LORDS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-11/HL3453">HL3452, HL3453</a>, Baroness Maclean of Redditch: Gender Dysphoria: Puberty Suppressing Hormones; Gender Dysphoria: Health Services</td><td>Zero enforcement action despite reported breaches of the puberty blocker import ban shows weak enforcement protecting children.</td></tr>
+<tr><td>Thu 15 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29558">29558</a>, David Simmonds: Anti-Muslim Hostility</td><td>Ministers named no organisations and gave no dates, only promising guidance. Pressure to adopt the anti-Muslim hostility definition across sectors continues, with free speech and religious freedom implications we should keep watching.</td></tr>
+<tr><td>Wed 14 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-08/27883">27883</a>, Andrew Rosindell: Euthanasia</td><td>Parliamentary scrutiny of euthanasia policy signals ongoing legislative attention that could affect assisted dying law and safeguards.</td></tr>
+<tr><td>Tue 13 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/20542">20542</a>, Mike Wood: Civil Servants: LGBT+ People</td><td>Government refuses to publish new model trans guidance now issued across Whitehall, so civil servants' sex-based spaces policy stays hidden; a freedom of information request or follow-up question is worth considering.</td></tr>
+<tr><td>Tue 13 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29638">29638</a>, Katie Lam: Anti-Muslim Hatred/Islamophobia Definition Working Group</td><td>The Islamophobia definition work is live, and the Home Office will not name who it refuses to engage with. Worth tracking for its free speech and blasphemy-by-stealth implications.</td></tr>
+</table></div>
+<h2>Petitions</h2>
+<p class="key">Petitions on our issues past 10,000 signatures (the Government responds) or 100,000 (considered for a debate).</p>
+<div class="tablewrap"><table>
+<tr><th>Petition</th><th>Signatures</th><th>Where it stands</th><th>Issue</th></tr>
+<tr><td><a href="https://petition.parliament.uk/petitions/757233">Do not ban social media for under 16s</a></td><td>217,682</td><td>debate in Westminster Hall, Mon 2 Nov</td><td>Parental rights and education</td></tr>
+<tr><td><a href="https://petition.parliament.uk/petitions/781598">Ban children &amp; their likeness being used to promote pornography or adult-content</a></td><td>43,689</td><td>over 10,000: the Government responds</td><td>Free speech and online safety</td></tr>
+<tr><td><a href="https://petition.parliament.uk/petitions/770527">Disapprove the draft Equality Act 2010 guidance laid on 21 May 2026</a></td><td>27,688</td><td>Government responded 18 Aug</td><td>Sex-based rights</td></tr>
+</table></div>
+<h2>Government publications</h2>
+<p class="key">UK Government and regulator publications on our issues from the last week.</p>
+<ul>
+<li>16 Oct · <a href="https://www.gov.uk/guidance/crime-and-policing-act-2026-offences-relating-to-pornography">Crime and Policing Act 2026: Offences relating to pornography</a> (Ministry of Justice, detailed guide) · Abortion · Free speech and online safety</li>
+<li>15 Oct · <a href="https://www.england.nhs.uk/publication/guidance-on-nhs-staff-facilities/">Guidance on NHS staff facilities</a> (NHS England, guidance) · Sex-based rights</li>
+<li>16 Oct · <a href="https://www.gov.uk/guidance/govuk-one-login-app-accessibility-statement">GOV.UK One Login app: accessibility statement</a> (Government Digital Service, detailed guide) · Free speech and online safety</li>
+<li>15 Oct · <a href="https://www.gov.uk/government/publications/making-or-supplying-purported-intimate-image-generators">Making or supplying purported intimate image generators</a> (Home Office, guidance) · Free speech and online safety</li>
+<li>13 Oct · <a href="https://www.gov.uk/government/publications/inclusion-monitoring-report-2026">Inclusion monitoring report 2026</a> (Office for Digital Identities and Attributes; Department for Digital, Culture, Media and Sport, research) · Free speech and online safety</li>
+</ul>
+<h2>Decisions needed</h2>
+<p class="key">Called an open decision this week but not yet logged in config/decisions.yaml (needs an owner and a date):</p>
+<ul>
+<li>Immigration and Asylum Bill: NC66 (tabled, not yet reached)</li>
+</ul>
+<h2>Reference</h2>
+<h3>Bills we track, all legislatures</h3>
+<div class="tablewrap"><table>
+<tr><th>Bill</th><th>Where</th><th>Stage</th><th>Next</th><th>Issue</th><th>Why we track it</th><th>Movement</th></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4254">Immigration and Asylum Bill</a></td><td>Westminster</td><td>Commons, Committee stage</td><td>Tue 20 Oct</td><td>Migration</td><td>Government migration bill in committee; watch amendments touching family life, religious conversion claims and free speech</td><td>▲ moved</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4176">Child-like Sexual Abuse Dolls (Offences) Bill</a></td><td>Westminster</td><td>Commons, Committee stage</td><td>Wed 21 Oct</td><td>Parental rights and education</td><td>Criminalises child-like sex dolls; child protection, and the taxonomy phrase 'child sexual abuse' misses the title's 'Child-like Sexual Abuse'</td><td>▲ moved</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4083">Courts and Tribunals Bill</a></td><td>Westminster</td><td>Lords, 2nd reading</td><td>Tue 27 Oct</td><td>Parental rights and education, Marriage and family</td><td>Clause 17 repeals the Children Act presumption that both parents' involvement furthers the child's welfare; family and parental rights</td><td>NEW</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4124">Health Bill</a></td><td>Westminster</td><td>Lords, Committee stage</td><td>Wed 28 Oct</td><td>Gender medicine (children), Sex-based rights</td><td>Carried NC142 (puberty blockers) and NC143 (single-sex facilities) in the Commons; Lords committee day 1 is Wed 28 Oct 2026, where amendments on both can be tabled again</td><td>NEW</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4178">Hospice Funding Bill</a></td><td>Westminster</td><td>Commons, 2nd reading</td><td>Fri 27 Nov</td><td>Assisted dying</td><td>Palliative care funding; the positive alternative to assisted suicide</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4171">Relationships and Sex Education (Further Education Sector) Bill</a></td><td>Westminster</td><td>Commons, 2nd reading</td><td>Fri 4 Dec</td><td>Parental rights and education</td><td>Extends RSE rules into further education; parental rights watch</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4157">Terminally Ill Adults (End of Life) Bill</a></td><td>Westminster</td><td>Commons, 2nd reading</td><td>none set</td><td>Assisted dying</td><td>The assisted suicide bill; our core opposition priority this session</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4144">Complications from Abortions (Annual Report) Bill [HL]</a></td><td>Westminster</td><td>Lords, 2nd reading</td><td>none set</td><td>Abortion</td><td>Would require annual reporting of abortion complications; transparency we back</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4277">Registration of Stillbirths (England and Wales) Bill</a></td><td>Westminster</td><td>Commons, 1st reading</td><td>none set</td><td>Abortion</td><td>Legal recognition for babies stillborn before 24 weeks; recognition of the unborn, adjacent to our abortion work</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4156">Infants, Parents and Carers Bill</a></td><td>Westminster</td><td>Commons, Report stage</td><td>none set</td><td>Parental rights and education</td><td>Duties owed to infants and their parents; parental rights watch</td><td>▲ moved</td></tr>
+<tr><td>Assisted Dying for Terminally Ill Adults (Scotland) Bill</td><td>Holyrood</td><td>Stage 3, 17 Mar 2026</td><td>none set</td><td>Assisted dying</td><td></td><td>-</td></tr>
+<tr><td>Children (Withdrawal from Religious Education and Amendment of UNCRC Compatibility Duty) (Scotland) Bill</td><td>Holyrood</td><td>Stage 3, 17 Feb 2026</td><td>none set</td><td>Parental rights and education</td><td></td><td>-</td></tr>
+<tr><td>Prostitution (Offences and Support) (Scotland) Bill</td><td>Holyrood</td><td>Stage 1, 3 Feb 2026</td><td>none set</td><td>Prostitution, trafficking and sexual exploitation</td><td></td><td>-</td></tr>
+<tr><td>Conversion Practices (Criminalisation) Bill</td><td>NI Assembly</td><td>Committee</td><td>Mon 19 Oct</td><td>Conversion practices</td><td>Committee for Communities</td><td>-</td></tr>
+<tr><td>Marriage and Civil Partnership Bill</td><td>NI Assembly</td><td>Committee</td><td>Wed 21 Oct</td><td>Marriage and family</td><td>Committee for Finance</td><td>-</td></tr>
+</table></div>
+<p class="key">Movement: NEW = first appearance on the board; ▲ moved = stage or next date changed since last edition; no change = as last edition; closing = final entry, the bill leaves the board next week.</p>
+<h3>Recorded votes</h3>
+<p class="key">Divisions on our issues last week (Mon 12 to Sun 18 October), at Westminster and in the devolved legislatures, one line per debate. Results and tallies are the record; which way a vote went for us is a human call.</p>
+<ul>
+<li>Tue 13 Oct · <strong>Commons</strong> · Courts and Tribunals Bill Report Stage: <a href="https://votes.parliament.uk/Votes/Commons/Division/2435">Amendment 1</a>, rejected (Ayes 196, Noes 304); <a href="https://votes.parliament.uk/Votes/Commons/Division/2436">Amendment 18</a>, rejected (Ayes 89, Noes 312)</li>
+<li>Tue 13 Oct · <strong>Commons</strong> · <a href="https://votes.parliament.uk/Votes/Commons/Division/2434">Courts and Tribunals Bill Report Stage: New Clause 25</a>, rejected (Ayes 189, Noes 306)</li>
+<li>Tue 13 Oct · <strong>Commons</strong> · <a href="https://votes.parliament.uk/Votes/Commons/Division/2437">Courts and Tribunals Bill: Third Reading</a>, carried (Ayes 301, Noes 193)</li>
+</ul>
+<h3>Amendments to watched Bills</h3>
+<p class="key">Every amendment tabled to a Bill on the board is read each week; these are the ones on our ground that were tabled or decided since the last edition.</p>
+<div class="tablewrap"><table>
+<tr><th>Bill</th><th>Amendment</th><th>Moved by</th><th>What it does</th><th>Decision</th><th>Why it matters</th></tr>
+<tr><td>Health Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4124/stages/21233/amendments/10039419">Amendment 10039419</a></td><td>Lord Hunt of Kings Heath</td><td>This new clause would require the Secretary of State to undertake a review of the Organ Donation (Deemed Consent) Act 2019.</td><td><strong>new</strong> tabled, not yet reached</td><td>A formal review of the deemed consent organ law is on the table. That is a rare opening to challenge opt-out donation, so we should push MPs to back it.</td></tr>
+<tr><td>Health Bill (Report stage)</td><td><a href="https://bills.parliament.uk/bills/4124/stages/21130/amendments/10038149">NC142</a></td><td>Dr Caroline Johnson</td><td>This new clause would create a requirement for the Secretary of State to make regulations which prevent puberty blockers from being prescribed to persons under 18 years of age for the purposes of treatment related to gender incongruence, or being given in...</td><td><strong>new</strong> tabled, not yet reached</td><td>The puberty blocker ban the Commons carried. Peers can table it again on 28 October, so supporters should be mobilised to press the Lords to keep it.</td></tr>
+<tr><td>Health Bill (Report stage)</td><td><a href="https://bills.parliament.uk/bills/4124/stages/21130/amendments/10038150">NC143</a></td><td>Dr Caroline Johnson</td><td>This new clause creates a requirement for the Secretary of State to ensure certain single sex facilities are made available for NHS staff and patients. It provides exemptions in certain circumstances.</td><td><strong>new</strong> tabled, not yet reached</td><td>The NHS single-sex facilities clause the Commons carried. It can be tabled again in the Lords on 28 October, so this is the moment to lobby peers to hold it.</td></tr>
+<tr><td>Health Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4124/stages/20769/amendments/10036232">NC38</a></td><td>Dr Caroline Johnson</td><td>This new clause creates a requirement for the Secretary of State to ensure certain single sex facilities are made available for NHS staff and patients.</td><td><strong>new</strong> tabled, not yet reached</td><td>An earlier single-sex facilities clause for NHS staff and patients, superseded by NC143, which the Commons carried. Useful context for Lords amendments on 28 October, but not a trigger itself.</td></tr>
+<tr><td>Health Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4124/stages/20769/amendments/10036495">NC66</a></td><td>Dr Caroline Johnson</td><td>This new clause would create a requirement for the Secretary of State to make regulations which prevent puberty blockers from being prescribed to persons under 18 years of age for the purposes of treatment related to gender incongruence, or clinical trials...</td><td><strong>new</strong> tabled, not yet reached</td><td>An earlier puberty blocker ban for under-18s, overtaken by NC142, which the Commons carried. Good background for the Lords committee stage on 28 October, but not a trigger on its own.</td></tr>
+<tr><td>Immigration and Asylum Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4254/stages/21099/amendments/10039021">Amendment 129</a></td><td>Anna Turley</td><td>This amendment makes provision about the commencement of the new clause inserted by amendment NC33 .</td><td><strong>new</strong> tabled, not yet reached</td><td>A technical commencement amendment on Immigration Services Commissioner enforcement. It touches none of our concerns and needs no action, so it is background only.</td></tr>
+<tr><td>Immigration and Asylum Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4254/stages/21099/amendments/10039029">NC32</a></td><td>Anna Turley</td><td>This new clause, to go after clause 39, replaces an exception from the duty to deport foreign criminals. The existing exception operates by reference to the Council of Europe Convention on Action against Trafficking in Human Beings. The replacement exception...</td><td><strong>new</strong> tabled, not yet reached</td><td>The Government is rewriting the trafficking exception to automatic deportation so it rests on domestic law. This shapes how deportation applies to trafficking claims, so it belongs in the weekly edition.</td></tr>
+<tr><td>Immigration and Asylum Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4254/stages/21099/amendments/10039383">NC45</a></td><td>Chris Philp</td><td>This new clause would require the Secretary of State to make a deportation order in respect of a foreign national who is convicted of an offence or who is charged with an offence under section 24 of the Immigration Act 1971.</td><td><strong>new</strong> tabled, not yet reached</td><td>Would force deportation of foreign nationals convicted of, or charged with, illegal entry offences. A hard line border control proposal that tests how far the Government will go on illegal migration.</td></tr>
+<tr><td>Immigration and Asylum Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4254/stages/21099/amendments/10039387">NC49</a></td><td>Chris Philp</td><td>This new clause would extend the qualification period for indefinite leave to remain to 10 years, prevent grants of indefinite leave to remain until the qualification period has been so extended, and require an applicant to hold one of the specified visas or...</td><td><strong>new</strong> tabled, not yet reached</td><td>Would set a 10 year route to settlement, limited to specified visa holders or partners of UK citizens. It affects settlement and family migration, so it belongs in the weekly edition.</td></tr>
+<tr><td>Immigration and Asylum Bill (Committee stage)</td><td><a href="https://bills.parliament.uk/bills/4254/stages/21099/amendments/10039548">NC66</a></td><td>Alicia Kearns</td><td>This new clause would amend section 32 of the UK Borders Act to create a separate basis for automatic deportation where a person is convicted in the United Kingdom of an offence under section 121 of the Anti-social Behaviour, Crime and Policing Act 2014,...</td><td><strong>new</strong> tabled, not yet reached</td><td>NC66 would make forced-marriage convictions grounds for automatic deportation. It links border control to marriage and family protection, so it belongs in the weekly edition while it awaits a decision.</td></tr>
+</table></div>
+<h3>Secondary legislation</h3>
+<div class="tablewrap"><table>
+<tr><th>Instrument</th><th>Procedure</th><th>Status</th></tr>
+<tr><td><a href="https://statutoryinstruments.parliament.uk/instrument/G6pPGK1m">Children's Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026</a> Under the Children's Wellbeing and Schools Act 2026. The Act's first implementing regulations; further commencement regulations expected on the September order paper. <a href="https://votes.parliament.uk/Votes/Commons/Division/2402">Commons vote 369 to 102</a> · <a href="https://www.legislation.gov.uk/ukdsi/2026/9780348283426">full text</a></td><td><span class="proc" title="Laid as a draft: it cannot become law until both Houses have voted to approve it.">Draft affirmative</span></td><td>Approved by both Houses; made 2026-07-16</td></tr>
+</table></div>
+<h3>What ministers were asked - and what they said</h3>
+<p class="key">13 questions on our issues, answered in 8 replies.</p>
+<p><strong>Migration</strong> (4 questions)</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29439">Asylum: Temporary Accommodation</a></strong> - Suella Braverman (Reform UK, Fareham and Waterlooville) asked Home Office, answered 12 Oct</p>
+<p><em>Asked:</em> what information relating to identity verification, documentation status and background checks will be provided to local authorities and police prior to residents being placed at rural asylum accommodation sites.</p>
+<p><em>Answered:</em> Information is shared with local authorities and policing partners where appropriate and necessary, consistent with the arrangements that apply for any individual taking up residence in the local area and in accordance with relevant legal and data protection requirements.</p>
+<p><em>Why it matters:</em> Ministers promise identity and criminality checks before asylum seekers enter rural sites but guarantee no specific information for councils or police, which is a gap local campaigners can press on.</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-11/29144">Offenders: Deportation</a></strong> - Chris Philp (Conservative, Croydon South) asked Ministry of Justice, answered 13 Oct</p>
+<p><em>Asked:</em> how many foreign national offenders (a) are eligible for deportation under the Early Release Scheme and (b) have been deported.</p>
+<p><em>Answered:</em> Eligible Foreign National Offenders are capable of being removed under the Early Removal Scheme (ERS) once they have served at least 30% of the custodial period of their sentence and are within four years of their earliest release point.</p>
+<p><em>Why it matters:</em> About 4,800 foreign national offenders could be removed early, and immediate post-sentence removal starts next year. A concrete border-integrity data point, with no deportation total given.</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/HL2863">Zimbabwe: Refugees</a></strong> - Baroness Hoey (Non-affiliated, Life peer) asked Home Office, answered 14 Oct</p>
+<p><em>Asked:</em> further to the Written Answer by Lord Wood of Anfield on 27 July 2026 (HL1989), what were the numbers of claims taken from such systems (1) in the previous three years, and (2) to date in the current...</p>
+<p><em>Answered:</em> The Home Office publishes the number of asylum claims raised by nationality, and the number of people claiming asylum by prior route, by nationality in the Asy_D01 and Asy_D01a tables available here: Immigration system statistics data tables - GOV.UK Asylum seekers arrive in the UK through a range of routes...</p>
+<p><em>Why it matters:</em> Asylum entry data: 40% of claimants in the year to June 2026 arrived by small boat and 41% on a visa. Usable figures for border integrity arguments, though transit countries are not published.</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-10-12/33745">Asylum: Hotels</a></strong> - Sarah Edwards (Labour, Tamworth) asked Home Office, answered 15 Oct</p>
+<p><em>Asked:</em> what assessment her Department has made of (a) the appropriateness of using hotels to accommodate asylum seekers in areas that experienced violent disorder during summer 2024, and (b) the potential impact on (i) community cohesion, (ii) public safety...</p>
+<p><em>Answered:</em> This Government is clear that asylum hotels are not a sustainable solution and represent poor value for money. We are committed to ending their use and closing all such sites by the end of this Parliament. The safety and welfare of asylum seekers and local communities is a priority.</p>
+<p><em>Why it matters:</em> Asked directly about cohesion and policing in disorder-hit areas, the Home Office gave no assessment, only its pledge to close all asylum hotels by the end of this Parliament. Cohesion concerns stay unanswered.</p>
+<p><strong>Free speech, privacy and civil liberties</strong> (2 questions)</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29638">Anti-Muslim Hatred/Islamophobia Definition Working Group</a></strong> - Katie Lam (Conservative, Weald of Kent) asked Home Office, answered 13 Oct</p>
+<p><em>Asked:</em> pursuant to the Answer of 28 August 2026 to Question 18195 on Anti-Muslim Hatred/Islamophobia Definition Working Group, if he will list each organisation which is subject both to (a) a Home Office policy of non-engagement and (b) a...</p>
+<p><em>Answered:</em> The Home Office does not publish a comprehensive list of organisations that are subject to a policy of non-engagement. The Government is committed to engaging with a broad range of leaders and organisations across many different communities and civil society groups.</p>
+<p><em>Why it matters:</em> The Islamophobia definition work is live, and the Home Office will not name who it refuses to engage with. Worth tracking for its free speech and blasphemy-by-stealth implications.</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29558">Anti-Muslim Hostility</a></strong> - David Simmonds (Conservative, Ruislip, Northwood and Pinner) asked Ministry of Housing, Communities and Local Government, answered 15 Oct</p>
+<p><em>Asked:</em> which organisations within the (i) public, (ii) private and (iii) voluntary sector her Department has (a) engaged with to date and (b) intends to engage with on the adoption of the new anti-Muslim hostility definition since the publication...</p>
+<p><em>Answered:</em> The Government encourages organisations across the public, private and third sectors to consider how the definition may be applied in their own contexts in ways that are useful and lawful. As part of our next steps, we will work with sectors to consider practical, proportionate approaches to provide guidance and...</p>
+<p><em>Why it matters:</em> Ministers named no organisations and gave no dates, only promising guidance. Pressure to adopt the anti-Muslim hostility definition across sectors continues, with free speech and religious freedom implications we should keep watching.</p>
+<p><strong>Sex based rights</strong> (1 question)</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/20542">Civil Servants: LGBT+ People</a></strong> - Mike Wood (Conservative, Kingswinford and South Staffordshire) asked Cabinet Office, answered 13 Oct</p>
+<p><em>Asked:</em> if she will place in the Library a copy of the Civil Service People Group report entitled Launch of new model Policy and Guidance: Supporting Trans and Non-binary Employees, published on 21 May 2026.</p>
+<p><em>Answered:</em> New model Gender Reassignment guidance has been issued to Civil Service departments for them to use as a template for their own departmental guidance. Internal HR policies and guidance are not published externally.</p>
+<p><em>Why it matters:</em> Government refuses to publish new model trans guidance now issued across Whitehall, so civil servants' sex-based spaces policy stays hidden; a freedom of information request or follow-up question is worth considering.</p>
+<p><strong>Surrogacy embryology</strong> (6 questions)</p>
+<p><strong><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29396">Surrogacy: Reform</a>, <a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29397">Child Rearing: Surrogacy</a>, <a href="https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29399">Surrogacy</a></strong> - Jim Shannon (Democratic Unionist Party, Strangford) asked Department of Health and Social Care, answered 13 Oct</p>
+<p><em>Asked:</em> what assessment he has made of the potential impact of the proposed changes to legal parenthood in surrogacy arrangements on the level of disputes between surrogates...</p>
+<p><em>Asked:</em> whether his Department holds information on the long-term welfare outcomes of children born through surrogacy.</p>
+<p><em>Asked:</em> what assessment he has made of the potential impact of the proposed surrogacy reforms on the commercialisation of surrogacy.</p>
+<p><em>Asked:</em> what steps she plans to take to ensure that women are not coerced and unduly pressured into becoming surrogates.</p>
+<p><em>Asked:</em> and 2 further questions in the same group.</p>
+<p><em>Answered</em> (one reply to all 6): No such assessments have been made, but on the wider issues raised, the Government continues to support surrogacy as a part of assisted conception options, to help people who have difficulty starting their own family.</p>
+<p><em>Why it matters:</em> No assessment has been made of how shifting legal parenthood to intended parents affects disputes with surrogates. Ministers are rewriting parenthood rules without testing the consequences for mothers and children.</p>
+<p class="key">Questions and answers are trimmed above. Both in full, for every question captured, are on the <a href="https://parl-monitor-partner.vercel.app/questions.html">companion data page</a>.</p>
+<h3>Courts</h3>
+<p class="key">Judgments handed down this week whose text touches our areas, stated as decided. The monitor takes no view on a judgment.</p>
+<div class="tablewrap"><table>
+<tr><th>Handed down</th><th>Court</th><th>Case</th><th>What was decided</th></tr>
+<tr><td>Mon 12 Oct</td><td>Court of Appeal (Civil)</td><td><a href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1304">Kofi Osei-Bonsu v Secretary of State for The Home Department [2026] EWCA Civ 1304</a></td><td>The Court of Appeal considered a deportation challenge turning on integration in Ghana and separation from a partner and child. It bears on how family life is weighed against removal.</td></tr>
+</table></div>
+<h3>Early day motions</h3>
+<ul>
+<li><a href="https://edm.parliament.uk/early-day-motion/66490">Motion defends protest rights against illegal immigration policy, touching free speech and border control debates directly.</a></li>
+</ul>
+<h3>Statements and announcements</h3>
+<ul>
+<li>Money is being advanced to prepare a new immigration appeals body, so asylum appeal reform is moving from plan to build. Worth watching for its effect on removals and appeal delays.</li>
+<li>A ministerial statement on how stillborn babies were buried touches the dignity of the unborn and pregnancy loss; check the detail for any link to fetal remains policy.</li>
+<li>A ministerial statement on how stillborn babies were historically buried and cremated. It touches the dignity owed to unborn and newborn life, a pro-life concern worth a digest line.</li>
+</ul>
+<h3>Parliamentarians on our issues</h3>
+<p class="key">Debates and motions from any member of either House touching our campaign areas this week. Written questions have their own section above; division votes are counted on member profiles rather than listed here.</p>
+<p><strong>Who spoke, and which way</strong></p>
+<p class="key">Every member who spoke in a debate on our ground, with the direction the stance pass read from their own words -- not their party's whip. "Not yet scored" means the pass has not reached that speech.</p>
+<p><strong>Health Bill</strong> · Lords · Tue 13 Oct · <a href="https://hansard.parliament.uk/Lords/2026-10-13/debates/E93C0EEB-C2C2-4E81-9566-C10EB6EA4AF8/">Hansard</a> · 6 speakers on our ground</p>
+<div class="tablewrap"><table>
+<tr><th>Member</th><th>Direction</th><th>What they argued</th></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-10-13/debates/E93C0EEB-C2C2-4E81-9566-C10EB6EA4AF8/#contribution-52E1BBA0-3B56-4867-B150-FCEC7A7A5CED">Lord Blencathra</a> (Conservative, Life peer)</td><td>With us, strongly</td><td>Strongly defends women's single-sex spaces in the NHS and urges implementing the Supreme Court ruling and EHRC code.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-10-13/debates/E93C0EEB-C2C2-4E81-9566-C10EB6EA4AF8/#contribution-AD7B4BC9-1F3C-47FD-86F7-2100A4F1432B">Baroness Cash</a> (Conservative, Life peer)</td><td>With us</td><td>Cites hospital sexual assault figures under a biological sex heading, leaning toward protecting women's safety in sex-based spaces.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-10-13/debates/E93C0EEB-C2C2-4E81-9566-C10EB6EA4AF8/#contribution-3BEB00C0-F70D-4A38-81DB-058BD38C8FF5">Baroness Maclean of Redditch</a> (Conservative, Life peer)</td><td>With us</td><td>Raises support for young people who regret transition surgery and want to detransition, citing the Cass review.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-10-13/debates/E93C0EEB-C2C2-4E81-9566-C10EB6EA4AF8/#contribution-C28D2483-8249-4BEF-A3C0-D56C1A11813E">Baroness Crawley</a> (Labour, Life peer)</td><td>Neutral or unclear</td><td>Congratulates maiden speakers and discusses patient records and safety; Tavistock is only a peer's title.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-10-13/debates/E93C0EEB-C2C2-4E81-9566-C10EB6EA4AF8/#contribution-165A8458-EC7E-48C3-ABF7-01625B49E2AE">Baroness Pidgeon</a> (Liberal Democrat, Life peer)</td><td>Neutral or unclear</td><td>The speech covers patient safety investigation and maternity care; Tavistock appears only in a peer's name, not the clinic.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-10-13/debates/E93C0EEB-C2C2-4E81-9566-C10EB6EA4AF8/#contribution-0AD948B0-14E9-4DC7-92CF-F7B9714C7A3C">Lord Stevens of Birmingham</a> (Crossbench, Life peer)</td><td>Neutral or unclear</td><td>The speech concerns NHS administrative reorganisation and says nothing on assisted dying, so no direction is shown.</td></tr>
+</table></div>
+<p><strong>MOD Bicester and Illegal Migrants</strong> · Commons · Wed 14 Oct · <a href="https://hansard.parliament.uk/Commons/2026-10-14/debates/ACD9E38C-8F15-40DA-BE7D-FD0B19831051/">Hansard</a> · 5 speakers on our ground</p>
+<div class="tablewrap"><table>
+<tr><th>Member</th><th>Direction</th><th>What they argued</th></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-14/debates/ACD9E38C-8F15-40DA-BE7D-FD0B19831051/#contribution-8E50BF04-F016-4441-A7AB-072333376449">Aphra Brandreth</a> (Conservative, Chester South and Eddisbury)</td><td>With us, strongly</td><td>Calls for restored control of borders and pushes for deportation of a grooming gang ringleader, clearly aligned with border integrity.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-14/debates/ACD9E38C-8F15-40DA-BE7D-FD0B19831051/#contribution-4D823225-7217-4CE1-B593-C047FC382EBA">Chris Philp</a> (Conservative, Croydon South)</td><td>With us, strongly</td><td>Forcefully frames illegal small boat migration as a border security crisis, a strong signal of opposition to illegal migration.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-14/debates/ACD9E38C-8F15-40DA-BE7D-FD0B19831051/#contribution-69CA32A6-63BE-4830-9467-4775644E22E3">Anna Turley</a> (Labour (Co-op), Redcar)</td><td>With us</td><td>Touts falling crossings and rising removals as restoring order and control, while defending asylum accommodation; a modest lean towards border integrity.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-14/debates/ACD9E38C-8F15-40DA-BE7D-FD0B19831051/#contribution-5ECBFC16-0940-4E91-BF2C-A6E496AA6F2E">Dr Zubir Ahmed</a> (Labour, Glasgow South West)</td><td>With us</td><td>Says illegal migration must be addressed and welcomes the Home Secretary's Bill, though the framing centres on protecting minorities.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-14/debates/ACD9E38C-8F15-40DA-BE7D-FD0B19831051/#contribution-2A621186-7FEB-472B-9185-BA58C5A567B1">Max Wilkinson</a> (Liberal Democrat, Cheltenham)</td><td>Neutral or unclear</td><td>Invokes article 10 free speech to argue against leaving the ECHR, mixing a pro-speech point with opposition to border-driven reform.</td></tr>
+</table></div>
+<p><strong>Courts and Tribunals Bill</strong> · Commons · Tue 13 Oct · <a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/0DDF8CB8-9185-4AE3-B47F-6120C460495A/">Hansard</a> · 4 speakers on our ground</p>
+<div class="tablewrap"><table>
+<tr><th>Member</th><th>Direction</th><th>What they argued</th></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/0DDF8CB8-9185-4AE3-B47F-6120C460495A/#contribution-3D2C7488-3C0E-44A8-92F9-2ADD902B6B52">Alex Norris</a> (Labour (Co-op), Nottingham North and Kimberley)</td><td>Neutral or unclear</td><td>Opening Third Reading remarks thanking colleagues and victims, with no direction on any CitizenGO position.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/0DDF8CB8-9185-4AE3-B47F-6120C460495A/#contribution-98D266C4-67E0-47A2-99E2-8CB9018D28E8">Karl Turner</a> (Independent, Kingston upon Hull East)</td><td>Neutral or unclear</td><td>Argues about judicial reasoning and appeals in jury trials, which does not touch CitizenGO's positions.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/0DDF8CB8-9185-4AE3-B47F-6120C460495A/#contribution-11EA9DC2-7470-485C-A54C-F28A1C06EB23">Ms Nusrat Ghani</a> (Conservative, Sussex Weald)</td><td>Neutral or unclear</td><td>A procedural reporting clause on rape case progression, with no bearing on CitizenGO's stated positions.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/0DDF8CB8-9185-4AE3-B47F-6120C460495A/#contribution-D728C1F7-6F02-4930-9C62-70FF5376C808">Sarah Sackman</a> (Labour, Finchley and Golders Green) (x4)</td><td>Neutral or unclear</td><td>Defends magistrates court capacity and recruitment, which is unrelated to CitizenGO's positions.</td></tr>
+</table></div>
+<p><strong>National Security</strong> · Commons · Mon 12 Oct · <a href="https://hansard.parliament.uk/Commons/2026-10-12/debates/BAD9E091-76DE-478A-AD67-00B68C6E7FEE/">Hansard</a> · 2 speakers on our ground</p>
+<div class="tablewrap"><table>
+<tr><th>Member</th><th>Direction</th><th>What they argued</th></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-12/debates/BAD9E091-76DE-478A-AD67-00B68C6E7FEE/#contribution-EB5C6396-FDDA-4532-9DF8-EB41448D85E5">Markus Campbell-Savours</a> (Labour, Penrith and Solway)</td><td>Against us</td><td>Presses the government to end online anonymity, which leans against free speech and toward heavier online regulation.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-12/debates/BAD9E091-76DE-478A-AD67-00B68C6E7FEE/#contribution-A5EB46D6-9DF8-4E35-9BE1-54F06097F627">Shabana Mahmood</a> (Labour, Birmingham Ladywood) (x2)</td><td>Neutral or unclear</td><td>A general national security statement on terrorism and extremism, with no direction on free speech or online safety overreach.</td></tr>
+</table></div>
+<p><strong>Immigration and Asylum Bill (Fourth sitting)</strong> · Commons · Tue 13 Oct · <a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/cbc4c4ee-2c7b-4651-a59e-6f1ad99e7558/">Hansard</a> · 2 speakers on our ground</p>
+<div class="tablewrap"><table>
+<tr><th>Member</th><th>Direction</th><th>What they argued</th></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/cbc4c4ee-2c7b-4651-a59e-6f1ad99e7558/#contribution-51280450-E192-4EB3-BD97-B677932C3E42">Blake Stephenson</a> (Conservative, Mid Bedfordshire)</td><td>With us, strongly</td><td>Backs tougher rules against last-minute claims blocking removals and condemns gaming of the system, clearly favouring border control.</td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-10-13/debates/cbc4c4ee-2c7b-4651-a59e-6f1ad99e7558/#contribution-45E41065-4379-48F0-8261-45D153616952">Siân Berry</a> (Green Party, Brighton Pavilion)</td><td>Neutral or unclear</td><td>Practical concerns about tribunal capacity and legal advisers in asylum appeals; direction on border control is unclear.</td></tr>
+</table></div>
+<p class="key">11 passing mentions of our issues in other business are recorded on the member profiles, not tabled here.</p>
+<ul>
+<li><strong>Apsana Begum (Labour, Poplar and Limehouse)</strong>: <span class="kindchip">EDM</span> Sponsored EDM: Cable Street 90th anniversary (re: Islamophobia)</li>
+</ul>
+<h3>Coverage notes</h3>
+<ul>
+<li>govuk_docs: Ofcom consultations listing unreadable: fetch failed after 1 attempt(s) for govuk_docs/ofcom-consultations: https://www.ofcom.org.uk/consultations-and-statements (HTTP Error 403: Forbidden)</li>
+<li>regulator: EHRC: equalityhumanrights.com answers 403 to every request, RSS and sitemap included (measured 2026-09-07 and 2026-10-16); only its gov.uk pages are read (govuk_docs)</li>
+<li>regulator: GMC: gmc-uk.org answers 403 to every request, robots.txt, RSS and sitemap included (measured 2026-09-07 and 2026-10-16); no gov.uk organisation to read instead</li>
+<li>sk-rollcalls: vote 57230: page carried no positions</li>
+<li>sk-rollcalls: vote 58222: page carried no positions</li>
+<li>Senedd: forward business not collected yet.</li>
+</ul>
+<p class="key">Compiled from Parliament's open data feeds and the devolved legislatures' and governments' published business via the CitizenGO issue taxonomy v1.27 with human review.</p>
+</div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

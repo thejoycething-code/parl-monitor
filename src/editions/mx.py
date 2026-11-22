@@ -41,6 +41,7 @@ import datetime
 import json
 import re
 
+from src import agenda, courts
 from src import country_edition as ce
 from src import mxs_edition
 from src.filter import _fold
@@ -220,8 +221,12 @@ def items(conn, since, until, wl):
 
 COUNTRY = ce.Country(
     cc=CC, name="Mexico", chamber="Cámara de Diputados", language="Spanish",
-    taxonomies=(("taxonomy-es.yaml", "mx"),), items=items, flag=":flag-mx:",
+    taxonomies=(("taxonomy-es.yaml", "mx"),), items=courts.with_rulings("mx", items), flag=":flag-mx:",
     cadence_days=CADENCE_DAYS, frequency="Fortnightly (X9)",
+    # The Gaceta's orden del día and committee convocatorias (src/agendas/mx.py,
+    # read by tools/mx_gaceta.py on the runner; 23 October 2026: Chris, 'Try
+    # everything here now').
+    week_ahead=agenda.week_ahead_fn(CC), ahead_note=agenda.ahead_note_fn(CC),
     # The 32 state congresses (12 October 2026, src/mxs_edition.py): their own
     # section before the Watchlist, from tools/mxs_collect.py's mxs_items.
     post_render=mxs_edition.post_render, notice=mxs_edition.notice,
@@ -234,6 +239,9 @@ COUNTRY = ce.Country(
         "progress lines, and every SITL recorded vote with each deputy's position.",
         "Committee deadline extensions ('Prórroga hasta ...') are stored but not shown as "
         "stage moves.",
+        "Since 23 October 2026 also the plenary's orden del día and the committees' "
+        "convocatorias (the week ahead), the proposiciones con punto de acuerdo on our "
+        "ground, and the seat changes the Gaceta's actas narrate.",
         "Not collected: the Senate (MX4), the Diario de los Debates, committee dictámenes' "
         "texts and the Supreme Court. The state congresses have their own section above "
         "(src/mxs_edition.py; which states are read is said there). For San Luis Potosí, "

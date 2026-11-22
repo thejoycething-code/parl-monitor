@@ -301,11 +301,14 @@ def pull_stages(conn, client, term, today, log=print, budget=None):
             d = client.get_json(PROCESS.format(term, number), FEED, "process-{0}-{1}".format(term, number))
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "process {0}: {1}".format(key, exc), log)
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             gaps += 1
             continue
         name, date = last_stage(d.get("stages"))
         conn.execute("UPDATE pl_processes SET last_stage=?, last_stage_date=?, stages_read=? "
                      "WHERE process_key=?", (name, date, changed or "", key))
+        conn.commit()
         read += 1
     conn.commit()
     return read, gaps

@@ -96,7 +96,7 @@ def with_members(conn=None):
 class SchemaTests(unittest.TestCase):
     def test_every_au_table_is_declared_and_created(self):
         conn = store()
-        have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+        have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type IN ('table', 'view')")}
         for t in au_store.TABLES:
             self.assertIn(t, db.TABLES)
             self.assertIn(t, have)
@@ -188,6 +188,19 @@ class MemberTests(unittest.TestCase):
         self.assertEqual(len(idx[("house", "smith", "bean")]), 2)     # ambiguous: left blank
         # OpenAustralia writes "SA", the Handbook "South Australia": one key.
         self.assertEqual(idx[("senate", "wong", aur.electorate_key("senate", "SA"))], ["C3"])
+
+    def test_every_office_spell_is_kept_whatever_the_parliament(self):
+        # A backfill of the 42nd resolves its votes through au_offices, so a
+        # member gone before the 48th (Chris Bowen's first seat, 2004-2010)
+        # must be there after a pull for the 48th.
+        row = self.conn.execute("SELECT person_id FROM au_offices "
+                                "WHERE office_id='member/48'").fetchone()
+        self.assertIsNotNone(row)
+        # ...but au_members stays the Parliament's own.
+        n = self.conn.execute("SELECT COUNT(*) FROM au_members m WHERE NOT EXISTS ("
+                              "SELECT 1 FROM au_offices o WHERE o.person_id=m.person_id "
+                              "AND COALESCE(o.to_date,'9999')>=?)", (aur.PARLIAMENTS[48][0],)).fetchone()[0]
+        self.assertEqual(n, 0)
 
     def test_a_handbook_failure_is_a_gap_and_the_members_still_load(self):
         conn = store()
@@ -347,6 +360,23 @@ class PullTests(unittest.TestCase):
         aur.pull_days(conn, moved, TODAY, tax=TAX, wl=WL, log=lambda *_: None)
         self.assertIn(aur.DAY.format("senate", "2026-09-17"), moved.asked)
 
+    def test_refill_rereads_only_the_days_stored_short(self):
+        conn = with_members()
+        # A senator who votes on 17 September and not on 1 July.
+        conn.execute("DELETE FROM au_offices WHERE office_id='lord/100857'")
+        aur.pull_days(conn, self._client(), TODAY, tax=TAX, wl=WL, log=lambda *_: None)
+        self.assertEqual([r[2] for r in aur.short_days(conn, 48)], ["2026-09-17"])
+        # The office is back (a members pull); the short day is read again,
+        # the whole one is not, and nothing is short afterwards.
+        aur.pull_members(conn, FakeClient(member_pages()), TODAY, aur.PARLIAMENTS[48][0],
+                         log=lambda *_: None)
+        self.assertEqual(aur.refill(conn, 48, log=lambda *_: None), 1)
+        again = self._client()
+        aur.pull_days(conn, again, TODAY, tax=TAX, wl=WL, log=lambda *_: None)
+        self.assertIn(aur.DAY.format("senate", "2026-09-17"), again.asked)
+        self.assertNotIn(aur.DAY.format("senate", "2026-07-01"), again.asked)
+        self.assertEqual(aur.short_days(conn, 48), [])
+
     def test_acts_mark_their_bills_and_an_unseen_bill_is_added_from_its_act(self):
         conn = store()
         aur.store_bill(conn, TAX, WL, "r7335", "Fair Work Amendment (Protecting Penalty and "
@@ -401,7 +431,7 @@ class ScheduleTests(unittest.TestCase):
 
     def test_the_slots_collide_with_no_other_workflow_and_leave_ireland_room(self):
         import glob
-        self.assertEqual(self.crons, ["0 2 * * 5", "0 4 * * 5"])
+        self.assertEqual(self.crons, [])   # No GitHub cron since 22 October 2026 (Actions minutes): the Mac Mini's plist is the slot.
         others = set()
         for path in glob.glob(os.path.join(ROOT, ".github", "workflows", "*.yml")):
             if path.endswith("au-weekly.yml"):

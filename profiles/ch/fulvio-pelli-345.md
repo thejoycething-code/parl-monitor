@@ -1,0 +1,65 @@
+# Fulvio Pelli
+
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
+
+- **Party:** FDP-Liberale; latest seen in the member list
+- **Constituency or region:** Tessin
+- **Parliamentary group (latest):** RL
+- **Status:** not on the source's current list
+- **Source id:** `345`
+
+## Length of service
+
+- **Last period ended:** 6 March 2014
+- **Periods:** 4 December 1995 to 6 March 2014 (Nationalrat; RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: RL (4 December 1995 to 6 March 2014).
+
+Party spells, as the source dates them: FDP (4 December 1995 to 4 December 2011); FDP-Liberale (5 December 2011 to 6 March 2014).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: RL (first 3 December 2007, last 6 March 2014).
+
+## Votes on our ground (198)
+
+Recorded positions (198): “Nicht teilgenommen” 73, “Ja” 72, “Nein” 52, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Ja” 2, “Nein” 2, “Nicht teilgenommen” 2; gender medicine and children: “Nein” 1; sex-based rights: “Nein” 6, “Nicht teilgenommen” 3, “Ja” 2; parental rights and education: “Nicht teilgenommen” 24, “Ja” 20, “Nein” 11, “Enthaltung” 1; free speech and civil liberties: “Ja” 10, “Nicht teilgenommen” 10, “Nein” 2; religious freedom: “Ja” 6, “Nein” 4, “Nicht teilgenommen” 3; marriage and family: “Nicht teilgenommen” 31, “Ja” 21, “Nein” 19; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Nicht teilgenommen” 16, “Ja” 13, “Nein” 5; organ donation: “Ja” 5, “Nein” 1, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 117, against it 6.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 5 Mar 2014 | Nein | RL (at the vote) | [Annahme der Motion; on: Nationale Strategie gegen Cyberbullying und Cybermobbing](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124161) · bill's areas | parental rights and education |
+| 5 Mar 2014 | Nein | RL (at the vote) | [Antrag der Mehrheit (Annahme der Motion); on: Familienzulagen für alle, auch für arbeitslose Mütter, die eine Mutterschaftsentschädigung be…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133650) · bill's areas | marriage and family |
+| 3 Dec 2013 | Ja | RL (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Verrechnung des Aufwands bei Freitodbegleitungen an die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120457) · bill's areas | assisted dying |
+| 27 Sep 2013 | Ja | RL (at the vote) | [Annahme des Postulates; on: Krippen vergünstigen und den Sektor dynamisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133259) · bill's areas | marriage and family |
+| 27 Sep 2013 | Nein | RL (at the vote) | [Annahme des Postulates; on: Familienpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20133135) · bill's areas | marriage and family |
+| 27 Sep 2013 | Ja | RL (at the vote) | [Schlussabstimmung; on: Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Kosten des Schwang…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120052) · their vote meant: for “Anahme der Vorlage (Empfehlung auf Ablehnung der Volksinitiative)” on the text “Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch…” (the Council's own words) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 26 Sep 2013 | Nein | RL (at the vote) | [Annahme der Motion; on: Schweizer Armee. Keine Zusammenarbeit ohne Achtung der Menschenrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124073) · bill's areas | free speech and civil liberties |
+| 23 Sep 2013 | Nicht teilgenommen | RL (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Opfer häuslicher Gewalt besser schützen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124025) · bill's areas | sex-based rights |
+| 19 Sep 2013 | Nein | RL (at the vote) | [Annahme des Postulates; on: Diplomatische Beziehungen mit dem Heiligen Stuhl](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20124070) · bill's areas | religious freedom |
+| 19 Sep 2013 | Nein | RL (at the vote) | [Annahme der Motion; on: Ratifizierung des dritten Fakultativprotokolls zur Uno-Kinderrechtskonvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123623) · bill's areas | parental rights and education |
+| 12 Sep 2013 | Ja | RL (at the vote) | [Annahme der Motion; on: Organspende. Wechsel zur Widerspruchslösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123767) · bill's areas | organ donation |
+| 11 Sep 2013 | Nein | RL (at the vote) | [Annahme der Motion; on: Suizidprävention. Handlungsspielraum wirkungsvoller nutzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113973) · bill's areas | assisted dying |
+| 21 Jun 2013 | Nicht teilgenommen | RL (at the vote) | [Schlussabstimmung; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 19 Jun 2013 | Nicht teilgenommen | RL (at the vote) | [Antrag der Mehrheit (Ablehnung der Motion); on: Strafbarkeit der Hehlerei mit gestohlenen Bankkundendaten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123976) · bill's areas | free speech and civil liberties |
+| 19 Jun 2013 | Nicht teilgenommen | RL (at the vote) | [Art. 133 Abs. 2; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 11 Jun 2013 | Ja | RL (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Unverhältnismässigkeit im Strassenverkehrsgesetz. Aufhebung des Wimpelverbots](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20120493) · bill's areas | religious freedom |
+| 3 Jun 2013 | Ja | RL (at the vote) | [Schlusstitel Art. 12 Abs. 5; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 3 Jun 2013 | Nein | RL (at the vote) | [Art. 298 Abs. 2bis; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |
+| 3 Jun 2013 | Ja | RL (at the vote) | [Art. 134; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 3 Jun 2013 | Nein | RL (at the vote) | [Art. 133 Abs. 2; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+
+178 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: Party is the member's party; the vote record names the parliamentary group (Fraktion) at each vote, which is what each vote line shows.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

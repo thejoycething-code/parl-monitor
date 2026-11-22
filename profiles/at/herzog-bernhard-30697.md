@@ -1,6 +1,6 @@
 # Herzog Bernhard
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9G Wien Nord (W)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: SPÖ (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -49,14 +60,32 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
-| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (GRÜNE, NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
+| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
+| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
 
-## Committees and groups (9)
+## Committees and groups (12)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Familie und Jugend (Obfraustellvertreter, since 26 February 2025)** (on our ground: the family committee); **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Mitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 26 February 2025); Immunitätsausschuss (Ersatzmitglied, since 24 October 2024); Landesverteidigungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Tschechien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Arbeiterheim Floridsdorf reg.Gen.m.b.H. | Mitglied des Vorstands (ab 28.08.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Förderverein der Volkshochschule Floridsdorf | Vorstandsmitglied (ab 20.11.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Naturfreunde Österreich, Ortsgruppe Floridsdorf | Vorsitzender | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Floridsdorf | Vorstandsmitglied (bis 17.03.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Floridsdorf | Stellvertretender Vorsitzender (ab 17.03.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Floridsdorf-Sektion 29 (Großfeldsiedlung) | stellvertretender Vorsitzender | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Allgemeine Wirtschaftsholding Beteiligungsgesellschaft m.b.H. (A.W.H.) | Projektleiter (bis 31.12.2024) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 11 November 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

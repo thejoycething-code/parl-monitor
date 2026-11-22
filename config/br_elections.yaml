@@ -1,0 +1,67 @@
+# Brazil's elections: the statutory basis and the 2026 cycle's milestones, by
+# hand (29 October 2026, the Brazil Elections page; tools/pull_br_elections.py
+# reads the TSE's results files, src/br_elections.py stores them,
+# src/country_elections_page.py draws this and them).
+#
+# Nothing here is a forecast. Brazil's general and municipal elections are
+# fixed by the Constitution: the first round on the first Sunday of October,
+# a second round (President, governors, and mayors of municipalities over
+# 200,000 voters) on the last Sunday of October. The page works the dates
+# out from that rule (src/br_tse.polling_days); `next` below only names the
+# cycles. Congress has no by-elections: a vacant seat goes to the party's
+# (or federation's) next suplente, and a senator's to his elected alternate.
+#
+# CHECKED 29 OCTOBER 2026, from the Mac Mini: the constitutional texts on
+# www.planalto.gov.br (connection reset) and the Câmara's LegIn
+# (www2.camara.leg.br/legin, 403) could not be read, nor the TSE's own site
+# and its election calendar (www.tse.jus.br, 403 Access Denied). So
+# `checked: false` marks every milestone the page shows "check by hand":
+# each is the rule as we know it, not read in the text this week.
+
+agency: Tribunal Superior Eleitoral
+results_url: https://dadosabertos.tse.jus.br/dataset/resultados-2026
+# The years the collector reads (each read once, except the current one).
+years: [2026, 2022, 2018]
+current: 2026
+# The current cycle's files are re-read every run until this day (the
+# diplomação deadline plus two weeks: the TSE rewrites them as recounts and
+# court rulings land), then once more, then never.
+reread_until: 2027-01-02
+
+basis:
+  general: "Constituição Federal arts. 28 (governors), 29 II (mayors), 45 and 46 (federal deputies and senators) and 77 (President): the first round on the first Sunday of October; a second round, where no candidate has a majority of the valid votes, on the last Sunday of October"
+  statute: "Lei 9.504/1997 (Lei das Eleições) art. 1: general and municipal elections on the first Sunday of October, every four years, two years apart"
+  vacancies: "No by-elections for Congress: a vacant Chamber seat goes to the next suplente of the party or federation that won it in that state, a vacant Senate seat to the senator's elected alternate (CF art. 56 §1)"
+
+next:
+  - kind: municipal
+    year: 2028
+    title: Municipal elections
+    what: "Mayors, vice-mayors and the councillors (vereadores) of all 5,569 municipalities; a second round only where a municipality has more than 200,000 voters"
+  - kind: general
+    year: 2030
+    title: General elections
+    what: "President, the 27 governors, two thirds of the Senate (54 seats), the 513 federal deputies and the state and district assemblies"
+
+milestones_2026:
+  - key: diplomacao
+    title: Diplomação of the elected
+    date: null
+    when: mid-December 2026
+    basis: "The electoral courts certify the elected (diplomação) by the date in the TSE's 2026 election calendar: mid-December, not confirmed (www.tse.jus.br refused us on 29 October 2026)"
+    checked: false
+  - key: president
+    title: President and Vice-President take office
+    date: 2027-01-05
+    basis: "CF art. 82 as amended by Emenda Constitucional 111/2021: the term begins on 5 January after the election, from the 2026 election"
+    checked: false
+  - key: governors
+    title: Governors take office
+    date: 2027-01-06
+    basis: "CF art. 28 as amended by Emenda Constitucional 111/2021: governors take office on 6 January after the election, from the 2026 election"
+    checked: false
+  - key: legislature
+    title: The 58th Legislature's first sitting
+    date: 2027-02-01
+    basis: "CF art. 57 §4: each chamber meets in preparatory sessions from 1 February of the first year of the legislature, to swear in its members and elect its officers"
+    checked: false

@@ -1,6 +1,6 @@
 # Mölzer Wendelin
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -14,10 +14,24 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (29 October 2013 to 22 October 2019); FPÖ (24 October 2024 to now).
 
-## Votes on our ground (56)
+## 5CA placement
 
-DERIVED positions (56, from the group's vote, X5; not recorded per member): “Dagegen” 31, “Dafür” 25.
-By area (every vote): abortion: “Dafür” 1, “Dagegen” 1; assisted dying: “Dafür” 3; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 10, “Dafür” 3; parental rights and education: “Dagegen” 1; religious freedom: “Dafür” 9, “Dagegen” 1; marriage and family: “Dagegen” 18, “Dafür” 7; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-02; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (176)
+
+DERIVED positions (176, from the group's vote, X5; not recorded per member): “Dafür” 92, “Dagegen” 84.
+By area (every vote): abortion: “Dagegen” 7, “Dafür” 6; assisted dying: “Dafür” 7, “Dagegen” 4; gender medicine and children: “Dagegen” 1; conversion practices: “Dafür” 3, “Dagegen” 1; sex-based rights: “Dagegen” 23, “Dafür” 9; parental rights and education: “Dafür” 6, “Dagegen” 2; free speech and civil liberties: “Dafür” 1; religious freedom: “Dafür” 20, “Dagegen” 7; marriage and family: “Dagegen” 39, “Dafür” 32; surrogacy and embryology: “Dafür” 3, “Dagegen” 1; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,7 +58,17 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+156 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 Sep 2019 | [Ausweitung des Kopftuchverbotes in Schulen bis zur Vollendung des 14. Lebensjahres (sowie im öffentlichen Dienst) (ÖVP, FPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/UEA/304) | XXVI/UEA/304 | named on the item (Unselbständiger Entschließungsantrag) | religious freedom |
+| 12 Jun 2019 | [Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/A/911) | XXVI/A/911 | named on the item (Selbständiger Entschließungsantrag) | parental rights and education |
+| 17 May 2018 | [Schulorganisationsgesetz, Land- und forstwirtschaftliche Bundesschulgesetz, Schulunterrichtsgesetz und Schulpflichtgesetz 1985 (ÖVP, FPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/AA/18) | XXVI/AA/18 | named on the item (Abänderungsantrag im Plenum) | parental rights and education |
+| 17 May 2018 | [Schulorganisationsgesetz, Land- und forstwirtschaftliche Bundesschulgesetz, Schulunterrichtsgesetz und Schulpflichtgesetz 1985 (ÖVP, FPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/AA/17) | XXVI/AA/17 | named on the item (Abänderungsantrag im Plenum) | parental rights and education |
+| 8 May 2018 | [Schulorganisationsgesetz, Land- und forstwirtschaftliche Bundesschulgesetz, Schulunterrichtsgesetz und Schulpflichtgesetz 1985](https://www.parlament.gv.at/gegenstand/XXVI/I/120) | XXVI/I/120 | named on the item (Ausschussbericht) | parental rights and education |
 
 ## Questions on our ground (1)
 
@@ -52,11 +76,28 @@ The latest 20:
 |---|---|---|---|---|
 | 17 Jun 2025 | [Islamistische Sittenwächter an österreichischen Schulen - beantwortet durch 2098/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2619) | XXVIII/J/2619 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (10)
+## Committees and groups (11)
 
 - **Committees:** Ausschuss für Bauten und Wohnen (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 24 September 2026); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Obmann, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 19 March 2025); Tourismusausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 voraussichtlich (von 4.001 bis 8.000 Euro) für 2024 |  | 3 voraussichtlich (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 voraussichtlich (von 4.001 bis 8.000 Euro) für 2025 |  | 3 voraussichtlich (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Kärnten | Mitglied des Landesparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Kärntner Heimatdienst | Mitglied des Vorstands (Schriftführer) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verband freiheitlicher Akademiker Kärnten | Obmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Tätigkeit im Verlagswesen | Tätigkeit im Verlagswesen | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Tätigkeit in Immobilienwirtschaft | Tätigkeit in Immobilienwirtschaft | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

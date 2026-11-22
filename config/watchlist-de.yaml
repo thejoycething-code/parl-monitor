@@ -1,17 +1,112 @@
-# German entity watchlist -- EMPTY ON PURPOSE (22 September 2026).
+# German entity watchlist -- SEEDED FOR THE TEAM TO PRUNE (28 October 2026).
+#
+# Chris, 28 October 2026 ("Germany seeded, for the team to prune";
+# config/decisions-de.yaml fill-watchlist): Claude seeds it from what is on
+# our ground, the German team strikes what does not belong. Until 28 October
+# the file was empty on purpose (22 September 2026).
 #
 # config/watchlist.yaml is English: bill short titles, Act names, UK
 # organisations, several of them case-sensitive acronyms. Against German text
 # it contributes noise and zero recall, so the German collectors load THIS
-# file instead and get a real, empty Watchlist rather than the wrong one.
+# file instead and get the German watchlist rather than the wrong one.
 #
-# What belongs here when the German team fills it: named Bundestag bills we
-# are tracking, the Land bills that matter, and the German organisations on
-# either side of our issues. A watchlist hit carries an item regardless of
-# keyword match, at minimum score 2, so every entry is a deliberate promise
-# that the thing named is always worth reading.
+# APPLIED BY KEY, NEVER BY TITLE. A watched key is always read, whatever its
+# words (src/editions/de.py, tools/de_monitor.py): it comes first in the
+# edition and a stage move on it is never dropped. When the store gave the
+# item no area (its title carries no taxonomy-de term), the entry's own areas
+# are used. Two sections, both read by key only; src/filter.load_watchlist
+# ignores them, so nothing here is ever matched as a word in German text:
+#
+#   vorgaenge: DIP Vorgang ids ('340008'), the store's de_vorgaenge.vorgang_id.
+#              Ids are DIP's own and never renumbered, across Wahlperioden.
+#   votes:     abgeordnetenwatch poll ids ('6315'), de_divisions.vote_id.
+#              The two id ranges do not meet (Vorgänge are six digits,
+#              polls four), which matters because the readers merge them.
+#
+# HOW THE SEED WAS CHOSEN: every Vorgang of the 21st Wahlperiode in the store
+# (2,395 rows on 27 October 2026) that is a bill, motion, Länder resolution or
+# EU item, still open (not Verkündet, Abgelehnt, Angenommen or erledigt), and
+# either scored 2 or 3 by the judge or plainly ours by its title although the
+# taxonomy missed it (marked MISSED). Questions are left out: a question is
+# answered once and is never a thing to watch. Closed Vorgänge are left out:
+# nothing more can happen to them. The DIP API was not reachable from where
+# the seed was drawn, so Vorgänge the term search never stored are not here;
+# the team should add those by id.
+#
+# TO PRUNE: delete the entry. TO ADD: the DIP id from the Vorgang's URL
+# (dip.bundestag.de/vorgang/.../<id>), its areas, and one line of why.
+#
+# organisations / people: deliberately EMPTY. A name in those lists IS
+# matched as a word in every German text read (src/filter.load_watchlist),
+# so it is a promise that any item naming it is worth reading. Proposals for
+# the team, NOT live until moved into the list: pro familia, Bundesverband
+# Lebensrecht, Aktion Lebensrecht für Alle (ALfA), Deutsche Gesellschaft für
+# Humanes Sterben (DGHS), Dignitas Deutschland, Verein Sterbehilfe, LSVD+,
+# Bundesverband Trans*, Demo für Alle, Kommissariat der deutschen Bischöfe,
+# Bevollmächtigter des Rates der EKD.
 bills: {}
-acts_watch: []
-processes: []
-organisations: []
-people: []
+
+vorgaenge:
+  # 1 Abortion
+  "338365": {areas: [1],
+             why: "5. MuKStiftÄndG: the Bundesstiftung Mutter und Kind, the federal fund for pregnant women in need (Regierungsentwurf, Überwiesen)."}
+  "337053": {areas: [1],
+             why: "AfD motion: exclude pro familia from statutory pregnancy-conflict counselling (Beschlussempfehlung liegt vor)."}
+  "333042": {areas: [1],
+             why: "AfD motion: end German funding of UNFPA (Überwiesen)."}
+  "333268": {areas: [1],
+             why: "EU item: the Commission's reply to the 'My Voice, My Choice' citizens' initiative on abortion access."}
+  # 3 Gender medicine and children; 5 Sex-based rights
+  "340008": {areas: [3, 5],
+             why: "MISSED. AfD bill amending SGB VIII: 'Rückbesinnung auf biologische Geschlechter in der Kinder- und Jugendhilfe' (6 October 2026, Überwiesen). Stored with no area: taxonomy-de has 'biologisches Geschlecht' in the singular only."}
+  "337917": {areas: [3],
+             why: "Greens motion: self-determination and secure supply of care for 'Geschlechtsinkongruenz' (Überwiesen)."}
+  "337315": {areas: [3, 5],
+             why: "Linke motion: secure medical care for trans and non-binary people (Überwiesen)."}
+  "325528": {areas: [5],
+             why: "AfD motion: repeal the Selbstbestimmungsgesetz (Überwiesen)."}
+  # 4 Conversion practices
+  "337142": {areas: [4],
+             why: "EU item: the Commission's reply to the citizens' initiative for an EU ban on conversion practices."}
+  # 7 Free speech, privacy and civil liberties
+  "340006": {areas: [7],
+             why: "AfD bill: Gesetz zur Gewährleistung der Meinungsfreiheit in den sozialen Netzwerken (8 October 2026, Überwiesen)."}
+  "335813": {areas: [7],
+             why: "AfD bill: abolish § 188 StGB, insulting politicians (Überwiesen). An earlier version (322910) was rejected 29 January 2026."}
+  "326650": {areas: [7],
+             why: "AfD bill: restrict house searches for speech offences (Beschlussempfehlung liegt vor)."}
+  "337565": {areas: [7],
+             why: "AfD motion: transparency and proportionality in Volksverhetzung prosecutions (noch nicht beraten)."}
+  "335245": {areas: [7],
+             why: "Linke motion: Demokratie stärken, Meinungsfreiheit schützen (Überwiesen)."}
+  "329373": {areas: [7],
+             why: "AfD motion: no chat control in any form (Überwiesen)."}
+  "326902": {areas: [7],
+             why: "AfD motion: no to the EU chat control regulation (Überwiesen)."}
+  # 9 Marriage and family
+  "337002": {areas: [9, 12],
+             why: "AfD motion: prevent forced and child marriage (Überwiesen)."}
+  "326581": {areas: [9],
+             why: "AfD motion on family policy and the birth rate (Beschlussempfehlung liegt vor)."}
+  "336554": {areas: [9],
+             why: "Linke motion: reform Ehegattensplitting, the joint taxation of married couples (Beschlussempfehlung liegt vor)."}
+  # 12 Prostitution, trafficking and sexual exploitation
+  "335474": {areas: [12],
+             why: "Government bill: stronger prosecution of trafficking and sexual exploitation, and transposing an EU directive (Überwiesen)."}
+  "336173": {areas: [12],
+             why: "Greens motion: protect victims, fight trafficking and forced prostitution (Überwiesen)."}
+  "336557": {areas: [12],
+             why: "AfD motion: record, research and fight group-based sexual exploitation of minors ('grooming gangs') (Überwiesen)."}
+  "323666": {areas: [12],
+             why: "MISSED. EU item: the proposed recast directive on combating child sexual abuse and exploitation. Stored with no area."}
+  # 13 Organ donation
+  "338284": {areas: [13],
+             why: "Cross-party group bill: opt-out organ donation (Widerspruchsregelung), 4th TPG amendment (Überwiesen)."}
+  "325947": {areas: [13],
+             why: "Bundesrat bill: opt-out organ donation (Widerspruchslösung) (Überwiesen)."}
+  "339209": {areas: [13],
+             why: "Group motion, the alternative to opt-out: keep donation voluntary, raise registration (Überwiesen)."}
+
+votes:
+  "6315": {areas: [7],
+           why: "MISSED. Änderung der Internationalen Gesundheitsvorschriften (the WHO IHR amendments), recorded vote of 6 November 2025. Stored with no area."}

@@ -437,9 +437,14 @@ REGIONS = {
                            "no machine-readable forward agenda"),
     "sde": ra.region("Santiago del Estero", status="no-route",
                      note="no legislature site resolves (13 October 2026)"),
+    # Re-checked 23 October 2026 (Chris, 'source the data where we are
+    # short'): diputadossanjuan.gob.ar's Orden del día category (Joomla, RSS
+    # at ?format=feed&type=rss) carries each sitting's convocation decree and
+    # a PDF annex with a text layer, posted two days before the sitting
+    # (20 October for 22 October); the Saturday weekly never sees one ahead.
     "sj": ra.region("San Juan", status="no-route",
-                    note="órdenes del día are announced by RSS with PDF links only after they are set; "
-                         "the PDFs are not parsed (phase 2)"),
+                    note="órdenes del día are published two days before each sitting (convocation "
+                         "decree and PDF annex); the weekly, on Saturdays, never finds one ahead"),
     "juj": ra.region("Jujuy", status="no-route",
                      note="the Legislatura's JSON lists projects; no session or committee agenda endpoint "
                           "found"),

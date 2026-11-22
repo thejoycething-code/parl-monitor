@@ -48,7 +48,9 @@ from src.ingest import divisions as div_ingest
 
 BRIEFS = os.path.join(ROOT, "data", "briefs")
 REPO = "thejoycething-code/parl-monitor"
-TRACKER = "https://parl-monitor-partner.vercel.app/mp-votes.html"
+# Westminster's vote page (23 October 2026: mp-votes.html removed; Chris, "Remove the
+# partner vote trackers").
+TRACKER = "https://parliamentary-monitor.vercel.app/uk-votes.html"
 HANSARD_DAY = "https://hansard.parliament.uk/{house}/{date}"
 VANDP = ("https://commonsbusiness.parliament.uk/document/search?date={date}"
          "&type=VotesAndProceedings")

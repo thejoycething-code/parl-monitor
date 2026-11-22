@@ -1,6 +1,6 @@
 # Kaniak Gerhard, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4C Hausruckviertel (O)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (9 November 2017 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (241)
+
+DERIVED positions (241, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 116.
+By area (every vote): abortion: “Dafür” 4, “Dagegen” 2; assisted dying: “Dafür” 12, “Dagegen” 6; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 42, “Dafür” 25; parental rights and education: “Dafür” 9, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 20, “Dagegen” 10; marriage and family: “Dagegen” 40, “Dafür” 38; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 4, “Dagegen” 3; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -43,27 +58,58 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 11 Nov 2025 | [Bundesverfassungsgesetz über die zwei biologischen Geschlechter, mit dem das Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger…](https://www.parlament.gv.at/gegenstand/XXVIII/I/281) | XXVIII/I/281 | named on the item (Ausschussbericht) | sex-based rights, **watched** |
-| 17 Apr 2024 | [Verbot von Off-Label-Verschreibung von "Pubertätsblockern"](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1219) | XXVII/UEA/1219 | named on the item (Unselbständiger Entschließungsantrag) | gender medicine and children |
-| 29 Mar 2023 | [Verbot der Off-Label-Verschreibung von "Pubertätsblockern"](https://www.parlament.gv.at/gegenstand/XXVII/A/3286) | XXVII/A/3286 | named on the item (Selbständiger Entschließungsantrag) | gender medicine and children |
+| 17 Apr 2024 | [Verbot von Off-Label-Verschreibung von "Pubertätsblockern" (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1219) | XXVII/UEA/1219 | named on the item (Unselbständiger Entschließungsantrag) | gender medicine and children |
+| 29 Mar 2023 | [Verbot der Off-Label-Verschreibung von "Pubertätsblockern" (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3286) | XXVII/A/3286 | named on the item (Selbständiger Entschließungsantrag) | gender medicine and children |
 
 ## Questions on our ground (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 13 Jan 2023 | [Pubertätsblocker für Kinder? Nicht euer Ernst! - beantwortet durch 13104/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/13495) | XXVII/J/13495 | named on the item (Schriftliche Anfrage) | gender medicine and children |
+| 13 Jan 2023 | [Pubertätsblocker für Kinder? Nicht euer Ernst! - beantwortet durch 13104/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/13495) | XXVII/J/13495 | named on the item (Schriftliche Anfrage) | gender medicine and children |
 
-## Committees and groups (11)
+## Committees and groups (15)
 
 - **Committees:** **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Obmann, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Mitglied, since 24 October 2024); Finanzausschuss (Mitglied, since 26 February 2025); Landesverteidigungsausschuss (Mitglied, since 26 February 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Landesverteidigungsausschusses (Mitglied, since 26 February 2025); Ständiger Unterausschuss in ESM-Angelegenheiten (Ersatzmitglied, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Japan (Mitglied); Parlamentarische Gruppe Österreich-Schweiz (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (21)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2025 |  | 5 (über 12.000 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 voraussichtlich (über 12.000 Euro) für 2024 |  | 5 voraussichtlich (über 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 voraussichtlich (über 12.000 Euro) für 2026 |  | 5 voraussichtlich (über 12.000 Euro) | 2026-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Conquerius Deutschland GmbH, D-87600 Kaufbeuren, HRB-12755 | Geschäftsführer | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Dinghofer-Institut (Studiengesellschaft für Politikforschung) | Obmann des Vereins | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Bezirksparteiobmann Vöcklabruck | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Schörfling | Ortsparteiobmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitlicher Parlamentsklub | Finanzreferent | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SSV Sportschützen Vöcklabruck | Obmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Conquerius Deutschland GmbH, D-87600 Kaufbeuren, HRB-12755 | GF | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Fidelitus GmbH, Laakirchen, FN 495612t | Geschäftsführender Gesellschafter | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | K2 Beteiligung GmbH, Laakirchen, FN 429966d | Geschäftsführender Gesellschafter | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Kaniak Beteiligung GmbH, Laakirchen, FN 411704y | Geschäftsführender Gesellschafter | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Kaniak Holding GmbH, Schörfling, FN 430490z | GF | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | KH2 GmbH, 4861 Schörfling, FN 618178k | GF | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | LGZ GmbH, 4663 Laakirchen, FN 527062 t | GF | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | MERCI henry GmbH, 4600 Wels, FN 498671s | Prokurist | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Pro Med Bau GmbH, 4861 Schörfling, FN 313463a | GF | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Vexillum GmbH, 4600 Wels, FN 377245y | GF | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Helios Apotheke Mag. Kaniak KG | Apotheker | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Österreichisches Bundesheer | Miliz - Heeresapotheker | Vermögensvorteile (lit. e) |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

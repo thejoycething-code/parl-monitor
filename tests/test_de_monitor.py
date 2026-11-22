@@ -727,6 +727,37 @@ class UnscoredRowsAreShownTests(unittest.TestCase):
         self.assertIn("await the judge", dm.dm_summary(conn, TODAY))
 
 
+class WatchedRowsWithoutAreasTests(unittest.TestCase):
+    """config/watchlist-de.yaml (seeded 28 October 2026): a watched Vorgang
+    the taxonomy gave no area still reaches the edition, with the entry's
+    areas; an unwatched one with no area does not."""
+
+    def test_a_watched_vorgang_with_no_stored_area_renders(self):
+        conn = _conn()
+        _vorgang(conn, "340008", "Rückbesinnung auf biologische Geschlechter", areas="[]")
+        _vorgang(conn, "999999", "Ein Gesetz ohne Bereich", areas="[]")
+        got = {str(r["vorgang_id"]): r for r in dm.ours(conn, "de_vorgaenge", "datum")}
+        self.assertEqual(got["340008"]["areas"], "[3, 5]")
+        self.assertNotIn("999999", got)
+        text = _render(conn)
+        self.assertIn("Rückbesinnung auf biologische Geschlechter", text)
+        self.assertNotIn("Ein Gesetz ohne Bereich", text)
+
+    def test_a_watched_bundestag_vote_with_no_stored_area_is_read(self):
+        conn = _conn()
+        _division(conn, "6315", "Internationale Gesundheitsvorschriften", areas="[]")
+        _division(conn, "6316", "Ein Wahlrechtsantrag", areas="[]")
+        got = {str(r["vote_id"]): r for r in dm.divisions(conn)}
+        self.assertEqual(got["6315"]["areas"], "[7]")
+        self.assertNotIn("6316", got)
+        self.assertEqual(dm.divisions(conn, bundestag=False), [])
+
+    def test_a_watched_row_below_the_bar_stays_out(self):
+        conn = _conn()
+        _vorgang(conn, "340008", "Rückbesinnung", areas="[]", score=0, why="Not ours.")
+        self.assertEqual(dm.ours(conn, "de_vorgaenge", "datum"), [])
+
+
 class DmOrderingTests(unittest.TestCase):
     def test_the_newest_leads_within_a_score(self):
         """A weekly DM led with six Vorgänge from 2024 because the sort ran

@@ -1,0 +1,105 @@
+{
+ "expected": {
+  "house-118-1-301": {
+   "applied": [],
+   "areas": [
+    1,
+    5
+   ],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "118/hamdt/223"
+   ],
+   "status": "ok"
+  },
+  "house-119-1-180": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "119/hamdt/35"
+   ],
+   "status": "ok"
+  },
+  "senate-119-1-311": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "119/samdt/2307"
+   ],
+   "status": "ok"
+  },
+  "senate-119-2-158": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "119/samdt/5457"
+   ],
+   "status": "ok"
+  }
+ },
+ "rows": {
+  "house-118-1-301": {
+   "amendment_key": "118/hamdt/223",
+   "amendment_text": "An amendment numbered 10 printed in House Report 118-142 to prohibit TRICARE from covering and the Department of Defense from furnishing sex reassignment surgeries and gender hormone treatments for transgender individuals. | Amendment prohibits TRICARE from covering and the Department of Defense from furnishing sex reassignment surgeries and gender hormone treatments for transgender individuals.",
+   "areas": "[5]",
+   "chamber": "house",
+   "date": "2023-07-13",
+   "key": "house-118-1-301",
+   "question": "On Agreeing to the Amendment",
+   "title": "On Agreeing to the Amendment (118/hamdt/223)"
+  },
+  "house-119-1-180": {
+   "amendment_key": "119/hamdt/35",
+   "amendment_text": "An amendment comprised of the following amendments printed in House Report 119-167 as en bloc No. 2: Nos. 1, 14, 15, 19, 25, 28, and 32. | Amendment en bloc No. 2 comprised of the amendments numbered 1, 14, 15, 19, 25, 28, and 32, printed in House Report 119-167.",
+   "areas": "[1]",
+   "chamber": "house",
+   "date": "2025-06-25",
+   "key": "house-119-1-180",
+   "question": "On Agreeing to the Amendment",
+   "title": "On Agreeing to the Amendment (119/hamdt/35)"
+  },
+  "senate-119-1-311": {
+   "amendment_key": "119/samdt/2307",
+   "amendment_text": "In the nature of a substitute.",
+   "areas": "[]",
+   "chamber": "senate",
+   "date": "2025-06-12",
+   "key": "senate-119-1-311",
+   "question": "On the Amendment S.Amdt. 2307 to S. 1582 (No short title on file)",
+   "title": "On the Amendment S.Amdt. 2307 to S. 1582 (No short title on file) (119/samdt/2307)"
+  },
+  "senate-119-2-158": {
+   "amendment_key": "119/samdt/5457",
+   "amendment_text": "To prohibit the Department of Justice from using taxpayer funds to make settlement payments to individuals convicted of assaulting law enforcement officers on January 6, 2021.",
+   "areas": "[]",
+   "chamber": "senate",
+   "date": "2026-06-05",
+   "key": "senate-119-2-158",
+   "question": "On the Motion (Motion to Waive All Applicable Budgetary Discipline Re: Coons Amdt. No. 5457)",
+   "title": "On the Motion (Motion to Waive All Applicable Budgetary Discipline Re: Coons Amdt. No. 5457) (119/samdt/5457)"
+  }
+ },
+ "state": {},
+ "urls": {
+  "https://api.congress.gov/v3/amendment/118/hamdt/223/text?format=json": "176806cb314e",
+  "https://api.congress.gov/v3/amendment/118/hamdt/223?format=json": "5dfade788666",
+  "https://api.congress.gov/v3/amendment/119/hamdt/35/text?format=json": "722721522b0b",
+  "https://api.congress.gov/v3/amendment/119/hamdt/35?format=json": "27066bbe8bc1",
+  "https://api.congress.gov/v3/amendment/119/samdt/2307/text?format=json": "24548f97a600",
+  "https://api.congress.gov/v3/amendment/119/samdt/2307?format=json": "74b3286a9305",
+  "https://api.congress.gov/v3/amendment/119/samdt/5457/text?format=json": "a573f17ec406",
+  "https://api.congress.gov/v3/amendment/119/samdt/5457?format=json": "b2a18218d89d",
+  "https://api.congress.gov/v3/committee-report/119/hrpt/167/text?format=json": "2900ffe06bd5",
+  "https://www.congress.gov/118/crec/2023/07/13/169/120/modified/CREC-2023-07-13-pt1-PgH3504.htm": "7f1e087a494a",
+  "https://www.congress.gov/119/crec/2025/06/05/171/96/modified/CREC-2025-06-05-pt1-PgS3259-5.htm": "f62672efd2e4",
+  "https://www.congress.gov/119/crec/2026/06/03/172/94/modified/CREC-2026-06-03-pt1-PgS2529-3.htm": "66c34c27ffad",
+  "https://www.congress.gov/119/crpt/hrpt167/generated/CRPT-119hrpt167.htm": "a7c380ccb800"
+ }
+}

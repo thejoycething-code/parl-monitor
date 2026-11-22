@@ -1,6 +1,6 @@
 # Sonco Villanueva, Helard Bladimir
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** ahora-nacion; latest seen in the member list
 - **Constituency or region:** puno
@@ -13,21 +13,26 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Terms in the source:** 2026-2031, ahora-nacion (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: AN (first 5 August 2026, last 6 October 2026).
+- Recorded at votes in the store: AN (first 5 August 2026, last 29 October 2026); AN (first 22 October 2026, last 22 October 2026); AN (first 10 November 2026, last 17 November 2026).
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 10 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE PROHÍBE EL ACCESO A CUENTAS PERSONALES EN REDES SOCIALES A MENORES DE QUINCE AÑOS PARA FORTALECER LA PROTECCIÓN… | 00819-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
 | 5 Aug 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA PREVENIR Y SANCIONAR LA VIOLENCIA SEXUAL DIGITAL MEDIANTE INTELIGENCIA ARTIFICIAL | 00006-2026-2031-CD | author | sex-based rights, prostitution and trafficking |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 10 of 17 recorded vote(s) (7 absent), 2026-08-05 to 2026-10-06.
+- **Plenary votes** (derived): cast a vote in 18 of 31 recorded vote(s) (11 absent, 2 excused or on leave), 2026-08-05 to 2026-11-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

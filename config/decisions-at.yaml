@@ -1,0 +1,263 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the AUSTRIA monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Austrian campaigner or channel get the Austrian edition, or does it stay a DM to Chris alone?"
+    about: "Nationalrat Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/austria-scope.md:13 (\"delivered to Christopher alone (Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: ris-permission
+    decision: "Does CitizenGO ask the Bundeskanzleramt's RIS team for written permission to use the RIS open-data API (robots.txt Disallow: /), so made law and Land laws can be read?"
+    about: "Rechtsinformationssystem"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "email the Bundeskanzleramt" on the decisions page,
+      28 October 2026.
+    options:
+      - "email the Bundeskanzleramt"
+      - "leave the gap"
+    recommended: "email the Bundeskanzleramt"
+    reason: "the parser is ready and Logius's yes (22 October) is the precedent"
+    source: "docs/austria-regions-scope.md:211-215; docs/austria-scope.md:525; docs/robots-runtime.md:720; docs/country-parity-handover.md:232, 2014-2019"
+
+  - id: meineabgeordneten
+    decision: "The meineabgeordneten.at licence request (AT5, sent 9 October) has no reply: chase it, or drop Austrian member interests?"
+    about: "meineabgeordneten"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "chase once" on the decisions page, 28 October 2026.
+    options:
+      - "chase once"
+      - "drop it"
+    recommended: "chase once"
+    reason: "one reminder is cheap; interests are otherwise missing"
+    source: "docs/country-parity-handover.md:1199; docs/austria-scope.md:428, 477"
+
+  - id: unread-bill-directions
+    decision: "Which side are we on for the Austrian motions with no direction on file (third gender entry, \"Meinungsfreiheit statt schleichender Zensur\", an EU religious-freedom envoy, press freedom)?"
+    about: "Geschlechtseintrag"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude drafts directions for Chris" on the
+      decisions page, 28 October 2026.
+    options:
+      - "Claude drafts directions for Chris"
+      - "leave them unscored"
+    recommended: "Claude drafts directions for Chris"
+    reason: "66 of 70 Austrian readings wait on a direction"
+    source: "config/at_stance.yaml:611-686; docs/5ca-at-shortlist.md"
+
+  - id: sterbeverfuegung-bundesrat
+    decision: "Is the Bundesrat's 56-0 no-objection vote on the Sterbeverfügungsgesetz amendment signed, or marked not placeable?"
+    about: "Sterbeverfügung"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-18
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "mark not placeable" on the decisions page, 28
+      October 2026.
+    options:
+      - "sign as proposed"
+      - "mark not placeable"
+    recommended: "mark not placeable"
+    reason: "a unanimous vote tells nobody apart"
+    source: "docs/5ca-at-shortlist.md (#1)"
+
+  - id: land-votes
+    decision: "Are Land votes read as votes (phase 2: all of Oberösterreich's decisions with Klub lines)?"
+    about: "Oberösterreich"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "build phase 2" on the decisions page, 28 October
+      2026.
+    options:
+      - "build phase 2"
+      - "leave"
+    recommended: "leave"
+    reason: "no Land vote on our ground has been missed yet"
+    source: "docs/austria-regions-scope.md:224-226"
+
+  - id: tirol-reader
+    decision: "Is Tirol's open consultation-drafts page worth a reader, given the Tirol and Kärnten Landtage are blocked?"
+    about: "Tirol"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "build it" on the decisions page, 28 October 2026.
+    options:
+      - "build it"
+      - "leave"
+    recommended: "leave"
+    reason: "until a Tirol item matters"
+    source: "docs/austria-regions-scope.md:216-217"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Austrian (German) term list as a native speaker, using the review pack of 20 October?"
+    about: "Lebensschutz"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/at.md:22-25; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: klub-votes
+    decision: "How are Austrian member positions derived?"
+    about: "Klub"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "From Klub votes, labelled (X5). No verbatim words."
+    source: "docs/country-decisions-2026-10-10.md:38; docs/austria-scope.md:396-399"
+
+  - id: scope-calls
+    decision: "What is in scope for Austria?"
+    about: "Pride"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Family benefits area 9 (AT2); Pride and queer funding in (AT3)."
+    source: "docs/country-decisions-2026-10-10.md:61-62"
+
+  - id: face-veil
+    decision: "Which side are the face-veil motions?"
+    about: "XXVIII/A/1054"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "With us: \"Religious-symbol bans are all with us, veils included\"."
+    source: "docs/country-decisions-2026-10-12.md:78-82"
+
+  - id: landtage-watchlist
+    decision: "How is the Landtage watchlist made?"
+    about: "Landtag watchlist"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "\"Seed from what's on our ground.\" (12 October); \"Accept the watchlists, apply the terms after measuring\" (13 October)."
+    source: "docs/country-decisions-2026-10-12.md:237, 247-251; docs/country-parity-handover.md:1728"
+
+  - id: portraits
+    decision: "Are Austrian portraits used internally?"
+    about: "portrait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Yes for all four\"."
+    source: "docs/portraits-logos-licences.md:179-182"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

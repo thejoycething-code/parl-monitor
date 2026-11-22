@@ -1,6 +1,6 @@
 # Naïma Moutchou
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -14,19 +14,29 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); HOR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); HOR (19 July 2024 to 12 November 2025).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 12 November 2025).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 8 February 2022); HOR (first 12 July 2022, last 28 May 2024); HOR (first 9 October 2024, last 12 November 2025).
 
-## Votes on our ground (43)
+## Votes on our ground (105)
 
-Recorded positions (43): “contre” 36, “pour” 4, “nonVotant” 2, “abstention” 1.
-By area (every vote): assisted dying: “contre” 3, “pour” 3, “abstention” 1; sex-based rights: “nonVotant” 2; marriage and family: “contre” 33, “pour” 1.
+Recorded positions (105): “contre” 60, “pour” 34, “nonVotant” 6, “abstention” 5.
+By area (every vote): abortion: “nonVotant” 2, “pour” 1; assisted dying: “contre” 4, “pour” 4, “abstention” 1; sex-based rights: “contre” 4, “pour” 3, “nonVotant” 2; free speech and civil liberties: “contre” 8, “pour” 3; religious freedom: “pour” 7, “contre” 5; marriage and family: “contre” 33, “nonVotant” 1, “pour” 1; surrogacy and embryology: “pour” 14, “contre” 6, “abstention” 4, “nonVotant” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 85, against it 8.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Nov 2025 | nonVotant | HOR (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas | abortion, tier 1 |
+| 9 Nov 2025 | nonVotant | HOR (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas | surrogacy and embryology, tier 1 |
 | 26 Jun 2025 | pour | HOR (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | HOR (at the vote) | [l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2741) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 138 de M. Piquemal à l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2740) | marriage and family, tier 2 |
@@ -45,10 +55,8 @@ The latest 20:
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 185 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2727) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 184 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2726) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | HOR (at the vote) | [le sous-amendement n° 183 de M. Piquemal à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2725) | marriage and family, tier 2 |
-| 26 Jun 2025 | contre | HOR (at the vote) | [l'amendement n° 15 de Mme Balage El Mariky et les amendements identiques suivants à l'article 1er A de la proposition de loi visant à renfo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2724) | marriage and family, tier 2 |
-| 26 Jun 2025 | contre | HOR (at the vote) | [l'amendement n° 16 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2723) | marriage and family, tier 2 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

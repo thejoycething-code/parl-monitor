@@ -1,6 +1,6 @@
 # Prammer Agnes Sirkka, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** GRÜNE; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4 Oberösterreich (O)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: GRÜNE (9 January 2020 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 132, “Dagegen” 53.
-By area (every vote): abortion: “Dafür” 4; assisted dying: “Dafür” 7, “Dagegen” 5; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 37, “Dagegen” 17; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 42, “Dagegen” 17; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 4; assisted dying: “Dafür” 7, “Dagegen” 5; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 37, “Dagegen” 17; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 42, “Dagegen” 17; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -53,14 +68,14 @@ The latest 20:
 | 25 Mar 2026 | [Prüfung der Schließung bzw. des Verbots des Imam-Ali-Zentrums in Wien (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/783) | XXVIII/A/783 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
 | 21 Jan 2026 | [Obsorge ab Tag 1 (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/673) | XXVIII/A/673 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 | 24 Sep 2025 | [Waffen sichern - Leben schützen. Klare Gesetze für Waffenverwahrung zum Schutz vor Suiziden und Femiziden (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/121) | XXVIII/UEA/121 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights |
-| 15 Dec 2023 | [Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023](https://www.parlament.gv.at/gegenstand/XXVII/AA/364) | XXVII/AA/364 | named on the item (Abänderungsantrag im Plenum) | surrogacy and embryology |
+| 15 Dec 2023 | [Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023 (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/AA/364) | XXVII/AA/364 | named on the item (Abänderungsantrag im Plenum) | surrogacy and embryology |
 | 5 Dec 2023 | [Einrichtung eines zentralen Registers über Samen- und Eizellspenden](https://www.parlament.gv.at/gegenstand/XXVII/I/2346) | XXVII/I/2346 | named on the item (Ausschussbericht) | surrogacy and embryology |
 | 5 Dec 2023 | [Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023](https://www.parlament.gv.at/gegenstand/XXVII/I/2345) | XXVII/I/2345 | named on the item (Ausschussbericht) | surrogacy and embryology |
-| 24 Nov 2023 | [Einrichtung eines zentralen Registers über Samen- und Eizellspenden](https://www.parlament.gv.at/gegenstand/XXVII/A/3755) | XXVII/A/3755 | named on the item (Selbständiger Entschließungsantrag) | surrogacy and embryology |
-| 24 Nov 2023 | [Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023](https://www.parlament.gv.at/gegenstand/XXVII/A/3754) | XXVII/A/3754 | named on the item (Selbständiger Antrag) | surrogacy and embryology |
+| 24 Nov 2023 | [Einrichtung eines zentralen Registers über Samen- und Eizellspenden (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/3755) | XXVII/A/3755 | named on the item (Selbständiger Entschließungsantrag) | surrogacy and embryology |
+| 24 Nov 2023 | [Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023 (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/3754) | XXVII/A/3754 | named on the item (Selbständiger Antrag) | surrogacy and embryology |
 | 13 Oct 2023 | [Strafgesetzbuch, Strafprozeßordnung 1975, Kommunikationsplattformen-Gesetz und Audiovisuelle Mediendienste-Gesetz](https://www.parlament.gv.at/gegenstand/XXVII/I/2260) | XXVII/I/2260 | named on the item (Ausschussbericht) | free speech and civil liberties |
-| 16 Dec 2021 | [Sterbeverfügungsgesetz, Suchtmittelgesetz und Strafgesetzbuch](https://www.parlament.gv.at/gegenstand/XXVII/AA/204) | XXVII/AA/204 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
-| 10 Dec 2020 | [Kommunikationsplattformen-Gesetz und KommAustria-Gesetz](https://www.parlament.gv.at/gegenstand/XXVII/AA/91) | XXVII/AA/91 | named on the item (Abänderungsantrag im Plenum) | free speech and civil liberties |
+| 16 Dec 2021 | [Sterbeverfügungsgesetz, Suchtmittelgesetz und Strafgesetzbuch (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/AA/204) | XXVII/AA/204 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
+| 10 Dec 2020 | [Kommunikationsplattformen-Gesetz und KommAustria-Gesetz (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/AA/91) | XXVII/AA/91 | named on the item (Abänderungsantrag im Plenum) | free speech and civil liberties |
 | 24 Apr 2020 | [Meinungsfreiheit statt schleichender Zensur](https://www.parlament.gv.at/gegenstand/XXVII/I/138) | XXVII/I/138 | named on the item (Ausschussbericht) | free speech and civil liberties |
 
 ## Questions on our ground (3)
@@ -71,12 +86,30 @@ The latest 20:
 | 25 Sep 2025 | [Kooperationsvereinbarung zwischen dem Bundesministerium für Inneres und der islamistischen Terrorgruppe der Taliban - beantwortet durch 293…](https://www.parlament.gv.at/gegenstand/XXVIII/J/3403) | XXVIII/J/3403 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 14 Aug 2025 | [Von Frauenmord bis Suizidprävention - dringende Fragen zum Waffenrecht - beantwortet durch 2669/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3142) | XXVIII/J/3142 | named on the item (Schriftliche Anfrage) | assisted dying |
 
-## Committees and groups (16)
+## Committees and groups (17)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Mitglied, since 11 December 2025); Ausschuss für innere Angelegenheiten (Mitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Schriftführerin, since 26 February 2025); Ausschuss für Konsumentenschutz (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Geschäftsordnungsausschuss (Schriftführerin, since 24 October 2024); Immunitätsausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Obfraustellvertreterin, since 24 October 2024); Sportausschuss (Mitglied, since 26 February 2025); Sportausschuss (Obfrau, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Mitglied, since 26 February 2025); Verfassungsausschuss (Mitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Tschechien (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Ersatzmitglied, since 22 October 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2024 |  | 2 (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Grüne Leonding | Stadtsprecher-Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Grüne Oberösterreich | Mitglied des Landesvorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Leondinga.at Verein für Musik, Freizeit und Fliesentische | Schriftführerin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Oberösterreichischer Fußballverband | Obfrau des Kontroll- und Meldereferats | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Margaretha Lupac Stiftung für Parlamentarismus und Demokratie | Ersatzmitglied des Kuratoriums (ab 08.01.2025) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Leonding | Gemeinderätin | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 29 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

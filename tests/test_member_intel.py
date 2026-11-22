@@ -197,10 +197,13 @@ class Store(unittest.TestCase):
                          (2,))
 
     def test_collect_poland_through_a_fake_client(self):
-        client = FakeClient([("/term10/committees", fixture("pl_committees.json"))])
+        # The bilateral groups (21 October 2026) are a second source: an empty
+        # list is a [gap] line and never costs the committees.
+        client = FakeClient([("/term10/committees", fixture("pl_committees.json")),
+                             ("/term10/bilateralGroups", [])])
         done = mi.collect(self.conn, client, "pl", TODAY, log=lambda *_: None)
         self.assertEqual(done, {"pl-committees": (9, 0)})
-        self.assertEqual(len(client.asked), 1)
+        self.assertEqual(len(client.asked), 2)
 
     def test_brazil_reads_fronts_on_our_ground_and_keeps_the_rest(self):
         # Last run read a front this week's rotation skips: its rows stand.

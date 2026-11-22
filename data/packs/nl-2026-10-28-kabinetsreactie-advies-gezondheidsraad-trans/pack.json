@@ -1,0 +1,43 @@
+{
+ "cc": "nl",
+ "date": "2026-10-28",
+ "built": "2026-10-22",
+ "sample": false,
+ "subject": "2026Z22145",
+ "title": "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren",
+ "ids": [
+  "2026Z22145",
+  "agenda:2026P16916"
+ ],
+ "areas": [
+  3,
+  5
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "65d66131-e28d-4817-bdc7-5c651e761f98",
+  "111360c7-7eec-4831-ae9b-edae78c5da2a",
+  "506b27d1-a7de-4ecd-b615-5802d9b3ae37",
+  "f7f12681-e8da-47a9-80a4-dd96ee6bb78b",
+  "95432988-c1b4-4bca-b10c-394a05c78b5a",
+  "e655d02e-3190-431c-bae5-b56fc599d024"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "2026P16916"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 5,
+ "members": 170,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "big",
+  "score": 3,
+  "where": "TWEEDE KAMER",
+  "matched_by": "2026Z22145"
+ }
+}

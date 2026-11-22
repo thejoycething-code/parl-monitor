@@ -1,6 +1,6 @@
 # Reynaldo Antonio López Cardoza
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** PCN; latest seen in the member list
 - **Constituency or region:** Chalatenango
@@ -9,17 +9,19 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 7 October 2026).
+- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 4 November 2026).
 
-## Votes on our ground (18)
+## Votes on our ground (30)
 
-Recorded positions (18): “SI” 16, “No Votado” 2.
-By area (every vote): abortion: “SI” 1; sex-based rights: “No Votado” 2; free speech and civil liberties: “SI” 14; marriage and family: “SI” 1.
+Recorded positions (30): “SI” 27, “No Votado” 3.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “No Votado” 2; free speech and civil liberties: “SI” 23, “No Votado” 1; marriage and family: “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Oct 2026 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/ED14CBA1-3013-4DC8-99CA-15A213D9A8D0.pdf) | free speech and civil liberties, tier 2 |
+| 21 Oct 2026 | SI | PCN (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/ECD91536-B8F3-4E36-BF1B-A41382C6DF49.pdf) | free speech and civil liberties, tier 2 |
 | 9 Sep 2026 | SI | PCN (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 26 Aug 2026 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | SI | PCN (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |
@@ -38,6 +40,8 @@ Every vote:
 | 25 Nov 2025 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) | free speech and civil liberties, tier 2 |
 | 25 Nov 2025 | No Votado | PCN (at the vote) | [PIEZA 4A FS: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0F208F3A-5A70-4554-B1AE-E8EDFC2D6E4E.pdf) | sex-based rights, tier 2 |
 | 18 Nov 2025 | SI | PCN (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
+
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

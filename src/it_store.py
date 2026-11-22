@@ -48,11 +48,13 @@ keeps the Camera's own deputy ID ('302422') once matched, and a deputy who
 matches no Openpolis member is keyed 'CD:<Camera deputy ID>' rather than
 guessed. `it_divisions.positions_source` says where a division's positions
 came from ('openpolis' / 'camera'). Added 10 October 2026, additively
-(ADDED_COLUMNS).
+(ADDED_COLUMNS). A Senate division says 'senato' or 'openpolis' since 21
+October 2026 (tools/it_rollcalls.py: the Senate's endpoint refused us), and
+a senator Openpolis names who matches no Senate key is 'SO:<Openpolis ID>'.
 
 THE REGIONAL COUNCILS (IT3, 12 October 2026). `it_reg_acts` holds the bills
 and motions of the councils with a usable source (tools/it_regions.py,
-docs/italy-regions-scope.md): Lombardia, Campania, Marche and the Provincia
+docs/italy-regions-scope.md): Lombardia, Lazio, Campania, Toscana, Marche and the Provincia
 autonoma di Trento. A council's own numbering is kept in the key, so a
 regional act never collides with a national reading. Where the source dates a
 status (Lombardia's committee and Aula votes) `status_date` is that date;
@@ -144,6 +146,10 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # Since 12 November 2026 stored as numbers (src/vote_intern.py): it_votes_n,
+    # the dictionary it_vote_keys, and it_votes a view with these columns,
+    # read and written as before. A store from before keeps this plain table
+    # until tools/votes_intern.py converts it.
     """CREATE TABLE IF NOT EXISTS it_votes (
         division_key TEXT NOT NULL,
         member_key   TEXT NOT NULL,
@@ -157,7 +163,7 @@ SCHEMA = (
     # 'tn/XVII/at3009929', 'cam/XII/36089', 'mar/XII/pdl-72'.
     """CREATE TABLE IF NOT EXISTS it_reg_acts (
         act_key      TEXT PRIMARY KEY,
-        region       TEXT NOT NULL,      -- 'lom' / 'cam' / 'mar' / 'tn'
+        region       TEXT NOT NULL,      -- 'lom' / 'laz' / 'cam' / 'tos' / 'mar' / 'tn'
         kind         TEXT NOT NULL,      -- the council's own type: 'Pdl', 'DDL', 'MOZ', ...
         legislature  TEXT,               -- the council's numbering: 'XII', 'XVII'
         number       TEXT,               -- '212', or NULL (a Trento motion before it is numbered)
@@ -223,20 +229,80 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS it_votes_member ON it_votes (member_key)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py it.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("it")
+
 TABLES = ("it_members", "it_bills", "it_divisions", "it_votes", "it_reg_acts",
-          "it_senate_amendments", "it_senate_amendment_votes", "it_senate_amend_acts")
+          "it_senate_amendments", "it_senate_amendment_votes", "it_senate_amend_acts",
+          "it_rulings")
+
+# The Constituencies page and its collegio pages (29 October 2026,
+# tools/pull_it_seat_results.py, src/it_seat_results.py,
+# src/it_constituencies.py): the Ministero dell'Interno's 2022 results summed
+# per collegio. Written only by tools/pull_it_seat_results.py; a chamber's
+# rows are replaced whole when it is re-read. Only the candidate's name,
+# lists, votes and outcome are kept (never the birth date, birthplace or sex).
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS it_seat_results (
+        year          INTEGER NOT NULL,   -- 2022
+        chamber       TEXT NOT NULL,      -- 'camera' / 'senato'
+        collegio      TEXT NOT NULL,      -- the collegio uninominale: 'piemonte-1-u03'
+        circ          TEXT,               -- circoscrizione (Camera) or region (Senato), as printed
+        number        INTEGER,            -- U03 -> 3
+        collegio_name TEXT,               -- 'COLLEGNO', as printed
+        pluri         TEXT,               -- its collegio plurinominale: 'piemonte-1-p01' (none in Valle d'Aosta, TAA Senato)
+        position      INTEGER NOT NULL,   -- rank by votes
+        candidate     TEXT NOT NULL,      -- 'ELENA MACCANTI'
+        lists         TEXT,               -- JSON [list or mark, ...] backing the candidate
+        coalition     TEXT,               -- src/it_parties.coalition
+        votes         INTEGER,            -- the candidate's votes, every comune summed
+        share         REAL,               -- per cent of the candidates' votes in the collegio
+        elected       INTEGER,            -- 1: the most votes, the seat
+        electors      INTEGER,            -- the collegio's, on every row
+        voters        INTEGER,
+        last_seen     TEXT,
+        PRIMARY KEY (year, chamber, collegio, candidate)
+    )""",
+    """CREATE TABLE IF NOT EXISTS it_seat_lists (
+        year          INTEGER NOT NULL,
+        chamber       TEXT NOT NULL,
+        level         TEXT NOT NULL,      -- 'U' collegio uninominale / 'P' collegio plurinominale
+        area          TEXT NOT NULL,      -- 'piemonte-1-u03' / 'piemonte-1-p01'
+        circ          TEXT,
+        list          TEXT NOT NULL,      -- as printed (src/it_parties.clean)
+        votes         INTEGER,            -- list votes
+        share         REAL,               -- per cent of the lists' votes there
+        seats         INTEGER,            -- 'P': the list's candidates elected in this collegio; 'U': NULL
+        last_seen     TEXT,
+        PRIMARY KEY (year, chamber, level, area, list)
+    )""",
+    """CREATE TABLE IF NOT EXISTS it_seat_events (
+        year          INTEGER NOT NULL,
+        chamber       TEXT NOT NULL,
+        read_at       TEXT,               -- when the chamber's zip was last read
+        collegi       INTEGER,            -- single-member winners as read (147 / 74)
+        list_seats    INTEGER,            -- list candidates elected in the collegi plurinominali, as read
+        first_seen    TEXT,
+        last_seen     TEXT,               -- re-stamped every run the step completes
+        PRIMARY KEY (year, chamber)
+    )""",
+)
+TABLES = TABLES + ("it_seat_results", "it_seat_lists", "it_seat_events")
 
 # Columns added after a table was first shipped: (table, column, type).
 # IT2 (10 October 2026): the dati.camera.it backup for the Camera.
 ADDED_COLUMNS = (
     ("it_members", "camera_id", "TEXT"),            # the Camera's deputy ID, '302422'
-    ("it_divisions", "positions_source", "TEXT"),   # 'openpolis' / 'camera'
+    ("it_divisions", "positions_source", "TEXT"),   # 'openpolis' / 'camera' / 'senato'
 )
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # it_votes is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     for table, column, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if column not in have:

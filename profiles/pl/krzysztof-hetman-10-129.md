@@ -1,6 +1,6 @@
 # Krzysztof Hetman
 
-Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Poland members](index.md).
+Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Poland members](index.md).
 
 - **Party:** PSL-TD; latest seen in the member list
 - **Constituency or region:** Lublin (6)
@@ -14,16 +14,29 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Terms in the source:** term 7, 8 November 2011 to 25 October 2011 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sejm): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSL-TD (first 15 May 2024, last 23 May 2024).
+- Recorded at votes in the store: PSL (first 13 November 2023, last 13 November 2023); PSL-TD (first 14 November 2023, last 23 May 2024).
 
-## Votes on our ground (15)
+## Votes on our ground (47)
 
-Recorded positions (15): “ABSENT” 15.
-By area (every vote): free speech and civil liberties: “ABSENT” 8; marriage and family: “ABSENT” 7.
+Recorded positions (47): “YES” 17, “ABSENT” 16, “NO” 11, “ABSTAIN” 3.
+By area (every vote): abortion: “ABSTAIN” 3, “YES” 2, “NO” 1; sex-based rights: “YES” 2; parental rights and education: “YES” 6, “NO” 2; free speech and civil liberties: “ABSENT” 8, “NO” 3, “YES” 3; religious freedom: “ABSTAIN” 3, “YES” 3, “NO” 2; marriage and family: “ABSENT” 8, “ABSTAIN” 3, “NO” 2, “YES” 1; surrogacy and embryology: “NO” 4, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 1, against us 10 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -31,6 +44,7 @@ Every vote:
 | 23 May 2024 | ABSENT | PSL-TD (at the vote) | [wniosek mniejszości 3; on: Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o wymianie informacji podatkowych z inn…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=12&NrGlosowania=8) · bill's areas | free speech and civil liberties, tier 2 |
 | 23 May 2024 | ABSENT | PSL-TD (at the vote) | [poprawka 1; on: Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o wymianie informacji podatkowych z innymi państwa…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=12&NrGlosowania=7) · bill's areas | free speech and civil liberties, tier 2 |
 | 23 May 2024 | ABSENT | PSL-TD (at the vote) | [wnioski mniejszości nr 1-2; on: Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o wymianie informacji podatkowych…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=12&NrGlosowania=6) · bill's areas | free speech and civil liberties, tier 2 |
+| 23 May 2024 | ABSENT | PSL-TD (at the vote) | [poprawka 2; on: Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie sygnalistów (druki nr 317, 381 i 381-A)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=12&NrGlosowania=17) · bill's areas | marriage and family, tier 1 |
 | 23 May 2024 | ABSENT | PSL-TD (at the vote) | [głosowanie nad całością projektu; on: Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o wymianie informacji podatk…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=12&NrGlosowania=13) · bill's areas | free speech and civil liberties, tier 2 |
 | 23 May 2024 | ABSENT | PSL-TD (at the vote) | [wniosek mniejszości 4; on: Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o wymianie informacji podatkowych z inn…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=12&NrGlosowania=12) · bill's areas | free speech and civil liberties, tier 2 |
 | 23 May 2024 | ABSENT | PSL-TD (at the vote) | [poprawka 4; on: Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o wymianie informacji podatkowych z innymi państwa…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=12&NrGlosowania=11) · bill's areas | free speech and civil liberties, tier 2 |
@@ -42,6 +56,12 @@ Every vote:
 | 15 May 2024 | ABSENT | PSL-TD (at the vote) | [wnioski mniejszości nr 2-15; on: Pkt. 23 Sprawozdanie Komisji o rządowym projekcie ustawy o wspieraniu rodziców w aktywności zawodowej oraz…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=11&NrGlosowania=51) | marriage and family, tier 2 |
 | 15 May 2024 | ABSENT | PSL-TD (at the vote) | [poprawka 1; on: Pkt. 23 Sprawozdanie Komisji o rządowym projekcie ustawy o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dzi…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=11&NrGlosowania=50) | marriage and family, tier 2 |
 | 15 May 2024 | ABSENT | PSL-TD (at the vote) | [wniosek mniejszości 1; on: Pkt. 23 Sprawozdanie Komisji o rządowym projekcie ustawy o wspieraniu rodziców w aktywności zawodowej oraz w wyc…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=11&NrGlosowania=49) | marriage and family, tier 2 |
+| 9 May 2024 | NO | PSL-TD (at the vote) | [wniosek o odrzucenie projektu w pierwszym czytaniu.; on: Pkt. 8 Pierwsze czytanie rządowego projektu ustawy o wspieraniu rodziców w aktywno…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=11&NrGlosowania=11) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 26 Apr 2024 | YES | PSL-TD (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 7 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o wspieraniu rodziny i syst…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=10&NrGlosowania=8) | parental rights and education, tier 2 |
+| 26 Apr 2024 | YES | PSL-TD (at the vote) | [wniosek o odrzucenie projektu w pierwszym czytaniu.; on: Pkt. 10 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy - Kodeks…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=10&NrGlosowania=19) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to reject 10/29 (protects expressing views grounded in one's religion in the Criminal Code) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
+| 26 Apr 2024 | NO | PSL-TD (at the vote) | [wniosek o odrzucenie projektu w pierwszym czytaniu.; on: Pkt. 9 Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy o wymianie inf…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=10&NrGlosowania=18) · bill's areas | free speech and civil liberties, tier 2 |
+
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

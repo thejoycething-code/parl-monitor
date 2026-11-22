@@ -1,18 +1,25 @@
 # ROZO ANIS GERMÁN ROGELIO
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** PARTIDO LIBERAL; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** ARAUCA
 - **Source id:** `camara/rozo anis german rogelio`
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 22 Jul 2026 | REGULACIÓN DE REDES SOCIALES | camara/2026/83 | author | parental rights and education, free speech and civil liberties |
 | 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
 | 23 Jul 2025 | REGULACION DE REDES SOCIALES | camara/2025/74 | author | parental rights and education, free speech and civil liberties |
+|  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

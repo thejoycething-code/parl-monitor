@@ -1581,7 +1581,8 @@ def apply_reviewed(d, reviewed, division_key):
     """(division, notes): the division-scoped reviewed facts of
     config/prov_record.yaml (pn.ReviewedDivisions) applied -- a count the
     Clerk read again and corrected (`hansard_totals` with `replaces:`, 14
-    June and 12 December 2012), or a bill the record misnumbers. Every
+    June and 12 December 2012), a name read and then withdrawn
+    (`struck_labels`), or a bill the record misnumbers. Every
     applied or refused fact is a note."""
     if reviewed is None:
         return d, []
@@ -1591,6 +1592,12 @@ def apply_reviewed(d, reviewed, division_key):
         if note:
             notes.append(note)
         d[field] = value
+    # A name read and then withdrawn on the floor (22 January 2015: the
+    # Premier's vote withdrawn on a point of order before the count).
+    labels, struck = reviewed.strike(division_key, {"Yea": d["yea_labels"], "Nay": d["nay_labels"]},
+                                     {"Yea": d["yeas"], "Nay": d["nays"]})
+    d["yea_labels"], d["nay_labels"] = labels["Yea"], labels["Nay"]
+    notes.extend(struck)
     if d.get("bill_number"):
         number, note = reviewed.bill(division_key, d["bill_number"])
         if note:
@@ -1610,6 +1617,10 @@ def resolve_division(raw, resolver, date, legislature, document=None, reviewed=N
     notes = []
     if reviewed is not None and division_key:
         notes = reviewed.settle(division_key, votes, resolver, date, legislature)
+        # Members whose vote is taken after the list is read (14 June 2021:
+        # three members asked for their vote before the count).
+        notes += reviewed.add(division_key, votes, {"Yea": raw["yeas"], "Nay": raw["nays"]},
+                              resolver, date, legislature)
     ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
     if raw.get("problem"):
         ok = False

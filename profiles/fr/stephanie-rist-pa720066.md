@@ -1,6 +1,6 @@
 # Stéphanie Rist
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -14,14 +14,22 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to 12 November 2025); NI (26 January 2026 to 26 January 2026); EPR (27 January 2026 to 26 February 2026).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 26 February 2026); PO0 (first 2 December 2024, last 2 December 2024); NI (first 27 January 2026, last 29 January 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 26 February 2026); PO0 (first 2 December 2024, last 2 December 2024); NI (first 27 January 2026, last 29 January 2026).
 
-## Votes on our ground (386)
+## Votes on our ground (526)
 
-Recorded positions (386): “nonVotant” 295, “contre” 66, “pour” 24, “abstention” 1.
-By area (every vote): abortion: “nonVotant” 3; assisted dying: “nonVotant” 294, “contre” 61, “pour” 20, “abstention” 1; free speech and civil liberties: “nonVotant” 1; religious freedom: “nonVotant” 2; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 3, “nonVotant” 2; organ donation: “nonVotant” 1.
+Recorded positions (526): “nonVotant” 297, “contre” 155, “pour” 72, “abstention” 2.
+By area (every vote): abortion: “contre” 5, “pour” 4, “nonVotant” 1; assisted dying: “nonVotant” 294, “contre” 131, “pour” 36, “abstention” 2; conversion practices: “pour” 3; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 18, “contre” 7; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 7, “contre” 3, “nonVotant” 1; prostitution and trafficking: “contre” 1; organ donation: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 226 vote(s): with their party's majority 213, against it 13.
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 11, against us 29 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +56,7 @@ The latest 20:
 | 24 Feb 2026 | nonVotant | EPR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5711) · **watched** | assisted dying, tier 1 |
 | 24 Feb 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 506 de Mme Mansouri et les amendements identiques suivants de suppression de l'article 16 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5710) · **watched** | assisted dying, tier 1 |
 
-366 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+506 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -90,17 +90,29 @@ READERS = {
     # Supreme Court's compilation of state legislation (legislacion.scjn.gob.mx).
     "pue": "mxs_pue_gazette",   # Puebla: the SCJN's 50 most recent Puebla reforms
 }
+# The fourteen congresses with no reader of their own (29 October 2026,
+# Chris: "fill all gaps we can including exploring alternative methods"):
+# the decrees each ADOPTED, from the Supreme Court's compilation of the
+# state gazettes, the Puebla route (src/ingest/mxs_scjn_gazette.py). After
+# the readers above, so a spent clock costs these first.
+SCJN_STATES = ("ver", "gto", "nl", "mich", "zac",          # unreachable from the UK
+               "jal", "coah", "son", "hgo", "mor", "gro", "tlax", "col", "bcs")
+for _st in SCJN_STATES:
+    READERS[_st] = "mxs_scjn_gazette"
 # Readers that read an official gazette rather than the congress itself.
 GAZETTE = {s for s, m in READERS.items() if m.endswith("_gazette")}
 
-# Why a state has no reader (docs/mexico-regions-scope.md has the detail):
-# state -> (status, one line). 'unreachable' states are asked once a run
-# (PROBE below), so the day a runner can reach one, the edition says so.
-NOT_READ = {
+# Why a CONGRESS itself is not read (docs/mexico-regions-scope.md has the
+# detail). Every state now has a reader (the fourteen above through the
+# SCJN), so none is in NOT_READ; the reasons stay here for the scope doc and
+# for the day a congress reader replaces the gazette route.
+CONGRESS_NOT_READ = {
     "ver": ("unreachable", "www.legisver.gob.mx does not answer UK addresses; no reader yet"),
-    "nl": ("unreachable", "www.hcnl.gob.mx does not answer UK addresses; no reader yet"),
+    "nl": ("unreachable", "www.hcnl.gob.mx does not answer UK addresses (answered GitHub's "
+                          "runner on 24 October 2026); no reader yet"),
     "gto": ("unreachable", "www.congresogto.gob.mx does not answer UK addresses; no reader yet"),
-    "zac": ("unreachable", "www.congresozac.gob.mx does not answer UK addresses; no reader yet"),
+    "zac": ("unreachable", "www.congresozac.gob.mx does not answer UK addresses (answered "
+                           "GitHub's runner on 24 October 2026); no reader yet"),
     "coah": ("not built", "a JSF table paged by stateful postbacks; vote PDFs by date"),
     "son": ("not built", "a JSON API of only 413 items with no committee or status"),
     "hgo": ("not built", "per-sitting pages without author or committee (PDFs)"),
@@ -115,15 +127,22 @@ NOT_READ = {
     "col": ("not built", "an undated HTML fragment by POST; no presentation dates"),
     "bcs": ("not built", "no listing of iniciativas; only orden del día RSS"),
 }
-# The home page asked once a run for an unreachable state (robots.txt
-# honoured), so the coverage line says whether this runner reaches it.
+# Why a state has no reader at all: state -> (status, one line). Empty
+# since 29 October 2026; kept, with PROBE, for a state whose reader is
+# withdrawn. 'unreachable' states are asked once a run (PROBE below), so the
+# day a runner can reach one, the edition says so.
+NOT_READ = {}
+# The home page asked once a run for an unreachable state with no reader
+# (robots.txt honoured), so the coverage line says whether this runner
+# reaches it. Asked only while the state has no reader (Puebla's gazette
+# until 13 October 2026; the five unreachable congresses and Jalisco's
+# gazette until 29 October, when the SCJN route gave them readers; GitHub's
+# runner reached Nuevo León, Zacatecas and Jalisco's gazette on 24 October).
 PROBE = {
     "ver": "https://www.legisver.gob.mx/",
     "nl": "https://www.hcnl.gob.mx/",
     "gto": "https://www.congresogto.gob.mx/",
     "zac": "https://www.congresozac.gob.mx/",
-    # Jalisco: the official GAZETTE's home page, not the congress. (Puebla's
-    # gazette was probed here until 13 October 2026; Puebla now has a reader.)
     "jal": "https://periodicooficial.jalisco.gob.mx/",
     "mich": "https://congresomich.gob.mx/",
 }
@@ -273,9 +292,8 @@ def main(argv=None):
         since = args.since or resume_since(conn, state)
         gaps += run_state(conn, client, state, tax, since, budget, today, now, args.dry_run)
     if not args.dry_run:
-        conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                     "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                          "step heartbeat: tools/mxs_collect.py"))
+        db.step_heartbeat(conn, HEARTBEAT, today,
+                          "step heartbeat: tools/mxs_collect.py")
     conn.commit()
     summary(conn)
     conn.close()

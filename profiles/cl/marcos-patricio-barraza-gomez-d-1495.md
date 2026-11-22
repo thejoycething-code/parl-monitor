@@ -1,0 +1,21 @@
+# MARCOS PATRICIO BARRAZA GOMEZ
+
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `D-1495`
+
+## Length of service
+
+- Not in the service source read (cl-militancias, 19 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Oct 2026 | Modifica la ley N° 14.908, sobre Abandono de Familia y Pago de Pensiones Alimenticias en materia de restricciones aplicables a los deudores… | 18841-18 | author | marriage and family |
+
+## Notes
+
+- Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

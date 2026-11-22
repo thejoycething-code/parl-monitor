@@ -1,0 +1,51 @@
+# Majer, Ľuboš
+
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
+
+- **Party:** -; latest seen in the member list
+- **Constituency or region:** Bratislavský
+- **Elected on the list of:** Sloboda a Solidarita
+- **Source id:** `845`
+
+## Length of service
+
+- **Terms in the source:** term 5, Sloboda a Solidarita (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SaS (first 9 July 2010, last 17 March 2011).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “Z (za)” 10, “P (proti)” 4.
+By area (every vote): parental rights and education: “Z (za)” 5, “P (proti)” 1; marriage and family: “Z (za)” 5, “P (proti)” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 1 Feb 2011 | P (proti) | SaS (at the vote) | [Hlasovanie o 1. pripomienke prezidenta Slovenskej republiky. Zákon zo 14. decembra 2010, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27963) | parental rights and education, tier 2 |
+| 1 Feb 2011 | Z (za) | SaS (at the vote) | [Hlasovanie o pripomienke 2 a 3 prezidenta Slovenskej republiky. Zákon zo 14. decembra 2010, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27964) | parental rights and education, tier 2 |
+| 1 Feb 2011 | Z (za) | SaS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Zákon zo 14. decembra 2010, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27965) | parental rights and education, tier 2 |
+| 14 Dec 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body: 1 až 9. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27814) | parental rights and education, tier 2 |
+| 14 Dec 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školsk…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27816) | parental rights and education, tier 2 |
+| 2 Dec 2010 | P (proti) | SaS (at the vote) | [Hlasovanie o návrhu posl. Ondruša - vrátiť návrh zákona na dopracovanie. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/2009 Z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27585) | marriage and family, tier 2 |
+| 2 Dec 2010 | P (proti) | SaS (at the vote) | [Hlasovanie o návrhu posl. Ondruša - nepokračovať v rokovaní o návrhu zákona. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/2009…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27586) | marriage and family, tier 2 |
+| 2 Dec 2010 | P (proti) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - bod 1. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/2009 Z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27587) | marriage and family, tier 2 |
+| 2 Dec 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 2 až 9. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/20…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27588) | marriage and family, tier 2 |
+| 2 Dec 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kužma. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/2009…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27589) | marriage and family, tier 2 |
+| 2 Dec 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Matovič. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/20…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27590) | marriage and family, tier 2 |
+| 2 Dec 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/2009 Z. z. o rodičovskom príspevku a o zm…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27592) | marriage and family, tier 2 |
+| 19 Oct 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27321) | parental rights and education, tier 2 |
+| 15 Oct 2010 | Z (za) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 571/2009 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27291) | marriage and family, tier 2 |
+
+## Notes
+
+- Party: The club the vote page groups each member under (no club: independent). Positions are the Národná rada's codes, with its word beside each.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

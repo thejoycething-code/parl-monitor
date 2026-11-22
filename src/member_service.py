@@ -70,14 +70,34 @@ parliament's own open data, no key, no login, robots.txt respected):
       each deputy, joined end to end. No fetch. Senators: none (not read).
   sk  NRSR open data MP/MembersOfParliament?termNr=N for every term: who sat
       in which term (TERM precision: no seat dates), the club at the end.
-  hr  sabor.hr member lists for the 10th and 11th sazivi (TERM precision).
+  hr  sabor.hr member lists for the 10th and 11th sazivi (TERM precision), and
+      since 21 October 2026 each current member's page (DAY precision for
+      the 11th saziv, "at least since").
   be  lachambre.be member list of each legislature from the 48th (TERM
       precision). Crawl-delay 5.
-  hu  karzat's mandate dates already in the store (hu_members): the current
-      term only. Wikidata was the other route named; its SPARQL endpoint is
-      disallowed by robots.txt and is not used.
-  ar, pe, do, mx  the store's own current term (the Senate roster's mandate
-      term, the period, the legislature): TERM precision, no fetch.
+  hu  every term since 1990 (20 October 2026): each member's own kepviselo
+      record on the Országgyűlés's W-API, which tools/hu_rollcalls.py reads
+      into hu_mandates (each mandate: term, dates, seat, how it was won) and
+      hu_group_spells (the dated parliamentary group); no fetch here. A
+      member whose record is not read yet keeps the current term's mandate
+      on hu_members (karzat's, or the W-API's list), as before. A FULL
+      HISTORY source (FULL_HISTORY): see "FIRST ELECTED" below.
+  ar  the store's own rosters: each sitting member's current mandate, DAY
+      precision since 21 October 2026 (the rosters date each member's own
+      mandate), "at least since"; no fetch.
+  pe, do, mx  the store's own current term (the period, the legislature):
+      TERM precision, no fetch.
+  ca, us, eu  (21 October 2026) the House of Commons' member roles, the
+      congress-legislators terms, the EP's open data: DAY precision (below,
+      "Canada, the US, the EU and Croatia's seat dates"). Since 22 October
+      2026 Canada also has the Senate's own list (each sitting senator's
+      date of nomination, DAY precision) and, while the House refuses us,
+      a DERIVED row per member from the store (src/ca_member_derived.py):
+      see "DERIVED PRECISION" below.
+  ie  (23 October 2026) the Oireachtas members API, one House a request back
+      to the first membership of any member held: every Dáil and Seanad
+      membership (DAY precision), dated party spells, offices and committee
+      seats (fetch_ie). FULL_HISTORY (the Dáil since 1919).
   ec, sv, gt, co, uy  no source gives a member's service: nothing is said.
 
 WHAT A PROFILE OR PAGE MAY SAY, AND NOTHING MORE:
@@ -90,6 +110,24 @@ WHAT A PROFILE OR PAGE MAY SAY, AND NOTHING MORE:
   * What the source covers, always: a period before it is not in it, and
     nothing here says this is anyone's first term.
   * No service rows: nothing about service at all, beyond "not in the source".
+
+FIRST ELECTED, TERMS SERVED, YEARS OF SERVICE (20 October 2026, Hungary;
+the UK's "first elected" on the vote tracker): a source in FULL_HISTORY
+holds each member's WHOLE record from a fixed start (Hungary's: every term
+of the Országgyűlés since 1990), not just the periods it happened to read.
+For a member whose every row is from such a source, a profile also says
+when they were first elected (the first mandate's start), how many terms
+they have served and how many years of service the mandates add up to (to
+today), and the member card says it in a few words. Every other source
+still says nothing about a first term.
+
+DERIVED PRECISION (22 October 2026, Canada; src/ca_member_derived.py). A
+'derived' row is not a seat the parliament dates: it is the first and last
+day the store itself RECORDS the member (a division or a speech on our
+ground, from March 2010). It never makes a "serving since", never counts
+as sitting on a day (sat_on and runs read day precision only) and is shown
+only when the member has no day-precision row: "in our records since D
+(derived)" on the card, and on the profile with what it is and is not.
 
 DERIVED POSITIONS (X5) AND PARTY AT THE VOTE (X6). adjust_derived() takes the
 store's derived rows for a division and, where the source dates the member's
@@ -110,6 +148,7 @@ import datetime
 import hashlib
 import io
 import json
+import os
 import re
 import sqlite3
 import time
@@ -129,7 +168,7 @@ SCHEMA = (
         term        TEXT,               -- the source's term label: '17', 'XVII', 'XXVI.-XXVIII. GP'
         start       TEXT,               -- ISO date; NULL when the source gives none
         end         TEXT,               -- ISO date; NULL while sitting (day) or not given (term)
-        precision   TEXT NOT NULL,      -- 'day' (the member's own seat dates) | 'term'
+        precision   TEXT NOT NULL,      -- 'day' (the member's own seat dates) | 'term' | 'derived' (Canada, below)
         party       TEXT,               -- party or electoral list for the period, verbatim
         grp         TEXT,               -- parliamentary group or club for the period, verbatim
         seat        TEXT,               -- constituency, canton, circle
@@ -142,7 +181,7 @@ SCHEMA = (
         member_key  TEXT,
         member_ref  TEXT,
         name        TEXT,
-        kind        TEXT NOT NULL,      -- 'group' (fraktion, klub, club) | 'party'
+        kind        TEXT NOT NULL,      -- 'group' (fraktion, klub, club) | 'party'; Ireland also 'office', 'committee'
         party       TEXT NOT NULL,      -- verbatim
         party_ref   TEXT,               -- the label or id the vote record uses, where known
         start       TEXT NOT NULL,
@@ -423,7 +462,9 @@ def _merge(out, key, s):
 # The service sources' own chamber codes, in words, beside the profiles'
 # (src/member_profiles.CHAMBERS).
 CHAMBER_WORDS = {"nl": {"TK": "Tweede Kamer"}, "pt": {"AR": "Assembleia da República"},
-                 "es": {"congreso": "Congreso de los Diputados"}}
+                 "es": {"congreso": "Congreso de los Diputados"},
+                 "us": {"house": "House of Representatives", "senate": "Senate"},
+                 "eu": {"EP": "European Parliament"}}
 
 
 def chamber_words(cc, code):
@@ -431,6 +472,31 @@ def chamber_words(cc, code):
     if not code:
         return None
     return CHAMBER_WORDS.get(cc, {}).get(code) or mp.CHAMBERS.get(cc, {}).get(code, code)
+
+
+# Sources that hold each member's whole record from a fixed start: "first
+# elected", "terms served" and "years of service" may be said from them
+# (FIRST ELECTED above). The value is the start, in words, for the notes.
+HU_RECORD = "hu-wapi"        # every term, from each member's kepviselo record
+HU_CURRENT = "hu-karzat"     # the current term only, for members not yet read
+FULL_HISTORY = {HU_RECORD: "1990"}
+# Sources whose rows are DERIVED from the store (precision 'derived'), never a
+# parliament's own record (22 October 2026, src/ca_member_derived.py).
+DERIVED_SERVICE = {"ca-store-records"}
+# A derived row's term when the parliament's own list says the member no
+# longer sits (Canada's senators not on the Senate's list).
+NOT_SITTING = "not sitting"
+
+
+def service_days(rs, today):
+    """Days sat, added up over the runs (an open run to today; a run's
+    future end counted to today)."""
+    total = 0
+    for _ch, a, b, _ps in rs:
+        end = min(b or today, today)
+        if a and end >= a:
+            total += (datetime.date.fromisoformat(end) - datetime.date.fromisoformat(a)).days + 1
+    return total
 
 
 def summary(cc, s, covers, today, current=None):
@@ -441,7 +507,8 @@ def summary(cc, s, covers, today, current=None):
     out = {"since": None, "since_chamber": None, "at_least": False, "earlier": [],
            "since_terms": [], "since_grp": [],
            "terms": [], "ended": None, "covers": [], "sources": sorted(s.sources),
-           "first": None}
+           "first": None, "full": bool(s.sources) and all(x in FULL_HISTORY for x in s.sources),
+           "first_term": None, "terms_served": [], "years": None, "recorded": None}
     for src in sorted(s.sources):
         c = covers.get(src) or {}
         if c.get("covers"):
@@ -454,6 +521,10 @@ def summary(cc, s, covers, today, current=None):
     rs = runs(s.periods)
     if rs:
         out["first"] = rs[0][1]
+        first_ps = sorted(rs[0][3], key=lambda p: p["start"])
+        out["first_term"] = first_ps[0]["term"] if first_ps else None
+        out["terms_served"] = sorted(_uniq(p["term"] for r in rs for p in r[3]), key=_term_order)
+        out["years"] = round(service_days(rs, today) / 365.25, 1)
         open_runs = [r for r in rs if r[2] is None or r[2] >= today]
         current_run = open_runs[-1] if open_runs and current is not False else None
         if current_run:
@@ -473,6 +544,12 @@ def summary(cc, s, covers, today, current=None):
                 "terms": _uniq(p["term"] for p in ps),
                 "grp": _uniq(p["grp"] or p["party"] for p in ps)})
         out["earlier"].reverse()
+    der = [p for p in s.periods if p["precision"] == "derived" and p["start"]]
+    if der and not rs:
+        first = min(der, key=lambda p: p["start"])
+        out["recorded"] = {"first": first["start"], "chamber": first["chamber"],
+                           "last": max((p["end"] or p["start"]) for p in der),
+                           "left": any(p["term"] == NOT_SITTING for p in der)}
     term_ps = [p for p in s.periods if p["precision"] == "term"]
     for p in sorted(term_ps, key=lambda p: (_term_order(p["term"]), p["start"] or "")):
         out["terms"].append({"term": p["term"], "chamber": p["chamber"], "start": p["start"],
@@ -1331,7 +1408,7 @@ def fetch_sk(conn, client, today, log=print, **_):
         "covers_from": None})}
 
 
-def fetch_hr(conn, client, today, log=print, **_):
+def fetch_hr(conn, client, today, log=print, budget=None, **_):
     from tools import hr_rollcalls as hr
     listed = {}
     for saziv in sorted(hr.SAZIV_NODE):
@@ -1362,10 +1439,37 @@ def fetch_hr(conn, client, today, log=print, **_):
                                   "term", None, r.get("party"), r.get("constituency")))
     log("  hr: sazivi {0}, {1} term record(s)".format(",".join(map(str, sorted(listed))),
                                                     len(periods)))
-    return {"hr-sazivi": (periods, [], {
+    out = {"hr-sazivi": (periods, [], {
         "covers": "the {0}th and {1}th sazivi only (the member lists the Sabor's site "
                   "filters by); no seat dates".format(min(listed), current),
         "covers_from": None})}
+    # Seat dates (21 October 2026): each current member's own page, within
+    # the budget; members not reached keep last run's rows.
+    rows = {r["slug"]: r for r in listed[current]}
+    day, read = [], set()
+    started = time.monotonic()
+    for slug in read_order(conn, "hr", "hr-zastupnici", rows):
+        if budget and time.monotonic() - started > budget:
+            break
+        r = rows[slug]
+        day += parse_hr_member(slug, client.get_text(HR_MEMBER.format(slug), FEED,
+                                                     "hr-member-{0}".format(slug)),
+                               current, r.get("party"), r.get("constituency"))
+        read.add(slug)
+    for p in day:
+        p["name"] = rows[p["member_key"]]["name"]
+    day += carry_over(conn, "hr", "hr-zastupnici", read)[0]
+    log("  hr: {0} of {1} member page(s) read; {2} dated period(s)".format(
+        len(read), len(rows), len(day)))
+    # Only the current saziv is dated, so every "since" is "at least since"
+    # (covers_from: the latest start, which every run starts on or before).
+    out["hr-zastupnici"] = (day, [], {
+        "covers": "each current member's own page on sabor.hr: the day the mandate began and "
+                  "each dated change (in abeyance, resumed, ended) in the {0}th saziv; "
+                  "earlier sazivi are not dated".format(current),
+        "covers_from": max((p["start"] for p in day if p["start"]), default=None),
+        "note": "{0} of {1} read this run".format(len(read), len(rows))})
+    return out
 
 
 def fetch_be(conn, client, today, log=print, **_):
@@ -1388,6 +1492,596 @@ def fetch_be(conn, client, today, log=print, **_):
     return {"be-legislatures": (periods, [], {
         "covers": "the Chamber's member list of each legislature from the 48th; no seat "
                   "dates", "covers_from": None})}
+
+
+# Canada, the US, the EU and Croatia's seat dates (21 October 2026, branch service-dates) ----
+#
+# Parity package 12. Four sources that date each member's own seats:
+#
+#   ca  the House of Commons' own member profiles, /Members/en/<PersonId>/roles/xml
+#       (ourcommons.ca, robots.txt allows /Members): every MemberOfParliamentRole
+#       (constituency, caucus, from and to, day precision) and the dated
+#       CaucusMemberRoles with their Parliament number. One request a sitting
+#       MP, monthly, within a time budget. Parlinfo (lop.parl.ca), the Library
+#       of Parliament's fuller record, answers every request with a
+#       Cloudflare "Just a moment..." JavaScript challenge (21 October 2026,
+#       HTTP 403): a bot check, never worked around, so it is not read. The
+#       House's roles cover the House only: a senator's service is not read.
+#   us  congress-legislators (public domain; unitedstates.github.io, a documented
+#       source in src/robots_guard.py), legislators-current.json: every term in
+#       Congress of every sitting member, House and Senate, with its start and
+#       end and party (one request, weekly). Each term's dates are the term's as
+#       the project records them (the Congress's 3 January, or the day a member
+#       elected or appointed mid-term took the seat, and the day one who left
+#       early left). The file holds a member's WHOLE record in Congress since
+#       1789, so it is a FULL_HISTORY source.
+#   eu  the European Parliament's open data API (data.europarl.europa.eu/api/v2,
+#       a documented API; robots.txt asks Crawl-delay 2), /meps/<id>: each
+#       MEP's MEMBER_PARLIAMENT memberships of each term (org/ep-N, dated, with
+#       the member state represented) and the dated EU_POLITICAL_GROUP
+#       memberships, named through one /corporate-bodies listing. One request
+#       an MEP, monthly, within a time budget. Since 21 October 2026 also the
+#       dated NATIONAL_POLITICAL_GROUP memberships of the same record (kind
+#       'party': the national party the MEP was elected for), each party named
+#       once through its own /corporate-bodies/<id> (the listing by that
+#       classification answers HTTP 500), a name kept in the store reused;
+#       and each MEP's CURRENT committee seats, into mi_groups (source
+#       'eu-ep-committees', src/member_intel.py's table) for the profiles.
+#   hr  sabor.hr, each current member's own page (/hr/zastupnici/<slug>):
+#       "Početak obnašanja zastupničkog mandata" (the day the mandate began)
+#       and "Promjene tijekom zastupničkog mandata" (the mandate put in
+#       abeyance, resumed or ended, dated), beside the existing term rows of
+#       the 10th and 11th sazivi. One request a member, monthly, within a time
+#       budget. Each page also prints the member's date and place of birth:
+#       never read into the store.
+#
+#   ca  SINCE 22 OCTOBER 2026 the House refuses us (src/http.py): its roles are
+#       a gap, asked at most every four weeks (CA_COMMONS_DAYS; CA_COMMONS_ROLES=0
+#       leaves them unasked), and Canada is read weekly from two more sources
+#       (src/ca_member_derived.py): the Senate's own list of sitting senators
+#       (sencanada.ca, each senator's date of nomination, DAY precision,
+#       'ca-senate-list') and the store's own first and last record of each
+#       member ('ca-store-records', precision 'derived': "in our records
+#       since", never "serving since"). One source failing is a gap after the
+#       others are stored (fetch_ca's '_gaps', collect).
+#
+# NOT READ, and why: Belgium's Chamber prints only the legislature's own dates
+# on a member's page ("Législature 56 (09.06.2024 - ....)"), never the day a
+# member took or left the seat, so Belgium stays at term precision. Mexico's
+# Chamber hosts refuse connections from the UK (MX gaps), so Mexico keeps the
+# SITL terms already stored. Peru, the Dominican Republic and the other Latin
+# American members keep their roster's current term (no seat dates published
+# where we can read them).
+
+CA_ROLES = "https://www.ourcommons.ca/Members/en/{0}/roles/xml"
+US_LEGISLATORS = "https://unitedstates.github.io/congress-legislators/legislators-current.json"
+EP_API = "https://data.europarl.europa.eu/api/v2/"
+EP_MEP = EP_API + "meps/{0}?format=application%2Fld%2Bjson"
+EP_GROUPS = EP_API + ("corporate-bodies?body-classification=EU_POLITICAL_GROUP"
+                      "&format=application%2Fld%2Bjson&offset=0&limit=500")
+EP_BODY = EP_API + "corporate-bodies/{0}?format=application%2Fld%2Bjson"
+HR_MEMBER = "https://www.sabor.hr/hr/zastupnici/{0}"
+US_RECORD = "us-congress-legislators"
+FULL_HISTORY[US_RECORD] = "1789"
+
+
+def _xml_text(el, tag):
+    got = el.find(tag)
+    return clean(got.text) if got is not None and got.text else None
+
+
+def parse_ca_roles(person_id, text):
+    """(periods, spells) from one member's roles XML: each House seat
+    (day precision; a ToDateTime of 23:59:59 is that day) and each dated
+    caucus spell."""
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(text.encode("utf-8") if isinstance(text, str) else text)
+    key = str(person_id)
+    periods, spells = [], []
+    parl_of = {}
+    for r in root.iter("CaucusMemberRole"):
+        start = iso(_xml_text(r, "FromDateTime"))
+        caucus = _xml_text(r, "CaucusShortName")
+        if start and caucus:
+            spells.append(spell(key, key, None, "party", caucus, caucus, start,
+                                _xml_text(r, "ToDateTime")))
+            parl_of[start] = _xml_text(r, "ParliamentNumber")
+    for r in root.iter("MemberOfParliamentRole"):
+        name = "{0} {1}".format(_xml_text(r, "PersonOfficialFirstName") or "",
+                                _xml_text(r, "PersonOfficialLastName") or "")
+        start = _xml_text(r, "FromDateTime")
+        seat = _xml_text(r, "ConstituencyName")
+        prov = _xml_text(r, "ConstituencyProvinceTerritoryName")
+        periods.append(period(key, key, name, "House of Commons", parl_of.get(iso(start)), start,
+                              _xml_text(r, "ToDateTime"), "day", _xml_text(r, "CaucusShortName"),
+                              None, "{0} ({1})".format(seat, prov) if seat and prov else seat))
+    for x in spells:
+        x["name"] = periods[0]["name"] if periods else None
+    return periods, spells
+
+
+def parse_us_legislators(rows, keep=None):
+    """(periods, spells) from legislators-current.json: one day-precision
+    period a term (chamber 'house' / 'senate', as us_members has it)."""
+    periods, spells = [], []
+    for m in rows or []:
+        key = (m.get("id") or {}).get("bioguide")
+        if not key or (keep is not None and key not in keep):
+            continue
+        nm = m.get("name") or {}
+        name = nm.get("official_full") or "{0} {1}".format(nm.get("first") or "",
+                                                          nm.get("last") or "")
+        for t in m.get("terms") or []:
+            chamber = {"rep": "house", "sen": "senate"}.get(t.get("type"))
+            if not chamber or not t.get("start"):
+                continue
+            seat = t.get("state") or ""
+            if chamber == "house" and t.get("district") is not None:
+                seat = "{0}-{1}".format(seat, "AL" if t["district"] == 0 else t["district"])
+            label = "{0}-{1}".format(t["start"][:4], (t.get("end") or "")[:4])
+            periods.append(period(key, key, name, chamber, label, t["start"], t.get("end"),
+                                  "day", t.get("party"), None, seat))
+            for a in t.get("party_affiliations") or [{"party": t.get("party"),
+                                                     "start": t["start"], "end": t.get("end")}]:
+                if a.get("party") and a.get("start"):
+                    spells.append(spell(key, key, name, "party", a["party"], None, a["start"],
+                                        a.get("end")))
+    # A re-elected member sits on: congress-legislators ends a term on 3
+    # January and starts the next when the new Congress convenes (6 January
+    # 2015, 7 January 2025), so terms in one chamber up to US_JOIN_DAYS apart
+    # are one run, not a break (the earlier term's end moves to the eve).
+    by = {}
+    for p in periods:
+        by.setdefault((p["member_key"], p["chamber"]), []).append(p)
+    for ps in by.values():
+        ps.sort(key=lambda p: p["start"])
+        for a, b in zip(ps, ps[1:]):
+            if a["end"] and a["end"] < b["start"] and (
+                    datetime.date.fromisoformat(b["start"]) -
+                    datetime.date.fromisoformat(a["end"])).days <= US_JOIN_DAYS:
+                a["end"] = (datetime.date.fromisoformat(b["start"]) -
+                            datetime.timedelta(days=1)).isoformat()
+    return periods, spells
+
+
+US_JOIN_DAYS = 7
+
+
+def parse_ep_groups(reply):
+    """{'org/5153': 'Group of the European People's Party ...'} from the
+    corporate-bodies listing (the English label, else any)."""
+    out = {}
+    for b in (reply or {}).get("data") or []:
+        label = b.get("label")
+        pref = b.get("prefLabel")
+        if isinstance(pref, dict):
+            label = pref.get("en") or label
+        if b.get("id") and label:
+            out[b["id"]] = clean(label)
+    return out
+
+
+EP_NATIONAL = "def/ep-entities/NATIONAL_POLITICAL_GROUP"
+
+
+# National parties are named from the current term's start: a long-serving
+# MEP's record lists every party since 1979, and naming each would cost a
+# request apiece on the first run (measured 21 October 2026: about four
+# seconds a request at the API's pace). Earlier spells are kept only where a
+# name is already in the store.
+EP_PARTY_SINCE = "2024-07-16"           # the 10th term's first day
+
+
+def ep_national_refs(reply, since=None):
+    """The national parties ('org/6878') one MEP record names, in order;
+    with `since`, only memberships still running on or after that day."""
+    data = ((reply or {}).get("data") or [{}])[0]
+    out = []
+    for h in data.get("hasMembership") or []:
+        if h.get("membershipClassification") != EP_NATIONAL:
+            continue
+        end = iso((h.get("memberDuring") or {}).get("endDate"))
+        if since and end and end < since:
+            continue
+        out.append(h.get("organization"))
+    return _uniq(out)
+
+
+def parse_ep_body(reply):
+    """A national party's name from /corporate-bodies/<id>: 'La France
+    Insoumise (LFI)', the full name (English, else the name most languages
+    give) with the EP's short label after it where they differ; the short
+    label alone when there is no other; None when the reply names nothing."""
+    data = ((reply or {}).get("data") or [{}])[0]
+    short = clean(data.get("label")) or None
+
+    def pick(labels):
+        if isinstance(labels, str):
+            return clean(labels) or None
+        if not isinstance(labels, dict) or not labels:
+            return None
+        if clean(labels.get("en")) and fold_key(labels["en"]) != fold_key(short or ""):
+            return clean(labels["en"])
+        counts = {}
+        for v in labels.values():
+            if clean(v):
+                counts[clean(v)] = counts.get(clean(v), 0) + 1
+        return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0] if counts else None
+    # prefLabel carries the party's full name ('Partit Nazzjonalista'); the
+    # altLabel is often the acronym again in every language.
+    full = None
+    for labels in (data.get("prefLabel"), data.get("altLabel")):
+        got = pick(labels)
+        if got and fold_key(got) != fold_key(short or ""):
+            full = got
+            break
+    if full and short and fold_key(full) != fold_key(short):
+        return "{0} ({1})".format(full, short)
+    return full or short
+
+
+def fold_key(text):
+    return re.sub(r"[^a-z0-9]+", "", clean(text).lower())
+
+
+def parse_ep_mep(person_id, reply, groups=None, parties=None):
+    """(periods, spells) for one MEP: each term's MEMBER_PARLIAMENT
+    membership (chamber 'EP', term '10', day precision, the member state
+    as the seat), each dated political-group membership (kind 'group')
+    and, since 21 October 2026, each dated national party membership
+    (kind 'party', named through `parties`, {'org/6878': 'La France
+    Insoumise (LFI)'}; one the map does not name is left out, never shown
+    as its bare reference). A period's `party` is the national party (or
+    parties) it overlaps, as its `grp` is the group."""
+    groups = groups or {}
+    parties = parties or {}
+    key = str(person_id)
+    data = ((reply or {}).get("data") or [{}])[0]
+    name = data.get("label")
+    periods, spells = [], []
+    for h in data.get("hasMembership") or []:
+        when = h.get("memberDuring") or {}
+        start, end = when.get("startDate"), when.get("endDate")
+        org = h.get("organization") or ""
+        if h.get("role") == "def/ep-roles/MEMBER_PARLIAMENT" and org.startswith("org/ep-"):
+            seat = ",".join(x.rsplit("/", 1)[-1] for x in h.get("represents") or []) or None
+            periods.append(period(key, key, name, "EP", org[len("org/ep-"):], start, end, "day",
+                                  None, None, seat))
+        elif h.get("membershipClassification") == "def/ep-entities/EU_POLITICAL_GROUP" and start:
+            spells.append(spell(key, key, name, "group", groups.get(org) or org, org, start, end))
+        elif h.get("membershipClassification") == EP_NATIONAL and start and parties.get(org):
+            spells.append(spell(key, key, name, "party", parties[org], org, start, end))
+    for p in periods:
+        for kind, field in (("group", "grp"), ("party", "party")):
+            during = sorted((x for x in spells if x["kind"] == kind and x["start"] and p["start"]
+                             and (p["end"] is None or x["start"] <= p["end"]) and
+                             (x["end"] is None or x["end"] >= p["start"])),
+                            key=lambda x: x["start"])
+            p[field] = " / ".join(_uniq(x["party"] for x in during)) or None
+    return periods, spells
+
+
+HR_MONTHS = {"siječnja": 1, "veljače": 2, "ožujka": 3, "travnja": 4, "svibnja": 5, "lipnja": 6,
+             "srpnja": 7, "kolovoza": 8, "rujna": 9, "listopada": 10, "studenoga": 11,
+             "studenog": 11, "prosinca": 12}
+_HR_DATE = re.compile(r"(\d{1,2})\.\s*(?:(\d{1,2})\.|(" + "|".join(HR_MONTHS) + r"))\s*(\d{4})")
+
+
+def _hr_dates(text):
+    out = []
+    for m in _HR_DATE.finditer(text):
+        month = int(m.group(2)) if m.group(2) else HR_MONTHS[m.group(3)]
+        try:
+            out.append((m.start(), datetime.date(int(m.group(4)), month, int(m.group(1)))
+                        .isoformat()))
+        except ValueError:
+            continue
+    return out
+
+
+def parse_hr_member(slug, page, saziv, party=None, seat=None):
+    """Day-precision periods from one member's page: the mandate's first day,
+    then each dated change ('mirovanje' puts the mandate in abeyance from
+    that day, 'nastav' resumes it, 'prestan'/'prestao' ends it). A mandate
+    put in abeyance the day it began gives no period: the member never sat."""
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page or ""))
+    begun = re.search(r"Početak obnašanja zastupničkog mandata:\s*([0-9. ]+)", text)
+    start = iso(begun.group(1).strip().rstrip(".")) if begun else None
+    if not start:
+        return []
+    changes = re.search(r"Promjene tijekom zastupničkog mandata:(.*?)(?:Stranačka pripadnost|"
+                        r"Klub zastupnika:|Izabran|Izborna jedinica:|Pregled saziva|$)", text)
+    events = []
+    if changes:
+        chunk = changes.group(1)
+        for part in re.split(r";|\.\s+(?=[A-ZČĆŠŽĐ])", chunk):
+            low = part.lower()
+            kind = ("pause" if "mirovanje" in low and "prestal" not in low else
+                    "resume" if ("nastav" in low or "prestalo mirovanje" in low) else
+                    "end" if ("prestan" in low or "prestao" in low or "prestala" in low) else None)
+            dates = _hr_dates(part)
+            if kind and dates:
+                events.append((dates[0][1], kind))
+    out, cur = [], start
+    for day, kind in sorted(events):
+        if kind in ("pause", "end") and cur:
+            last = (datetime.date.fromisoformat(day) - datetime.timedelta(days=1)).isoformat()
+            if last >= cur:
+                out.append(period(slug, slug, None, "Sabor", str(saziv), cur, last, "day", None,
+                                  party, seat))
+            cur = None
+        elif kind == "resume" and not cur:
+            cur = day
+    if cur:
+        out.append(period(slug, slug, None, "Sabor", str(saziv), cur, None, "day", None, party,
+                          seat))
+    return out
+
+
+def fetch_ca(conn, client, today, log=print, budget=None, **_):
+    """Canada's three sources (22 October 2026): the store's own records
+    (DERIVED, no fetch), the Senate's list of senators (sencanada.ca) and the
+    House of Commons' member roles. Each is read on its own: one that fails
+    is a gap (its last rows stand) and never costs the others; collect()
+    raises it once the others are stored. CA_COMMONS_ROLES=0 leaves the
+    House's roles unasked (it refuses us since 21 October 2026)."""
+    from src import ca_member_derived as cd
+    from src.http import FetchError
+    out, gaps = {}, []
+    out[cd.RECORDS] = cd.service_from_store(conn, today, log)
+    try:
+        out[cd.SENATE_SERVICE] = cd.senate_service(conn, client, today, log)
+    except (FetchError, ValueError) as exc:
+        gaps.append("{0}: {1}".format(cd.SENATE_SERVICE, str(exc)[:160]))
+    else:
+        # A senator the Senate's own list no longer lists has left: the
+        # derived row says so (term NOT_SITTING), so no card says "since".
+        on_list = {p["member_key"] for p in out[cd.SENATE_SERVICE][0]}
+        for p in out[cd.RECORDS][0]:
+            if p["chamber"] == "Senate" and p["member_key"] not in on_list:
+                p["term"] = NOT_SITTING
+    if os.environ.get("CA_COMMONS_ROLES", "1") != "0" and \
+            _source_due(conn, "ca", "ca-commons-roles", today, CA_COMMONS_DAYS):
+        try:
+            out["ca-commons-roles"] = _ca_commons_roles(conn, client, today, log, budget)
+        except FetchError as exc:
+            gaps.append("ca-commons-roles: {0}".format(str(exc)[:160]))
+    if gaps:
+        out["_gaps"] = gaps
+    return out
+
+
+# Canada is read weekly since 22 October 2026 (its store-derived rows change
+# with every week's divisions and speeches; the Senate's list is one
+# request); the House's roles, a request a member, stay four-weekly.
+CA_COMMONS_DAYS = 28
+
+
+def _source_due(conn, cc, source, today, days):
+    """True when one source of a country was last read `days` or more ago, or
+    stopped short ('240 of 594 read'), or never."""
+    try:
+        row = conn.execute("SELECT last_seen, note FROM ms_runs WHERE cc=? AND source=?",
+                           (cc, source)).fetchone()
+    except sqlite3.Error:
+        return True
+    if not row or not row[0]:
+        return True
+    m = re.match(r"(\d+) of (\d+) read", row[1] or "")
+    if m and int(m.group(1)) < int(m.group(2)):
+        return True
+    return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(row[0][:10])).days \
+        >= days
+
+
+def _ca_commons_roles(conn, client, today, log, budget):
+    members = sorted(keys(conn, "SELECT person_id FROM ca_members WHERE COALESCE(sitting, 1)=1")
+                     or ())
+    client.set_host_throttle("www.ourcommons.ca", 1.0)
+    periods, spells, read = [], [], set()
+    started = time.monotonic()
+    for pid in read_order(conn, "ca", "ca-commons-roles", members):
+        if budget and time.monotonic() - started > budget:
+            break
+        p, s = parse_ca_roles(pid, client.get_text(CA_ROLES.format(pid), FEED,
+                                                   "ca-roles-{0}".format(pid)))
+        periods += p
+        spells += s
+        read.add(pid)
+    kept = carry_over(conn, "ca", "ca-commons-roles", read)
+    periods += kept[0]
+    spells += kept[1]
+    log("  ca: {0} of {1} member(s) read; {2} period(s), {3} caucus spell(s)".format(
+        len(read), len(members), len(periods), len(spells)))
+    return (periods, spells, {
+        "covers": "every House of Commons seat the House's own member profiles list for each "
+                  "sitting MP (roles), with the caucus; the Senate and Parlinfo are not read",
+        "covers_from": None, "note": "{0} of {1} read this run".format(len(read), len(members))})
+
+
+def fetch_us(conn, client, today, log=print, **_):
+    keep = keys(conn, "SELECT bioguide FROM us_members")
+    periods, spells = parse_us_legislators(client.get_json(US_LEGISLATORS, FEED,
+                                                           "us-legislators-current"), keep)
+    log("  us: {0} term(s) of {1} member(s)".format(
+        len(periods), len({p["member_key"] for p in periods})))
+    return {US_RECORD: (periods, spells, {
+        "covers": "every term in Congress of each sitting member, House and Senate, from "
+                  "congress-legislators (public domain), since 1789", "covers_from": None})}
+
+
+# Committee seats (21 October 2026): the same /meps/<id> record lists every
+# committee membership, dated, with the role. The current ones (no end, or an
+# end not yet reached) go to mi_groups (src/member_intel.py) as source
+# 'eu-ep-committees', where the profiles read every other parliament's
+# committees. The EP's corporate-bodies listings name a committee by its
+# acronym only, so the term-10 committees' names are written out here (the
+# EP's own English names); any other shows its acronym. Four listing
+# requests a run.
+EP_COMMITTEE_KINDS = ("COMMITTEE_PARLIAMENTARY_STANDING", "COMMITTEE_PARLIAMENTARY_SUB",
+                      "COMMITTEE_PARLIAMENTARY_SPECIAL", "COMMITTEE_PARLIAMENTARY_TEMPORARY")
+EP_COMMITTEE_LIST = EP_API + ("corporate-bodies?body-classification={0}"
+                              "&format=application%2Fld%2Bjson&offset=0&limit=500")
+EP_COMMITTEE_NAMES = {
+    "AFET": "Foreign Affairs", "DROI": "Human Rights", "SEDE": "Security and Defence",
+    "DEVE": "Development", "INTA": "International Trade", "BUDG": "Budgets",
+    "CONT": "Budgetary Control", "ECON": "Economic and Monetary Affairs", "FISC": "Tax Matters",
+    "EMPL": "Employment and Social Affairs", "ENVI": "Environment, Climate and Food Safety",
+    "SANT": "Public Health", "ITRE": "Industry, Research and Energy",
+    "IMCO": "Internal Market and Consumer Protection", "TRAN": "Transport and Tourism",
+    "REGI": "Regional Development", "AGRI": "Agriculture and Rural Development",
+    "PECH": "Fisheries", "CULT": "Culture and Education", "JURI": "Legal Affairs",
+    "LIBE": "Civil Liberties, Justice and Home Affairs", "AFCO": "Constitutional Affairs",
+    "FEMM": "Women's Rights and Gender Equality", "PETI": "Petitions",
+    "EUDS": "Special Committee on the European Democracy Shield",
+    "HOUS": "Special Committee on the Housing Crisis in the European Union"}
+EP_ROLE_WORDS = {"MEMBER": "Member", "MEMBER_SUBSTITUTE": "Substitute", "CHAIR": "Chair",
+                 "CHAIR_VICE": "Vice-Chair", "CHAIR_CO": "Co-Chair"}
+EU_COMMITTEE_SOURCE = "eu-ep-committees"
+
+
+def parse_ep_committee_list(reply):
+    """{'org/31': 'DEVE'} from one corporate-bodies listing."""
+    return {b["id"]: clean(b.get("label")) for b in (reply or {}).get("data") or []
+            if b.get("id") and clean(b.get("label"))}
+
+
+def committee_name(acronym):
+    """'FEMM' -> "Women's Rights and Gender Equality (FEMM)"; an unknown
+    acronym as it is."""
+    full = EP_COMMITTEE_NAMES.get(acronym)
+    return "{0} ({1})".format(full, acronym) if full else acronym
+
+
+def parse_ep_committees(person_id, reply, committees, today):
+    """mi_groups rows (src/member_intel.group) for one MEP's CURRENT
+    committee seats: each membership of a committee in `committees`
+    ({'org/31': 'DEVE'}) with no end or an end not yet reached, its role in
+    words (Member, Substitute, Chair, Vice-Chair)."""
+    from src import member_intel as mi
+    key = str(person_id)
+    data = ((reply or {}).get("data") or [{}])[0]
+    name = data.get("label")
+    out, seen = [], set()
+    for h in data.get("hasMembership") or []:
+        org = h.get("organization") or ""
+        if org not in committees:
+            continue
+        when = h.get("memberDuring") or {}
+        start, end = iso(when.get("startDate")), iso(when.get("endDate"))
+        if end and end < today:
+            continue
+        role = EP_ROLE_WORDS.get((h.get("role") or "").rsplit("/", 1)[-1],
+                                 (h.get("role") or "").rsplit("/", 1)[-1].replace("_", " ")
+                                 .capitalize() or None)
+        if (org, role) in seen:
+            continue
+        seen.add((org, role))
+        kind = (h.get("membershipClassification") or "").rsplit("/", 1)[-1]
+        out.append(mi.group(member_key=key, member_ref=key, name=name, kind="committee",
+                            group_type={"COMMITTEE_PARLIAMENTARY_SUB": "Subcommittee",
+                                        "COMMITTEE_PARLIAMENTARY_SPECIAL": "Special committee",
+                                        "COMMITTEE_PARLIAMENTARY_TEMPORARY":
+                                            "Committee of inquiry or temporary committee"}.get(
+                                kind, "Standing committee"),
+                            group_key=committees[org], group_name=committee_name(committees[org]),
+                            role=role, start=start, end=end))
+    return out
+
+
+def store_eu_committees(conn, today, rows, read, log=print):
+    """The committee seats into mi_groups (source 'eu-ep-committees'): this
+    run's for the MEPs read, last run's kept for the rest. Returns the count."""
+    from src import member_intel as mi
+    mi.ensure(conn)
+    kept = []
+    cols = ("member_key", "member_ref", "name", "kind", "group_type", "group_key", "group_name",
+            "role", "start", "end")
+    for r in conn.execute("SELECT {0} FROM mi_groups WHERE cc='eu' AND source=?".format(
+            ", ".join(cols)), (EU_COMMITTEE_SOURCE,)):
+        if r[0] not in read:
+            kept.append(dict(zip(cols, r)))
+    got = rows + kept
+    mi.replace(conn, "eu", EU_COMMITTEE_SOURCE, today, got, [], full=True,
+               note="current committee seats from the EP's /meps records; {0} MEP(s) read this "
+                    "run".format(len(read)))
+    log("  eu: {0} current committee seat(s) of {1} MEP(s) into mi_groups".format(
+        len(got), len({g["member_key"] for g in got})))
+    return len(got)
+
+
+def ep_party_names(conn):
+    """{'org/6878': 'La France Insoumise (LFI)'} of the national parties an
+    earlier run named (ms_party, cc 'eu', kind 'party')."""
+    if not has_tables(conn):
+        return {}
+    return {ref: party for ref, party in conn.execute(
+        "SELECT party_ref, party FROM ms_party WHERE cc='eu' AND kind='party' AND party_ref "
+        "IS NOT NULL AND party IS NOT NULL AND party != party_ref")}
+
+
+def fetch_eu(conn, client, today, log=print, budget=None, **_):
+    members = sorted(keys(conn, "SELECT person_id FROM eu_meps") or ())
+    client.set_host_throttle("data.europarl.europa.eu", 2.0)     # robots.txt: Crawl-delay 2
+    groups = parse_ep_groups(client.get_json(EP_GROUPS, FEED, "eu-ep-groups"))
+    # National parties (21 October 2026): the EP names each by its own
+    # /corporate-bodies/<id> (the listing by classification answers 500 for
+    # national parties), so each is asked once, and a name read on an earlier
+    # run is reused from the store (ms_party kind 'party').
+    parties = ep_party_names(conn)
+    asked = 0
+    committees = {}
+    for kind in EP_COMMITTEE_KINDS:
+        try:
+            committees.update(parse_ep_committee_list(client.get_json(
+                EP_COMMITTEE_LIST.format(kind), FEED, "eu-ep-{0}".format(kind.lower()))))
+        except Exception as exc:                # noqa: BLE001  committees are a [gap], never the run
+            log("  [gap] member-service eu: {0} not listed ({1}); committee seats not "
+                "refreshed".format(kind, str(exc)[:120]))
+            committees = None
+            break
+    seats = []
+    periods, spells, read = [], [], set()
+    started = time.monotonic()
+    for pid in read_order(conn, "eu", "eu-ep-meps", members):
+        if budget and time.monotonic() - started > budget:
+            break
+        reply = client.get_json(EP_MEP.format(pid), FEED, "eu-mep-{0}".format(pid))
+        for ref in ep_national_refs(reply, EP_PARTY_SINCE):
+            if ref in parties or not ref.startswith("org/"):
+                continue
+            try:
+                parties[ref] = parse_ep_body(client.get_json(
+                    EP_BODY.format(ref[len("org/"):]), FEED, "eu-ep-body-{0}".format(
+                        ref[len("org/"):])))
+            except Exception as exc:            # noqa: BLE001  one name never costs the MEP
+                log("  [gap] member-service eu: national party {0} not named ({1})".format(
+                    ref, str(exc)[:120]))
+                parties[ref] = None
+            asked += 1
+        p, s = parse_ep_mep(pid, reply, groups, parties)
+        if committees:
+            seats += parse_ep_committees(pid, reply, committees, today)
+        periods += p
+        spells += s
+        read.add(pid)
+    if committees:
+        try:
+            store_eu_committees(conn, today, seats, read, log)
+        except sqlite3.Error as exc:
+            log("  [gap] member-service eu: committee seats not stored ({0})".format(exc))
+    kept = carry_over(conn, "eu", "eu-ep-meps", read)
+    periods += kept[0]
+    spells += kept[1]
+    log("  eu: {0} of {1} MEP(s) read; {2} period(s), {3} group spell(s), {4} national party "
+        "spell(s) ({5} party name(s) asked this run)".format(
+            len(read), len(members), len(periods), sum(1 for x in spells if x["kind"] == "group"),
+            sum(1 for x in spells if x["kind"] == "party"), asked))
+    return {"eu-ep-meps": (periods, spells, {
+        "covers": "every European Parliament term of each MEP in the store (the EP's open data, "
+                  "from 1979), with the dated political groups and national parties",
+        "covers_from": None,
+        "note": "{0} of {1} read this run".format(len(read), len(members))})}
 
 
 # The store's own current term, no fetch. --------------------------------------------------
@@ -1418,29 +2112,94 @@ def from_cl_store(conn, client, today, log=print, **_):
         "covers_from": None})}
 
 
+def hu_periods(mandates, spells):
+    """ms periods and spells from the store's hu_mandates and hu_group_spells
+    rows: one day-precision period a mandate, its term the House's number
+    ('38'; the record's own years when unnumbered), its seat the record's
+    name for it, its group every group the member sat in during it (dated
+    spells, oldest first)."""
+    by_member = {}
+    out_spells = []
+    for mid, name, grp, a, b in spells:
+        sp = spell(mid, mid, name, "group", grp, grp, a, b)
+        by_member.setdefault(mid, []).append(sp)
+        out_spells.append(sp)
+    periods = []
+    for mid, name, ciklus, term, a, b, seat in mandates:
+        p = period(mid, mid, name, "Országgyűlés", str(term) if term else ciklus, a, b, "day",
+                   None, None, seat)
+        if p["start"]:
+            during = sorted((x for x in by_member.get(mid, ()) if x["start"] and
+                             (p["end"] is None or x["start"] <= p["end"]) and
+                             (x["end"] is None or x["end"] >= p["start"])),
+                            key=lambda x: x["start"])
+            p["grp"] = " / ".join(_uniq(x["party"] for x in during)) or None
+        periods.append(p)
+    return periods, out_spells
+
+
 def from_hu_store(conn, client, today, log=print, **_):
-    periods = [period(mid, mid, name, "Országgyűlés", None, a, b, "day", None, fac)
+    """Every term since 1990 from each member's kepviselo record, which
+    tools/hu_rollcalls.py reads into hu_mandates (20 October 2026); for a
+    member whose record is not read yet, the current term's mandate on
+    hu_members (karzat's or the W-API's), as before."""
+    mandates = _store_rows(
+        conn, "SELECT a.member_id, m.name, a.ciklus, a.term, a.start, a.end, a.district FROM "
+              "hu_mandates a LEFT JOIN hu_members m ON m.member_id = a.member_id "
+              "WHERE a.start != ''")
+    spells_ = _store_rows(
+        conn, "SELECT g.member_id, m.name, g.grp, g.start, g.end FROM hu_group_spells g "
+              "LEFT JOIN hu_members m ON m.member_id = g.member_id WHERE g.start != ''")
+    periods, spells = hu_periods(mandates, spells_)
+    have = {p["member_key"] for p in periods}
+    current = [period(mid, mid, name, "Országgyűlés", None, a, b, "day", None, fac)
                for mid, name, fac, a, b in _store_rows(
                    conn, "SELECT member_id, name, faction, mandate_from, mandate_to "
-                         "FROM hu_members WHERE mandate_from IS NOT NULL")]
-    log("  hu: {0} mandate(s) from karzat".format(len(periods)))
-    first = min((p["start"] for p in periods), default=None)
-    return {"hu-karzat": (periods, [], {
-        "covers": "the current term's mandates only, from karzat (CC BY 4.0); earlier terms "
-                  "are not read (Wikidata's query service is closed to robots)",
-        "covers_from": first})}
+                         "FROM hu_members WHERE mandate_from IS NOT NULL")
+               if mid not in have]
+    log("  hu: {0} mandate(s) of {1} member(s) from their records, {2} current-term "
+        "mandate(s) of members not yet read".format(len(periods), len(have), len(current)))
+    out = {}
+    if periods:
+        first = min(p["start"] for p in periods if p["start"])
+        out[HU_RECORD] = (periods, spells, {
+            "covers": "every mandate in each member's own record on the Országgyűlés's W-API "
+                      "(kepviselo: each term since 1990, the earliest held here from {0}), "
+                      "read by tools/hu_rollcalls.py".format(long_date(first)),
+            "covers_from": None})
+    if current or not periods:
+        out[HU_CURRENT] = (current, [], {
+            "covers": "the current term's mandate only, from karzat (CC BY 4.0) and the "
+                      "W-API's member list, for members whose own record is not read yet",
+            "covers_from": min((p["start"] for p in current), default=None)})
+    else:
+        ensure(conn)
+        with conn:
+            for table in ("ms_periods", "ms_party", "ms_runs"):
+                conn.execute("DELETE FROM {0} WHERE cc='hu' AND source=?".format(table),
+                             (HU_CURRENT,))
+    return out
 
 
 def from_ar_store(conn, client, today, log=print, **_):
-    periods = [period(k, k, n, ch, None, a, b, "term", None, bloc, prov)
+    """Each sitting member's current mandate, from the rosters already in the
+    store. Seat dates since 21 October 2026 (parity package 12): the Senate's
+    open-data roster and HCDN's "Diputados" resource date each member's OWN
+    mandate (in the store of that day, sha 4432bac27535, the 71 sitting
+    senators' mandates begin on five different days, among them a
+    replacement's 26 December 2025, not only the 10 Decembers a term
+    starts), so a mandate is a day-precision period. Only the current
+    mandate is held: every "serving since" is "at least since" (covers_from
+    is the latest start), and earlier mandates are not read."""
+    periods = [period(k, k, n, ch, None, a, b, "day", None, bloc, prov)
                for k, n, ch, bloc, prov, a, b in _store_rows(
                    conn, "SELECT member_key, name, chamber, bloc, province, term_start, term_end "
-                         "FROM ar_members WHERE term_start IS NOT NULL")]
-    log("  ar: {0} current term(s) from the roster".format(len(periods)))
+                         "FROM ar_members WHERE term_start IS NOT NULL AND COALESCE(current, 1)=1")]
+    log("  ar: {0} current mandate(s) from the rosters".format(len(periods)))
     return {"ar-roster": (periods, [], {
-        "covers": "the current mandate term on the Senate roster only (the term's dates, not "
-                  "the member's own seat dates); earlier terms are not read",
-        "covers_from": None})}
+        "covers": "each sitting member's current mandate on the Senate and Diputados rosters "
+                  "(the member's own mandate dates); earlier mandates are not read",
+        "covers_from": max((p["start"] for p in periods if p["start"]), default=None)})}
 
 
 def _term_store(cc, sql, chamber_sql_label, covers):
@@ -1469,31 +2228,198 @@ def from_mx_store(conn, client, today, log=print, **_):
         if leg == latest:
             f = fold(n)
             by_name[f] = None if f in by_name else k
+    # A deputy who took the seat mid-term (a substitute, a special election)
+    # has the oath's day from the Gaceta's Proyecto de Acta (mx_seat_events,
+    # tools/mx_gaceta.py, 23 October 2026: Chris, 'Try everything here now'):
+    # that legislature's period is then DAY precision from the oath. The
+    # deputies sworn in with the legislature keep the term record.
+    oaths = {}
+    for key, day in _store_rows(conn, "SELECT member_key, MIN(effective) FROM mx_seat_events "
+                                      "WHERE event = 'protesta' AND member_key IS NOT NULL "
+                                      "AND effective IS NOT NULL GROUP BY member_key"):
+        oaths[key] = day
     periods = []
     for k, n, leg, party in rows:
         key = k if leg == latest else by_name.get(fold(n))
         if key:
+            if k in oaths:
+                periods.append(period(key, k, n, "Cámara de Diputados", "{0}".format(leg),
+                                      oaths[k], None, "day", None, party))
+                continue
             periods.append(period(key, k, n, "Cámara de Diputados", "{0}".format(leg), None,
                                   None, "term", None, party))
-    log("  mx: {0} term record(s) from the store".format(len(periods)))
+    log("  mx: {0} term record(s) from the store, {1} dated by the oath".format(
+        len(periods), sum(1 for k in oaths if any(p["member_ref"] == k for p in periods))))
     return {"mx-sitl": (periods, [], {
-        "covers": "the legislatures the store has read from SITL only; no seat dates",
+        "covers": "the legislatures the store has read from SITL; the day a deputy who took "
+                  "the seat mid-term was sworn in, from the Gaceta's actas",
         "covers_from": None})}
+
+
+# Ireland (23 October 2026: Chris, "Do whatever else is possible for parity").
+# The Oireachtas members API (api.oireachtas.ie/v1/members, a documented open
+# API: robots_guard.DOCUMENTED_APIS) lists a House's members with, for that
+# House, the membership's dates, the represented constituency or panel, every
+# dated party spell, every dated office (Minister, Minister of State,
+# Ceann Comhairle, Taoiseach) and every dated committee seat. One House a
+# request: the current Dáil and Seanad, then each earlier one, newest first,
+# until a House ended before the first membership of any member the store
+# holds (the memberCode carries it: 'Micheál-Martin.D.1989-06-29'), so every
+# membership of every current member is read (about 25 requests, monthly).
+# Before 23 October the cards had only ie_members' latest start and end.
+# Periods: one per membership (DAY precision, chamber 'dail' or 'seanad',
+# term '34th Dáil'); spells: kind 'party' (dated), 'office' and 'committee'
+# (dated; read by spell_lines, never by the party-on-the-day logic, which
+# asks for kind 'group'). The Dáil is in the record from the 1st Dáil of
+# 1919 and the Seanad from 1938, so the source is FULL_HISTORY.
+IE_RECORD = "ie-oireachtas"
+FULL_HISTORY[IE_RECORD] = "1919"
+IE_API = "https://api.oireachtas.ie/v1/members?chamber={0}&house_no={1}&limit=500"
+IE_CHAMBERS = ("dail", "seanad")
+IE_CURRENT = {"dail": 34, "seanad": 27}
+CHAMBER_WORDS["ie"] = {"dail": "Dáil Éireann", "seanad": "Seanad Éireann"}
+
+
+def ie_first_day(code):
+    """'Micheál-Martin.D.1989-06-29' -> '1989-06-29' (the memberCode's date)."""
+    m = re.search(r"\.[DS]\.(\d{4}-\d{2}-\d{2})$", code or "")
+    return m.group(1) if m else None
+
+
+def _ie_committee_name(c):
+    names = [n for n in (c.get("committeeName") or []) if n.get("nameEn")]
+    names.sort(key=lambda n: ((n.get("dateRange") or {}).get("start") or ""))
+    return clean(names[-1]["nameEn"]) if names else None
+
+
+def parse_ie_house(reply, keep=None):
+    """(periods, spells, (earliest start, latest end or None)) from one House's
+    /v1/members reply; only members in `keep` when given."""
+    periods, spells, starts, ends = [], [], [], []
+    for r in (reply or {}).get("results") or []:
+        m = r.get("member") or {}
+        code = m.get("memberCode")
+        for ms_ in m.get("memberships") or []:
+            x = ms_.get("membership") or {}
+            rng = x.get("dateRange") or {}
+            starts.append(iso(rng.get("start")) or "")
+            ends.append(iso(rng.get("end")) if rng.get("end") else None)
+            if not code or (keep is not None and code not in keep):
+                continue
+            house = x.get("house") or {}
+            chamber = house.get("houseCode")
+            parties = sorted((p.get("party") or {} for p in x.get("parties") or []),
+                             key=lambda p: ((p.get("dateRange") or {}).get("start") or ""))
+            seat = ", ".join(clean((rp.get("represent") or {}).get("showAs"))
+                             for rp in x.get("represents") or [] if (rp.get("represent") or {}).get("showAs"))
+            periods.append(period(code, code, m.get("fullName"), chamber, house.get("showAs"),
+                                  rng.get("start"), rng.get("end"), "day",
+                                  parties[-1].get("showAs") if parties else None, None, seat or None))
+            for p in parties:
+                d = p.get("dateRange") or {}
+                if p.get("showAs") and d.get("start"):
+                    spells.append(spell(code, code, m.get("fullName"), "party", p["showAs"],
+                                        p.get("partyCode"), d.get("start"), d.get("end")))
+            for o in x.get("offices") or []:
+                o = o.get("office") or {}
+                d = o.get("dateRange") or {}
+                name = (o.get("officeName") or {}).get("showAs")
+                if name and d.get("start"):
+                    spells.append(spell(code, code, m.get("fullName"), "office", name, None,
+                                        d.get("start"), d.get("end")))
+            for c in x.get("committees") or []:
+                d = c.get("memberDateRange") or {}
+                name = _ie_committee_name(c)
+                if name and d.get("start"):
+                    spells.append(spell(code, code, m.get("fullName"), "committee", name,
+                                        str(c.get("committeeID") or "") or None, d.get("start"),
+                                        d.get("end")))
+    bounds = (min((s for s in starts if s), default=None),
+              None if not ends or any(e is None for e in ends) else max(ends))
+    return periods, spells, bounds
+
+
+def fetch_ie(conn, client, today, log=print, **_):
+    keep = keys(conn, "SELECT member_code FROM ie_members")
+    firsts = [d for d in (ie_first_day(k) for k in keep) if d]
+    floor = min(firsts) if firsts else None
+    current = dict(IE_CURRENT)
+    for house, no in _store_rows(conn, "SELECT house, MAX(house_no) FROM ie_members GROUP BY house"):
+        if house in current and no:
+            current[house] = max(current[house], int(no))
+    periods, spells, asked = [], [], 0
+    for chamber in IE_CHAMBERS:
+        n = current[chamber]
+        while n >= 1:
+            reply = client.get_json(IE_API.format(chamber, n), FEED, "ie-members-{0}-{1}".format(chamber, n))
+            asked += 1
+            ps, ss, (_first, last_end) = parse_ie_house(reply, keep)
+            periods += ps
+            spells += ss
+            # Every House before this one ended before any member we hold first sat.
+            if floor and last_end and last_end < floor:
+                break
+            n -= 1
+    log("  ie: {0} membership(s), {1} party, {2} office and {3} committee spell(s) of {4} member(s); "
+        "{5} House listing(s) read".format(
+            len(periods), sum(1 for x in spells if x["kind"] == "party"),
+            sum(1 for x in spells if x["kind"] == "office"),
+            sum(1 for x in spells if x["kind"] == "committee"),
+            len({p["member_key"] for p in periods}), asked))
+    return {IE_RECORD: (periods, spells, {
+        "covers": "every Dáil and Seanad membership of each member, with dated party spells, offices "
+                  "and committee seats, from the Oireachtas members API (the Dáil since 1919, the "
+                  "Seanad since 1938)", "covers_from": None})}
+
+
+def spell_lines(s, today, limit=8):
+    """The profile's lines for the dated party, office and committee spells
+    a source gives beyond the periods (Ireland, 23 October 2026), Markdown
+    bold kept; [] when there are none. Newest first, `limit` of each."""
+    out = []
+
+    def when(a, b):
+        if not b or b >= today:
+            return "from {0}".format(long_date(a))
+        return "{0} to {1}".format(long_date(a), long_date(b))
+    parties = []
+    for p, a, b in merged_spells(s.spells, kind="party"):
+        # One party across a dissolution is one line: the gap is the
+        # Houses', not the member's party.
+        if parties and parties[-1][0] == p:
+            parties[-1][2] = None if b is None or parties[-1][2] is None else max(b, parties[-1][2])
+            continue
+        parties.append([p, a, b])
+    if parties:
+        items = ["{0} ({1})".format(p, when(a, b)) for p, a, b in reversed(parties)]
+        out.append("**Party:** {0}".format("; ".join(items[:limit]) + (
+            "; and {0} earlier".format(len(items) - limit) if len(items) > limit else "")))
+    for kind, label in (("office", "Offices"), ("committee", "Committees")):
+        got = merged_spells(s.spells, kind=kind)
+        if kind == "committee":
+            got = [g for g in got if not g[2] or g[2] >= today] or got[-limit:]
+        if not got:
+            continue
+        items = ["{0} ({1})".format(p, when(a, b)) for p, a, b in sorted(got, key=lambda g: g[1], reverse=True)]
+        out.append("**{0}:** {1}".format(label, "; ".join(items[:limit]) + (
+            "; and {0} more".format(len(items) - limit) if len(items) > limit else "")))
+    return out
 
 
 FETCHERS = {"ch": fetch_ch, "nl": fetch_nl, "fr": fetch_fr, "at": fetch_at, "pt": fetch_pt,
             "it": fetch_it, "es": fetch_es, "pl": fetch_pl, "br": fetch_br, "sk": fetch_sk,
             "hr": fetch_hr, "be": fetch_be, "cl": from_cl_store, "hu": from_hu_store,
-            "ar": from_ar_store, "pe": from_pe_store, "do": from_do_store, "mx": from_mx_store}
+            "ar": from_ar_store, "pe": from_pe_store, "do": from_do_store, "mx": from_mx_store,
+            "ca": fetch_ca, "us": fetch_us, "eu": fetch_eu, "ie": fetch_ie}
 COUNTRIES = tuple(FETCHERS)
 # How often each country's source is re-read: weekly where it is one or two
 # requests, monthly where it is a request a member or a dozen large files.
 STALE_DAYS = {"ch": 7, "nl": 7, "cl": 7, "hu": 7, "ar": 7, "pe": 7, "do": 7, "mx": 7,
               "fr": 28, "at": 28, "pt": 28, "it": 28, "es": 28, "pl": 28, "br": 28,
-              "sk": 28, "hr": 28, "be": 28}
+              "sk": 28, "hr": 28, "be": 28, "ca": 7, "us": 7, "eu": 28, "ie": 28}
 # Per-member sources take a time budget (seconds); members not reached keep
 # last run's rows.
-BUDGET = {"at": 900, "br": 1500}
+BUDGET = {"at": 900, "br": 1500, "ca": 600, "eu": 1200, "hr": 400}
 NO_SOURCE = ("ec", "sv", "gt", "co", "uy")
 
 
@@ -1525,10 +2451,16 @@ def collect(conn, client, cc, today, log=print, budget=None):
     ensure(conn)
     got = FETCHERS[cc](conn, client, today, log=log,
                        budget=BUDGET.get(cc) if budget is None else budget)
+    gaps = got.pop("_gaps", None)
     done = {}
     for source, (periods, spells, meta) in got.items():
         done[source] = replace(conn, cc, source, today, periods, spells, meta.get("covers"),
                                meta.get("covers_from"), meta.get("note"))
+    if gaps:
+        # A country with several sources (Canada) stores those it read, then
+        # says which it did not: the caller's [gap] line and exit 3.
+        raise ValueError("{0} stored; not read: {1}".format(
+            ", ".join(sorted(done)) or "nothing", "; ".join(gaps)))
     return done
 
 
@@ -1603,6 +2535,16 @@ def lines(cc, s, covers, today, current=None):
                        "; ".join(bits)))
     elif got["ended"]:
         out.append("**Last period ended:** {0}".format(long_date(got["ended"])))
+    if got["full"] and got["first"]:
+        out.append("**First elected:** {0} (the first mandate in the record, from {1}{2})".format(
+            got["first"][:4], long_date(got["first"]),
+            "; " + term_label(cc, [got["first_term"]]) if got["first_term"] else ""))
+        if got["terms_served"]:
+            out.append("**Terms served:** {0} ({1})".format(
+                len(got["terms_served"]), term_label(cc, got["terms_served"])))
+        if got["years"] is not None:
+            out.append("**Years of service:** {0} (the days of every mandate added up, to "
+                       "{1})".format(_years(got["years"]), long_date(today)))
     if got["earlier"]:
         items = []
         shown = got["earlier"][:MAX_EARLIER]
@@ -1629,26 +2571,65 @@ def lines(cc, s, covers, today, current=None):
         out.append("**Terms in the source:** {0} (the source says which terms the member sat "
                    "in, not when they took or left the seat)".format(
                        "; ".join(term_words(cc, t) for t in got["terms"])))
+    rec = got["recorded"]
+    if rec and not out:
+        out.append("**In our records since:** {0} ({1}; DERIVED: the first division or speech "
+                   "the store records for this member, last {2}. Not the parliament's record of "
+                   "their service, and not when they were first elected or appointed)".format(
+                       long_date(rec["first"]), chamber_words(cc, rec["chamber"]) or "this chamber",
+                       long_date(rec["last"])))
     if not out:
         return []
+    if got["full"]:
+        out.append("**What the source covers:** {0}. It holds every term from {1}: service "
+                   "before then is not in it.".format(
+                       "; ".join(got["covers"]) or "not recorded",
+                       min(FULL_HISTORY[x] for x in got["sources"])))
+        return out
     out.append("**What the source covers:** {0}. Service outside it is not in it, and "
                "nothing here says whether this is a first term.".format(
                    "; ".join(got["covers"]) or "not recorded"))
     return out
 
 
+def _years(y):
+    return "{0:g}".format(y)
+
+
+def full_words(got):
+    """'first elected 2006; 6 terms, 20.4 years' for a FULL_HISTORY member, or ''."""
+    if not (got["full"] and got["first"]):
+        return ""
+    bits = ["first elected {0}".format(got["first"][:4])]
+    n = len(got["terms_served"])
+    if n:
+        bits.append("{0} term{1}, {2} years".format(n, "" if n == 1 else "s", _years(got["years"])))
+    return "; ".join(bits)
+
+
 def short(cc, s, covers, today, current=None):
     """One line for a vote page's member card, or None."""
     got = summary(cc, s, covers, today, current)
+    full = full_words(got)
     if got["since"]:
         text = "serving since {0}{1}".format("at least " if got["at_least"] else "",
                                              long_date(got["since"]))
         if got["earlier"]:
             text += "; {0} earlier period(s) from {1}".format(len(got["earlier"]),
                                                               long_date(got["earlier"][-1]["start"]))
-        return text
+        return text + ("; " + full if full else "")
     if got["ended"]:
-        return "last period ended {0}".format(long_date(got["ended"]))
+        return "last period ended {0}".format(long_date(got["ended"])) + ("; " + full if full else "")
     if got["terms"]:
         return "in the source: " + (term_label(cc, [t["term"] for t in got["terms"]]) or "terms")
+    rec = got["recorded"]
+    if rec:
+        # A member not known to sit (current False), or one whose last record
+        # is over a year old where the roster cannot say (a senator who has
+        # retired), gets the range, never a "since".
+        stale = (datetime.date.fromisoformat(today) - datetime.timedelta(days=365)).isoformat()
+        if current is False or rec["left"] or (current is None and rec["last"] < stale):
+            return "in our records {0} to {1} (derived)".format(long_date(rec["first"]),
+                                                               long_date(rec["last"]))
+        return "in our records since {0} (derived)".format(long_date(rec["first"]))
     return None

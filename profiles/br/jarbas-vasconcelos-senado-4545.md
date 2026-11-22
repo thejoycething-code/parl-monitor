@@ -1,0 +1,45 @@
+# Jarbas Vasconcelos
+
+Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
+
+- **Party:** MDB; latest seen in the member list
+- **Constituency or region:** PE
+- **Status:** not on the source's current list
+- **Source id:** `senado-4545`
+
+## Length of service
+
+- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: MDB (first 24 February 2010, last 23 November 2022).
+
+## Votes on our ground (10)
+
+Recorded positions (10): “Sim” 7, “Não” 2, “LS” 1.
+By area (every vote): abortion: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “LS” 1, “Sim” 1; marriage and family: “Não” 1, “Sim” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 31 Aug 2022 | Não | MDB (at the vote) | [Votação nominal do Parágrafo único do art. 5º do Projeto de Lei de Conversão nº 23, de 2022, destacado.; on: MPV 1116/2022: Institui o Prog…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
+| 16 Nov 2021 | Sim | MDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 134, de 2019, nos termos do Parecer.; on: PLP 134/2019: Estabelece as condições legais re…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
+| 30 Jun 2020 | Sim | MDB (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de…”) on PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | Não | MDB (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | Sim | MDB (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt amendment 153 to PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 4 Dec 2019 | LS | MDB (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) | religious freedom, tier 1 |
+| 3 Jun 2014 | Sim | MDB (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
+| 3 Aug 2010 | Sim | MDB (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
+| 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
+| 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · their vote meant: to adopt the amendment or part put to the vote (“Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do…”) on the text “Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+
+## Notes
+
+- Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -1,0 +1,284 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the IRELAND monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Irish campaigner or channel get the Irish edition, or does it stay a DM to Chris alone?"
+    about: "Oireachtas Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/ireland-scope.md:16-17 (\"To Christopher alone at first, until it is good\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: five-ca-readings
+    decision: "Are the 18 drafted Oireachtas 5CA readings signed (e.g. the Three Day Wait vote; the Child Trafficking bill, where reaching into congregations' trust assets may be a religious-freedom concern)?"
+    about: "Three Day Wait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "amend the flagged ones, then sign" on the decisions
+      page, 28 October 2026.
+    options:
+      - "sign as drafted"
+      - "amend the flagged ones, then sign"
+      - "leave them to automatic verdicts"
+    recommended: "amend the flagged ones, then sign"
+    reason: "no automatic sign-off covers Ireland, so every sheet still ends \"NO SIGNED READINGS\""
+    source: "config/ie_stance.yaml:8-13; docs/5ca-ie-readings.md:3-7, 27, 47, 75"
+
+  - id: watchlist-review
+    decision: "Is the 8-bill Irish watchlist accepted as drafted, including the free-speech entries (SLAPP, Media Regulation, intimate-image bills)?"
+    about: "SLAPP"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept all" on the decisions page, 28 October 2026.
+    options:
+      - "accept all"
+      - "drop the free-speech entries"
+      - "drop some"
+    recommended: "accept all"
+    reason: "a key only adds areas; it already lends to 37 speeches"
+    source: "docs/ireland-scope.md:714-717; config/watchlist-ie.yaml:1-2 (\"GROUNDWORK DRAFT ... not yet reviewed\")"
+
+  - id: govie-permission-email
+    decision: "Is the drafted email asking the gov.ie web team to allow our user agent sent (www.gov.ie answers a CloudFront 403)?"
+    about: "gov.ie"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send it" on the decisions page, 28 October 2026.
+    options:
+      - "send it"
+      - "don't send; rely on the agency readers"
+    recommended: "send it"
+    reason: "permission is the only route to gov.ie consultations and the Legislation Programme"
+    source: "docs/robots-runtime.md:765, 781 (\"not sent; Chris's decision\"); docs/ireland-scope.md:759-761"
+
+  - id: scope-baptism-barrier
+    decision: "Are school admission by religion (the baptism barrier), guardianship bills and the Mental Health Bill's consent provisions our ground?"
+    about: "Admission to Schools"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "all in" on the decisions page, 28 October 2026.
+    options:
+      - "all in"
+      - "baptism barrier only"
+      - "none"
+    recommended: "baptism barrier in (area 8); Mental Health Bill left to triage"
+    reason: "the baptism barrier is a clear religious-freedom question; the others are thin"
+    source: "docs/ireland-scope.md:718-720, 205-207, 269-271"
+
+  - id: iris-oifigiuil
+    decision: "Iris Oifigiúil (the state gazette) forbids robots: ask them, read it by hand, or leave it?"
+    about: "Iris Oifigi"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "ask them" on the decisions page, 28 October 2026.
+    options:
+      - "ask them"
+      - "read it by hand"
+      - "leave it"
+    recommended: "ask them"
+    reason: "low cost; statutory instruments already come from the Statute Book"
+    source: "docs/ireland-scope.md:721, 394-397"
+
+  - id: committee-witnesses
+    decision: "Is witness evidence at Oireachtas committee hearings collected, as it is for Canada's committees?"
+    about: "witness"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "collect, internal use only" on the decisions page,
+      28 October 2026.
+    options:
+      - "collect, internal use only"
+      - "don't collect"
+    recommended: "collect, internal use only"
+    reason: "the Canadian precedent of 2 October"
+    source: "docs/ireland-scope.md:724-726"
+
+  - id: reclassify-run
+    decision: "Is IE_RECLASSIFY run once on the Mac Mini so stored Irish rows pick up taxonomy v1.21-v1.30 (pregnancy loss, MAiD tier 1)?"
+    about: "reclassif"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
+    options:
+      - "run it once"
+      - "wait for the next taxonomy change"
+    recommended: "run it once"
+    reason: "no run is recorded since v1.20"
+    source: "docs/ireland-scope.md:249-251; jobs/ie-weekly.sh:12-13, 52-53. Command: IE_RECLASSIFY=true ~/runner/parl-monitor/tools/mini_run.sh ie-weekly"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Irish (English) term list as a native speaker, using the review pack of 20 October?"
+    about: "review pack"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/ie.md:7; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: edition-dm-only
+    decision: "Who reads the Ireland edition at first?"
+    about: "Ireland edition"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-09
+    outcome: "Chris alone, as a Slack DM (confirmed 9 October 2026; the record has no verbatim words)."
+    source: "docs/ireland-scope.md:8-17"
+
+  - id: free-judge
+    decision: "How are US, Irish and Australian items scored?"
+    about: "free route"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-09
+    outcome: "\"Switch US, Ireland and Australia scoring to the free route\"."
+    source: "docs/ireland-scope.md:457-458"
+
+  - id: vote-briefs
+    decision: "Are same-day vote briefs started for Ireland?"
+    about: "vote brief"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-09
+    outcome: "\"start the same-day vote briefs\"."
+    source: "docs/ireland-scope.md:667"
+
+  - id: govie-routes
+    decision: "How is gov.ie reached while it refuses us?"
+    about: "Irish agencies"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-20
+    outcome: "\"Find other ways to browse gov.ie\" and \"Build readers for the other Irish agencies\" (PRs #276, #279)."
+    source: "docs/ireland-scope.md:759, 779"
+
+  - id: settled-positions-verdicts
+    decision: "Are Irish votes with no signed reading given an automatic verdict?"
+    about: "automatic verdict"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-20
+    outcome: "Yes: \"Apply scores for me based on our settled positions. No human check needed.\""
+    source: "config/settled_positions.yaml:4-5; src/vote_verdicts.py"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

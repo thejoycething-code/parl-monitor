@@ -1,6 +1,6 @@
 # von Künsberg Sarre Martina, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3 Niederösterreich (N)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: NEOS (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 122, “Dagegen” 63.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 17, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 18, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -49,21 +64,36 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 16 Nov 2021 | [Rechtsanspruch auf Kinderbetreuung und Elementarbildung](https://www.parlament.gv.at/gegenstand/XXVII/A/2014) | XXVII/A/2014 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 13 Oct 2021 | [1,2 Mrd. Euro für die Kinderbetreuung und Rechtsanspruch auf Nachmittagsbetreuung](https://www.parlament.gv.at/gegenstand/XXVII/A/1949) | XXVII/A/1949 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 22 Sep 2021 | [Zukunftsgipfel zum Thema Elementarbildung und Kinderbetreuung](https://www.parlament.gv.at/gegenstand/XXVII/A/1873) | XXVII/A/1873 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 16 Nov 2021 | [Rechtsanspruch auf Kinderbetreuung und Elementarbildung (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2014) | XXVII/A/2014 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 13 Oct 2021 | [1,2 Mrd. Euro für die Kinderbetreuung und Rechtsanspruch auf Nachmittagsbetreuung (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1949) | XXVII/A/1949 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 22 Sep 2021 | [Zukunftsgipfel zum Thema Elementarbildung und Kinderbetreuung (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1873) | XXVII/A/1873 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 
 ## Questions on our ground (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 12 Apr 2024 | [Ethik- und Religionsunterricht - beantwortet durch 17722/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18311) | XXVII/J/18311 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 12 Apr 2024 | [Ethik- und Religionsunterricht - beantwortet durch 17722/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/18311) | XXVII/J/18311 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (7)
+## Committees and groups (9)
 
 - **Committees:** Ausschuss für Petitionen und Bürgerinitiativen (Ersatzmitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Obmannstellvertreterin, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Bildungsausschuss (Schriftführerin, since 26 February 2025); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Mitglied, since 3 June 2026); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Obmannstellvertreterin, since 3 June 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Armenien, Georgien (Obfrau); Parlamentarische Gruppe Österreich-Bosnien-Herzegowina, Kosovo (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Lab | Mitglied des Vorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS NÖ | Mitglied des Landesteams (bis 09.11.2024) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Margaretha Lupac Stiftung | Ersatzmitglied im Kuratorium | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde Perchtoldsdorf | Gemeinderätin (01.03.2025 - 07.09.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 25 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

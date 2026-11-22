@@ -45,6 +45,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 
 SCHEMA = (
     """CREATE TABLE IF NOT EXISTS sk_members (
@@ -128,7 +129,45 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS sk_votes_member ON sk_votes (mp_id)",
 )
 
-TABLES = ("sk_members", "sk_bills", "sk_divisions", "sk_votes", "sk_interpellations")
+# Slov-Lex (21 October 2026, branch sk-alt-routes, parity package 17): since
+# 20 October www.nrsr.sk answers a bot check and disallows everything in
+# robots.txt, so the bills' parliamentary stage comes from the Ministry of
+# Justice's legislative portal instead (tools/sk_slovlex.py): each government
+# bill at or past the Národná rada, with the stage, the Národná rada's result
+# and the Collection of Laws number, and each MP's bill the government gave an
+# opinion on (§ 70(2) of the Rules of Procedure), whose title carries the
+# print number (bill_key). Written only by tools/sk_slovlex.py.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS sk_slovlex (
+        lp           TEXT PRIMARY KEY,    -- Slov-Lex's own number, 'LP/2026/326'
+        type_name    TEXT,                -- 'Zákon', 'Poslanecký návrh zákona', ...
+        title        TEXT,
+        stage        TEXT,                -- Slov-Lex's stage code, 'ROKOVANIE_NRSR'
+        stage_name   TEXT,                -- its words, 'Rokovanie Národnej rady SR'
+        stage_since  TEXT,                -- ISO date the stage began
+        tlac         TEXT,                -- the print number its title names, when it does
+        bill_key     TEXT,                -- '9/1262' when the title names the print
+        nrsr_result  TEXT,                -- the Národná rada's result as Slov-Lex records it
+        promulgated  TEXT,                -- JSON list: the Collection of Laws numbers
+        ministry     TEXT,                -- the responsible institution, short name
+        url          TEXT,
+        areas        TEXT,
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS sk_slovlex_bill ON sk_slovlex (bill_key)",
+)
+
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py sk.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("sk")
+
+TABLES = ("sk_members", "sk_bills", "sk_divisions", "sk_votes", "sk_interpellations", "sk_rulings",
+          "sk_slovlex")
 
 # Columns added after a table was first shipped: (table, column, type).
 # SK6 (10 October 2026): the bill documents.
@@ -138,6 +177,11 @@ ADDED_COLUMNS = (
     ("sk_bills", "doc_areas", "TEXT"),     # JSON: areas the documents' passages support
     ("sk_bills", "doc_terms", "TEXT"),     # JSON: the terms those passages matched
     ("sk_bills", "doc_excerpt", "TEXT"),   # the strongest matching passage, clipped
+    # 22 October 2026 (branch sk-votes-alt): where a vote's positions came
+    # from. NULL = the Národná rada's own vote page (www.nrsr.sk, read up to
+    # 20 October 2026); otherwise the mirror and its commit,
+    # 'github:zltastopa/nrsr-dochadzka@<sha12>' (tools/sk_positions_mirror.py).
+    ("sk_divisions", "positions_src", "TEXT"),
 )
 
 # The source's position codes, for display. Stored as the code itself.
@@ -216,3 +260,178 @@ def add_watch_areas(res, bill_key, path=None):
 
 def dumps(values):
     return json.dumps(values or [], ensure_ascii=False)
+
+
+# --- Slov-Lex, read for the edition and the staff pages (21 October 2026) ---
+#
+# tools/sk_slovlex.py (#324) fills sk_slovlex; until this date nothing read
+# it. Since 20 October 2026 www.nrsr.sk answers every program with a bot
+# check (never worked around), so the Národná rada's own record of a bill's
+# stage cannot be read. Slov-Lex, the Ministry of Justice's legislative
+# portal, still follows every government bill into and out of the Národná
+# rada, and every MP's bill the government gives its opinion on (with the
+# print number in the title). The edition (src/editions/sk.py), the bill
+# timelines and the tracker (src/country_votes.py) read the rows below and
+# always NAME THE SOURCE: the stage is the ministry's record, not the
+# Národná rada's, and Slov-Lex says nothing about readings or committees.
+
+SLOVLEX_SOURCE = "Slov-Lex, the Ministry of Justice's legislative portal"
+SLOVLEX_SHORT = "Slov-Lex"
+# Slov-Lex's stage codes at and after the Národná rada, in English.
+SLOVLEX_STAGES = {
+    "ROKOVANIE_NRSR": "before the Národná rada",
+    "VYHODNOTENIE_ROKOVANIA_NRSR": "the Národná rada's outcome being recorded",
+    "PRIPOMIENKOVANIE_POZMEN_NAVRHOV_NRSR": "comments on the Národná rada's amendments",
+    "VYHLASENE_V_ZBIERKE": "promulgated in the Collection of Laws",
+    "PROCES_UKONCENY": "process ended",
+}
+# AN MP'S BILL IS DIFFERENT. Its Slov-Lex process is the GOVERNMENT'S OPINION
+# on the bill (§ 70(2) of the Rules of Procedure), not the bill's passage:
+# "Proces ukončený" there means the opinion round is over, never that the
+# bill has ended (found on the live rows of 21 October 2026: Paula
+# Puškárová's Family Act prints 1252 and 1254 are "Proces ukončený", their
+# opinion given in September and October, while the bills stay before the
+# House). So an MP's bill is never ended or promulgated by its Slov-Lex row,
+# and its stage is always worded as the government's opinion.
+SLOVLEX_MP_BILL = "Poslanecký návrh zákona"
+SLOVLEX_OPINION_STAGES = {
+    "MPK": "out for inter-ministerial comment",
+    "VYHODNOTENIE_MPK": "the comments being evaluated",
+    "ROKOVANIE_POV": "before the government's advisory bodies",
+    "ROKOVANIE_VLADA": "before the government",
+    "PROCES_UKONCENY": "the opinion round is over",
+}
+SLOVLEX_AT_NRSR = ("ROKOVANIE_NRSR", "VYHODNOTENIE_ROKOVANIA_NRSR",
+                   "PRIPOMIENKOVANIE_POZMEN_NAVRHOV_NRSR")
+SLOVLEX_LAW = "VYHLASENE_V_ZBIERKE"
+SLOVLEX_ENDED = "PROCES_UKONCENY"
+
+
+def slovlex_is_mp_bill(row):
+    return (row.get("type_name") or "").strip() == SLOVLEX_MP_BILL
+
+
+def slovlex_english(row):
+    """The stage in English, or None for a code not listed."""
+    table = SLOVLEX_OPINION_STAGES if slovlex_is_mp_bill(row) else SLOVLEX_STAGES
+    return table.get(row.get("stage") or "")
+
+
+def slovlex_end(row):
+    """'law', 'ended' or None: what a Slov-Lex row says of the bill's end. An
+    MP's bill: always None (its row is the government's opinion)."""
+    if slovlex_is_mp_bill(row):
+        return None
+    if row.get("stage") == SLOVLEX_LAW:
+        return "law"
+    return "ended" if row.get("stage") == SLOVLEX_ENDED else None
+
+
+def _json_list(raw):
+    try:
+        got = json.loads(raw) if raw else []
+    except (TypeError, ValueError):
+        return []
+    return got if isinstance(got, list) else []
+
+
+def slovlex_rows(conn):
+    """Every sk_slovlex row as a dict, with `areas` the union of its own
+    (Slov-Lex's title) and its print's in sk_bills (title, documents and the
+    watchlist, as the collector stored them), `print_title` the print's own
+    title where the row names a stored print, and `promulgated` a list.
+    [] on a store without the table (before #324)."""
+    try:
+        cur = conn.execute(
+            "SELECT s.lp, s.type_name, s.title, s.stage, s.stage_name, s.stage_since, s.tlac, "
+            "s.bill_key, s.nrsr_result, s.promulgated, s.ministry, s.url, s.areas, "
+            "s.matched_terms, s.tier, s.first_seen, s.last_seen, b.title, b.areas, b.tier "
+            "FROM sk_slovlex s LEFT JOIN sk_bills b ON b.bill_key = s.bill_key "
+            "ORDER BY s.stage_since DESC, s.lp")
+    except Exception:                                   # noqa: BLE001 (an old store)
+        return []
+    out = []
+    for r in cur.fetchall():
+        own, printed = _json_list(r[12]), _json_list(r[18])
+        tiers = [t for t in (r[14], r[19]) if t is not None]
+        out.append({
+            "lp": r[0], "type_name": r[1], "title": r[2], "stage": r[3], "stage_name": r[4],
+            "stage_since": r[5], "tlac": r[6], "bill_key": r[7], "nrsr_result": r[8],
+            "promulgated": [str(x) for x in _json_list(r[9]) if x], "ministry": r[10],
+            "url": r[11], "own_areas": sorted(set(own)),
+            "areas": sorted(set(own) | set(printed)), "matched_terms": r[13],
+            "tier": min(tiers) if tiers else None, "first_seen": r[15], "last_seen": r[16],
+            "print_title": r[17]})
+    return out
+
+
+def slovlex_stage_text(row):
+    """'Rokovanie Národnej rady SR (before the Národná rada)': Slov-Lex's own
+    words, with the English where the code is known; for an MP's bill, "The
+    government's opinion (§ 70(2)): Proces ukončený (the opinion round is
+    over)"."""
+    words = (row.get("stage_name") or row.get("stage") or "").strip()
+    en = slovlex_english(row)
+    text = "{0} ({1})".format(words, en) if words and en else (words or en or "")
+    if slovlex_is_mp_bill(row) and text:
+        return "The government's opinion (§ 70(2)): " + text
+    return text
+
+
+def slovlex_by_bill(conn):
+    """{bill_key: row} for the rows naming a print (the newest stage if a
+    print had two materials)."""
+    out = {}
+    for r in slovlex_rows(conn):
+        if r["bill_key"]:
+            out.setdefault(r["bill_key"], r)
+    return out
+
+
+# --- one speech, two corpora (27 October 2026: Chris, "build the Zenodo readers") ---
+#
+# The NR SR's plenary speeches of 2010 to 2023 come from two published
+# corpora built from the same transcripts: SloPal (tools/sk_slopal.py,
+# speech_id 'slopal/...') and SVKCorp (tools/sk_svkcorp.py, 'svkcorp/...').
+# Measured on 27 October 2026: of 225 SloPal speeches dated 2010-2023 (three
+# pages of its corpus), 156 have a SVKCorp speech of the same day with the
+# same words and 58 more one that starts with them; 11 have none. So each
+# reader asks, before it stores a speech, whether the other corpus's copy is
+# already stored: the same sitting day, and the same words (letters and
+# digits only, case folded) or, for a speech of 200 characters or more, the
+# one's first 200 inside the other. Only rows on our ground are stored, so a
+# day holds a handful to compare.
+
+SAME_SPEECH_PREFIX = 200
+_NOT_WORD = re.compile(r"[^\w]+")
+
+
+def speech_words(text):
+    return " ".join(_NOT_WORD.sub(" ", text or "").split()).casefold()
+
+
+def same_speech(a, b):
+    """Two speeches' words (speech_words) are the same speech."""
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    if min(len(a), len(b)) < SAME_SPEECH_PREFIX:
+        return False
+    return a[:SAME_SPEECH_PREFIX] in b or b[:SAME_SPEECH_PREFIX] in a
+
+
+def stored_copy(conn, date, text, other_prefix):
+    """The speech_id of another corpus's stored copy of this speech (rows
+    whose speech_id starts with other_prefix, 'slopal/' or 'svkcorp/', on the
+    same date), or None."""
+    words = speech_words(text)
+    try:
+        rows = conn.execute("SELECT speech_id, text FROM sk_speeches WHERE date = ? AND "
+                            "speech_id LIKE ?", (date, other_prefix + "%")).fetchall()
+    except Exception:                                   # noqa: BLE001 (no table yet)
+        return None
+    for sid, other in rows:
+        if same_speech(words, speech_words(other)):
+            return sid
+    return None

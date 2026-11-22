@@ -71,6 +71,22 @@ CHECKED, NOT TRUSTED. A vote page whose positions do not add up to the
 totals in the open data is stored and recorded as a gap. A page with no
 position table (a secret ballot, an ID that is not a vote) stores nothing.
 
+OPEN DATA ONLY (21 October 2026). Since 20 October www.nrsr.sk answers
+programs with a BunkerWeb bot check; on 21 October the Kancelária NR SR's
+ICT director wrote that programs may read the /opendata/ section only, and
+src/robots_guard.OWNER_SCOPES now refuses every other www.nrsr.sk URL before
+it is asked. That day's Mini run had asked for 792 vote pages and got the
+bot check's page back each time. What the open data carries, probed from
+the Mini on 21 October 2026 (docs/slovakia-scope.md, "The open data after
+the bot check"): members, clubs, committees, sittings and their programmes,
+prints with their documents' names (no files), every vote with its totals,
+and interpellations with the answer's date, print and verdict. NOT per-
+member positions: no endpoint of the forty-odd names tried since 9 October
+answers. So the members, prints, votes (totals) and interpellations are read
+as before, keys and shapes unchanged, and the vote pages and print documents
+are not asked: each is one gap line with the count owed (positions_at and
+docs_read stay NULL, so the drain resumes the day a route opens).
+
 Separation guarantee: writes sk_* tables and the shared gaps table only.
 ONE WRITER AT A TIME on the store.
 """
@@ -169,6 +185,15 @@ def _gap(conn, today, detail):
 
 def _od(client, path, slug):
     return client.get_json(OPENDATA + path, FEED, slug)
+
+
+def web_refusal(client, url):
+    """Why the owner's scope refuses a www.nrsr.sk web page (robots_guard.
+    OWNER_SCOPES: the open data only, since 21 October 2026), or None. Asked
+    once before a loop over one kind of page, so a closed site is one gap,
+    not one per vote; a client with no scopes (a test's) refuses nothing."""
+    ask = getattr(client, "scope_refusal", None)
+    return ask(url) if callable(ask) else None
 
 
 # --- members -------------------------------------------------------------------
@@ -406,9 +431,27 @@ def pending_positions(conn, term, everything=False):
 
 def pull_positions(conn, client, today, term=CURRENT_TERM, everything=False, budget=None,
                    limit=None, log=print):
-    """Read the vote pages still owed. Returns (read, gaps)."""
+    """Read the vote pages still owed. Returns (read, gaps).
+
+    21 October 2026: the vote pages are under www.nrsr.sk/web/, outside the
+    open data the Kancelária NR SR lets programs read, and the open data has
+    no per-member positions (Voting/Votings carries totals only; about forty
+    endpoint names tried on 9, 13 and 21 October, every one a 404). So while
+    the scope stands no page is asked: the votes owed are ONE gap, counted,
+    and stay owed (positions_at NULL) for the day a route opens."""
     read = gaps = 0
-    for row in pending_positions(conn, term, everything):
+    pending = pending_positions(conn, term, everything)
+    why = web_refusal(client, VOTE_PAGE.format(0)) if pending else None
+    if why:
+        ours = sum(on_our_ground(json.loads(r["areas"] or "[]")) for r in pending)
+        detail = ("positions of {0} vote(s) not read ({1} on our ground): the open data has "
+                  "no per-member positions and {2}".format(
+                      len(pending), ours, why.split(";")[0]))
+        _gap(conn, today, detail)
+        conn.commit()
+        log("  [gap] " + detail)
+        return 0, 1
+    for row in pending:
         if limit is not None and read >= limit:
             log("  fetch cap ({0}) reached; the rest lands on the next run "
                 "-- disclosed, not silent".format(limit))
@@ -521,7 +564,19 @@ def read_documents(conn, client, today, term=CURRENT_TERM, tax=None, wl=None, bu
     tax = tax if tax is not None else load_taxonomy()
     wl = wl if wl is not None else empty_watchlist()
     read = gained = gaps = 0
-    for bkey, tlac, _title, _type, areas_raw, _d in document_candidates(conn, term):
+    owed = document_candidates(conn, term)
+    # 21 October 2026: the print pages and their documents are under /web/,
+    # outside the owner's scope. The open data lists a print's documents
+    # (Bill/Documents?id=<od_id>: name, type, file name) but serves no file,
+    # so nothing is read and the prints owed are one gap.
+    why = web_refusal(client, PRINT_PAGE.format(term=term, tlac=0)) if owed else None
+    if why:
+        detail = "documents of {0} print(s) not read: {1}".format(len(owed), why.split(";")[0])
+        _gap(conn, today, detail)
+        conn.commit()
+        log("  [gap] " + detail)
+        return 0, 0, 1
+    for bkey, tlac, _title, _type, areas_raw, _d in owed:
         if limit is not None and read >= limit:
             log("  document cap ({0}) reached; the rest on the next run".format(limit))
             break
@@ -534,6 +589,8 @@ def read_documents(conn, client, today, term=CURRENT_TERM, tax=None, wl=None, bu
         except FetchError as exc:
             _gap(conn, today, "print {0} page: {1}".format(bkey, exc))
             log("  [gap] print {0}: {1}".format(bkey, str(exc)[:70]))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             gaps += 1
             continue
         texts, notes = [], []
@@ -558,6 +615,7 @@ def read_documents(conn, client, today, term=CURRENT_TERM, tax=None, wl=None, bu
             # A document refused: not marked read, so the whole print is
             # tried again next week.
             _gap(conn, today, "print {0}: a document was refused".format(bkey))
+            conn.commit()
             gaps += 1
             continue
         areas, terms, excerpt = classify_documents(tax, wl, texts, json.loads(areas_raw or "[]"))

@@ -40,6 +40,7 @@ def perf_conn(rows):
     conn = sqlite3.connect(":memory:")
     conn.row_factory = sqlite3.Row
     db.init_db(conn)
+    conn.execute("DROP TABLE campaign_performance")  # schema's; a lean copy below
     conn.execute("CREATE TABLE campaign_performance (petition_id INTEGER, "
                  "name TEXT, areas TEXT, new_members INTEGER, "
                  "signatures INTEGER, logged_at TEXT, launch_date TEXT)")
@@ -155,6 +156,7 @@ class SourcesTests(unittest.TestCase):
         src = open(os.path.join(ROOT, "tools", "make_briefs.py"),
                    encoding="utf-8").read()
         self.assertNotIn("parl-monitor-partner", src)
+        self.assertNotIn("parliamentary-monitor.vercel.app", src)
 
 
 class DeliveryDateTests(unittest.TestCase):

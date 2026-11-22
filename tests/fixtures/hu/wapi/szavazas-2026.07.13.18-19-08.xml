@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<szavazas>
+  <szavazas idopont="2026.07.13.18:19:08">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás az összes képviselő 2/3-ával" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="139" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elfogadva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>324/14</iromany>
+        <pont />
+        <cim>Magyarország Alaptörvényének tizenhetedik módosítása</cim>
+        <benyujto nev="Törvényalkotási Bizottság" />
+        <ok>önálló indítvány minősített többséget igénylő része elfogadva</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+    <kepvcsop_szerint>
+      <szavazat frakcio="TISZA">
+        <igen_db>139</igen_db>
+        <nem_db>0</nem_db>
+        <tart_db>0</tart_db>
+        <igtav_db>2</igtav_db>
+        <nemszav_db>0</nemszav_db>
+        <osszesen>141</osszesen>
+      </szavazat>
+      <szavazat frakcio="Fidesz">
+        <igen_db>0</igen_db>
+        <nem_db>0</nem_db>
+        <tart_db>0</tart_db>
+        <igtav_db>0</igtav_db>
+        <nemszav_db>44</nemszav_db>
+        <osszesen>44</osszesen>
+      </szavazat>
+      <szavazat frakcio="KDNP">
+        <igen_db>0</igen_db>
+        <nem_db>0</nem_db>
+        <tart_db>0</tart_db>
+        <igtav_db>8</igtav_db>
+        <nemszav_db>0</nemszav_db>
+        <osszesen>8</osszesen>
+      </szavazat>
+      <szavazat frakcio="Mi Hazánk">
+        <igen_db>0</igen_db>
+        <nem_db>6</nem_db>
+        <tart_db>0</tart_db>
+        <igtav_db>0</igtav_db>
+        <nemszav_db>0</nemszav_db>
+        <osszesen>6</osszesen>
+      </szavazat>
+      <szavazat frakcio="Összesen (arányok a képviselők száma alapján)">
+        <igen_db>139</igen_db>
+        <nem_db>6</nem_db>
+        <tart_db>0</tart_db>
+        <igtav_db>10</igtav_db>
+        <nemszav_db>44</nemszav_db>
+        <osszesen>199</osszesen>
+      </szavazat>
+    </kepvcsop_szerint>
+    <nev_szerint>
+      <szavazat kepviselo="Dr. Árvay Nikolett (TISZA)" szavazat="Igen" />
+      <szavazat kepviselo="Bakos Csaba Attila (TISZA)" szavazat="Igen" />
+      <szavazat kepviselo="Ágh Péter (Fidesz)" szavazat="Nem szav." />
+      <szavazat kepviselo="Lázár János (Fidesz)" szavazat="Nem szav." />
+      <szavazat kepviselo="Dr. Latorcai Csaba (KDNP)" szavazat="Előre bejelentett hiányzó" />
+      <szavazat kepviselo="Rétvári Bence (KDNP)" szavazat="Előre bejelentett hiányzó" />
+      <szavazat kepviselo="Dócs Dávid (Mi Hazánk)" szavazat="Nem" />
+      <szavazat kepviselo="Toroczkai László (Mi Hazánk)" szavazat="Nem" />
+    </nev_szerint>
+  </szavazas>
+</szavazas>

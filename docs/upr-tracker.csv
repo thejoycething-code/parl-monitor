@@ -1,339 +1,341 @@
 cut,state,recommendations,supported,refused,refusal_rate
 under review,Pakistan,89,45,44,0.49
 under review,Myanmar,71,38,33,0.46
-under review,Malaysia,61,18,43,0.70
-under review,Indonesia,58,38,20,0.34
+under review,Malaysia,64,21,43,0.67
+under review,Indonesia,60,38,22,0.37
 under review,Germany,57,46,11,0.19
-under review,India,54,27,27,0.50
-under review,China,53,31,22,0.42
-under review,Ghana,53,31,22,0.42
-under review,France,52,30,22,0.42
-under review,Romania,51,34,17,0.33
+under review,Romania,55,35,20,0.36
+under review,India,55,28,27,0.49
+under review,Ghana,55,33,22,0.40
+under review,France,54,32,22,0.41
+under review,China,54,32,22,0.41
+under review,Malawi,54,34,20,0.37
 under review,"Iran, Islamic Republic of",51,11,40,0.78
-under review,Malawi,51,33,18,0.35
+under review,Georgia,51,47,4,0.08
 under review,Bangladesh,50,27,23,0.46
-under review,Georgia,50,46,4,0.08
-under review,Türkiye,49,28,21,0.43
+under review,Türkiye,50,28,22,0.44
+under review,El Salvador,47,15,32,0.68
+under review,Cameroon,45,29,16,0.36
 under review,Israel,45,24,21,0.47
-under review,Eritrea,44,21,23,0.52
-under review,El Salvador,43,11,32,0.74
+under review,Eritrea,45,22,23,0.51
+under review,Maldives,44,14,30,0.68
+under review,Peru,43,33,10,0.23
+under review,Malta,43,20,23,0.53
+under review,United Kingdom of Great Britain and Northern Ireland,42,25,17,0.40
 under review,"Korea, Republic of",42,12,30,0.71
-under review,Cameroon,41,25,16,0.39
-under review,United Kingdom of Great Britain and Northern Ireland,41,25,16,0.39
+under review,Viet Nam,41,30,11,0.27
+under review,Poland,41,17,24,0.59
 under review,Nigeria,40,24,16,0.40
-under review,Maldives,40,10,30,0.75
-under review,Peru,39,29,10,0.26
-under review,Viet Nam,39,28,11,0.28
-under review,Malta,39,18,21,0.54
+under review,Lithuania,40,38,2,0.05
+under review,Albania,40,35,5,0.12
+under review,Chile,40,28,12,0.30
 under review,Serbia,39,32,7,0.18
+under review,Slovakia,39,27,12,0.31
 under review,Nicaragua,39,18,21,0.54
 under review,Ireland,39,15,24,0.62
-under review,Poland,38,16,22,0.58
-under review,Slovakia,38,27,11,0.29
-under review,Lithuania,37,35,2,0.05
-under review,Uzbekistan,37,27,10,0.27
-under review,Dominican Republic,34,24,10,0.29
-under review,Senegal,34,25,9,0.26
+under review,Uzbekistan,38,28,10,0.26
+under review,Burkina Faso,36,32,4,0.11
+under review,Dominican Republic,35,25,10,0.29
+under review,Senegal,35,26,9,0.26
+under review,Sweden,33,23,10,0.30
+under review,Mexico,33,33,0,0.00
+under review,Yemen,33,29,4,0.12
 under review,"Netherlands, Kingdom of the",33,21,12,0.36
 under review,Zimbabwe,33,28,5,0.15
-under review,Mexico,32,32,0,0.00
+under review,Canada,32,29,3,0.09
+under review,Honduras,32,26,6,0.19
+under review,Uganda,32,5,27,0.84
+under review,Bhutan,32,13,19,0.59
+under review,Costa Rica,32,19,13,0.41
 under review,Luxembourg,31,26,5,0.16
-under review,Sweden,31,22,9,0.29
-under review,Albania,31,26,5,0.16
-under review,Costa Rica,31,18,13,0.42
-under review,Canada,30,27,3,0.10
-under review,Jordan,30,9,21,0.70
-under review,Burkina Faso,30,26,4,0.13
-under review,Honduras,29,25,4,0.14
+under review,Argentina,31,24,7,0.23
+under review,Jordan,31,10,21,0.68
+under review,Zambia,30,21,9,0.30
+under review,Mali,30,21,9,0.30
 under review,Austria,29,20,9,0.31
-under review,Uganda,29,4,25,0.86
-under review,Mali,29,20,9,0.31
-under review,Argentina,28,21,7,0.25
-under review,Zambia,28,19,9,0.32
-under review,Sri Lanka,28,15,13,0.46
+under review,Sri Lanka,29,16,13,0.45
+under review,United States of America,27,18,9,0.33
 under review,Switzerland,27,16,11,0.41
+under review,Latvia,27,18,9,0.33
 under review,Togo,26,20,6,0.23
 under review,Liechtenstein,26,18,8,0.31
+under review,Paraguay,26,19,7,0.27
+under review,Kyrgyzstan,26,23,3,0.12
 under review,Denmark,26,18,8,0.31
-under review,Latvia,26,17,9,0.35
 under review,Czechia,26,23,3,0.12
+under review,Belize,26,17,9,0.35
+under review,Mozambique,26,20,6,0.23
+under review,Kenya,25,15,10,0.40
+under review,Ecuador,25,22,3,0.12
 under review,Benin,25,19,6,0.24
-under review,Bhutan,25,11,14,0.56
-under review,Kyrgyzstan,25,22,3,0.12
 under review,Belgium,25,17,8,0.32
-under review,Kenya,24,14,10,0.42
-under review,Paraguay,24,17,7,0.29
+under review,Lao People's Democratic Republic,24,22,2,0.08
+under review,Niger,24,23,1,0.04
+under review,Cyprus,24,23,1,0.04
+under review,Uruguay,24,23,1,0.04
+under review,Greece,24,21,3,0.12
 under review,Tajikistan,24,8,16,0.67
-under review,Belize,24,16,8,0.33
-under review,Mozambique,24,18,6,0.25
-under review,Niger,23,22,1,0.04
+under review,North Macedonia,24,21,3,0.12
+under review,Hungary,24,10,14,0.58
+under review,Italy,23,23,0,0.00
 under review,Norway,23,22,1,0.04
 under review,Portugal,23,22,1,0.04
 under review,Iraq,23,16,7,0.30
 under review,Mauritania,23,9,14,0.61
-under review,Greece,23,20,3,0.13
-under review,North Macedonia,23,20,3,0.13
-under review,Hungary,23,9,14,0.61
+under review,Bulgaria,23,19,4,0.17
 under review,"Moldova, Republic of",23,21,2,0.09
-under review,Lao People's Democratic Republic,22,20,2,0.09
-under review,Italy,22,22,0,0.00
-under review,United States of America,22,14,8,0.36
+under review,Guyana,22,17,5,0.23
+under review,Finland,22,11,11,0.50
 under review,Algeria,22,12,10,0.45
+under review,Brazil,22,22,0,0.00
+under review,Guatemala,22,6,16,0.73
 under review,Japan,22,3,19,0.86
-under review,Yemen,22,22,0,0.00
-under review,Chile,22,10,12,0.55
-under review,Uruguay,22,21,1,0.05
+under review,Turkmenistan,22,12,10,0.45
+under review,Spain,22,21,1,0.05
 under review,Russian Federation,22,14,8,0.36
-under review,Bulgaria,22,18,4,0.18
 under review,Nepal,22,17,5,0.23
 under review,Central African Republic,22,22,0,0.00
+under review,Gambia,21,20,1,0.05
 under review,"Bolivia, Plurinational State of",21,15,6,0.29
-under review,Finland,21,11,10,0.48
+under review,Montenegro,21,21,0,0.00
 under review,Somalia,21,16,5,0.24
-under review,Spain,21,20,1,0.05
-under review,Gambia,20,19,1,0.05
-under review,Ecuador,20,17,3,0.15
-under review,Brazil,20,20,0,0.00
+under review,Djibouti,21,20,1,0.05
+under review,Kazakhstan,21,14,7,0.33
+under review,Botswana,21,9,12,0.57
+under review,Gabon,21,20,1,0.05
+under review,Panama,20,15,5,0.25
+under review,Sierra Leone,20,14,6,0.30
+under review,Barbados,20,7,13,0.65
+under review,Comoros,20,11,9,0.45
 under review,Afghanistan,20,20,0,0.00
-under review,Kazakhstan,20,13,7,0.35
+under review,Guinea-Bissau,20,18,2,0.10
 under review,"Tanzania, United Republic of",20,6,14,0.70
-under review,Gabon,20,19,1,0.05
-under review,Guyana,19,14,5,0.26
-under review,Panama,19,14,5,0.26
+under review,Colombia,19,16,3,0.16
 under review,Saint Lucia,19,6,13,0.68
-under review,Montenegro,19,19,0,0.00
-under review,Turkmenistan,19,10,9,0.47
-under review,Sierra Leone,19,13,6,0.32
-under review,Djibouti,19,18,1,0.05
 under review,Saudi Arabia,19,12,7,0.37
-under review,Comoros,19,10,9,0.47
+under review,Armenia,19,18,1,0.05
 under review,Lebanon,19,4,15,0.79
-under review,Colombia,18,15,3,0.17
+under review,Lesotho,18,14,4,0.22
+under review,Azerbaijan,18,10,8,0.44
+under review,Fiji,18,11,7,0.39
 under review,Croatia,18,16,2,0.11
 under review,"Trinidad and Tobago
 ",18,5,13,0.72
-under review,Guatemala,18,4,14,0.78
+under review,Namibia,18,13,5,0.28
+under review,Solomon Islands,18,6,12,0.67
 under review,Sudan,18,13,5,0.28
-under review,Botswana,18,6,12,0.67
-under review,Guinea-Bissau,18,16,2,0.11
-under review,Azerbaijan,17,9,8,0.47
-under review,Fiji,17,10,7,0.41
+under review,Cambodia,18,18,0,0.00
+under review,Liberia,17,10,7,0.41
 under review,Rwanda,17,3,14,0.82
-under review,Namibia,17,12,5,0.29
-under review,Armenia,17,16,1,0.06
+under review,Saint Kitts and Nevis,17,1,16,0.94
+under review,Morocco,17,11,6,0.35
 under review,Estonia,17,13,4,0.24
 under review,Ethiopia,17,12,5,0.29
+under review,Kiribati,16,10,6,0.38
 under review,Jamaica,16,5,11,0.69
-under review,Morocco,16,10,6,0.38
+under review,Mongolia,16,15,1,0.06
+under review,Tuvalu,16,7,9,0.56
+under review,Brunei Darussalam,16,2,14,0.88
 under review,Egypt,16,12,4,0.25
 under review,Vanuatu,16,8,8,0.50
-under review,Cambodia,16,16,0,0.00
 under review,Madagascar,15,10,5,0.33
-under review,Mongolia,15,14,1,0.07
 under review,Tunisia,15,8,7,0.47
-under review,Solomon Islands,15,5,10,0.67
-under review,Barbados,15,3,12,0.80
-under review,Brunei Darussalam,15,2,13,0.87
+under review,Bahamas,15,9,6,0.40
 under review,Ukraine,15,8,7,0.47
+under review,Guinea,15,14,1,0.07
+under review,Mauritius,15,10,5,0.33
 under review,Antigua and Barbuda,15,1,14,0.93
-under review,Lesotho,14,10,4,0.29
+under review,Thailand,15,10,5,0.33
+under review,New Zealand,15,9,6,0.40
+under review,Grenada,14,4,10,0.71
 under review,Andorra,14,2,12,0.86
-under review,Liberia,14,8,6,0.43
-under review,Bahamas,14,8,6,0.43
-under review,Guinea,14,13,1,0.07
-under review,Mauritius,14,9,5,0.36
+under review,Tonga,14,4,10,0.71
+under review,Dominica,14,1,13,0.93
 under review,South Sudan,14,12,2,0.14
-under review,Thailand,14,10,4,0.29
-under review,New Zealand,14,8,6,0.43
 under review,Angola,13,13,0,0.00
-under review,Tonga,13,3,10,0.77
-under review,Suriname,12,9,3,0.25
-under review,Monaco,12,4,8,0.67
-under review,Burundi,12,7,5,0.42
-under review,Cyprus,12,12,0,0.00
-under review,Slovenia,12,12,0,0.00
+under review,Suriname,13,10,3,0.23
+under review,Timor-Leste,13,8,5,0.38
+under review,Monaco,13,5,8,0.62
+under review,Burundi,13,8,5,0.38
 under review,"Bosnia and Herzegovina
-",12,10,2,0.17
-under review,Saint Kitts and Nevis,11,1,10,0.91
-under review,Timor-Leste,11,6,5,0.45
-under review,Philippines,11,5,6,0.55
+",13,11,2,0.15
+under review,Equatorial Guinea,13,10,3,0.23
+under review,"Venezuela, Bolivarian Republic of",12,9,3,0.25
+under review,Philippines,12,6,6,0.50
+under review,Slovenia,12,12,0,0.00
+under review,Chad,12,12,0,0.00
 under review,South Africa,11,10,1,0.09
+under review,United Arab Emirates,11,4,7,0.64
 under review,Belarus,11,5,6,0.55
-under review,Chad,11,11,0,0.00
-under review,Kiribati,10,4,6,0.60
+under review,Seychelles,11,11,0,0.00
+under review,Saint Vincent and the Grenadines,11,1,10,0.91
+under review,Cote d'Ivoire,11,5,6,0.55
+under review,Eswatini,10,3,7,0.70
 under review,Bahrain,10,3,7,0.70
-under review,Tuvalu,10,3,7,0.70
-under review,Saint Vincent and the Grenadines,10,0,10,1.00
-under review,Cote d'Ivoire,10,4,6,0.60
-under review,Grenada,9,2,7,0.78
-under review,Eswatini,9,2,7,0.78
-under review,United Arab Emirates,9,2,7,0.78
+under review,Republic of Congo,9,5,4,0.44
+under review,Cuba,9,7,2,0.22
 under review,Qatar,9,3,6,0.67
 under review,Kuwait,9,4,5,0.56
+under review,Samoa,9,5,4,0.44
 under review,Libya,9,6,3,0.33
-under review,Seychelles,9,9,0,0.00
+under review,"Congo, Democratic Republic of the",9,8,1,0.11
 under review,Singapore,9,4,5,0.56
 under review,Syrian Arab Republic,8,5,3,0.38
-under review,"Venezuela, Bolivarian Republic of",8,5,3,0.38
-under review,Republic of Congo,8,4,4,0.50
-under review,Cuba,8,6,2,0.25
+under review,"Korea, Democratic People's Republic of",8,2,6,0.75
 under review,Australia,8,7,1,0.12
-under review,Samoa,8,4,4,0.50
-under review,Dominica,8,0,8,1.00
-under review,Equatorial Guinea,8,7,1,0.12
 under review,San Marino,7,0,7,1.00
 under review,Iceland,7,6,1,0.14
+under review,Haiti,7,6,1,0.14
 under review,Papua New Guinea,7,3,4,0.57
 under review,Cape Verde,6,3,3,0.50
-under review,Haiti,6,5,1,0.17
+under review,Nauru,6,2,4,0.67
 under review,Oman,5,0,5,1.00
-under review,"Korea, Democratic People's Republic of",5,0,5,1.00
-under review,Nauru,5,2,3,0.60
 under review,Sao Tome & Principe,4,3,1,0.25
-under review,"Congo, Democratic Republic of the",4,3,1,0.25
+under review,"Micronesia, Federated States of",4,3,1,0.25
 under review,Palau,4,0,4,1.00
 under review,Marshall Islands,4,4,0,0.00
-under review,"Micronesia, Federated States of",3,2,1,0.33
-recommending,Iceland,252,126,126,0.50
-recommending,Canada,174,99,75,0.43
-recommending,Italy,169,111,58,0.34
-recommending,France,154,73,81,0.53
-recommending,Spain,130,65,65,0.50
-recommending,"Netherlands, Kingdom of the",128,52,76,0.59
-recommending,Mexico,120,67,53,0.44
-recommending,Australia,119,65,54,0.45
-recommending,United States of America,112,45,67,0.60
-recommending,Argentina,109,65,44,0.40
-recommending,Norway,96,45,51,0.53
-recommending,Germany,96,51,45,0.47
-recommending,Uruguay,91,51,40,0.44
-recommending,Slovenia,89,42,47,0.53
-recommending,Chile,80,48,32,0.40
-recommending,Belgium,74,45,29,0.39
-recommending,Sweden,70,30,40,0.57
-recommending,Brazil,66,39,27,0.41
-recommending,United Kingdom of Great Britain and Northern Ireland,65,42,23,0.35
+recommending,Iceland,285,150,135,0.47
+recommending,Canada,178,103,75,0.42
+recommending,Italy,171,112,59,0.35
+recommending,France,163,80,83,0.51
+recommending,Mexico,139,82,57,0.41
+recommending,"Netherlands, Kingdom of the",138,57,81,0.59
+recommending,Spain,135,70,65,0.48
+recommending,Australia,122,67,55,0.45
+recommending,United States of America,113,45,68,0.60
+recommending,Argentina,111,67,44,0.40
+recommending,Uruguay,103,62,41,0.40
+recommending,Germany,103,54,49,0.48
+recommending,Slovenia,100,52,48,0.48
+recommending,Norway,99,48,51,0.52
+recommending,Belgium,82,49,33,0.40
+recommending,Chile,82,49,33,0.40
+recommending,Sweden,73,32,41,0.56
+recommending,United Kingdom of Great Britain and Northern Ireland,69,46,23,0.33
+recommending,Brazil,67,40,27,0.40
+recommending,Austria,62,34,28,0.45
 recommending,Ireland,58,31,27,0.47
-recommending,Austria,56,28,28,0.50
-recommending,Israel,55,39,16,0.29
-recommending,Denmark,52,22,30,0.58
+recommending,Portugal,56,33,23,0.41
+recommending,Israel,56,40,16,0.29
+recommending,Denmark,55,24,31,0.56
+recommending,Malaysia,54,43,11,0.20
+recommending,Costa Rica,53,42,11,0.21
+recommending,Luxembourg,52,27,25,0.48
+recommending,Czechia,52,26,26,0.50
 recommending,Sierra Leone,52,39,13,0.25
-recommending,Czechia,50,24,26,0.52
-recommending,Holy See,49,29,20,0.41
-recommending,Portugal,49,27,22,0.45
-recommending,Finland,48,35,13,0.27
-recommending,Costa Rica,47,37,10,0.21
-recommending,Switzerland,46,22,24,0.52
+recommending,Estonia,51,37,14,0.27
+recommending,Finland,51,37,14,0.27
+recommending,Holy See,50,30,20,0.40
+recommending,Switzerland,47,23,24,0.51
+recommending,Pakistan,46,38,8,0.17
 recommending,Poland,45,34,11,0.24
-recommending,Pakistan,45,37,8,0.18
-recommending,Malaysia,45,36,9,0.20
-recommending,Luxembourg,41,21,20,0.49
+recommending,New Zealand,41,25,16,0.39
 recommending,"Iran, Islamic Republic of",41,33,8,0.20
-recommending,Malta,38,22,16,0.42
-recommending,New Zealand,37,21,16,0.43
-recommending,Estonia,37,25,12,0.32
-recommending,Indonesia,35,26,9,0.26
+recommending,Panama,39,28,11,0.28
+recommending,Malta,39,23,16,0.41
+recommending,Indonesia,37,26,11,0.30
 recommending,Egypt,33,27,6,0.18
 recommending,Türkiye,30,19,11,0.37
-recommending,Panama,30,21,9,0.30
+recommending,Honduras,28,18,10,0.36
+recommending,Greece,27,21,6,0.22
 recommending,Slovakia,27,18,9,0.33
-recommending,Greece,25,19,6,0.24
-recommending,Honduras,25,15,10,0.40
+recommending,Tunisia,26,25,1,0.04
+recommending,Thailand,25,20,5,0.20
+recommending,Colombia,25,17,8,0.32
+recommending,South Africa,24,13,11,0.46
 recommending,Croatia,24,13,11,0.46
+recommending,Bangladesh,24,21,3,0.12
 recommending,Ghana,24,16,8,0.33
 recommending,Namibia,24,20,4,0.17
-recommending,Bangladesh,23,20,3,0.13
+recommending,Libya,23,18,5,0.22
 recommending,Bahrain,23,19,4,0.17
 recommending,"Korea, Republic of",23,17,6,0.26
-recommending,Libya,22,17,5,0.23
-recommending,South Africa,21,13,8,0.38
+recommending,Azerbaijan,22,20,2,0.09
+recommending,Montenegro,21,15,6,0.29
 recommending,Iraq,21,19,2,0.10
-recommending,Azerbaijan,21,19,2,0.10
-recommending,Thailand,21,16,5,0.24
 recommending,"Venezuela, Bolivarian Republic of",21,17,4,0.19
 recommending,Latvia,21,15,6,0.29
+recommending,Fiji,20,16,4,0.20
+recommending,India,20,15,5,0.25
 recommending,Ecuador,20,17,3,0.15
-recommending,Montenegro,19,15,4,0.21
-recommending,Tunisia,19,18,1,0.05
-recommending,Colombia,19,11,8,0.42
-recommending,Ukraine,18,14,4,0.22
-recommending,India,18,14,4,0.22
+recommending,Peru,19,13,6,0.32
+recommending,Ukraine,19,15,4,0.21
+recommending,Gambia,18,15,3,0.17
 recommending,Burkina Faso,18,17,1,0.06
-recommending,Peru,17,12,5,0.29
+recommending,Algeria,17,14,3,0.18
 recommending,Saudi Arabia,17,7,10,0.59
 recommending,Jordan,17,13,4,0.24
-recommending,Algeria,16,13,3,0.19
-recommending,Maldives,16,16,0,0.00
-recommending,Gambia,15,13,2,0.13
+recommending,Maldives,17,17,0,0.00
 recommending,Russian Federation,15,10,5,0.33
+recommending,Liechtenstein,15,11,4,0.27
 recommending,Kenya,15,10,5,0.33
+recommending,Philippines,15,13,2,0.13
+recommending,Zambia,15,13,2,0.13
 recommending,Paraguay,14,11,3,0.21
-recommending,Liechtenstein,14,10,4,0.29
+recommending,Afghanistan,14,12,2,0.14
 recommending,Cyprus,14,12,2,0.14
-recommending,Philippines,14,12,2,0.14
-recommending,Zambia,14,12,2,0.14
+recommending,Angola,13,12,1,0.08
 recommending,Myanmar,13,12,1,0.08
-recommending,Afghanistan,13,11,2,0.15
 recommending,Sudan,13,9,4,0.31
+recommending,Botswana,13,10,3,0.23
 recommending,United Arab Emirates,13,12,1,0.08
 recommending,Togo,12,11,1,0.08
 recommending,Haiti,12,7,5,0.42
 recommending,Romania,12,11,1,0.08
 recommending,Belarus,12,11,1,0.08
 recommending,"Korea, Democratic People's Republic of",12,9,3,0.25
-recommending,Angola,11,10,1,0.09
+recommending,Nigeria,11,10,1,0.09
 recommending,Armenia,11,10,1,0.09
-recommending,Botswana,11,8,3,0.27
 recommending,Dominican Republic,11,3,8,0.73
 recommending,Nepal,11,9,2,0.18
-recommending,Nigeria,10,9,1,0.10
-recommending,Fiji,10,7,3,0.30
+recommending,"Moldova, Republic of",10,10,0,0.00
 recommending,Cape Verde,10,8,2,0.20
-recommending,"Moldova, Republic of",9,9,0,0.00
 recommending,Hungary,9,5,4,0.44
 recommending,Lebanon,9,8,1,0.11
+recommending,Japan,9,9,0,0.00
 recommending,Morocco,9,6,3,0.33
 recommending,Georgia,9,9,0,0.00
 recommending,Lithuania,8,3,5,0.62
 recommending,Kazakhstan,8,8,0,0.00
 recommending,Kyrgyzstan,8,8,0,0.00
-recommending,Japan,8,8,0,0.00
+recommending,Cuba,8,6,2,0.25
+recommending,"Palestine, State of",8,6,2,0.25
 recommending,Albania,8,5,3,0.38
 recommending,Timor-Leste,8,5,3,0.38
+recommending,Malawi,8,7,1,0.12
 recommending,Gabon,8,7,1,0.12
 recommending,Solomon Islands,7,4,3,0.43
-recommending,Cuba,7,5,2,0.29
-recommending,"Palestine, State of",7,5,2,0.29
 recommending,Viet Nam,7,7,0,0.00
 recommending,Qatar,7,4,3,0.43
 recommending,Rwanda,7,7,0,0.00
 recommending,Uganda,7,7,0,0.00
+recommending,Mauritius,7,6,1,0.14
 recommending,China,7,6,1,0.14
+recommending,Serbia,6,4,2,0.33
 recommending,Bulgaria,6,6,0,0.00
-recommending,Mauritius,6,5,1,0.17
 recommending,Sri Lanka,6,6,0,0.00
-recommending,Malawi,6,5,1,0.17
 recommending,Syrian Arab Republic,5,4,1,0.20
 recommending,Cote d'Ivoire,5,5,0,0.00
-recommending,Serbia,5,3,2,0.40
 recommending,Chad,5,5,0,0.00
 recommending,Uzbekistan,5,5,0,0.00
+recommending,Bahamas,5,5,0,0.00
+recommending,Lesotho,5,5,0,0.00
 recommending,Marshall Islands,5,4,1,0.20
 recommending,Eswatini,4,4,0,0.00
 recommending,Cambodia,4,4,0,0.00
 recommending,Ethiopia,4,4,0,0.00
 recommending,Mozambique,4,3,1,0.25
 recommending,Bhutan,4,4,0,0.00
-recommending,Bahamas,4,4,0,0.00
 recommending,Djibouti,4,3,1,0.25
 recommending,Zimbabwe,4,3,1,0.25
 recommending,Senegal,3,2,1,0.33
 recommending,Benin,3,2,1,0.33
 recommending,Nicaragua,3,2,1,0.33
 recommending,Cameroon,3,3,0,0.00
-recommending,Lesotho,3,3,0,0.00
 recommending,Kuwait,3,2,1,0.33
 recommending,Madagascar,3,2,1,0.33
+recommending,"Trinidad and Tobago
+",3,3,0,0.00
 recommending,Tajikistan,2,2,0,0.00
 recommending,Guyana,2,1,1,0.50
 recommending,Burundi,2,2,0,0.00
@@ -349,8 +351,6 @@ recommending,Jamaica,1,1,0,0.00
 recommending,Oman,1,1,0,0.00
 recommending,Andorra,1,1,0,0.00
 recommending,Comoros,1,1,0,0.00
-recommending,"Trinidad and Tobago
-",1,1,0,0.00
 recommending,Seychelles,1,0,1,1.00
 recommending,Mongolia,1,1,0,0.00
 recommending,Turkmenistan,1,1,0,0.00
@@ -359,3 +359,5 @@ recommending,"Congo, Democratic Republic of the",1,1,0,0.00
 recommending,El Salvador,1,1,0,0.00
 recommending,Vanuatu,1,1,0,0.00
 recommending,Mali,1,1,0,0.00
+recommending,Equatorial Guinea,1,1,0,0.00
+recommending,"Tanzania, United Republic of",1,1,0,0.00

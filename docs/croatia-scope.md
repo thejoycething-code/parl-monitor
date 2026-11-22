@@ -596,3 +596,20 @@ Reader: `src/gov_doc_sources/hr.py`, run by `tools/country_gov_docs.py hr` (fram
 Example: "Savjetovanje o Prijedlogu pravilnika o jednostavnoj nabavi Ministarstva rada, mirovinskoga sustava, obitelji i socijalne politike", `regulation_draft`, Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike, closed 13 August 2026 (a weak match: the ministry's name carries "obitelji").
 
 Taxonomy note for whoever owns `config/taxonomy-hr.yaml`: the tier-2 term `udžbenic*` does not match "udžbenika" (stem udžbenik-), so the open consultations on funding school textbooks ("Odluka o financiranju obveznih udžbenika") are not caught; `udžbeni*` would.
+
+## Amendment text: none to read (21 October 2026, parity package 13)
+
+The parity audit asked for an amendment-text reader for the Sabor, like those for the other parliaments (src/amendtext_<cc>.py). There are no votes for one to read. The Sabor does not vote amendments by roll call. The vote service (`rezultati-glasovanja-servis`) records one vote per agenda item, and none of the 790 stored `hr_divisions` (store sha 4432bac27535) is on an amendment: no title names an "amandman". Amendments appear only as PDFs on the item page (`AMANDMAN_Klub_SDP_PZE_328.pdf`), and the transcript records whether each was adopted.
+
+A reader could store those PDFs for review. Their areas could not be applied to the item's final vote, though, because a rejected amendment is not what the final vote is about. That would need the transcript's record of which amendments were accepted. It is left as a gap, not built.
+
+## Petitions, citizens' and referendum initiatives (21 October 2026, branch `petitions-more`)
+
+**Not built: no official listing exists.** Checked through the guarded client (robots.txt asked):
+
+- **Hrvatski sabor**: petitions (predstavke, pritužbe i prijedlozi) go to the Odbor za predstavke i pritužbe (`/hr/radna-tijela/odbor-za-predstavke-i-prituzbe-11-saziv`), which considers them and reports once a year; the page gives its remit and contacts, no list of petitions, counts or deadlines. Its annual report reaches the store as a Sabor act like any other.
+- **Referendum initiatives** (narodna inicijativa, 10 per cent of the electorate): the signatures are counted by the ministry and the Sabor decides; the State Electoral Commission (www.izbori.hr, robots.txt allows all) publishes the rules and the results of referendums held, not initiatives collecting signatures. Rare (2013, 2014 and two in 2018) and announced in the press first.
+- **e-Savjetovanja** (government consultations) is a consultation, not a petition: already read by `src/gov_doc_sources/hr.py`.
+- No national e-petition platform (the European Citizens' Initiative is the EU edition's).
+
+Revisit if the Sabor publishes its petitions or the government opens a petitions portal.

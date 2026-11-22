@@ -66,7 +66,7 @@ from urllib.parse import urlencode
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt, us_states_store as uss  # noqa: E402
+from src import db, drain, us_states_store as uss  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from tools import us_states as ust  # noqa: E402
 
@@ -395,7 +395,7 @@ def main(argv=None):
         print("us-states-legiscan: dry run, {0} current session(s); a run would spend about "
               "{1} master-list quer(ies) plus one per changed bill".format(len(ss), len(ss)))
         return 0
-    tax = filt.load_taxonomy(ust.TAXONOMY)
+    tax = ust.load_taxonomy()
     wl = ust.empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     try:

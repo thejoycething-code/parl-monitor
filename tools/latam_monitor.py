@@ -39,6 +39,16 @@ shown, and an unwatched item it scored 0 is left out (counted). Nothing
 here is an [ACT] item, and the render refuses one without an owner
 (CLAUDE.md hard rule) should a later change ever add one.
 
+THE COUNTDOWN (21 October 2026; src/latam_countdown.py). The edition opens
+as every other edition now does, with the UK's countdown: Big dates (rows
+the free session judge scored 3), This week and Further afield, built only
+from what a source dates ahead (Honduras's scheduled sessions, Colombia's
+consultation closing dates, and the shared agenda, regional, gov_docs,
+secondary-legislation and petition readers for any country that gains
+them). The classic edition follows unchanged under Reference
+(src/monitor_countdown.assemble), with the countdown's coverage lines at the
+head of Coverage. The DM adds the countdown's lines (big dates, this week).
+
 THE REVIEW WINDOW (11 October 2026; src/edition_review.py,
 config/edition-review.yaml, on by default). With it on, --dm writes
 reviews/latam-review-<date>.md (a section per country) and holds the DM;
@@ -359,8 +369,31 @@ def nicaragua_section(conn, since, until, items):
 
 def render_edition(conn, today, since=None, sample=False, ledger=None, config_dir=None,
                    review=None, draft_until=None):
-    """The edition's Markdown. `review` honours a review file
-    (src/edition_review.py); `draft_until` (ISO) adds the draft line."""
+    """The edition's Markdown, in the countdown layout (THE COUNTDOWN, in the
+    module docstring; src/latam_countdown.py): Big dates, This week and
+    Further afield, then the classic edition under Reference. `review`
+    honours a review file (src/edition_review.py); `draft_until` (ISO) adds
+    the draft line."""
+    from src import latam_countdown as lcd, monitor_countdown as mc
+    classic = render_classic(conn, today, since, sample, ledger, config_dir, review, draft_until)
+    conn.row_factory = sqlite3.Row
+    cdn = lcd.build(conn, today, config_dir)
+    # Secondary legislation (21 October 2026, the parity audit's package 3):
+    # the members' instruments on our ground, moved in the window or still
+    # live, one table with a Country column (src/country_countdown.secondary_leg_block).
+    from src import country_countdown as ccd
+    start, _until = window(today, since)
+    sl = ccd.secondary_leg_block(conn, list(latam.COLLECTED), start, today, names=latam.NAMES)
+    text = mc.assemble(classic, cdn, today, None, reference_order=("This month",),
+                       note_lines=lcd.notes(conn, today, cdn), board=False, extra=(sl,))
+    refuse_ownerless_act(text)
+    return text
+
+
+def render_classic(conn, today, since=None, sample=False, ledger=None, config_dir=None,
+                   review=None, draft_until=None):
+    """The classic monthly edition (before 21 October 2026), which the
+    countdown carries under Reference."""
     conn.row_factory = sqlite3.Row
     since, until = window(today, since)
     if ledger is None:
@@ -528,6 +561,12 @@ def dm_summary(conn, today, since=None, path=None, ledger=None, config_dir=None,
                  "elsewhere; the paid judge stays off (X16)._"
                  if any(edition_judge.judged(got[c]) for c in got) else
                  "_Ordered by tier; the AI judge is off (X16)._")
+    try:                                    # the countdown's lines (21 October 2026)
+        from src import latam_countdown as lcd, monitor_countdown as mc
+        lines += mc.dm_lines(lcd.build(conn, today, config_dir), today)
+        conn.row_factory = sqlite3.Row
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
     said = edition_review.dm_review_line(review)
     if said:
         lines.append(said)

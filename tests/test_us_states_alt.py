@@ -23,7 +23,7 @@ import json
 import os
 import unittest
 
-from src import db, drain, filter as filt, us_states_store as uss
+from src import db, drain, us_states_store as uss
 from tools import us_monitor
 from tools import us_states as ust
 from tools import us_states_direct as usd
@@ -31,7 +31,7 @@ from tools import us_states_legiscan as usl
 
 FIX = os.path.join(os.path.dirname(__file__), "fixtures", "us_states")
 TODAY = "2026-10-13"
-TAX = filt.load_taxonomy(ust.TAXONOMY)
+TAX = ust.load_taxonomy()
 WL = ust.empty_watchlist()
 
 

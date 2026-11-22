@@ -1,0 +1,67 @@
+# Fabien Lainé
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA719918`
+
+## Length of service
+
+- **Last period ended:** 23 January 2025
+- **Periods:** 22 October 2024 to 23 January 2025 (Assemblée nationale; legislature 17); 5 August 2022 to 20 August 2023 (Assemblée nationale; legislature 16); 22 July 2017 to 20 June 2022 (Assemblée nationale; legislature 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (22 July 2017 to 22 July 2017); MODEM (23 July 2017 to 23 September 2020); Dem (24 September 2020 to 20 June 2022); Dem (5 August 2022 to 20 August 2023); NI (22 October 2024 to 22 October 2024); Dem (23 October 2024 to 23 January 2025).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: MODEM (first 25 July 2017, last 18 June 2020); DEM (first 30 September 2020, last 8 February 2022); DEM (first 3 October 2022, last 18 July 2023); DEM (first 25 October 2024, last 22 January 2025).
+
+## Votes on our ground (39)
+
+Recorded positions (39): “pour” 30, “contre” 9.
+By area (every vote): abortion: “pour” 6, “contre” 3; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 17, “contre” 5; surrogacy and embryology: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 37, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 2 Mar 2023 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1108) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 Mar 2023 | contre | DEM (at the vote) | [l'amendement n° 62 de M. Arenas à l'article 4 de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la hain…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1107) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 24 Nov 2022 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | DEM (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · their vote meant: to adopt amendment 231 to the text “l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | pour | DEM (at the vote) | [le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de M. Balanant et à l'amendement identique suivant à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/627) · their vote meant: to adopt amendment 588 to the text “le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | contre | DEM (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitut…](https://www.assemblee-nationale.fr/dyn/16/scrutins/626) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | contre | DEM (at the vote) | [l'amendement n° 48 de M. Marleix avant l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit…](https://www.assemblee-nationale.fr/dyn/16/scrutins/625) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 29 Jun 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · their vote meant: to pass the text “l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Feb 2021 | pour | DEM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
+| 13 Feb 2021 | pour | DEM (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
+| 13 Feb 2021 | pour | DEM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 35 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3417) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 34 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3416) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 33 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3415) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 29 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3412) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 28 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3411) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 27 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3410) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 25 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3407) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 24 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3406) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | DEM (at the vote) | [l'article 23 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3405) · bill's areas | religious freedom |
+
+19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Attendance
+
+- **Commission de la défense nationale et des forces armées**: attended 10 of 24 sitting(s) (3 excused or with a reason given), 2024-10-23 to 2025-01-22.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

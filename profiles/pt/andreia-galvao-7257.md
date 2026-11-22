@@ -1,6 +1,6 @@
 # Andreia Galvão
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** BE; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Lisboa
@@ -13,7 +13,13 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 1 September 2026 to 30 September 2026 (Assembleia da República; legislature XVII; BE); 22 September 2025 to 22 October 2025 (Assembleia da República; legislature XVII; BE)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: BE (25 October 2019 to 25 March 2024); BE (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: BE (25 October 2019 to 25 March 2024); BE (3 June 2025 to 13 November 2026).
+
+## 5CA placement
+
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-10-17; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (8)
 
@@ -35,7 +41,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 8 of 8 sitting(s), 2026-09-08 to 2026-09-30.
+- **Plenary**: present at 16 of 16 sitting(s), 2025-09-24 to 2026-09-30.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

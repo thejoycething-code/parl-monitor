@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bizottsagok>
+                <bizottsag
+                    id="002J"
+                    title="Agrár- és Élelmiszergazdasági Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="003E"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="0031"
+                    title="A Gyermekvédelem Rendszerszintű Válságát Feltáró Vizsgálóbizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="0032"
+                    title="A Kegyelmi Botrány Felelőseit Feltáró Vizsgálóbizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="003C"
+                    title="a Médiatanács elnökét és tagjait jelölő eseti bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="0033"
+                    title="A Spontán Privatizációt és a Közvagyon Elvesztését Feltáró Vizsgálóbizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="0034"
+                    title="A Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="0035"
+                    title="Az MNB Működésével Kapcsolatos Visszaéléseit Feltáró Vizsgálóbizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002M"
+                    title="Digitalizációs és Technológiai Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="0036"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002O"
+                    title="Egészségügyi Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="0039"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002Q"
+                    title="Élő Környezetért Felelős Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="003D"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002S"
+                    title="Európai Ügyek Bizottsága">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002U"
+                    title="Gazdasági és Energetikai Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="003A"
+                                    title="Turisztikai Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002W"
+                    title="Honvédelmi és Rendvédelmi Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002X"
+                    title="Igazságügyi és Alkotmányügyi Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002Y"
+                    title="Közlekedési és Beruházási Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002F"
+                    title="Külügyi Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002V"
+                    title="Magyarországi Nemzetiségek Bizottsága">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="002Z"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002G"
+                    title="Magyarságpolitikai Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="0037"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002H"
+                    title="Mentelmi Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002I"
+                    title="Művelődési Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002K"
+                    title="Nemzetbiztonsági Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002L"
+                    title="Oktatási Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="0030"
+                                    title="Ellenőrző  Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002N"
+                    title="Pénzügyi és Költségvetési Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="0038"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="002P"
+                    title="Szociális Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002R"
+                    title="Társadalmi Részvétel Bizottsága">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002E"
+                    title="Törvényalkotási Bizottság">
+                    <albizottsagok/>
+            </bizottsag>
+            <bizottsag
+                    id="002T"
+                    title="Vidék- és Településfejlesztési Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="003B"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+</bizottsagok>

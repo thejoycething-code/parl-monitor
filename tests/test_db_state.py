@@ -19,6 +19,28 @@ os.environ.setdefault("DB_STATE_MIRROR", "off")   # a test never copies the stor
 
 import db_state
 
+
+# The repo's own sidecar and the Mini's environment say how the LIVE store is
+# published (shard form since 12 November 2026, DB_STATE_SHARDS=1 in the
+# runner's env). These tests are about the single-file form: pin it, so they
+# never read the real sidecar or the machine's flag (the 12 November deploy's
+# suite gate failed on five of them). Shard form has tests/test_store_shards.py.
+REAL_SIDECAR = db_state.SIDECAR
+_PINS = []
+
+
+def setUpModule():
+    d = tempfile.mkdtemp()
+    for p in (mock.patch.dict(os.environ, {"DB_STATE_SHARDS": "0"}),
+              mock.patch.object(db_state, "SIDECAR", os.path.join(d, "no-sidecar.json"))):
+        p.start()
+        _PINS.append(p)
+
+
+def tearDownModule():
+    while _PINS:
+        _PINS.pop().stop()
+
 WORKFLOWS = os.path.join(ROOT, ".github", "workflows")
 
 
@@ -101,9 +123,9 @@ class SidecarTests(unittest.TestCase):
     """The sidecar is what keeps provenance after the bytes leave git."""
 
     def test_sidecar_records_size_and_digest_when_present(self):
-        if not os.path.exists(db_state.SIDECAR):
+        if not os.path.exists(REAL_SIDECAR):
             self.skipTest("no store published yet")
-        with open(db_state.SIDECAR, encoding="utf-8") as fh:
+        with open(REAL_SIDECAR, encoding="utf-8") as fh:
             meta = json.load(fh)
         self.assertIn("sha256", meta)
         self.assertIn("bytes", meta)
@@ -332,15 +354,14 @@ class FailureAlertTests(unittest.TestCase):
                "Historic backfill", "Score stance", "Germany weekly",
                "Provinces weekly")
 
-    def test_the_watcher_exists_and_fires_on_failure_and_cancellation(self):
-        """A job that hits timeout-minutes is reported as 'cancelled' (19 Sept
-        2026: the EU weekly twice); a watcher keyed on 'failure' alone slept."""
-        text = workflow("alert.yml")
-        self.assertIn("workflow_run:", text)
-        self.assertIn("conclusion == 'failure'", text)
-        self.assertIn("conclusion == 'cancelled'", text)
-        self.assertIn("FAILED_CONCLUSION", text)
-        self.assertIn("alert_failure.py", text)
+    def test_the_watcher_is_gone_and_the_mini_alerts_instead(self):
+        """alert.yml went on 22 October 2026 (Chris, "go ahead with 1-3" --
+        repo going private, Actions minutes): every scheduled job runs on the
+        Mac Mini, whose mini_run.sh DMs a failure through the same tool."""
+        self.assertFalse(os.path.exists(os.path.join(ROOT, ".github", "workflows", "alert.yml")))
+        with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as fh:
+            runner = fh.read()
+        self.assertIn("python3 tools/alert_failure.py", runner.split("fail() {", 1)[1].split("\n}\n", 1)[0])
 
     def test_a_cancelled_run_is_named_as_such_in_the_dm(self):
         import importlib.util
@@ -354,11 +375,24 @@ class FailureAlertTests(unittest.TestCase):
         plain = mod.message({"FAILED_WORKFLOW": "EU weekly", "FAILED_CONCLUSION": "failure"})
         self.assertIn("*EU weekly* failed.", plain)
 
-    def test_it_watches_every_stateful_workflow(self):
-        text = workflow("alert.yml")
+    # Hand-only tools: whoever dispatches them watches them.
+    HAND_ONLY = ("Historic backfill", "Score stance")
+    JOBS = {"Sunday pull": "sunday-pull", "Monday publish": "monday-publish",
+            "NI Assembly weekly": "ni-weekly", "Holyrood weekly": "sp-weekly",
+            "Senedd weekly": "sd-weekly", "UPR monthly": "upr-monthly",
+            "Germany weekly": "de-weekly", "Provinces weekly": "prov-weekly"}
+
+    def test_every_stateful_pipeline_runs_where_its_failure_is_told(self):
+        """Each one has a Mac Mini slot (ops/launchd), run by mini_run.sh,
+        whose failures DM Christopher; the hand-only tools have no slot."""
         for name in self.WATCHED:
-            self.assertIn('"{0}"'.format(name), text,
-                          name + " unwatched: its failures would be silent")
+            if name in self.HAND_ONLY:
+                continue
+            job = self.JOBS[name]
+            self.assertTrue(os.path.exists(os.path.join(ROOT, "jobs", job + ".sh")), name)
+            plist = os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.{0}.plist".format(job))
+            with open(plist, encoding="utf-8") as fh:
+                self.assertIn("<string>{0}</string>".format(job), fh.read(), name)
 
     # Workflows that must hold NO Slack credential. The Westminster
     # publishing chain (sunday-pull, monday-publish) legitimately does --
@@ -372,7 +406,7 @@ class FailureAlertTests(unittest.TestCase):
     # prov-weekly.yml left this list on 9 October 2026: it now writes the
     # provinces edition and DMs it to Christopher, as ie-weekly.yml does
     # (tests/test_prov_schedule.py keeps the token to that one step). Its
-    # failure alert is still the watcher's, never a step of its own.
+    # failure alert is the Mini's (mini_run.sh), never a step of its own.
 
     def test_the_watching_briefs_hold_no_slack_credential(self):
         """The property the watcher exists to preserve: had the alert been a
@@ -486,26 +520,17 @@ class CriticalPathTests(unittest.TestCase):
         for tool in self.REFERENCE_TOOLS:
             self.assertIn(tool, text)
 
-    def test_it_runs_on_a_day_nothing_else_uses(self):
-        """Wednesday. Monday has the publish, Thursday the Senedd and UN
-        calls, Friday Holyrood, Saturday NI, Sunday the pull."""
-        import glob
-        import re as _re
-        mine = _re.findall(r'cron: "([^"]+)"', workflow("member-profiles.yml"))
-        self.assertTrue(mine)
-        my_days = {c.split()[-1] for c in mine}
-        for path in sorted(glob.glob(os.path.join(WORKFLOWS, "*.yml"))):
-            name = os.path.basename(path)
-            if name == "member-profiles.yml":
-                continue
-            with open(path, encoding="utf-8") as fh:
-                other = _re.findall(r'cron: "([^"]+)"', fh.read())
-            for c in other:
-                day = c.split()[-1]
-                if day == "*":
-                    continue          # monthly, keyed on day-of-month
-                self.assertNotIn(day, my_days,
-                                 "{0} also runs on day {1}".format(name, day))
+    def test_it_runs_on_its_own_monthly_slot_on_the_mini(self):
+        """Its own day, off the Sunday pull's critical path. Since 22 October
+        2026 the slot is the Mac Mini's alone (the 10th of the month); GitHub
+        keeps the workflow for a hand dispatch, with no cron."""
+        import plistlib
+        self.assertNotIn("cron:", workflow("member-profiles.yml"))
+        with open(os.path.join(ROOT, "ops", "launchd",
+                               "net.citizengo.parlmonitor.member-profiles.plist"), "rb") as fh:
+            slot = plistlib.load(fh)["StartCalendarInterval"]
+        self.assertIn("Day", slot)
+        self.assertNotIn("Weekday", slot)
 
     def test_its_timeout_covers_the_measured_duration(self):
         """100 members took 4.5 minutes, so the House is about 29. A
@@ -963,6 +988,73 @@ class TransientUploadFailureTests(unittest.TestCase):
         self.assertIn("held=held_shas(), ours=gz_digest", body)
 
 
+class RateLimitWaitTests(unittest.TestCase):
+    """15 November 2026: the account's hourly API limit was spent for an hour;
+    gh called it "release not found" and editions-session-judge's retries all
+    fell inside it. A failure that may be the limit now waits for its reset."""
+
+    NOW = 1_763_226_000
+
+    def run_wait(self, error, status, waited=0):
+        slept, logs, asked = [], [], []
+
+        def probe(tok=None):
+            asked.append(tok)
+            return status
+        with mock.patch.multiple(db_state, _rate_limit_status=probe, _sleep=slept.append,
+                                 _now=lambda: self.NOW, _rate_waited=[waited]):
+            got = db_state.wait_out_rate_limit(error, log=logs.append)
+        return got, slept, "\n".join(logs), asked
+
+    def test_an_ordinary_failure_does_not_ask_github(self):
+        got, slept, _log, asked = self.run_wait("HTTP 404: Not Found", (0, self.NOW + 600))
+        self.assertFalse(got)
+        self.assertEqual((slept, asked), ([], []))
+
+    def test_a_spent_limit_waits_for_the_reset(self):
+        got, slept, log, _asked = self.run_wait(
+            "gh upload of store-ar-x.db.gz failed: release not found", (0, self.NOW + 600))
+        self.assertTrue(got)
+        self.assertEqual(slept, [600 + db_state.RATE_LIMIT_MARGIN])
+        self.assertIn("API limit is spent", log)
+        self.assertIn("release not found", log)
+
+    def test_calls_left_means_no_wait(self):
+        got, slept, _log, asked = self.run_wait("HTTP 403: Forbidden", (4000, self.NOW + 600))
+        self.assertFalse(got)
+        self.assertEqual(slept, [])
+        self.assertEqual(len(asked), 1)
+
+    def test_unknown_status_means_no_wait(self):
+        got, slept, _log, _asked = self.run_wait("API rate limit exceeded", None)
+        self.assertFalse(got)
+        self.assertEqual(slept, [])
+
+    def test_a_reset_beyond_the_budget_is_reported_not_waited(self):
+        got, slept, log, _asked = self.run_wait(
+            "release not found", (0, self.NOW + 1000), waited=db_state.RATE_LIMIT_MAX_WAIT - 300)
+        self.assertFalse(got)
+        self.assertEqual(slept, [])
+        self.assertIn("beyond this run", log)
+
+    def test_a_shard_upload_waits_then_publishes(self):
+        attempts, slept, logs = [0], [], []
+
+        def upload(path, name, tok, content_type=None):
+            attempts[0] += 1
+            if attempts[0] == 1:
+                raise RuntimeError("gh upload of {0} failed: release not found".format(name))
+        with mock.patch.multiple(db_state, _upload_file=upload, _delete_asset=lambda *a, **k: None,
+                                 check_upload=lambda *a, **k: True,
+                                 _rate_limit_status=lambda tok=None: (0, self.NOW + 120),
+                                 _sleep=slept.append, _now=lambda: self.NOW, _rate_waited=[0]):
+            ok = db_state._upload_shard("x.db.gz", "store-ar-x.db.gz", "sha", 1, None, None,
+                                        log=logs.append)
+        self.assertTrue(ok)
+        self.assertEqual(attempts[0], 2)
+        self.assertEqual(slept, [120 + db_state.RATE_LIMIT_MARGIN, db_state.UPLOAD_RETRY_DELAYS[0]])
+
+
 class FreshPrevPullTests(unittest.TestCase):
     """9-11 October 2026: a GitHub run's pull renamed .prev back while the Mini
     was uploading. A .prev set aside under 30 minutes ago is read, never renamed."""
@@ -1074,8 +1166,10 @@ class RetrySlotsAreGuardedTests(unittest.TestCase):
         return out
 
     def test_every_multi_slot_workflow_guards_its_retry(self):
+        # Since 22 October 2026 no workflow has two slots (the Mini keeps the
+        # clock; GitHub keeps only the US Senate watch's one cron), so this
+        # guards any that come back.
         found = self._scheduled()
-        self.assertTrue(found, "no multi-slot workflows found; the glob is wrong")
         for name, (doc, slots) in found.items():
             if name in self.DIFFERENT_PASSES:
                 continue
@@ -1221,6 +1315,18 @@ class CompressedStoreTests(unittest.TestCase):
         held = open(self.pulled).read().split()
         self.assertEqual(held, [gz_sha, sha], "the store's own sha must be the last line")
         self.assertFalse(os.path.exists(gz), "the downloaded .gz is cleared once installed")
+
+    def test_the_pull_logs_the_disk_left_beside_the_store(self):
+        """24 October 2026: mx-weekly GitHub half ran out of disk, and no log
+        line said how much room the store pull had left the next step."""
+        gz = os.path.join(self.d, "store.db.gz")
+        sha, _size, gz_sha, _gz_size = db_state.compress(self.store, gz)
+        self._sidecar(sha256=sha, gz_sha256=gz_sha)
+        lines = []
+        rc = db_state.install_compressed(gz, os.path.join(self.d, "work.db.download"), db=self.db,
+                                         sidecar=self.side, pulled=self.pulled, log=lines.append)
+        self.assertEqual(rc, 0)
+        self.assertRegex(lines[-1], r"disk: [0-9.]+ GB free of [0-9.]+ GB")
 
     def test_compression_is_deterministic(self):
         a, b = os.path.join(self.d, "a.gz"), os.path.join(self.d, "b.gz")

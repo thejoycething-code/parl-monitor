@@ -1,14 +1,15 @@
-# MARICELA DE GUARDADO
+# Maricela De Guardado
 
-El Salvador. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (23)
+## Votes on our ground (44)
 
-Recorded positions (23): “SI” 23.
-By area (every vote): sex-based rights: “SI” 3; free speech and civil liberties: “SI” 18; marriage and family: “SI” 2.
+Recorded positions (44): “SI” 44.
+By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 4; free speech and civil liberties: “SI” 31; religious freedom: “SI” 3; marriage and family: “SI” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
 
 The latest 20:
 
@@ -35,7 +36,7 @@ The latest 20:
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5B1CCF7B-E9CA-42D3-9924-138890DB3067.pdf) | sex-based rights, tier 2 |
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) | free speech and civil liberties, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

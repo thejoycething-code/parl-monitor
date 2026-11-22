@@ -18,6 +18,7 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -47,6 +48,11 @@ def mini_taxonomy():
         return filt.load_taxonomy(path)
     finally:
         os.remove(path)
+
+
+def cs_conn():
+    from src import db
+    return db.init_db(db.connect(":memory:"))
 
 
 class FakeClient:
@@ -286,6 +292,16 @@ class BrazilTests(unittest.TestCase):
             "Requer informações ao Ministério das Relações Exteriores acerca das providências"),
             "Ministério das Relações Exteriores")
 
+    def test_ric_list_asked_in_slices_of_ninety_days(self):
+        """22 October 2026: the API answers 400 for 1 March to 22 October."""
+        import br_chamber
+        self.assertEqual(br_chamber.windows("2026-10-01", "2026-10-22"),
+                         [("2026-10-01", "2026-10-22")])
+        w = br_chamber.windows("2026-03-01", "2026-10-22")
+        self.assertEqual(w[0], ("2026-07-25", "2026-10-22"))
+        self.assertEqual(w[1], ("2026-04-26", "2026-07-24"))
+        self.assertEqual(w[-1], ("2026-03-01", "2026-04-25"))
+
     def test_untracked_answers_are_not_called_unanswered(self):
         conn = store()
         cs.store_question(conn, "br", {
@@ -401,6 +417,87 @@ class BelgiumTests(unittest.TestCase):
         self.assertNotIn("Niet van de spreker", items[1][4])
         self.assertEqual((items[1][2], items[1][5]), ("Frank Vandenbroucke", "ministre"))
 
+    def test_a_record_whose_word_preamble_is_long_still_has_its_date(self):
+        """13 November 2026: the 55th's last records open with a Word style
+        sheet longer than 200,000 characters; the date was looked for only
+        before it, so legislature 55's history stopped at sitting 295."""
+        import be_chamber
+        raw = ("<html><head><style>" + "p.x{margin:0}" * 20000 + "</style></head><body>"
+               "<p>Séance plénière Plenumvergadering du Jeudi 21 mars 2024 Après-midi</p>"
+               "</body></html>").encode("cp1252")
+        self.assertEqual(be_chamber.parse_record(raw)[0], "2024-03-21")
+
+    def test_an_earlier_legislatures_questions_never_ask_the_main_site(self):
+        # 13 November 2026: the main site's firewall refused our crawl of the
+        # 55th; an earlier legislature is read from data.lachambre.be only
+        # (tests/test_history_backfill_be.py has the whole route).
+        import be_chamber
+        from types import SimpleNamespace
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, name, headers=None):
+                asked.append(url)
+                return b"<result><start>0</start><total>0</total><items></items></result>"
+
+        run = SimpleNamespace(client=Client(), since="2024-05-01", until="2024-06-09",
+                              today="2026-11-13", term=55, taxes=cs.load_taxonomies("be"),
+                              gaps=[], log=lambda *_: None, conn=cs_conn(), dry_run=True)
+        run.gap = lambda *a, **k: run.gaps.append(a)
+        run.out_of_time = lambda *a: False
+        run.question = lambda rec, m: None
+        run.read = lambda *a: None
+        be_chamber.questions(run)
+        self.assertEqual(asked, ["https://data.lachambre.be/v0/qrva?leg=55&start=0"])
+        self.assertEqual(run.gaps, [])
+
+    def test_the_current_legislatures_empty_slice_is_asked_again_without_the_status(self):
+        import be_chamber
+        from types import SimpleNamespace
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, name):
+                asked.append("STATUS_SL" in url)
+                return b"<br />\tPas de r&eacute;sultat"
+
+        run = SimpleNamespace(client=Client(), since="2026-11-01", until=None,
+                              today="2026-11-13", term=None, taxes=cs.load_taxonomies("be"),
+                              gaps=[], log=lambda *_: None)
+        run.gap = run.gaps.append
+        run.question = lambda rec, m: None
+        run.read = lambda *a: None
+        be_chamber.questions(run)
+        self.assertEqual(asked, [True, False, True, False])
+
+    def test_an_earlier_legislatures_archived_records_are_read_without_a_request(self):
+        import be_chamber
+        raw = ("<html><body><p>Séance plénière du Jeudi 21 mars 2024</p><h2>02 Euthanasie</h2>"
+               "<p class=NormalNL><span class=oraspr>02.01</span><span class=oraspr> Els Van Hoof"
+               " </span>(cd&amp;v): Over euthanasie bij minderjarigen.</p></body></html>").encode("cp1252")
+
+        class Client:
+            def __init__(self, raw_dir):
+                self.raw_dir = raw_dir
+
+            def get_bytes(self, *a, **k):
+                raise AssertionError("no request may be made")
+
+        with tempfile.TemporaryDirectory() as raw_dir, mock.patch.dict(
+                os.environ, {"BE_CRIV_CACHE": ""}), mock.patch.object(
+                be_chamber, "record_cache", lambda: None):
+            os.makedirs(os.path.join(raw_dir, "2026-10-23"))
+            with gzip.open(os.path.join(raw_dir, "2026-10-23",
+                                        "be-rollcalls_criv-55-295.json.gz"), "wb") as fh:
+                fh.write(raw)
+            conn = store()
+            run = cs.Run("be", conn, Client(raw_dir), "2026-11-13", "2019-06-20",
+                         drain.Budget(600), cs.load_taxonomies("be"), log=lambda *_: None)
+            run.term, run.until = "55", "2024-06-09"
+            be_chamber.speeches(run)
+        self.assertEqual(run.gaps, 0)
+        self.assertEqual(cs.read_state(conn, "be", "55/295")[0], "2024-03-21")
+
     def test_a_maintenance_page_is_not_a_record(self):
         import be_chamber
         date, items = be_chamber.parse_record(b"<html><p>Site under maintenance!</p></html>")
@@ -456,6 +553,49 @@ class EditionTests(unittest.TestCase):
         self.assertNotIn("—", text)
         self.assertNotIn("Demonstratierecht", dm)                # NL3: the DM is votes only
 
+    def test_a_speech_table_of_its_own_shape_is_left_to_its_reader(self):
+        """20 October 2026: the EU's eu_speeches (no chamber, debate_id or
+        speaker) raised IndexError in every country_edition.gather for the
+        EU, so the EU tracker read none of its own items."""
+        self.assertTrue(cs.shared_speeches(self.conn, "nl"))
+        self.assertTrue(cs.shared_speeches(self.conn, "zz"))           # no table: no rows
+        self.assertFalse(cs.shared_speeches(self.conn, "eu"))          # the store's own eu_speeches
+        self.conn.execute("INSERT INTO eu_speeches (speech_id, person_id, date, debate, excerpt, "
+                          "areas, tier, first_seen, last_seen) VALUES ('s1', 1, '2026-10-07', 'Debate', 'x', '[1]', 1, "
+                          "'2026-10-08', '2026-10-08')")
+        self.assertEqual(cs.edition_items(self.conn, "eu", "2026-10-03", "2026-10-09", {}), [])
+        self.assertTrue(ce.gather(self.conn, ce.adapter("eu"), "2026-10-03", "2026-10-09") is not None)
+
+    def test_an_older_question_answered_in_the_window_is_an_item(self):
+        """21 October 2026 (QUESTIONS_FROM): answers take months, so the
+        edition lists a question asked before its window when the answer came
+        in it, with the answer's line."""
+        from src import pq_answers
+        cs.store_question(self.conn, "nl", {
+            "question_id": "2026Z0", "kind": "written", "date": "2026-06-10",
+            "title": "Vragen over euthanasie", "asker": "B. Lid", "party": "CU",
+            "addressee": "minister van VWS", "answered": None, "url": "https://example.org/q0"},
+            cs.Match([1], ["euthanas*"], 1), TODAY)
+        cs.store_question(self.conn, "nl", {
+            "question_id": "2026Z00", "kind": "written", "date": "2026-06-11",
+            "title": "Vragen over abortus", "asker": "C. Lid", "party": "CU",
+            "addressee": "minister van VWS", "answered": None, "url": "https://example.org/q00"},
+            cs.Match([1], ["abortus*"], 1), TODAY)
+        pq_answers.store(self.conn, "nl", "2026Z0", pq_answers.Answer(
+            "answered", answer_text="Nee.", answered="2026-10-06", ministry="minister van VWS"),
+            TODAY, "1")
+        pq_answers.store(self.conn, "nl", "2026Z00", pq_answers.Answer(
+            "answered", answer_text="Ja.", answered="2026-09-01"), TODAY, "1")
+        self.conn.commit()
+        got = cs.edition_items(self.conn, "nl", "2026-10-03", "2026-10-09", {})
+        keys = sorted(i["key"] for i in got if i["kind"] == "question")
+        self.assertEqual(keys, ["2026Z0", "2026Z1"])            # not 2026Z00: answered before
+        pq_answers.annotate(self.conn, "nl", got)
+        old = [i for i in got if i["key"] == "2026Z0"][0]
+        self.assertEqual(old["date"], "2026-06-10")
+        self.assertIn("Answered on", old["lines"][-1])
+        self.assertNotIn("no answer recorded yet", old["takeaway"])
+
     def test_reclassify_a_country_without_questions(self):
         cs.reclassify(self.conn, "ch", log=lambda *_: None)    # no ch_questions table
 
@@ -469,3 +609,94 @@ class EditionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class QuestionsBackfillTests(unittest.TestCase):
+    """21 October 2026: once per country with an answer reader, the
+    questions step reads back to QUESTIONS_FROM, first, and is marked done
+    only when it finished inside its budget."""
+
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        self.db = os.path.join(self.dir.name, "s.db")
+        conn = db.init_db(db.connect(self.db))
+        # Not a first run: a speech report was read before.
+        cs.mark_read(conn, "nl", "vg", "speeches", "2026-10-01", None, 1, 0, 1, "2026-10-01")
+        conn.commit()
+        conn.close()
+        self.calls = []
+
+    def tearDown(self):
+        self.dir.cleanup()
+
+    def steps(self, stop=False):
+        def speeches(run):
+            self.calls.append(("speeches", run.since))
+
+        def questions(run):
+            self.calls.append(("questions", run.since))
+            run.stopped = stop
+        return {"speeches": speeches, "questions": questions}
+
+    def main(self, *extra, stop=False):
+        out = []
+        import contextlib
+        import io
+        with contextlib.redirect_stdout(io.StringIO()) as buf:
+            rc = cs.main("nl", self.steps(stop), ["--db", self.db, "--raw-dir", self.dir.name] +
+                         list(extra))
+        out.append(buf.getvalue())
+        return rc, out[0]
+
+    def test_once_first_and_back_to_questions_from(self):
+        _, log = self.main()
+        self.assertEqual(self.calls[0], ("questions", cs.questions_from("nl")))
+        self.assertEqual(self.calls[1][0], "speeches")
+        self.assertGreater(self.calls[1][1], cs.questions_from("nl"))   # speeches keep their window
+        self.assertIn("read back to", log)
+        self.calls.clear()
+        self.main()
+        self.assertEqual([c[0] for c in self.calls], ["speeches", "questions"])
+        self.assertGreater(self.calls[1][1], cs.questions_from("nl"))
+
+    def test_a_backfill_the_budget_stopped_is_tried_again(self):
+        self.main(stop=True)
+        self.calls.clear()
+        self.main()
+        self.assertEqual(self.calls[0], ("questions", cs.questions_from("nl")))
+
+    def test_a_backfill_with_a_gap_is_tried_again(self):
+        steps = self.steps()
+
+        def failing(run):
+            self.calls.append(("questions", run.since))
+            run.gap("requests for information page 1: HTTP Error 400")
+        steps["questions"] = failing
+        import contextlib
+        import io
+        with contextlib.redirect_stdout(io.StringIO()):
+            cs.main("nl", steps, ["--db", self.db, "--raw-dir", self.dir.name])
+        self.assertTrue(cs.questions_backfill_due(db.connect(self.db), "nl"))
+
+    def test_the_leaders_read_back_to_the_terms_start(self):
+        """23 October 2026: Chris, parity for the leaders."""
+        self.assertEqual(cs.questions_from("nl"), "2025-11-12")
+        self.assertEqual(cs.questions_from("pl"), "2023-11-13")
+        self.assertEqual(cs.questions_from("pt"), cs.QUESTIONS_FROM)
+        conn = db.connect(self.db)
+        # a country whose March backfill was done reads back to the term once more
+        cs.mark_read(conn, "nl", cs.QUESTIONS_BACKFILL_DOC, "questions", "2026-10-21", None, 0, 0, 0,
+                     "2026-10-21")
+        conn.commit()
+        self.assertTrue(cs.questions_backfill_due(conn, "nl"))
+        self.main()
+        self.assertEqual(self.calls[0], ("questions", "2025-11-12"))
+        self.assertFalse(cs.questions_backfill_due(db.connect(self.db), "nl"))
+
+    def test_never_with_an_explicit_since_or_outside_the_list(self):
+        self.main("--since", "2026-10-01")
+        self.assertEqual([c for c in self.calls if c[0] == "questions"],
+                         [("questions", "2026-10-01")])
+        self.assertTrue(cs.questions_backfill_due(db.connect(self.db), "nl"))
+        self.assertFalse(cs.questions_backfill_due(db.connect(self.db), "ca"))   # token-gated answers
+        self.assertFalse(cs.questions_backfill_due(db.connect(self.db), "ch"))   # no questions feed

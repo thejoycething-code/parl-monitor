@@ -1,0 +1,62 @@
+{
+ "OgdSearchResult": {
+  "OgdDocumentResults": {
+   "Hits": {
+    "@pageNumber": "1",
+    "@pageSize": "100",
+    "#text": "1"
+   },
+   "OgdDocumentReference": {
+    "Data": {
+     "Metadaten": {
+      "Technisch": {
+       "ID": "BGBLA_2026_II_901",
+       "Applikation": "BgblAuth",
+       "Organ": "BMJ (Bundesministerium für Justiz)",
+       "Einbringer": "BMJ (Bundesministerium für Justiz)",
+       "ImportTimestamp": {
+        "@xsi:nil": "true"
+       }
+      },
+      "Allgemein": {
+       "DokumentUrl": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/901/20261020"
+      },
+      "Bundesrecht": {
+       "Kurztitel": "TEST: Fortpflanzungsmedizin-Verordnung 2026",
+       "Titel": "TEST ROW, not a real BGBl: Verordnung der Bundesministerin für Justiz über die Fortpflanzungsmedizin (Fortpflanzungsmedizin-Verordnung 2026)",
+       "Eli": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/901/20261020",
+       "BgblAuth": {
+        "Bgblnummer": "BGBl. II Nr. 901/2026",
+        "Teil": "Teil2",
+        "Ausgabedatum": "2026-10-20",
+        "Typ": "Verordnung"
+       }
+      }
+     },
+     "Dokumentliste": {
+      "ContentReference": {
+       "ContentType": "MainDocument",
+       "Name": "Hauptdokument",
+       "Urls": {
+        "ContentUrl": [
+         {
+          "DataType": "Xml",
+          "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_901/BGBLA_2026_II_901.xml"
+         },
+         {
+          "DataType": "Html",
+          "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_901/BGBLA_2026_II_901.html"
+         },
+         {
+          "DataType": "Authentisch",
+          "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_901/BGBLA_2026_II_901.pdfsig"
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

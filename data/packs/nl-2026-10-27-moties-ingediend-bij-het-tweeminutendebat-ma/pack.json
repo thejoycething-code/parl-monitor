@@ -1,0 +1,54 @@
+{
+ "cc": "nl",
+ "date": "2026-10-27",
+ "built": "2026-10-22",
+ "sample": false,
+ "subject": "2026Z22215",
+ "title": "Moties ingediend bij het tweeminutendebat Maximumaantal kinderen per spermadonor volgens het CBO-advies",
+ "ids": [
+  "2026Z22209",
+  "2026Z22211",
+  "2026Z22214",
+  "2026Z22215",
+  "30486",
+  "agenda:2026P17127"
+ ],
+ "areas": [
+  10
+ ],
+ "chamber": "tk",
+ "bill_votes": [
+  "7df38504-315c-41d4-823e-9b77921fd4b1",
+  "80943be5-8ea3-4493-af0f-c5a63e193b44",
+  "89587de2-8aef-476c-ac18-476cc367b816"
+ ],
+ "decisive": [
+  "7df38504-315c-41d4-823e-9b77921fd4b1",
+  "80943be5-8ea3-4493-af0f-c5a63e193b44",
+  "89587de2-8aef-476c-ac18-476cc367b816"
+ ],
+ "topic_votes": [
+  "82c2a55c-f5d1-4db3-abf6-13d4a4340b62",
+  "f7a92313-659d-4066-9fdf-86c2a9862fb4",
+  "c0f3ac8d-d325-4023-aee6-bdefdc7d1089",
+  "ba6e2dfc-ab90-47d3-b071-a2238a16ea94",
+  "99306983-cd0d-4e47-83e6-99699d4cf2be",
+  "7fb67251-bbe4-44d7-a44f-60fae6849e10"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "2026P17127"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 18,
+ "members": 233,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "TWEEDE KAMER",
+  "matched_by": "2026Z22215"
+ }
+}

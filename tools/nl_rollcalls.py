@@ -101,6 +101,13 @@ MEMBERS = ("FractieZetelPersoon?$filter=Verwijderd eq false and TotEnMet eq null
            "&$select=Id,Functie,Van,Persoon_Id"
            "&$expand=Persoon($select=Id,Roepnaam,Initialen,Tussenvoegsel,Achternaam),"
            "FractieZetel($select=Id;$expand=Fractie($select=Id,Afkorting))")
+# Members whose seat ended since a date (the history backfill's roster, 23
+# October 2026: Chris, "backfill everyone back to 2010"): a vote of 2012 names
+# members long gone, whom the weekly's sitting-members list never had.
+PAST_MEMBERS = ("FractieZetelPersoon?$filter=Verwijderd eq false and TotEnMet ge {0}T00:00:00Z"
+                "&$select=Id,Functie,Van,Persoon_Id"
+                "&$expand=Persoon($select=Id,Roepnaam,Initialen,Tussenvoegsel,Achternaam),"
+                "FractieZetel($select=Id;$expand=Fractie($select=Id,Afkorting))")
 # Data minimisation: the Persoon record also carries date and place of
 # birth, residence and gender. None of it is needed to report a vote, so
 # none of it is requested.
@@ -343,6 +350,39 @@ def decisions_url(start):
     return url(DECISIONS.format(flt=flt, exp=DECISION_EXPAND))
 
 
+# A YEAR OF BILLS (the history backfill, 23 October 2026: Chris, "backfill
+# everyone back to 2010"): every Zaak of Soort 'Wetgeving' started in a year,
+# with its Kamerstukdossier, stored in nl_zaken as the weekly stores the zaken
+# it meets in votes (classified on their own words and dossier titles).
+BILLS = ("Zaak?$filter=Verwijderd eq false and Soort eq 'Wetgeving' and "
+         "GestartOp ge {0}T00:00:00Z and GestartOp le {1}T23:59:59Z"
+         "&$select=Id,Nummer,Soort,Titel,Onderwerp,GestartOp,Kabinetsappreciatie,Afgedaan"
+         "&$expand=Kamerstukdossier($select=Nummer,Toevoeging,Titel)")
+
+
+def pull_bills(conn, client, today, year, tax, log=print):
+    """(read, ours, gaps) for one year's bills."""
+    start, end = "{0}-01-01".format(year), "{0}-12-31".format(year)
+    rows, next_url, i = [], url(BILLS.format(start, end)), 0
+    try:
+        while next_url:
+            page = client.get_json(next_url, FEED, "wetgeving-{0}-p{1:03d}".format(year, i))
+            rows += page.get("value") or []
+            next_url, i = page.get("@odata.nextLink"), i + 1
+    except (FetchError, ValueError) as exc:
+        _gap(conn, today, "bills {0}, page {1}: {2}".format(year, i, exc))
+        log("  [gap] bills {0} page {1}: {2}".format(year, i, str(exc)[:80]))
+        return len(rows), 0, 1
+    ours = 0
+    for raw in rows:
+        z = parse_zaak(raw)
+        if not z["nummer"]:
+            continue
+        ours += bool(store_zaak(conn, z, tax, today))
+    conn.commit()
+    return len(rows), ours, 0
+
+
 def pull_decisions(conn, client, today, start, tax, log=print, budget=None,
                    watch_path=None, max_pages=None):
     """Every vote on a voting day from `start` on. Returns a dict of counts."""
@@ -353,6 +393,8 @@ def pull_decisions(conn, client, today, start, tax, log=print, budget=None,
             log(budget.disclose("decision pages", n["pages"]))
             _gap(conn, today, "decisions from {0}: time budget reached after {1} page(s)".format(
                 start, n["pages"]))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             n["gaps"] += 1
             break
         if max_pages is not None and n["pages"] >= max_pages:
@@ -362,6 +404,7 @@ def pull_decisions(conn, client, today, start, tax, log=print, budget=None,
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "decisions from {0}, page {1}: {2}".format(start, n["pages"], exc))
             log("  [gap] decisions page {0}: {1}".format(n["pages"], str(exc)[:80]))
+            conn.commit()
             n["gaps"] += 1
             break
         n["pages"] += 1
@@ -424,6 +467,25 @@ def parse_members(rows):
         out.append({"persoon_id": pid, "name": member_name(p), "fractie": fr.get("Afkorting"),
                     "functie": r.get("Functie"), "seat_from": iso_date(r.get("Van"))})
     return out
+
+
+def pull_past_members(conn, client, today, since):
+    """Members whose seat ended on or after `since`, added where the store
+    does not know them; a member it knows keeps the sitting record."""
+    rows, next_url, i = [], url(PAST_MEMBERS.format(since)), 0
+    while next_url:
+        page = client.get_json(next_url, FEED, "past-members-{0}-p{1:03d}".format(since, i))
+        rows += page.get("value") or []
+        next_url, i = page.get("@odata.nextLink"), i + 1
+    added = 0
+    for m in parse_members(rows):
+        cur = conn.execute(
+            "INSERT INTO nl_members (persoon_id, name, fractie, functie, seat_from, first_seen, "
+            "last_seen) VALUES (?,?,?,?,?,?,?) ON CONFLICT(persoon_id) DO NOTHING",
+            (m["persoon_id"], m["name"], m["fractie"], m["functie"], m["seat_from"], today, today))
+        added += cur.rowcount
+    conn.commit()
+    return added
 
 
 def pull_members(conn, client, today):
@@ -497,6 +559,11 @@ def main(argv=None):
     ap.add_argument("--taxonomy", default=TAXONOMY,
                     help="Dutch taxonomy (default config/taxonomy-nl.yaml, once approved)")
     ap.add_argument("--no-members", action="store_true")
+    ap.add_argument("--members-since", help="also every member whose seat ended since this ISO "
+                                            "date (the history backfill's roster)")
+    ap.add_argument("--members-only", action="store_true", help="the roster, no votes")
+    ap.add_argument("--bills-year", type=int, help="that year's bills (Zaak Soort Wetgeving), "
+                                                    "no votes: the history backfill")
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored zaken and votes, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
@@ -520,17 +587,30 @@ def main(argv=None):
         summary(conn)
         conn.close()
         return 0
+    if args.bills_year:
+        read, ours, g = pull_bills(conn, client, today, args.bills_year, tax)
+        print("nl-rollcalls: {0} bill(s) started in {1}, {2} on our ground; {3} gap(s)".format(
+            read, args.bills_year, ours, g))
+        conn.close()
+        return (3 if read else 1) if g else 0
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
     if not args.no_members:
         try:
             print("nl-rollcalls: {0} fractie(s), {1} sitting member(s)".format(
                 pull_fracties(conn, client, today), pull_members(conn, client, today)))
+            if args.members_since:
+                print("nl-rollcalls: {0} earlier member(s) added since {1}".format(
+                    pull_past_members(conn, client, today, args.members_since),
+                    args.members_since))
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "members: {0}".format(exc))
             conn.commit()
             print("  [gap] members: {0}".format(str(exc)[:80]))
             gaps += 1
+    if args.members_only:
+        conn.close()
+        return 3 if gaps else 0
     start = window_start(conn, today, args.since)
     n = pull_decisions(conn, client, today, start, tax, budget=budget)
     gaps += n["gaps"]

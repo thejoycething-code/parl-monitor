@@ -1,6 +1,6 @@
 # Sulík, Richard
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -12,14 +12,19 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 5, Sloboda a Solidarita; term 6, Sloboda a Solidarita; term 7, Sloboda a Solidarita; term 8, SaS; term 9, Sloboda a Solidarita (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SaS (first 8 December 2023, last 27 June 2024).
+- Recorded at votes in the store: SaS (first 9 July 2010, last 21 August 2024).
 
-## Votes on our ground (460)
+## Votes on our ground (582)
 
-Recorded positions (460): “0 (neprítomný)” 372, “Z (za)” 48, “? (zdržal sa)” 34, “P (proti)” 5, “N (nehlasoval)” 1.
-By area (every vote): abortion: “Z (za)” 2, “? (zdržal sa)” 1, “P (proti)” 1; gender medicine and children: “P (proti)” 1; sex-based rights: “Z (za)” 4, “P (proti)” 2, “? (zdržal sa)” 1; parental rights and education: “Z (za)” 7, “? (zdržal sa)” 2, “P (proti)” 1; free speech and civil liberties: “Z (za)” 3, “P (proti)” 1; religious freedom: “Z (za)” 14, “0 (neprítomný)” 4, “P (proti)” 2, “? (zdržal sa)” 1; marriage and family: “0 (neprítomný)” 368, “? (zdržal sa)” 31, “Z (za)” 29, “P (proti)” 2, “N (nehlasoval)” 1; surrogacy and embryology: “P (proti)” 1.
+Recorded positions (582): “0 (neprítomný)” 391, “Z (za)” 112, “? (zdržal sa)” 56, “P (proti)” 22, “N (nehlasoval)” 1.
+By area (every vote): abortion: “P (proti)” 3, “Z (za)” 3, “? (zdržal sa)” 2; sex-based rights: “Z (za)” 11, “? (zdržal sa)” 4, “P (proti)” 4; parental rights and education: “Z (za)” 33, “? (zdržal sa)” 14, “0 (neprítomný)” 10, “P (proti)” 7; free speech and civil liberties: “Z (za)” 6, “P (proti)” 1; religious freedom: “Z (za)” 15, “0 (neprítomný)” 4, “? (zdržal sa)” 4, “P (proti)” 2; marriage and family: “0 (neprítomný)” 381, “Z (za)” 52, “? (zdržal sa)” 34, “P (proti)” 9, “N (nehlasoval)” 1; surrogacy and embryology: “P (proti)” 1; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 118, against it 1.
 
 The latest 20:
 
@@ -40,13 +45,13 @@ The latest 20:
 | 11 Jun 2024 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 74. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 404/2…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54832) · bill's areas | parental rights and education, marriage and family, tier 2 |
 | 11 Jun 2024 | Z (za) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - Števulová. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 404/2011 Z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54833) · bill's areas | parental rights and education, marriage and family, tier 2 |
 | 11 Jun 2024 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 404/2011 Z. z. o pobyte cudzincov a o zmene a…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54835) · bill's areas | parental rights and education, marriage and family, tier 2 |
-| 7 May 2024 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Anny ZÁBORSKEJ a Ric…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54699) | gender medicine and children, sex-based rights, marriage and family, surrogacy and embryology, tier 2 |
+| 7 May 2024 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Anny ZÁBORSKEJ a Ric…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54699) | sex-based rights, marriage and family, surrogacy and embryology, tier 2 |
 | 7 May 2024 | 0 (neprítomný) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Vladimíry MARCINKOVE…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54713) · bill's areas | marriage and family |
 | 7 May 2024 | Z (za) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Tiny GAŽOVIČOVEJ na…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54711) | parental rights and education, tier 2 |
 | 7 May 2024 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Simony PETRÍK a Beát…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54709) | sex-based rights, tier 2 |
 | 7 May 2024 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ a S…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54703) · bill's areas | abortion |
 
-440 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+562 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

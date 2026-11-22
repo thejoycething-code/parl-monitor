@@ -1,6 +1,6 @@
 # Bondía Pinós, María Elena
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Popular en el Congreso; latest seen in the member list
 - **Constituency or region:** Zaragoza
@@ -16,6 +16,10 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular en el Congreso (3 September 2026 to 6 October 2026).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 9 September 2026, last 30 September 2026).
@@ -24,6 +28,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 Recorded positions (2): “No” 2.
 By area (every vote): marriage and family: “No” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -36,7 +41,7 @@ Every vote:
 
 - **Plenary votes** (derived): cast a vote in 118 of 118 recorded vote(s), 2026-09-09 to 2026-09-30.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # Federica Onori
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** AZ-PER-RE; latest seen in the member list
 - **Source id:** `C:476`
@@ -12,45 +12,57 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 1 February 2024); AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE (1 February 2024 to now).
 
+## 5CA placement
+
+- abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: M5S (first 24 January 2023, last 26 October 2023); AZ-PER-RE (first 6 May 2025, last 14 October 2026); APERRE (first 15 July 2025, last 16 April 2026).
+- Recorded at votes in the store: M5S (first 10 November 2022, last 31 January 2024); AZ-PER-RE (first 27 February 2024, last 12 November 2026); APERRE (first 17 February 2025, last 11 November 2026).
 
-## Votes on our ground (289)
+## Votes on our ground (431)
 
-Recorded positions (289): “aye” 159, “absent” 66, “mission” 52, “no” 7, “abstain” 5.
-By area (every vote): conversion practices: “absent” 3; sex-based rights: “aye” 86, “mission” 33, “absent” 8, “abstain” 2; parental rights and education: “aye” 36, “absent” 6, “mission” 4, “no” 3; free speech and civil liberties: “absent” 5; religious freedom: “absent” 15, “mission” 10, “no” 1; marriage and family: “absent” 36, “aye” 1, “mission” 1, “no” 1; surrogacy and embryology: “aye” 36, “no” 3, “absent” 2, “abstain” 1; prostitution and trafficking: “mission” 4, “absent” 3, “abstain” 2.
+Recorded positions (431): “aye” 219, “absent” 109, “mission” 85, “abstain” 10, “no” 8.
+By area (every vote): abortion: “aye” 11, “absent” 2, “mission” 2, “abstain” 1; assisted dying: “aye” 9, “absent” 6, “mission” 4, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 89, “mission” 36, “absent” 5, “abstain” 2; parental rights and education: “aye” 58, “absent” 20, “mission” 15, “no” 3; free speech and civil liberties: “absent” 15, “aye” 11, “mission” 3, “abstain” 1; religious freedom: “absent” 16, “mission” 11; marriage and family: “absent” 42, “aye” 23, “mission” 16, “abstain” 3, “no” 2; surrogacy and embryology: “aye” 37, “absent” 4, “no” 3, “abstain” 1; prostitution and trafficking: “aye” 9, “absent” 6, “mission” 5, “abstain” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 227 vote(s): with their party's majority 227, against it 0.
+With us or against us, on the 81 recorded vote(s) with a verdict: with us 3, against us 78 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Nov 2026 | aye | APERRE (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 settembre 2026, n. 168…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 28 Oct 2026 | absent | APERRE (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
+| 27 Oct 2026 | absent | APERRE (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
+| 27 Oct 2026 | absent | APERRE (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
+| 14 Oct 2026 | mission | AZ-PER-RE (at the vote) | Risoluzione n. 6-00300 ZIELLO EDOARDO (M-FNVF) ed altri - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
+| 13 Oct 2026 | absent | APERRE (at the vote) | [Articolo aggiuntivo 12.01000 SPORTIELLO GILDA (M5S) - Votazione Emendamento 12.01000 DDL n. 2789; on: Riconoscimento e tutela delle persone…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | assisted dying, tier 1 |
+| 13 Oct 2026 | absent | APERRE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
+| 1 Oct 2026 | mission | AZ-PER-RE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
+| 5 Aug 2026 | absent | AZ-PER-RE (at the vote) | [ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40; on: Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure ur…](https://www.camera.it/leg19/126?leg=19&idDocumento=3053) · bill's areas | religious freedom, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.33 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | parental rights and education, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.32 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.31 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.30 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.29 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.28 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | sex-based rights, parental rights and education, marriage and family, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.27 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.26 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
+| 8 Jul 2026 | mission | AZ-PER-RE (at the vote) | [EM 1.25 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | marriage and family, tier 1 |
 | 30 Jun 2026 | aye | AZ-PER-RE (at the vote) | MOZ 1-586 - Votazione · bill's areas | marriage and family, tier 1 |
-| 13 May 2026 | no | AZ-PER-RE (at the vote) | MOZ 1-571 - Votazione · bill's areas | religious freedom, marriage and family, tier 1 |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | absent | AZ-PER-RE (at the vote) | [ARTICOLO 2 - Votazione Articolo 2; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 25 Mar 2026 | mission | AZ-PER-RE (at the vote) | [DDL 2759 - ARTICOLO 1 - Votazione Articolo 1; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un imp…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
-| 25 Mar 2026 | mission | AZ-PER-RE (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un impianto agriv…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
-| 25 Mar 2026 | mission | AZ-PER-RE (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un impianto agriv…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
-| 25 Mar 2026 | mission | AZ-PER-RE (at the vote) | [ARTICOLO 2 - Votazione Articolo 2; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un impianto agriv…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
-| 24 Feb 2026 | mission | AZ-PER-RE (at the vote) | [PDL 2228 - EM 1.500 - Votazione; on: Modifiche al testo unico delle disposizioni legislative in materia di tutela e sostegno della maternit…](https://www.camera.it/leg19/126?leg=19&idDocumento=2228) · bill's areas | marriage and family |
-| 18 Feb 2026 | absent | APERRE (at the vote) | MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione · bill's areas | conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
-| 18 Feb 2026 | absent | APERRE (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
-| 18 Feb 2026 | absent | APERRE (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
-| 12 Feb 2026 | absent | AZ-PER-RE (at the vote) | [Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d’Italia; on: Norme per la regolazione dei rapporti tra lo…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
+| 27 May 2026 | mission | AZ-PER-RE (at the vote) | [ODG 9/632-A E ABB/6 - Votazione Ordine del giorno 9/632-A E ABB/6; on: Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=632) · bill's areas | free speech and civil liberties, tier 1 |
 
-269 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (11)
 
 - **Committees:** COMITATO PERMANENTE PER L'ATTUAZIONE DELL'AGENDA 2030 E LO SVILUPPO SOSTENIBILE (Titolare, since 18 September 2025); COMITATO PERMANENTE SUGLI ITALIANI NEL MONDO (Titolare, since 18 September 2025); COMITATO PERMANENTE SUI DIRITTI UMANI NEL MONDO (Titolare, since 18 September 2025); COMITATO PERMANENTE SUL COMMERCIO INTERNAZIONALE (Titolare, since 18 September 2025); COMITATO PERMANENTE SULLA POLITICA ESTERA PER L'AFRICA (Titolare, since 18 September 2025); COMITATO PERMANENTE SULLA POLITICA ESTERA PER L'AREA INDO-MEDITERRANEA (Titolare, since 18 September 2025); COMITATO PERMANENTE SULLA POLITICA ESTERA PER L'ARTICO (Titolare, since 18 September 2025); III COMMISSIONE (AFFARI ESTERI E COMUNITARI) (Titolare, since 9 November 2022).
+- **Cross-party groups:** Sezione bilaterale di amicizia SPAGNA (Presidente).
 - **Delegations:** DELEGAZIONE ITALIANA PRESSO L'ASSEMBLEA PARLAMENTARE DELL'ORGANIZZAZIONE PER LA SICUREZZA E LA COOPERAZIONE IN EUROPA OSCE (Titolare, since 4 May 2023).
 - **Inquiries:** COMMISSIONE PARLAMENTARE DI INCHIESTA SULLA GESTIONE DELL'EMERGENZA SANITARIA CAUSATA DALLA DIFFUSIONE EPIDEMICA DEL VIRUS SARS-COV-2 E SULLE MISURE ADOTTATE PER PREVENIRE E AFFRONTARE L'EMERGENZA EPIDEMIOLOGICA DA SARS-COV-2 (Titolare, since 14 January 2025).
 
@@ -58,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1807 of 4938 recorded vote(s) (2471 absent, 660 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 1716 of 5317 recorded vote(s) (2929 absent, 672 excused or on leave), 2025-11-12 to 2026-11-12.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

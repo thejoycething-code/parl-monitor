@@ -45,7 +45,14 @@ RAW ARCHIVE. Not archived: a week is 3 to 6 MB with its answers (2 MB for
 re-fetchable from the same URL. The precedent is the division lists in
 tools/ie_rollcalls.py.
 
-Separation guarantee: writes ie_questions, ie_windows (feed 'questions'),
+THE FULL TEXTS (19 October 2026). The question as printed and the answer,
+whole, go to pq_answers for each question on our ground, from the record
+this read already holds (src/pq_answers_ie.py; no second fetch), and the
+question row takes the areas its own full words carry (the tier-1 gate,
+src/pq_answers.process; a union, never a removal). The edition still shows
+only the takeaway line.
+
+Separation guarantee: writes ie_questions, pq_answers, ie_windows (feed 'questions'),
 the shared gaps table and its own source_runs heartbeat ('IE questions').
 ONE WRITER AT A TIME on the store.
 """
@@ -64,7 +71,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import db, drain, filter as filt, ie_store, ni_answers  # noqa: E402
+from src import db, drain, filter as filt, ie_store, ni_answers, pq_answers, pq_answers_ie  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 import ie_rollcalls as roll  # noqa: E402
 
@@ -285,7 +292,10 @@ def pull(conn, client, today, since=roll.DAIL_START, tax=None, wl=None, budget=N
     wl = wl if wl is not None else roll.empty_watchlist()
     parties = roll.PartyBook(conn)
     weeks = ie_store.due_weeks(conn, WINDOW_FEED, since, today, REREAD_DAYS)
-    read = total = ours = gaps = 0
+    read = total = ours = gaps = pq_gaps = 0
+    # The full question and answer, from the record already held (no second
+    # fetch): src/pq_answers_ie.py.
+    pq = (pq_answers_ie.make_reader(client), ([tax], wl, roll.strip_offices))
     for done, week in enumerate(weeks):
         if budget is not None and budget.exhausted():
             log("  " + budget.disclose("question weeks ({0} still due)".format(len(weeks) - done),
@@ -324,6 +334,7 @@ def pull(conn, client, today, since=roll.DAIL_START, tax=None, wl=None, budget=N
                 if q["member_code"] and q["date"] else None
             store_question(conn, q, res, party, today)
             stored += 1
+            pq_gaps += keep_answer(conn, pq, rec, q, res, today, log)
             for a in res.issue_areas or []:
                 by_area[a] = by_area.get(a, 0) + 1
         ie_store.record_week(conn, WINDOW_FEED, week, "read", len(recs), len(recs), stored, by_area,
@@ -332,7 +343,30 @@ def pull(conn, client, today, since=roll.DAIL_START, tax=None, wl=None, budget=N
         read += 1
         total += len(recs)
         ours += stored
+    if pq_gaps:
+        roll._gap(conn, today, "{0} question(s) on our ground: the answer could not be stored "
+                               "(pq_answers; see the log)".format(pq_gaps))
+        conn.commit()
     return read, total, ours, gaps
+
+
+def keep_answer(conn, pq, rec, q, res, today, log=print):
+    """Store the question's full text and the answer's in pq_answers and run
+    the gated re-tag over them (src/pq_answers.process). Returns 1 on a
+    failure (logged, never fatal: the question row is already stored)."""
+    reader, (taxes, wl, mask) = pq
+    try:
+        a = pq_answers_ie.from_record(rec, q)
+        row = {"key": q["key"], "date": q["date"], "title": q["heading"],
+               "areas": ie_store.dumps(res.issue_areas)}
+        o = pq_answers.process(conn, reader, row, a, taxes, wl, mask, apply=True, today=today)
+    except Exception as exc:                            # noqa: BLE001 - fail loud, never fatal
+        log("  [gap] pq_answers {0}: {1}: {2}".format(q["key"], type(exc).__name__, str(exc)[:120]))
+        return 1
+    if o.gap:
+        log("  [gap] pq_answers {0}: {1}".format(q["key"], o.gap))
+        return 1
+    return 0
 
 
 def reclassify(conn, tax=None, log=print):

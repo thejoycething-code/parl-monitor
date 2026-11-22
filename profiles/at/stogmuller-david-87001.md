@@ -1,6 +1,6 @@
 # Stögmüller David
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** GRÜNE; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4 Oberösterreich (O)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: Bundesratsfraktion der Grünen (23 October 2015 to 27 March 2018); OF (28 March 2018 to 22 October 2019); GRÜNE (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 132, “Dagegen” 53.
-By area (every vote): abortion: “Dafür” 4; assisted dying: “Dafür” 7, “Dagegen” 5; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 37, “Dagegen” 17; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 42, “Dagegen” 17; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 4; assisted dying: “Dafür” 7, “Dagegen” 5; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 37, “Dagegen” 17; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 42, “Dagegen” 17; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -46,7 +61,7 @@ The latest 20:
 
 165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (12)
+## Bills and items on our ground they authored or introduced (18)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -62,12 +77,42 @@ The latest 20:
 | 7 Mar 2025 | [ein Verbot von Konversionsmaßnahmen und konversiv-reparativen Praktiken zum Schutz von LGBTIQ+ Personen vor schädlichen Maßnahmen und Prakt…](https://www.parlament.gv.at/gegenstand/XXVIII/A/116) | XXVIII/A/116 | named on the item (Selbständiger Entschließungsantrag) | conversion practices, sex-based rights |
 | 15 Apr 2024 | [LGBTIQ+ Gesundheitsbericht 2022](https://www.parlament.gv.at/gegenstand/XXVII/I/2527) | XXVII/I/2527 | named on the item (Ausschussbericht) | sex-based rights |
 | 8 Jun 2021 | [Aktionsplan gegen Rechtsextremismus und Abstimmung des NAP Rechtsextremismus und des NAP Antisemitismus](https://www.parlament.gv.at/gegenstand/XXVII/I/878) | XXVII/I/878 | named on the item (Ausschussbericht) | religious freedom |
+| 11 Oct 2018 | [Familienbeihilfe für wirklich alle Kinder und Jugendlichen in Österreich (OF, SPÖ)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/290) | BR/UEA-BR/290 | named on the item (Unselbständiger Entschließungsantrag - BR) | marriage and family |
+| 8 Oct 2018 | [Erhalt des Kinderbetreuungsgeldes für Krisenpflegeeltern (SPÖ, OF)](https://www.parlament.gv.at/gegenstand/BR/A-BR/252) | BR/A-BR/252 | named on the item (Selbständiger Entschließungsantrag - BR) | marriage and family |
+| 19 Sep 2018 | [Keine Streichung des Kinderbetreuungsgeldes für Krisenpflegeeltern](https://www.parlament.gv.at/gegenstand/BR/PET-BR/43) | BR/PET-BR/43 | named on the item (Petition im Bundesrat) | marriage and family |
+| 11 Jul 2018 | [Familienbonus Plus (OF)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/285) | BR/UEA-BR/285 | named on the item (Unselbständiger Entschließungsantrag - BR) | marriage and family |
+| 22 Dec 2017 | [Familienbonus (GRÜNE)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/277) | BR/UEA-BR/277 | named on the item (Unselbständiger Entschließungsantrag - BR) | marriage and family |
+| 22 Dec 2017 | [Familienbonus Plus (GRÜNE)](https://www.parlament.gv.at/gegenstand/BR/A-BR/245) | BR/A-BR/245 | named on the item (Selbständiger Entschließungsantrag - BR) | marriage and family |
 
-## Committees and groups (14)
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Oct 2018 | [häuslicher Unterricht und Externistenprüfung - beantwortet durch 3309/AB-BR/2018 (OF)](https://www.parlament.gv.at/gegenstand/BR/J-BR/3576) | BR/J-BR/3576 | named on the item (Schriftliche Anfrage - BR) | parental rights and education |
+| 4 Oct 2018 | [Kürzung der Familienbeihilfe für Kinder im Ausland - beantwortet durch 3303/AB-BR/2018 (OF)](https://www.parlament.gv.at/gegenstand/BR/J-BR/3572) | BR/J-BR/3572 | named on the item (Schriftliche Anfrage - BR) | marriage and family |
+| 12 Jun 2018 | [Moscheenschließungen, Imamausweisungen und den damit verbunden Innerislamischen Streit in der IGGÖ - beantwortet durch 3264/AB-BR/2018 (OF)](https://www.parlament.gv.at/gegenstand/BR/J-BR/3554) | BR/J-BR/3554 | named on the item (Schriftliche Anfrage - BR) | religious freedom |
+| 12 Jun 2018 | [Kürzung der Familienbeihilfe für Kinder im Ausland - beantwortet durch 3258/AB-BR/2018 (OF)](https://www.parlament.gv.at/gegenstand/BR/J-BR/3550) | BR/J-BR/3550 | named on the item (Schriftliche Anfrage - BR) | marriage and family |
+
+## Committees and groups (17)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Ersatzmitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 25 February 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Landesverteidigungsausschuss (Mitglied, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Schriftführer, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 15 October 2025); Unvereinbarkeitsausschuss (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Obmann, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Armenien, Georgien (Mitglied); Parlamentarische Gruppe Österreich-Australien, Neuseeland, Ozeanien (Mitglied); Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Obmann).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Die Grünen Andersrum Oberösterreich | Landessprecher | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Die Grünen Oberösterreich | Bezirkssprecher | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Die Grünen Oberösterreich | Mitglied des Landesvorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Inn Salzach Euregio Regionalmanagement | Mitglied des Vorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Reinhaltungsverband Bezirk Braunau | Rechnungsprüfer | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 25 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -33,8 +33,8 @@ class Versions(unittest.TestCase):
     def test_versions(self):
         # English 1.25 since the same day (the "single sex" forms):
         # tests/test_v125_terms.py pins it.
-        self.assertIn(tax("en").version, ("1.24", "1.25", "1.26", "1.27"))
-        self.assertEqual(tax("es").version, "0.5")
+        self.assertIn(tax("en").version, ("1.24", "1.25", "1.26", "1.27", "1.28", "1.29", "1.30", "1.31", "1.32"))
+        self.assertIn(tax("es").version, ("0.5", "0.6"))   # 0.6: paliativ* not for Argentina (21 Oct)
         # 0.5 since 16 October 2026 (the 2SLGBTQI+ stems): tests/test_v127_terms.py.
         self.assertIn(tax("qc").version, ("0.4", "0.5", "0.6"))   # 0.6: tests/test_taxonomy_1016.py
         self.assertEqual(tax("sk").version, "0.3")
@@ -109,3 +109,17 @@ class Slovak(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PaliativNotForArgentina(unittest.TestCase):
+    """es v0.6 (Christopher, 21 October 2026): paliativ* applies to every
+    Spanish-language edition except Argentina, as the notes always said."""
+
+    def test_only_list_excludes_argentina(self):
+        import yaml
+        d = yaml.safe_load(open(os.path.join(ROOT, "config", "taxonomy-es.yaml"), encoding="utf-8"))
+        hits = [t for a in d["areas"].values() for t in (a.get("tier2") or [])
+                if isinstance(t, dict) and t.get("term") == "paliativ*"]
+        self.assertEqual(len(hits), 1)
+        self.assertNotIn("ar", hits[0]["only"])
+        self.assertIn("es", hits[0]["only"])

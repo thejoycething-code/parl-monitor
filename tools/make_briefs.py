@@ -24,8 +24,9 @@ come from the drafted comment's "Score:" line. A human decides the final
 scores. The TOTAL rows stay the template's formulas.
 
 Written to briefs/<slug>.md (readable) and briefs/<slug>.csv (paste-in,
-matching the Brief spreadsheet's row layout). Internal only: never copied
-to partner_site or docs.
+matching the Brief spreadsheet's row layout). Internal: since 18 November
+2026 (Chris) the password-gated staff site shows the UK's briefs at
+/campaign-briefs.html (src/campaign_brief_pages.py); never docs/.
 """
 
 from __future__ import annotations
@@ -40,7 +41,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import actionable, db, intel, stance
+from src import actionable, db, fca_cells, intel, stance
 
 BRIEFS_DIR = os.path.join(ROOT, "briefs")
 # The brief rules this generator follows: the same version number as the
@@ -116,6 +117,24 @@ RF4_GAIN_NEEDED = ("[CAMPAIGNER: the concrete gain if we win: the ask met, "
 RF4_COST_NEEDED = ("[CAMPAIGNER: the concrete cost if we lose: who is harmed "
                    "and what precedent is set. Then the backlash check: could "
                    "our campaign make things worse? Then the score line.]")
+
+
+def rf3_hint(subject, against_names):
+    """RF#3, who this campaign costs: the named public actors the store
+    knows (rulebook section 33 bans "not tracked" non-answers; Chris, 22
+    November 2026, "Build 1"). The sponsor of a bill, then the members
+    least aligned on the topic (a topic stance, so they are candidates to
+    check, not confirmed backers). How each pays stays the campaigner's:
+    the store cannot say what a campaign costs a person."""
+    names = []
+    if subject.get("sponsor"):
+        names.append("{0} (sponsor): their bill, their capital on the public record".format(subject["sponsor"]))
+    for who in against_names[:4]:
+        names.append("{0} (least aligned on this topic: check they back it)".format(who))
+    head = ("Named public actors from the monitor: " + "; ".join(names) + ". ") if names else ""
+    return head + ("[CAMPAIGNER: 3 to 5 items, `Who: how this campaign costs them`, sourced. "
+                   "Check the opponents register first; add the lobby groups and organisations "
+                   "giving evidence in favour. Public actors only, never personal.]")
 
 
 def with_rules(hints):
@@ -401,7 +420,10 @@ def subjects(conn, today=None):
             "kind": r["source_feed"], "slug": r["source_feed"] + "-" + slugify(r["title"]),
             "title": r["title"], "areas": areas,
             "area_labels": [names.get(a) for a in areas],
-            "sponsor": None, "house": None, "stage": None,
+            # The item's own House (18 November 2026): a Lords written question
+            # or Lords business is decided by peers, so its 5CA is the Lords
+            # one. Without this every item fell back to the Commons sheet.
+            "sponsor": None, "house": _item_house(r), "stage": None,
             "next_key_date": r["deadline"], "what_next": None, "status": "open",
             "url": r["url"], "deadline": r["deadline"],
             "why": r["why_it_matters"],
@@ -456,6 +478,16 @@ def subjects(conn, today=None):
             "late_detection": c["late_detection"],
         })
     return out
+
+
+def _item_house(r):
+    """'Lords' or 'Commons' from an item's legislature, else None (the Commons
+    default downstream). A joint committee or a devolved item stays None."""
+    try:
+        leg = (r["legislature"] or "").strip().lower()
+    except (IndexError, KeyError):
+        return None
+    return {"lords": "Lords", "commons": "Commons"}.get(leg)
 
 
 def ledger_context(conn, areas, since_days=180):
@@ -1638,11 +1670,29 @@ def write_eu_5ca_csv(path, rows):
     return True
 
 
+# The 5CA Target rule of Chris's brief-filling instructions: the persuadable
+# middle is targeted, the firm ends are not.
+TARGET_COLUMNS = ("0", "+", "-")
+DRAFT_NOTE = ("Scores are drafts while the scoring is being reworked. Target = Y for 0, + and -, "
+              "N for ++ and --: a suggestion for the campaigner to change.")
+
+
+def target_of(column):
+    return "Y" if column in TARGET_COLUMNS else "N"
+
+
 def write_5ca_csv(path, conn, subject, cfg):
     """The Five Columns Analysis tab, auto-filled, in the template's exact
     columns: Decision-Maker, # Seats, gradient, Target, Comments, then the
-    empty Evaluate pair. Target stays blank (the campaigner's call), and the
-    Vote columns stay blank until the Evaluate phase."""
+    empty Evaluate pair. The Vote columns stay blank until the Evaluate phase.
+
+    Target and # Seats follow Chris's brief-filling instructions
+    (/mnt/project-files/briefs-style/brief-sheet-house-style-agent-instructions.md,
+    "Five Column Analysis"; Chris, 18 November 2026: "incorporate elements of
+    my brief filling skill"): Target = Y for 0, + and - (the persuadables,
+    no-record members sit at 0), N for ++ and --; # Seats is 1 per member.
+    A Target is a suggestion: the campaigner can change it in the sheet.
+    The closing line says the scores are drafts."""
     if not subject["areas"]:
         return False
     area = subject["areas"][0]
@@ -1662,10 +1712,11 @@ def write_5ca_csv(path, conn, subject, cfg):
         for r in rows:
             marks = ["1" if c == r["column"] else "0" for c in stance.COLUMNS]
             tally[r["column"]] += 1
-            w.writerow([r["decision_maker"], ""] + marks
-                       + ["", r["comments"], "", ""])
-        w.writerow(["TOTAL", ""] + [tally[c] for c in stance.COLUMNS]
-                   + ["", "", "", ""])
+            w.writerow([r["decision_maker"], "1"] + marks
+                       + [target_of(r["column"]), fca_cells.cap(r["comments"]), "", ""])
+        w.writerow(["TOTAL", str(len(rows))] + [tally[c] for c in stance.COLUMNS]
+                   + ["{0} targets".format(sum(tally[c] for c in TARGET_COLUMNS)), "", "", ""])
+        w.writerow([DRAFT_NOTE])
     return True
 
 
@@ -1922,6 +1973,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
     eu_rows = []
     rf4_ally_hint = "See the 5CA sheets for allies on this area."
     allies = opponents = None
+    against_names = []
     if s.get("nation") == "European Union":
         # The EU 5CA exists since 2026-09-01 (make_eu_5ca: verdicts x
         # roll calls x groups over SIGNED divisions). An EU brief gets
@@ -1943,6 +1995,7 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
         area = s["areas"][0]
         house = "Lords" if (s.get("house") or "").lower() == "lords" else "Commons"
         tally, top_for, top_against, n = fca_tally(conn, area, cfg, house)
+        against_names = list(top_against or [])
         fca_block = (
             "Suggested gradient for **{0}** ({1}, {2} decision-makers): "
             "{3}\n\nMost aligned on this topic: {4}\n\nLeast aligned on "
@@ -1979,10 +2032,9 @@ def write_one(conn, s, cfg, today, api_key, source_text=None, rerender=False):
     rf4_hints = [
         rf1_text,
         rf4_ally_hint + ("\n" + rf2_text if rf2_text else ""),
-        drafted.get("rf3") or ("[CAMPAIGNER: your knowledge: name the "
-                               "opponent and what the fight costs them. "
-                               "Opponent organisations are not tracked by "
-                               "the monitor.]"),
+        # RF#3: the drafted comment when there is one; otherwise main's
+        # named public actors (rulebook section 33 bans "not tracked").
+        drafted.get("rf3") or rf3_hint(s, against_names),
         drafted.get("rf4_gain") or RF4_GAIN_NEEDED,
         drafted.get("rf4_cost") or RF4_COST_NEEDED,
     ]

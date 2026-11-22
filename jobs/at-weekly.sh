@@ -13,7 +13,7 @@
 #     AT_PUBLISH=false      collect only. The GitHub workflow sets it and
 #                           publishes in its own steps, under the same
 #                           condition as its commit step, as every store
-#                           workflow there does (tests/test_vote_tracker_display.py
+#                           workflow there does (tests/test_workflow_guards.py
 #                           StorePublishGuardTests). On the Mini, publishing is
 #                           this script's last step, as mini_run.sh requires.
 #
@@ -33,6 +33,10 @@
 # is a [gap] line and never costs the store.
 #
 # mini_run: commit editions profiles briefs reviews
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped by db_state.py --push) is keyed on the
@@ -51,10 +55,25 @@ rc=0
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The 300 s kept back is the Landtage step's below.
-python3 tools/at_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 600)" || rc=$?
+python3 tools/at_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
 # What was said and asked in the chamber (tools/at_chamber.py, parity layer 5):
 # time-boxed to what is left of the hour, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh at "$SECONDS"
+# What a vote is ON, not just its title (19 October 2026, tools/amendment_text.py):
+# for votes that only name an amendment, minority proposal or motion, the motion's or amendment's own item and document on parlament.gv.at (src/amendtext_at.py),
+# matched with the country's taxonomy; a tier-1 term in the text's purpose adds its
+# areas to the vote (amendment_text). After the collector and any reclassify,
+# because it re-applies every cached match the collector's upsert reset. New
+# reads within its budget; the rest wait a week (the backlog is read by
+# jobs/amendtext-backfill.sh, AMENDTEXT_CC="at"). Its failure (exit other
+# than 0 or 3) is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc at --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
 # The Landtage (tools/at_landtage.py, AT6, 12 October 2026): seven of the nine
 # Land parliaments' documents into atl_*, before the edition that shows them
 # in its own section, and Vienna's Gemeinderat (12 October 2026: 23 INFODAT
@@ -84,12 +103,38 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_petitions.py at || echo "  [gap] the petitions step failed"
 fi
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /at/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py at --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] at-ministers recorded gaps or failed; the Ministers page shows the last read"
+# Court rulings (tools/country_courts.py, src/court_sources/at.py; parity
+# package 6, 21 October 2026): the constitutional or supreme court's new
+# decisions into at_rulings, before the edition, which shows those on our
+# ground. At most five minutes of what the hour leaves
+# (tools/collector_budget.sh); robots.txt asked for every request; exit 3
+# is gaps recorded. Never fatal: a failure is a [gap] line.
+python3 tools/country_courts.py at --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] at-courts recorded gaps or failed; the next run retries"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh at
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal. Since 27 October 2026 it also
+# reads BGBl Teil II's Verordnungen and their texts from RIS itself
+# (src/secondary_leg_sources/at.py): at most about 45 requests, 2 s apart,
+# well inside the step's five minutes. This job's slot (Saturdays 03:00
+# London, 04:00 Vienna, ops/launchd) is inside RIS-IT Support's hours (a
+# weekend); a run outside them (a manual weekday run, GitHub's backup) skips
+# the RIS read, logged, and the next run in the window catches up.
+bash tools/secondary_leg_step.sh at
 # The edition, from the store just collected (not when the collector failed
 # outright: a half-read week is not worth a DM).
 export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
@@ -106,6 +151,8 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   fi
 fi
 # Member intelligence (tools/member_intel.py, src/member_intel.py): committee functions, the parlament.gv.at Filter API, two requests,
+# and the declared interests (§ 9 BezBegrBVG lists of both chambers, two more; 23 October 2026: Chris,
+# 'source the data where we are short'),
 # into mi_groups / mi_interests before the profiles read them. A failure is a
 # [gap] line; last week's rows stand and the store is still published.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
@@ -150,7 +197,16 @@ fi
 # failure is a [gap] line and never costs the store.
 python3 tools/country_briefs.py --cc at \
   || echo "  [gap] country-briefs failed for at; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, from the store as it stands; sends nothing, no social clips. A
+# failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc at \
+  || echo "  [gap] debate packs failed for at; last week's packs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

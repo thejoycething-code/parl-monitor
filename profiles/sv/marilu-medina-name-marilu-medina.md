@@ -1,14 +1,15 @@
-# MARILU MEDINA
+# Marilu Medina
 
-El Salvador. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (7)
+## Votes on our ground (9)
 
-Recorded positions (7): “SI” 7.
-By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 6.
+Recorded positions (9): “SI” 9.
+By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 7; marriage and family: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 
 Every vote:
 
@@ -21,6 +22,8 @@ Every vote:
 | 27 May 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/56D40ECA-1730-4B7F-9D81-3A704BC56B80.pdf) | free speech and civil liberties, tier 2 |
 | 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/8225EAD2-9A3F-4549-B709-8085F0EB2D50.pdf) | free speech and civil liberties, tier 2 |
 | 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2075D82B-64B8-4078-914E-5A3C9EFA71E7.pdf) | free speech and civil liberties, tier 2 |
+| 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República, por medio del ministro de Trabajo, en el sentido se apruebe “Disposiciones especial…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/C47274B4-614B-4244-A773-E190FE6AAFD0.pdf) | marriage and family, tier 2 |
+| 12 Nov 2024 | SI | NUEVAS IDEAS (at the vote) | [SEGURIDAD NACIONAL Y JUSTICIA DICTAMEN #11 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/100290B2-4B7C-4122-846F-851AA447D869.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

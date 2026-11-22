@@ -134,6 +134,8 @@ def pull_terms(conn, client, key, today, tax, wl, since, log=print,
             conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) "
                          "VALUES (?,?,?)",
                          (today, "de-documents", "{0}: {1}".format(term, exc)))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] {0}: {1}".format(term, str(exc)[:70]))
             gaps += 1
             continue
@@ -146,6 +148,7 @@ def pull_terms(conn, client, key, today, tax, wl, since, log=print,
                     "?", v.get("beratungsstand"), (v.get("titel") or "")[:52]))
             if str(v.get("id")) not in known:
                 new += 1
+        conn.commit()
     conn.commit()
     return seen, new, moved, gaps
 
@@ -178,11 +181,13 @@ def read_bodies(conn, client, key, today, tax, wl, log=print,
             log("  [body] {0}: unreadable ({1})".format(doc_id, str(exc)[:60]))
             conn.execute("UPDATE de_documents SET body_read = ? WHERE doc_id = ?",
                          (today, doc_id))
+            conn.commit()
             failed += 1
             continue
         if not body:
             conn.execute("UPDATE de_documents SET body_read = ? WHERE doc_id = ?",
                          (today, doc_id))
+            conn.commit()
             failed += 1
             continue
         read += 1
@@ -199,6 +204,7 @@ def read_bodies(conn, client, key, today, tax, wl, log=print,
             "body_read = ? WHERE doc_id = ?",
             (json.dumps(merged), json.dumps(sorted(set(terms or []))),
              (excerpt or "")[:400] or None, today, doc_id))
+        conn.commit()
     conn.commit()
     return read, gained, failed
 

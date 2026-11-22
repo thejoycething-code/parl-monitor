@@ -1,6 +1,6 @@
 # GUTIERREZ HILDA
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CENTRO DEMOCRÁTICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** CUNDINAMARCA
@@ -11,6 +11,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 |  | LEY ÉL ES ÉL Y ELLA ES ELLA | camara/2026/367 | author | sex-based rights, parental rights and education, **watched** |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión Cuarta (Integrante); Comisión Legal de Ética y Estatuto del Congresista (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

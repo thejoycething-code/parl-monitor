@@ -66,6 +66,16 @@ same-day vote briefs (src/country_vote_brief.py), member profiles
 (src/country_debatepack.py) and the 5CA readings guide
 (docs/5ca-<cc>-readings.md, src/country5ca.signoff_markdown).
 
+CANADA (federal, "ca"; 22 October 2026). Canada is not in country5ca.SPECS
+and must not be (its Sunday drafting would rewrite the hand-signed
+config/ca_stance.yaml: src/ca_country_source.py), so this module dispatches
+"ca" to src/ca_vote_meanings.py for its divisions on our ground, its rows and
+its rules (the House's and the Senate's standard English subjects); a
+person's line (config/vote-meanings-ca.yaml), the session judge, the stored
+rows, `line` and `for_position` are the same as everywhere. COUNTRIES below
+is c5.COUNTRIES and Canada: what --rules and the judge's queue cover. Shown
+in the Canada federal edition's Divisions section (tools/ca_monitor.py).
+
 No paid AI, no network. Reads the store; writes only `vote_meanings`
 (tools/vote_meanings.py --rules / --queue-in).
 """
@@ -77,6 +87,7 @@ import os
 import re
 import sqlite3
 
+from src import ca_vote_meanings as cav
 from src import country5ca as c5
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -99,6 +110,19 @@ SCHEMA_SQL = """CREATE TABLE IF NOT EXISTS vote_meanings (
   made_on TEXT,
   PRIMARY KEY (cc, division_key)
 )"""
+
+CA = "ca"                     # Canada: src/ca_vote_meanings.py, outside c5.SPECS
+COUNTRIES = tuple(c5.COUNTRIES) + (CA,)
+
+
+def has_votes(cc):
+    """True for a country whose divisions get meanings (c5.SPECS, and Canada)."""
+    return cc in c5.SPECS or cc == CA
+
+
+def country_name(cc):
+    return cav.cas.NAME if cc == CA else c5.SPECS[cc].name
+
 
 SOURCE_WORDS = {"person": "written by {by}", "judge": "read by the free session judge",
                 "rule": "by rule, from the vote's wording and the bill"}
@@ -393,7 +417,10 @@ def _mover(question):
 
 def rule_meaning(cc, r, wl=None, bills=None):
     """{'yes', 'no', 'basis', 'quality'} for one division row (country5ca's
-    shape), or None when the rules cannot read it."""
+    shape), or None when the rules cannot read it. Canada's rules are its own
+    (src/ca_vote_meanings.py), with `bills` its stance file's division entries."""
+    if cc == CA:
+        return cav.rule_meaning(r, bills)
     spec = c5.SPECS[cc]
     question = clean(r.get("question"))
     what, english = describe(cc, r, wl, bills)
@@ -577,6 +604,8 @@ def stored(conn, cc, keys=None):
 
 def division_rows(conn, cc, keys):
     """{key: country5ca division row} for these keys (watch_key filled)."""
+    if cc == CA:
+        return cav.division_rows(conn, keys)
     spec = c5.SPECS[cc]
     keys = [str(k) for k in keys]
     out = {}
@@ -592,7 +621,10 @@ def division_rows(conn, cc, keys):
 
 
 def watchlist(cc, config_dir=None):
-    """The country's watchlist, read from `config_dir` when given."""
+    """The country's watchlist, read from `config_dir` when given (Canada: none;
+    its stance entries are the context, _context)."""
+    if cc == CA:
+        return {}
     try:
         if config_dir is None:
             spec = c5.SPECS[cc]
@@ -608,6 +640,8 @@ def watchlist(cc, config_dir=None):
 
 
 def _context(cc, config_dir=None, wl=None):
+    if cc == CA:
+        return wl or {}, cav.stance(config_dir)
     if wl is None:
         wl = watchlist(cc, config_dir)
     try:
@@ -641,14 +675,15 @@ def resolve(cc, key, row=None, store_row=None, people=None, wl=None, bills=None)
 
 def lookup_many(conn, cc, keys, config_dir=None, wl=None):
     """{key: meaning} for division keys of one country (see resolve)."""
-    if cc not in c5.SPECS or not keys:
+    if not has_votes(cc) or not keys:
         return {}
     keys = sorted({str(k) for k in keys})
     people, _ = overrides(cc, config_dir)
     wl, bills = _context(cc, config_dir, wl)
     rows = division_rows(conn, cc, keys) if conn is not None else {}
     for r in rows.values():
-        r["watch_key"] = c5.watched_key(c5.SPECS[cc], r, wl)
+        if cc != CA:
+            r["watch_key"] = c5.watched_key(c5.SPECS[cc], r, wl)
     st = stored(conn, cc, keys) if conn is not None else {}
     out = {}
     for k in keys:
@@ -700,7 +735,7 @@ def annotate(conn, items, config_dir=None):
     try:
         by_cc = {}
         for it in items:
-            if wants_meaning(it) and it.get("cc") in c5.SPECS:
+            if wants_meaning(it) and has_votes(it.get("cc")):
                 by_cc.setdefault(it["cc"], []).append(it)
         for cc, its in by_cc.items():
             got = lookup_many(conn, cc, [item_key(it) for it in its], config_dir)
@@ -734,6 +769,8 @@ def line(it_or_meaning, cc=None, prefix="Meaning"):
 
 
 def labels(cc):
+    if cc == CA:
+        return cav.cas.LABELS
     spec = c5.SPECS.get(cc)
     return spec.labels if spec else ("Yes", "No")
 
@@ -749,7 +786,8 @@ def for_position(m, cc, position):
     """The meaning of one member's recorded position: the yes or no line, or None."""
     if not m:
         return None
-    side = c5.SPECS[cc].side(position) if cc in c5.SPECS else None
+    side = (cav.cas.side(position) if cc == CA else
+            c5.SPECS[cc].side(position) if cc in c5.SPECS else None)
     if side == "yea":
         return m["yes"]
     if side == "nay":
@@ -761,6 +799,8 @@ def for_position(m, cc, position):
 
 def qualifying(conn, cc, config_dir=None, wl=None):
     """The watched and tier-1 divisions (country5ca's selection), newest first."""
+    if cc == CA:
+        return cav.qualifying(conn, config_dir)     # newest first already
     wl, _ = _context(cc, config_dir, wl)
     rows = c5.qualifying(conn, cc, wl)
     rows.sort(key=lambda r: (str(r.get("date") or ""), r["key"]), reverse=True)
@@ -801,7 +841,7 @@ def write_rules(conn, cc, today=None, config_dir=None, log=print, wl=None):
     conn.commit()
     log("{0}: {1} watched or tier-1 vote(s): {2} with a rule line ({3} quoting the source), "
         "{4} the rules cannot read, {5} read by the judge; {6} row(s) written".format(
-            c5.SPECS[cc].name, counts["divisions"], counts["rule"], counts["title"], counts["none"],
+            country_name(cc), counts["divisions"], counts["rule"], counts["title"], counts["none"],
             counts["judge"], counts["written"]))
     return counts
 
@@ -811,7 +851,7 @@ def pending(conn, ccs=None, config_dir=None, wls=None):
     person's line and no judge row, whose rule line is missing or quotes the
     source. Order: no rule line first, then watched, then newest."""
     out = []
-    for cc in ccs or c5.COUNTRIES:
+    for cc in ccs or COUNTRIES:
         people, _ = overrides(cc, config_dir)
         wl, bills = _context(cc, config_dir, (wls or {}).get(cc))
         st = stored(conn, cc)

@@ -1,21 +1,8 @@
 name: EU weekly
 on:
-  schedule:
-    # Saturday 07:00 UTC, retry 15:00 -- an hour after the NI slots so the
-    # two never queue on each other's heels, and clear of the Sunday pull
-    # (01:00-15:00 Sun) and Monday publish (02:00-07:00 Mon). The Commission
-    # publishes feedback windows continuously; weekly matches the typical
-    # four-week window, and the edition lands before the team's Monday.
-    # MOVED 17 Sept 2026 from 07:00/15:00. Fifteen workflows share the
-    # parl-monitor-state group and GitHub keeps only ONE run pending per
-    # group: a second arrival cancels the one already waiting. At 07:00
-    # Saturday the day sweep ("0 7 * * 2-6") fires into the group while the
-    # NI weekly (06:00) may still hold it, and the EU run was the one
-    # cancelled -- both slots died on 12 Sept and the EU pipeline went dark
-    # for eleven days with no failed run to alert on. 10:00 and 18:00 are
-    # clear of every other cron in the group.
-    - cron: "0 10 * * 6"
-    - cron: "0 18 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh eu-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:
@@ -108,6 +95,9 @@ jobs:
         # out a sidecar older than the store the run ahead of it published.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -122,7 +112,10 @@ jobs:
         # One tar per day folder, only the folders whose content moved.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Track watched EP dossiers
         run: python3 tools/eu_dossiers.py | tee /tmp/eu-dossiers.log
       - name: Pull the plenary forward look (60 days)
@@ -132,20 +125,40 @@ jobs:
         run: python3 tools/eu_texts.py | tee /tmp/eu-texts.log
       - name: Collect MEP roll calls on our ground
         run: python3 tools/eu_rollcalls.py | tee /tmp/eu-rollcalls.log
+      - name: Amendment text (what an EP amendment vote is on)
+        # tools/amendment_text.py --cc eu, as jobs/eu-weekly.sh runs it (21
+        # October 2026): exit 3 is gaps recorded, not a failure.
+        run: python3 tools/amendment_text.py --cc eu --budget-seconds 600 || [ $? -eq 3 ]
       - name: Strasbourg watch (ECtHR judgments)
         run: python3 tools/eu_courts.py | tee /tmp/eu-courts.log
       - name: Drain EP written questions (capped)
         run: python3 tools/eu_pqs.py | tee /tmp/eu-pqs.log
+      - name: Read the Commission's answers to our questions
+        # tools/pq_answers.py, src/pq_answers_eu.py (19 October 2026): the
+        # question's and the answer's text from the EP Open Data API, stored
+        # whole; exit 3 means gaps were recorded, not a failure.
+        run: python3 tools/pq_answers.py --cc eu --budget-seconds 300 || [ $? -eq 3 ]
       - name: Watch European Citizens' Initiatives
         run: python3 tools/eu_eci.py | tee /tmp/eu-eci.log
-      - name: Committee watch (meetings ahead, pipeline documents)
+      - name: Committee watch (meetings ahead, agenda points, pipeline documents)
         run: python3 tools/eu_committees.py | tee /tmp/eu-committees.log
+      - name: Delegated acts and their objection periods (secondary legislation)
+        # tools/secondary_leg_step.sh eu (20 October 2026), as jobs/eu-weekly.sh:
+        # the EP's DEA/RPS procedures and the Legislative Observatory; never fatal.
+        run: bash tools/secondary_leg_step.sh eu | tee /tmp/eu-secleg.log
       - name: Collect MEP speeches on our ground
         run: python3 tools/eu_speeches.py | tee /tmp/eu-speeches.log
       - name: Enrich new MEPs with country and group
         # Incremental: only MEPs with no stored group are fetched, so
         # after the first full pass this costs new arrivals only.
         run: python3 tools/eu_meps_enrich.py | tee /tmp/eu-enrich.log
+      - name: Members' declared conflicts of interest
+        # tools/member_intel.py eu, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): the EP Open Data API's declarations of awareness of a
+        # conflict, into mi_interests. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/member_intel.py eu | tee /tmp/eu-member-intel.log \
+            || echo "  [gap] member-intel: eu not fully read; last week's rows kept" | tee -a /tmp/eu-member-intel.log
       - name: Write secrets file
         # No API key (paid AI off, 16 October 2026). slack: the weekly DM to
         # Christopher ONLY -- the channel is deliberately not posted
@@ -160,21 +173,73 @@ jobs:
         # Scored once, ever: the weekly cost is the week's NEW matched
         # rows, single digits. Spend lands in api_spend as 'eu-triage'.
         run: python3 tools/eu_triage.py | tee /tmp/eu-triage.log
+      - name: The shared agenda (the countdown's sitting days and tables)
+        # tools/country_agenda.py eu, as jobs/eu-weekly.sh runs it (19 October
+        # 2026): eu_agenda and eu_committees mapped into country_agenda, before
+        # the edition. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/country_agenda.py eu | tee /tmp/eu-shared-agenda.log \
+            || echo "  [gap] the shared agenda step failed for eu" | tee -a /tmp/eu-shared-agenda.log
       - name: Pull open Commission initiatives, write the EU edition, DM the summary
         # SEQUENTIAL with the steps above: same SQLite file throughout,
         # and the edition renders what the collectors and judge just wrote.
         run: python3 tools/eu_monitor.py --edition --dm | tee /tmp/eu-monitor.log
-      - name: Build "How did your MEP vote?"
-        run: python3 tools/make_eu_tracker.py | tee /tmp/eu-tracker.log
       - name: Refresh the EU 5CA (signed divisions only)
         run: python3 tools/make_eu_5ca.py | tee /tmp/eu-5ca.log
+      - name: Ministers (the College of Commissioners)
+        # tools/pull_intl_ministers.py eu, as jobs/eu-weekly.sh runs it (29
+        # October 2026): EU Whoiswho's SPARQL, one request. A [gap] on
+        # failure, never a red run.
+        run: |
+          python3 tools/pull_intl_ministers.py eu | tee /tmp/eu-ministers.log \
+            || echo "  [gap] eu-ministers recorded gaps or failed" | tee -a /tmp/eu-ministers.log
+      - name: Length of service (EP terms and groups)
+        # tools/member_service.py eu, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): the EP's open data, one request an MEP, every four weeks,
+        # within a 20-minute budget. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/member_service.py eu | tee /tmp/eu-member-service.log \
+            || echo "  [gap] member-service: eu not fully read; last run's rows kept" | tee -a /tmp/eu-member-service.log
+      - name: Member profiles (profiles/eu/)
+        # tools/member_profiles.py eu, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): offline, writes profiles/eu/, sends nothing. A [gap] on
+        # failure, never a red run.
+        run: |
+          python3 tools/member_profiles.py eu | tee /tmp/eu-member-profiles.log \
+            || echo "  [gap] member-profiles: the EU profiles failed to render; the store is still published" | tee -a /tmp/eu-member-profiles.log
+      - name: Same-day vote briefs (watched and tier-1 roll calls)
+        # tools/country_vote_briefs.py --country eu, as jobs/eu-weekly.sh runs
+        # it (22 October 2026): the roll calls the daily job has not briefed,
+        # one DM to Chris alone, and data/vote-briefs/eu-parents.json for the
+        # daily reader. A [gap] on failure, never a red run.
+        if: always() && steps.fetch.outcome == 'success'
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_DM_USER_ID: U05LJP0BT61
+        run: |
+          python3 tools/country_vote_briefs.py --country eu --send | tee /tmp/eu-vote-briefs.log \
+            || echo "  [gap] vote briefs failed for eu; the next run retries" | tee -a /tmp/eu-vote-briefs.log
+      - name: Campaign brief drafts (watched and tier-1 bills)
+        # tools/country_briefs.py, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): offline, writes briefs/ and data/country-briefs/, sends
+        # nothing. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/country_briefs.py --cc eu | tee /tmp/eu-briefs.log \
+            || echo "  [gap] country-briefs failed for eu; last week's briefs stand" | tee -a /tmp/eu-briefs.log
+      - name: Debate packs (big debates on our ground in the next fortnight)
+        # tools/country_debate_packs.py, as jobs/eu-weekly.sh runs it (21
+        # October 2026): offline, writes data/packs/ and data/country-packs/,
+        # sends nothing. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/country_debate_packs.py --cc eu | tee /tmp/eu-packs.log \
+            || echo "  [gap] debate packs failed for eu; last week's packs stand" | tee -a /tmp/eu-packs.log
       - name: Health summary
         if: always()
         run: |
           {
             echo "## EU weekly refresh"
             echo '```'
-            grep -hE "eu-consultations:|eu-courts:|eu-pqs:|eu-eci:|eu-committees:|eu-speeches:|eu-triage:|dm:|eu-rollcalls:|eu-texts:|WATCHLIST CANDIDATE|eu-dossiers:|eu-agenda:|edition:|MOVED|\[gap\]" \
+            grep -hE "eu-consultations:|eu-courts:|eu-pqs:|eu-eci:|eu-committees:|eu-speeches:|eu-triage:|member-profiles eu:|dm:|eu-rollcalls:|eu-texts:|WATCHLIST CANDIDATE|eu-dossiers:|eu-agenda:|edition:|MOVED|\[gap\]" \
               /tmp/eu-*.log 2>/dev/null | head -15 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/eu-*.log 2>/dev/null \
@@ -205,7 +270,7 @@ jobs:
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ editions/ partner_site/ docs/ briefs/
+          git add data/ editions/ partner_site/ docs/ briefs/ profiles/
           git diff --cached --quiet || git commit -m "EU weekly: $(date -u +%Y-%m-%dT%H:%M)Z"
           # Hardened (docs/mac-mini-runner.md, step 4): six tries with longer,
           # jittered waits, and never retry while stuck mid-rebase.

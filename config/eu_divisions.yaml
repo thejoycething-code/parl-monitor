@@ -4799,7 +4799,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-150-0, S&D 87-2-8, PfE 0-68-0, ECR 0-72-0, Renew 2-65-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 3-11-8"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4813,7 +4814,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 148-3-0, S&D 92-0-0, PfE 0-68-0, ECR 6-63-3, Renew 67-0-1, Greens 1-42-0, Left 1-34-2, ESN 25-1-0, NI 12-7-3"
     lobby_pattern: "for: EPP, S&D, Renew, ESN; against: PfE, ECR, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4827,7 +4829,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 114-12-20, S&D 93-0-1, PfE 27-39-2, ECR 10-58-4, Renew 67-0-1, Greens 6-37-0, Left 37-0-0, ESN 0-25-1, NI 12-7-3"
     lobby_pattern: "for: EPP, S&D, Renew, Left; against: ECR, Greens, ESN; split or abstaining: PfE, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4841,7 +4844,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 109-5-29, S&D 91-0-0, PfE 24-40-0, ECR 6-59-6, Renew 65-1-1, Greens 6-34-0, Left 36-0-0, ESN 1-21-4, NI 10-9-1"
     lobby_pattern: "for: EPP, S&D, Renew, Left; against: ECR, Greens, ESN; split or abstaining: PfE, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4855,7 +4859,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 12-134-2, S&D 0-94-0, PfE 68-0-0, ECR 71-0-1, Renew 0-64-2, Greens 0-44-0, Left 1-34-0, ESN 26-0-0, NI 16-4-2"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4869,7 +4874,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 22-121-1, S&D 0-94-0, PfE 67-0-0, ECR 72-0-0, Renew 0-67-0, Greens 0-43-0, Left 0-35-0, ESN 24-0-1, NI 14-3-3"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4883,7 +4889,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 12-115-17, S&D 0-92-0, PfE 68-0-0, ECR 71-0-1, Renew 0-65-2, Greens 0-44-0, Left 0-37-0, ESN 25-0-0, NI 13-6-3"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4897,7 +4904,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 25-108-10, S&D 0-95-0, PfE 67-0-0, ECR 69-1-2, Renew 0-64-2, Greens 0-42-0, Left 0-36-0, ESN 25-1-0, NI 15-4-1"
     lobby_pattern: "for: PfE, ECR, ESN, NI; against: EPP, S&D, Renew, Greens, Left"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4911,7 +4919,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 5-143-0, S&D 91-5-0, PfE 0-67-0, ECR 1-69-1, Renew 4-61-2, Greens 43-0-1, Left 37-0-0, ESN 0-24-2, NI 10-7-5"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4925,7 +4934,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 5-143-0, S&D 91-1-1, PfE 0-68-0, ECR 0-72-0, Renew 4-64-0, Greens 44-0-0, Left 37-0-0, ESN 0-25-1, NI 13-9-1"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4939,7 +4949,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 5-144-0, S&D 0-94-0, PfE 68-0-0, ECR 69-1-2, Renew 0-68-0, Greens 3-41-0, Left 0-37-0, ESN 25-1-0, NI 17-3-3"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4953,7 +4964,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 4-143-2, S&D 91-3-1, PfE 3-65-0, ECR 1-69-1, Renew 2-65-0, Greens 44-0-0, Left 36-1-0, ESN 0-23-2, NI 5-12-6"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4967,7 +4979,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-145-2, S&D 92-3-1, PfE 0-68-0, ECR 0-71-0, Renew 2-66-0, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 2-16-5"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4981,7 +4994,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 3-148-0, S&D 89-5-1, PfE 0-68-0, ECR 2-70-0, Renew 5-62-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 10-9-4"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -4995,7 +5009,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-0, S&D 86-4-6, PfE 0-67-0, ECR 0-73-0, Renew 3-65-0, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 5-11-6"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5009,7 +5024,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-146-0, S&D 93-1-1, PfE 0-68-0, ECR 0-71-0, Renew 5-61-0, Greens 43-0-1, Left 35-0-1, ESN 0-25-0, NI 1-10-12"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5023,7 +5039,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-147-2, S&D 91-2-1, PfE 0-68-0, ECR 0-72-0, Renew 3-65-0, Greens 44-0-0, Left 33-0-1, ESN 0-26-0, NI 1-19-3"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5037,7 +5054,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-0, S&D 85-10-0, PfE 0-68-0, ECR 0-73-0, Renew 1-66-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-18-1"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5052,7 +5070,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 148-1-0, S&D 2-93-0, PfE 66-1-1, ECR 72-0-1, Renew 67-1-0, Greens 0-43-1, Left 1-35-0, ESN 26-0-0, NI 11-5-7"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, ESN; against: S&D, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5066,7 +5085,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 11-136-2, S&D 0-94-1, PfE 66-0-0, ECR 70-1-1, Renew 3-63-1, Greens 0-43-1, Left 0-37-0, ESN 24-1-1, NI 10-9-4"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5080,7 +5100,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 147-3-0, S&D 4-90-0, PfE 1-67-0, ECR 1-71-1, Renew 66-1-1, Greens 0-42-1, Left 34-3-0, ESN 1-24-1, NI 8-8-7"
     lobby_pattern: "for: EPP, Renew, Left; against: S&D, PfE, ECR, Greens, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5094,7 +5115,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 7-143-0, S&D 0-95-0, PfE 64-2-2, ECR 44-7-22, Renew 4-64-0, Greens 0-44-0, Left 0-35-0, ESN 26-0-0, NI 16-5-2"
     lobby_pattern: "for: PfE, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: ECR, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5108,7 +5130,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 142-3-3, S&D 3-87-5, PfE 66-0-0, ECR 69-0-1, Renew 11-55-1, Greens 1-43-0, Left 0-35-0, ESN 25-0-0, NI 17-3-3"
     lobby_pattern: "for: EPP, PfE, ECR, ESN; against: S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5122,7 +5145,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-149-0, S&D 93-2-1, PfE 1-67-0, ECR 0-73-0, Renew 5-63-0, Greens 41-1-1, Left 36-1-0, ESN 1-25-0, NI 9-11-3"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5136,7 +5160,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-147-0, S&D 88-8-0, PfE 0-68-0, ECR 0-73-0, Renew 3-65-0, Greens 41-0-1, Left 37-0-0, ESN 0-25-0, NI 3-16-3"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5150,7 +5175,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 6-140-2, S&D 0-92-0, PfE 68-0-0, ECR 71-1-0, Renew 2-64-0, Greens 0-44-0, Left 0-36-0, ESN 26-0-0, NI 18-4-1"
     lobby_pattern: "for: PfE, ECR, ESN, NI; against: EPP, S&D, Renew, Greens, Left"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5164,7 +5190,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 150-0-0, S&D 3-90-0, PfE 68-0-0, ECR 73-0-0, Renew 67-0-0, Greens 4-38-2, Left 8-0-17, ESN 25-0-0, NI 18-3-1"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, ESN, NI; against: S&D, Greens; split or abstaining: Left"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5178,7 +5205,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-2, S&D 93-2-1, PfE 0-67-0, ECR 1-70-0, Renew 1-67-0, Greens 41-1-1, Left 37-0-0, ESN 0-24-0, NI 3-11-9"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5192,7 +5220,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 143-1-5, S&D 0-95-0, PfE 65-2-0, ECR 71-1-0, Renew 5-9-53, Greens 1-43-0, Left 0-36-0, ESN 24-1-0, NI 11-5-6"
     lobby_pattern: "for: EPP, PfE, ECR, ESN; against: S&D, Greens, Left; split or abstaining: Renew, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5206,7 +5235,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 148-1-0, S&D 4-91-0, PfE 0-66-0, ECR 8-65-0, Renew 66-2-0, Greens 1-0-43, Left 9-7-21, ESN 0-25-1, NI 5-15-3"
     lobby_pattern: "for: EPP, Renew; against: S&D, PfE, ECR, ESN; split or abstaining: Greens, Left, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5220,7 +5250,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 79-22-43, S&D 1-94-0, PfE 68-0-0, ECR 72-1-0, Renew 0-67-1, Greens 0-43-0, Left 0-37-0, ESN 25-1-0, NI 12-3-8"
     lobby_pattern: "for: PfE, ECR, ESN; against: S&D, Renew, Greens, Left; split or abstaining: EPP, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5234,7 +5265,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-149-0, S&D 91-3-1, PfE 0-68-0, ECR 0-72-0, Renew 65-1-0, Greens 44-0-0, Left 36-0-0, ESN 0-25-0, NI 8-9-6"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5248,7 +5280,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-1, S&D 94-1-0, PfE 1-67-0, ECR 0-73-0, Renew 65-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 5-8-10"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5262,7 +5295,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-0, S&D 94-1-0, PfE 0-67-0, ECR 0-73-0, Renew 58-5-2, Greens 44-0-0, Left 36-0-0, ESN 0-26-0, NI 8-9-6"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5276,7 +5310,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-151-0, S&D 81-2-13, PfE 0-68-0, ECR 0-73-0, Renew 0-66-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 3-14-6"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5290,7 +5325,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-149-0, S&D 82-2-11, PfE 0-67-0, ECR 0-73-0, Renew 0-68-0, Greens 43-0-1, Left 37-0-0, ESN 0-25-0, NI 4-15-4"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5304,7 +5340,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-149-0, S&D 92-1-0, PfE 0-68-0, ECR 0-73-0, Renew 1-67-0, Greens 42-0-1, Left 36-0-0, ESN 0-25-1, NI 13-6-4"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5318,7 +5355,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-150-0, S&D 93-2-1, PfE 0-68-0, ECR 0-73-0, Renew 2-64-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-9-10"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5332,7 +5370,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-150-0, S&D 95-1-0, PfE 0-68-0, ECR 0-72-0, Renew 32-25-9, Greens 44-0-0, Left 37-0-0, ESN 0-25-1, NI 6-9-8"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: Renew, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5346,7 +5385,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 12-139-0, S&D 0-95-0, PfE 68-0-0, ECR 68-2-2, Renew 1-66-0, Greens 0-44-0, Left 0-35-0, ESN 26-0-0, NI 13-8-0"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5360,7 +5400,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 147-1-2, S&D 3-90-0, PfE 68-0-0, ECR 73-0-0, Renew 65-3-0, Greens 1-32-10, Left 1-32-3, ESN 26-0-0, NI 19-3-1"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, ESN, NI; against: S&D, Left; split or abstaining: Greens"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5374,7 +5415,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 43-101-5, S&D 0-94-0, PfE 68-0-0, ECR 71-1-0, Renew 1-64-0, Greens 0-44-0, Left 1-36-0, ESN 26-0-0, NI 11-9-2"
     lobby_pattern: "for: PfE, ECR, ESN; against: S&D, Renew, Greens, Left; split or abstaining: EPP, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5388,7 +5430,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 41-102-1, S&D 0-95-1, PfE 68-0-0, ECR 71-1-0, Renew 4-60-2, Greens 0-44-0, Left 0-37-0, ESN 26-0-0, NI 16-4-1"
     lobby_pattern: "for: PfE, ECR, ESN, NI; against: S&D, Renew, Greens, Left; split or abstaining: EPP"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5402,7 +5445,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 9-141-0, S&D 0-95-0, PfE 68-0-0, ECR 72-1-0, Renew 0-68-0, Greens 0-43-0, Left 0-37-0, ESN 26-0-0, NI 10-4-7"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5416,7 +5460,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-149-0, S&D 90-2-2, PfE 1-67-0, ECR 0-70-0, Renew 5-62-1, Greens 43-0-1, Left 36-0-0, ESN 0-26-0, NI 8-10-5"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5430,7 +5475,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 4-147-0, S&D 91-1-1, PfE 0-68-0, ECR 0-73-0, Renew 4-63-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-8-10"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5444,7 +5490,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-1, S&D 91-3-0, PfE 0-67-0, ECR 0-73-0, Renew 4-62-0, Greens 41-0-1, Left 37-0-0, ESN 0-25-0, NI 2-14-7"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5458,7 +5505,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-147-0, S&D 2-77-14, PfE 0-67-0, ECR 0-72-0, Renew 0-65-0, Greens 42-1-0, Left 37-0-0, ESN 0-25-1, NI 9-9-5"
     lobby_pattern: "for: Greens, Left; against: EPP, S&D, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5472,7 +5520,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-149-0, S&D 94-1-0, PfE 0-68-0, ECR 0-72-0, Renew 2-66-0, Greens 43-0-0, Left 35-0-1, ESN 0-26-0, NI 11-9-3"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5486,7 +5535,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-0, S&D 91-1-0, PfE 0-68-0, ECR 1-72-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 5-10-8"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5500,7 +5550,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-144-1, S&D 92-2-0, PfE 0-67-0, ECR 0-73-0, Renew 0-63-2, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 2-13-8"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5514,7 +5565,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-150-0, S&D 91-1-1, PfE 0-68-0, ECR 0-69-3, Renew 4-62-1, Greens 41-0-1, Left 37-0-0, ESN 0-15-11, NI 7-12-4"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew; split or abstaining: ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5528,7 +5580,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-150-0, S&D 76-7-8, PfE 0-67-0, ECR 0-73-0, Renew 3-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 3-18-2"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5542,7 +5595,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 10-136-4, S&D 1-93-0, PfE 67-1-0, ECR 66-1-5, Renew 0-66-0, Greens 0-42-0, Left 0-37-0, ESN 24-2-0, NI 10-7-6"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5556,7 +5610,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-148-0, S&D 7-85-1, PfE 1-61-5, ECR 1-72-0, Renew 0-65-0, Greens 2-39-0, Left 37-0-0, ESN 2-10-14, NI 6-8-6"
     lobby_pattern: "for: Left; against: EPP, S&D, PfE, ECR, Renew, Greens; split or abstaining: ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5570,7 +5625,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-150-0, S&D 7-83-1, PfE 0-61-7, ECR 0-71-0, Renew 0-68-0, Greens 3-38-0, Left 36-0-0, ESN 2-13-11, NI 7-8-6"
     lobby_pattern: "for: Left; against: EPP, S&D, PfE, ECR, Renew, Greens; split or abstaining: ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5584,7 +5640,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-0, S&D 87-4-1, PfE 0-61-5, ECR 1-71-1, Renew 1-66-0, Greens 42-0-1, Left 37-0-0, ESN 0-14-11, NI 5-13-5"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew; split or abstaining: ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5598,7 +5655,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-149-0, S&D 90-3-0, PfE 0-68-0, ECR 0-73-0, Renew 4-63-1, Greens 43-0-0, Left 36-0-1, ESN 0-26-0, NI 4-14-3"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5612,7 +5670,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-150-0, S&D 0-92-0, PfE 63-0-5, ECR 49-0-23, Renew 0-67-0, Greens 0-42-0, Left 0-36-0, ESN 26-0-0, NI 17-4-1"
     lobby_pattern: "for: PfE, ESN, NI; against: EPP, S&D, Renew, Greens, Left; split or abstaining: ECR"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5626,7 +5685,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-145-0, S&D 0-92-0, PfE 62-0-5, ECR 54-1-18, Renew 1-66-0, Greens 0-42-0, Left 0-37-0, ESN 26-0-0, NI 17-5-0"
     lobby_pattern: "for: PfE, ESN, NI; against: EPP, S&D, Renew, Greens, Left; split or abstaining: ECR"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5640,7 +5700,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 6-131-1, S&D 0-92-1, PfE 67-0-0, ECR 71-1-1, Renew 0-65-0, Greens 0-43-0, Left 0-36-0, ESN 14-0-11, NI 10-9-2"
     lobby_pattern: "for: PfE, ECR; against: EPP, S&D, Renew, Greens, Left; split or abstaining: ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5654,7 +5715,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 143-3-0, S&D 93-0-0, PfE 0-67-0, ECR 1-53-19, Renew 67-1-0, Greens 43-0-0, Left 37-0-0, ESN 0-25-1, NI 10-8-5"
     lobby_pattern: "for: EPP, S&D, Renew, Greens, Left; against: PfE, ESN; split or abstaining: ECR, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5668,7 +5730,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 145-2-1, S&D 92-0-0, PfE 0-67-0, ECR 1-69-2, Renew 67-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-25-1, NI 8-8-7"
     lobby_pattern: "for: EPP, S&D, Renew, Greens, Left; against: PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5682,7 +5745,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-144-0, S&D 88-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-0-1, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 2-10-11"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5696,7 +5760,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-145-0, S&D 91-2-0, PfE 0-67-0, ECR 0-72-0, Renew 68-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 7-10-6"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5710,7 +5775,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 6-139-0, S&D 91-2-0, PfE 0-67-0, ECR 4-45-23, Renew 67-0-1, Greens 43-0-0, Left 37-0-0, ESN 0-24-2, NI 12-6-5"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ESN; split or abstaining: ECR, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5724,7 +5790,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 6-134-2, S&D 88-2-0, PfE 0-67-0, ECR 4-68-1, Renew 68-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-25-1, NI 9-6-8"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5738,7 +5805,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-145-0, S&D 91-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-25-1, NI 8-8-7"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5752,7 +5820,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 5-141-1, S&D 89-2-0, PfE 0-67-0, ECR 0-73-0, Renew 63-0-2, Greens 43-0-0, Left 37-0-0, ESN 0-26-0, NI 5-11-7"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5766,7 +5835,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 3-144-0, S&D 90-2-0, PfE 0-67-0, ECR 0-73-0, Renew 64-0-2, Greens 43-0-0, Left 37-0-0, ESN 0-26-0, NI 7-11-5"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5780,7 +5850,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-144-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 65-0-3, Greens 43-0-0, Left 36-0-0, ESN 0-25-0, NI 8-8-7"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5794,7 +5865,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 140-2-2, S&D 5-87-0, PfE 0-67-0, ECR 0-72-1, Renew 65-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-24-1, NI 8-6-8"
     lobby_pattern: "for: EPP, Renew, Greens, Left; against: S&D, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5808,7 +5880,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-145-0, S&D 80-3-7, PfE 0-67-0, ECR 0-71-0, Renew 2-66-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 3-15-4"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5822,7 +5895,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-141-1, S&D 2-90-0, PfE 0-67-0, ECR 0-72-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 4-10-8"
     lobby_pattern: "for: Greens, Left; against: EPP, S&D, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5836,7 +5910,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 127-1-18, S&D 1-89-0, PfE 65-2-0, ECR 68-2-3, Renew 1-67-0, Greens 1-41-0, Left 0-37-0, ESN 21-1-3, NI 11-3-6"
     lobby_pattern: "for: EPP, PfE, ECR, ESN; against: S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5850,7 +5925,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 10-127-3, S&D 0-91-0, PfE 66-0-0, ECR 69-2-2, Renew 1-66-0, Greens 0-43-0, Left 0-37-0, ESN 25-0-0, NI 14-4-5"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5864,7 +5940,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-145-0, S&D 87-3-1, PfE 0-67-0, ECR 0-73-0, Renew 3-64-0, Greens 41-0-1, Left 36-0-0, ESN 0-25-0, NI 6-10-7"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5878,7 +5955,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 141-2-3, S&D 1-88-0, PfE 67-0-0, ECR 72-0-0, Renew 6-11-51, Greens 2-40-1, Left 0-36-1, ESN 26-0-0, NI 14-4-3"
     lobby_pattern: "for: EPP, PfE, ECR, ESN; against: S&D, Greens, Left; split or abstaining: Renew, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5893,7 +5971,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 146-1-0, S&D 2-89-0, PfE 66-0-0, ECR 72-0-0, Renew 61-3-2, Greens 0-42-1, Left 0-30-1, ESN 26-0-0, NI 12-4-7"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, ESN; against: S&D, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5907,7 +5986,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-147-0, S&D 86-5-1, PfE 0-67-0, ECR 0-73-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 3-16-3"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5921,7 +6001,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 9-132-0, S&D 1-90-0, PfE 67-0-0, ECR 69-1-3, Renew 0-64-3, Greens 0-43-0, Left 0-37-0, ESN 26-0-0, NI 12-6-5"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5935,7 +6016,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-145-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 5-62-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 5-14-2"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5949,7 +6031,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-146-0, S&D 88-2-0, PfE 0-67-0, ECR 1-72-0, Renew 7-58-2, Greens 43-0-0, Left 37-0-0, ESN 0-25-0, NI 3-9-9"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5964,7 +6047,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 142-3-0, S&D 3-87-0, PfE 65-0-0, ECR 73-0-0, Renew 68-0-0, Greens 2-40-1, Left 0-35-1, ESN 26-0-0, NI 14-3-4"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, ESN; against: S&D, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5978,7 +6062,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-145-0, S&D 88-2-1, PfE 0-67-0, ECR 2-71-0, Renew 6-62-0, Greens 42-0-1, Left 35-0-0, ESN 0-26-0, NI 4-12-6"
     lobby_pattern: "for: S&D, Greens, Left; against: EPP, PfE, ECR, Renew, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -5992,7 +6077,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 143-3-0, S&D 2-88-0, PfE 67-0-0, ECR 70-1-1, Renew 66-0-1, Greens 0-42-1, Left 0-37-0, ESN 26-0-0, NI 11-3-8"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, ESN; against: S&D, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6006,7 +6092,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 94-16-29, S&D 1-90-0, PfE 67-0-0, ECR 72-0-0, Renew 0-68-0, Greens 0-43-0, Left 0-36-0, ESN 24-0-0, NI 15-3-3"
     lobby_pattern: "for: PfE, ECR, ESN; against: S&D, Renew, Greens, Left; split or abstaining: EPP, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6020,7 +6107,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 13-127-0, S&D 1-89-0, PfE 66-0-0, ECR 72-1-0, Renew 0-65-2, Greens 0-42-0, Left 0-35-0, ESN 26-0-0, NI 13-3-4"
     lobby_pattern: "for: PfE, ECR, ESN; against: EPP, S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6034,7 +6122,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 144-1-0, S&D 0-91-0, PfE 66-1-0, ECR 73-0-0, Renew 0-68-0, Greens 0-42-0, Left 0-36-1, ESN 26-0-0, NI 9-8-4"
     lobby_pattern: "for: EPP, PfE, ECR, ESN; against: S&D, Renew, Greens, Left; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6048,7 +6137,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 2-143-1, S&D 87-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-1-0, Greens 43-0-0, Left 36-1-0, ESN 1-11-14, NI 2-16-4"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR; split or abstaining: ESN, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6062,7 +6152,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-144-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 66-2-0, Greens 42-0-1, Left 37-0-0, ESN 0-24-2, NI 8-9-5"
     lobby_pattern: "for: S&D, Renew, Greens, Left; against: EPP, PfE, ECR, ESN; split or abstaining: NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6076,7 +6167,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 145-2-0, S&D 3-83-2, PfE 67-0-0, ECR 69-0-1, Renew 66-0-0, Greens 37-0-5, Left 3-0-32, ESN 25-0-0, NI 13-1-6"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, Greens, ESN; against: S&D; split or abstaining: Left, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6089,12 +6181,18 @@ divisions:
     favor_means: "For adopting the text as a whole."
     lobbies: "favour-against-abstention by MEP's current group: EPP 143-1-0, S&D 2-84-1, PfE 67-0-0, ECR 72-0-0, Renew 62-3-2, Greens 1-40-1, Left 1-35-0, ESN 25-0-1, NI 8-4-10"
     lobby_pattern: "for: EPP, PfE, ECR, Renew, ESN; against: S&D, Greens, Left; split or abstaining: NI"
-    our_side: null
-    read_first: "A resolution against Islamist entryism and the Muslim Brotherhood: an EU list of 'hate preachers' (§ 16), legal and funding consequences for promoting Islamist ideologies (§ 17), a 'methodology to identify signs of Islamist entryism' including 'the production of activist reports' (§ 6), denial of access and Transparency Register removal for FEMYSO and similar bodies (§ 12), support for national face-covering bans (§ 8). As amended (Am 31), § 1 also condemns 'religious ... entryism' as spearheading efforts to roll back 'sexual health and reproductive rights, LGBTIQ+ rights': language that can be turned on any faith-based group. Free speech and freedom of religion (areas 7 and 8) pull both ways here; no side drafted."
-    flag: "Your call, and it sets the direction for its 101 other roll calls. EPP 143-1, Patriots 67-0, ECR 72-0, ESN 25-0, Renew 62-3 for; S&D 2-84, Greens 1-40, The Left 1-35 against."
-    draft: true
+    our_side: favor
+    meaning_favor: >
+      Voted for the resolution calling for an EU strategy against Islamist
+      entryism and the Muslim Brotherhood network.
+    meaning_against: >
+      Voted against the resolution calling for an EU strategy against
+      Islamist entryism and the Muslim Brotherhood network.
+    # Side: Chris ruled France's Islamist entryism bill DLR5L17N53936 "with us"
+    # (12 October 2026); on 28 October he chose to sign this whole-text vote only.
+    context: "A resolution against Islamist entryism and the Muslim Brotherhood: an EU list of 'hate preachers' (§ 16), legal and funding consequences for promoting Islamist ideologies (§ 17), a 'methodology to identify signs of Islamist entryism' including 'the production of activist reports' (§ 6), denial of access and Transparency Register removal for FEMYSO and similar bodies (§ 12), support for national face-covering bans (§ 8). As amended (Am 31), § 1 also condemns 'religious ... entryism' as spearheading efforts to roll back 'sexual health and reproductive rights, LGBTIQ+ rights': language that can be turned on any faith-based group. Free speech and freedom of religion (areas 7 and 8) pull both ways here; no side drafted."
     drafted: "Claude, 9 October 2026"
-    signed_off: false
+    signed_off: true   # Christopher, 2026-10-28 (decisions page: "sign the whole-text vote only")
   MTG-PL-2026-10-08-DEC-198173:
     short: "Islamist entryism / Muslim Brotherhood: § 3 – Am 32/1"
     date: 2026-10-08
@@ -6105,7 +6203,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 1-148-2, S&D 94-1-1, PfE 0-68-0, ECR 5-66-1, Renew 67-0-1, Greens 9-34-0, Left 24-8-1, ESN 0-24-2, NI 4-8-11"
     lobby_pattern: "for: S&D, Renew; against: EPP, PfE, ECR, Greens, ESN; split or abstaining: Left, NI"
     our_side: null
-    read_first: "Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store."
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     draft: true
     drafted: "Claude, 9 October 2026"
     signed_off: false
@@ -6118,6 +6217,8 @@ divisions:
     favor_means: "Not stated: the stored label names only the report, not the item put to the vote."
     lobbies: "no name lists (electronic vote)"
     our_side: null
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     placeable: false
     reason: "An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody."
     draft: true
@@ -6133,6 +6234,8 @@ divisions:
     lobbies: "no name lists (electronic vote)"
     our_side: null
     placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
+    placeable: false
     reason: "An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody."
     draft: true
     drafted: "Claude, 9 October 2026"
@@ -6146,6 +6249,8 @@ divisions:
     favor_means: "Not stated: the stored label names only the report, not the item put to the vote."
     lobbies: "no name lists (electronic vote)"
     our_side: null
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     placeable: false
     reason: "An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody."
     draft: true
@@ -6161,6 +6266,8 @@ divisions:
     lobbies: "no name lists (electronic vote)"
     our_side: null
     placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
+    placeable: false
     reason: "An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody."
     draft: true
     drafted: "Claude, 9 October 2026"
@@ -6174,6 +6281,8 @@ divisions:
     favor_means: "Not stated: the stored label names only the report, not the item put to the vote."
     lobbies: "no name lists (electronic vote)"
     our_side: null
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     placeable: false
     reason: "An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody."
     draft: true
@@ -6190,6 +6299,8 @@ divisions:
     lobby_pattern: "for: EPP, S&D, PfE, ECR, Renew, Greens, ESN; split or abstaining: Left, NI"
     our_side: null
     placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
+    placeable: false
     reason: "Near-unanimous (501-29): the losing side is under a tenth of the votes cast, so it tells almost no MEP apart (the meaning-line queue's consensus floor)."
     draft: true
     drafted: "Claude, 9 October 2026"
@@ -6203,6 +6314,8 @@ divisions:
     favor_means: "Not stated: the stored label names only the report, not the item put to the vote."
     lobbies: "no name lists (electronic vote)"
     our_side: null
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     placeable: false
     reason: "An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody."
     draft: true
@@ -6218,6 +6331,8 @@ divisions:
     lobbies: "favour-against-abstention by MEP's current group: EPP 0-149-0, S&D 1-92-0, PfE 0-62-5, ECR 0-73-0, Renew 0-68-0, Greens 3-38-0, Left 36-0-0, ESN 2-13-11, NI 5-8-8"
     lobby_pattern: "for: Left; against: EPP, S&D, PfE, ECR, Renew, Greens; split or abstaining: ESN, NI"
     our_side: null
+    placeable: false
+    reason: "Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored."
     placeable: false
     reason: "Near-unanimous (47-503): the losing side is under a tenth of the votes cast, so it tells almost no MEP apart (the meaning-line queue's consensus floor)."
     draft: true

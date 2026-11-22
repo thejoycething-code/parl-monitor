@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc cl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/cl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 2 procedural (evidence only), 6 need reading, 0 confirmed (0 automatically). 15 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 2 procedural (evidence only), 9 need reading, 0 confirmed (0 automatically). 16 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -39,12 +39,18 @@ Counts: 1 proposed, 2 procedural (evidence only), 6 need reading, 0 confirmed (0
 - `camara-90141` 2026-09-23 Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jai [amendment]: An amendment, an article or one point ('Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para a'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Question text is truncated; it adds an exemption to the transport-obstruction offence, but the full wording could not be found.
   - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-86760` 2025-12-03 Proyecto de Resolución N° 1571 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1571'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1571”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camara-86576` 2025-11-25 Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 112 “Programa de Apoyo a  [other]: The kind of vote could not be read from its wording ('Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 112 “Programa de Apoyo a la Identid'): read the question put, then write yea/nay.
 - `camara-86440` 2025-11-18 Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente t [other]: The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente tenor: "Art'): read the question put, then write yea/nay.
 - `camara-86384` 2025-11-18 Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Semestralmente,  [other]: The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Semestralmente, se deberá '): read the question put, then write yea/nay.
 - `camara-86383` 2025-11-18 Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Trimestralmente, [other]: The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Trimestralmente, se inform'): read the question put, then write yea/nay.
+- `camara-52745` 2025-03-04 Proyecto de Resolución N° 1363 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1363'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1363”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camara-42265` 2024-11-14 Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la pa [amendment]: An amendment, an article or one point ('Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la partida 16, '): which side is ours depends on its text, which the store 
   - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para…”) on the text “Ley de Presupuestos para el Sector Público correspondiente al año 2025”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-41979` 2024-07-24 Proyecto de Resolución N° 1167 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1167'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1167”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
@@ -59,6 +65,7 @@ Counts: 1 proposed, 2 procedural (evidence only), 6 need reading, 0 confirmed (0
 - `camara-84421` 2025-09-02 Boletín N° 13105-06 Inciso primero del artículo 139 bis introducido por el numeral 2) del artículo único del p
 - `camara-84419` 2025-09-02 Boletín N° 13105-06 Numeral 1) del artículo único del proyecto, en los términos propuestos por la Comisión de 
 - `camara-52887` 2025-03-18 Boletín N° 16132-06 Letra a) del numeral 1) del artículo 1 del proyecto, en los términos aprobados por la Comi
+- `camara-42605` 2024-12-17 Proyecto de Resolución N° 1328
 - `camara-42723` 2024-12-10 Boletín N° 16836-06 Votación general del nuevo inciso cuarto del artículo 134 de la ley N°21.325, de Migración
 - `camara-42604` 2024-11-12 Boletín N° 17142-05 Indicación N° 71 del diputado Longton Andrés a la Part 05 - Cap 10 - Prog 01 Para incorpor
 - `camara-42602` 2024-11-12 Boletín N° 17142-05 Indicación N° 63 del Ejecutivo Part 05 - Cap 10 - Prog 01 - Sub 24 - Item 01 En uso de mis

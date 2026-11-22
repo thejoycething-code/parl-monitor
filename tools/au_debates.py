@@ -340,11 +340,15 @@ def pull(conn, client, today, tax=None, wl=None, log=print, budget=None, limit=N
                                                         "listing-" + folder, archive=False))
         except FetchError as exc:
             _gap(conn, today, "listing {0}: {1}".format(folder, exc))
+            if not dry:
+                conn.commit()
             log("  [gap] {0} listing: {1}".format(folder, str(exc)[:70]))
             stats["gaps"] += 1
             continue
         if not listing:
             _gap(conn, today, "listing {0}: no day files on the page".format(folder))
+            if not dry:
+                conn.commit()
             stats["gaps"] += 1
             continue
         held = dict(conn.execute("SELECT path, listed_modified FROM au_debate_days "
@@ -358,6 +362,9 @@ def pull(conn, client, today, tax=None, wl=None, log=print, budget=None, limit=N
                     conn.execute("UPDATE au_debate_days SET last_seen=? WHERE path=?", (today, path))
                 continue
             todo.append((date, chamber, folder, path, modified))
+        if not dry:
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
     todo.sort(reverse=True)
     if dry:
         stats["left"] = len(todo)
@@ -377,6 +384,7 @@ def pull(conn, client, today, tax=None, wl=None, log=print, budget=None, limit=N
                                               people, titles, watch)
         except (FetchError, ET.ParseError) as exc:
             _gap(conn, today, "{0}: {1}".format(path, exc))
+            conn.commit()
             log("  [gap] {0}: {1}".format(path, str(exc)[:70]))
             stats["gaps"] += 1
             continue
@@ -402,8 +410,8 @@ def reclassify(conn, tax=None, log=print, watch=None):
 
 
 def stamp_heartbeat(conn, today, note):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"), note))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      note)
     conn.commit()
 
 
@@ -420,6 +428,9 @@ def main():
     ap.add_argument("--raw-dir", help="raw tree for the client (nothing is archived)")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--limit", type=int, help="stop after this many day files")
+    # An earlier Parliament (the history backfill, 23 October 2026: Chris,
+    # "backfill everyone back to 2010"); au_rollcalls.PARLIAMENTS names them.
+    ap.add_argument("--parliament", type=int, default=aur.CURRENT_PARLIAMENT)
     ap.add_argument("--dry-run", action="store_true", help="list the days that would be read")
     ap.add_argument("--reclassify", action="store_true",
                     help="queue every day to be read again (the text is not stored)")
@@ -430,7 +441,7 @@ def main():
         reclassify(conn)
         return 0
     s = pull(conn, make_client(args.raw_dir), today, budget=drain.Budget(args.budget_seconds),
-             limit=args.limit, dry=args.dry_run)
+             limit=args.limit, dry=args.dry_run, parliament=args.parliament)
     if args.dry_run:
         print("au-debates: {0} day file(s) to read; nothing read (dry run)".format(s["left"]))
         return 0

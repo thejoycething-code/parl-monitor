@@ -672,7 +672,7 @@ def main():
               "committee sat in {0}".format(args.session))
         s["gaps"] = 1
     conn.close()
-    return 1 if s["gaps"] else 0
+    return 3 if s["gaps"] else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":

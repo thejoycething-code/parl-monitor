@@ -686,7 +686,9 @@ class VotesCollectorTests(unittest.TestCase):
     def tearDown(self):
         (S.ACT_VOTES_PER_RUN,) = self._caps
 
-    def run_votes(self, conn, client=None, robots=None, sources=S.VOTES_ORDER):
+    # The NT's Territory Stories reader has its own fixtures (tests/test_au_nt.py).
+    def run_votes(self, conn, client=None, robots=None,
+                  sources=tuple(s for s in S.VOTES_ORDER if s != "nt-votes")):
         inner = client or VotesClient()
         g, _serving = guarded(inner, robots or {}, S.FEED)
         with redirect_stdout(io.StringIO()):

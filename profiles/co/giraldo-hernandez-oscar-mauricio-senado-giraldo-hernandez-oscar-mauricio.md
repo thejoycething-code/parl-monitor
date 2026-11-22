@@ -1,9 +1,20 @@
 # Giraldo Hernández Oscar Mauricio
 
-Colombia, Senado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `senado/giraldo hernandez oscar mauricio`
+
+## Votes on our ground (1)
+
+Recorded positions (1): “no” 1.
+By area (every vote): marriage and family: “no” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (3)
 

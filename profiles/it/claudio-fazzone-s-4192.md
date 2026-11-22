@@ -1,23 +1,30 @@
 # Claudio Fazzone
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** FI-BP-PPE; latest seen in the member list
 - **Source id:** `S:4192`
 
 ## Length of service
 
-- Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+- Not in the service source read (it-camera, 14 November 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
+
+## 5CA placement
+
+- surrogacy and embryology (Senato): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
 - FI-BP-PPE: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 22 November 2023, last 15 October 2026).
+- Recorded at votes in the store: FI-BP-PPE (first 22 November 2023, last 11 November 2026).
 
 ## Votes on our ground (61)
 
 Recorded positions (61): “aye” 21, “mission” 16, “no” 14, “present” 10.
 By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 21, “no” 1; parental rights and education: “mission” 15; surrogacy and embryology: “no” 13, “present” 10.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 35, against it 0.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0.
 
 The latest 20:
 
@@ -40,17 +47,17 @@ The latest 20:
 | 4 Jun 2026 | mission | FI-BP-PPE (at the vote) | [Votazione questione pregiudiziale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 3 Jun 2026 | mission | FI-BP-PPE (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas | assisted dying |
 | 23 Jul 2025 | aye | FI-BP-PPE (at the vote) | [Votazione finale; on: Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti de…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54411.htm) · bill's areas | sex-based rights |
-| 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
-| 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · their vote meant: against adopting amendment 1.12, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
-| 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · their vote meant: against adopting amendment 1.11, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
+| 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
+| 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.12, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
+| 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.11, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
 41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 114 of 482 recorded vote(s) (143 excused or on leave, 225 present, not voting), 2026-02-04 to 2026-10-15.
+- **Plenary votes** (derived): cast a vote in 135 of 585 recorded vote(s) (191 excused or on leave, 259 present, not voting), 2025-11-26 to 2026-11-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-11-12. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

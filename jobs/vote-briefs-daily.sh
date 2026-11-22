@@ -39,6 +39,39 @@
 # Tagesordnung PDF and the committees' sittings, once a day), through the
 # reader adapter src/editions/de.py. About 5 s from the laptop.
 #
+# PARITY PACKAGE 4 (21 October 2026, branch day-sweep-more): same-day vote
+# readers for the countries briefed only after their weekly: France (the
+# Assemblée's own scrutin pages, 30 s apart as its robots.txt asks; the
+# dossiers from data/vote-briefs/fr-parents.json), Hungary (the W-API, token
+# on the Mini alone), Croatia (the current session's agenda and the vote
+# service; sessions from data/vote-briefs/hr-parents.json), Belgium (the
+# newest two plenary records), Argentina (the Senate's actas only; never
+# www.hcdn.gob.ar or datos.hcdn.gob.ar) and Austria (the window's plenary
+# Tagesordnungen and the history pages of the items on our ground). Portugal
+# stays weekly (a PDF per sitting whose votes carry no key the weekly's
+# record shares). The sweep adds Canada, the US (Congress.gov with the
+# weekly's key; the House floor lists), Ireland (the Oireachtas API and
+# schedule), Australia (OpenAustralia's Hansard and HouseLive, once a day)
+# and Hungary (the W-API's papers). Each reader caps its own requests
+# (FR_POSITIONS, HR_VOTES, BE_SITTINGS, AT_DETAILS, HU_POSITIONS, HU_DETAILS);
+# measured from the laptop on 21 October 2026 (a quiet day) the new readers
+# added about 3.5 minutes (sweep: Canada 38 s, the US 43 s, Ireland 23 s,
+# Australia 35 s; votes about a minute, France's 30 s spacing most of it);
+# the whole dry run took 13 minutes there, 4.3 of them Italy's and Germany's
+# readers timing out from the laptop, inside JOB_TIMEOUT 1200 (the plist's).
+# A heavy French day can add up to 2.5 minutes more (FR_MAX_PAGES,
+# FR_POSITIONS). Watch the Mini's first runs' durations.
+#
+# THE EUROPEAN PARLIAMENT (22 October 2026, branch eu-vote-briefs, UK-parity
+# package 11): plenary roll calls from the Parliament's Open Data API
+# (src/vote_brief_sources.EU): the year's meetings, each sitting's vote
+# results in the window, and one decision call per vote under a tier-1 or
+# watched item, at most EU_EVENTS (60) a run and never one already briefed.
+# 5 s on a day with no sitting in the window; 46 s from the laptop for
+# 19-22 October 2026 (three sittings); 59 s replaying 16-17 September with
+# the Hong Kong resolution's two roll calls. MEP names and groups come from
+# data/vote-briefs/eu-parents.json (the EU weekly writes it).
+#
 # PORTUGAL'S DIÁRIO DA REPÚBLICA (16 October 2026, Chris: read it daily): its
 # official RSS feeds carry only the latest issue, so the weekly gov_docs step
 # saw about one issue in five. Each day this job reads the two feeds (Série I

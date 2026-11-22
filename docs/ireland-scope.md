@@ -542,7 +542,7 @@ speaker's memberCode, so no XML is read. A **speech** is all one member said
 in one debate section. Oral PQ sections (debateType `question`) are skipped:
 `ie_questions` holds them. Leaders' Questions, Questions on Policy or
 Legislation, Topical Issues and Commencement Matters are read. Committee
-witnesses carry no memberCode and are not stored.
+witnesses carry no memberCode and are never a member's speech (see below).
 
 **The rule** (copied from the US Congressional Record, `tools/us_record.py`,
 and made narrower; documented in the module): areas come from the member's
@@ -573,6 +573,27 @@ Online Safety (Recommender Algorithms) Bill (22), the Three Day Wait Bill
 (18, and 13 at the Health committee). **16.7 minutes** for the whole
 backfill, almost all of it CPU (the passage matcher), not the network.
 Excerpts are at most 400 characters, cut around the term that matched.
+
+### Committee witnesses (`tools/ie_debates.py`, 28 October 2026)
+
+Decided 28 October 2026: **collect, internal use only**, as for Canada's
+committees (2 October). The same committee read serves them: in a committee
+record an utterance with no memberCode and a person's name for its label is
+a witness (the clerk, the chair and collective labels are not). All one
+witness said in one section is one row in `ie_testimony`, classified by the
+member rule above (own words first; a watchlist bill, a bill's short title
+or a motion's heading lends only to 150 words or more). The record prints
+the name only ('Dr. Andrew O'Regan'), never the organisation, so none is
+stored. Excerpts are at most 400 characters, never the evidence.
+
+A witness is **never** a member: never in `ie_speeches`, never judged,
+never scored, never on a member's record, an edition, the DM or the staff
+site. The table is reachable only by staff, through the store and the
+internal MCP server. The witnesses have their own week feed in `ie_windows`
+(`testimony-committee`), so the committee weeks read before 28 October are
+read again for them, newest first, within the step's budget, and drain over
+runs. In the fixture week (the Health committee's Three Day Wait hearing,
+30 September 2026) four witnesses spoke and two are on our ground.
 
 ### The week ahead (`tools/ie_schedule.py`)
 
@@ -705,6 +726,37 @@ Parity with the UK Division watch (Christopher: "start the same-day vote briefs"
   from its first meeting, so it must be dissolved by December 2029 (law, not
   measured). Every bill lapses then; restoration motions follow.
 
+## Ministers and departments page (29 October 2026, branch `ie-ministers`)
+
+Chris approved the build on 29 October 2026 ("Wikipedia is fine for Ireland").
+`/ie/ministers.html`, drawn by `src/country_ministers_page.ie_sections` in the
+UK page's shell, from `tools/pull_ie_ministers.py` (a step of
+`jobs/ie-weekly.sh`, after the collector) into `ie_gov_posts` and
+`ie_spokespeople`.
+
+| What | Source | How it is keyed |
+|---|---|---|
+| Taoiseach, Ministers, Ministers of State (with history) | Oireachtas members API, `memberships[].offices[]`, Dáil 34 and Seanad 27 | memberCode; the API's own dates |
+| Tánaiste | English Wikipedia, "Tánaiste" infobox (`incumbent`, `incumbent_since`) | name, unique among sitting TDs |
+| Opposition spokespeople | English Wikipedia: Sinn Féin, Labour and Social Democrats front-bench articles | name + constituency (TDs), name (Senators); unique or nothing |
+
+Measured from the Mini on 29 October 2026 (a scratch store, never the
+runner's): 77 Dáil offices, 43 open (the Taoiseach, 17 Minister offices held
+by 15 people, 23 Ministers of State, the Ceann Comhairle and her deputy),
+plus the Cathaoirleach in the Seanad; the Tánaiste Simon Harris (Wikipedia
+revision 1379876096, since 23 January 2025); spokespeople 33 Sinn Féin
+entries (41 portfolios), 14 Labour (22) and 13 Social Democrats (23), every
+TD and Senator matched; Labour's MEP Aodhán Ó Ríordáin is left out (not an
+Oireachtas member).
+
+Not used: www.gov.ie answers the Mini 403 from CloudFront, robots.txt
+included, so the Government's own list of ministers is not read. People
+Before Profit-Solidarity, Aontú, Independent Ireland, the Green Party and the
+independents have no front-bench article; the page says so. Wikipedia is
+read through its Action API only, each row keeping the article's revision id;
+the page credits Wikipedia, CC BY-SA 4.0, and links each article at the
+revision read.
+
 ## Open questions for Christopher
 
 Settled: the assumed decisions (confirmed 9 October 2026); the judge
@@ -721,9 +773,37 @@ vocabulary (adopted at taxonomy v1.20, narrowed or rejected term by term).
 3. **Iris Oifigiúil** forbids robots. Ask them, read it by hand, or leave it?
 4. ~~**gov.ie**: may a one-off probe workflow test it from GitHub's runners?~~
    Approved and run 16 October 2026: blocked there too (CloudFront 403).
-5. **Committee hearings**: committee divisions are kept (61, 48 on bills)
-   and members' words in committee are read (98 speeches on our ground);
-   witnesses' evidence (as in Canada's committees) is not. Collect it?
+5. ~~**Committee hearings**: witnesses' evidence (as in Canada's
+   committees) is not collected. Collect it?~~ Decided 28 October 2026:
+   collect, internal use only (`ie_testimony`, above).
+
+## Elections page (29 October 2026, branch `ie-elections`)
+
+`/ie/elections.html` (src/ie_elections_page.py, dispatched from
+src/country_elections_page.write), from `tools/ie_elections.py` (a step of
+`jobs/ie-weekly.sh`, before the edition) into `ie_elections`, with the rules
+in `config/ie_elections.yaml`.
+
+* **The next general election** is shown "at the latest": 16 January 2030,
+  polling thirty days after the latest dissolution, 17 December 2029 (five
+  years from the 34th Dáil's first meeting on 18 December 2024). Read on 29
+  October 2026: Electoral Act 1992 s. 33 ("The same Dáil shall not continue
+  for a longer period than five years from the date of its first meeting.")
+  and Bunreacht na hÉireann Art. 16.3.2 and 16.5, in the Irish Statute Book
+  (its robots.txt answers 404: no rules); the 18 December 2024 first meeting
+  is the API's start date for the Ceann Comhairle's office. The two latest
+  dates are those rules applied by hand; nothing forecasts a date.
+* **By-elections**: a Dáil membership that ended inside the Dáil is a vacancy;
+  one that began after the general election, in the same constituency, fills
+  it (Oireachtas members API). On 29 October 2026: Galway West (Catherine
+  Connolly, Independent, left 25 October 2025 on becoming President; won by
+  Seán Kyne, Fine Gael) and Dublin Central (Paschal Donohoe, Fine Gael, left
+  21 November 2025; won by Daniel Ennis, Social Democrats), both polled on 22
+  May 2026 by the Electoral Commission's bye-election page. The API has no
+  polling day: a by-election whose constituency the Commission's sentence does
+  not name keeps none.
+* **Not used**: www.gov.ie (CloudFront 403 to the Mini). The Seanad,
+  presidential, local and European elections are not on the page.
 
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
@@ -754,6 +834,72 @@ reader for Ireland yet.
 | assets.gov.ie | robots.txt now answers (it blocks named AI crawlers, not us), but it holds files with no listing |
 | GitHub's runners | 16 October 2026 (probe-hosts.yml run 38899782777): robots.txt answers the same CloudFront 403; host stopped, listing not asked |
 
+### Other ways to browse gov.ie (20 October 2026)
+
+Chris: "Find other ways to browse gov.ie". Every route was asked again
+through the guard (docs/robots-runtime.md, "gov.ie: the routes tried, 20
+October 2026", has the full table and a draft permission email to the gov.ie
+team, not sent). Three are now read by `src/gov_doc_sources/ie.py`:
+
+| Source | What | First live read (20 October 2026, 92-day window) |
+|---|---|---|
+| `dete` | The Department of Enterprise, Tourism and Employment, the one department still on its own host: `enterprise.gov.ie/sitemap.xml` (lastmod) and each page of the window in /en/consultations/, /en/publications/ and /en/news-and-events/department-news/ | 45 pages (2 consultations, 8 publications, 35 releases), none kept; the Pregnancy Loss Leave Bill release (15 October) matches area 1 at tier 2 ("pregnancy loss"), below a press release's gate |
+| `pls` | General Schemes at pre-legislative scrutiny: committee debate sections "General Scheme of the ... Bill: Discussion" from the Oireachtas API (`/v1/debates?chamber_type=committee`), one `bill_draft` per scheme | 8 schemes (39 since January 2025), none on our ground |
+| `cnam` | Coimisiún na Meán's RSS feed (consultations by category, closing date from the post) | 10 posts, 3 consultations, 1 kept on a text match ("freedom of expression": the draft methodology for appraising public service media) |
+
+Still not read: www.gov.ie itself (consultations list, press releases,
+departmental publications, the Government Legislation Programme),
+merrionstreet.ie (now a redirect into gov.ie) and the legacy departmental
+hosts (all redirect into gov.ie). assets.gov.ie answers a file by its full
+URL but lists nothing; data.gov.ie holds statistics only. gov.ie's origin
+load balancers (api.gov.ie) were deliberately not asked.
+
+### The state agencies (20 October 2026)
+
+Chris: "Build readers for the other Irish agencies". The agencies with their
+own hosts answer our honest client; fourteen are read by
+`src/gov_doc_sources/_ie_agencies.py` as sources of the same `ie` reader,
+inside the existing `bash tools/gov_docs_step.sh ie` step (every host and its
+robots.txt in docs/robots-runtime.md, "Irish agencies, 20 October 2026").
+WordPress sites through WordPress's own REST API (`/wp-json/wp/v2/`: title,
+date, link, excerpt and full text in one request, so the text read needs no
+second request); the rest through their dated listing pages, newest first to
+the window's start, each with a page cap. A consultation found on a listing
+has its own page read once for the closing date (a DEADLINE row). Staff
+recruitment and site notices are left out. The issuing body is each row's
+`body`.
+
+First live reads (20 October 2026, scratch store sha 8a7c68ef450a, 92-day
+window; the second run is the steady state, text already read is not read
+again):
+
+| Source | Body | Route | Listed in the window | Kept |
+|---|---|---|---|---|
+| `hse` | Health Service Executive | about.hse.ie /news/ and /publications/ listings | 368 (60 texts read a run: the backlog drains over runs) | 2: the guide on Termination of Pregnancy for Fetal Anomaly (2 September, title); a Kerry breastfeeding-week release on a text match ("Down syndrome": taxonomy noise) |
+| `hiqa` | Health Information and Quality Authority | /hiqa-news-updates listing | 38 (2 consultations) | 0 |
+| `tusla` | Tusla – Child and Family Agency | /news/ | 1 | 0 |
+| `oco` | Ombudsman for Children's Office | WordPress posts and library | 10 | 0 |
+| `ihrec` | Irish Human Rights and Equality Commission | /news-press, /publications listings | 41 | 7, all on text matches: the letter to the Health Committee on the Three Day Wait Bill (area 1: "termination of pregnancy services"), the Policy Statement on Hate and its launch (area 7: hate speech, freedom of expression), Key Developments 2025-2026 (conversion practices), the Annual Report 2025 and its appendices (marriage equality, gender recognition; donor-assisted human reproduction), a letter on trafficking and the Migration Pact |
+| `lrc` | Law Reform Commission | WordPress posts | 0 (newest post 23 March 2026) | 0 |
+| `ahrra` | Assisted Human Reproduction Regulatory Authority | WordPress posts | 0 (two posts, both recruitment; its own name is struck before matching) | 0 |
+| `dss` | Decision Support Service | /news-events | 6 | 0 |
+| `tc` | Teaching Council | WordPress posts | 1 | 0 |
+| `ec` | Electoral Commission | WordPress posts | 4 | 0 |
+| `ca` | Citizens' Assembly | WordPress posts | 0 (dormant since November 2024) | 0 |
+| `nda` | National Disability Authority | /news | 8 | 1 on the first run ("home-schooled" in an art awards release: taxonomy noise) |
+| `hrb` | Health Research Board | WordPress posts and publications | 21 | 0 |
+| `mc` | Medical Council | press release list (month only: stored as the month's first day) | 6 (1 consultation) | 0 |
+
+The whole step (the four earlier sources and these fourteen) took 4 min 48 s
+on the first run and 3 min 52 s on the second; the weekly job keeps six
+minutes for it (`GOVDOCS_S` in jobs/ie-weekly.sh).
+
+Not read: ncca.ie (403 to robots.txt: the SPHE and RSE curriculum) and
+attorneygeneral.ie (403); HIQA's consultations listing (503; its
+consultations are announced in its news); the Nursing and Midwifery Board
+and the Pharmaceutical Society (no dated document list); Comhairle na
+nOspidéal (dissolved 2005); the gender recognition register (not public).
+
 ### What is read: statutory instruments (`isb`)
 
 The electronic Irish Statute Book (`https://www.irishstatutebook.ie/eli/<year>/si/`,
@@ -780,3 +926,50 @@ protection regulations for the Commission of Investigation into the
 Handling of Historical Child Sexual Abuse in Day and Boarding Schools
 (Minister for Education and Youth, notified 24 July 2026): area 6 at tier
 2 ("child sexual abuse"), below the gate for a made regulation.
+
+## The Dáil order paper app, amendment numbers (20 October 2026, branch `gaps-anglo`)
+
+- `tools/ie_schedule.py` now also reads `dailbusinessapi.oir.ie` (the Dáil's
+  order paper app): sitting days, bill numbers, the Business Committee's
+  Thursday slots about five weeks ahead and the resumption date.
+- `src/amendtext_ie.py` tells a section's several amendment votes apart by
+  the nested divisions and the amendments moved and disposed of before
+  each: 19 of the 42 gaps read.
+- Affirmative SI motions on the order paper are a secondary legislation
+  step (source `orderpaper`). Laying stays unreadable (robots.txt).
+  Details: docs/country-parity-handover.md, last section.
+
+## The edition's secondary legislation block (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+tools/ie_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`, src/country_countdown.secondary_leg_block), as the US and Canadian editions do. Nothing on our ground in sec_leg on store 8a50c1681d20, so no block this week. Questions are at parity (375 on our ground in six months, 370 answered). Laying and annulment stay a gap (www.oireachtas.ie publications robots-disallowed). See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Constituencies pages (29 October 2026, branch `ie-constituencies`)
+
+`/ie/constituencies.html` and a page per constituency (`/ie/constituencies/<slug>.html`),
+drawn by `src/ie_constituencies.py` (called from `country_site.build_edition`
+for `ie`), in Canada's and the UK's layout: the Dáil by party, the map and its
+panel, the sortable table; each constituency's first-preference chart,
+results by decade and every TD returned for it since 1919.
+
+* **Boundaries**: `data/geo/ie-dail.geojson` (454 KB, committed), from Tailte
+  Éireann's "Constituency Boundaries Ungeneralised - National Electoral
+  Boundaries - 2023" feature service (CC BY 4.0) by `tools/fetch_ie_boundaries.py`,
+  run by hand from the Mini on 29 October 2026: 1,061 parts (most of them
+  islands) grouped into the 43 constituencies (174 seats), simplified with
+  `fetch_boundaries.topo_simplify` at 100 m on a local metric plane, islands
+  under 0.5 km² dropped. **Robots**: `services-eu1.arcgis.com/robots.txt`
+  answers 403 "Invalid URL" (ArcGIS Online's answer for a path it does not
+  serve). `src/robots_guard` reads a 4xx as no rules, and Chris confirmed it
+  on 29 October 2026: "Yes, treat the ArcGIS 403 as no rules". robots.txt is
+  still asked on every run, so any rules the host publishes later apply.
+* **Seat holders** (`ie_seat_holders`): every membership of the 1st to 34th
+  Dáil from the Oireachtas members API, 5,249 rows, 2,579 under a constituency
+  of today's name. Each earlier Dáil is read once and the current one weekly.
+* **Results** (`ie_seat_results`): each of the 43 constituencies' English
+  Wikipedia article (Chris approved it on 29 October 2026), read through the
+  Action API: 6,917 candidate rows from 657 elections, every one with its
+  elected candidates marked. A weekly request checks every article's revision
+  and re-reads only the ones that changed.
+* **Linked by name**: a constituency's history is that of the constituency of
+  the same name, whatever its boundaries were then (Galway West since 1937).
+  The pages say so.

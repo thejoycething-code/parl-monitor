@@ -349,7 +349,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "camara-543252-60"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Aprovado o Parecer com o seguinte resultado: 35 votos \"Sim\", 15 votos \"Não\". Quórum de votação: 50 votos, apresentou voto em separado o Deputado Bacelar."
     "on": "Dá nova redação ao caput do art. 5º da Constituição Federal."
     dated: "2024-11-27"
@@ -360,6 +362,444 @@ divisions:
     result: "approved; Sim 35, Não 15"
     lobbies: "Sim: PL 12, UNIÃO 8, REPUBLICANOS 4, PSD 4, MDB 3, PODE 2, NOVO 1, PT 1. Não: PT 6, PCdoB 2, PSOL 2, UNIÃO 1, PV 1, MDB 1, PSD 1, AVANTE 1"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('Aprovado o Parecer com o seguinte resultado: 35 votos \"Sim\", 15 votos \"Não\". Quórum de votação: 50 votos, apresentou vot'): read the question put, then write yea/nay."
-    reasoning: "Area 1 (abortion). Nothing proposed."
+    yea: 2
+    why_yea: "Voted Sim in the CCJC to approve the favourable report on PEC 164/2012 (the right to life from conception in art. 5), with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Não against the favourable report on PEC 164/2012 (the right to life from conception in art. 5), against CitizenGO's position."
+    reasoning: "Area 1 (abortion). The CCJC vote of 27 November 2024 on the rapporteur's report finding PEC 164/2012 admissible (35-15): Sim approved the report and moved the amendment on, so Sim is with us. Written by Claude at Chris's request (decisions page, 28 October 2026: \"Claude writes it for me\")."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-345103-54"
+    status: needs_reading
+    title: "Aprovado o Parecer com Complementação de Voto contra os votos dos Deputados Dr. Rosinha, Henrique Fontana, Darcísio Perondi, Arlindo Chinaglia, Rita Camata, Jô Moraes e Pepe Vargas, apresentou voto em separado o Deputado Darcísio Perondi."
+    "on": "Dispõe sobre o Estatuto do Nascituro e dá outras providências."
+    dated: "2010-05-19"
+    chamber: "camara"
+    areas: [1]
+    tier: 2
+    watched: "PL 478/2007"
+    result: "approved; Sim 0, Não 7"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprovado o Parecer com Complementação de Voto contra os votos dos Deputados Dr. Rosinha, Henrique Fontana, Darcísio Pero'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "senado-4758"
+    status: needs_reading
+    title: "Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade do casamento civil pelo divórcio, suprimindo o requisito de prévia separação judicial por mais de 1 ("
+    "on": "Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade do casamento civil pelo divórcio, suprimindo o requisito de prévia separação judicial por mais de 1 (um)"
+    dated: "2010-07-07"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "A; Sim 49, Não 4, Abstain 28"
+    lobbies: "Sim: MDB 11, DEM 10, PSDB 9, PT 5, PTB 4, PDT 3, PL 2, REPUBLICANOS 1, PSB 1, PSOL 1, PCdoB 1, PP 1. Não: PSB 1, REPUBLICANOS 1, PL 1, DEM 1. Abstain: PT 2, PSDB 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-597005-101"
+    status: needs_reading
+    title: "Aprovado o Parecer com Complementação de Voto, ressalvados os destaques, contra os votos dos Deputados Maria do Rosário, Glauber Braga, Bacelar, Erika Kokay e Jô Moraes. Apresentou voto em separado a Deputada Erika Kokay."
+    "on": "Dispõe sobre o Estatuto da Família e dá outras providências."
+    dated: "2015-09-24"
+    chamber: "camara"
+    areas: [9]
+    tier: 2
+    watched: "PL 6583/2013"
+    result: "approved; Sim 17, Não 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprovado o Parecer com Complementação de Voto, ressalvados os destaques, contra os votos dos Deputados Maria do Rosário,'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). The bill's direction (PL 6583/2013: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "senado-5692"
+    status: needs_reading
+    title: "Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil."
+    "on": "Altera a Lei nº 64, de 18 de maio de 1990 (Lei de Inelegibilidade), para tornar inelegível agente público denunciado por envolvimento com prostituição infantil."
+    dated: "2017-04-19"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "Sim 68, Não 1, Abstain 12"
+    lobbies: "Sim: MDB 18, PT 9, PSDB 7, PSB 6, PP 5, DEM 4, PL 4, PSD 4, PDT 2, PTB 2, CIDADANIA 1, PTC 1, REPUBLICANOS 1, REDE 1, S/Partido 1, PCdoB 1, PV 1. Não: PSC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "senado-6063"
+    status: draft
+    title: "Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e destinados a templos de qualquer culto e a entidades beneficentes de assistência social."
+    "on": "Altera a Lei Complementar 160 de 07 de agosto de 2017 permitindo que convênios específicos relacionados a Lei Complementar 160/17 destinados a associações beneficentes e entidades religiosas de qualqu"
+    dated: "2019-12-04"
+    chamber: "senado"
+    areas: [8]
+    tier: 1
+    result: "A; Sim 62, Não 0, Abstain 19"
+    lobbies: "Sim: PSDB 8, MDB 7, PODE 7, PT 6, PSD 6, DEM 5, PP 5, REDE 3, CIDADANIA 3, PL 2, PROS 2, PSL 2, PSB 2, PSC 1, PDT 1, S/Partido 1, REPUBLICANOS 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinc): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 8 (religious freedom). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "senado-6147"
+    status: needs_reading
+    title: "Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques."
+    "on": "Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet."
+    dated: "2020-06-30"
+    chamber: "senado"
+    areas: [7]
+    tier: 2
+    watched: "PL 2630/2020"
+    result: "A; Sim 44, Não 32, Abstain 5"
+    lobbies: "Sim: PSD 9, MDB 8, PT 6, DEM 5, PP 3, PDT 3, REDE 2, CIDADANIA 2, PL 1, PODE 1, PSDB 1, PROS 1, PSB 1, REPUBLICANOS 1. Não: PODE 9, MDB 4, PSDB 4, PP 3, PSD 3, PROS 2, PSL 2, PSC 1, PL 1, S/Partido 1, CIDADANIA 1, PSB 1. Abstain: MDB 1, PSDB 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). The bill's direction (PL 2630/2020: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "senado-6148"
+    status: needs_reading
+    title: "Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada."
+    "on": "Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet."
+    dated: "2020-06-30"
+    chamber: "senado"
+    areas: [7]
+    tier: 2
+    watched: "PL 2630/2020"
+    result: "R; Sim 28, Não 41, Abstain 12"
+    lobbies: "Sim: PODE 8, PP 3, MDB 3, PSD 3, PSDB 2, REDE 2, PSL 2, DEM 1, PDT 1, PROS 1, S/Partido 1, CIDADANIA 1. Não: PSD 8, MDB 7, PT 6, DEM 4, PP 3, PL 2, PSDB 2, CIDADANIA 2, PSB 2, PSC 1, PDT 1, PODE 1, PROS 1, REPUBLICANOS 1. Abstain: PSDB 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). The bill's direction (PL 2630/2020: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "senado-6149"
+    status: needs_reading
+    title: "Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado."
+    "on": "Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet."
+    dated: "2020-06-30"
+    chamber: "senado"
+    areas: [7]
+    tier: 2
+    watched: "PL 2630/2020"
+    result: "A; Sim 40, Não 32, Abstain 9"
+    lobbies: "Sim: PSD 9, MDB 8, PT 6, PP 3, DEM 3, PODE 2, PDT 2, CIDADANIA 2, PL 1, PROS 1, PSB 1, REDE 1, REPUBLICANOS 1. Não: PODE 8, PSDB 6, PP 3, MDB 3, PSL 2, PSD 2, PSC 1, DEM 1, REDE 1, PL 1, PROS 1, S/Partido 1, CIDADANIA 1, PSB 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). The bill's direction (PL 2630/2020: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-155"
+    status: draft
+    title: "Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-18"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 47, Não 275, Abstain 79"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 6 (parental rights and education). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-167"
+    status: needs_reading
+    title: "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os destaques. Sim: 264; não: 144; abstenção: 2; total: 410."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-18"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "approved; Sim 264, Não 144, Abstain 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-174"
+    status: draft
+    title: "Rejeitado o Requerimento. Sim: 29; não: 228; abstenção: 1; total: 258."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 29, Não 228, Abstain 49"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Rejeitado o Requerimento. Sim: 29; não: 228; abstenção: 1; total: 258.): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 6 (parental rights and education). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-177"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 42, Não 231, Abstain 47"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-180"
+    status: needs_reading
+    title: "Mantido o texto. Sim: 227; não: 105; total: 332."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "Sim 227, Não 105, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Mantido o texto. Sim: 227; não: 105; total: 332.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-184"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 54, Não 271, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-187"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 111, Não 252, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-190"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 123, Não 220, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-194"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 47, Não 283, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-197"
+    status: needs_reading
+    title: "Mantido o texto. Sim: 206; não: 89; total: 295."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "Sim 206, Não 89, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Mantido o texto. Sim: 206; não: 89; total: 295.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-200"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 96, Não 197, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-534328-203"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328."
+    "on": "Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes e bases da educação nacional, para dispor sobre a possibilidade de oferta domiciliar da educação básica. NOVA EMENTA: Altera as"
+    dated: "2022-05-19"
+    chamber: "camara"
+    areas: [6]
+    tier: 2
+    watched: "PL 1338/2022"
+    result: "rejected; Sim 99, Não 229, Abstain 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). The bill's direction (PL 1338/2022: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-2482078-49"
+    status: draft
+    title: "Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421."
+    "on": "Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA)."
+    dated: "2025-11-05"
+    chamber: "camara"
+    areas: [1]
+    tier: 2
+    watched: "PDL 3/2025"
+    result: "rejected; Sim 124, Não 297, Abstain 1"
+    lobbies: "Sim: PT 61, PSOL 13, PSB 11, PCdoB 9, PP 5, PDT 5, UNIÃO 5, PV 4, PSDB 2, PL 2, REDE 2, PSD 1, PRD 1, MDB 1, SOLIDARIEDADE 1, AVANTE 1. Não: PL 68, UNIÃO 45, REPUBLICANOS 38, PSD 36, MDB 34, PP 30, PODE 15, PSDB 9, NOVO 5, AVANTE 5, PRD 3, PDT 3, CIDADANIA 2, SOLIDARIEDADE 2, PSB 2"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 1 (abortion). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-2482078-54"
+    status: draft
+    title: "Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431."
+    "on": "Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA)."
+    dated: "2025-11-05"
+    chamber: "camara"
+    areas: [1]
+    tier: 2
+    watched: "PDL 3/2025"
+    result: "approved; Sim 310, Não 120, Abstain 2"
+    lobbies: "Sim: PL 71, UNIÃO 49, PSD 40, REPUBLICANOS 39, PP 34, MDB 34, PODE 13, PSDB 7, AVANTE 6, NOVO 5, PDT 4, SOLIDARIEDADE 3, PRD 3, CIDADANIA 1, PSB 1. Não: PT 62, PSOL 13, PSB 11, PCdoB 9, PSDB 4, PDT 4, PV 4, UNIÃO 3, REDE 2, PP 2, PL 1, PSD 1, PRD 1, SOLIDARIEDADE 1, MDB 1, AVANTE 1. Abstain: MDB 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 1 (abortion). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-2482078-57"
+    status: needs_reading
+    title: "Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429."
+    "on": "Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA)."
+    dated: "2025-11-05"
+    chamber: "camara"
+    areas: [1]
+    tier: 2
+    watched: "PDL 3/2025"
+    result: "approved; Sim 317, Não 111, Abstain 2"
+    lobbies: "Sim: PL 74, UNIÃO 46, PSD 39, PP 38, REPUBLICANOS 38, MDB 32, PODE 15, PSDB 9, AVANTE 5, NOVO 4, PSB 4, PDT 4, PRD 3, SOLIDARIEDADE 2, PT 2, PV 1, CIDADANIA 1. Não: PT 60, PSOL 13, PSB 9, PCdoB 9, UNIÃO 4, PDT 3, PV 3, PSDB 2, REDE 2, AVANTE 2, REPUBLICANOS 1, PP 1, SOLIDARIEDADE 1, MDB 1. Abstain: PP 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for PDL 3/2025, PDL 3/2025: CitizenGO's position on 'Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA).' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "camara-2553457-17"
+    status: needs_reading
+    title: "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433."
+    "on": "Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA)."
+    dated: "2025-11-05"
+    chamber: "camara"
+    areas: [1]
+    tier: 2
+    watched: "PDL 3/2025"
+    result: "approved; Sim 313, Não 119, Abstain 1"
+    lobbies: "Sim: PL 75, UNIÃO 45, REPUBLICANOS 41, PSD 41, PP 36, MDB 32, PODE 13, PSDB 9, NOVO 5, AVANTE 5, PRD 4, CIDADANIA 2, SOLIDARIEDADE 2, PSB 2, PDT 1. Não: PT 60, PSOL 13, PSB 12, PCdoB 9, PDT 6, UNIÃO 4, PV 4, PP 3, REDE 2, AVANTE 2, PSDB 1, PRD 1, PODE 1, SOLIDARIEDADE 1. Abstain: PSDB 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-10-24 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-2374400-58"
+    status: needs_reading
+    title: "Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367."
+    "on": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric"
+    dated: "2023-09-13"
+    chamber: "camara"
+    areas: [14]
+    tier: 1
+    result: "approved; Sim 203, Não 164, Abstain 1"
+    lobbies: "Sim: PL 69, REPUBLICANOS 34, MDB 29, PSD 26, UNIÃO 14, PSDB 10, PP 7, NOVO 3, PT 3, PODE 3, CIDADANIA 2, SOLIDARIEDADE 1, PDT 1, PATRIOTA 1. Não: PT 44, UNIÃO 33, PP 29, PDT 11, PSB 10, PODE 8, PSOL 7, PCdoB 6, PL 4, AVANTE 4, REDE 1, REPUBLICANOS 1, MDB 1, PATRIOTA 1, SOLIDARIEDADE 1, PSD 1, CIDADANIA 1, PV 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 14 (gambling and betting)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "senado-6797"
+    status: needs_reading
+    title: "Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada."
+    "on": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric"
+    dated: "2023-12-12"
+    chamber: "senado"
+    areas: [14]
+    tier: 1
+    result: "A; Sim 37, Não 27, Abstain 17"
+    lobbies: "Sim: PL 11, PODE 5, REPUBLICANOS 4, UNIÃO 3, PSD 3, PP 2, PSB 2, PSDB 2, PT 2, NOVO 1, PDT 1, MDB 1. Não: MDB 6, PSD 6, PT 6, PP 3, UNIÃO 2, PSB 2, REDE 1, PODE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 14 (gambling and betting)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "senado-6798"
+    status: needs_reading
+    title: "Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada."
+    "on": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric"
+    dated: "2023-12-12"
+    chamber: "senado"
+    areas: [14]
+    tier: 1
+    result: "A; Sim 45, Não 23, Abstain 13"
+    lobbies: "Sim: PL 11, PP 6, PODE 5, MDB 5, PSD 5, UNIÃO 4, REPUBLICANOS 4, PSB 2, PSDB 1, NOVO 1, PDT 1. Não: PT 8, PSD 6, MDB 2, PSB 2, UNIÃO 1, REDE 1, PL 1, PDT 1, PODE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 14 (gambling and betting)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  # --- drafted 2026-10-25 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-15460-176"
+    status: needs_reading
+    title: "Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401."
+    "on": "Revoga os dispositivos legais que menciona , referentes à prática do \" jogo do bicho \" NOVA EMENTA: Dispõe sobre a exploração de jogos e apostas em todo o território nacional; altera a Lei nº 7.291, d"
+    dated: "2022-02-24"
+    chamber: "camara"
+    areas: [14]
+    tier: 1
+    result: "rejected; Sim 129, Não 265, Abstain 8"
+    lobbies: "Sim: PT 43, REPUBLICANOS 14, PSB 13, UNIÃO 11, PL 8, PSOL 7, PCdoB 6, PODE 5, PV 4, PATRIOTA 3, PSDB 3, PDT 2, PROS 2, PSD 2, AVANTE 2, PSC 1, MDB 1, REDE 1, PTB 1. Não: UNIÃO 50, PP 32, PSD 27, PL 25, MDB 24, PDT 19, PSDB 18, REPUBLICANOS 11, PSB 11, CIDADANIA 8, SOLIDARIEDADE 8, NOVO 7, PODE 6, PSC 5, PTB 4, AVANTE 3, PROS 3, PATRIOTA 3, PCdoB 1. Abstain: UNIÃO 3, PSDB 1, PDT 1, MDB 1, PSB 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 14 (gambling and betting)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-25"

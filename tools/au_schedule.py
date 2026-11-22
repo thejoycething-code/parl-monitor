@@ -37,6 +37,29 @@ WHAT ANSWERS, keyless and official:
     record of each Parliament: a dissolution date there means every bill
     before Parliament has lapsed.
 
+THE HOUSE'S OWN FORWARD DAYS (20 October 2026). HouseLive (live.reps.gov.au,
+the House of Representatives' own live site on the Department of the House's
+domain; robots.txt a 404, asked at run time through src/robots_guard.guard)
+answers where aph.gov.au does not: its calendar lists every day the House is
+scheduled to sit this calendar year, and its Daily Program and Notice Paper
+for the next sitting day name each bill by its ParlInfo ID. So:
+
+  * the calendar's days still ahead go into au_sitting_days ('house',
+    source 'houselive-calendar'): the whole House calendar, not only the
+    days a disallowance clock happens to end on;
+  * the Daily Program and Notice Paper of the coming sitting days go into
+    au_house_business (src/au_houselive.py), which src/agendas/au.py maps
+    into the shared agenda (classified on their own words and by bill ID
+    against au_bills), so a bill on our ground set down for a day is dated.
+
+The Senate's calendar, Notice Paper and Order of Business have no such
+mirror (live.senate.gov.au does not resolve): its forward days are still the
+disallowance clocks' alone. The PM&C sitting calendar PDF
+(pmc.gov.au/sites/default/files/resource/download/parliamentary-sitting-
+calendar-2026.pdf) answers by direct link but marks sitting days only by
+cell colour (its index page is behind an Incapsula challenge, not worked
+around), so it is not read.
+
 KEYS, NEVER TITLES. An instrument is keyed on the Register's title ID
 ('F2026L00968'). Its areas are its own name's, then (by Register ID) those
 of a principal Act on config/watchlist-au.yaml's acts: list, then those of
@@ -44,7 +67,8 @@ a bill of this Parliament whose Act enables it (au_bills.act_id -> bill_id,
 the r7512-style key). Bills themselves have no forward date reachable.
 
 Separation guarantee: writes au_instruments, au_sitting_days,
-au_parliaments, the shared gaps table and its own source_runs heartbeat.
+au_parliaments, au_house_business, the shared gaps table and its own
+source_runs heartbeat.
 ONE WRITER AT A TIME on the store.
 """
 
@@ -230,6 +254,55 @@ def store_sitting_days(conn, days, today):
             (chamber, date, "frl-disallowance", n, today, today))
 
 
+class _Skip(Exception):
+    """HouseLive not asked (tests of the Register's half)."""
+
+
+def store_house_days(conn, days, today):
+    """The House's own calendar (HouseLive): every scheduled day ahead."""
+    for d in days:
+        conn.execute(
+            "INSERT INTO au_sitting_days (chamber, date, source, instruments, first_seen, last_seen) "
+            "VALUES ('house',?,?,0,?,?) ON CONFLICT(chamber, date) DO UPDATE SET "
+            "source=excluded.source, last_seen=excluded.last_seen",
+            (d, "houselive-calendar", today, today))
+
+
+def store_house_business(conn, items, today):
+    """Replace the stored lines of every day read now."""
+    for d in sorted({i["date"] for i in items}):
+        conn.execute("DELETE FROM au_house_business WHERE date=?", (d,))
+    for i in items:
+        conn.execute(
+            "INSERT INTO au_house_business (item_id, date, source, time, status, text, bills, url, "
+            "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(item_id) DO UPDATE SET "
+            "text=excluded.text, last_seen=excluded.last_seen",
+            (i["item_id"], i["date"], i["source"], i["time"], i["status"], i["text"],
+             json.dumps(i["bills"]), i["url"], today, today))
+
+
+def house_agenda(conn, client, today, log=print, dry=False):
+    """The House's calendar into au_sitting_days and its Daily Program and
+    Notice Paper lines into au_house_business (src/au_houselive.py).
+    Returns (days ahead, lines, gaps)."""
+    from src import au_houselive
+    try:
+        days, items, nxt, read, gaps = au_houselive.fetch(client, today, log=log)
+    except (FetchError, ValueError) as exc:
+        _gap(conn, today, "HouseLive: {0}".format(exc))
+        log("  [gap] HouseLive: {0}".format(str(exc)[:80]))
+        return 0, 0, 1
+    for g in gaps:
+        _gap(conn, today, g)
+        log("  [gap] " + g)
+    if not dry:
+        store_house_days(conn, days, today)
+        store_house_business(conn, items, today)
+    log("au-schedule: HouseLive: {0} House sitting day(s) ahead (next {1}); {2} Daily Program(s) "
+        "published, {3} line(s)".format(len(days), nxt or "none listed", read, len(items)))
+    return len(days), len(items), len(gaps)
+
+
 def store_parliaments(conn, rows, today):
     for p in rows:
         conn.execute(
@@ -242,17 +315,18 @@ def store_parliaments(conn, rows, today):
 
 
 def stamp_heartbeat(conn, today, note):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"), note))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      note)
 
 
 # --- the run ---------------------------------------------------------------------
 
-def run(conn, client, today, tax=None, wl=None, log=print, dry=False, acts_watch=None):
+def run(conn, client, today, tax=None, wl=None, log=print, dry=False, acts_watch=None, houselive=True):
     """Returns a dict of counts, 'gaps' among them."""
     tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
     wl = wl if wl is not None else empty_watchlist()
-    stats = {"open": 0, "ours": 0, "days": 0, "motions": 0, "gaps": 0, "parliaments": 0}
+    stats = {"open": 0, "ours": 0, "days": 0, "motions": 0, "gaps": 0, "parliaments": 0,
+             "house_days": 0, "agenda": 0}
     try:
         payload = client.get_json(OPEN_FOR_DISALLOWANCE, FEED, "frl-open-for-disallowance",
                                   archive=not dry)
@@ -303,6 +377,17 @@ def run(conn, client, today, tax=None, wl=None, log=print, dry=False, acts_watch
         _gap(conn, today, "handbook parliaments: {0}".format(exc))
         log("  [gap] handbook parliaments: {0}".format(str(exc)[:70]))
         stats["gaps"] += 1
+    try:
+        if not houselive:
+            raise _Skip()
+        stats["house_days"], stats["agenda"], g = house_agenda(conn, client, today, log=log, dry=dry)
+        stats["gaps"] += g
+    except _Skip:
+        pass
+    except Exception as exc:                              # noqa: BLE001 - a gap, never the run
+        _gap(conn, today, "HouseLive: {0}".format(exc))
+        log("  [gap] HouseLive: {0}".format(str(exc)[:120]))
+        stats["gaps"] += 1
     if not dry:
         if rows is not None:
             stamp_heartbeat(conn, today, "step heartbeat: tools/au_schedule.py ({0} open, {1} "
@@ -313,7 +398,10 @@ def run(conn, client, today, tax=None, wl=None, log=print, dry=False, acts_watch
 
 
 def make_client(raw_dir=None):
-    return HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"))
+    # Guarded (20 October 2026): robots.txt asked for HouseLive; the Register
+    # and the Handbook are documented APIs (robots_guard.DOCUMENTED_APIS).
+    from src.robots_guard import guard
+    return guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw")), FEED)
 
 
 def main():
@@ -328,9 +416,10 @@ def main():
     s = run(conn, make_client(args.raw_dir), args.date, dry=args.dry_run)
     print("au-schedule: {0} instrument(s) open for disallowance, {1} on our ground, {2} "
           "disallowance motion(s) on those; {3} sitting day(s) ahead read from their last "
-          "days; {4} Parliament(s) from the Handbook; {5} gap(s){6}".format(
+          "days; {4} Parliament(s) from the Handbook; {7} House sitting day(s) ahead and {8} line(s) "
+          "of House business from HouseLive; {5} gap(s){6}".format(
               s["open"], s["ours"], s["motions"], s["days"], s["parliaments"], s["gaps"],
-              " (dry run, nothing stored)" if args.dry_run else ""))
+              " (dry run, nothing stored)" if args.dry_run else "", s["house_days"], s["agenda"]))
     conn.close()
     return 3 if s["gaps"] else 0
 

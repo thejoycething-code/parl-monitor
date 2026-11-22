@@ -25,7 +25,10 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .brand{font-weight:900;font-size:19px;color:#20242a}
 .brand span{color:var(--blue)}
 .tag{font-size:11px;font-weight:700;letter-spacing:.14em;color:#9aa1a9}
-.nav{font-size:13.5px;margin-top:10px}
+/* "topnav", not "nav" (22 October 2026): the staff site's sidebar (tools/wrap_site.py)
+   styles .nav a as stacked flex rows, which turned this line into a list of
+   links between stray "|" lines. */
+.topnav{font-size:13.5px;margin-top:10px}
 .hero{padding:26px 0 6px}
 .kicker{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--blue-deep);margin-bottom:8px}
 .hero h1{font-size:34px;line-height:1.15;margin-bottom:10px}
@@ -38,6 +41,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .filters label{font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--blue-deep)}
 .filters select,.filters input[type=text]{margin-top:5px;padding:9px 10px;font:inherit;font-size:14.5px;
   border:1px solid var(--grey-300);border-radius:8px;background:#fff}
+.filters div[hidden]{display:none}
 .filters .check{flex-direction:row;align-items:center;gap:8px;min-width:120px;font-size:14px;padding-top:20px}
 .count{font-size:13px;color:#8a9097;margin:8px 0}
 .divcard{background:#fff;border:1px solid #eef0f3;border-radius:12px;box-shadow:0 1px 3px rgba(16,24,40,.08);
@@ -55,6 +59,9 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .reading{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;color:#4a5058;
   background:#f0f1f3;border:1px solid #e2e5e9;border-radius:4px;padding:2px 7px;margin-left:6px}
 .reading.ok{color:#fff;background:var(--blue-deep);border-color:var(--blue-deep)}
+.reading.auto{color:#7a4b00;background:#fff4dc;border-color:#e0b860}
+.wu{color:#1b6e3a;font-weight:600;font-size:12px}.wa{color:#a3262a;font-weight:600;font-size:12px}
+.verdict small{color:var(--muted, #666)}
 table.split{border-collapse:collapse;font-size:13px;margin-top:8px;width:100%}
 table.split th,table.split td{border-bottom:1px solid #f1f2f4;padding:4px 7px;text-align:left}
 table.split th{color:#20242a;font-weight:500}
@@ -83,10 +90,26 @@ table.mrec th{color:#20242a;font-weight:500}
 .notes{font-size:13px;color:#6c727a;border-left:3px solid #dfe3e8;padding-left:12px;margin:24px 0}
 .notes p{margin:4px 0}
 .more{margin:12px 0}
+/* The generic optional sections (23 October 2026: Chris, 'Move them onto the shared
+   template'; src/older_vote_pages.py): detail lines, member sections, region lists. */
+.xl{font-size:13px;margin-top:4px;color:#4a5058}
+.xl b{font-weight:500;color:#20242a}
+.msec{margin:22px 0 6px}
+.msec h3{font-size:16px;margin-bottom:4px}
+.msec .secnote{font-size:13px;color:#6c727a;margin:2px 0 6px}
+.msec .secnote.strong{color:#20242a;font-weight:600}
+ul.mlines{list-style:none;font-size:13.5px}
+ul.mlines li{border-bottom:1px solid #f1f2f4;padding:5px 0}
+ul.mlines .d{font-weight:600;margin-right:8px;white-space:nowrap;color:#20242a}
+.xtag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;border-radius:4px;padding:1px 6px;margin-left:6px;background:#f0f1f3;color:#4a5058}
+.xtag.good{background:#e4f4ea;color:#1b6e3a}.xtag.bad{background:#fbe6e6;color:#a3262a}.xtag.warn{background:#fff4dc;color:#7a4b00}
+.mlist{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin:8px 0 14px}
+.kindh{font-size:15px;margin:18px 0 4px}
 .more button{font:inherit;font-size:14px;padding:8px 14px;border:1px solid var(--grey-300);border-radius:8px;background:#fff;cursor:pointer}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 40px;font-size:12.5px;color:#9aa1a9}
 @media(max-width:560px){.hero h1{font-size:27px}}
 </style>
+<!--__MEMBER_CARD__-->
 </head>
 <body>
 <header><div class="wrap">
@@ -95,7 +118,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 40px;font
 </div></header>
 
 <div class="wrap">
-  <div class="nav"><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></div>
+  <div class="topnav"><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></div>
   <div id="sample"></div>
   <div class="hero">
     <div class="kicker" id="kicker"></div>
@@ -112,7 +135,9 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 40px;font
     <div><label for="fch">CHAMBER</label><select id="fch"><option value="">All</option></select></div>
     <div><label for="far">ISSUE AREA</label><select id="far"><option value="">All</option></select></div>
     <div><label for="fgr">PARTY OR GROUP</label><select id="fgr"><option value="">All</option></select></div>
-    <div class="check"><input type="checkbox" id="fw"><label for="fw" style="letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400">Watched only</label></div>
+    <div id="fre-box" hidden><label for="fre" id="fre-label">REGION</label><select id="fre"><option value="">All</option></select></div>
+    <div id="fvk-box" hidden><label for="fvk" id="fvk-label">KIND OF VOTE</label><select id="fvk"><option value="">All</option></select></div>
+    <div class="check" hidden><input type="checkbox" id="fw"><label for="fw" style="letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400">Watched only</label></div>
   </div>
 
   <div id="main"></div>
@@ -139,15 +164,24 @@ const pchip = (p) => /^#[0-9a-fA-F]{6}$/.test(COLOURS[p] || "") ? `<span class="
 const PORTRAITS = DATA.portraits || {};
 const initials = (n) => String(n || "").split(/[\s,]+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("");
 const PAGE = 40;
+// Optional generic data (23 October 2026, src/older_vote_pages.py; any country may carry it):
+// IDS member ids aligned with M (#m=<id>, and the old #member/<id> and #mdb-<id>);
+// REGIONS a filter value per member; KINDS [[value, filter label, record heading]].
+const IDS = (DATA.ids || []).map(String), REGIONS = DATA.regions || [], KINDS = DATA.vote_kinds || [];
+const XREFS = DATA.xrefs || [], SECTIONS = DATA.sections || [], MSEC = DATA.msec || {};
+const AB = DATA.ab_label || "abstentions";
 let shown = PAGE;
 
 // --- the head, from the data -------------------------------------------------
-document.title = `${DATA.name}: votes on our ground · CitizenGO`;
+// The name reads mid-sentence elsewhere ("How did the Scottish Parliament's…"); the tab title starts with a capital (24 October 2026).
+document.title = `${DATA.name.charAt(0).toUpperCase() + DATA.name.slice(1)}: votes on our ground · CitizenGO`;
 document.getElementById("tagline").textContent = `VOTING RECORDS · ${DATA.name.toUpperCase()}`;
 document.getElementById("kicker").textContent =
   `${DATA.name.toUpperCase()}${DATA.chambers.length ? " · " + DATA.chambers.join(", ").toUpperCase() : ""}`;
-document.getElementById("h1").textContent = `How did ${DATA.name}'s parliamentarians vote?`;
-document.getElementById("sub").innerHTML =
+document.getElementById("h1").textContent = DATA.heading || `How did ${DATA.name}'s parliamentarians vote?`;
+// A page's own heading and introduction (DATA.heading, DATA.intro: the older
+// editions' words, src/older_vote_pages.py, 23 October 2026), else the shared ones.
+document.getElementById("sub").innerHTML = DATA.intro ? `${esc(DATA.intro)} Positions are in the record's own words, from the parliamentary monitor's store as read on ${esc(fmtD(DATA.today))}.` :
   `The recorded votes on the issues we track, from the parliamentary monitor's store as read on
    ${esc(fmtD(DATA.today))}: the tally and the result as the chamber records them, how each party or
    group voted, and every member's position in the record's own words. Titles are verbatim, in the
@@ -157,15 +191,22 @@ if (DATA.sample) document.getElementById("sample").innerHTML =
 
 (function(){
   const r = DATA.readings, el = document.getElementById("signoff");
+  // A country kept with no vote on our ground (country_votes.KEEP_EMPTY):
+  // what the store holds and why none of it shows, instead of the sign-off line.
+  if (DATA.empty) { el.innerHTML = `<b>${esc(DATA.empty)}</b>`; return; }
   const conf = DATA.divisions.filter(d => d.reading.state === "confirmed").length;
   const awaiting = r.draft + r.unread;
-  el.innerHTML = conf
+  const auto = DATA.divisions.filter(d => d.v && d.v.auto).length;
+  const autoNote = auto ? ` <b>${auto} vote(s) carry an AUTOMATIC verdict</b>: which side was with CitizenGO, read
+       from our settled positions by rules or by the session judge, NOT signed off by a person. Each says so,
+       with its reason, and members' with-us / against-us marks on those votes are automatic too.` : "";
+  el.innerHTML = (conf
     ? `<b>${conf} of the ${DATA.divisions.length} votes below carry a confirmed reading</b>, shown with
-       who confirmed it and when. Every other vote is shown as the record only, with its reading
-       awaiting sign-off: this page labels no member for or against our side.`
-    : `<b>Readings awaiting sign-off. Nobody on this page is labelled.</b> None of the votes below has a
+       who confirmed it and when, and each member's recorded vote on them is marked with us or against us.
+       Every other vote is shown as the record only, with its reading awaiting sign-off.`
+    : `<b>Readings awaiting sign-off. Nobody on this page is labelled by a signed reading.</b> None of the votes below has a
        confirmed reading yet (${awaiting} reading(s) of ${esc(DATA.name)}'s votes await a named signer), so
-       this page shows what each member did and what was voted on, never which way it cut for CitizenGO.`;
+       this page shows what each member did and what was voted on; only an automatic verdict, labelled as such, says which way it cut for CitizenGO.`) + autoNote;
 })();
 
 // --- filters -------------------------------------------------------------------
@@ -179,6 +220,16 @@ fill("far", areas.map(a => [String(a), areaName(a)]));
 const groupCount = {};
 for (const d of DATA.divisions) for (const p of d.p) if (G[p[2]]) groupCount[p[2]] = (groupCount[p[2]]||0) + 1;
 fill("fgr", Object.keys(groupCount).map(Number).sort((a,b) => G[a].localeCompare(G[b])).map(g => [String(g), G[g]]));
+if (DATA.region_label) {
+  document.getElementById("fre-box").hidden = false;
+  document.getElementById("fre-label").textContent = DATA.region_label;
+  fill("fre", [...new Set(REGIONS.filter(Boolean))].sort((a,b) => a.localeCompare(b)).map(r => [r, r]));
+}
+if (KINDS.length) {
+  document.getElementById("fvk-box").hidden = false;
+  document.getElementById("fvk-label").textContent = DATA.vote_kind_label || "KIND OF VOTE";
+  fill("fvk", KINDS.map(k => [k[0], k[1]]));
+}
 const ml = document.getElementById("mlist");
 const mlabel = (m) => `${m[0]}${m[1] ? " (" + m[1] + ")" : ""}${m[3] ? ", " + m[3] : ""}`;
 M.forEach((m) => { const o = document.createElement("option"); o.value = mlabel(m); ml.appendChild(o); });
@@ -192,15 +243,36 @@ const tallyText = (d) => {
     return parts.length ? `No tally in the store; recorded positions counted: ${parts.join(", ")}` : "No tally in the store";
   }
   let t = `<b>${esc(L[0])} ${d.y ?? "?"}</b>, <b>${esc(L[1])} ${d.n ?? "?"}</b>`;
-  if (d.ab !== null) t += `, abstentions ${d.ab}`;
+  if (d.ab !== null && d.ab !== undefined) t += `, ${esc(AB)} ${d.ab}`;
+  for (const [lab, n] of (d.xt || [])) t += `, ${esc(lab)} ${n}`;
   return t;
 };
 const readingTag = (r) => r.state === "confirmed"
   ? `<span class="reading ok">READING CONFIRMED</span>`
-  : `<span class="reading">${r.state === "awaiting sign-off" ? "READING AWAITING SIGN-OFF" : r.state === "evidence only" ? "SIGNED AS EVIDENCE ONLY" : "NO READING DRAFTED"}</span>`;
-const readingLine = (r) => r.state !== "confirmed" ? "" :
+  : `<span class="reading">${r.state === "awaiting sign-off" ? "READING AWAITING SIGN-OFF" : r.state === "evidence only" ? "SIGNED AS EVIDENCE ONLY" : r.state === "no reading drafted" || !r.state ? "NO READING DRAFTED" : "READING: " + esc(String(r.state).toUpperCase())}</span>`;
+const readingLine = (r) => r.state !== "confirmed" ? (r.note ? `<div class="on">Reading ${esc(r.state)}: ${esc(r.note)}</div>` : "") :
   `<div class="on">CitizenGO's reading, confirmed by ${esc(r.by)}${r.on ? " on " + esc(fmtD(r.on)) : ""}: a ${esc(DATA.labels[0])}
    vote scores ${esc(r.yea)}, a ${esc(DATA.labels[1])} vote scores ${esc(r.nay)} (on a scale from -2 to 2).</div>`;
+
+const sideWord = (d) => d.v ? DATA.labels[d.v.s === "yes" ? 0 : 1] : "";
+const verdictTag = (d) => !d.v ? "" : d.v.auto
+  ? `<span class="reading auto">AUTOMATIC VERDICT, NOT SIGNED OFF</span>`
+  : "";
+const verdictLine = (d) => {
+  if (!d.v) return "";
+  const parties = (ix) => ix.map(g => esc(G[g])).join(", ");
+  const pl = (d.pw.length || d.pa.length) ? ` Party lines (derived from the roll call): with us ${d.pw.length ? parties(d.pw) : "none"}; against us ${d.pa.length ? parties(d.pa) : "none"}.` : "";
+  const head = d.v.auto
+    ? `Automatic verdict (${esc(d.v.basis)}${d.v.conf ? ", " + esc(d.v.conf) + " confidence" : ""}), not signed off: a ${esc(sideWord(d))} vote was with us.`
+    : `From the confirmed reading: a ${esc(sideWord(d))} vote was with us.`;
+  return `<div class="on verdict">${head} With us ${d.wu.length}, against us ${d.wa.length} (recorded votes).${pl}${d.v.auto && d.v.why ? `<br><small>${esc(d.v.why)}</small>` : ""}</div>`;
+};
+const markOf = (d, i) => !d.v ? "" : d.wu.includes(i) ? ` <span class="wu">with us${d.v.auto ? "*" : ""}</span>`
+  : d.wa.includes(i) ? ` <span class="wa">against us${d.v.auto ? "*" : ""}</span>` : "";
+
+// A division's detail lines (d.x: [label, text, url, on the member record]).
+const xLines = (d, memberOnly) => (d.x || []).filter(x => !memberOnly || x[3]).map(([lab, text, url]) =>
+  `<div class="xl"><b>${esc(lab)}:</b> ${url ? `<a href="${esc(url)}" rel="noopener">${esc(text)}</a>` : esc(text)}</div>`).join("");
 
 function splitTable(d) {
   const words = [], rows = {};
@@ -222,7 +294,9 @@ function splitTable(d) {
 
 function memberLists(d) {
   const by = {};
-  for (const p of d.p) (by[p[1]] = by[p[1]] || []).push(p);
+  const re = document.getElementById("fre").value;
+  for (const p of d.p) if (!re || REGIONS[p[0]] === re) (by[p[1]] = by[p[1]] || []).push(p);
+  if (re && !Object.keys(by).length) return `<div class="lobby">No member from ${esc(re)} on this vote.</div>`;
   return Object.entries(by).sort((a,b) => b[1].length - a[1].length).map(([w, ps]) =>
     `<div class="lobby"><b>${esc(W[w])} (${ps.length})</b>${ps.sort((a,b) => M[a[0]][0].localeCompare(M[b[0]][0])).map(p =>
       `<a href="#m=${p[0]}">${esc(M[p[0]][0])}</a> <small>(${esc(G[p[2]] || "?")})</small>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}`).join(", ")}</div>`).join("");
@@ -230,18 +304,21 @@ function memberLists(d) {
 
 function card(d, hl) {
   const chips = d.a.map(a => `<span class="chip">${esc(areaName(a))}</span>`).join("") +
-    (d.w ? `<span class="chip w">WATCHED</span>` : "") + (d.tier ? `<span class="chip">TIER ${d.tier}</span>` : "");
+    (d.tier ? `<span class="chip">TIER ${d.tier}</span>` : "") +
+    (d.xc || []).map(c => `<span class="chip">${esc(c)}</span>`).join("");
   const title = d.u ? `<a href="${esc(d.u)}"><i>${esc(d.t)}</i></a>` : `<i>${esc(d.t)}</i>`;
   const rb = d.rb.length
     ? `<div class="rebels">Against their group's majority (recorded votes, party at the vote): ${d.rb.map(i =>
         `<a href="#m=${i}">${esc(M[i][0])}</a>`).join(", ")}.</div>` : "";
   return `<div class="divcard${hl ? " hl" : ""}" id="v-${esc(d.k)}">
-    <div class="meta">${esc(fmtD(d.d))}${d.c ? " · " + esc(d.c) : ""} · ${chips}${readingTag(d.reading)}</div>
+    <div class="meta">${esc(fmtD(d.d))}${d.c ? " · " + esc(d.c) : ""} · ${chips}${readingTag(d.reading)}${verdictTag(d)}</div>
     <h3>${title}</h3>
     ${d.g && d.g !== d.t ? `<div class="on">On: <i>${esc(d.g)}</i></div>` : ""}
     ${d.tk ? `<div class="takeaway">${esc(d.tk)}</div>` : ""}
     <div class="tally">${tallyText(d)}${d.r ? `. Result: <b>${esc(d.r)}</b>` : ""}</div>
+    ${xLines(d, false)}
     ${readingLine(d.reading)}
+    ${verdictLine(d)}
     ${splitTable(d)}${rb}
     ${d.p.length ? `<details data-k="${esc(d.k)}"><summary>Every member's position (${d.p.length})</summary><div class="ml"></div></details>` : ""}
   </div>`;
@@ -253,42 +330,112 @@ function memberView(i) {
   const rows = [];
   for (const d of DATA.divisions) for (const p of d.p) if (p[0] === i) rows.push([d, p]);
   const against = rows.filter(([d]) => d.rb.includes(i)).length;
-  const meta = [m[1] ? `${pchip(m[1])}<b>${esc(m[1])}</b> (latest in the member list)` : "party not given by the source",
-    m[2] ? esc(m[2]) : "", m[3] ? esc(m[3]) : "",
-    m[4] === true ? "sitting" : m[4] === false ? "not on the current list" : "",
-    m[5] ? "named in a record, not matched to one listed member" : "",
-    m[6] ? esc(m[6]) : ""].filter(Boolean).join(" · ");
-  const pic = PORTRAITS[i];
-  const avatar = pic ? `<div class="avatar"><span>${esc(initials(m[0]))}</span><img src="${esc(pic[0])}" alt="" onerror="this.remove()"></div>` : "";
-  const credit = pic ? `<div class="credit">Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.</div>` : "";
-  return `<div class="mepcard"><div class="mephead">${avatar}<div><h2>${esc(m[0])}</h2><div class="mep-meta">${meta}</div></div></div>
-    <div class="mep-meta">${rows.length} position(s) on the votes listed here${against ? `; against their group's majority ${against} time(s)` : ""}.
-    <a href="#">Back to every vote</a></div>${credit}</div>
-    <table class="mrec"><tr><th>Date</th><th>Position</th><th>Party at the vote</th><th>Vote</th></tr>
-    ${rows.map(([d,p]) => `<tr><td>${esc(fmtD(d.d))}</td><td><b>${esc(W[p[1]])}</b>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}${d.rb.includes(i) ? ' <small>(against group majority)</small>' : ""}</td>
+  const wu = rows.filter(([d]) => d.v && d.wu.includes(i)), wa = rows.filter(([d]) => d.v && d.wa.includes(i));
+  const autoN = [...wu, ...wa].filter(([d]) => d.v.auto).length;
+  // The UK's member card (src/member_cards.py, templates/member-card.html).
+  const pic = PORTRAITS[i], c = (DATA.cards || {})[String(i)] || {};
+  const own = DATA.divisions.filter(d => !m[2] || !d.c || d.c === m[2]);
+  const ABSENT = /absent|did not vote|not voting|no vote|no position|ausente|abwesend|nicht abgestimmt|n'a pas|non votant|nie g|nem szavazott|odsotn|nehlasoval|niet gestemd|non ha votato|pair/i;
+  const took = rows.filter(([d, p]) => !DERIVED.has(p[3]) && !ABSENT.test(W[p[1]])).length;
+  const photo = pic ? pic[0] : c.ph;
+  const card = memberCard({
+    name: m[0], style: c.st, photo, party: m[1], colour: COLOURS[m[1]], seat: m[3], chamber: m[2],
+    since: m[6] || "", status: c.stt || (m[4] === false ? "not on the current list" : (m[5] ? "named in a record, not matched to a listed member" : "")),
+    interests: c.int, committees: c.com, groups: c.grp, contact: c.ct,
+    took: [took, own.length], good: wu.length, bad: wa.length, auto: autoN > 0, rebels: against,
+    fca: c.fca, fcaUrl: c.fcau, profile: c.pf, back: "#", spoke: c.sp, post: c.pst,
+    lines: (c.ln || []).map(([lab, text, url]) => `${esc(lab)}${text ? " " : ""}${url ? `<a href="${esc(url)}" rel="noopener">${esc(text || url)}</a>` : esc(text || "")}`),
+    credit: pic ? `Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.` : (c.ph && c.phc ? `Photo: ${esc(c.phc)} (<a href="/photo-credits.html">credits</a>).` : (c.ph && DATA.photo_credit && DATA.photo_credit.credit ? `Photo: ${esc(DATA.photo_credit.credit)} (<a href="/photo-credits.html">credits</a>).` : ""))});
+  const table = (rs) => `<table class="mrec"><tr><th>Date</th><th>Position</th><th>Party at the vote</th><th>Vote</th></tr>
+    ${rs.map(([d,p]) => `<tr><td>${esc(fmtD(d.d))}</td><td><b>${esc(W[p[1]])}</b>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}${d.rb.includes(i) ? ' <small>(against group majority)</small>' : ""}${markOf(d, i)}</td>
       <td>${esc(G[p[2]] || "not known")} <small>(${esc(B[p[3]])})</small></td>
-      <td><a href="#v=${encodeURIComponent(d.k)}"><i>${esc(d.t.length > 160 ? d.t.slice(0,159) + "..." : d.t)}</i></a> ${readingTag(d.reading)}</td></tr>`).join("")}
+      <td><a href="#v=${encodeURIComponent(d.k)}"><i>${esc(d.t.length > 160 ? d.t.slice(0,159) + "..." : d.t)}</i></a> ${readingTag(d.reading)}${(d.xc || []).map(x => ` <span class="chip">${esc(x)}</span>`).join("")}${xLines(d, true)}</td></tr>`).join("")}
     </table>`;
+  // Votes kept apart by kind (DATA.vote_kinds: Ireland's committee divisions), each under its heading.
+  const record = KINDS.length
+    ? KINDS.map(k => { const rs = rows.filter(([d]) => (d.vk || KINDS[0][0]) === k[0]);
+        return `<h3 class="kindh">${esc(k[2] || k[1])}: ${rs.length}</h3>${rs.length ? table(rs) : '<p class="meta">None.</p>'}`; }).join("")
+    : table(rows);
+  return `${card}${autoN ? `<p class="meta">* ${autoN} of the good and bad votes rest on AUTOMATIC verdicts from our settled positions, not signed off.</p>` : ""}
+    ${memberSections(i, true)}${record}${memberSections(i, false)}`;
+}
+
+// --- member sections (DATA.sections, DATA.msec; any country may carry them) -------------
+// A definition {id, h, note, empty, empty_ch: {chamber: text}, before, count, strong};
+// a member's entry {n, h, note, link, link_text, items: [{d, t, u, s, b, tg: [[text, class]], r}]}
+// (r: an index into DATA.xrefs, whose fields the item's own override).
+function sectionItem(it) {
+  if (it.r !== undefined && it.r !== null) it = {...XREFS[it.r], ...it};
+  const text = it.u ? `<a href="${esc(it.u)}" rel="noopener">${esc(it.t || it.u)}</a>` : esc(it.t || "");
+  return `<li>${it.d ? `<span class="d">${esc(fmtD(it.d))}</span>` : ""}${it.b ? `<b>${esc(it.b)}</b>${it.t ? ": " : ""}` : ""}${text}${
+    (it.tg || []).map(([t, c]) => `<span class="xtag ${esc(c || "")}">${esc(t)}</span>`).join("")}${it.s ? `<br><small>${esc(it.s)}</small>` : ""}</li>`;
+}
+function memberSections(i, before) {
+  const mine = MSEC[String(i)] || {}, m = M[i];
+  return SECTIONS.filter(s => !!s.before === before).map(s => {
+    const e = mine[s.id];
+    if (!e && s.empty === null) return "";
+    const n = e ? (e.n ?? (e.items || []).length) : 0;
+    const head = e && e.h ? e.h : (s.count === false ? s.h : `${s.h}: ${n}`);
+    const items = (e && e.items) || [];
+    const SHOW = 12;
+    const list = items.length ? `<ul class="mlines">${items.slice(0, SHOW).map(sectionItem).join("")}</ul>${items.length > SHOW
+      ? `<details><summary>${items.length - SHOW} more</summary><ul class="mlines">${items.slice(SHOW).map(sectionItem).join("")}</ul></details>` : ""}` : "";
+    const empty = (s.empty_ch && s.empty_ch[m[2]]) || s.empty || "";
+    // A "strong" section note (the US financial disclosure notice) prints first, always.
+    const notes = [s.strong && s.note ? `<p class="secnote strong">${esc(s.note)}</p>` : "",
+      (e && e.note) || (!s.strong && s.note) ? `<p class="secnote">${esc((e && e.note) || s.note)}${e && e.link ? ` <a href="${esc(e.link)}" rel="noopener">${esc(e.link_text || "Source")}</a>.` : ""}</p>` : ""].join("");
+    return `<div class="msec" id="sec-${esc(s.id)}"><h3>${esc(head)}</h3>${notes}
+      ${list || (e ? "" : `<p class="secnote">${esc(empty)}</p>`)}</div>`;
+  }).join("");
 }
 
 // --- the list ---------------------------------------------------------------------------
 function filtered() {
   const ch = document.getElementById("fch").value, ar = document.getElementById("far").value;
   const gr = document.getElementById("fgr").value, w = document.getElementById("fw").checked;
+  const vk = document.getElementById("fvk").value, re = document.getElementById("fre").value;
   const q = norm(document.getElementById("fq").value).trim();
   return DATA.divisions.filter(d => (!ch || d.c === ch) && (!ar || d.a.includes(+ar)) && (!w || d.w)
+    && (!vk || (d.vk || (KINDS[0] || [""])[0]) === vk) && (!re || d.p.some(p => REGIONS[p[0]] === re))
     && (!gr || d.p.some(p => p[2] === +gr)) && (!q || norm(d.t + " " + (d.g || "")).includes(q)));
+}
+
+// A member by index ("#m=12") or by name ("#m=Paula Simons", the links the
+// 5CA pages make: src/ca_5ca_issues.py, 22 October 2026). A name matches
+// whatever its order ("Simons, Paula") and accents; a name two members
+// share opens neither.
+// Canada's own words and Canadian spelling in the notes (22 October 2026).
+const CA = DATA.cc === "ca";
+const nameKey = (s) => norm(s).split(/[^a-z0-9]+/).filter(Boolean).sort().join(" ");
+function memberAt(v) {
+  // A bare number is an index (the page's own links); else a member id (DATA.ids:
+  // a numeric id, Germany's, opens by #mdb-<id>).
+  if (/^\d+$/.test(v)) return M[+v] ? +v : -1;
+  if (IDS.includes(v)) return IDS.indexOf(v);
+  const k = nameKey(v), hits = [];
+  M.forEach((m, i) => { if (nameKey(m[0]) === k) hits.push(i); });
+  const now = hits.filter(i => M[i][4] !== false);
+  return now.length === 1 ? now[0] : hits.length === 1 ? hits[0] : -1;
 }
 
 function render() {
   const main = document.getElementById("main");
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h.startsWith("m=") && M[+h.slice(2)]) { main.innerHTML = memberView(+h.slice(2)); window.scrollTo(0, 0); return; }
+  // The old pages' addresses still open a member (#member/<id>: the US, Ireland and
+  // Australia; #mdb-<id>: Germany), so links made before 23 October 2026 keep working.
+  const legacy = h.match(/^(?:member\/|mdb-)(.+)$/);
+  const mi = h.startsWith("m=") ? memberAt(h.slice(2)) : legacy ? IDS.indexOf(legacy[1]) : -1;
+  if (mi >= 0) { main.innerHTML = memberView(mi); window.scrollTo(0, 0); return; }
   let hl = h.startsWith("v=") ? h.slice(2) : null;
   const list = filtered();
   let n = shown;
   if (hl) { const at = list.findIndex(d => d.k === hl); if (at >= n) n = at + 1; }
-  const head = `<div class="count">${list.length} of ${DATA.divisions.length} vote(s) shown${DATA.total > DATA.shown ? `; the latest ${DATA.shown} of ${DATA.total} votes on our ground are listed (earlier ones are in the store and the weekly editions)` : ""}.</div>`;
+  const re = document.getElementById("fre").value, grv = document.getElementById("fgr").value;
+  const inRegion = re ? M.map((m, i) => [m, i]).filter(([m, i]) => REGIONS[i] === re && m[4] !== false && (!grv || m[1] === G[+grv])) : [];
+  const regionList = re ? `<h3 class="kindh">Members, ${esc(re)}: ${inRegion.length}</h3><div class="mlist">${inRegion.map(([m, i]) =>
+    `<span><a href="#m=${i}">${esc(m[0])}</a> <small>${esc([m[1], m[2], m[3]].filter(Boolean).join(" · "))}</small></span>`).join("")}</div>` : "";
+  const head = regionList + `<div class="count">${list.length} of ${DATA.divisions.length} vote(s) shown${DATA.total > DATA.shown ? `; the latest ${DATA.shown} of ${DATA.total} votes on our ground are listed (earlier ones are in the store and the weekly editions)` : ""}.</div>`;
   main.innerHTML = head + list.slice(0, n).map(d => card(d, d.k === hl)).join("") +
     (list.length > n ? `<div class="more"><button id="more">Show ${Math.min(PAGE, list.length - n)} more</button></div>` : "");
   const more = document.getElementById("more");
@@ -300,10 +447,22 @@ function render() {
   if (hl) { const el = document.getElementById("v-" + hl); if (el) el.scrollIntoView(); }
 }
 
-for (const id of ["fch", "far", "fgr", "fw"]) document.getElementById(id).addEventListener("change", () => { shown = PAGE; render(); });
+for (const id of ["fch", "far", "fgr", "fw", "fre", "fvk"]) document.getElementById(id).addEventListener("change", () => { shown = PAGE; render(); });
 document.getElementById("fq").addEventListener("input", () => { shown = PAGE; render(); });
 document.getElementById("fm").addEventListener("change", (e) => {
   const at = M.findIndex(m => mlabel(m) === e.target.value);
+  if (at >= 0) location.hash = "m=" + at;
+});
+// Enter picks the first member the text matches, as the UK's MP search does
+// (22 October 2026: Enter did nothing until a suggestion was clicked).
+document.getElementById("fm").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter") return;
+  e.preventDefault();
+  const v = norm(e.target.value).trim();
+  if (!v) return;
+  let at = M.findIndex(m => norm(mlabel(m)) === v);
+  if (at < 0) at = M.findIndex(m => m[4] !== false && norm(mlabel(m)).includes(v));
+  if (at < 0) at = M.findIndex(m => norm(mlabel(m)).includes(v));
   if (at >= 0) location.hash = "m=" + at;
 });
 window.addEventListener("hashchange", render);
@@ -314,14 +473,17 @@ document.getElementById("notes").innerHTML = [
   `<p><b>Party:</b> ${esc(DATA.party_note)}</p>`,
   DATA.store_note ? `<p><b>The record:</b> ${esc(DATA.store_note)}</p>` : "",
   DATA.service_note ? `<p><b>Service:</b> ${esc(DATA.service_note.replace(/^Service: /, ""))}</p>` : "",
-  `<p><b>Against their group's majority</b> counts recorded Yes and No votes only, where the party is the party at the vote, in groups of three or more. Members with no group line to break (no group, non-attached, independents, mixed groups) are never counted; nor are positions DERIVED from a group's vote (X5) or parties shown as listed (X6).</p>`,
-  `<p><b>No verdicts.</b> Which way a vote cut for CitizenGO is a judgement a named person signs (the 5CA stance file). Until then a vote shows its reading as awaiting sign-off, and no page places anyone.</p>`,
+  `<p><b>Against their group's majority</b> counts recorded ${CA ? "Yea and Nay" : "Yes and No"} votes only, where the party is the party at the vote, in groups of three or more. Members with no group line to break (no group, non-attached, independents, mixed groups) are never counted; nor are positions DERIVED from a group's vote (X5) or parties shown as listed (X6).</p>`,
+  `<p><b>Verdicts.</b> Which way a vote cut for CitizenGO is a ${CA ? "judgment" : "judgement"} a named person signs (the 5CA stance file). Where none is signed, a vote may carry an <b>automatic verdict</b>: read from CitizenGO's settled positions (one per issue area, quoted from our own documents) by fixed rules or by the session judge, and never signed off. It is labelled wherever it shows, with its reason; a vote neither signed nor automatically read shows the record only. With-us and against-us marks count recorded ${CA ? "Yea and Nay" : "Yes and No"} votes only.</p>`,
+  ...(DATA.extra_notes || []).map(([lab, text]) => `<p><b>${esc(lab)}.</b> ${esc(text)}</p>`),
   DATA.attribution ? `<p><b>Source attribution:</b> ${esc(DATA.attribution)}.</p>` : "",
   DATA.portrait_credit ? `<p><b>Portraits:</b> ${esc(DATA.portrait_credit)}${DATA.portrait_terms ? ` (<a href="${esc(DATA.portrait_terms)}">terms</a>)` : ""}. Thumbnails of the parliament's official photos, kept on this site, never linked from the parliament's own servers.</p>` : "",
+  // The devolved chambers' photos (src/member_photos.py; 23 October 2026: Chris, 'Find me profile images for MLAs, MSs and MSPs').
+  DATA.photo_credit ? `<p><b>Photos:</b> ${DATA.photo_credit.credit ? `${esc(DATA.photo_credit.credit)}${DATA.photo_credit.terms ? ` (<a href="${esc(DATA.photo_credit.terms)}">terms</a>)` : ""}. ` : ""}${DATA.photo_credit.own ? "Where the parliament's own portrait is not available, a photo from Wikimedia Commons under its own free licence, credited on the card. " : ""}Thumbnails kept on this site, never linked from the source's servers; every credit is on the <a href="/photo-credits.html">photo credits</a> page.</p>` : "",
   Object.keys(COLOURS).length ? `<p><b>Party colours</b> are the colour chips Wikidata records for each party or group; party logos are not shown (they are trademarks).</p>` : "",
 ].join("");
 document.getElementById("footer").textContent =
-  `Built from ${DATA.name}'s parliamentary records in the CitizenGO parliamentary monitor's store, read ${fmtD(DATA.today)}. Prepared for coalition partners: please do not circulate beyond your organisation.`;
+  `Built from ${DATA.name}'s parliamentary records in the CitizenGO parliamentary monitor's store, read ${fmtD(DATA.today)}. Prepared for coalition partners: please do not circulate beyond your ${CA ? "organization" : "organisation"}.`;
 
 render();
 </script>

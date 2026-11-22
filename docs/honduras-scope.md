@@ -493,3 +493,19 @@ countries".
 ## Daily sweep of new items (built 11 October 2026, branch `gaps-day-sweep`)
 
 Phase list: **done**. A same-day alert for new items on our ground, a step of the daily vote-briefs job (`jobs/vote-briefs-daily.sh`, one DM to Chris), read through the Latam alerts' own reader and rule (`src/latam.py`, `tools/latam_alerts.py`: watched, or tier 1 with the minimum evidence) and de-duplicated against `data/latam-alerts/hn.json` both ways, so nothing is sent twice with the alert step after the weekly collection (`src/country_day_sweep.py`, `src/day_sweep_sources.py`). Read every daily run: press releases, the four stages' newest files, the newest sessions (agendas of at most four) and La Gaceta's month. See docs/mac-mini.md, "Daily sweep of new items for the new countries", and `docs/day-sweep-samples/`.
+
+## Secondary legislation and roll calls: re-measured 20 October 2026 (branch `gaps-latam`)
+
+- **La Gaceta, not built.** The listing's sumario (hn_gazette) names each
+  instrument's issuer, type and number ("PODER EJECUTIVO | Decreto Ejecutivo
+  Número 027-2026", "SAG | Acuerdo No. SAG-399-2026") but no subject: 38
+  instruments in October's 12 issues, none classifiable. The PDFs are
+  allowed (Joomla's default robots.txt) and carry a text layer, but run to 28
+  MB an issue (37,270: 4 MB, 40 pages; the first fetch took over two
+  minutes). Reading each instrument's heading from the PDF is the phase 2
+  option; until then src/secondary_leg.GAPS says why.
+- **Roll calls: still none.** `/api/matizzo/dashboard?anio=2026` reports
+  `totalVotaciones: 0` in every month against 361 sessions; every agenda item
+  of plenary session 175 has `resultado: null`; no actas or Diario de
+  Debates are published. portalunico.iaip.gob.hn answers 403 to our UA.
+  Tallies appear only in press releases.

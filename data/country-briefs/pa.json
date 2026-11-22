@@ -14,13 +14,14 @@
  "pa-que-establece-el-marco-regulatorio-de-las-activi-ficha-7936": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-11-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8add5eb506027c68ed3e1293c511b0ba7df0ce3906d777ffc2fc6231d4a7c414",
+  "content": "065c2023adc799ac42f35bb34a8d0e88ef91e7132b745ceaf4940f01d94c53b1",
   "generated": "2026-10-10",
   "key": "Ficha 7936",
   "ready": false,
-  "sha": "10539a84112b5fb93d748a572f9228d672073ab19be97803a31a9bfaebf064e4",
+  "sha": "b28bd9b55c3609845aff376fc253383333853af8a5960c9e06a3a2ee957a751d",
   "title": "QUE ESTABLECE EL MARCO REGULATORIO DE LAS ACTIVIDADES RELACIONADAS CON LA OBTENCION Y UTILIZACION CLINICA CON FINES TERAPEUTICOS DE COMPONENTES ANATOMICOS"
  },
  "pa-que-modifica-el-articulo-211-del-codigo-penal-y-ficha-8466": {

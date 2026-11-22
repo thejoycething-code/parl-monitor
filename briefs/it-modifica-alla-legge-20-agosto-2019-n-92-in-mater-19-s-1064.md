@@ -33,15 +33,15 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: Modifica alla legge 20 agosto 2019, n. 92, in materia di introduzione dell'educazione all'emotività, all'affettività e alla sessualità nell'ambito dell'insegnamento trasversale dell'educazione civica. Who: Regione Toscana. The decision lies with the Senato della Repubblica. Where it stands: esame in comm. (last recorded event: 2026-07-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Modifica alla legge 20 agosto 2019, n. 92, in materia di introduzione dell'educazione all'emotività, all'affettività e alla sessualità nell'ambito dell'insegnamento trasversale dell'educazione civica. Who: Regione Toscana. The decision lies with the Senato della Repubblica. Where it stands: esame in comm. (last recorded event: 2024-03-07). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Modifica alla legge 20 agosto 2019, n. 92, in materia di introduzione dell'educazione all'emotività, all'affettività e alla sessualità nell'ambito dell'insegnamento trasversale dell'educazione civica (19/S.1064)
 - Who: Regione Toscana; Senato della Repubblica
-- Stage: esame in comm. (2026-07-21)
+- Stage: esame in comm. (2024-03-07)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Senato della Repubblica: FdI 64, PD-IDP 38, LSP-PSd'Az 29, M5S 26, FI-BP-PPE 22, Misto 9, Aut (SVP-PATT, Cb) 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 8, IV-CR 8.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Senato della Repubblica: PD-IDP 241, FI-BP-PPE 197, ? 154, LSP-PSd'Az 101, M5S 98, Misto 78, FdI 71, Aut (SVP-PATT, Cb) 26, IV-CR 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 7.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,13 +90,13 @@ All members of the Senato della Repubblica (parlamentari).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Senato della Repubblica: FdI 64, PD-IDP 38, LSP-PSd'Az 29, M5S 26, FI-BP-PPE 22, Misto 9, Aut (SVP-PATT, Cb) 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 8, IV-CR 8.
+1. **Vote arithmetic:** seats in the Senato della Repubblica: PD-IDP 241, FI-BP-PPE 197, ? 154, LSP-PSd'Az 101, M5S 98, Misto 78, FdI 71, Aut (SVP-PATT, Cb) 26, IV-CR 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 7.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-07-21: Modifica alla legge 20 agosto 2019, n. 92, in materia di introduzione dell'educazione all'emotività, all'affettività..., stage 'esame in comm.'.
+2024-03-07: Modifica alla legge 20 agosto 2019, n. 92, in materia di introduzione dell'educazione all'emotività, all'affettività..., stage 'esame in comm.'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,8 +161,8 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the IT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `19/S.1064`, https://www.senato.it/leg/19/BGT/Schede/Ddliter/53577.htm, areas 5 (sex-based rights).
-- Store takeaway: Ordinary bill 19/S.1064 in the Senato; presented by Regione Toscana; status changed on 21 July 2026
-- Key dates: introduced 2024-03-07; last recorded event 2026-07-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Ordinary bill 19/S.1064 in the Senato; presented by Regione Toscana
+- Key dates: introduced 2024-03-07; last recorded event 2024-03-07; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `19/S.1064`. Add a `bill_directions` line (direction with/against, why) to config/it_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc it --confirm-direction 19/S.1064 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -173,3 +173,7 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-19 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

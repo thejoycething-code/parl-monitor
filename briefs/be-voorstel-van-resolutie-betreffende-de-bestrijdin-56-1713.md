@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat. Who: [CAMPAIGNER: who brought it]. The decision lies with the Kamer van volksvertegenwoordigers. Where it stands: PENDANT CHAMBRE (last recorded event: 2026-09-01). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat. Who: [CAMPAIGNER: who brought it]. The decision lies with the Kamer. Where it stands: PENDANT CHAMBRE (last recorded event: 2026-09-01). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 27 with us, 102 against, 21 undecided or with no record (Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat. (56/1713)
-- Who: [CAMPAIGNER: who brought it]; Kamer van volksvertegenwoordigers
+- Who: [CAMPAIGNER: who brought it]; Kamer
 - Stage: PENDANT CHAMBRE (2026-09-01)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Kamer: N-VA 23, VB 20, MR 18, PS 16, PVDA-PTB 15, Les Engagés 15, Vooruit 13, cd&v 11, Ecolo-Groen 9, Anders. 8, INDEP 1, DéFI 1.
+- 5CA summary: 27 with us, 102 against, 21 undecided or with no record (Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 Method:
 1. emails to the Kamerleden during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Kamer van volksvertegenwoordigers and a PDF of the total for every member
+3. a photographed handover at the Kamer and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Kamer van volksvertegenwoordigers on 2026-11-04. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Kamer on 2026-11-04. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own Kamerleden in the week before 2026-11-04. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Kamer van volksvertegenwoordigers. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Kamer. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-04. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Kamer van volksvertegenwoordigers on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Kamer on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,7 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Kamer van volksvertegenwoordigers (Kamerleden).
+All members of the Kamer (Kamerleden).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 63; allies (++): 13; firm opponents (--): 74, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Kamer van volksvertegenwoordigers (Kamerleden).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Kamer: N-VA 23, VB 20, MR 18, PS 16, PVDA-PTB 15, Les Engagés 15, Vooruit 13, cd&v 11, Ecolo-Groen 9, Anders. 8, INDEP 1, DéFI 1.
+1. **Vote arithmetic:** 27 with us, 102 against, 21 undecided or with no record (Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -133,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Kamer van volksvertegenwoordigers in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Kamer in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Kamer): ++ x13  + x14  0 x21  - x28  -- x74. Targets (Y): 63. The sheet is beside this file: be-voorstel-van-resolutie-betreffende-de-bestrijdin-56-1713-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,6 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `56/1713` = with is a DRAFT (Resolution on combating the persecution of Christians worldwide (christenvervolging / christianophobie). A text CitizenGO would SUPPORT.). Confirm with `python3 tools/country_5ca.py --cc be --confirm-direction 56/1713 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: kamer religious freedom, from CONFIRMED readings only. Readings for area 8: 1 signed, 2 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Belgian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -175,3 +177,6 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

@@ -64,6 +64,8 @@ class FakeClient:
         ("pallast-p/pub/document?ref=", "stmk-detail.html"),
         ("internetltgbeilagen/Start.jsp", "@ooe-start"),
         ("InternetLtgBeilagenSuche.jsp", "ooe-search.html"),
+        ("nummer=1454&", "ooe-detail-law.html"),                     # a decided bill
+        ("nummer=1393&", "ooe-detail-law.html"),                     # stored, decided since
         ("InternetLtgBeilagenAnzeige", "ooe-detail-motion.html"),
         ("committees=G", "@wien-gr"),                                 # the Gemeinderat
         ("infodat/suchergebnisse", "wien-list.html"),
@@ -72,6 +74,7 @@ class FakeClient:
         ("ReadViewEntries&RestrictToCategory", "vbg-period.xml"),
         ("?OpenDocument", "vbg-detail.html"),
         ("VorlZahl_GPXXIII.xsp", "bgld-list.html"),
+        ("gesetzentwuerfe-in-begutachtung/", "tir-begutachtung.html"),
         ("data.bka.gv.at/ris", "ris-landesrecht.json"),
     )
 
@@ -350,14 +353,33 @@ class Pull(unittest.TestCase):
         self.assertIn("55 pages in the window; the first 40 were read", gaps[0])
 
     def test_robots_disallow_is_honoured_and_is_a_gap(self):
+        from unittest import mock
+        from src import ris_ogd
         conn = fresh_db()
         client = FakeClient(robots={"data.bka.gv.at": "User-agent: *\nDisallow: /\n"})
-        (seen, _, gaps), _ = self.run_land(conn, "ris", client)
+        # Inside RIS's hours (src/ris_ogd.py), so robots.txt is what refuses.
+        with mock.patch.object(ris_ogd, "refusal", lambda now=None, env=None: None):
+            (seen, _, gaps), _ = self.run_land(conn, "ris", client)
         self.assertEqual(seen, 0)
         self.assertEqual(client.fetched, [])                 # never asked
         self.assertIn("robots.txt disallows", gaps[0])
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps WHERE feed='at-landtage'"
                                       ).fetchone()[0], 1)
+
+    def test_ris_outside_its_hours_is_a_gap_and_never_asked(self):
+        # 23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies.
+        import datetime
+        from src import ris_ogd
+        friday_evening = datetime.datetime(2026, 10, 23, 16, 29, tzinfo=datetime.timezone.utc)
+        conn = fresh_db()
+        client = FakeClient()
+        from unittest import mock
+        real = ris_ogd.refusal
+        with mock.patch.object(ris_ogd, "refusal", lambda now=None, env=None: real(friday_evening, {})):
+            (seen, _, gaps), _ = self.run_land(conn, "ris", client)
+        self.assertEqual(seen, 0)
+        self.assertEqual(client.fetched, [])
+        self.assertIn("outside the RIS window", gaps[0])
 
     def test_wien_disallowed_paths_are_never_used(self):
         rules = "User-agent: *\nDisallow: /infodat/ergli\nDisallow: /infodat/sukri\n"
@@ -402,7 +424,7 @@ class Pull(unittest.TestCase):
     def test_watchlist_file_section_is_well_formed(self):
         wl = atl_store.watchlist()
         for key, (areas, why) in wl.items():
-            self.assertRegex(key, r"^(wien|wien-gr|noe|ooe|stmk|sbg|vbg|bgld|ris)/")
+            self.assertRegex(key, r"^(wien|wien-gr|noe|ooe|stmk|tir-beg|sbg|vbg|bgld|ris)/")
             self.assertTrue(areas and why)
 
 
@@ -424,7 +446,7 @@ class Schema(unittest.TestCase):
         self.assertEqual(set(atl_store.READ) | set(atl_store.BLOCKED),
                          {c for c, _, _ in atl_store.LANDTAGE + atl_store.OTHER_BODIES})
         self.assertEqual(set(atl_store.READ) - {c for c, _, _ in atl_store.LANDTAGE},
-                         {"wien-gr"})
+                         {"wien-gr", "tir-beg"})
         self.assertEqual(atl_store.LANDTAG["wien-gr"], "Wien, Gemeinderat")
         self.assertEqual(set(atl_store.READ), set(atl.READERS) - {"ris"})
 
@@ -462,8 +484,11 @@ class Edition(unittest.TestCase):
         self.assertIn("das Kopftuchverbot bis 14 Jahre an allen", text)
         self.assertIn("Wiener Landtag: question (Mündliche Anfrage)", text)
         self.assertIn("dealt with at the sitting of 22 September 2026", text)
-        # Steiermark's decision with its Klubs, in the Landtag's words.
-        self.assertIn("Recorded decision: “Der Beschluss wurde einstimmig", text)
+        # Steiermark's decision with its Klubs, in the Landtag's words, shown once
+        # as a Land vote (phase 2), not again as a document.
+        self.assertIn("Result as recorded: “Der Beschluss wurde einstimmig", text)
+        self.assertNotIn("Recorded decision: “Der Beschluss wurde einstimmig", text)
+        self.assertEqual(text.count("*Planungssicherheit statt Behördenwillkür"), 1)
         # Not a quiet week: the Landtage had items though the Nationalrat had none.
         self.assertNotIn("A quiet week", text)
 
@@ -511,6 +536,245 @@ class Edition(unittest.TestCase):
 
     def test_a_country_without_the_hook_is_unchanged(self):
         self.assertIsNone(ce.adapter("it").extra_sections)
+
+
+class LandVotes(unittest.TestCase):
+    """Phase 2 (28 October 2026): every Oberösterreich and Steiermark decision,
+    by Klub, into atl_votes; never a member position."""
+
+    def setUp(self):
+        # The fixtures' runs are dated 12 October, before phase 2 began; the
+        # one-off catch-up of pages read before then is tested on its own.
+        self._since = atl.VOTES_SINCE
+        atl.VOTES_SINCE = "2026-01-01"
+
+    def tearDown(self):
+        atl.VOTES_SINCE = self._since
+
+    def test_two_decisions_at_one_sitting_keep_two_rows(self):
+        conn = fresh_db()
+        page = ("<p>09.07.2026 Antrag abgelehnt - mehrstimmig - Dafür: GRÜNE / Dagegen: ÖVP, FPÖ "
+                "09.07.2026 Antrag angenommen - einstimmig Impressum</p>")
+        atl.store_votes(conn, "ooe", "ooe/XXIX/1/2026", "u", atl.parse_ooe_votes(page), TODAY)
+        got = [tuple(r) for r in conn.execute("SELECT vote_key, result FROM atl_votes "
+                                              "ORDER BY vote_key")]
+        self.assertEqual(got, [("ooe/XXIX/1/2026@2026-07-09", "rejected"),
+                               ("ooe/XXIX/1/2026@2026-07-09#2", "adopted")])
+
+    def test_a_store_read_before_phase_2_catches_up_once(self):
+        atl.VOTES_SINCE = self._since
+        conn = fresh_db()
+        ins = ("INSERT INTO atl_items (item_key, land, source, kind, status, url, first_seen, "
+               "detail_read, areas) VALUES (?, 'stmk', 'landtag', 'decision', ?, ?, ?, ?, '[2]')")
+        conn.execute(ins, ("stmk/XIX/1/6", "Landtagsbeschluss Nr. 1", "https://x/1", "2025-01-01",
+                           "2026-10-12"))
+        conn.execute(ins, ("stmk/XIX/2/6", "Landtagsbeschluss Nr. 2", "https://x/2", "2025-01-01",
+                           "2026-10-29"))
+        due = atl.due_details(conn, "stmk", [], "2026-11-02")
+        self.assertEqual(due, [("stmk/XIX/1/6", "https://x/1")])
+        # Once it has a vote, it is not read again.
+        atl.store_votes(conn, "stmk", "stmk/XIX/1/6", "https://x/1",
+                        [{"date": "2026-01-01", "result": "adopted", "unanimous": 1, "for": [],
+                          "against": [], "recorded": "x"}], "2026-11-02")
+        self.assertEqual(atl.due_details(conn, "stmk", [], "2026-11-02"), [])
+
+    def test_a_backlog_past_the_cap_rotates(self):
+        conn = fresh_db()
+        n = atl.MAX_VOTE_DETAILS + 10
+        for i in range(n):
+            conn.execute("INSERT INTO atl_items (item_key, land, source, kind, url, first_seen, "
+                         "detail_read, areas) VALUES (?, 'ooe', 'landtag', 'motion', ?, ?, ?, '[]')",
+                         ("ooe/XXIX/{0}/2026".format(100 + i), "https://x/{0}".format(i),
+                          "2026-10-01", "2026-10-05"))
+        first = atl.due_details(conn, "ooe", [], TODAY)
+        for key, _ in first:
+            conn.execute("UPDATE atl_items SET detail_read=? WHERE item_key=?", (TODAY, key))
+        later = atl.due_details(conn, "ooe", [], "2026-10-19")
+        self.assertEqual(len(first), atl.MAX_VOTE_DETAILS)
+        self.assertEqual({k for k, _ in later[:10]}, {"ooe/XXIX/{0}/2026".format(100 + i)
+                                                     for i in range(atl.MAX_VOTE_DETAILS, n)})
+
+    def test_ooe_decision_lines(self):
+        got = atl.parse_ooe_votes(fx("ooe-detail-law.html"))
+        self.assertEqual(len(got), 1)
+        v = got[0]
+        self.assertEqual((v["date"], v["result"], v["unanimous"]), ("2026-07-09", "adopted", 0))
+        self.assertEqual(v["for"], ["ÖVP", "FPÖ", "SPÖ"])
+        self.assertEqual(v["against"], ["GRÜNE", "MFG", "NEOS"])
+        self.assertTrue(v["recorded"].startswith("Antrag angenommen - mehrstimmig"))
+        self.assertEqual(atl.parse_ooe_votes(fx("ooe-detail-motion.html")), [])
+        one = atl.parse_ooe_votes("<p>12.03.2026 Antrag abgelehnt - einstimmig Impressum</p>")
+        self.assertEqual((one[0]["result"], one[0]["unanimous"], one[0]["for"]),
+                         ("rejected", 1, []))
+
+    def test_stmk_decision_names_only_the_klubs_it_prints(self):
+        v = atl.parse_stmk_votes(fx("stmk-beschluss.html"))[0]
+        self.assertEqual((v["date"], v["result"], v["unanimous"]), ("2026-09-29", "adopted", 1))
+        self.assertEqual((v["for"], v["against"]), (["FPÖ", "ÖVP"], []))
+        self.assertEqual(atl.parse_stmk_votes(fx("stmk-detail.html")), [])
+        split = atl.parse_stmk_votes(
+            "<p>Landtagsbeschluss Nr. 12 3. Landtagssitzung, Dienstag, 01.10.2026 Der Beschluss "
+            "wurde mehrheitlich (mit den Stimmen von FPÖ, ÖVP und SPÖ gegen die Stimmen von "
+            "Grünen, KPÖ und NEOS) angenommen.</p>")[0]
+        self.assertEqual((split["for"], split["against"], split["unanimous"]),
+                         (["FPÖ", "ÖVP", "SPÖ"], ["Grünen", "KPÖ", "NEOS"], 0))
+
+    def run_land(self, conn, land, today=TODAY):
+        client = FakeClient()
+        atl.run_land(conn, client, land, today, "2026-09-01", today, TAX, WL, log=quiet)
+        return client
+
+    def test_every_ooe_bill_and_motion_page_is_read_on_our_ground_or_not(self):
+        conn = fresh_db()
+        client = self.run_land(conn, "ooe")
+        pages = [u for u in client.fetched if "InternetLtgBeilagenAnzeige" in u]
+        n = conn.execute("SELECT COUNT(*) FROM atl_items WHERE land='ooe' AND kind IN "
+                         "('bill','motion')").fetchone()[0]
+        self.assertEqual(len(pages), n)
+        rows = [tuple(r) for r in conn.execute(
+            "SELECT vote_key, item_key, result, klubs_for, klubs_against FROM atl_votes")]
+        self.assertEqual(rows, [("ooe/XXIX/1454/2026@2026-07-09", "ooe/XXIX/1454/2026",
+                                 "adopted", '["ÖVP", "FPÖ", "SPÖ"]',
+                                 '["GRÜNE", "MFG", "NEOS"]')])
+        # Idempotent: a second run the same day reads nothing again, adds nothing.
+        client = self.run_land(conn, "ooe")
+        self.assertFalse([u for u in client.fetched if "InternetLtgBeilagenAnzeige" in u])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM atl_votes").fetchone()[0], 1)
+
+    def test_an_open_ooe_item_outside_the_window_is_re_read_until_decided(self):
+        conn = fresh_db()
+        url = atl.OOE + "InternetLtgBeilagenAnzeige.jsp?jahr=2026&nummer=1393&gp=XXIX"
+        old = ("INSERT INTO atl_items (item_key, land, source, kind, title, url, first_seen, "
+               "last_seen, detail_read, areas) VALUES (?, 'ooe', 'landtag', ?, 'x', ?, ?, ?, ?, '[]')")
+        conn.execute(old, ("ooe/XXIX/1393/2026", "bill", url, "2026-06-20", "2026-06-20", "2026-10-01"))
+        # Too old to wait for, and a question (no decision line): never asked for.
+        conn.execute(old, ("ooe/XXIX/1000/2026", "bill", url.replace("1393", "1000"),
+                           "2026-01-10", "2026-01-10", "2026-10-01"))
+        conn.execute(old, ("ooe/XXIX/1390/2026", "question", url.replace("1393", "1390"),
+                           "2026-09-10", "2026-09-10", None))
+        client = self.run_land(conn, "ooe")
+        self.assertTrue(any("nummer=1393&" in u for u in client.fetched))
+        self.assertFalse(any("nummer=1000&" in u or "nummer=1390&" in u for u in client.fetched))
+        self.assertEqual(tuple(conn.execute("SELECT date, klubs_for FROM atl_votes WHERE "
+                                            "item_key='ooe/XXIX/1393/2026'").fetchone()),
+                         ("2026-07-09", '["ÖVP", "FPÖ", "SPÖ"]'))
+        # Its status is now '100% abgeschlossen': closed, not read again.
+        client = self.run_land(conn, "ooe", today="2026-10-26")
+        self.assertFalse(any("nummer=1393&" in u for u in client.fetched))
+
+    def test_every_stmk_landtagsbeschluss_is_read(self):
+        conn = fresh_db()
+        self.run_land(conn, "stmk")
+        n = conn.execute("SELECT COUNT(*) FROM atl_items WHERE land='stmk' AND kind='decision'"
+                         ).fetchone()[0]
+        got = conn.execute("SELECT COUNT(*), MIN(unanimous) FROM atl_votes WHERE land='stmk'"
+                           ).fetchone()
+        self.assertEqual(tuple(got), (n, 1))
+
+    def test_other_lands_record_no_votes(self):
+        conn = fresh_db()
+        for land in ("noe", "vbg", "wien"):
+            self.run_land(conn, land)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM atl_votes").fetchone()[0], 0)
+
+    def test_vote_reads_are_capped_but_our_ground_is_not(self):
+        conn = fresh_db()
+        rows = []
+        for i in range(atl.MAX_VOTE_DETAILS + 5):
+            key = "stmk/XIX/{0}/2".format(9000 + i)
+            rows.append({"item_key": key, "detail": "https://x/" + key})
+            conn.execute("INSERT INTO atl_items (item_key, land, source, kind, areas, first_seen) "
+                         "VALUES (?, 'stmk', 'landtag', 'decision', ?, ?)",
+                         (key, "[2]" if i < 3 else "[]", TODAY))
+        due = atl.due_details(conn, "stmk", rows, TODAY)
+        self.assertEqual(len(due), 3 + atl.MAX_VOTE_DETAILS)
+        self.assertEqual([k for k, _ in due[:3]], ["stmk/XIX/9000/2", "stmk/XIX/9001/2",
+                                                   "stmk/XIX/9002/2"])
+
+    def test_edition_shows_land_votes_by_klub_without_members(self):
+        conn = fresh_db()
+        conn.row_factory = sqlite3.Row
+        self.run_land(conn, "ooe")
+        self.run_land(conn, "stmk")
+        conn.execute("UPDATE atl_items SET areas='[2]' WHERE item_key='ooe/XXIX/1454/2026'")
+        from src.editions import at as at_ed
+        got = at_ed.landtag_votes(conn, "2026-07-01", TODAY, {})
+        by = {it["key"]: it for it in got}
+        v = by["landtag-vote/ooe/XXIX/1454/2026@2026-07-09"]
+        self.assertEqual(v["kind"], "vote")
+        text = " ".join(v["lines"])
+        self.assertIn("By Klub: for ÖVP, FPÖ, SPÖ; against GRÜNE, MFG, NEOS.", text)
+        self.assertIn("Member positions: none.", text)
+        self.assertNotIn("DERIVED", text)
+        self.assertIn("Oberösterreichischer Landtag: decision adopted at the sitting of 9 July 2026", v["takeaway"])
+        # A decision on an item off our ground is stored, not shown.
+        self.assertGreater(conn.execute("SELECT COUNT(*) FROM atl_votes WHERE land='stmk'"
+                                        ).fetchone()[0], 0)
+        self.assertTrue(all(k.startswith("landtag-vote/ooe/") or
+                            k.startswith("landtag-vote/stmk/") for k in by))
+        cover = " ".join(at_ed.landtag_coverage(conn))
+        self.assertIn("Land votes (by Klub, every decision read): Oberösterreich 1, Steiermark", cover)
+
+
+class TirolDrafts(unittest.TestCase):
+    """Tirol (28 October 2026, Chris: "build it"): the Landesregierung's draft
+    laws in consultation, from www.tirol.gv.at (read live that day from Chris's
+    Mac; robots.txt allows the page). The Landtag's lte.tirol.gv.at is never
+    fetched."""
+
+    def test_parse(self):
+        rows = atl.parse_tir_begutachtung(fx("tir-begutachtung.html"))
+        self.assertEqual(len(rows), 10)
+        first = rows[0]
+        self.assertEqual(first["item_key"], "tir-beg/2026/734")
+        self.assertEqual(first["title"],
+                         "Gesetz, mit dem das Tiroler Pflanzenschutzmittelgesetz 2012 geändert wird")
+        self.assertEqual((first["date"], first["date_basis"]), ("2026-10-08", "consultation"))
+        self.assertEqual(first["status"], "Begutachtungsfrist: 5. November 2026")
+        self.assertEqual((first["kind"], first["source"], first["land"]),
+                         ("consultation", "begutachtung", "tir-beg"))
+        self.assertEqual(first["url"],
+                         "https://lte.tirol.gv.at/public/ggs/risLink.xhtml?gn=734&gj=2026")
+        sent = [r for r in rows if r["status"].startswith("in parlamentarischer Behandlung")]
+        self.assertEqual([r["item_key"] for r in sent],
+                         ["tir-beg/2026/576", "tir-beg/2026/575", "tir-beg/2026/573"])
+        # Keys are unique: a later 'aktuelle Fassung' link to lte is not a draft.
+        self.assertEqual(len({r["item_key"] for r in rows}), 10)
+
+    def test_long_dates(self):
+        self.assertEqual(atl.de_long_date("Fassung: 8. Oktober 2026"), "2026-10-08")
+        self.assertEqual(atl.de_long_date("3. Jänner 2027"), "2027-01-03")
+        self.assertEqual(atl.de_long_date("1. März 2026"), "2026-03-01")
+        self.assertIsNone(atl.de_long_date("31. Februar 2026"))
+
+    def test_read_never_touches_the_landtag_host(self):
+        conn = fresh_db()
+        client = FakeClient()
+        seen, _ours, gaps = atl.run_land(conn, client, "tir-beg", TODAY, "2026-09-01", TODAY,
+                                         TAX, WL, log=quiet)
+        self.assertEqual((seen, gaps), (10, []))
+        self.assertEqual(client.fetched, [atl.TIR_BEG])
+        self.assertFalse(any("lte.tirol" in u for u in client.fetched))
+        # Dated by the Fassung, so the first read is not a baseline.
+        self.assertEqual(conn.execute("SELECT SUM(baseline) FROM atl_items WHERE "
+                                      "land='tir-beg'").fetchone()[0], 0)
+        # The Landtag itself stays recorded as not read.
+        atl.note_blocked(conn, TODAY)
+        self.assertIn("lte.tirol.gv.at", atl_store.reads(conn)["tir"][5])
+
+    def test_shown_in_the_landtage_section(self):
+        conn = fresh_db()
+        conn.row_factory = sqlite3.Row
+        atl.run_land(conn, FakeClient(), "tir-beg", TODAY, "2026-09-01", TODAY, TAX, WL,
+                     log=quiet)
+        conn.execute("UPDATE atl_items SET areas='[9]' WHERE item_key='tir-beg/2026/573'")
+        from src.editions import at as at_ed
+        got = {it["key"]: it for it in at_ed.landtag_items(conn, "2026-08-01", TODAY, {})}
+        it = got["tir-beg/2026/573"]
+        self.assertIn("Tirol, Landesregierung (Begutachtung): draft law in consultation",
+                      it["takeaway"])
+        self.assertIn("put out for consultation 24 August 2026", it["takeaway"])
+        self.assertIn("Tirol Begutachtung 12 Oct", " ".join(at_ed.landtag_coverage(conn)))
 
 
 if __name__ == "__main__":

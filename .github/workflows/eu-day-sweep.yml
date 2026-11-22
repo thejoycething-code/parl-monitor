@@ -1,13 +1,8 @@
 name: EU day sweep
 on:
-  schedule:
-    # 23:00 UTC daily. The Parliament sits in blocks and votes around midday
-    # Strasbourg time, publishing roll calls within hours; this is late enough
-    # to catch the day and clear of every other cron in the state group
-    # (day sweep and division watch both sit at 21:00). A non-sitting day
-    # costs one cached calendar lookup, so running it daily is cheaper than
-    # trying to predict the part-sessions.
-    - cron: "0 23 * * *"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh eu-day-sweep); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       since:
@@ -40,6 +35,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -54,6 +52,10 @@ jobs:
         # jobs/eu-day-sweep.sh is shared with the Mac Mini runner. It
         # publishes whatever the sweep completed even when it fails part-way.
         env:
+          # The script's raw pull: the recent day folders and member-photos,
+          # never the whole archive, which outgrows a runner's disk
+          # (24 October 2026: Chris, "Apply all these fixes").
+          RAW_PULL_ARGS: "--since-days 1 --include member-photos"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_DM_USER_ID: U05LJP0BT61

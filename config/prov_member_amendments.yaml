@@ -1,0 +1,42 @@
+# Provincial 5CA: a reviewer's column for ONE member on ONE area
+# (tools/prov_5ca.py, load_member_amendments).
+#
+# Use this only when the reason is the member, not a vote. When the reason is
+# what a vote meant, amend that reading in config/prov_stance.yaml instead, so
+# every member who cast it moves together. Each entry wins over the column the
+# record gives, and the sheet says so on the member's row ("AMENDED to ...").
+#
+#   prov, member   the store's prov and prov_members.member_key
+#   area           the 5CA area number
+#   column         one of ++ + 0 - --
+#   by, dated, why who amended it, when, and why (shown on the sheet)
+#   source         where the decision was made
+
+amendments:
+  - prov: bc
+    member: "52"            # Peter Milobar, Independent, Kamloops Centre
+    area: 3                 # Gender medicine children
+    column: "0"
+    by: Greg Tomchyshyn
+    dated: 2026-10-16
+    why: >
+      Neutral: he keeps changing party (BC Liberal, then Conservative, then
+      Independent, a short-lived party of his own, then back to the
+      Conservatives), and his only placing vote is a first reading, which lets
+      a bill be introduced without saying he backs it.
+    source: "Canada round 1 review, card R1-003, coffee chat with Christopher on 16 October 2026 (Gemini transcript, 00:22:27-00:25:06)"
+
+# A party a reviewer never places at ++, on any area: a member of it whose
+# record gives ++ is shown at `max` instead, and the row says why. A member
+# amendment above still wins over the cap.
+party_caps:
+  - prov: "on"
+    party: PC
+    max: "+"
+    by: Greg Tomchyshyn
+    dated: 2026-10-16
+    why: >
+      Greg: "with the Ontario PC party, a Progressive Conservative, I would
+      never give any of them a plus-plus." A good record on one issue does not
+      make a member of this party one who will vote with us.
+    source: "Canada round 1 review, card R1-001 (Sylvia Jones), coffee chat with Christopher on 16 October 2026 (Gemini transcript, 00:17:29)"

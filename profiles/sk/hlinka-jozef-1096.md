@@ -1,0 +1,61 @@
+# Hlinka, Jozef
+
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
+
+- **Party:** -; latest seen in the member list
+- **Constituency or region:** Bratislavský
+- **Elected on the list of:** SME RODINA
+- **Source id:** `1096`
+
+## Length of service
+
+- **Terms in the source:** term 8, SME RODINA (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: SME RODINA (first 24 March 2020, last 11 May 2023).
+
+## Votes on our ground (130)
+
+Recorded positions (130): “Z (za)” 64, “P (proti)” 37, “? (zdržal sa)” 22, “0 (neprítomný)” 5, “N (nehlasoval)” 2.
+By area (every vote): abortion: “P (proti)” 26, “Z (za)” 10, “? (zdržal sa)” 6, “N (nehlasoval)” 2; sex-based rights: “P (proti)” 4, “Z (za)” 4, “? (zdržal sa)” 1; parental rights and education: “Z (za)” 35, “? (zdržal sa)” 12, “0 (neprítomný)” 4, “P (proti)” 4; free speech and civil liberties: “Z (za)” 1; religious freedom: “Z (za)” 2, “P (proti)” 1; marriage and family: “Z (za)” 11, “P (proti)” 4, “? (zdržal sa)” 3, “0 (neprítomný)” 2; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 102 vote(s): with their party's majority 97, against it 5.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 9 May 2023 | P (proti) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 a 2. Návrh poslancov Národnej rady Slovenskej republiky Petra PELL…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50156) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. E. Tomáš. Návrh poslancov Národnej rady Slovenskej republiky Petra PE…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50157) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | P (proti) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 8, 10 až 16, 18 až 20 a 22 až 59. Vládny návrh zákona, ktorým s…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50109) | parental rights and education, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 17 až 21. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50110) | parental rights and education, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcom návrhu zo spoločnej správy výborov - bod 9. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50111) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. R. Vašečka. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50112) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. B. Gröhling. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 24…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50113) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. J. Žitňanská. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 2…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50114) | parental rights and education, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. J. Habánik. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50115) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50116) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školsk…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50118) | parental rights and education, tier 2 |
+| 3 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 530/2003 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50058) | free speech and civil liberties, tier 2 |
+| 30 Mar 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49946) | parental rights and education, tier 2 |
+| 28 Mar 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o návrhu uznesenia. Návrh poslankýň Národnej rady Slovenskej republiky Anny ANDREJUVOVEJ a Anny ZÁBORSKEJ na prijatie uznesenia…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49846) | sex-based rights, tier 1 |
+| 21 Mar 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49732) | parental rights and education, tier 2 |
+| 21 Mar 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Jozefa LUKÁČA, Anny…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49753) | sex-based rights, tier 2 |
+| 21 Mar 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO,…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49770) | parental rights and education, marriage and family, tier 2 |
+| 21 Mar 2023 | ? (zdržal sa) | SME RODINA (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Jany ŽITŇANSKEJ, Vla…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49760) | parental rights and education, tier 2 |
+
+110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the vote page groups each member under (no club: independent). Positions are the Národná rada's codes, with its word beside each.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

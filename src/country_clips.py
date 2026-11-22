@@ -311,7 +311,14 @@ def _loads(v):
 
 
 def store_rows(conn, cc, date=None, since=None, until=None):
-    """Speeches on our ground from `<cc>_speeches` in a window (or on one day)."""
+    """Speeches on our ground from `<cc>_speeches` in a window (or on one day).
+    Canada reads its own ca_speeches through src/ca_country_source.speech_rows,
+    which stores every speech, so only those with areas are kept."""
+    if cc == "ca":
+        from src import ca_country_source as cas
+        conn.row_factory = sqlite3.Row
+        return [r for r in cas.speech_rows(conn, date=date, since=since, until=until)
+                if _loads(r.get("areas"))]
     sql = ("SELECT speech_id, doc_id, date, chamber, debate_id, debate, speaker, party, role, "
            "person_id, excerpt, text, url, areas, matched_terms, tier FROM {0}_speeches WHERE 1=1".format(cc))
     args = []
@@ -403,6 +410,10 @@ def sequence_md(cc, cands, top, title, date):
                   "speech: {0}".format(c["speech_id"]),
                   "party: {0}".format(c.get("party") or ""),
                   "crop: centre"]
+        if c.get("watch"):
+            # A manual source (Canada): where a person watches and downloads it.
+            lines.append("watch: {0}{1}".format(c["watch"], "  (about {0}, the chamber's clock: the record's nearest time mark)".format(
+                c["time"]) if c.get("time") else ""))
         lines += ["> " + chunk for chunk in _wrap(c["passage"])]
         lines.append("")
     return "\n".join(lines)
@@ -428,6 +439,8 @@ def candidates_md(cc, cands, title, date):
             i, c.get("speaker"), c.get("party") or "no party", c.get("role") or "member",
             c.get("tier"), c["words"], c["speech_id"]))
         lines.append("   debate: {0}".format(c.get("debate") or "?"))
+        if c.get("watch"):
+            lines.append("   watch: {0}{1}".format(c["watch"], " at {0}".format(c["time"]) if c.get("time") else ""))
         lines.append("   terms: {0}".format(", ".join(c["terms"][:8]) or "none recorded"))
         lines.append("   passage: {0}".format(
             ('"' + c["passage"] + '" (~%.0fs)' % spoken_seconds(c["passage"])) if c["passage"]
@@ -449,6 +462,8 @@ def readme(cc, entry, title, date):
         lines.append("Agreement: {0}.".format(agreement_text(entry).rstrip(".")))
     if trim_only(entry):
         lines += ["", TRIM_ONLY_NOTE]
+    if st == "manual" and entry.get("how_to_get"):
+        lines += ["", "How to get the video: " + " ".join(entry["how_to_get"].split())]
     lines += ["", "Source: {0}".format(entry.get("source")), "",
               "Reuse terms ({0}): {1}".format(entry.get("terms_url", "no URL"),
                                               " ".join((entry.get("terms") or "").split())), "",
@@ -468,7 +483,7 @@ def write_pack(cc, rows, cands, entry, top=6, date=None, title=None, out_dir=PAC
     pack = os.path.join(out_dir, "{0}-{1}-{2}".format(cc, date, slugify(title)))
     os.makedirs(pack, exist_ok=True)
     keep = ("speech_id", "doc_id", "date", "chamber", "debate_id", "debate", "speaker", "party",
-            "role", "person_id", "url", "tier", "terms", "passage", "words")
+            "role", "person_id", "url", "tier", "terms", "passage", "words", "watch", "time")
     state = {"country": cc, "date": date, "title": title, "made": datetime.date.today().isoformat(),
              "speeches": [{k: c.get(k) for k in keep} for c in cands]}
     with open(os.path.join(pack, "pack.json"), "w", encoding="utf-8") as fh:
@@ -733,14 +748,8 @@ def debatdirect_moments(date, speaker, debate, client):
 # --- fetching, aligning, cutting, rendering ----------------------------------------
 
 def tools():
-    ff = shutil.which("ffmpeg")
-    if not ff:
-        try:
-            import imageio_ffmpeg
-            ff = imageio_ffmpeg.get_ffmpeg_exe()
-        except Exception:                                    # noqa: BLE001
-            ff = None
-    return ff
+    from src.ffmpegpick import find_ffmpeg
+    return find_ffmpeg()                                     # one with libass: subtitles are burned
 
 
 def _run(cmd):

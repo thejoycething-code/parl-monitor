@@ -267,10 +267,13 @@ class Timelines(Base):
             ("2023-12-15", "stage", "Comisión de Igualdad: Enmiendas")])
 
     def test_every_bill_statement_runs_on_its_store(self):
+        from src import db as dbm
         for cc, sql in cv.BILLS.items():
-            store = importlib.import_module("src.{0}_store".format(cc))
             conn = sqlite3.connect(":memory:")
-            store.ensure_schema(conn)
+            try:
+                importlib.import_module("src.{0}_store".format(cc)).ensure_schema(conn)
+            except ModuleNotFoundError:     # Germany, the EU: tables in src/db.py's schema
+                dbm.init_db(conn)
             with self.subTest(cc=cc):
                 conn.execute(sql).fetchall()          # raises on a wrong column
 
@@ -304,7 +307,10 @@ class Tool(Base):
             cv.c5.CONFIG = self.cfg
             mp.watchlist = lambda cc, config_dir=None: (
                 {"10/9": {"areas": [1]}} if cc == "pl" else {})
+            # An empty portrait cache: the real data/portraits/ (present on the
+            # Mac Mini) would add a portraits/ folder to the site.
             rc = tool.main(["--db", db, "--out", site, "--date", TODAY,
+                            "--portraits", os.path.join(self.tmp, "no-portraits"),
                             "--country", "pl", "--country", "hr"])
         finally:
             cv.c5.CONFIG, mp.watchlist = old
@@ -318,3 +324,76 @@ class Tool(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OlderEditions(unittest.TestCase):
+    """Germany, the US, Ireland, Australia and the EU join the bill timelines
+    (21 October 2026); Argentina keeps a page with no vote on our ground."""
+
+    def setUp(self):
+        from src import db as dbm
+        self.tmp = tempfile.mkdtemp()
+        self.conn = dbm.init_db(sqlite3.connect(":memory:"))
+        add = self.conn.execute
+        bill = ("INSERT INTO us_bills (bill_key, congress, bill_type, number, title, introduced, "
+                "latest_action, latest_action_at, law, areas, triage_score) VALUES (?,?,?,?,?,?,?,?,?,?,?)")
+        add(bill, ("119/hr/15", 119, "hr", 15, "Equality Act", "2025-03-01", "Referred.",
+                   "2025-03-02", None, "[5, 8]", 3))
+        add(bill, ("119/hr/16", 119, "hr", 16, "Read but scored low", "2025-03-01", "Referred.",
+                   "2025-03-02", None, "[5]", 1))
+        add(bill, ("119/hr/17", 119, "hr", 17, "Migration only", "2025-03-01", "Referred.",
+                   "2025-03-02", None, "[11]", None))
+        add(bill, ("118/hr/18", 118, "hr", 18, "Last Congress", "2023-03-01", "Became Public Law",
+                   "2024-03-02", "Public Law 118-1", "[5]", 3))
+        add(bill, ("119/s/20", 119, "s", 20, "Enacted", "2025-01-01", "Became Public Law No: 119-1.",
+                   "2025-06-01", "Public Law 119-1", "[1]", 2))
+        add("INSERT INTO us_schedule (sched_key, bill_key, chamber, kind, week_of, date, text, "
+            "doc_url, status) VALUES (?,?,?,?,?,?,?,?,?)",
+            ("house-floor-2026-10-26/119/hr/15", "119/hr/15", "house", "floor", "2026-10-26",
+             None, "H.R. 15 - Equality Act", "https://docs.house.gov/x", "listed"))
+        self.conn.commit()
+
+    def test_us_bills_on_our_ground_with_stages_agenda_and_end(self):
+        got = {b["key"]: b for b in cv.timelines(self.conn, "us", TODAY, config_dir=self.tmp)}
+        self.assertEqual(set(got), {"119/hr/15", "119/s/20"})
+        eq = got["119/hr/15"]
+        self.assertEqual(eq["url"], "https://www.congress.gov/bill/119th-congress/house-bill/15")
+        self.assertEqual(eq["areas"], [5, 8])
+        self.assertEqual([e[1] for e in eq["events"]], ["introduced", "stage", "agenda"])
+        self.assertIn("week of 26 October 2026", eq["events"][-1][2])
+        self.assertEqual(eq["upcoming"][0][0], "2026-10-26")
+        self.assertIn(("2025-06-01", "end", "Public Law 119-1", None), got["119/s/20"]["events"])
+
+    def test_every_older_edition_reads_on_an_empty_store(self):
+        for cc in cv.OLDER:
+            with self.subTest(cc=cc):
+                self.assertIsInstance(cv.timelines(self.conn, cc, TODAY, config_dir=self.tmp), list)
+
+    def test_the_page_lists_at_most_page_max_per_country(self):
+        bills = [{"key": str(i), "title": "B{0}".format(i), "events": [("2026-01-01", "introduced",
+                  "Introduced", None)], "upcoming": [], "last": "2026-01-01"}
+                 for i in range(cv.PAGE_MAX_BILLS + 5)]
+        page = cv.render_timelines([("us", "United States", bills)], TODAY)
+        self.assertEqual(page.count('class="bill"'), cv.PAGE_MAX_BILLS)
+        self.assertIn("the other 5 are on the country's tracker", page)
+
+    def test_argentina_keeps_its_page_and_says_why_it_is_empty(self):
+        db = os.path.join(self.tmp, "store.db")
+        dst = sqlite3.connect(db)
+        self.conn.backup(dst)
+        dst.close()
+        site = os.path.join(self.tmp, "site")
+        from tools import make_country_votes as tool
+        rc = tool.main(["--db", db, "--out", site, "--country", "ar", "--country", "us",
+                        "--date", TODAY])
+        self.assertEqual(rc, 0)
+        with open(os.path.join(site, "ar-votes.html"), encoding="utf-8") as fh:
+            page = fh.read()
+        self.assertIn("No vote on our ground yet. The store holds 0 recorded votes", page)
+        with open(os.path.join(site, "votes-countries.html"), encoding="utf-8") as fh:
+            self.assertNotIn("ar-votes.html", fh.read())
+        with open(os.path.join(site, "bill-timelines.html"), encoding="utf-8") as fh:
+            self.assertIn('<h2 id="us">United States</h2>', fh.read())
+        # (23 October 2026: Chris, 'Move them onto the shared template'): the US page is the shared
+        # builder's now (src/older_vote_pages.py); it was its own tool's.
+        self.assertTrue(os.path.exists(os.path.join(site, "us-votes.html")))

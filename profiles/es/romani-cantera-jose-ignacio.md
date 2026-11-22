@@ -1,6 +1,6 @@
 # Romaní Cantera, José Ignacio
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Popular en el Congreso; latest seen in the member list
 - **Constituency or region:** Cádiz
@@ -16,24 +16,42 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular en el Congreso (26 February 2019 to 5 March 2019); Grupo Parlamentario Popular en el Congreso (25 August 2022 to 30 May 2023); Grupo Parlamentario Popular en el Congreso (18 August 2023 to 8 June 2026).
 
+## 5CA placement
+
+- abortion (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-04-10; weak (automatic verdict, not signed off)).
+- marriage and family (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 28 May 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (74)
 
-Recorded positions (69): “Sí” 38, “No” 18, “Abstención” 13.
-By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 9, “Abstención” 5; parental rights and education: “Sí” 15, “Abstención” 1, “No” 1; free speech and civil liberties: “Abstención” 5, “No” 3, “Sí” 2; religious freedom: “Sí” 2; marriage and family: “Sí” 5, “Abstención” 3, “No” 1; prostitution and trafficking: “Sí” 3, “No” 2, “Abstención” 1; organ donation: “Sí” 2.
+Recorded positions (74): “Sí” 40, “No” 20, “Abstención” 14.
+By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 10, “Abstención” 5; parental rights and education: “Sí” 15, “Abstención” 1, “No” 1; free speech and civil liberties: “Abstención” 5, “No” 4, “Sí” 2; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 6, “Abstención” 3, “No” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 3, “Abstención” 2, “No” 2; organ donation: “Sí” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 60, against it 0.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 10, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Apr 2026 | Sí | GP (at the vote) | [Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de reforma del artículo 43 de la Constitución Española, present…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/04/2026) · **watched** · their vote meant: to send 15/102/000001 (the Government's bill to write abortion into the Constitution) back to the government (an amendment to the whole) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Apr 2026 | Sí | GP (at the vote) | [Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de reforma del artículo 43 de la Constitución Española, present…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/04/2026) · **watched** · **with us** (confirmed reading) · their vote meant: to send 15/102/000001 (the Government's bill to write abortion into the Constitution) back to the government (an amendment to the whole) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Apr 2026 | Abstención | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) | marriage and family, prostitution and trafficking, tier 1 |
-| 18 Mar 2026 | Sí | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la defensa de los cristianos perseguidos en el mundo y la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026) · their vote meant: adopting the People's Party motion calling for the defence of persecuted Christians worldwide and international action to stop massacres carried out for religious reasons (read by the free session judge) | religious freedom, tier 1 |
+| 21 Apr 2026 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la regulación sobre la crioconservación de ovocitos.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/04/2026) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la regulación…” as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 14 Apr 2026 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Junts per Catalunya, Orgánica sobre la regulación del uso de velos integrales y la delegación en…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/04/2026) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 18 Mar 2026 | Sí | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la defensa de los cristianos perseguidos en el mundo y la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026) · **with us** (confirmed reading) · their vote meant: adopting the People's Party motion calling for the defence of persecuted Christians worldwide and international action to stop massacres carried out for religious reasons (read by the free session judge) | religious freedom, tier 1 |
 | 18 Mar 2026 | No | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para la defensa de la libertad de información y expresión. Se vota en los término…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026) | free speech and civil liberties, tier 2 |
-| 26 Feb 2026 | No | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), para la garantía efectiva del derecho a la educación sexual int…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/02/2026) · their vote meant: rejecting the motion, in its compromise wording, to guarantee comprehensive sex education under the 2023 sexual and reproductive health law (read by the free session judge) | abortion, parental rights and education, tier 1 |
+| 26 Feb 2026 | No | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Mixto (Sra. Belarra Urteaga), para la garantía efectiva del derecho a la educación sexual int…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/02/2026) · **with us** (confirmed reading) · their vote meant: rejecting the motion, in its compromise wording, to guarantee comprehensive sex education under the 2023 sexual and reproductive health law (read by the free session judge) | abortion, parental rights and education, tier 1 |
 | 17 Feb 2026 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la protección de la dignidad de las mujeres y la seguridad ciudadana en el es…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=17/02/2026) | religious freedom, tier 2 |
 | 27 Nov 2025 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para proteger a las víctimas contra los efectos del negacionismo de la violencia…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=27/11/2025) | sex-based rights, free speech and civil liberties, tier 2 |
 | 28 Oct 2025 | Sí | GP (at the vote) | [Votación separada por puntos. Punto 1. Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está pon…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/10/2025) | sex-based rights, tier 2 |
@@ -45,18 +63,15 @@ The latest 20:
 | 28 Oct 2025 | No | GP (at the vote) | [Votación separada por puntos. Punto 7. Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está pon…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/10/2025) | sex-based rights, tier 2 |
 | 28 Oct 2025 | Abstención | GP (at the vote) | [Votación separada por puntos. Punto 8. Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre qué medidas está pon…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/10/2025) | sex-based rights, tier 2 |
 | 22 Oct 2025 | Sí | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para instar al Gobierno a realizar una auditoría integral del sistema…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/10/2025) | sex-based rights, tier 2 |
-| 14 Oct 2025 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de Conciliación y Corresponsabilidad Familiar.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/10/2025) | marriage and family, tier 2 |
-| 24 Sep 2025 | Sí | GP (at the vote) | [Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular en el Congreso, sobre la defensa de la Ministra de Igualdad de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/09/2025) | sex-based rights, tier 2 |
-| 10 Sep 2025 | Abstención | GP (at the vote) | [Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánica para la protección de las personas menores de edad en los…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/09/2025) | parental rights and education, free speech and civil liberties, tier 1 |
-| 9 Sep 2025 | Sí | GP (at the vote) | [Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refund…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2025) | marriage and family, tier 2 |
+| 14 Oct 2025 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de Conciliación y Corresponsabilidad Familiar.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/10/2025) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
 - **Plenary votes** (derived): cast a vote in 601 of 602 recorded vote(s) (1 absent), 2025-10-07 to 2026-05-28.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

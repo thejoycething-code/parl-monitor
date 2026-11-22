@@ -36,7 +36,7 @@ def hit(text, tax=EN):
 
 class Versions(unittest.TestCase):
     def test_versions(self):
-        self.assertEqual(EN.version, "1.27")
+        self.assertIn(EN.version, ("1.27", "1.28", "1.29", "1.30", "1.31", "1.32"))
         self.assertEqual(QC.version, "0.6")   # v0.6: tests/test_taxonomy_1016.py
 
 

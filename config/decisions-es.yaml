@@ -1,0 +1,220 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the SPAIN monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Spanish campaigner or channel get the Spanish edition, or does it stay a DM to Chris alone?"
+    about: "Congreso Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/spain-scope.md:12 (\"Own edition, delivered to Christopher alone (a Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: sumar-free-expression
+    decision: "Who confirms SUMAR's Penal Code free-expression reform (15/122/000006, repealing the offence against religious sentiments) as with us, as Chris drafted it on 12 October \"for the HazteOir team to confirm\"?"
+    about: "libertad de expresi"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Chris confirms "with" himself" on the decisions
+      page, 28 October 2026.
+    options:
+      - "the HazteOir team confirms \"with\""
+      - "Chris confirms \"with\" himself"
+      - "set against"
+      - "not scored"
+    recommended: "Chris confirms \"with\" himself"
+    reason: "no HazteOir reader has been named in 11 days and every reading on the bill waits on it"
+    source: "config/es_stance.yaml:46-53; docs/country-decisions-2026-10-12.md:23-24; docs/country-parity-handover.md:203-204"
+
+  - id: senado-access
+    decision: "With the Senado's open-data office silent since 9 October, do we wait, authorise a per-host user-agent exception, or go without the Senado?"
+    about: "Senado"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "a per-host user-agent exception" on the decisions
+      page, 28 October 2026.
+    options:
+      - "keep waiting"
+      - "a per-host user-agent exception"
+      - "go without the Senado"
+    recommended: "keep waiting until the XVI sits (23 December), then go without"
+    reason: "Congreso votes on Senate amendments show the outcome meanwhile"
+    source: "docs/spain-scope.md:501-505; docs/country-parity-handover.md:1197"
+
+  - id: regional-access
+    decision: "Do we ask Madrid, Navarra and Galicia (bot checks), Murcia and Extremadura (robots.txt) and Canarias (/api/) for access, or accept the gaps?"
+    about: "Asamblea de Madrid"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Madrid first" on the decisions page, 28 October
+      2026.
+    options:
+      - "email all"
+      - "Madrid first"
+      - "accept the gaps"
+    recommended: "Madrid first"
+    reason: "the largest blocked parliament and the most active on life and family"
+    source: "docs/spain-regions-scope.md:141-142, 249-263"
+
+  - id: xvi-watchlist
+    decision: "Who re-keys config/watchlist-es.yaml for the XVI legislature (convenes 23 December), since every XV key lapsed at the dissolution?"
+    about: "XVI legislatura"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude seeds it from the first XVI initiatives,
+      Chris accepts" on the decisions page, 28 October 2026.
+    options:
+      - "Claude seeds it from the first XVI initiatives, Chris accepts"
+      - "the Spanish team picks them"
+    recommended: "Claude seeds it, Chris accepts"
+    reason: "the watchlist is otherwise empty from 23 December"
+    source: "config/watchlist-es.yaml:9-13"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Spanish and Catalan/Valencian term list as a native speaker, using the review pack of 20 October?"
+    about: "taxonomía"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/spain-regions-scope.md:251-252; docs/taxonomy-review/es.md:24-25; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: terms-scope-calls
+    decision: "Is the Spanish term list approved and what is in scope?"
+    about: "Memoria Democr"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "ES1 approved as drafted; Democratic Memory only where it touches the Church and Cuelgamuros (ES2); sexual-offences law tier 2 (ES3); VOX public-space bill is religious freedom (ES4); gender-violence laws tier 2 (X11); contraception area 1 (X12). No verbatim words."
+    source: "docs/country-decisions-2026-10-10.md:43-44, 53-58"
+
+  - id: senado-email
+    decision: "Is the Senado's open-data contact written to?"
+    about: "open-data contact"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Yes: \"write to its open-data contact (ES5, a message in Chris's name)\"; sent 9 October, unanswered."
+    source: "docs/country-decisions-2026-10-10.md:87-88"
+
+  - id: minors-online
+    decision: "Which side is the minors-online bill 15/121/000052?"
+    about: "15/121/000052"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "Against us: \"Children online: same as France, against.\""
+    source: "docs/country-decisions-2026-10-12.md:17-19, 51-54"
+
+  - id: regional-terms
+    decision: "Are the Spanish regional terms added?"
+    about: "autoridad del profesorado"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Add the Spain keyword terms\" (\"autoridad del profesorado\" not added; the Catalan/Valencian list approved)."
+    source: "docs/spain-regions-scope.md:152-162, 249-251"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

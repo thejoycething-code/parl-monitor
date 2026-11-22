@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026
 
-> **NOT READY: awaiting sign-off. Readings of its votes awaiting confirmation: 4. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. Readings of its votes awaiting confirmation: 1. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-11 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -33,15 +33,15 @@ Life
 
 ### 🔒 Background / Context
 
-What: Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-07-15). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Bundesrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-07-15). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 4 with us, 11 against, 45 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (XXVIII/I/525)
-- Who: [CAMPAIGNER: who brought it]; Nationalrat
+- Who: [CAMPAIGNER: who brought it]; Bundesrat
 - Stage: ? (2026-07-15)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+- 5CA summary: 4 with us, 11 against, 45 undecided or with no record (Bundesrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 Method:
 1. emails to the Abgeordneten during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Nationalrat and a PDF of the total for every member
+3. a photographed handover at the Bundesrat and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Nationalrat on 2026-11-04. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Bundesrat on 2026-11-04. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own Abgeordneten in the week before 2026-11-04. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Nationalrat. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Bundesrat. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-04. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Nationalrat on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Bundesrat on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,24 +80,26 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Nationalrat (Abgeordneten).
+All members of the Bundesrat (Abgeordneten).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 60; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
 
 Vote against Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 at its next vote.
+Segment asks (if split): undecided: Vote against Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 at its next vote; allies: speak in the debate and use your constituents' numbers.
 
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+1. **Vote arithmetic:** 4 with us, 11 against, 45 undecided or with no record (Bundesrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
 2026-07-15: the Bundesrat voted on 'Antrag, keinen Einspruch zu erheben' (?).
-Storytelling: villain = [CAMPAIGNER: the villain]; princess = the Abgeordneten who have not yet decided; hero = the reader (a voter); helper = CitizenGO (carries the signatures to the Nationalrat).
+Storytelling: villain = [CAMPAIGNER: the villain]; princess = the Abgeordneten who have not yet decided; hero = the reader (a voter); helper = CitizenGO (carries the signatures to the Bundesrat).
 
 ### ✏️ What is the key point of injustice that is at stake here?
 
@@ -133,7 +135,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Nationalrat in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Bundesrat in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -151,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-5CA awaiting sign-off. Readings of this bill's votes waiting for a named person: 4. Nobody is placed and no target is set until they are confirmed.
+Five Column Analysis (Bundesrat): ++ x0  + x4  0 x45  - x11  -- x0. Targets (Y): 60. The sheet is beside this file: at-sterbeverfugungsgesetz-novelle-2026-stvfg-nov-20-xxviii-i-525-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -166,12 +168,10 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2026-06-10; last recorded event 2026-07-15; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `XXVIII/I/525` = against, confirmed by Christopher Joyce on 2026-10-12.
-- Readings of this bill's watched or tier-1 votes: 4 on file, 0 confirmed, 4 waiting.
+- Readings of this bill's watched or tier-1 votes: 4 on file, 3 confirmed, 1 waiting.
   - `XXVIII/I/525@XXVIII/NRSITZ/87#205.1` 2026-07-07 Abänderungsantrag der Abgeordneten Mag. Johanna Jachs, Mag. Selma Yildirim, M...: draft
-  - `XXVIII/I/525@XXVIII/NRSITZ/87#210` 2026-07-07 Gesetzesvorschlag in zweiter Lesung: draft
-  - `XXVIII/I/525@XXVIII/NRSITZ/87#210+2` 2026-07-07 Gesetzesvorschlag in dritter Lesung: draft
-  - `XXVIII/I/525@BR/BRSITZ/993#22` 2026-07-15 Antrag, keinen Einspruch zu erheben: draft
 - Confirm in docs/5ca-at-readings.md (tick, then `python3 tools/country_5ca.py --cc at --sign-from-doc --by NAME`).
+- 5CA: BR assisted dying, from CONFIRMED readings only. Readings for area 2: 1 signed, 1 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (4), newest last:
   - 2026-07-07 NR 'Abänderungsantrag der Abgeordneten Mag. Johanna Jachs, Mag. Selma Yildirim, Mag. Sophie...'  angenommen
   - 2026-07-07 NR 'Gesetzesvorschlag in zweiter Lesung'  angenommen
@@ -185,3 +185,6 @@ Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-17 tools/country_briefs.py refreshed by the builder
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

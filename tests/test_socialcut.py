@@ -4,6 +4,7 @@ import os
 import re
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -488,18 +489,22 @@ class FetchRetryTests(unittest.TestCase):
             if len(calls) == 1:
                 raise http.client.IncompleteRead(b"half")
             return Handle(b"whole segment")
-        hlsfetch.time = __import__("time")
-        got = hlsfetch._get("https://x/seg.ts", opener=opener)
+        # The backoff is asserted, not slept (20 October 2026: 1.5 s of
+        # real wall time for nothing the test reads).
+        with mock.patch("time.sleep") as slept:
+            got = hlsfetch._get("https://x/seg.ts", opener=opener)
         self.assertEqual(got, b"whole segment")
         self.assertEqual(len(calls), 2)
+        self.assertEqual([c.args for c in slept.call_args_list], [(1.5,)])
 
     def test_it_gives_up_after_the_retries(self):
         import http.client
         from src import hlsfetch
         def opener(req, timeout):
             raise http.client.IncompleteRead(b"")
-        with self.assertRaises(http.client.IncompleteRead):
+        with mock.patch("time.sleep") as slept, self.assertRaises(http.client.IncompleteRead):
             hlsfetch._get("https://x/seg.ts", retries=2, opener=opener)
+        self.assertEqual([c.args for c in slept.call_args_list], [(1.5,), (3.0,)])
 
 
 class CaptionOverlapTests(unittest.TestCase):
@@ -568,3 +573,48 @@ class WholeDebateOffsetTests(unittest.TestCase):
 
     def test_no_event_start_means_no_shift(self):
         self.assertEqual(sc.whole_debate_offset({"date": "2026-10-12"}, "00-whole-debate-1650-1842.mp4"), 0.0)
+
+
+class LocateShiftTests(unittest.TestCase):
+    """22 Nov 2026: Turley's passage was spoken 31 s before her span's Hansard start;
+    the probe began 5 s before it and heard only the second half."""
+
+    STATE = {"event_start": "2026-11-17T11:34:12+00:00",
+             "speakers": [{"name": "Anna Turley", "spans": [["2026-11-17T17:59:22+00:00", "2026-11-17T18:01:00+00:00"]]}],
+             "alignment": {"ok": True, "anchors": [{"offset_s": -31.5}, {"offset_s": -25.2}]}}
+
+    def test_the_measured_offset_is_the_mean_of_a_passing_check(self):
+        from src import socialcut as sc
+        self.assertAlmostEqual(sc.measured_offset(self.STATE), -28.35)
+        self.assertEqual(sc.measured_offset(dict(self.STATE, alignment={"ok": False, "anchors": [{"offset_s": -90}]})), 0.0)
+        self.assertEqual(sc.measured_offset({}), 0.0)
+
+    def test_the_probe_is_shifted_and_led_so_the_whole_passage_is_heard(self):
+        import json as _json
+        import tempfile as _tf
+        from unittest import mock
+        from src import socialcut as sc, hlsfetch, alignclip
+        tmp = _tf.mkdtemp()
+        os.makedirs(os.path.join(tmp, "clips", "hd"))
+        passage = "I am actually very proud of the modern slavery amendments in this Bill"
+        asked = []
+
+        def fetch(manifest, lo, hi, out, ff, height=None, margin=0, log=None):
+            asked.append((lo, hi))
+            open(out, "w").close()
+            return lo, 1000
+
+        spoken_at = 23078.6                                   # sitting seconds, as heard
+
+        def transcribe(media, wav, ff, model_size=None, words_json=None, log=None):
+            lo = asked[-1][0]
+            words = [(w, spoken_at - lo + i * 0.4, spoken_at - lo + i * 0.4 + 0.3) for i, w in enumerate(passage.split())]
+            _json.dump(words, open(words_json, "w"))
+            return words
+        with mock.patch.object(hlsfetch, "fetch_window", fetch), mock.patch.object(alignclip, "transcribe", transcribe):
+            got = sc.locate_passage(tmp, self.STATE, {"name": "Anna Turley MP", "passage": passage}, None, "m", log=lambda *_a: None)
+        span_start = 23110.0                                  # 17:59:22 against 11:34:12 UTC
+        self.assertAlmostEqual(asked[0][0], span_start - 28.35 - sc.PROBE_LEAD_S, places=1)
+        self.assertLess(asked[0][0], spoken_at)
+        self.assertIsNotNone(got)
+        self.assertAlmostEqual(got[0], spoken_at, places=1)

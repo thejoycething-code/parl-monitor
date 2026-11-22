@@ -30,8 +30,19 @@ prayer). Three requests per kind of thing, all official:
 Congress.gov's congressional-record endpoints were probed too: they index
 the same issues by volume and number and point back to GovInfo's files.
 
-NO KEY, NO RUN. A missing key is one [gap] line and the step skips: the
-listing is the only way to know which days exist.
+NO KEY: THE SITEMAP (21 October 2026, parity package 11, branch
+speeches-questions). The step stored nothing on the Mac Mini: the Mini has
+no congress_api_key (its ~/runner/env and config/secrets.yaml carry none;
+the key is a GitHub Actions secret and a laptop secret only), so every Mini
+run of the US weekly logged "no congress_api_key: the Congressional Record
+step skipped" (9, 10 and 16 October 2026) and us_record_speeches stayed
+empty. Without a key the days are now listed from GovInfo's own sitemap for
+the collection, the one robots.txt on www.govinfo.gov names
+(www.govinfo.gov/sitemap/CREC_<year>_sitemap.xml, keyless): one <url> per
+day of the Record ('https://www.govinfo.gov/app/details/CREC-2026-10-19')
+with its <lastmod>, 29 KB for 2026, current to the previous day when
+measured. The rest of the read (metadata and pages) was always keyless and
+is unchanged. With a key, the API listing is used as before.
 
 WHAT A SPEECH IS. A granule with a member speaking (a congMember in its
 metadata), in the House, the Senate or the Extensions of Remarks, and not
@@ -626,6 +637,31 @@ def list_days(client, key, since, until):
     return out
 
 
+SITEMAP = "https://www.govinfo.gov/sitemap/CREC_{0}_sitemap.xml"
+_SITEMAP_URL = re.compile(r"(?s)<url>\s*<loc>[^<]*/(CREC-(\d{4}-\d{2}-\d{2})[^<]*?)</loc>"
+                          r"(?:\s*<lastmod>([^<]*)</lastmod>)?")
+
+
+def parse_sitemap(text):
+    """[{packageId, dateIssued, lastModified, congress}] from a CREC year sitemap."""
+    out = []
+    for pid, date, lastmod in _SITEMAP_URL.findall(text or ""):
+        out.append({"packageId": pid.strip(), "dateIssued": date, "lastModified": lastmod or None,
+                    "congress": us_store.congress_on(date)})
+    return out
+
+
+def list_days_sitemap(client, since, until):
+    """Every CREC package dated in [since, until], from GovInfo's keyless
+    sitemap, one file per year. Raises FetchError."""
+    out = []
+    for year in range(int(since[:4]), int(until[:4]) + 1):
+        raw = client.get_bytes(SITEMAP.format(year), FEED, "sitemap-{0}".format(year))
+        out += [p for p in parse_sitemap(raw.decode("utf-8", "replace"))
+                if since <= p["dateIssued"] <= until]
+    return out
+
+
 def due(conn, packages, today, congresses):
     """The days to read, newest first, and the number already held."""
     held = {r[0]: (r[1], r[2]) for r in conn.execute(
@@ -654,9 +690,8 @@ def restamp(conn, packages, today):
 
 
 def stamp(conn, today):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/us_record.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/us_record.py")
     conn.commit()
 
 
@@ -669,7 +704,8 @@ def pull(conn, client, today, key, since=None, until=None, tax=None, budget=None
     since = since or first_date(today)
     until = until or today
     try:
-        packages = list_days(client, key, since, until)
+        packages = list_days(client, key, since, until) if key else \
+            list_days_sitemap(client, since, until)
         # Read now, while the listing is the last reply: the page fetches
         # below run in parallel and carry no rate-limit headers anyway.
         rate = {k.lower(): v for k, v in (getattr(client, "last_headers", None) or {}).items()}
@@ -796,10 +832,8 @@ def main():
         return 0
     key = congress_key()
     if not key:
-        db.record_gap(conn, FEED, "no congress_api_key: the Congressional Record step "
-                                  "skipped (GovInfo's listing is keyed)", today)
-        conn.close()
-        return 1
+        print("us-record: no congress_api_key; the days are listed from GovInfo's keyless "
+              "sitemap instead")
     client = guard(HttpClient(raw_dir=args.raw_dir or os.path.join(ROOT, "data", "raw")), FEED)
     _days, _ours, gaps = pull(conn, client, today, key, since=args.since, until=args.until,
                               budget=drain.Budget(args.budget_seconds), limit=args.limit,
@@ -808,8 +842,21 @@ def main():
         summary(conn)
         if not gaps:
             stamp(conn, today)
+        # The rules each House received under the Congressional Review Act,
+        # from the same days' "Executive Communications" (src/us_cra.py, 23
+        # October 2026: Chris, parity for the leaders). Its gaps are its own
+        # (feed us-cra) and never fail the speeches' run.
+        from src import us_cra
+        try:
+            us_cra.read(conn, client, today, budget=drain.Budget(CRA_BUDGET_S))
+        except Exception as exc:                        # noqa: BLE001
+            db.record_gap(conn, us_cra.FEED, "failed: {0}".format(str(exc)[:200]), today)
+            print("  [gap] us-cra: {0}".format(str(exc)[:200]))
     conn.close()
     return 1 if gaps else 0
+
+
+CRA_BUDGET_S = 300
 
 
 if __name__ == "__main__":

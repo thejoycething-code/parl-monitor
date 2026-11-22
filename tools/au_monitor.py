@@ -10,6 +10,19 @@ Decided 9 October 2026 (Christopher, confirming the US pattern): Australia
 gets its own edition, and it goes to him alone, as a DM, until it is good.
 Nothing posts to a channel. Modelled on tools/us_monitor.py.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout). render_edition is now src/monitor_countdown.assemble over
+render_classic: the sitting-days line, big dates, This week and Further
+afield from the shared agenda (country_agenda, src/agendas/au.py: the
+Federal Register's sitting days and last days to disallow an instrument,
+which is all the open sources date while aph.gov.au refuses us; the state
+parliaments' agendas from regional_agenda), then Reference (the bills board,
+Top lines, Dates that matter, the classic "Coming up" renamed "Instruments
+open for disallowance and the Parliament's state" (a dissolution, the
+instruments on our ground and any disallowance motion: what the tables do
+not show), the divisions, debate, the bills, the states, Coverage). A rewrite from a store with an older agenda run keeps the
+edition on disk.
+
 WHAT LEADS. The Federal Parliament moves our ground through divisions (House
 and Senate, with the Senate's pairs), bills reaching a new stage in the
 Hansard, new bills, and Acts; speeches in debate (tools/au_debates.py) and
@@ -30,6 +43,13 @@ INHERITED AREAS ARE MARKED. A division takes every tagged bill's areas
 only a bill did. Committee-stage amendments are moved by sheet number and
 their text is on aph.gov.au, which refuses our collectors, so they always
 read "bill only" until phase 1b.
+
+WHAT EACH MEMBER ARGUED (20 October 2026). Each Debate line carries, under
+it, the free session judge's one English sentence on what the member argued
+(src/country_whylines.py, written in jobs/editions-session-judge.sh, which
+then rewrites this edition) where it has read the speech; the countdown rows
+and big dates carry its why-lines through the shared countdown. Absent, the
+edition is as before.
 
 SCORES ARE OPTIONAL. Everything renders with no judge run at all (CLAUDE.md:
 everything must run with TRIAGE=stub). The judge (tools/au_triage.py) is
@@ -54,6 +74,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
@@ -259,8 +280,9 @@ def last_pull(conn):
 # --- coming up (tools/au_schedule.py) -------------------------------------------
 #
 # The APH sitting calendar, the Notice Papers and the Daily Programs are on
-# aph.gov.au, which refuses our collectors, so which bill comes up on which
-# day cannot be known here. What can: the sitting days the Federal Register
+# aph.gov.au, which refuses our collectors. Since 20 October 2026 the House's
+# own calendar, Daily Program and Notice Paper are read from HouseLive
+# (src/agendas/au.py); the Senate's remain out of reach. What can: the sitting days the Federal Register
 # of Legislation counts disallowance to (each last day for disallowance still
 # ahead is a day that House is due to sit), the instruments on our ground
 # whose disallowance window is open, any notice of a disallowance motion on
@@ -322,7 +344,10 @@ def coming_up(conn, today):
                                     "last_day_house, last_day_senate, '9999'), title_id")
             if visible(r["areas"])]
     parl = conn.execute("SELECT * FROM au_parliaments WHERE parliament=?", (PARLIAMENT,)).fetchone()
-    return {"read": read["last_run"], "days": days, "open": open_all, "ours": ours, "parl": parl}
+    house_cal = bool(conn.execute("SELECT 1 FROM au_sitting_days WHERE chamber='house' AND date >= ? "
+                                  "AND source='houselive-calendar' LIMIT 1", (today,)).fetchone())
+    return {"read": read["last_run"], "days": days, "open": open_all, "ours": ours, "parl": parl,
+            "house_calendar": house_cal}
 
 
 def _motions(r):
@@ -362,10 +387,12 @@ def render_coming_up(conn, today, names):
         return [head, "", "*The week ahead was not collected for this edition "
                           "(tools/au_schedule.py has not run on this store).*", ""]
     out = [head, "",
-           "*The sitting calendar, the Notice Papers and the Daily Programs are on aph.gov.au, "
-           "which refuses our collectors, so this cannot say which bill comes up or when. What "
-           "it can see, from the Federal Register of Legislation and the Parliamentary Handbook "
-           "(read {0}):*".format(c["read"]), ""]
+           "*The House's days are its own calendar on HouseLive (live.reps.gov.au), and its "
+           "Daily Program and Notice Paper items on our ground are in This week and Further "
+           "afield once each is up (usually the afternoon before a sitting). The Senate's calendar, "
+           "Notice Paper and Order of Business are only on aph.gov.au, which refuses our "
+           "collectors: its days are the Federal Register of Legislation's disallowance clock. "
+           "Read {0}:*".format(c["read"]), ""]
     parl = c["parl"]
     if parl is not None and parl["dissolution"]:
         out += ["**The {0}th Parliament was dissolved on {1}** (Parliamentary Handbook): every "
@@ -373,14 +400,16 @@ def render_coming_up(conn, today, names):
     for ch in ("house", "senate"):
         days = c["days"][ch]
         label = "House" if ch == "house" else "Senate"
+        src = ("the House's calendar" if ch == "house" and c.get("house_calendar")
+               else "disallowance clocks")
         if days:
-            out.append("- **{0}**: next sitting {1}; days due to sit in the next {2} days: "
-                       "{3}.".format(label, long_date(days[0]), AHEAD_DAYS, day_runs(days)))
+            out.append("- **{0}**: next sitting {1}; days due to sit in the next {2} days "
+                       "({4}): {3}.".format(label, long_date(days[0]), AHEAD_DAYS, day_runs(days), src))
         else:
             out.append("- **{0}**: no sitting day ahead is visible.".format(label))
-    out += ["", "*These are the days the Register counts disallowance to: every one is a sitting "
-                "day, but a sitting day on which no instrument's clock ends is missing, and "
-                "Senate estimates are not shown.*", ""]
+    out += ["", "*The Senate's days are those the Register counts disallowance to: every one is a "
+                "sitting day, but a sitting day on which no instrument's clock ends is missing, "
+                "and Senate estimates are not shown.*", ""]
     out.append("**Instruments open for disallowance on our ground: {0} of {1}.**".format(
         len(c["ours"]), c["open"]))
     if c["ours"]:
@@ -408,7 +437,9 @@ def coming_up_dm(conn, today):
     motions = sum(len(_motions(r)) for r in c["ours"])
     if motions:
         parts.append("{0} disallowance motion(s) on them".format(motions))
-    return "*Coming up:* " + "; ".join(parts) + " (from the Register; the APH calendar is blocked)."
+    return "*Coming up:* " + "; ".join(parts) + (
+        " (House: HouseLive; Senate: the Register's disallowance clock)."
+        if c.get("house_calendar") else " (from the Register; the APH calendar is blocked).")
 
 
 # --- debate (tools/au_debates.py) -----------------------------------------------
@@ -433,17 +464,27 @@ def _speeches(conn, where, params=()):
     return [r for r in rows if visible(r["areas"])]
 
 
-def speech_line(r, names):
+def speech_line(r, names, said=None):
+    """One speech: who, when, on what, a short excerpt and the link; and,
+    under it, what the member argued in one English sentence where the free
+    session judge has written it (src/country_whylines.py, `said` from its
+    load(conn, "au"); 20 October 2026), as Canada's debates carry theirs.
+    No line, nothing under it."""
     bills = json.loads(r["bill_ids"] or "[]")
     on = clip(r["minor_heading"] or r["major_heading"] or "?", 80)
     if bills:
         on += " ({0})".format(", ".join("[{0}]({1})".format(b, bill_url(b)) for b in bills[:2]))
-    return ("- {0} **{1}**, {2}, {3} ({4}){5}, on {6}: \"{7}\" [Hansard]({8}). "
+    text = ("- {0} **{1}**, {2}, {3} ({4}){5}, on {6}: \"{7}\" [Hansard]({8}). "
             "*Areas: {9} (matched on {10}).*".format(
                 score_mark(r["triage_score"]), r["chamber"].title(), r["date"],
                 r["name"] or "?", PARTY.get(r["party"], r["party"] or "?"),
                 KIND_LABEL.get(r["kind"], ""), on, clip(r["excerpt"], 200), r["url"],
                 names_of(visible(r["areas"]), names), FROM_LABEL.get(r["areas_from"], "?")))
+    from src import country_whylines
+    line = (said or {}).get(country_whylines.item_key("au", "speech", r["speech_key"]))
+    if line:
+        text += "\n  - *Argued:* {0}".format(oneline(line))
+    return text
 
 
 def render_debate(conn, today, since, month, names):
@@ -451,24 +492,121 @@ def render_debate(conn, today, since, month, names):
     head = "## Debate"
     if week is None:
         return [head, "", "*Debates were not collected for this edition.*", ""]
+    from src import country_whylines
+    said = country_whylines.load(conn, "au")
     note = ("*Speeches and motions on our ground in the House and the Senate, from the "
             "OpenAustralia Foundation's parse of the Hansard: matched on the speaker's own "
             "words, or on the bill being debated for a full speech (150 words or more) that "
             "matched nothing itself. One line each and the link, never the speech.*")
+
+    def noted(lines):
+        # As Canada's debates (tools/ca_monitor.debate_section): say what the
+        # "Argued" lines are, only when one is shown.
+        if any("\n  - *Argued:*" in ln for ln in lines):
+            return note.rstrip("*") + (" Under a speech, the Argued line says in one sentence what the "
+                                       "member argued, where the free session judge has read the excerpt.*")
+        return note
     if week:
-        out = ["{0} this week ({1})".format(head, len(week)), "", note, ""]
-        out += [speech_line(r, names) for r in week[:DEBATE_LINES]]
+        shown = [speech_line(r, names, said) for r in week[:DEBATE_LINES]]
+        out = ["{0} this week ({1})".format(head, len(week)), "", noted(shown), ""]
+        out += shown
         if len(week) > DEBATE_LINES:
             out.append("\n_...and {0} more._".format(len(week) - DEBATE_LINES))
         return out + [""]
     recent = _speeches(conn, "date > ? AND date <= ?", (month, today)) or []
-    out = ["{0} (none this week; last 30 days: {1})".format(head, len(recent)), "", note, ""]
-    out += [speech_line(r, names) for r in recent[:DEBATE_LINES]] or [
+    shown = [speech_line(r, names, said) for r in recent[:DEBATE_LINES]]
+    out = ["{0} (none this week; last 30 days: {1})".format(head, len(recent)), "", noted(shown), ""]
+    out += shown or [
         "*No speech on our ground in the last 30 days, or the debates backfill has not reached "
         "them yet (it reads newest days first).*"]
     if len(recent) > DEBATE_LINES:
         out.append("\n_...and {0} more._".format(len(recent) - DEBATE_LINES))
     return out + [""]
+
+
+PETITION_LINES = 15
+
+
+def _petition_rows(conn, since, until):
+    conn.row_factory = sqlite3.Row
+    try:
+        rows = conn.execute("SELECT * FROM country_petitions WHERE cc = 'au' AND opened > ? AND opened <= ? "
+                            "ORDER BY opened DESC, COALESCE(signatures, 0) DESC, item_id",
+                            (since, until)).fetchall()
+    except sqlite3.Error:
+        return None
+    return [r for r in rows if visible(r["areas"]) or r["watch_keys"] not in (None, "", "[]")]
+
+
+def _responses(conn, since, until):
+    conn.row_factory = sqlite3.Row
+    try:
+        rows = conn.execute("SELECT * FROM au_petition_responses WHERE date > ? AND date <= ? "
+                            "ORDER BY date DESC, seq", (since, until)).fetchall()
+    except sqlite3.Error:
+        return []
+    return [r for r in rows if visible(r["areas"])]
+
+
+def petition_line(r, names):
+    """One petition: chamber, day, its request verbatim (clipped), the count
+    the Hansard prints, who presented it, its areas."""
+    house = "House" if r["source"] == "hr" else "Senate"
+    count = "{0:,} signatures".format(r["signatures"]) if r["signatures"] is not None else \
+        "no count printed"
+    num = r["item_id"].split(":", 1)[-1]
+    label = "{0} ".format(num) if r["source"] == "hr" else ""
+    return ("- **{0}**, {1}: {2}[{3}]({4}). {5}; {6}{7}. *Areas: {8}.*".format(
+        house, r["opened"], label, clip(r["title"], 160), r["url"], count,
+        "presented by the " + r["author"] if r["author"] == "Standing Committee on Petitions" else
+        "presented by " + (r["author"] or "?"),
+        "; " + oneline(r["status"]).split("; ", 1)[1] if "; " in (r["status"] or "") else "",
+        names_of(visible(r["areas"]), names) or "watched"))
+
+
+def render_petitions(conn, today, names):
+    """The Petitions block (29 October 2026): petitions on our ground the
+    House presented or the Senate received in the edition's week (else the
+    last 30 days), and the House's ministerial responses on our ground, from
+    the Hansard (tools/au_petitions.py). Open e-petitions are on aph.gov.au,
+    which refuses us: said under the heading."""
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    month = (datetime.date.fromisoformat(today) - datetime.timedelta(days=30)).isoformat()
+    week = _petition_rows(conn, since, today)
+    if week is None:
+        return None
+    note = ("*Petitions on our issues presented to the House by its Petitions Committee or lodged and tabled "
+            "in the Senate, from the official Hansard (the count is the one it prints). Petitions still open "
+            "for signature, their counts and closing dates are on aph.gov.au, which refuses our collectors: "
+            "not collected.*")
+    rows, head = week, "## Petitions presented this week ({0})".format(len(week))
+    if not week:
+        rows = _petition_rows(conn, month, today) or []
+        head = "## Petitions presented (none on our issues this week; last 30 days: {0})".format(len(rows))
+    out = [head, "", note, ""]
+    out += [petition_line(r, names) for r in rows[:PETITION_LINES]] or [
+        "*No petition on our issues presented in the last 30 days.*"]
+    if len(rows) > PETITION_LINES:
+        out.append("\n_...and {0} more, on the petitions page._".format(len(rows) - PETITION_LINES))
+    answered = _responses(conn, month, today)
+    if answered:
+        out += ["", "*Ministerial responses on our issues presented to the House in the last 30 days "
+                    "(the letter's own words, clipped):*", ""]
+        for r in answered[:PETITION_LINES]:
+            cites = ", ".join(petitions_loads(r["cites"]))
+            out.append("- {0}, **{1}** ({2}){3}: \"{4}\" *Areas: {5}.*".format(
+                r["date"], oneline(r["subject"]), oneline(r["minister"]),
+                ", answering " + cites if cites else "", clip(r["excerpt"], 220),
+                names_of(visible(r["areas"]), names)))
+    return "\n".join(out) + "\n"
+
+
+def petitions_loads(raw):
+    try:
+        got = json.loads(raw or "[]")
+    except (TypeError, ValueError):
+        return []
+    return [str(x) for x in got] if isinstance(got, list) else []
 
 
 # --- rendering ---------------------------------------------------------------
@@ -517,7 +655,9 @@ def division_lines(conn, groups, names):
     return out
 
 
-def render_edition(conn, today):
+def render_classic(conn, today):
+    """The edition as it was before the countdown layout (19 October 2026);
+    render_edition re-assembles it."""
     conn.row_factory = sqlite3.Row
     names = area_names()
     since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
@@ -577,13 +717,13 @@ def render_edition(conn, today):
     ahead = coming_up(conn, today)
     nxt = [d[0] for d in (ahead["days"].values() if ahead else []) if d]
     if nxt:
-        out.append("- **{0}**: Parliament next sits (the House or the Senate; see Coming up). "
+        out.append("- **{0}**: Parliament next sits (the House or the Senate; see the sitting-days line). "
                    "The last sitting day in the store is {1}.".format(
                        long_date(min(nxt)), last_sitting(conn) or "?"))
-    out += ["- **The sitting calendar and Senate estimates** are published on aph.gov.au, which "
-            "refuses our collectors; the sitting days in Coming up are read from the Federal "
-            "Register of Legislation's disallowance clock, not the calendar. The last sitting "
-            "day in the store is {0}.".format(last_sitting(conn) or "?"), ""]
+    out += ["- **The Senate's calendar and Senate estimates** are published on aph.gov.au, which "
+            "refuses our collectors; the Senate's sitting days in this edition are read from the "
+            "Federal Register of Legislation's disallowance clock (the House's from its own "
+            "calendar on HouseLive). The last sitting day in the store is {0}.".format(last_sitting(conn) or "?"), ""]
     out += render_coming_up(conn, today, names)
 
     if week:
@@ -620,6 +760,7 @@ def render_edition(conn, today):
 
     n = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731
     out += ["", "## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "au"),
             "- **Collected:** {0} bills of the {1}th Parliament ({2} on our ground, {3} became "
             "Acts), {4} House and {5} Senate divisions with every member's vote and the Senate's "
             "pairs, from {6} Hansard sitting-day files. Last pull: {7}.".format(
@@ -633,15 +774,23 @@ def render_edition(conn, today):
             "- **Blocked:** aph.gov.au and ParlInfo refuse our collectors (an Azure WAF block "
             "page on every request). So this edition has no bill texts, explanatory memoranda, "
             "bills digests or sponsors, no amendment sheets (committee-stage amendments read "
-            "\"bill only\"), no Votes and Proceedings or Journals of the Senate, no sitting "
-            "calendar (the sitting days in Coming up are the Federal Register of Legislation's "
-            "disallowance clock), no Notice Papers or Daily Programs, no Senate estimates, no "
-            "committee inquiries or submissions, and no e-petitions. Divisions and bill stages come from the OpenAustralia Foundation's "
+            "\"bill only\"), no Votes and Proceedings or Journals of the Senate, no Senate "
+            "sitting calendar (the Senate's days in this edition are the Federal Register of "
+            "Legislation's disallowance clock), no Senate Notice Paper or Order of Business, "
+            "no Senate estimates, no "
+            "committee inquiries or submissions, and no open e-petitions (petitions are collected once presented, "
+            "from the Hansard). Divisions and bill stages come from the OpenAustralia Foundation's "
             "parse of the official Hansard; Acts from the Federal Register of Legislation.",
             "- **Debates:** {0} speech(es) and motion(s) on our ground from {1} Hansard day "
             "file(s) read for debates (the speeches themselves are never stored).".format(
                 _count(conn, "SELECT COUNT(*) FROM au_speeches"),
                 _count(conn, "SELECT COUNT(*) FROM au_debate_days")),
+            "- **Petitions:** {0} petition(s) presented to the House or tabled in the Senate and {1} "
+            "ministerial response(s), from {2} Hansard day(s) read (the official Hansard XML, "
+            "tools/au_petitions.py).".format(
+                _count(conn, "SELECT COUNT(*) FROM country_petitions WHERE cc='au'"),
+                _count(conn, "SELECT COUNT(*) FROM au_petition_responses"),
+                _count(conn, "SELECT COUNT(*) FROM au_petition_days")),
             "- **States and territories:** {0} bills and motions and {1} Acts from the eight "
             "state and territory sources (tools/au_states.py); what each answered and what is "
             "blocked is under State coverage above.".format(*au_states_edition.coverage_count(conn)),
@@ -657,6 +806,61 @@ def _count(conn, sql):
         return conn.execute(sql).fetchone()[0]
     except sqlite3.Error:
         return 0
+
+
+REFERENCE_ORDER = ("Top lines", "Dates that matter", "Instruments open for disallowance", "Divisions",
+                   "Debate", "Bills that moved", "New bills", "Before Parliament", "Enacted",
+                   "States and territories")
+# The classic "Coming up" is kept, renamed and under Reference: besides the
+# sitting days (now the sitting-days line) it holds what only it shows, a
+# dissolution, the instruments on our ground open for disallowance and any
+# notice of a disallowance motion.
+RENAMED = (("Coming up", "Instruments open for disallowance and the Parliament's state"),)
+DROPPED = ()
+APH_MISSING = ("the Senate's calendar and business (aph.gov.au refuses our collectors; the Senate's days "
+               "shown are the Federal Register's disallowance clocks; the House's are its own, from "
+               "HouseLive)",)
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import au as au_edition
+    return mc.build(conn, au_edition.COUNTRY, today, extra_missing=APH_MISSING)
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT above)."""
+    from src import monitor_countdown as mc
+    from src.agendas import au as au_agenda
+    from src.editions import au as au_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    conn.row_factory = sqlite3.Row
+    notes = mc.notes(conn, au_edition.COUNTRY, today, cdn, au_agenda.SOURCE)
+    classic = render_classic(conn, today)
+    for old, new in RENAMED:
+        classic = classic.replace("\n## " + old + "\n", "\n## " + new + "\n", 1)
+    return mc.assemble(classic, cdn, today, au_edition.COUNTRY,
+                       reference_order=REFERENCE_ORDER, dropped=DROPPED, note_lines=notes,
+                       extra=[render_petitions(conn, today, area_names())] + list(secondary_leg_blocks(conn, today)))
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    'source the data where we are short'): the legislative instruments open for disallowance (the Federal Register of Legislation's list, with each House's last day) on our ground in
+    sec_leg (src/secondary_leg_sources/au.py) that moved in the edition's
+    week, then those still live, each with its procedure and its status read
+    from its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si and as tools/us_monitor.py and ca_monitor.py do.
+    Nothing on our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    try:
+        block = ccd.secondary_leg_block(conn, ["au"], since, today)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
+    return (block,) if block else ()
 
 
 def dm_summary(conn, today, path=None):
@@ -686,9 +890,15 @@ def dm_summary(conn, today, path=None):
             "*[{0}]* ".format(r["triage_score"]) if r["triage_score"] is not None else "",
             r["bill_id"], clip(r["title"], 80), stage(r)[1],
             "\n   _{0}_".format(oneline(why)) if why else ""))
-    ahead = coming_up_dm(conn, today)
+    ahead = coming_up_dm(conn, today)       # the Register's line: sittings and motions
     if ahead:
         lines.append(ahead)
+    try:                                    # the countdown's lines (19 October 2026)
+        from src import monitor_countdown as mc
+        lines += mc.dm_lines(countdown(conn, today), today)
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
+    conn.row_factory = sqlite3.Row
     from src import au_states_edition
     states = au_states_edition.dm_line(conn, today)
     conn.row_factory = sqlite3.Row
@@ -718,10 +928,9 @@ def main():
         print(text)
         return 0
     if args.edition:
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(text + "\n")
-        print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
+        from src import monitor_countdown as mc
+        if mc.write_guarded(conn, "au", path, text):
+            print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
                                                      text.count("\n") + 1))
     if args.dm:
         from src import publish

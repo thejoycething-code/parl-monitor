@@ -1,0 +1,48 @@
+# Komparić Devčić, Ana
+
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
+
+- **Party:** NZ; as listed, not party at the vote, X6
+- **Constituency or region:** VIII. izborna jedinica
+- **Status:** sitting, on the source's current list
+- **Source id:** `komparic-devcic-ana-9-saziv`
+
+## Length of service
+
+- Not in the service source read (hr-sazivi, 21 November 2026: the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; hr-zastupnici, 21 November 2026: each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+
+## Votes on our ground (17)
+
+Recorded positions (17): “for” 13, “abstained” 2, “against” 2.
+By area (every vote): sex-based rights: “for” 4; parental rights and education: “against” 2, “abstained” 1, “for” 1; marriage and family: “for” 9, “abstained” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 19 Mar 2020 | for | NZ (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, drugo čitanje, P.Z. br. 815 - predlagateljica: Vlada Repu…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-zakona-o-rodiljnim-i-roditeljskim-potporama?t=115208&tid=208602) | marriage and family, tier 2 |
+| 31 Jan 2020 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, prvo čitanje, P.Z. br. 815 - predlagateljica: Vlada Republike Hrv…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-zakona-o-rodiljnim-i-roditeljskim-potporama-prvo?t=114194&tid=208430) | marriage and family, tier 2 |
+| 9 May 2019 | for | NZ (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2018. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2018-godinu-podnositeljica?t=109329&tid=207797) | parental rights and education, tier 2 |
+| 23 Mar 2019 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O OBITELJSKOM POLJOPRIVREDNOM GOSPODARSTVU, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-zakona-o-obiteljskom-poljoprivrednom-gospodarstvu-s?t=108198&tid=207687) | marriage and family, tier 2 |
+| 1 Mar 2019 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-obiteljskog-zakona-prvo-citanje-pz-br-228-4?t=107255&tid=207602) · question put: a conclusion not to accept the bill, so 'for' was to reject it · their vote meant: to reject the text “PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 -…” (the record says a Yes here rejects it) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 8 Feb 2019 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, prvo čitanje, P.Z. br. 305 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-7?t=107237&tid=207593) | marriage and family, tier 2 |
+| 13 Jul 2018 | abstained | NZ (as listed, not at the vote) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, drugo čitanje, P.Z. br. 334 - pr…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-odgoju-i-obrazovanju-u-0?t=46002&tid=205827) | parental rights and education, tier 2 |
+| 14 Jun 2018 | for | NZ (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2017. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova;](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2017-godinu-0?t=45690&tid=205671) | sex-based rights, tier 2 |
+| 14 Jun 2018 | abstained | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O DOPLATKU ZA DJECU, prvo čitanje, P.Z. br. 337 - predlagateljica: Vlada Republike Hrvatske;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-doplatku-za-djecu-prvo-citanje-0?t=45758&tid=205705) | marriage and family, tier 2 |
+| 14 Jun 2018 | against | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 334 - predlagatel…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-10?t=45754&tid=205703) | parental rights and education, tier 2 |
+| 13 Apr 2018 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM P…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-sprecavanju-i-borbi-3?t=45512&tid=205582) | sex-based rights, marriage and family, tier 1 |
+| 11 Nov 2017 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZA POKRETANJE PITANJA POVJERENJA NADI MURGANIĆ, MINISTRICI ZA DEMOGRAFIJU, OBITELJ, MLADE I SOCIJALNU POLITIKU - predlagatelji: 3…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-za-pokretanje-pitanja-povjerenja-nadi-murganic-ministrici-za-1?t=44864&tid=205258) | marriage and family, tier 2 |
+| 14 Jul 2017 | for | NZ (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2016. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova;](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2016-godinu-1?t=44316&tid=204984) | sex-based rights, tier 2 |
+| 14 Jul 2017 | against | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O PRAVOBRANITELJU ZA DJECU, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P. Z. br. 162;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-pravobranitelju-za-djecu-s-konacnim-prijedlogom-zakona-hitni-0?t=44530&tid=205091) | parental rights and education, tier 2 |
+| 19 Jun 2017 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-0?t=44164&tid=204908) | marriage and family, tier 2 |
+| 8 Feb 2017 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RAVNOPRAVNOSTI SPOLOVA, prvo čitanje, P.Z.E. br. 68;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-ravnopravnosti-spolova-prvo-0?t=43792&tid=204722) | sex-based rights, tier 2 |
+| 8 Feb 2017 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O ZAŠTITI OD NASILJA U OBITELJI, prvo čitanje, P.Z.E. br. 67;](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-zastiti-od-nasilja-u-obitelji-prvo-citanje-pze-br-67-0?t=43790&tid=204721) | marriage and family, tier 2 |
+
+## Notes
+
+- Party: The Sabor's vote service prints no party. Where the plenary transcripts show the member speaking for a party on both sides of a vote's date, that party is shown and said to come from the transcripts; otherwise the party is the member list's when the vote was collected, as listed, not party at the vote (X6). On a conclusion not to accept a bill, 'for' was a vote to reject it (each vote line says what was put).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -1,12 +1,12 @@
 # JUVINAO CLAVIJO CATHERINE
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** ALIANZA VERDE; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/juvinao clavijo catherine`
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -14,6 +14,13 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 3 Sep 2025 | PARIDAD ELECTORAL | camara/2025/301 | author | sex-based rights |
 | 6 Aug 2025 | EDAD DEL CONSENTIMIENTO SEXUAL PARA MENORES | camara/2025/200 | author | sex-based rights, prostitution and trafficking |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
+|  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
+
+## Committees and groups (3)
+
+- **Committees:** Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

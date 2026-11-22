@@ -1,0 +1,76 @@
+# Isabelle Moret
+
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
+
+- **Party:** FDP-Liberale; latest seen in the member list
+- **Constituency or region:** Waadt
+- **Parliamentary group (latest):** RL
+- **Status:** not on the source's current list
+- **Source id:** `1346`
+
+## Length of service
+
+- **Last period ended:** 9 June 2022
+- **Periods:** 4 December 2006 to 9 June 2022 (Nationalrat; RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: RL (4 December 2006 to 9 June 2022).
+
+Party spells, as the source dates them: FDP (4 December 2006 to 4 December 2011); FDP-Liberale (5 December 2011 to 9 June 2022).
+
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-14; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 3 rest on speech readings.
+
+## Party history
+
+- Recorded at votes in the store: RL (first 2 December 2019, last 9 June 2022).
+
+## Votes on our ground (296)
+
+Recorded positions (296): “Ja” 133, “Nein” 79, “Präsident” 38, “Nicht teilgenommen” 27, “Enthaltung” 18, “Entschuldigt” 1.
+By area (every vote): abortion: “Nein” 5, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Präsident” 7, “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; conversion practices: “Präsident” 4, “Ja” 3; sex-based rights: “Präsident” 11, “Ja” 9, “Nicht teilgenommen” 5, “Enthaltung” 4, “Nein” 2, “Entschuldigt” 1; parental rights and education: “Nein” 10, “Nicht teilgenommen” 3, “Enthaltung” 2, “Präsident” 2, “Ja” 1; free speech and civil liberties: “Ja” 5, “Nein” 3, “Nicht teilgenommen” 3, “Enthaltung” 2, “Präsident” 1; religious freedom: “Präsident” 9, “Nein” 3, “Ja” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 104, “Nein” 48, “Nicht teilgenommen” 16, “Enthaltung” 10, “Präsident” 9; surrogacy and embryology: “Ja” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 5, “Nicht teilgenommen” 4, “Enthaltung” 1, “Präsident” 1; organ donation: “Ja” 10, “Nein” 4, “Präsident” 3, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 211 vote(s): with their party's majority 203, against it 8.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 9 Jun 2022 | Nein | RL (at the vote) | [Annahme des Postulates; on: Forschung und Erkenntnisse über Fundamentalismus in Parallelgesellschaften](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214304) · bill's areas | religious freedom |
+| 8 Jun 2022 | Ja | RL (at the vote) | [Annahme der Motion; on: Schützen wir unsere Institutionen vor "Hate Speech"](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204357) · bill's areas | free speech and civil liberties |
+| 8 Jun 2022 | Nicht teilgenommen | RL (at the vote) | [Annahme der Motion; on: Menschen sind keine Ware. Nordisches Modell für die Schweiz (Sexkaufverbot)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204216) · bill's areas | prostitution and trafficking |
+| 8 Jun 2022 | Nicht teilgenommen | RL (at the vote) | [Annahme der Motion; on: Recht auf Schwangerschaftsabbruch. Eine bevormundende Gesetzgebung ändern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204140) · bill's areas | abortion |
+| 8 Jun 2022 | Nicht teilgenommen | RL (at the vote) | [Annahme der Motion; on: Nationale Strategie zur Bekämpfung der Cyber-Pädokriminalität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204084) · bill's areas | prostitution and trafficking |
+| 8 Jun 2022 | Nicht teilgenommen | RL (at the vote) | [Annahme des Postulates; on: Evaluation der Revision der elterlichen Verantwortung nach Trennung oder Scheidung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203972) · bill's areas | sex-based rights, parental rights and education, marriage and family |
+| 8 Jun 2022 | Ja | RL (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme des Postulates); on: Für ein Familiengericht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223380) · bill's areas | marriage and family |
+| 8 Jun 2022 | Nicht teilgenommen | RL (at the vote) | [Antrag der Mehrheit (Annahme der Motion); on: Alle Kinder ab Geburt rechtlich absichern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223383) · bill's areas | marriage and family, surrogacy and embryology |
+| 8 Jun 2022 | Nicht teilgenommen | RL (at the vote) | [Antrag der Mehrheit (Anahme der Motion); on: Schaffung einer Datengrundlage zu Unterhaltsentscheiden im Familienrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214191) · bill's areas | parental rights and education, marriage and family |
+| 7 Jun 2022 | Nicht teilgenommen | RL (at the vote) | [Annahme der Motion; on: Die Beachtung der Regeln der französischen Sprache ist wichtiger als Ideologie](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20213143) · bill's areas | sex-based rights |
+| 1 Jun 2022 | Enthaltung | RL (at the vote) | [Annahme des Postulates; on: Nationaler Aktionsplan gegen LGBTQ-feindliche "hate crimes"](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203820) · bill's areas | sex-based rights, free speech and civil liberties |
+| 1 Jun 2022 | Nein | RL (at the vote) | [Annahme des Postulates; on: Anders in die Institutionen der familienergänzenden Kinderbetreuung investieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203806) · bill's areas | marriage and family |
+| 1 Jun 2022 | Nein | RL (at the vote) | [Annahme der Motion; on: Statistik über Kinder, die Zeuginnen und Zeugen von häuslicher Gewalt sind](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203772) · bill's areas | sex-based rights |
+| 1 Jun 2022 | Nein | RL (at the vote) | [Annahme des Postulates; on: Massnahmen zur Armutsprävention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203684) · bill's areas | marriage and family |
+| 1 Jun 2022 | Nein | RL (at the vote) | [Annahme der Motion; on: Bedarfsabhängige Kinderzulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203683) · bill's areas | marriage and family |
+| 1 Jun 2022 | Nein | RL (at the vote) | [Annahme des Postulates; on: Uneingeschränkte Achtung der Rechte von Menschen mit einer Behinderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203657) · bill's areas | assisted dying |
+| 1 Jun 2022 | Ja | RL (at the vote) | [Gesamtabstimmung; on: Verlängerung der Bundesbeiträge an die familienergänzende Kinderbetreuung bis Ende des Jahres 2024](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220403) | marriage and family, tier 2 |
+| 1 Jun 2022 | Ja | RL (at the vote) | [Gesamtabstimmung; on: Bundesgesetz über die Familienzulagen in der Landwirtschaft. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220018) | marriage and family, tier 2 |
+| 1 Jun 2022 | Ja | RL (at the vote) | [Art. 25a Abstimmung nach der Regel über die Ausgabenbremse; on: Bundesgesetz über die Familienzulagen in der Landwirtschaft. Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220018) | marriage and family, tier 2 |
+| 11 May 2022 | Nein | RL (at the vote) | [Annahme der Motion; on: Keine Kinderarmut](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203381) · bill's areas | parental rights and education |
+
+276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Dec 2020 | [Contact Tracing bei schulpflichtigen Jugendlichen über 12 Jahren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20206109) | 20.6109 | submitted by | parental rights and education |
+| 14 Jun 2019 | [Begleitung von Frauen mit dem Ziel der Gleichstellung von Frau und Mann. Wie sieht die Zukunft der Beratungsstellen aus?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20193621) | 19.3621 | submitted by | sex-based rights |
+
+## Notes
+
+- Party: Party is the member's party; the vote record names the parliamentary group (Fraktion) at each vote, which is what each vote line shows.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

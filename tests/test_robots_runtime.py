@@ -81,8 +81,20 @@ class WrittenPermissionTests(unittest.TestCase):
     TG = "https://data.tg.ch/api/explore/v2.1/catalog/datasets/"
     BL = "https://data.bl.ch/api/explore/v2.1/catalog/datasets/"
     AW = "https://www.abgeordnetenwatch.de/api/v2/"
-    # Permissions granted for a whole (keyless, dataset-less) API prefix.
-    API_WIDE = {AW}
+    # Permissions granted for a whole (keyless, dataset-less) API prefix, or
+    # for one named endpoint (Logius/KOOP, 22 October 2026: the SRU search
+    # and the internetconsultatie RSS feed).
+    SRU = "https://repository.overheid.nl/sru?"
+    IC_RSS = "https://www.internetconsultatie.nl/rss/feed"
+    # RIS (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies): the API
+    # controllers we read, the SOAP service and the documents path.
+    RIS = {"https://data.bka.gv.at/ris/api/v2.6/" + c for c in
+           ("Bundesrecht", "History", "Judikatur", "Landesrecht")} | {
+        "https://data.bka.gv.at/ris/ogd/v2.6/ogdrisservice.asmx", "https://ogd.ris.bka.gv.at/Dokumente/"}
+    # Parlament SR (16 November 2026): one keyed function of a base44 app.
+    SK_SPEECHES = "https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi"
+    SK_EXPORT = "https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesExport"
+    API_WIDE = {AW, SRU, IC_RSS, SK_SPEECHES, SK_EXPORT} | RIS
 
     def client(self, permissions=None):
         from tests.robots_fakes import RobotsServing
@@ -144,7 +156,9 @@ class WrittenPermissionTests(unittest.TestCase):
                 self.assertRegex(prefix, r"^https://[^/]+/api/explore/v2\.1/catalog/datasets/[^/]+/$")
                 self.assertIn(prefix.split("/datasets/")[1].rstrip("/"), doc)
         self.assertEqual(hosts, {"data.bs.ch", "data.tg.ch", "data.bl.ch", "dadosabertos.almg.gov.br",
-                                 "www.abgeordnetenwatch.de"})
+                                 "www.abgeordnetenwatch.de", "repository.overheid.nl",
+                                 "www.internetconsultatie.nl", "data.bka.gv.at", "ogd.ris.bka.gv.at",
+                                 "parlamentny-monitor-d6d7f53f.base44.app"})
         self.assertIn("Sie können sehr gerne die API benutzen", rg.PERMISSIONS[0].condition)
         self.assertIsNone(rg.probe_refusal(self.BS + "100311/records"))
         self.assertIsNotNone(rg.permission_for(self.TG + "sk-stat-140/exports/json"))
@@ -153,6 +167,30 @@ class WrittenPermissionTests(unittest.TestCase):
         self.assertIn("Johannes Hool", bl.granted_by)
         self.assertEqual(bl.date, "2026-10-13")
         self.assertIsNone(rg.permission_for(self.BL + "13100/records"))   # interests: not listed
+
+
+class LogiusKoopPermissionTests(unittest.TestCase):
+    """22 October 2026 (Chris, 'Action 2'): Logius (KOOP) wrote that the SRU
+    API may be queried in bulk and that open consultations are in the RSS
+    feed. Only those two endpoints skip robots.txt; the rest of both hosts
+    (Disallow: /) is still asked."""
+
+    def test_only_the_sru_endpoint_and_the_feed(self):
+        sru = ("https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0"
+               "&query=w.publicatienaam%3D%3DStaatsblad")
+        p = rg.permission_for(sru)
+        self.assertIn("Logius (KOOP)", p.granted_by)
+        self.assertEqual(p.date, "2026-10-22")
+        self.assertIn("429", p.condition)
+        self.assertIn("User-Agent meegeven wordt gewaardeerd", p.condition)
+        self.assertIs(rg.permission_for("https://www.internetconsultatie.nl/rss/feed"), p)
+        for other in ("https://repository.overheid.nl/frbr/officielepublicaties/stb/2026/x.xml",
+                      "https://repository.overheid.nl/sru",          # no query: not the search
+                      "https://www.internetconsultatie.nl/kindeerst",
+                      "https://www.internetconsultatie.nl/"):
+            self.assertIsNone(rg.permission_for(other), other)
+        doc = open(os.path.join(ROOT, "docs", "robots-runtime.md"), encoding="utf-8").read()
+        self.assertIn("KOOP26101236", doc)
 
 
 class AbgeordnetenwatchPermissionTests(unittest.TestCase):
@@ -339,8 +377,9 @@ class AgendaTests(unittest.TestCase):
         client, inner = self.client("User-agent: *\nDisallow: /leg19/\n")
         got = it_agenda.fetch(client, "2026-10-12", 14, log=quiet)
         self.assertEqual(got.points, [])
-        self.assertEqual(len(got.gaps), 1)
-        self.assertIn("robots.txt disallows", got.gaps[0])
+        # The calendar and (20 October 2026) the two committee weeks: each a gap.
+        self.assertEqual(len(got.gaps), 3)
+        self.assertTrue(all("robots.txt disallows" in g for g in got.gaps), got.gaps)
         self.assertEqual(inner.asked, [])
 
     def test_unreachable_robots_skips_the_host(self):
@@ -355,7 +394,9 @@ class AgendaTests(unittest.TestCase):
         got = it_agenda.fetch(client, "2026-10-12", 14, log=quiet)
         self.assertFalse(got.gaps)
         self.assertTrue(got.points)
-        self.assertEqual(len(inner.asked), 2)
+        # The calendar list and calendar, and the two committee weeks' grids
+        # (the index fixture links no convocation).
+        self.assertEqual(len(inner.asked), 4)
 
 
 class PetitionTests(unittest.TestCase):
@@ -618,6 +659,64 @@ class PatientReadTests(unittest.TestCase):
             saved = json.load(fh)
         self.assertEqual(saved["fetched_at"], self.clock.wall)
         self.assertIn("Disallow: /x/", saved["text"])
+
+    # RFC 9309 2.3.1.4 (13 November 2026): 30 days unreachable = no rules.
+    def _seed_ledger(self, first):
+        from src import prov_fetch
+        with open(prov_fetch.unreachable_ledger_path(self.cache), "w") as fh:
+            json.dump({"https://" + self.HOST: {"first": first, "last": first, "reason": "500"}}, fh)
+
+    def _ledger(self):
+        from src import prov_fetch
+        try:
+            with open(prov_fetch.unreachable_ledger_path(self.cache)) as fh:
+                return json.load(fh)
+        except OSError:
+            return {}
+
+    def _day(self, days_ago):
+        import time as _t
+        return _t.strftime("%Y-%m-%d", _t.gmtime(self.clock.wall - days_ago * 86400))
+
+    def test_first_failure_is_noted_and_still_disallows(self):
+        g, client = self.guard([500, 500])
+        self.assertTrue(g.refusal(self.PAGE)[1])
+        entry = self._ledger()["https://" + self.HOST]
+        self.assertEqual(entry["first"], self._day(0))
+
+    def test_unreachable_29_days_still_disallows(self):
+        self._seed_ledger(self._day(29))
+        g, client = self.guard([500, 500])
+        self.assertTrue(g.refusal(self.PAGE)[1])
+        self.assertEqual(self._ledger()["https://" + self.HOST]["first"], self._day(29))
+
+    def test_unreachable_30_days_reads_as_no_rules(self):
+        self._seed_ledger(self._day(32))
+        g, client = self.guard([500, 500])
+        self.assertIsNone(g.refusal(self.PAGE))
+        self.assertEqual(g.gaps, [])
+        self.assertTrue(any("for 32 days; read as unavailable" in l for l in self.logs))
+
+    def test_long_unreachable_by_timeout_too(self):
+        self._seed_ledger(self._day(40))
+        g, client = self.guard(["timeout"] * 3)
+        self.assertIsNone(g.refusal(self.PAGE))
+
+    def test_429_is_never_long_unreachable(self):
+        self._seed_ledger(self._day(40))
+        g, client = self.guard([429])
+        self.assertTrue(g.refusal(self.PAGE)[1])
+
+    def test_a_good_read_clears_the_ledger(self):
+        self._seed_ledger(self._day(10))
+        g, client = self.guard(["User-agent: *\nAllow: /\n"])
+        self.assertIsNone(g.refusal(self.PAGE))
+        self.assertNotIn("https://" + self.HOST, self._ledger())
+
+    def test_ledger_sits_beside_the_cache(self):
+        from src import prov_fetch
+        self.assertEqual(prov_fetch.unreachable_ledger_path("/srv/pm/data/robots-cache"),
+                         "/srv/pm/data/robots-unreachable.json")
 
     def test_cache_dir_sits_beside_data_raw_only(self):
         from src import prov_fetch

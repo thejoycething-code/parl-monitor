@@ -1,0 +1,248 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the BRAZIL monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Brazilian campaigner or channel get the Brazilian edition, or does it stay a DM to Chris alone?"
+    about: "Congresso Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/brazil-scope.md:13 (\"delivered to Christopher alone (Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: pec164-reading
+    decision: "Which side is ours on the committee vote on PEC 164/2012 (right to life from conception), whose kind could not be read automatically?"
+    about: "PEC 164/2012"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris answered in a note on the decisions page, 28 October 2026:
+      "Claude writes it for me"
+    options:
+      - "Chris reads it and writes yea/nay"
+      - "mark it not placeable"
+      - "leave it unscored"
+    recommended: "Chris reads it"
+    reason: "it tops the shortlist: watched bill, abortion, split vote"
+    source: "docs/5ca-br-shortlist.md (#1, camara-543252-60); config/br_stance.yaml:363"
+
+  - id: lexml-request
+    decision: "Does CitizenGO ask the LexML team (lexml@senado.leg.br) to allow /busca/SRU for identified programs, one source for every state's laws?"
+    about: "LexML"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send the request" on the decisions page, 28 October
+      2026.
+    options:
+      - "send the request"
+      - "don't send"
+    recommended: "send the request"
+    reason: "Chris said \"Yes, both\" on 13 October, but the ask is recorded as not sent"
+    source: "docs/brazil-regions-scope.md:146, 537-539"
+
+  - id: almg-paging
+    decision: "ALMG has not answered whether paging (p=, tp=) is allowed on its open-data API: chase it, or keep the capped one-by-one reads?"
+    about: "Minas Gerais"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-14
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "chase once (protocolo 126599)" on the decisions
+      page, 28 October 2026.
+    options:
+      - "chase once (protocolo 126599)"
+      - "wait"
+      - "accept the cap"
+    recommended: "chase once"
+    reason: "the cap leaves gap lines on heavy days"
+    source: "docs/brazil-regions-scope.md:313-314, 504-505"
+
+  - id: vantage-point
+    decision: "Is a Brazilian vantage point (a partner's machine, or a paid VPS) worth having for the five assemblies that answer neither the UK nor GitHub (RS, DF, ES, AP, MA)?"
+    about: "Rio Grande do Sul"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "go without" on the decisions page, 28 October 2026.
+    options:
+      - "a partner's machine in Brazil"
+      - "a VPS (paid)"
+      - "go without"
+    recommended: "a partner's machine if one exists, otherwise go without"
+    reason: "no paid proxy or VPS without Chris; a partner machine costs nothing"
+    source: "docs/brazil-regions-scope.md:530-531; docs/country-parity-handover.md:1250"
+
+  - id: reclassify-run
+    decision: "Is BR_RECLASSIFY run once on the Mini after the 20 October watchlist change (PDL 3/2025 added)?"
+    about: "reclassif"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
+    options:
+      - "run it once"
+      - "wait for the next term change"
+    recommended: "run it once"
+    reason: "the job says to run it after a watchlist change; no run is recorded"
+    source: "jobs/br-weekly.sh:12-15; commit c1874ef01"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Portuguese (Brazil) term list as a native speaker, using the review pack of 20 October?"
+    about: "termos"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/brazil-scope.md:503-506; docs/taxonomy-review/br.md:22; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: terms-misogyny
+    decision: "Are the Brazilian terms approved, and where does misogyny criminalisation sit?"
+    about: "misoginia"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Terms approved as drafted (BR1); misogyny criminalisation area 7 (BR2)."
+    source: "docs/country-decisions-2026-10-10.md:53, 71"
+
+  - id: gambling-drugs
+    decision: "Are gambling and drug decriminalisation in scope?"
+    about: "apostas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Yes: areas 14 and 15 (BR3, BR4 terms approved by Chris on 10 October 2026)."
+    source: "docs/country-decisions-2026-10-10.md:118-120; PR #17"
+
+  - id: edition-language
+    decision: "In what language is the Brazil edition?"
+    about: "English takeaway"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Portuguese source text with English takeaways (BR5)."
+    source: "docs/country-decisions-2026-10-10.md:117"
+
+  - id: watchlist-pdl
+    decision: "Is the Brazilian watchlist accepted, and with what changes?"
+    about: "PDL 3/2025"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-20
+    outcome: "BR6 approved as drafted (10 October); 20 October: \"Move Down syndrome to tier 2 and add PDL 3/2025\"."
+    source: "docs/country-decisions-2026-10-10.md:82; commit c1874ef01"
+
+  - id: parana-lexml
+    decision: "Are Paraná's narrow exception and the LexML route approved?"
+    about: "Paraná"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "Paraná: \"Allow the narrow exception\"; LexML: \"Yes, both\"."
+    source: "docs/brazil-regions-scope.md:146; docs/country-parity-handover.md:1403-1404"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

@@ -1645,3 +1645,284 @@ now publishes `parl-monitor.db.gz` instead of the raw `parl-monitor.db`.
 - Holyrood: no recess list on a machine route except the Parliamentary Bureau's "Parliamentary Recess Dates" motions in `data.parliament.scot/api/MotionsQuestionsAnswersMotionsBusiness?motionfilter=recess` (S7M-00153 for 2026, S7M-01014 for 2027). The parliament.scot recess page was still stale on 16 October 2026.
 - Senedd: the recess dates sit on business.senedd.wales calendar pages, which the Azure WAF refuses (403); `mgWebService.asmx/GetCalendarEvents` returns no events. The line therefore states the Plenary meetings (`GetMeetings?lCommitteeId=908`), which the web service serves to our own UA.
 - NI Assembly: the "Recess Dates" page (niassembly.gov.uk/about-the-assembly/general-information/) lists the Business Committee's agreed recesses; robots.txt allows it. "to dissolution" (Easter 2027) has no date and is not stated.
+
+## The ECI register's details record (20 October 2026, tools/eu_eci.py)
+
+The register's search (`core/api/register/search/<STATUS>/EN/0/200`) carries
+an initiative's id, title, status, supporter count and support link, but no
+dates. Probed live on 20 October 2026: the details record the register's
+own pages read, `core/api/register/details/<year>/<number>` (the search
+entry's `year` and `number`), answers our client (robots.txt allows it,
+through src/robots_guard) with `registrationDate`, `startCollectionDate`
+and `deadline` as 'dd/mm/yyyy' strings, plus the progress history and the
+statements-of-support report. The collector reads it only for an ONGOING
+initiative on our ground (one on 20 October 2026: ECI(2026)000011, "Stop
+Killing The Internet", collecting 25 August 2026 to 25 August 2027) and
+stores `collection_start` and `deadline` on eu_ecis.
+
+## Official statistics release calendars (22 October 2026, tools/stats_watch.py)
+
+- GOV.UK's release calendar is the Search API with `filter_format=statistics_announcement`; `content_store_document_type` is `official_statistics_announcement` or `national_statistics_announcement`. `filter_release_timestamp=from:YYYY-MM-DD,to:YYYY-MM-DD` works (1,766 announcements dated from 23 October 2026 on). Fields `release_timestamp` (London offset, e.g. `+00:00`/`+01:00`) and `statistics_announcement_state` (provisional / confirmed / cancelled). It carries every UK department and body, the ONS, NISRA and the Northern Ireland departments; Scotland's producers (Scottish Government, NRS, PHS) no longer announce there (their newest entries are 2016).
+- Public Health Scotland's forthcoming publications page embeds its whole list in the HTML as `var data = {"records": [...]}` (fields Title, DatePublished, Synopsis, NotSet; NotSet "1" means only the month is fixed), read by /scripts/forthcoming-search.js. robots.txt disallows /media/ (the PDFs), not /publications/. Termination of pregnancy appears as "Abortions Statistics" (month only, May 2027, on 22 October 2026).
+- National Records of Scotland's upcoming publications page (/statistics-and-data/upcoming-publications/) is one HTML table, date then title, some titles linked; dates are "27&nbsp;October 2026", "November 2026" or "Winter 2026/27".
+- gov.scot answered 202 with an empty body (a bot challenge) to every request on 22 October 2026, including its feeds; not read.
+
+## www.senado.es: browser UA authorised (2026-10-28)
+
+Akamai answered 403 to every URL on www.senado.es for our honest UA and bare
+curl, from the laptop and from a GitHub runner (docs/spain-scope.md, 9
+October). The open-data office (informacion@senado.es) has not replied. Chris
+authorised the browser UA for this ONE host on 2026-10-28 (third entry in
+src/http.py's host_user_agents, same terms as business.senedd.wales and
+www.gov.wales). Whether Akamai lets the browser UA through is not yet
+observed: the cloud sandbox's proxy refuses the host, so the Mini's first
+request is the probe. Record what it answers here.
+
+**16 November 2026: the Senado's answer, and what the Mini saw.** The
+Departamento de Información (Humberto Moro, informacion@senado.es) replied on
+15 November that access to the vote files "ha estado temporalmente
+deshabilitado por motivos técnicos" and is enabled again, and gave the pattern
+of the plenary vote files: `https://www.senado.es/legis[N]/votaciones/ses_[S].xml`
+(N the legislature, S the plenary session; example `legis15/votaciones/ses_78.xml`).
+Thanked the same day (Chris approved). Probed from the Mini (31.51.160.193) on
+16 November with our honest UA: `robots.txt` and `legis15/votaciones/ses_78.xml`
+both **403 Access Denied (Akamai, errors.edgesuite.net)**. So access is not back
+for an identified client from our address. The browser-UA probe was not run.
+No Senado collector exists yet (docs/spain-scope.md); when one is built it reads
+that pattern, one session per request, weekly. Next step is Chris's: tell the
+Senado it is still refused and ask them to allow our address or UA.
+
+## The Belgian Senate's site refuses programs (28 October 2026, tools/be_senators.py)
+
+- www.senate.be and senate.be answer every request, robots.txt included, with a Cloudflare challenge: HTTP 403, `Server: cloudflare`, `Cf-Mitigated: challenge`. Read from the laptop on 28 October 2026 with our honest user agent (3 requests) and then with the browser user agent Chris authorised for this host that day (2 requests): the same challenge, so the browser user agent was not kept (src/http.py has no entry for the host). A challenge needs a browser to run its script, and none is ever passed. The cloud sandbox's proxy refuses the host outright.
+- Wikidata does not know the current Senate. "Senator of Belgium" is Q17619252 (the only Belgian Senate position item); its P39 statements mostly carry no qualifiers: of 1,581 holders, 1,580 have no end date, 25 a term (P2937; the 2024-2029 term, Q126869796, on 2), and the 41 that look current (term 2024-2029, or a start on or after 2024-01-01, often a 1 January 2024 placeholder) include 8 who have left and miss 27 of the 60 sitting senators. The Belgian Senate person ID is P3298 (152 items; formatter `https://www.senate.be/www/?MIval=showSenator&ID=$1&LANG=nl`).
+- The roster is therefore the Dutch Wikipedia's "Samenstelling Belgische Senaat 2024-2029" (section "Lijst van de senatoren": Senator, Partij, Taalgroep, Aanduiding, Opmerkingen; names as `{{SortNaam|First|Last|article}}`), read through the Action API: 60 rows, every one linked to an article with a wikibase_item. A senator who left has no row; the successor's remarks name them ("Vervangt vanaf ..."). The French page ("Liste des sénateurs belges (législature 2024-2029)") also has 60 rows but 17 red links, so it is not used.
+
+## senate.gov and GovTrack challenge GitHub's runners (30 October 2026, tools/us_senate_record.py)
+
+Probe of 30 October (probe-hosts.yml): `www.senate.gov` answers a bot
+challenge at `vote_menu_119_2.xml` and `www.govtrack.us` a challenge too,
+from GitHub's runners; senate.gov already refused the Mini. Neither is
+worked around. `www.govinfo.gov` answers 200 to both, and its Congressional
+Record prints every Senate roll call with each senator's vote, so Senate
+votes now come from there (docs/us-scope.md). `api.govinfo.gov` answered 500
+to robots.txt on the same probe; the Record reader uses only www.govinfo.gov
+(the sitemap, MODS and granule pages). The Digest's text carries runs of
+NUL bytes after some lines; the reader strips them.
+
+## watch.vote public API (31 October 2026, tools/us_senate_record.py)
+
+Documented at watch.vote/docs/api-reference. `GET /api/public/v1/votes?congress=&chamber=senate&limit=&offset=`
+returns `{votes, count, offset, limit}`, newest first, limit at most 100;
+no session or date filter. `GET /votes/{id}/positions?page=` takes the
+numeric id or a key such as `119-2026-s244` and returns `{vote, positions,
+count, total, page, pageSize, pageCount}`; a position is `{bioguideId, name,
+party, state, position}`. Keyless limit 100 requests per 15 minutes (1,000
+an hour with `X-API-Key`). Not reachable from the cloud session's proxy;
+first live read will be the Mini's US weekly.
+
+## Canada, 7 November 2026 (ship-readiness audit)
+
+- **ParlInfo profile pages are a script shell.** The page lop.parl.ca
+  answered on 3 November 2026 (raw-2026-11-03, `ca-parlinfo_profile-20117`,
+  31 KB) carries only the section headings (Federal Political Experience,
+  Committee, Electoral History ...) with no data in them; the site's own
+  script fills them from `/ParlinfoWebAPI/Person/GetPersonWebProfile/<id>`.
+  tools/ca_parlinfo.py now asks that web API once, right after a page that
+  answers, and archives it; the parser is built from that response.
+- **British Columbia is dissolved, not missing.** LIMS `allSessions` (raw
+  2026-11-04, `prov-bc_sessions`) ends the 43rd Parliament's 2nd session on
+  22 September 2026, so no BC sitting since 28 May 2026 is the record, not
+  a gap. The 44th Parliament's first session is read when LIMS lists it.
+- **Saskatchewan 30-3.** The Progress of Bills names the 3rd session of the
+  30th Legislature; src/ingest/prov_sk.py CURRENT_SESSION is 30-3.
+
+## Ontario Votes and Proceedings, header cell (8 November 2026)
+
+From 28 October 2026 each division's "Ayes/pour (N)" h5 sits in its own
+plain table (`<table class="table"><tbody><tr><td><h5 class="divisionHeader">
+... </h5></td></tr></tbody></table>`) before the `table votesList` of names,
+where before it stood bare. The reader read 0 names for the divisions of 28
+and 29 October and refused them on the tally check; it now steps over the
+closing tags. Read from a GitHub runner (probe-hosts.yml with `grep`, run
+42503245653): ola.org answers it, and the page is one 138 KB line.
+
+## Canada: the House answers again, and its member paths are case-sensitive (8 November 2026)
+
+Checked from the Mac Mini (31.51.160.193) on 8 November 2026 with the repo's UA:
+`www.ourcommons.ca/en/sitting-calendar/2026` answers 200, so the IP refusal of
+21 October has lifted. `members/en/votes/xml?parlSession=45-1` (lower-case m)
+now answers 302 to `/ErrorPage/Default.aspx?...&StatusCode=404`, while
+`/Members/en/votes/xml?parlSession=45-1` answers 200. Every ourcommons.ca
+`/members/` URL in src/ and tools/ now uses `/Members/`. The 3 November "ErrorPage
+redirect" gaps were this, not the block.
+
+## Statutory Instruments API down from 11 November 2026
+
+statutoryinstruments-api.parliament.uk answered 503 ("Service temporarily
+unavailable", Cloudflare, Retry-After 600) on every request, v1 and v2, from
+11 November 2026; the tracker site (statutoryinstruments.parliament.uk) gave
+a Cloudflare 403 bot check. legislation.gov.uk's Atom feed still answers. The
+last full SI reads are in data/raw/2026-11-10 (67 detail + 67 business-item
+payloads; the list pages are never archived). tools/pull_sis.py now replays
+the newest archived day's reads when the list cannot be read at all
+(`--from-raw <day dir>` does it by hand), so uk_sis keeps the instruments as
+of that day instead of nothing.
+
+## Panama: segLegis robots.txt still 500; Legispan has no bills (13 November 2026)
+
+Probed from a GitHub runner (probe-hosts.yml on branch claude/project-thread-7ekb4m):
+
+- `sistemas.asamblea.gob.pa/robots.txt` still answers HTTP 500, as since 12
+  October 2026; two emails to the Asamblea (12 and 27 October) have had no
+  reply. On 9 October the file had no rules (404 or the app shell). From 13
+  November the robots guard reads a robots.txt unreachable for 30 days as
+  unavailable, no rules (RFC 9309 2.3.1.4), so segLegis is read again.
+- Legispan (`legispan.asamblea.gob.pa/api`, answers GitHub's runners and the
+  Mini) has three sections only: norms (laws), gazettes and actas. Its
+  endpoint map (`/record`, `/commission`, `/type-commission`, `/type-norm`,
+  `/norm-status`, `/gazette`, ...) has no bill or anteproyecto list. The
+  record search takes `type=PLENARY` (7,141 actas) or `type=COMMISSION`
+  (6,307; newest 21 October 2026); any other type answers an empty list.
+  Committee actas carry the committees' counts ("Con 7 votos a favor, 0 en
+  contra, 0 abstenciones"), now read by tools/pa_tallies.py.
+- `www.asamblea.gob.pa` fails TLS verification from GitHub's runners (an
+  incomplete certificate chain); the Mini reads it.
+- The open-data portal's CKAN API (`www.datosabiertos.gob.pa/api/`) is
+  disallowed by its robots.txt; its "Anteproyectos y Proyectos de Ley" set
+  stops in March 2025 anyway.
+
+## The Belgian Chamber's plenary record: three layouts the readers missed (13 November 2026)
+
+Measured on the archived records of the 52nd to 56th legislatures (950 files
+from the published raw archive):
+
+- The PROVISIONAL record (Voorlopig Verslag) opens with a table of contents
+  that names the annex, "DETAIL VAN DE NAAMSTEMMINGEN 107 DÉTAIL DES VOTES
+  NOMINATIFS 107", before any business. tools/be_rollcalls.py split the record
+  at the first such heading, so the body was empty and every vote of sittings
+  56/144 to 56/148 was "in the annex but not the body" (no outcome, no
+  dossier). The annex now starts at the first heading no vote mark follows.
+- When the chair speaks French the vote mark is printed the other way round,
+  "(Vote/stemming 5)", and its counts French first, "Oui 110 Ja Non 0 Nee";
+  "(Stemming/vote (2)" and "(Stemming/vote 25 F Tot." (a language-group table
+  with no closing bracket) occur too, and a count can be cancelled, "Le
+  comptage est annulé (n° 6)". With these, 260 of the 273 "annex but not the
+  body" votes are read; the 13 left are named in the annex only.
+- From 2024 the Word export opens with a style sheet longer than 200,000
+  characters, so tools/be_chamber.py, which looked for the date only before
+  it, read 55/284 and 55/295 as "no record" and the 55th's speeches stopped
+  at the first sitting. A few 52nd records break the French month ("13 d É
+  cembre 2007"); the Dutch heading is read then (51 divisions had no date).
+- The QRVA search for legislature 55 answered "Pas de résultat" to every
+  45-day slice asked with "(accepted)<in>STATUS_SL", the filter the current
+  legislature is asked with. NOT PROBED (this cloud machine is refused
+  www.lachambre.be): an earlier legislature's empty slice is now asked again
+  without the filter, and the archived "-any" replies say whether that works.
+  Probed from the MacBook Air the same afternoon: 1 March to 15 April 2024
+  with the filter, "Pas de résultat"; without it, 514 questions (764 KB, no
+  paging link). An earlier legislature is now asked without it from the
+  start. The bulletin index (qrvaList.cfm?legislat=55) links only PDFs.
+- The Chamber's firewall answered "Request Rejected" (HTTP 403) at about
+  15:58Z on 13 November 2026, when probes from the Air and the Mini's
+  history run (same home IP) were both reading the site 5 seconds apart.
+  Never read www.lachambre.be from two machines at once.
+## Argentina: the Boletín Oficial refuses the Mini, answers GitHub (13 November 2026)
+
+`www.boletinoficial.gob.ar` timed out at robots.txt from the Mac Mini on every Argentina weekly from 24 October 2026 (`<urlopen error timed out>`). A GitHub runner read robots.txt (200, 103 bytes) and `/seccion/primera` (200, 151 KB) on 13 November. `www.saij.gob.ar` answered the runner too, although it timed out once from the Mini on 31 October. datos.hcdn.gob.ar answered the Mini's one request a run on 29 and 31 October and refused it on 17 October and 7 November. The Argentina weekly now asks GitHub for a half (docs/argentina-scope.md, "Bills stale, Boletín blocked, two speeches").
+
+## Colombia: the Gaceta del Congreso on redjurista.com (13 November 2026)
+
+- `https://www.redjurista.com/Compilaciones2018/gacetasCongreso/<year>/gc_<NNNN>_<year>.pdf`:
+  IIS 10, keyless. HEAD gives Content-Length, Last-Modified, `Accept-Ranges: bytes`;
+  a missing number is a clean 404; the year folder's listing is 403. Range works
+  (`bytes=0-262143` and `bytes=-524288` both answer 206).
+- pypdf cannot read page 1 from the first 256 KB alone ("Invalid object in /Pages"):
+  the page tree and xref are at the end. Head plus the last 512 KB, concatenated,
+  read page 1 on all five issues tried (0.3 to 130 MB).
+- The Senate masthead is letter-spaced ("S E N A D O D E L A R E P Ú B L I C A");
+  running heads read "G aceta del Congreso" on even pages; "V otos" and
+  "Epiey ú" are pypdf's kerning splits.
+- `svrpubindc.imprenta.gov.co/senado/index.xhtml` timed out (http and https) from
+  the home line, 13 November 2026.
+
+## Italy: how the Camera's Allegato A prints amendments (13 November 2026)
+
+Read live from the MacBook Air through `src/http.py` on 13 November 2026 (sittings 371, 499, 503, 527, 625, 634 and 668 of the 19th legislature), for the 69 Camera votes the amendment-text reader could not link.
+
+* **No ids on some pages.** Sitting 527's Allegato A has no `eme.*` id at all. Its amendments sit in each article's `PROPOSTE EMENDATIVE` section (`<p id="ac.1451-A.eme_art_3" class="tipologia">`), text first, then the number in bold (`<strong>3.201. (da votare ai sensi dell'articolo 86, comma 4-bis, del Regolamento)</strong>`), then the outcome (`<p class="right">(Approvato)</p>`). Sitting 634 has id'd amendments for some acts and id-less sections for A.C. 2429.
+* **Bold numbers carry markup and stars.** `<strong>13-<em>bis</em>.01.</strong>`, `<strong>*3.2.</strong>` and `<strong>**17.06.</strong>` (the stars mark identical amendments).
+* **Added and replacement articles print a centred heading inside the amendment** (`<p class="center">Art. 13-<em>bis</em>.1.</p>`), the same markup as the bill's own article headings (`ART. 4.`) that separate amendments. Only a centred paragraph after the amendment's bold number ends it.
+* **Vote titles misprint amendment numbers.** "EM 1.100" (sitting 625) and "EM 5.100" (668) are the committee's 1.1000 and 5.1000, the only ones printed: the title drops a trailing zero.
+* **The act a vote is recorded under can be another act of the sitting.** Sitting 625's "EM 2.1" to "EM 2.5" and "ART AGG 2.01" sit under A.C. 2067 and are printed under A.C. 2304. The same happens in sitting 499 (A.C. 1049 votes, printed under 1298), 371 (107 under 976) and 634 (2592 under 2429). The reader takes the number under another act only when exactly one act on the vote's own page has it.
+* **Added-article titles drop the leading zero.** "Articolo aggiuntivo 13-bis.1 SIMIANI" (sitting 503) is the printed 13-bis.01, the one Simiani signs. The reader tries the zero only for a title that names an added article.
+
+## Hungary: W-API 401 since 4 November 2026; the public site answers the Mini (13 November 2026)
+
+- The Office exempted the Mac Mini's new address (31.51.160.193) from the CAPTCHA on 2 November. Since the 4 November weekly every W-API service answers **HTTP 401 with an empty body** to our access code (checked again from the Mini on 13 November: one `kepviselok.cgi` call, the code set and well formed). The cause is the Office's to name (code revoked, or still tied to the old address 31.51.160.254); asked on 13 November.
+- The rest of www.parlament.hu answers the Mini without a CAPTCHA (13 November): robots.txt is `User-Agent: *` / `Disallow:`, and the papers' PDFs (`/irom43/...`) download. The old per-member vote pages (`/internet/cplsql/ogy_szav.szav_lap_egy`, `ogy_szav.szav_lap`) answer 404. `/web/guest/szavazasok` is a shell filled by script from a JSON service under `/felicitas/api/` (not yet asked).
+- The breaker: three W-API 401s closed the whole host on 11 November, so the amendment PDFs were skipped too. `src/http.BREAKER_SCOPES` now gives `/cgi-bin/web-api-pub/` a breaker of its own.
+- Earlier legislatures' speeches no longer ask the Chamber at all: every
+  sitting record of the 52nd to 55th is already in the raw archive (read by
+  be_rollcalls in October), so tools/be_chamber.py reads them from data/raw
+  or from ~/runner/cache/be-criv, filled once from the published archive.
+
+### data.lachambre.be answers in the first type the Accept names (14 November 2026)
+
+The Belgian open-data service (`/v0/qrva`) honours the first media type in
+the request's Accept header. `src/http.py` sends
+`application/json, text/xml, ...` by default, so the history backfill's first
+run of `leg-55-od` got JSON (`{"start","total","items":[...]}`, values
+untrimmed) and the XML reader saw "no total". Asked with
+`Accept: application/xml` the same URL answers `Content-Type: application/xml`
+(probed from the Mini). Every open-data request now sends
+`pq_answers_be.OD_ACCEPT`, and a JSON reply is recorded as a gap. A plain
+curl (`*/*`) gets XML, which is why the 13 November probes did not show it.
+
+## Canada: the House answers the Mini; the division list moved (17 November 2026)
+
+A report on 17 November 2026 that www.ourcommons.ca and www.parl.ca refused
+the Mac Mini since 16 November was checked and is NOT so. From the Mini
+(31.51.160.193) and the MacBook Air (another address) both robots.txt files
+answered 200 that evening (ourcommons: Kestrel; parl.ca: IIS; no WAF or CDN
+headers), and the Mini's logs hold no House 403 after 27 October 2026 (the
+block of 21 October ran to 27 October in the logs). That day's ca-weekly read
+191 divisions, Hansard and the committees with no House refusal, and
+tools/ca_openparliament.py stood down ("the House answered today").
+
+Read from a GitHub runner that day with the repo's UA (probe-hosts.yml, runs
+44154226507, 44154678989, 44154959257, 44155213053): the LEGISinfo bills
+list answers 200, and `www.ourcommons.ca/Members/en/votes/xml` with NO query
+answers 200 (current session, divisions to 16 November), while
+`/Members/en/votes/xml?parlSession=45-1` (either case of "members") and
+`/Members/en/votes?parlSession=45-1` answered 302 to
+`/ErrorPage/Default.aspx?...StatusCode=404`. The votes page's own Export link
+is the bare `/members/en/votes/xml`, so tools/ca_rollcalls.divisions_url()
+reads that for the current session. The same weekly met ErrorPage redirects
+on /Members/en and one SECU minutes page in the morning; /Members/en
+answered GitHub 200 in the evening.
+
+src/secondary_leg_sources/ca.REGS_BLOCKED is cleared: the Scrutiny of
+Regulations committee's minutes on www.parl.ca are asked again. The daily
+vote briefs fall back to openparliament.ca (src/vote_brief_sources.CA) only
+if the House refuses the division list, as the weekly does.
+
+## Croatia: an empty "Novi akti" list is not a changed page (17 November 2026)
+
+The day sweep's Croatian reader (src/day_sweep_sources.HR) failed on 13 and
+17 November with "the new-acts page has changed: no rows found". The page had
+not changed: www.sabor.hr/hr/sjednice/novi-akti printed its usual layout with
+the list's container (`<div class="views-listing-items export-items ...">`)
+empty, every act received having gone onto a plenary agenda. That empty
+container now reads as 0 acts; a page with neither rows nor the container
+still fails as a changed page. Fixture: tests/fixtures/day-sweep/hr-novi-akti-empty.html.gz.
+
+## Austria: the Termine list can link a Tagesordnung at the wrong path (17 November 2026)
+
+The Bundesrat's Enquete of 23 November (`/gegenstand/BR/VER-BR/80`) is listed
+in the Termine reply with `/dokument/BR/BRSITZ/80/TO_17003728.html`, which
+answers 404 (asked from the Mini through src/http.py, 17 November). Its
+Gegenstand page links the document at `/dokument/BR/VER-BR/80/TO_17003728.html`,
+which answers 200. src/agendas/at.to_paths now tries the listed path, then the
+same file under the entry's own Gegenstand when that differs; a gap names the
+HTTP status rather than a truncated URL.

@@ -1,0 +1,31 @@
+BILL
+No. 49
+An Act to amend The Income Tax Act, 2000
+ (Assented to         )
+HIS MAJESTY, by and with the advice and consent of the Legislative Assembly of 
+Saskatchewan, enacts as follows:
+Short title
+1 This Act may be cited as The Income Tax Amendment Act, 2026.
+SS 2000, c I-2.01 amended
+2 The Income Tax Act, 2000 is amended in the manner set forth in this Act.
+Section 11 amended
+3(1) Clauses 11(3)(b), (c) and (d) are repealed and the following substituted:
+“(b) for the 2026 taxation year:
+A = AP × TCA
+where:
+AP is the appropriate percentage for the taxation year; and
+TCA is $20,381;
+“(c) for the 2027 taxation year:
+A = AP × (TCA + $500)
+where:
+AP is the appropriate percentage for the taxation year; and
+TCA is $20,381 and is adjusted in accordance with subsection 51(3);
+“(d) for the 2028 taxation year:
+A = AP × (TCA + $500)
+where:
+AP is the appropriate percentage for the taxation year; and
+TCA is (TCA + $500) as determined in accordance with clause (c) and is 
+adjusted in accordance with subsection 51(3)”.
+(2) Subsection 11(4) is amended in the formula by striking out the 
+description of the variable TCA and substituting the following:
+“TCA is TCA as determined for the preceding

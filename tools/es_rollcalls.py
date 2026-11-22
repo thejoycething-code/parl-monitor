@@ -88,7 +88,12 @@ THROTTLE_S = 1.0
 # within two weeks.
 REREAD_DAYS = 14
 HIDDEN_AREAS = (11,)   # migration: collated, never campaigned (repo-wide rule)
-ROMAN = {14: "XIV", 15: "XV", 16: "XVI", 17: "XVII", 18: "XVIII"}
+# IX-XIII for the history backfill (23 October 2026: Chris, "backfill
+# everyone back to 2010"). Asked live that day: the votaciones page lists 194
+# voting days for the X (11 January 2012 to 20 October 2015) and 96 for the
+# XII; the IX (2008-2011) is the oldest named here and its first run says.
+ROMAN = {9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV", 16: "XVI",
+         17: "XVII", 18: "XVIII"}
 
 
 # --- small helpers ------------------------------------------------------------
@@ -492,6 +497,7 @@ def pull_members(conn, client, today, leg, log=print):
         if not url:
             _gap(conn, today, "members page: no {0} file linked".format(stem))
             log("  [gap] members page: no {0} file linked".format(stem))
+            conn.commit()
             gaps += 1
             continue
         try:
@@ -499,11 +505,14 @@ def pull_members(conn, client, today, leg, log=print):
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(stem, exc))
             log("  [gap] {0}: {1}".format(stem, str(exc)[:90]))
+            conn.commit()
             gaps += 1
             continue
         for m in parse_members(records, sitting):
             store_member(conn, leg, m, today)
             n += 1
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     conn.commit()
     return n, gaps
 
@@ -569,6 +578,7 @@ def pull_initiatives(conn, client, today, tax=None, log=print):
         if not url:
             _gap(conn, today, "initiatives page: no {0} file linked".format(stem))
             log("  [gap] initiatives page: no {0} file linked".format(stem))
+            conn.commit()
             gaps += 1
             continue
         try:
@@ -576,12 +586,14 @@ def pull_initiatives(conn, client, today, tax=None, log=print):
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(stem, exc))
             log("  [gap] {0}: {1}".format(stem, str(exc)[:90]))
+            conn.commit()
             gaps += 1
             continue
         for i in parse_initiatives(records):
             _key, areas = store_initiative(conn, i, tax, today)
             read += 1
             ours += on_our_ground(areas)
+        conn.commit()
     conn.commit()
     return read, ours, gaps
 

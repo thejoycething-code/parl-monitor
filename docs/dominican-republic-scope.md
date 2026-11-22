@@ -71,7 +71,7 @@ request a second; median reply about a second.
 | `votacion/iniciativas/?page=1&id={votacion}` | the iniciativas a vote is linked to | see "votes and bills" |
 | `votacion/legisladores/?page=N&id={votacion}` | every deputy's position, with party at the vote | 190 rows, 19 pages, 19 s per vote |
 | `legislador/legisladores?page=N&keyword=a` | legislators (and the institutions that may propose laws) | 224 rows under 'a' |
-| `sesion/ordenes?page=1` | the next session's order of the day (PDF) | 1: the 7 October 2026 session, posted 6 October |
+| `sesion/ordenes?page=1` | the next session's order of the day (PDF) | 1: the 7 October 2026 session, posted 6 October; empty (total 0) on Sunday 25 October once the 20th's and 21st's were filed with their sittings, so src/agendas/do.py then reads them from `sesion/documentos` (tipoAgenda 1) |
 | `sesion/documentos?page=1&id={sesionId}` | the session's documents: debates transcript, verified votes, order of the day (PDF) | 4 for the 7 October session |
 
 - **Iniciativas.** Each row: `numero` ('06342-2024-2028-CD', our key),
@@ -511,3 +511,61 @@ Length of service: **built, current period only** 11 October 2026 (`tools/member
 ## Daily sweep of new items (built 11 October 2026, branch `gaps-day-sweep`)
 
 Phase list: **done**. A same-day alert for new items on our ground, a step of the daily vote-briefs job (`jobs/vote-briefs-daily.sh`, one DM to Chris), read through the Latam alerts' own reader and rule (`src/latam.py`, `tools/latam_alerts.py`: watched, or tier 1 with the minimum evidence) and de-duplicated against `data/latam-alerts/do.json` both ways, so nothing is sent twice with the alert step after the weekly collection (`src/country_day_sweep.py`, `src/day_sweep_sources.py`). Read every daily run: the SIL's iniciativas, newest first, until a page has nothing deposited in the window. See docs/mac-mini.md, "Daily sweep of new items for the new countries", and `docs/day-sweep-samples/`.
+
+## Gazette and the modificaciones read aloud (built 20 October 2026, branch `gaps-latam`)
+
+**Gaceta Oficial.** The Consultoría Jurídica del Poder Ejecutivo
+(www.consultoria.gov.do; robots.txt allows /) lists every gazette in the JSON
+its own pages load (`/api/documents`: the gazette's number, year and month,
+its PDF) and its public consultations on draft regulations
+(`/api/public-consultations`, with closing dates). `src/gov_doc_sources/do.py`
+reads the newest gazettes of the window (never by upload date: 2015 issues
+were uploaded in October 2026), each one's ÍNDICE from its first pages (one
+row per decree, law or Congress resolution, keyed on the act's own number,
+'go:dec-683-26'), and the consultations as draft regulations with their
+deadlines; `src/secondary_leg_sources/do.py` mirrors them. Live on 20
+October 2026: 4 gazettes (87 acts), 9 consultations (6 open, closing 23
+October to 30 November), 0 on our ground, 14 s. The Gaceta runs about a week
+behind the decrees' signature. Not used: the legislation search (a
+Cloudflare challenge), datos.gob.do (robots.txt disallows /api/).
+
+**Modificaciones.** The sitting's acta (the SIL's session documents,
+`/sil/api/sesion/documentos?id=<sesionId>`, and the PDF at
+s-sil.camaradediputados.gob.do:8095; both robots.txt 404) prints what the
+Secretaría read ("ENMIENDA(S) PRESENTADA(S) ... Proponente de la enmienda:
+...") before each "Votación NNN", or the motion quotes a single modification
+("que dice: ..."). `src/amendtext_do.py` links a vote by its session and
+number, checks the tally, follows a vote taken again after a void one, and
+finds a reading made earlier in the sitting by the proposer and the group of
+resolutions the motion names. A step of `jobs/do-weekly.sh`. Live on 20
+October 2026 (store sha cd398c87f1c2, whose votes stop at 8 July 2025): 75
+candidate votes, 46 read, 29 gaps (25 with no modification found before the
+vote, 2 sessions with no acta yet, 1 tally mismatch, 1 numbering); none of
+the texts read touches our ground (they correct wording and data). Actas
+are published two to nine months after the sitting.
+
+**Speeches (13 November 2026).** `tools/do_chamber.py` (shared chamber layer, tables `do_speeches`, `do_record_reads`), a step of `jobs/do-weekly.sh` through `tools/chamber_step.sh`: for each sitting in `do_sessions`, the SIL's session documents; the "Debates de la sesión" transcript while it is listed, the Acta once it replaces it (every sitting from June 2026 back to July 2022 lists only the Acta). Debates open each contribution on a "Diputado/Diputada [office] Name:" heading; Actas introduce it in the third person ("el diputado X expresó: “...”"). The chair and Secretaría are never stored; speakers join `do_members` by name with spaces and accents removed. Six transcripts a weekly run, back to 1 January of last year; the history plan `do/speeches` reads the 2024-2028 sittings and then 2020-2024 (after the votes backfill stores those sittings). Samples: `tests/fixtures/do/debates/`.
+
+## Senate votes from the actas (19 November 2026)
+
+The Senate keeps per-senator electronic vote records (its "Sistema de
+Votación Automatizada", April 2022) but publishes only totals. After a Ley
+200-04 request stalled on the cédula requirement, Chris asked for every
+route (thread "Find another route to Dominican Senate votes"):
+
+- **Actas, built** (`tools/do_senate_actas.py`, `src/do_senate_actas.py`,
+  probe in `docs/do-senate-probe-2026-11-19.md`). Each acta names the
+  senators present at the opening roll, those who arrived late, and those
+  present at the final roll; each vote box gives "X votos a favor, Y
+  senadores presentes para esta votación". When Y equals everyone who was in
+  the chamber that day the voters are proven; when X equals Y they all voted
+  yes. Chris (19 November): **proven votes score, flagged** ("Sí (deducido
+  del acta)"); probable ones (Y equals the final roll only) keep their header
+  and are not scored. Not-yes voters are named only from
+  `config/do-senate-named-dissent.yaml` (source and Chris's sign-off per row).
+  On the five sample actas: 69 of 165 votes proven, 15 unanimous.
+- **Press sheet**: `/mnt/project-files/dominican/senado-key-votes-press-2026-11-19.md`.
+- **Ally request**: a Dominican with a cédula files the Ley 200-04 request
+  for the voting system's export (`/mnt/project-files/dominican/senado-saip-solicitud-aliado-2026-11.md`).
+- **Video**: the sittings stream on YouTube @SenadoRD, but YouTube's
+  robots.txt disallows every download path; not used.

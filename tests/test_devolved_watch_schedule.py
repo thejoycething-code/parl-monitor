@@ -78,13 +78,12 @@ class WiringTests(unittest.TestCase):
 
 
 class ScheduleTests(unittest.TestCase):
-    def test_github_crons_are_the_plist_slots_in_bst(self):
-        """Less Wednesday's midday slot, which GitHub leaves to the Provinces
-        weekly's window (10:00-18:00 UTC, tests/test_prov_schedule.py)."""
+    def test_the_plist_is_the_only_clock(self):
+        """GitHub's backup crons went on 22 October 2026 (Chris, "go ahead with
+        1-3" -- repo going private, Actions minutes): the Mini's slots alone."""
         _doc, slots = plist_slots("devolved-watch")
-        london = sorted((d % 7, h, m) for d, h, m in slots if (d, h, m) != (3, 12, 45))
-        utc = sorted((d, h + 1, m) for c in crons("devolved-watch.yml") for d, h, m in expand(c))
-        self.assertEqual(london, utc)
+        self.assertEqual(len(slots), 8)
+        self.assertEqual(crons("devolved-watch.yml"), [])
 
     def test_no_other_workflow_shares_a_cron(self):
         mine = set(crons("devolved-watch.yml"))

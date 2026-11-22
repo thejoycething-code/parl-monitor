@@ -212,14 +212,38 @@ class ScopeTests(unittest.TestCase):
                              "{0} cannot be both scheduled and on-demand"
                              .format(name))
 
+    # Workflow file -> Mac Mini job, where the two names differ.
+    MINI_JOB = {"coverage-watch": "coverage", "un-calls-weekly": "un-weekday"}
+    # Pipelines with no GitHub workflow at all, Mac Mini only: name -> job.
+    # Brazil's state agendas (22 November 2026): most of those hosts do not
+    # answer GitHub's runners either, so a backup would read nothing.
+    MINI_ONLY = {"Brazil state agendas": "br-agenda-weekly"}
+
     def test_every_watched_pipeline_is_alerted_on(self):
-        """coverage.py noticing is no use if nobody is told."""
-        alert = open(os.path.join(ROOT, ".github", "workflows", "alert.yml"),
-                     encoding="utf-8").read()
+        """coverage.py noticing is no use if nobody is told. Since 22 October
+        2026 (alert.yml gone, Actions minutes) every pipeline, the coverage
+        watch included, runs on the Mac Mini from a plist, and mini_run.sh
+        DMs any failure through tools/alert_failure.py."""
+        import glob
+        import yaml
+        by_name = {}
+        for path in glob.glob(os.path.join(ROOT, ".github", "workflows", "*.yml")):
+            with open(path, encoding="utf-8") as fh:
+                by_name[yaml.safe_load(fh)["name"]] = os.path.basename(path)[:-4]
         for name in list(cov.PIPELINES) + ["Coverage watch"]:
-            self.assertIn('"{0}"'.format(name), alert,
-                          "{0} is not watched by the failure alert".format(
-                              name))
+            wf = by_name.get(name)
+            if name in self.MINI_ONLY:
+                self.assertIsNone(wf, "{0} has a workflow now: take it out of MINI_ONLY".format(name))
+                job = self.MINI_ONLY[name]
+                self.assertTrue(os.path.exists(os.path.join(ROOT, "jobs", job + ".sh")), name)
+            else:
+                self.assertIsNotNone(wf, name)
+                job = self.MINI_JOB.get(wf, wf)
+            self.assertTrue(os.path.exists(os.path.join(
+                ROOT, "ops", "launchd", "net.citizengo.parlmonitor.{0}.plist".format(job))),
+                "{0} has no Mac Mini slot, so its failure would be silent".format(name))
+        with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as fh:
+            self.assertIn("python3 tools/alert_failure.py", fh.read())
 
 
 class LineageGuardTests(unittest.TestCase):

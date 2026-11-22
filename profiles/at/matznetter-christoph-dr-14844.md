@@ -1,6 +1,6 @@
 # Matznetter Christoph, Dr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9 Wien (W)
@@ -14,10 +14,27 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (20 December 2002 to 15 January 2007); SPÖ (28 October 2008 to 28 October 2013); SPÖ (26 March 2014 to 8 November 2017); SPÖ (2 July 2019 to 23 October 2024); SPÖ (10 June 2025 to now).
 
-## Votes on our ground (169)
+## 5CA placement
 
-DERIVED positions (169, from the group's vote, X5; not recorded per member): “Dafür” 115, “Dagegen” 54.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 28, “Dagegen” 17; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 14, “Dagegen” 8; marriage and family: “Dafür” 41, “Dagegen” 14; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-09; weak (automatic verdict, not signed off)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2017-05-16; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (345)
+
+DERIVED positions (345, from the group's vote, X5; not recorded per member): “Dafür” 217, “Dagegen” 128.
+By area (every vote): abortion: “Dafür” 8, “Dagegen” 5; assisted dying: “Dafür” 16, “Dagegen” 1; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 45, “Dagegen” 27; parental rights and education: “Dafür” 10, “Dagegen” 10; free speech and civil liberties: “Dafür” 12, “Dagegen” 5; religious freedom: “Dafür” 27, “Dagegen” 18; marriage and family: “Dafür” 76, “Dagegen” 55; surrogacy and embryology: “Dafür” 7, “Dagegen” 3; prostitution and trafficking: “Dafür” 6, “Dagegen” 2; organ donation: “Dafür” 5.
 
 The latest 20:
 
@@ -44,19 +61,37 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+325 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 20 Nov 2020 | [Auswirkungen der Coronakrise auf Pension und Kinderbetreuungsgeld von Selbstständigen wirkungsvoll abfedern](https://www.parlament.gv.at/gegenstand/XXVII/A/1067) | XXVII/A/1067 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 20 Nov 2020 | [Auswirkungen der Coronakrise auf Pension und Kinderbetreuungsgeld von Selbstständigen wirkungsvoll abfedern (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/1067) | XXVII/A/1067 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** Ausschuss für Konsumentenschutz (Mitglied, since 25 March 2026); Ausschuss für Wirtschaft, Industrie und Energie (Mitglied, since 25 March 2026); Außenpolitischer Ausschuss (Ersatzmitglied, since 25 March 2026); Budgetausschuss (Mitglied, since 25 March 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Frankreich (Obmann); Parlamentarische Gruppe Österreich-Südkorea, Südostasien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ | Mitglied des Bundesparteipräsidiums | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Sozialdemokratische Partei Österreich | Mitglied des Bundesparteivorstandes, Bundesparteikassier | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Sozialistische Partei Österreichs Wien (Wien) | Kassier | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Yŏuyì - Freundschaftsgesellschaft Sozialdemokratie und Volksrepublik China | Vizepräsident | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | ATB Austria Antriebstechnik AG, Wien, FN 80022f | Aufsichtsrat | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | MC Matznetter Consulting GesmbH - Wirtschaftsprüfungsgesellschaft, Wien, FN 127132i | Geschäftsführer | Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Autor | Autor | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Wirtschaftskammer Österreich | Vizepräsident (bis 07.10.2026) | Vermögensvorteile (lit. d) |  |
+
+From the declaration lodged with the the register on 23 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

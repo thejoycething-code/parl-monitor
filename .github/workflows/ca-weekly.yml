@@ -1,19 +1,8 @@
 name: Canada weekly
 on:
-  schedule:
-    # Tuesday 10:00 UTC, retry 12:00. Chosen from the crons of every other
-    # workflow (26 September 2026), because fifteen of them share the
-    # parl-monitor-state group and GitHub keeps only ONE run pending per
-    # group: a second arrival cancels the one already waiting. Tuesday
-    # holds only the day sweep (07:00, 21:00), the division watch (18:00,
-    # 21:00) and the EU day sweep (23:00), so 10:00-18:00 is clear even with
-    # the 3-5 hours of cron drift this repo has measured. Tuesday also comes
-    # after the whole Canadian sitting week and after both Gazette parts
-    # (Part I Saturday, Part II alternate Wednesdays).
-    #
-    # Both slots on the same UTC day so the gate below can compare them.
-    - cron: "0 10 * * 2"
-    - cron: "0 12 * * 2"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh ca-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       backfill:
@@ -179,6 +168,9 @@ jobs:
         # ahead of it published.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -198,10 +190,17 @@ jobs:
         # argued case by case. It merges, never clobbers, so this is cheap.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        # The committee evidence and minutes member_intel ca derives seats
+        # from (src/ca_member_derived.py reads the newest copy in any folder).
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos --feeds ca-committees_,ca-secleg-regs_
       #
-      # EVERY COLLECTOR RUNS WHATEVER THE ONE BEFORE DID. They exit 1 on a
-      # gap, which fails the job (and so the alert fires), but a Gazette 503
+      # EVERY COLLECTOR RUNS WHATEVER THE ONE BEFORE DID. They exit 3 on a
+      # gap (1 before 22 October 2026; jobs/ca-weekly.sh on the Mini reads 3
+      # as "stored with gaps"), which fails the step here (and so the alert
+      # fires on this backup), but a Gazette 503
       # must not cost the week's Hansard. SEQUENTIAL throughout: one SQLite
       # file. Order matters once: bills before Hansard and the Senate,
       # because both look bill numbers and long titles up in ca_bills.
@@ -216,6 +215,16 @@ jobs:
         # session's seed (tools/ca_hansard.py SEED_SITTING), never at 1.
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/ca_hansard.py --session 45-1 | tee /tmp/ca-hansard.log
+      - name: The House from openparliament.ca, only if the House refused us today
+        # 22 October 2026 (tools/ca_openparliament.py): the fallback while
+        # the House's hosts answer 403. Skips itself when the House answered.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/ca_openparliament.py --session 45-1 --if-refused | tee /tmp/ca-openparliament.log
+      - name: Ballots for stored House divisions on our ground that have none
+        # 23 October 2026 (tools/ca_openparliament.py --backfill-ballots): a
+        # division reclassified onto our ground after its session ended.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/ca_openparliament.py --backfill-ballots --minutes 10
       - name: Senate debates since the last sitting read
         # 3 October 2026 (tools/ca_senate_debates.py): floor speeches on our
         # ground, chamber='senate'. After ca_senate, which stores the
@@ -254,6 +263,31 @@ jobs:
       - name: Canada Gazette (unread issues of the last 60 days)
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/ca_gazette.py | tee /tmp/ca-gazette.log
+      - name: The Ministry, parliamentary secretaries, the PMO's titles and the shadow cabinet
+        # 28 October 2026 (tools/pull_ca_ministers.py): six requests, two
+        # seconds apart per host; a refused list is a gap that keeps its rows.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_ministers.py | tee /tmp/ca-ministers.log
+      - name: The House's sitting calendar (this year and next)
+        # 29 October 2026 (tools/pull_ca_house_calendar.py): two requests; a
+        # refused year is a gap that keeps its stored days.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_house_calendar.py | tee /tmp/ca-house-calendar.log
+      - name: Elections (federal vacancies and by-elections, provincial fixed dates)
+        # 28 October 2026 (tools/ca_elections.py): the Canada edition's
+        # Elections page. Each release and results table is read once.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/ca_elections.py | tee /tmp/ca-elections.log
+      - name: Riding results (Elections Canada; only when a by-election is added)
+        # 28 October 2026 (tools/pull_ca_seat_results.py): the Constituencies
+        # page's history. One index read a week once the store has it.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_seat_results.py | tee /tmp/ca-seat-results.log
+      - name: Riding results before 2004 (English Wikipedia's API; once, when none is held)
+        # 28 October 2026 (tools/pull_ca_wiki_history.py): never overwrites an
+        # official row; a disagreement with one is a gap.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_wiki_history.py --if-empty | tee /tmp/ca-seat-wiki.log
 
       # --- The backfill, only when dispatched with backfill=true -----------
       # AFTER the weekly steps, deliberately: the backfill reads what is
@@ -361,6 +395,16 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && inputs.retag
         run: python3 tools/ca_retag.py | tee /tmp/ca-retag.log
 
+      - name: What each vote is on (motion and amendment text)
+        # tools/amendment_text.py, src/amendtext_ca.py (19 October 2026): the
+        # motion's words for Commons divisions on a motion or amendment, and
+        # the Journals of the Senate for its amendments and motions; a tier-1
+        # term in the motion adds its areas to the vote. After the collectors
+        # and any retag, because it re-applies every cached match. Exit 3 is
+        # "read with gaps" and does not fail the step.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/amendment_text.py --cc ca --budget-seconds 600 || [ $? -eq 3 ]
+
       - name: Judge petitions on our ground (newest first, on a clock)
         # AFTER every collector, so this week's new petitions are in the queue.
         # PAID AI OFF (16 October 2026): no API key reaches GitHub's runners, so
@@ -387,6 +431,43 @@ jobs:
         run: |
           python3 tools/country_agenda.py ca | tee /tmp/ca-agenda.log \
             || echo "  [gap] the week-ahead agenda step failed" | tee -a /tmp/ca-agenda.log
+      - name: Member intelligence (the Ethics Commissioner's registry)
+        # tools/member_intel.py ca, as jobs/ca-weekly.sh runs it (19 October
+        # 2026): MPs' disclosure summaries, sponsored travel and gifts, and
+        # (20 October 2026) senators' public disclosure summaries from the
+        # Senate Ethics Officer, never archived; before the profiles. A
+        # failure is a [gap] line.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/member_intel.py ca | tee /tmp/ca-member-intel.log \
+            || echo "  [gap] member-intel: ca not fully read; last week's rows kept" | tee -a /tmp/ca-member-intel.log
+      - name: ParlInfo (Library of Parliament) profiles
+        # tools/ca_parlinfo.py, as jobs/ca-weekly.sh runs it (22 October 2026:
+        # Chris, 'Build all 4'): Wikidata's ParlInfo ids, one profile page as
+        # the gate (a bot check is a [gap], never worked around), then up to
+        # 100 due MPs from its web API within seven minutes (10 November 2026).
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/ca_parlinfo.py | tee /tmp/ca-parlinfo.log \
+            || echo "  [gap] ca-parlinfo: ParlInfo not read" | tee -a /tmp/ca-parlinfo.log
+      - name: Length of service (House of Commons roles)
+        # tools/member_service.py ca, as jobs/ca-weekly.sh runs it (21 October
+        # 2026): the House's own member roles, one request an MP, every four
+        # weeks, within a 10-minute budget; before the profiles. A failure is
+        # a [gap] line.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/member_service.py ca | tee /tmp/ca-member-service.log \
+            || echo "  [gap] member-service: ca not fully read; last run's rows kept" | tee -a /tmp/ca-member-service.log
+      - name: Senate attendance (committee minutes and the attendance register)
+        # tools/country_attendance.py ca, as jobs/ca-weekly.sh runs it (22
+        # October 2026): sencanada.ca only, robots.txt asked at run time; the
+        # House of Commons is not read (#354). Before the profiles. A failure
+        # is a [gap] line.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/country_attendance.py ca --budget-seconds 600 | tee /tmp/ca-attendance.log \
+            || echo "  [gap] attendance: ca not fully read; last week's rows kept" | tee -a /tmp/ca-attendance.log
       - name: Member profiles (profiles/ca/)
         # tools/member_profiles.py ca through the reader adapter src/editions/ca.py;
         # committed with the state below. Never posted.
@@ -426,6 +507,22 @@ jobs:
           else
             python3 tools/ca_monitor.py --edition --dm | tee /tmp/ca-monitor.log
           fi
+      - name: Campaign brief drafts (watched and tier-1 bills)
+        # tools/country_briefs.py, as jobs/ca-weekly.sh runs it (21 October
+        # 2026): offline, writes briefs/ and data/country-briefs/, sends
+        # nothing. A [gap] on failure, never a red run.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/country_briefs.py --cc ca | tee /tmp/ca-briefs.log \
+            || echo "  [gap] country-briefs failed for ca; last week's briefs stand" | tee -a /tmp/ca-briefs.log
+      - name: Debate packs (big debates on our ground in the next fortnight)
+        # tools/country_debate_packs.py, as jobs/ca-weekly.sh runs it (21
+        # October 2026): offline, writes data/packs/ and data/country-packs/,
+        # sends nothing. A [gap] on failure, never a red run.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/country_debate_packs.py --cc ca | tee /tmp/ca-packs.log \
+            || echo "  [gap] debate packs failed for ca; last week's packs stand" | tee -a /tmp/ca-packs.log
       - name: Health summary
         if: always()
         run: |
@@ -463,7 +560,7 @@ jobs:
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ editions/ profiles/
+          git add data/ editions/ profiles/ briefs/
           git diff --cached --quiet || git commit -m "Canada weekly: $(date -u +%Y-%m-%dT%H:%M)Z"
           # Hardened (docs/mac-mini-runner.md, step 4): six tries with longer,
           # jittered waits, and never retry while stuck mid-rebase.

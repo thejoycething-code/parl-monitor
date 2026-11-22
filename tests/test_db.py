@@ -21,7 +21,7 @@ class InitDbTests(unittest.TestCase):
 
     def _table_names(self):
         rows = self.conn.execute(
-            "SELECT name FROM sqlite_master WHERE type='table' ORDER BY name"
+            "SELECT name FROM sqlite_master WHERE type IN ('table', 'view') ORDER BY name"
         ).fetchall()
         return {r["name"] for r in rows}
 
@@ -99,11 +99,23 @@ class EveryTableWrittenIsDeclaredTests(unittest.TestCase):
                 seen.add(path)
                 if os.sep + "tests" + os.sep in path:
                     continue
+                if os.path.basename(path) in DerivedStateSurvivesADeployTests.OUTSIDE_THE_STORE:
+                    continue
+                # Merges a collect lane's changes into whatever tables they
+                # touched, by name, and keeps its own change-capture tables
+                # (_delta_*), which db_state.py refuses to publish (14 November 2026).
+                if os.path.basename(path) == "store_delta.py":
+                    continue
                 with open(path, encoding="utf-8") as fh:
                     text = fh.read()
                 for table in set(self.WRITE.findall(text)):
                     low = table.lower()
                     if low in declared:
+                        continue
+                    # SQLite's own tables (sqlite_sequence): reserved names
+                    # no schema can declare; tools/store_shards.py carries
+                    # AUTOINCREMENT counters across a rebuild.
+                    if low.startswith("sqlite_"):
                         continue
                     # Tables created inline by a tool for its own scratch use
                     # are declared by that tool with CREATE TABLE next to the
@@ -152,6 +164,27 @@ class GapPersistenceTests(unittest.TestCase):
             db.record_gap(conn, "test-feed", "identical failure")
         self.assertEqual(
             conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
+
+    def test_a_request_never_sent_is_not_a_gap(self):
+        """22 November 2026: a spent request cap or an already-closed host is
+        a deferral, not a gap (652 rows in one day from one backfill)."""
+        conn = self._conn()
+        for detail in (
+                "felicitas voters 2007.06.25 (58588) failed: www.parlament.hu not asked: "
+                "request cap 6000 reached for this run",
+                "x failed: www.example.org not asked: refused 3 request(s) in a row (HTTP 401)",
+                "W-API ulesnap failed: https://h/x.cgi: closed earlier in this job (refused 3 "
+                "request(s) in a row (HTTP 401))"):
+            db.record_gap(conn, "test-feed", detail)
+        self.assertEqual(db.record_gaps(conn, "test-feed", [
+            "y failed: h not asked: request cap 10 reached for this run", "a real failure"]), 1)
+        self.assertEqual([r[0] for r in conn.execute("SELECT detail FROM gaps")], ["a real failure"])
+
+    def test_the_refusals_that_close_a_host_are_still_gaps(self):
+        conn = self._conn()
+        db.record_gap(conn, "test-feed", "W-API kepviselok failed: HTTP Error 401: Unauthorized")
+        db.record_gap(conn, "test-feed", "robots.txt for h not asked: unreachable; host skipped")
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 2)
 
     def test_the_same_gap_on_another_day_is_its_own_row(self):
         """Idempotency must not hide a failure that recurs next week."""
@@ -371,7 +404,15 @@ class DerivedStateSurvivesADeployTests(unittest.TestCase):
                             "make_briefs.py"}
     # Not a self-creator: it rebuilds tables that already exist, from their
     # own stored CREATE TABLE, and leaves no new table behind (12 October 2026).
-    REBUILDERS = {"store_compact.py"}
+    REBUILDERS = {"store_compact.py",
+                  # Exports the store into shard files and rebuilds it from
+                  # them, each table from its own stored CREATE TABLE; no
+                  # table exists after that did not exist before (11 November 2026).
+                  "store_shards.py"}
+    # Writes to another database, never the store: the MCP connector's
+    # Postgres copy in schema `pm` (#375; 23 October 2026: Chris, "Fix them
+    # here and now"). Its tables are Postgres's, not db.TABLES'.
+    OUTSIDE_THE_STORE = {"mcp_sync.py"}
 
     def test_no_new_tool_creates_its_own_table(self):
         """The schema is the single source. A tool that creates a table
@@ -382,7 +423,8 @@ class DerivedStateSurvivesADeployTests(unittest.TestCase):
         offenders = []
         for path in glob.glob(os.path.join(ROOT, "tools", "*.py")):
             name = os.path.basename(path)
-            if name in self.LEGACY_SELF_CREATORS or name in self.REBUILDERS:
+            if name in self.LEGACY_SELF_CREATORS or name in self.REBUILDERS \
+                    or name in self.OUTSIDE_THE_STORE:
                 continue
             with open(path, encoding="utf-8") as fh:
                 src = fh.read()

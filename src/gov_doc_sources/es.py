@@ -10,7 +10,8 @@ Section I ("Disposiciones generales") under a national department: laws,
 royal decree-laws, royal decrees, orders, resolutions and treaties. The
 autonomous communities' acts in the same section are left to
 tools/es_regions.py (esr_laws). BOE_DAYS issues back are read each run (a
-weekly run overlaps the last four weeks). robots.txt (the * group) does not
+weekly run overlaps the last four weeks; once, on its first run, the whole
+gov docs window: src/gov_docs.py CATCH-UP, 21 October 2026). robots.txt (the * group) does not
 touch /datosabiertos/; /diario_boe/xml.php is disallowed and never read.
 
 PARTICIPACIÓN PÚBLICA: there is no single list (administracion.gob.es only
@@ -125,9 +126,11 @@ def parse_boe(data, day):
     return out
 
 
-def boe_days(today, days=BOE_DAYS):
+def boe_days(today, days=None):
+    """The BOE's days to read: BOE_DAYS back, or the window on a catch-up
+    run (src/gov_docs.py CATCH-UP)."""
     end = datetime.date.fromisoformat(today)
-    for n in range(days):
+    for n in range(days or G.catch_up_days(BOE_DAYS)):
         d = end - datetime.timedelta(days=n)
         if d.weekday() != 6:            # no BOE on Sundays
             yield d
@@ -434,7 +437,7 @@ def fetch_educacion(client, today, log=print, taxes=None, wl=None):
 
 SOURCES = (
     G.Source(code="boe", name="BOE, section I (national general provisions)",
-             url="https://www.boe.es/datosabiertos/api/boe/sumario/", fetch=fetch_boe),
+             url="https://www.boe.es/datosabiertos/api/boe/sumario/", fetch=fetch_boe, catch_up=True),
     G.Source(code="igualdad", name="Ministerio de Igualdad, participación pública",
              url=IGUALDAD, fetch=fetch_igualdad),
     G.Source(code="sanidad", name="Ministerio de Sanidad, participación pública",

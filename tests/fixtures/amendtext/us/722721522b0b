@@ -1,0 +1,14 @@
+{
+    "pagination": {
+        "count": 0
+    },
+    "request": {
+        "amendmentNumber": "35",
+        "amendmentType": "hamdt",
+        "amendmentUrl": "https://api.congress.gov/v3/amendment/119/hamdt/35?format=json",
+        "congress": "119",
+        "contentType": "application/json",
+        "format": "json"
+    },
+    "textVersions": []
+}

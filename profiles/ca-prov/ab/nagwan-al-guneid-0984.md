@@ -1,0 +1,58 @@
+# Nagwan Al-Guneid
+
+Alberta, Legislative Assembly of Alberta. From the parliamentary monitor's store; positions are as the record gives them. Index: [Alberta members](index.md).
+
+- **Party:** NDP; latest seen in the member list
+- **Constituency:** Calgary-Glenmore
+- **Status:** sitting, on the legislature's current list
+- **Role:** Member of the Legislative Assembly (MLA)
+- **Source id:** `0984`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 31th Legislature: Alberta New Democratic Party, Calgary-Glenmore; 29 May 2023 to now (member-page)
+
+## 5CA placement
+
+- Assisted dying (Alberta): **--**: a vote, 7 months ago; strong (recorded vote, human-confirmed reading).
+- Gender medicine children (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (Alberta): **--**: a vote, 11 months ago; strong (recorded vote, human-confirmed reading).
+- From the provincial sheets (data/5ca/prov-5ca-ab-*.csv, tools/prov_5ca.py).
+
+## Votes on our ground (18)
+
+Recorded positions (18): “Nay” 13, “Yea” 5. Only divisions whose printed totals match the names read are shown.
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 22 April 2026 | Nay | Alberta New Democratic Party (at the vote) | [Bill 18 Safeguards for Last Resort Termination of Life Act Third Reading (the motion was carried on division, 44-15 (voice vote before the division: The question being put, the motion was agreed to), 44-15)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20260422_1200_01_vp.pdf) | assisted dying |
+| 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Committee of the Whole (the clauses was carried on division, 43-33 (voice vote before the division: the question was immediately put on the clauses of Bill 9, Protecting Alberta’s Children Statutes Amendment Act, 2025, which was agreed to), 43-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
+| 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Motion (the motion was carried on division, 40-32 (voice vote before the division: The question being put, the motion was agreed to), 40-32)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
+| 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Third Reading (the motion was carried on division, 43-34 (voice vote before the division: the question was immediately put on the motion for Third Reading of Bill 9, Protecting Alberta’s Children Statutes Amendment Act, 2025, which was agreed to), 43-34)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
+| 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Motion (the motion was carried on division, 44-34 (voice vote before the division: The question being put, the motion was agreed to), 44-34)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
+| 9 December 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 Third Reading (the question was carried on division, 44-34 (voice vote before the division: the debate, which was agreed to), 44-34)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251209_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
+| 2 December 2025 | Yea | Alberta New Democratic Party (at the vote) | [Bill 13 Regulated Professions Neutrality Act Committee of the Whole (the amendment was defeated on division, 14-44 (voice vote before the division: The question being put, the amendment was defeated), 14-44)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251202_1200_01_vp.pdf) | sex based rights |
+| 18 November 2025 | Nay | Alberta New Democratic Party (at the vote) | [Bill 9 Protecting Alberta’s Children Statutes Amendment Act, 2025 motion (the motion was carried on division, 48-35 (voice vote before the division: The question being put, the motion was agreed to), 48-35)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_2/20251118_1200_01_vp.pdf) | gender medicine children, sex based rights, parental rights education |
+| 3 December 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 29 Fairness and Safety in Sport Act Third Reading (the motion was carried on division, 47-33 (voice vote before the division: The question being immediately put, the motion for Third Reading was agreed to), 47-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241203_1200_01_vp.pdf) | sex based rights |
+| 3 December 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 29 Fairness and Safety in Sport Act Third Reading (the amendment was defeated on division, 33-47 (voice vote before the division: The question being put, the amendment was defeated), 33-47)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241203_1200_01_vp.pdf) | sex based rights |
+| 3 December 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 27 Education Amendment Act, 2024 Third Reading (the motion was carried on division, 47-33 (voice vote before the division: The question being immediately put, the motion for Third Reading was agreed to), 47-33)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241203_1200_01_vp.pdf) | parental rights education |
+| 3 December 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 27 Education Amendment Act, 2024 Third Reading (the amendment was defeated on division, 33-47 (voice vote before the division: The question being put, the amendment was defeated), 33-47)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241203_1200_01_vp.pdf) | parental rights education |
+| 3 December 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 26 Health Statutes Amendment Act, 2024 (No. 2) Third Reading (the motion was carried on division, 47-35 (voice vote before the division: The question being immediately put, the motion for Third Reading was agreed to), 47-35)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241203_1200_01_vp.pdf) | gender medicine children |
+| 3 December 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 26 Health Statutes Amendment Act, 2024 (No. 2) Third Reading (the amendment was defeated on division, 35-47 (voice vote before the division: The question being put, the amendment was defeated), 35-47)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241203_1200_01_vp.pdf) | gender medicine children |
+| 26 November 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 29 Fairness and Safety in Sport Act Committee of the Whole (the clauses was carried on division, 43-31 (voice vote before the division: The question being put on the clauses of Bill 29, Fairness and Safety in Sport Act, the motion was agreed to), 43-31)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241126_1200_01_vp.pdf) | sex based rights |
+| 26 November 2024 | Yea | Alberta New Democratic Party (at the vote) | [Bill 26 Health Statutes Amendment Act, 2024 (No. 2) Committee of the Whole (the amendment was defeated on division, 31-43 (voice vote before the division: The question being put, the amendment was defeated), 31-43)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241126_1200_01_vp.pdf) | gender medicine children |
+| 26 November 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 26 Health Statutes Amendment Act, 2024 (No. 2) Second Reading (the motion was carried on division, 44-32 (voice vote before the division: The question being put, the motion was agreed to), 44-32)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241126_1200_01_vp.pdf) | gender medicine children |
+| 19 November 2024 | Nay | Alberta New Democratic Party (at the vote) | [Bill 27 Education Amendment Act, 2024 Second Reading (the motion was carried on division, 48-30 (voice vote before the division: The question being put, the motion was agreed to), 48-30)](https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/vp/legislature_31/session_1/20241119_1200_01_vp.pdf) | parental rights education |
+
+## Debates on our ground they spoke in (2)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 3 December 2024 | [Third Reading - Bill 26 - Health Statutes Amendment Act, 2024 (No. 2)](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20241203_1330_01_han.pdf) | 1 | gender medicine children | Thank you, Madam Speaker. I do support this hoist because I do believe that Bill 26 and the government’s trifecta of antitrans policies is a classic and cynical |
+| 21 May 2024 | [Second Reading - Bill 18 - Provincial Priorities Act - Mr. Sabir moved that the motion for second re](https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_31/session_1/20240521_1330_01_han.pdf) | 1 | free speech, privacy and civil liberties | Bill Flanagan, the president of the University of Alberta, voiced his frustration, stating: Bill 18’s potential application to public post -secondary institutio |

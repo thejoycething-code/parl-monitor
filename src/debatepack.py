@@ -48,6 +48,7 @@ _TAG = re.compile(r"<[^>]+>")
 CHAIR = re.compile(r"\bSpeaker\b|in the Chair|Chairman|Deputy Speaker|Madam Deputy", re.I)
 DIRECTION = {2: "With us, strongly", 1: "With us", 0: "Neutral or unclear", -1: "Against us", -2: "Against us, strongly"}
 WORDS_PER_SECOND = 2.5   # ~150 words a minute, the Commons' spoken pace
+CHAIR_MAX_S = 30.0       # the Chair rarely holds the floor longer; its printed lists are not spoken
 PAD_BEFORE = 5      # seconds of footage before the member rises
 PAD_AFTER = 4
 
@@ -188,7 +189,11 @@ def _interpolate_starts(rows):
     silent minutes. A contribution cannot have started later than either says, so
     the minimum is the safe estimate. After the last anchor only the run-on exists."""
     def weight(r):
-        return len(r["text"].split()) / WORDS_PER_SECOND + 6.0
+        # The Chair's text can carry a printed list it never reads out ("With this it
+        # will be convenient to discuss the following: ..." ran to 20,330 words on
+        # 17 November 2026), so the Chair is credited at most CHAIR_MAX_S of the gap.
+        w = len(r["text"].split()) / WORDS_PER_SECOND + 6.0
+        return min(w, CHAIR_MAX_S) if r.get("chair") else w
     i = 0
     while i < len(rows):
         if not rows[i].get("anchored") or rows[i]["start"] is None:
@@ -220,6 +225,94 @@ def _interpolate_starts(rows):
         i = j
 
 
+CLOCK_SLACK_S = 120     # Hansard's own timecodes run a few seconds out of order between members
+
+
+def _trusted_clocks(items, date):
+    """[(datetime, source) or None] per item: the clock each item may set, and
+    whether it came from the item's own Timecode ("timecode") or a printed
+    Timestamp ("printed"). The two disagree by tens of seconds in one sitting
+    (17 Nov 2026: timecodes 4-27s ahead of the footage, printed quarter-hours
+    35-42s behind), so the footage clock check pairs anchors of one source.
+
+    17 November 2026, Immigration and Asylum Bill (Report): the record's Timecodes
+    could not be taken at their word. The Deputy Speaker's selection list carried
+    "2026-11-17T00:00:00", a date-only placeholder, between the 15:03 "I beg to
+    move" and the Minister's opening speech, so the opener was placed hours from
+    where she spoke and the footage clock check never heard her. Later the same
+    timecode was copied onto several items ("15:28:15" on three speeches between
+    the 16:30 and 17:30 Timestamps; "18:58:33" on the Third Reading and on a
+    Timestamp printed "17:58:00"). The printed quarter-hour Timestamps stayed in
+    order. So a clock is trusted only if it is:
+      * not a midnight placeholder;
+      * a Timecode carried by this item alone (a copied one is nobody's);
+      * within the printed Timestamps around it (CLOCK_SLACK_S either side);
+      * not earlier than the last trusted clock (less CLOCK_SLACK_S).
+    A Timestamp item whose Timecode fails falls back on its printed Value, which
+    must pass the same order test."""
+    d = datetime.date.fromisoformat(date)
+    slack = datetime.timedelta(seconds=CLOCK_SLACK_S)
+
+    def timecode(it):
+        tc = it.get("Timecode")
+        if not tc or tc.endswith("T00:00:00"):
+            return None
+        try:
+            return datetime.datetime.fromisoformat(tc).replace(tzinfo=LONDON)
+        except ValueError:
+            return None
+
+    def printed(it):
+        if it.get("ItemType") != "Timestamp" or not it.get("Value"):
+            return None
+        m = re.match(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _clean(it["Value"]))
+        if not m:
+            return None
+        return datetime.datetime(d.year, d.month, d.day, int(m.group(1)), int(m.group(2)), int(m.group(3) or 0), tzinfo=LONDON)
+
+    counts = {}
+    for it in items:
+        if timecode(it):
+            counts[it["Timecode"]] = counts.get(it["Timecode"], 0) + 1
+    # the printed clocks that run in order (a sitting past midnight rolls the day)
+    marks = [None] * len(items)
+    last = None
+    for i, it in enumerate(items):
+        t = printed(it)
+        if t is None:
+            continue
+        if last is not None and t < last - datetime.timedelta(hours=12):
+            t += datetime.timedelta(days=1)
+        if last is None or t >= last:
+            marks[i] = last = t
+    prev_mark, next_mark = [None] * len(items), [None] * len(items)
+    m = None
+    for i in range(len(items)):
+        m = marks[i] if marks[i] is not None else m
+        prev_mark[i] = m
+    m = None
+    for i in range(len(items) - 1, -1, -1):
+        m = marks[i] if marks[i] is not None else m
+        next_mark[i] = m
+
+    out, last = [None] * len(items), None
+    for i, it in enumerate(items):
+        t = timecode(it)
+        if t is not None and (counts.get(it["Timecode"], 0) > 1
+                              or (prev_mark[i] is not None and t < prev_mark[i] - slack)
+                              or (next_mark[i] is not None and t > next_mark[i] + slack)):
+            t = None
+        source = "timecode"
+        if t is None:
+            t, source = marks[i], "printed"
+        if t is not None and last is not None and t < last - slack:
+            t = None
+        if t is not None:
+            out[i] = (t, source)
+            last = max(last, t) if last else t
+    return out
+
+
 def contributions(payload, date):
     """Every spoken contribution in order, each with a start clock.
 
@@ -227,22 +320,12 @@ def contributions(payload, date):
     a Timecode on some contributions -- so a contribution without one takes
     the last clock seen, and its end is the next contribution's start."""
     rows = []
-    clock = None
     pending = None
-    for it in payload.get("Items") or []:
-        if it.get("Timecode"):
-            try:
-                clock = datetime.datetime.fromisoformat(it["Timecode"]).replace(tzinfo=LONDON)
-            except ValueError:
-                pass
-        if it.get("ItemType") == "Timestamp" and it.get("Value") and not it.get("Timecode"):
-            m = re.match(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", _clean(it["Value"]))
-            if m:
-                d = datetime.date.fromisoformat(date)
-                clock = datetime.datetime(d.year, d.month, d.day, int(m.group(1)), int(m.group(2)),
-                                          int(m.group(3) or 0), tzinfo=LONDON)
-        if it.get("ItemType") == "Timestamp" or it.get("Timecode"):
-            pending = clock                     # the next contribution starts here
+    items = payload.get("Items") or []
+    trusted = _trusted_clocks(items, date)
+    for idx, it in enumerate(items):
+        if trusted[idx] is not None:
+            pending = trusted[idx]              # (clock, source): the next contribution starts here
         if it.get("ItemType") != "Contribution" or not it.get("Value") or not it.get("AttributedTo"):
             continue
         name, seat, party = _parse_attributed(it["AttributedTo"])
@@ -257,11 +340,11 @@ def contributions(payload, date):
         # extrapolating by word rate ran ten minutes past the next timestamp and
         # fetched Ashley Dalton's footage for Zubir Ahmed's speech.
         anchored = pending is not None
-        start = pending if anchored else None
+        start, source = pending if anchored else (None, None)
         pending = None
         rows.append({"order": it.get("OrderInSection"), "attributed": it["AttributedTo"], "name": name,
                      "seat": seat, "party": party, "member_id": it.get("MemberId"),
-                     "ext_id": it.get("ExternalId"), "text": text, "anchored": anchored, "evidence": evidence,
+                     "ext_id": it.get("ExternalId"), "text": text, "anchored": anchored, "clock": source, "evidence": evidence,
                      "start": start, "chair": bool(CHAIR.search(it["AttributedTo"]))})
     _interpolate_starts(rows)
     # END of a contribution: Hansard's clocks are sparse (a Timestamp every
@@ -289,11 +372,12 @@ def speakers(rows):
             continue
         key = r["member_id"] or r["name"]
         s = out.setdefault(key, {"member_id": r["member_id"], "name": r["name"], "seat": r["seat"], "party": r["party"],
-                                 "attributed": r["attributed"], "texts": [], "spans": [], "ext_ids": [], "anchored": [],
+                                 "attributed": r["attributed"], "texts": [], "spans": [], "ext_ids": [], "anchored": [], "clocks": [],
                                  "first": None, "seconds": 0, "count": 0})
         s["texts"].append(r["text"])
         s["ext_ids"].append(r["ext_id"])
         s["anchored"].append(bool(r.get("anchored")))
+        s["clocks"].append(r.get("clock"))
         s["count"] += 1
         if r["start"]:
             s["first"] = s["first"] or r["start"]
@@ -322,13 +406,62 @@ def read_direction(speaks, title, areas, api_key, transport=None, usage_sink=Non
     twenty speakers; the caller caches the answers in pack.json so a re-run
     never pays twice."""
     from src import stance
-    evidence = [stance.Evidence(ref="pack:{0}".format(s["member_id"] or s["name"]), kind="debate",
-                                line="Spoke: {0}".format(title), areas=list(areas), text=s["text"][:6000])
-                for s in speaks]
     out = {}
-    for r in stance.classify_live(evidence, api_key=api_key, transport=transport, usage_sink=usage_sink):
+    for r in stance.classify_live(direction_evidence(speaks, title, areas), api_key=api_key, transport=transport,
+                                  usage_sink=usage_sink):
         out[r.ref.split(":", 1)[1]] = {"stance": r.stance, "why": r.why}
     return out
+
+
+def direction_evidence(speaks, title, areas):
+    from src import stance
+    return [stance.Evidence(ref="pack:{0}".format(s["member_id"] or s["name"]), kind="debate",
+                            line="Spoke: {0}".format(title), areas=list(areas), text=s["text"][:6000])
+            for s in speaks]
+
+
+DIRECTION_REPLY_NOTE = ("REPLY with the JSON array only, one object per speaker above, in the form "
+                        '[{"ref": "pack:<id>", "stance": <integer -2..2>, "why": "<one sentence>"}]. '
+                        "Read each member's own words; never guess a speaker you were not given.")
+
+
+def direction_prompt(speaks, title, areas):
+    """The session route (10 November 2026; paid AI off since 16 October):
+    the same frame and evidence the paid pass sends (src/stance.py), as one
+    file a Claude Code session answers. No API call, no key read."""
+    from src import stance
+    payload = stance._build_payload(direction_evidence(speaks, title, areas))
+    return ("SYSTEM:\n" + payload["system"] + "\n\nUSER:\n" + payload["messages"][0]["content"] +
+            "\n\n" + DIRECTION_REPLY_NOTE + "\n")
+
+
+def read_direction_reply(text, speaks):
+    """({key: {stance, why}}, [problems]) from a session's reply to
+    direction_prompt. Strict: only the speakers that were asked, a whole
+    stance -2..2 and a why-line; anything else is left unread and named."""
+    from src import stance
+    asked = {str(s["member_id"] or s["name"]) for s in speaks}
+    out, problems = {}, []
+    try:
+        rows = stance._parse_reply({"content": [{"text": text or ""}]})
+    except ValueError:
+        return out, ["the reply is not a JSON array"]
+    for r in rows:
+        key = str(r.ref or "").split(":", 1)[-1]
+        if key not in asked:
+            problems.append("ref {0!r} was not asked; ignored".format(r.ref))
+            continue
+        if isinstance(r.stance, bool) or not isinstance(r.stance, int) or not -2 <= r.stance <= 2:
+            problems.append("{0}: stance {1!r} is not a whole number -2..2; left unread".format(key, r.stance))
+            continue
+        if not (r.why or "").strip():
+            problems.append("{0}: no why-line; left unread".format(key))
+            continue
+        out[key] = {"stance": r.stance, "why": r.why.strip()}
+    for key in sorted(asked - set(out)):
+        if not any(p.startswith(key + ":") for p in problems):
+            problems.append("{0}: not in the reply; left unread".format(key))
+    return out, problems
 
 
 def parse_checklist(path):
@@ -346,6 +479,98 @@ def parse_checklist(path):
                 if v in ("yes", "y", "no", "n"):
                     out[cur] = "yes" if v.startswith("y") else "no"
     return out
+
+
+def score_checklist(path, directions, vote=None):
+    """Score every blank ONSIDE: line, so no person has to (Christopher, 20
+    October 2026: "Onside or not shouldn't be my check but should be scored
+    by monitor's suite of tools").
+
+    The vote decides where there is one: a speaker in our lobby of the pack's
+    tracked division is onside, one in the other lobby is not (the rule of 12
+    September, when "the vote IS the check"). Otherwise the stance pass's
+    reading of the member's own words decides: with us (+1 or +2) is onside;
+    neutral or against is not. An answer already in the file is never
+    changed. Each scored line says what scored it. `vote` is {"yes": {ids},
+    "no": {ids}}. Returns {key: 'yes'|'no'|''} written ('' = cleared).
+
+    A speaker the pass has NOT read (no entry in `directions`) and no vote
+    covers is left blank: unread is not neutral. Until 10 November 2026 an
+    unread speaker was scored "no" as "the stance pass (+0)", and with paid AI
+    off (16 October) every speaker of the 9 Nov Health Bill pack was. So a
+    line scored "the stance pass (+0)" is the one tool answer that is looked
+    at again: rescored when a real reading (or the vote) now says otherwise,
+    cleared when the speaker is still unread."""
+    vote = vote or {}
+    directions = directions or {}
+    out, cur, lines, skip = {}, None, [], False
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as fh:
+        raw_lines = fh.read().split("\n")
+    for i, line in enumerate(raw_lines):
+        if skip:
+            skip = False
+            if line.startswith("SCORED BY:"):
+                continue
+        if line.startswith("### speaker:"):
+            cur = line.split("speaker:", 1)[1].strip()
+        elif cur and line.upper().startswith("ONSIDE:"):
+            answer = line.split(":", 1)[1].strip()
+            nxt = raw_lines[i + 1] if i + 1 < len(raw_lines) else ""
+            unread_zero = answer.lower() == "no" and nxt.strip() == "SCORED BY: the stance pass (+0)"
+            if answer and not unread_zero:
+                lines.append(line)
+                continue
+            if cur in (vote.get("yes") or set()):
+                v, why = "yes", "the vote (our lobby)"
+            elif cur in (vote.get("no") or set()):
+                v, why = "no", "the vote (the other lobby)"
+            elif cur in directions:
+                stance = directions[cur].get("stance") or 0
+                v, why = ("yes" if stance > 0 else "no"), "the stance pass ({0:+d})".format(stance)
+            else:
+                v, why = None, None
+            if v is None:
+                lines.append("ONSIDE:" if unread_zero else line)
+                if unread_zero:
+                    out[cur], skip = "", True
+                continue
+            if unread_zero and v == "no" and why == "the stance pass (+0)":
+                lines.append(line)                         # read since, and still neutral: unchanged
+                continue
+            lines.append("ONSIDE: " + v)
+            lines.append("SCORED BY: " + why)
+            out[cur] = v
+            skip = nxt.startswith("SCORED BY:")
+            continue
+        lines.append(line)
+    if out:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write("\n".join(lines))
+    return out
+
+
+def vote_sets(folder):
+    """{"yes": ids, "no": ids} from the last division in the pack's votes.json
+    (src/debate_packs.py fetch_votes) whose side is on the vote tracker
+    (config/vote_tracker.yaml our_side); {} when there is none."""
+    try:
+        with open(os.path.join(folder, "votes.json"), encoding="utf-8") as fh:
+            votes = json.load(fh)
+        import yaml
+        with open(os.path.join(ROOT, "config", "vote_tracker.yaml"), encoding="utf-8") as fh:
+            cfg = yaml.safe_load(fh) or {}
+    except (OSError, ValueError):
+        return {}
+    sides = {str(d["id"]): str(d.get("our_side") or "").lower() for d in cfg.get("divisions") or [] if d.get("id")}
+    for v in reversed(votes):
+        side = sides.get(str(v.get("id")))
+        if side in ("aye", "no"):
+            ours, theirs = (v["ayes"], v["noes"]) if side == "aye" else (v["noes"], v["ayes"])
+            yes, no = {m[0] for m in ours}, {m[0] for m in theirs}
+            return {"yes": yes - no, "no": no - yes}
+    return {}
 
 
 def fill_checklist_from_vote(path, payload, our_side):
@@ -706,7 +931,12 @@ def write_pack(folder, meta, speaks, directions, confirmed, mins, patterns, guid
             # Timecode) rather than one placed by interpolation: the footage
             # clock check anchors on these (17 Sept 2026: an interpolated closer
             # sat 90s+ from where it was heard and stopped the reel).
-            clocked = " · clock" if (i < len(s.get("anchored") or []) and s["anchored"][i]) else ""
+            # The source follows in brackets (17 Nov 2026): "printed" for a Timestamp,
+            # "timecode" for the contribution's own Timecode; the check pairs like with like.
+            clocked = ""
+            if i < len(s.get("anchored") or []) and s["anchored"][i]:
+                src = (s.get("clocks") or [None] * (i + 1))[i] if i < len(s.get("clocks") or []) else None
+                clocked = " · clock (%s)" % src if src else " · clock"
             sp += ["*{0}, {1} words{3} · [Hansard]({2})*".format(_clock(when), len(text.split()),
                                                                  hansard_url(house, date, ext_, ext), clocked), "", text, ""]
     open(os.path.join(folder, "speeches.md"), "w", encoding="utf-8").write("\n".join(sp))

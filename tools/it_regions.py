@@ -7,8 +7,8 @@ councils with a usable source, into it_reg_acts (src/it_store.py).
     python3 tools/it_regions.py --reclassify         # offline, after a taxonomy change
     python3 tools/it_regions.py --dry-run            # one read per council, store nothing
 
-Scoped, live-probed, in docs/italy-regions-scope.md. Four councils are read;
-the other sixteen are listed there with the reason (geo-blocked or timing
+Scoped, live-probed, in docs/italy-regions-scope.md. Six councils are read;
+the other fourteen are listed there with the reason (geo-blocked or timing
 out from the UK, a robots.txt that refuses every agent, an Akamai refusal,
 search forms only).
 
@@ -31,6 +31,21 @@ search forms only).
   mar  Marche. The council's index of PdL of the legislature
        (iter_degli_atti/pdl/index9.php), ten a page with the outcome
        ("Esito") where there is one.
+  laz  Lazio (28 October 2026). The council's "Atti consiliari" app,
+       atticrl.regione.lazio.it, a public JSON API (/api/public/): the
+       legislature in course, then its proposte di legge and di
+       deliberazione, mozioni, risoluzioni, ordini del giorno and ordini del
+       giorno collegati, each list paged to its own /count. Status is the
+       council's "In corso" / "Concluso" with the outcome; dated by the
+       outcome, withdrawal or law. No per-act page: the link is the act's PDF
+       where there is one, else the council's list.
+  tos  Toscana (28 October 2026). Iter legis,
+       iterlegis.consiglio.regione.toscana.it, a public JSON API: proposte di
+       legge, mozioni, proposte di risoluzione and ordini del giorno of the
+       legislature, each type paged until a short page. The current state is
+       dated (statoCorrente). The records carry proponents' contact details
+       and tax codes: they are never stored or archived; the raw archive
+       holds a slimmed copy (tos_slim) with names, group and role only.
 
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
@@ -84,8 +99,10 @@ REGIONS = {
     "tn": "Provincia autonoma di Trento",
     "cam": "Campania",
     "mar": "Marche",
+    "laz": "Lazio",
+    "tos": "Toscana",
 }
-ORDER = ("lom", "cam", "mar", "tn")
+ORDER = ("lom", "laz", "cam", "tos", "mar", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -110,6 +127,38 @@ MAR_LIST = ("https://www.consiglio.marche.it/banche_dati_e_documentazione/iter_d
             "pdl/index9.php")
 MAR_PAGE = 10
 MAR_MAX_PAGES = 20
+
+# --- Lazio -------------------------------------------------------------------
+LAZ_HOST = "https://atticrl.regione.lazio.it"
+LAZ_API = LAZ_HOST + "/api/public/"
+LAZ_CURRENT = LAZ_API + "legislaturas/incorso"
+# endpoint -> (kind, label, the app's list route). propostedilegge holds two
+# kinds, told apart by tipoAtto.id: 1 proposta di legge, 2 di deliberazione.
+LAZ_LISTS = (("propostedilegge", None, None, "propostedilegge"),
+             ("mozionis", "MOZ", "Mozione", "mozioni"),
+             ("risoluzionis", "RIS", "Risoluzione", "risoluzioni"),
+             ("odgs", "ODG", "Ordine del giorno", "ordinidelgiorno"),
+             ("odg-grs", "ODGGR", "Ordine del giorno collegato", "ordinidelgiornogr"))
+LAZ_PROPOSTE = {1: ("PL", "Proposta di legge regionale"),
+                2: ("PDC", "Proposta di deliberazione consiliare")}
+LAZ_PAGE = 100           # honoured (probed 28 October 2026)
+LAZ_MAX_PAGES = 20
+JSON_ACCEPT = {"Accept": "application/json"}
+
+# --- Toscana -----------------------------------------------------------------
+TOS_HOST = "https://iterlegis.consiglio.regione.toscana.it"
+TOS_LIST = TOS_HOST + "/api/public/attos"
+# The app's own route (AngularJS 1.5, so "#/", no "!"): ui-router state
+# atto-view, url /atto/{id}, public.
+TOS_ACT = TOS_HOST + "/#/atto/{0}"
+TOS_LEGISLATURE = 12
+# type -> label when the title does not open with its own ('Mozione n. 243 - ...').
+TOS_KINDS = {"PDL": "Proposta di legge", "PDLS": "Proposta di legge statutaria",
+             "PDLP": "Proposta di legge", "MOZIONE": "Mozione",
+             "PDRIS": "Proposta di risoluzione", "ODG": "Ordine del giorno",
+             "PDD": "Proposta di deliberazione"}
+TOS_PAGE = 100           # honoured (probed 28 October 2026)
+TOS_MAX_PAGES = 20
 
 
 # --- small helpers -------------------------------------------------------------
@@ -139,6 +188,23 @@ def iso(s):
     if m:
         return "{2}-{1}-{0}".format(*m.groups())
     return None
+
+
+def roman(n):
+    """12 -> 'XII'."""
+    out, n = "", int(n)
+    for value, sym in ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= value:
+            out, n = out + sym, n - value
+    return out
+
+
+def first_and_others(names):
+    """['A', 'B', 'C'] -> 'A and 2 other(s)'."""
+    names = [x for x in names if x]
+    if not names:
+        return None
+    return names[0] if len(names) == 1 else "{0} and {1} other(s)".format(names[0], len(names) - 1)
 
 
 def _name(signatory):
@@ -294,6 +360,146 @@ def parse_marche(page, leg=MAR_LEGISLATURE):
     return out
 
 
+def laz_list_url(endpoint, leg_id, page=None):
+    """A Lazio list (page given) or its /count (page None)."""
+    q = [("legislaturaId.in", leg_id)]
+    if page is None:
+        return LAZ_API + endpoint + "/count?" + urllib.parse.urlencode(q)
+    q += [("page", page), ("size", LAZ_PAGE), ("sort", "id,desc")]
+    return LAZ_API + endpoint + "?" + urllib.parse.urlencode(q, safe=",")
+
+
+def parse_lazio(rows, endpoint, leg_id, leg):
+    """Acts from one Lazio list (a list of dicts). leg is 'XII'."""
+    spec = next(x for x in LAZ_LISTS if x[0] == endpoint)
+    out = []
+    for r in rows:
+        if (r.get("statoAtto") or {}).get("stato", "PUBBLICATO") != "PUBBLICATO":
+            continue
+        if spec[1]:
+            kind, name = spec[1], spec[2]
+        else:
+            kind, name = LAZ_PROPOSTE.get((r.get("tipoAtto") or {}).get("id"), (None, None))
+            if not kind:
+                continue
+        number = r.get("numeroAtto") if spec[1] is None else r.get("numero")
+        if number is None:
+            continue
+        stato = (r.get("stato") or {}).get("stato")
+        esito = (r.get("esito") or {}).get("esito")
+        bits = [x for x in (stato, esito.lower() if esito else None) if x]
+        if r.get("dataRitiro") and "ritirat" not in " ".join(bits).lower():
+            bits.append("ritirata")
+        law = None
+        if r.get("numeroLeggeRegionale"):
+            year = (iso(r.get("dataLeggeRegionale")) or iso(r.get("data")) or "")[:4]
+            law = "l.r. {0}/{1}".format(r["numeroLeggeRegionale"], year)
+            bits.append(law)
+        dated = [d for d in (iso(r.get("dataEsito")), iso(r.get("dataRitiro")),
+                             iso(r.get("dataApprovazione")), iso(r.get("dataLeggeRegionale")))
+                 if d]
+        if spec[1] is None:
+            first = (r.get("primoFirmatario") or {}).get("nominativo")
+            others = [(p.get("proponente") or p).get("nominativo")
+                      for p in (r.get("proponentiPropostes") or [])]
+            initiative = first_and_others([first] + [x for x in others if x != first])
+        else:
+            initiative = first_and_others(
+                [x.strip() for x in (r.get("proponenti") or r.get("nomiProponenti") or "").split(",")])
+        subject = None
+        linked = r.get("propostaCollegata") or {}
+        if linked.get("numeroAtto"):
+            subject = "on proposta n. {0}: {1}".format(linked["numeroAtto"], text(linked.get("oggetto")))
+        pdf = (r.get("testoProposto") or {}).get("url")
+        url = (LAZ_HOST + urllib.parse.quote(pdf) if pdf else
+               "{0}/legislatura/{1}/{2}".format(LAZ_HOST, leg_id, spec[3]))
+        out.append({
+            "key": "laz/{0}/{1}-{2}".format(leg, kind.lower(), number), "region": "laz",
+            "kind": kind, "legislature": leg, "number": str(number),
+            "label": "{0} n. {1}/{2}".format(name, number, leg),
+            "title": text(r.get("oggetto")), "presented": iso(r.get("data")),
+            "status": "; ".join(bits) or None, "status_date": max(dated) if dated else None,
+            "initiative": initiative, "committee": None, "law": law, "subject": subject,
+            "url": url})
+    return out
+
+
+def tos_url(kind, page, leg=TOS_LEGISLATURE):
+    return TOS_LIST + "?" + urllib.parse.urlencode(
+        [("page", page), ("size", TOS_PAGE), ("sort", "id,desc"), ("type", kind),
+         ("legislaturaSearch", leg)], safe=",")
+
+
+def _tos_state(st):
+    st = st or {}
+    return {"name": (st.get("statoAtto") or {}).get("name"), "date": st.get("dataStato")}
+
+
+def tos_slim(rec):
+    """What is kept of one Iter legis record: never contact details, tax
+    codes or staff accounts, which the API serves alongside the names.
+    A record already slimmed (the archive, served again by the client when
+    the host refuses a same-day retry) is returned as it is."""
+    if "proponenti" in rec:
+        return rec
+    people = []
+    for p in (rec.get("proponente") or {}).get("proponenti") or []:
+        a = p.get("anagraficaProtocollo") or {}
+        people.append({"name": a.get("displayName") or p.get("descrizione"),
+                       "role": a.get("campoExtra1") or None, "group": a.get("campoExtra2") or None,
+                       "person": a.get("tipoContatto") == "PERSONA_FISICA"})
+    keep = ("id", "legislatura", "tipoAtto", "numeroAtto", "anno", "dataProtocollo", "titolo",
+            "titoloModificato", "tipoProponente", "decaduto", "numeroLegge", "dataPromulgazione")
+    out = {k: rec.get(k) for k in keep}
+    out["proponenti"] = people
+    out["statoCorrente"] = _tos_state(rec.get("statoCorrente"))
+    out["storico"] = [_tos_state(x) for x in rec.get("storico") or []]
+    return out
+
+
+def parse_toscana(rows):
+    """Acts from Iter legis records, slimmed (tos_slim) or as served."""
+    out = []
+    for r in rows:
+        if "proponenti" not in r:
+            r = tos_slim(r)
+        kind = r.get("tipoAtto")
+        if kind not in TOS_KINDS or not r.get("id") or not r.get("numeroAtto"):
+            continue
+        leg = roman(r.get("legislatura") or TOS_LEGISLATURE)
+        number = str(int(r["numeroAtto"])) if str(r["numeroAtto"]).isdigit() else r["numeroAtto"]
+        title = text(r.get("titoloModificato") or r.get("titolo"))
+        # 'Proposta di Legge n. 55 - Disposizioni ...': the label says it.
+        head = re.match(r"^([^-]{0,80}?)\s*\bn\.\s*\d+\s*-\s*", title)
+        name = TOS_KINDS[kind]
+        if head:
+            title = title[head.end():]
+            name = re.sub(r"\s+", " ", head.group(1)).strip().capitalize() or name
+        state = r.get("statoCorrente") or {}
+        status = (state.get("name") or "").capitalize() or None
+        if r.get("decaduto") and status != "Decaduto":
+            status = "; ".join(x for x in (status, "decaduto") if x)
+        law = None
+        if r.get("numeroLegge"):
+            year = (iso(r.get("dataPromulgazione")) or "")[:4] or str(r.get("anno") or "")
+            law = "l.r. {0}/{1}".format(r["numeroLegge"], year)
+            status = "; ".join(x for x in (status, law) if x)
+        if r.get("tipoProponente") == "GR":
+            initiative = "Giunta regionale"
+        else:
+            initiative = first_and_others(
+                ["{0} ({1})".format(p["name"], p["group"]) if p.get("group") else p["name"]
+                 for p in r.get("proponenti") or [] if p.get("person") and p.get("name")])
+        out.append({
+            "key": "tos/{0}/{1}-{2}".format(leg, kind.lower(), number), "region": "tos",
+            "kind": kind, "legislature": leg, "number": number,
+            "label": "{0} n. {1}/{2}".format(name, number, leg),
+            "title": title, "presented": iso(r.get("dataProtocollo")), "status": status,
+            "status_date": iso(state.get("date")), "initiative": initiative, "committee": None,
+            "law": law, "subject": None, "url": TOS_ACT.format(r["id"])})
+    return out
+
+
 # --- classification and storing --------------------------------------------------
 
 def empty_watchlist():
@@ -413,8 +619,51 @@ def fetch_marche(client, log=print, budget=None):
     return acts, 0
 
 
+def fetch_lazio(client, log=print, budget=None):
+    cur = json.loads(client.get_text(LAZ_CURRENT, FEED, "lazio-legislatura", headers=JSON_ACCEPT))
+    leg_id, leg = cur["id"], roman(cur["numero"])
+    acts = []
+    for endpoint, kind, _, _ in LAZ_LISTS:
+        count = int(client.get_text(laz_list_url(endpoint, leg_id), FEED,
+                                    "lazio-{0}-count".format(endpoint), headers=JSON_ACCEPT))
+        got = 0
+        for page in range(LAZ_MAX_PAGES):
+            if got >= count:
+                break
+            if budget is not None and budget.exhausted():
+                log(budget.disclose("Lazio pages", len(acts)))
+                return acts, 1
+            rows = json.loads(client.get_text(laz_list_url(endpoint, leg_id, page), FEED,
+                                              "lazio-{0}-p{1}".format(endpoint, page),
+                                              headers=JSON_ACCEPT))
+            if not rows:
+                break
+            got += len(rows)
+            acts += parse_lazio(rows, endpoint, leg_id, leg)
+    return acts, 0
+
+
+def fetch_toscana(client, log=print, budget=None):
+    acts = []
+    for kind in TOS_KINDS:
+        for page in range(TOS_MAX_PAGES):
+            if budget is not None and budget.exhausted():
+                log(budget.disclose("Toscana pages", len(acts)))
+                return acts, 1
+            slug = "toscana-{0}-p{1}".format(kind.lower(), page)
+            # Not archived as served: the records carry contact details and
+            # tax codes. The slimmed copy is the archive.
+            rows = [tos_slim(r) for r in json.loads(client.get_text(
+                tos_url(kind, page), FEED, slug, archive=False, headers=JSON_ACCEPT))]
+            client.archive(json.dumps(rows, ensure_ascii=False).encode("utf-8"), FEED, slug)
+            acts += parse_toscana(rows)
+            if len(rows) < TOS_PAGE:
+                break
+    return acts, 0
+
+
 FETCH = {"lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
-         "mar": fetch_marche}
+         "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana}
 
 
 def reclassify(conn, tax, watch_path=None):
@@ -460,7 +709,7 @@ def main(argv=None):
         for region in regions:
             try:
                 acts, _ = FETCH[region](client, budget=drain.Budget(60))
-            except (FetchError, ValueError, ET.ParseError) as e:
+            except (FetchError, ValueError, KeyError, TypeError, ET.ParseError) as e:
                 print("it-regions: {0}: FAILED {1}".format(REGIONS[region], e))
                 continue
             newest = max((a["presented"] or "" for a in acts), default="-")
@@ -489,7 +738,7 @@ def main(argv=None):
             continue
         try:
             acts, g = FETCH[region](client, budget=budget)
-        except (FetchError, ValueError, ET.ParseError) as e:
+        except (FetchError, ValueError, KeyError, TypeError, ET.ParseError) as e:
             _gap(conn, today, "{0}: not read ({1})".format(REGIONS[region], str(e)[:200]))
             gaps += 1
             continue

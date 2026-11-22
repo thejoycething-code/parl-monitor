@@ -45,11 +45,15 @@ exclude_in_area:
       title: 'public security|securite publique'
       reason: 'home schooling named in a public security omnibus is incidental'
     - only_terms: ['religious education']
-      title: '^bill pr\d+|property taxation'
-      reason: 'religious education in a private incorporation bill or a tax exemption is the body''s objects, not parental rights'
+      title: '^bill pr\d+|property taxation|statutes repeal act'
+      reason: 'religious education in a private incorporation bill, a tax exemption or the repeal of an old incorporation act (SK Bill 26, 2025) is the body''s objects, not parental rights'
   7:   # Free speech, privacy and civil liberties
     - only_terms: ['Article 7']
       reason: '"Article 7" is a section number in burden-reduction and UNDRIP acts, not a civil-liberties term'
+    - only_terms: ['Article 7', 'notwithstanding clause']
+      title: 'co-operatives|cooperatives|corporations act'
+      kinds: [bill]
+      reason: 'a corporate statute''s "article 7-10" and "notwithstanding clause (a)" are section cross-references, not s.33 or a civil-liberties term (SK Bill 44, 2025; stored before the watchlist''s not_before guard)'
     - only_terms: ['freedom of expression']
       title: 'rights of indigenous peoples|status of the artist|arts professions|residents. bill of rights'
       reason: 'freedom of expression as an artist''s or care resident''s listed right, not a free-speech measure'
@@ -60,6 +64,11 @@ exclude_in_area:
     - only_terms: ['laicite']
       title: '^\W*appropriation act'
       reason: 'laicite in an Appropriation Act is the name of the minister''s portfolio being funded'
+    - only_terms: ['blasphem*']
+      title: 'defamation|libel and slander'
+      except_title: 'blasphem'
+      kinds: [bill]
+      reason: 'the old "seditious, blasphemous or indecent matter" exception to privilege, carried over in a defamation statute, is not a blasphemy law (SK Bill 31, 2025)'
   9:   # Marriage family
     - only_terms: [filiation]
       title: 'fiscal measures|budget speech'

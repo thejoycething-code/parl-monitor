@@ -108,7 +108,70 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS mx_iniciativas_ref ON mx_iniciativas (gaceta_ref)",
 )
 
-TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes")
+# The reservas the Chamber decided before a vote on reserved articles (20
+# October 2026, branch gaps-latam): written only by tools/mx_reservas.py, from
+# the Gaceta Parlamentaria's "Proyecto de Acta" of the sitting, tied to the
+# vote by its date and its printed tally. One row per reserva as the acta
+# narrates it: who presented it, for which group, and its fate.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS mx_reservas (
+        division_key TEXT NOT NULL,      -- the reserved-articles vote, 'dip-66-119'
+        seq          INTEGER NOT NULL,   -- order in the acta
+        presenter    TEXT,               -- as the acta prints the deputy
+        party        TEXT,               -- the group named with the presenter
+        fate         TEXT,               -- 'aceptada' / 'desechada' / 'retirada' / 'admitida' / NULL
+        text         TEXT,               -- the acta's own words on the reserva (what it proposed)
+        acta_url     TEXT,               -- the Gaceta day issue carrying the acta
+        areas        TEXT,               -- JSON: taxonomy-es (mx) on the reserva's words; review only
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        PRIMARY KEY (division_key, seq)
+    )""",
+)
+
+# The GitHub half widened (23 October 2026: Chris, 'Try everything here now';
+# tools/mx_gaceta.py). Seat changes narrated by the Gaceta's Proyecto de Acta
+# (a deputy's oath on taking a seat, a leave, a return), and each sitting
+# deputy's SITL curricula. Written only by tools/mx_gaceta.py.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS mx_seat_events (
+        event_key    TEXT PRIMARY KEY,   -- sha1 of name|event|effective
+        legislature  INTEGER NOT NULL,
+        member_key   TEXT,               -- '66/<dipt>' when the name matches one deputy
+        name         TEXT,               -- as the acta prints it
+        party        TEXT,               -- as the acta prints it, if it does
+        event        TEXT NOT NULL,      -- 'protesta' (takes the seat) / 'licencia' / 'reincorporacion'
+        effective    TEXT,               -- ISO: the oath's sitting, or 'a partir del ...'
+        sitting      TEXT,               -- ISO: the sitting the acta narrates
+        seat         TEXT,               -- 'cuarto distrito electoral del estado de Veracruz'
+        text         TEXT,               -- the acta's sentence, verbatim
+        url          TEXT,               -- the Gaceta day issue carrying the acta
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS mx_profiles (
+        member_key   TEXT PRIMARY KEY,   -- '66/<dipt>'
+        principio    TEXT,               -- 'Mayoría Relativa' / 'Representación Proporcional'
+        entidad      TEXT,
+        distrito     TEXT,               -- the district number, or the circunscripción
+        curul        TEXT,               -- the seat in the chamber, 'K-407'
+        suplente     TEXT,               -- the substitute elected with the deputy
+        commissions  TEXT,               -- JSON: [{"name", "role", "comt"}]
+        url          TEXT,
+        read_on      TEXT,
+        first_seen   TEXT
+    )""",
+)
+
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py mx.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("mx")
+
+TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reservas", "mx_rulings",
+          "mx_seat_events", "mx_profiles")
 
 
 def ensure_schema(conn):

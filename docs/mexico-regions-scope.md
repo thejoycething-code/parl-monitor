@@ -119,36 +119,36 @@ asked from the runner each run), **blocked** (robots.txt or a bot check).
 |---|---|---|---|---|---|---|---|---|
 | 1 | Estado de México | 17.0 | legislacion.congresoedomex.gob.mx/asuntosparlamentarios/iniciativas, the page's own XHR reply | one HTML list, 4.7 MB, 1,363 items | No., author and group, title, date, committees, status | HTML per decree (votaciondecretos), not read | none (404); legislacion host allows all | **read** |
 | 2 | Ciudad de México | 9.2 | ciudadana.congresocdmx.gob.mx/Iniciativa/iniciativas?page=N (the official list stopped 7 Nov 2025) | paged cards, 20 a page; JSON to our Accept header | id, date, title, author, group, committee | none current (one XLSX for 2018-20) | portal: none (404) | **read** |
-| 3 | Jalisco | 8.3 | infolej.congresojal.gob.mx: a two-step session search (result_busqueda.php, paginados.php) | HTML fragments | INFOLEJ number, title, date; detail with every step | "Cédula de votación" PDFs (reported) | www: Crawl-delay 10; infolej: none | not built: about 77 s a results page, 17 pages a fortnight |
-| 4 | Veracruz | 8.1 | www.legisver.gob.mx | unknown | | | could not be read | unreachable |
+| 3 | Jalisco | 8.3 | infolej.congresojal.gob.mx: a two-step session search (result_busqueda.php, paginados.php) | HTML fragments | INFOLEJ number, title, date; detail with every step | "Cédula de votación" PDFs (reported) | www: Crawl-delay 10; infolej: none | not built: about 77 s a results page, 17 pages a fortnight; **adopted decrees read through the SCJN** (29 Oct) |
+| 4 | Veracruz | 8.1 | www.legisver.gob.mx | unknown | | | could not be read | unreachable; **adopted decrees read through the SCJN** (29 Oct) |
 | 5 | Puebla | 6.6 | congresopuebla.gob.mx | Cloudflare managed challenge on every HTML page | | | none | blocked; **decrees read from the gazette, as compiled by the SCJN** (the gazette itself refuses UK connections) |
-| 6 | Guanajuato | 6.2 | www.congresogto.gob.mx | unknown | | | could not be read | unreachable |
-| 7 | Nuevo León | 5.8 | www.hcnl.gob.mx (lists per filer, from search) | HTML lists, gaceta PDFs (reported) | Exp., subject, committee, date, status (reported) | totals in actas (reported) | could not be read | unreachable |
+| 6 | Guanajuato | 6.2 | www.congresogto.gob.mx | unknown | | | could not be read | unreachable; **adopted decrees read through the SCJN** (29 Oct) |
+| 7 | Nuevo León | 5.8 | www.hcnl.gob.mx (lists per filer, from search) | HTML lists, gaceta PDFs (reported) | Exp., subject, committee, date, status (reported) | totals in actas (reported) | could not be read | unreachable; **adopted decrees read through the SCJN** (29 Oct) |
 | 8 | Chiapas | 5.5 | web.congresochiapas.gob.mx/trabajo-legislativo/trabajo-legislativo | one HTML page, 1.8 MB, a table per legislature | file number, title (author inside), date, stage documents, "Aprobado" | per-sitting PDFs, not read | Joomla system paths only | **read** |
-| 9 | Michoacán | 4.7 | congresomich.gob.mx (https times out; the http copy stopped June 2025) | WordPress lists | date, summary, gaceta PDF | | /cem/wp-admin/ only | unreachable |
+| 9 | Michoacán | 4.7 | congresomich.gob.mx (https times out; the http copy stopped June 2025) | WordPress lists | date, summary, gaceta PDF | | /cem/wp-admin/ only | unreachable; **adopted decrees read through the SCJN** (29 Oct) |
 | 10 | Oaxaca | 4.1 | congresooaxaca.gob.mx/iniciativas-acuerdos/segundo.html (a table per year) | HTML table, 1.4 MB | No., date, type, proponent, party, text, committee, status | none found | none (404) | **read** |
 | 11 | Chihuahua | 3.7 | www.congresochihuahua.gob.mx/biblioteca/procesoLegislativo.php?pag=N | paged HTML, 10 a page, newest first | Asunto, text, promoventes (party), date, committee, status | none found | names AI and SEO bots only | **read** |
-| 12 | Guerrero | 3.5 | sialgro.dcrsoft.com.mx gacetas; a 420-page tracker PDF | HTML per sitting (third-party host) | type, description with author | none found | none / empty | not built |
+| 12 | Guerrero | 3.5 | sialgro.dcrsoft.com.mx gacetas; a 420-page tracker PDF | HTML per sitting (third-party host) | type, description with author | none found | none / empty | not built; **adopted decrees read through the SCJN** (29 Oct) |
 | 13 | Tamaulipas | 3.5 | congresotamaulipas.gob.mx Iniciativas.asp, then ListadoIniciativas.asp per period | HTML table per period | folio, date, title, promoventes (party), committees, status | per-member PDFs per session, not read | Cloudflare preamble, no rules, no signal set | **read** |
 | 14 | Baja California | 3.8 | www.congresobc.gob.mx/TrabajoLegislativo/Iniciativas | one HTML table, 3.9 MB | session and doc number, group, type, presenter, outcome, date, text | **HTML per member** (Edocvotacion.aspx, ASP.NET session), not read | none (404) | **read** |
-| 15 | Coahuila | 3.1 | /estadistica/iniciativa (PrimeFaces JSF) | 5 rows a page, stateful postbacks | date, origin, ponente (party), subject | per-member PDFs by date (votaciones/dd_mm_yyyy.pdf) | none (404) | not built |
-| 16 | Sonora | 2.9 | votacion-electronica.api.congresoson.gob.mx/publico/iniciativa | JSON | folio inside the text; no committee or status; only 413 items | no public endpoint | APIs allow all | not built: thin, nothing on our ground found |
-| 17 | Hidalgo | 3.1 | congresohidalgo.gob.mx/acervo/public/gaceta/<n> | HTML per sitting | label, date, title; author and committee only in PDFs | attendance only | Yoast defaults | not built |
+| 15 | Coahuila | 3.1 | /estadistica/iniciativa (PrimeFaces JSF) | 5 rows a page, stateful postbacks | date, origin, ponente (party), subject | per-member PDFs by date (votaciones/dd_mm_yyyy.pdf) | none (404) | not built; **adopted decrees read through the SCJN** (29 Oct) |
+| 16 | Sonora | 2.9 | votacion-electronica.api.congresoson.gob.mx/publico/iniciativa | JSON | folio inside the text; no committee or status; only 413 items | no public endpoint | APIs allow all | not built: thin, nothing on our ground found; **adopted decrees read through the SCJN** (29 Oct) |
+| 17 | Hidalgo | 3.1 | congresohidalgo.gob.mx/acervo/public/gaceta/<n> | HTML per sitting | label, date, title; author and committee only in PDFs | attendance only | Yoast defaults | not built; **adopted decrees read through the SCJN** (29 Oct) |
 | 18 | San Luis Potosí | 2.8 | congresosanluis.gob.mx | Sucuri JavaScript challenge | | | Drupal, Crawl-delay 10 | blocked; **decrees read from the gazette** |
 | 19 | Sinaloa | 3.0 | gaceta.congresosinaloa.gob.mx/api/obtenerIniciativas (POST, the page's own JSON) | JSON, one reply, 3.2 MB | id, date, author, committee, both resolutions, approval and publication dates, totals | totals only | gaceta host: none | **read** |
 | 20 | Querétaro | 2.4 | legislaturaqueretaro.gob.mx/iniciativas/ over plain HTTP only (the https port refuses connections) | one HTML table | No., title, presenter, PDF; **no date, committee or status** | none found | /wp/wp-admin/ only | congress list not built (plain HTTP); **laws, decrees, acuerdos read from the gazette's index** |
 | 21 | Yucatán | 2.3 | congresoyucatan.gob.mx/gaceta/iniciativas | one HTML table since 2015, 1.5 MB | date, presenter (group), turn date, committee; no number | none (acta PDFs) | allows all | **read** |
-| 22 | Morelos | 2.0 | congresomorelos.gob.mx documentos-legislativos | Gaceta DOCX/PDF, about four months late | | | /wp-admin/ only | not built |
+| 22 | Morelos | 2.0 | congresomorelos.gob.mx documentos-legislativos | Gaceta DOCX/PDF, about four months late | | | /wp-admin/ only | not built; **adopted decrees read through the SCJN** (29 Oct) |
 | 23 | Quintana Roo | 1.9 | congresoqroo.gob.mx/iniciativas/?legislatura=XVIII&page=N | paged HTML, newest first | sitting date, status, title, committee, promoters | per-item PDFs, not read | none (404) | **read** |
 | 24 | Durango | 1.8 | congresodurango.gob.mx | Wordfence geo block (503); PDFs only (reported) | | | CONTRALORIA paths only | blocked (from the UK); **decrees read from the gazette** |
 | 25 | Tabasco | 2.4 | congresotabasco.gob.mx/iniciativas/ | one WordPress table | number, title, committee, presenter, date | per-member PDFs (monthly VOTACIONES files), not read | /wp-admin/ and a cache path | **read** |
 | 26 | Aguascalientes | 1.4 | congresoags.gob.mx/LegislativeAgenda/GetPagedData | JSON, paged | agenda number, text, date, committees, resolution | none found | none (404) | **read** |
-| 27 | Zacatecas | 1.6 | www.congresozac.gob.mx | unknown | | | could not be read | unreachable |
-| 28 | Tlaxcala | 1.3 | wp-json/wp/v2/pages?slug=trabajo-legislativo65 | one 1.5 MB WordPress page of tabbed tables | Núm., date, asunto, proponente, expediente | session PDFs | REST allowed | not built |
+| 27 | Zacatecas | 1.6 | www.congresozac.gob.mx | unknown | | | could not be read | unreachable; **adopted decrees read through the SCJN** (29 Oct) |
+| 28 | Tlaxcala | 1.3 | wp-json/wp/v2/pages?slug=trabajo-legislativo65 | one 1.5 MB WordPress page of tabbed tables | Núm., date, asunto, proponente, expediente | session PDFs | REST allowed | not built; **adopted decrees read through the SCJN** (29 Oct) |
 | 29 | Nayarit | 1.2 | utics.congresonayarit.gob.mx/iniciativas/tabla/XXXIV (the app's own JSON) | JSON, one reply | number, text, date, author, committee, status, updated | per-decree PDFs | none (404) | **read** |
 | 30 | Campeche | 0.9 | www.congresocam.gob.mx | robots.txt: `User-agent: *` `Disallow: /` | | | everything disallowed | blocked; **decrees and acuerdos read from the gazette** |
-| 31 | Colima | 0.7 | /web/www/gaceta/plantilla_datos.php?v=tiniciativas (POST) | HTML fragment | number, text, author (party), committee, status; no date | none found | none (404) | not built |
-| 32 | Baja California Sur | 0.8 | orden del día RSS only | RSS | | none found | none (404) | not built |
+| 31 | Colima | 0.7 | /web/www/gaceta/plantilla_datos.php?v=tiniciativas (POST) | HTML fragment | number, text, author (party), committee, status; no date | none found | none (404) | not built; **adopted decrees read through the SCJN** (29 Oct) |
+| 32 | Baja California Sur | 0.8 | orden del día RSS only | RSS | | none found | none (404) | not built; **adopted decrees read through the SCJN** (29 Oct) |
 
 **Read from the official gazette instead (adopted acts only): 5 states**
 (San Luis Potosí, Campeche, Durango, Querétaro, 12 October 2026; Puebla,
@@ -164,6 +164,13 @@ León, Michoacán, Zacatecas). **Blocked: 4** (Puebla and San Luis Potosí by
 bot checks, Campeche by robots.txt, Durango by a geo block). **Not built:
 10** (Jalisco, Querétaro, Guerrero, Coahuila, Sonora, Hidalgo, Morelos,
 Tlaxcala, Colima, Baja California Sur).
+
+**Every state now has a reader (29 October 2026).** The 14 states with no
+congress reader (the five unreachable and the nine not built) are read
+through the Supreme Court's compilation of their gazettes, the Puebla route
+(`src/ingest/mxs_scjn_gazette.py`, below): **adopted decrees only, never
+bills**. So the layer reads bills for 13 states and adopted acts for the
+other 19 (the five gazette readers above plus these 14), all 126 million.
 
 Notes on particular readers:
 
@@ -250,8 +257,9 @@ gains one line when there are state items. A watched item is keyed in
 
 1. **Done (12 October 2026):** 13 readers, the store, the edition section,
    the job step, tests.
-2. **Next:** the SCJN "recent reforms" list for enacted state reforms across
-   all 32 (postback paging, polite); Baja California's and Estado de
+2. **Next:** ~~the SCJN "recent reforms" list for enacted state reforms~~
+   (done 29 October 2026 for the 14 states with no reader, below; the other
+   18 could use it as a cross-check); Baja California's and Estado de
    México's per-member HTML votes; Chihuahua's full export for stage moves;
    Jalisco (INFOLEJ, run on its own clock, perhaps every fourth week).
 3. **Then:** the vote PDFs (Tamaulipas, Coahuila, Tabasco), Tlaxcala and
@@ -440,3 +448,63 @@ Not read, and what was tried (each region's note says it every run):
 Live run (16 October 2026, scratch store): 5 of 32 states read, 1 item (to
 be announced), no gaps; 54 s wall time. THROTTLES: Jalisco 10 s (its
 Crawl-delay), the others 2 s.
+
+## The other 14 states through the Supreme Court (29 October 2026)
+
+Chris, 29 October 2026: "fill all gaps we can including exploring
+alternative methods". The Puebla reader's route, generalised:
+`src/ingest/mxs_scjn_gazette.py` posts the same page's own form (the page's
+hidden ASP.NET fields, Ámbito ESTATAL, 50 a page) with the state's Entidad
+value from the form's own option list, and keeps the same rows (DECRETO and
+DECLARATORIA, less reglamentos, municipal acts and the Executive's own
+decrees), keyed `<state>/po/scjn/<12 hex>`. Nothing the Puebla reader does
+not already do: two requests a state (the page, then its postback), no
+cookie, no paging. The legislature is left empty (the Court does not print
+it). States, in run order after every other reader (so a spent clock costs
+these first): Veracruz, Guanajuato, Nuevo León, Michoacán, Zacatecas (the
+five unreachable congresses), then Jalisco, Coahuila, Sonora, Hidalgo,
+Morelos, Guerrero, Tlaxcala, Colima, Baja California Sur.
+
+**What these rows are.** What each Congress ADOPTED and the gazette
+published, weeks after the vote (the Court's compilation runs a few weeks
+behind the gazette). Never a bill in passage. The edition marks them "(from
+the official gazette)", as for Puebla, and the coverage line names each
+state that way.
+
+**Measured from the Mini, 29 October 2026** (robots.txt 404 re-read; the
+honest User-Agent; at least 2.5 s between requests to the Court, set by the
+reader on the run's client, Puebla included; a scratch store, never the
+published one): 14 of 14 states read, 0 gaps, **342 adopted decrees**
+listed since 1 September 2025 (the 50 newest reforms a state, less the
+non-legislative rows), **18 on our ground** by taxonomy-es (mx): Coahuila 8
+(chiefly the Ley de Acceso de las Mujeres a una Vida Libre de Violencia and
+the Ley de Protección a la Maternidad), Morelos 2 (Código Penal on acoso
+sexual; lactancia materna), Guerrero 2, and one each in Michoacán, Jalisco,
+Sonora, Hidalgo and Tlaxcala. Per state: Veracruz 26, Guanajuato 4, Nuevo
+León 10, Michoacán 16, Zacatecas 34, Jalisco 44, Coahuila 32, Sonora 10,
+Hidalgo 15, Morelos 36, Guerrero 43, Tlaxcala 15, Colima 32, BCS 25; newest
+publication dates 1 September (Coahuila, Tlaxcala) to 23 October 2026
+(Guerrero). **Run time: 193 s** for the 14 (about 14 s a state, the Court
+answering 0.5 MB a reply), inside the step's own 15-minute clock
+(`tools/collector_budget.sh 900`).
+
+**Where it runs.** In the existing step of `jobs/mx-collect.sh`, on GitHub's
+runner, with Puebla. The Court answers both the Mini (29 October) and
+GitHub's runner (Puebla read cleanly there on 24 October: "2 listed, 0
+gaps"). The Mini would be the better home in principle (a UK address the
+Court is known to answer), but Mexico's Mini job (`jobs/mx-weekly.sh`) is a
+no-store clock that dispatches the GitHub run and the edition renders there,
+so moving the step would mean a store-writing Mini job for Mexico: left to
+Christopher. If GitHub's runner is ever refused, the step records a gap per
+state and the Mini is the fallback.
+
+**The probes stop for these states.** `PROBE` asks an unreachable
+congress's home page only while the state has no reader; the five now have
+one. GitHub's runner reached Nuevo León's and Zacatecas' congresses and
+Jalisco's gazette on 24 October 2026 (the reasons are kept in
+`tools/mxs_collect.CONGRESS_NOT_READ`): a congress reader for bills there
+is still a next step, and would replace the gazette route for that state.
+
+Tests: `tests/test_mxs.py` (the form's Entidad options, the Veracruz
+postback on a trimmed, gzipped real reply `ver_scjn_reformas.html.gz`,
+wiring, a missing grid as a gap).

@@ -1,6 +1,7 @@
 """Partner edition redaction: names out, tags kept, internal machinery dropped."""
 
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -89,9 +90,122 @@ class RedactTests(unittest.TestCase):
         self.assertIn("MP intelligence", out)
         self.assertNotIn("Zuzana", out)
 
-    def test_banner_and_gaps_footer_present(self):
-        self.assertIn("Coalition partner edition", self.out)
+    def test_staff_note_and_gaps_footer_present(self):
+        self.assertIn("CitizenGO staff edition", self.out)
+        self.assertNotIn("Coalition partner edition", self.out)
+        self.assertNotIn("beyond your organisation", self.out)
         self.assertIn("Coverage gaps this edition", self.out)
+
+
+EDITION_10 = """# Parliamentary Monitor
+### Edition 10 · Monday 19 October 2026 · Westminster, Holyrood, the Senedd and Northern Ireland
+
+*Sitting this week:* Commons and Lords sitting · Holyrood in recess until Sun 25 Oct
+
+## Big dates
+
+> **BIG DATE** · **Monday 19 October** · NI ASSEMBLY · Conversion practices
+>
+> **Extension of Committee Stage: Conversion Practices Bill**, plenary.
+>
+> *Context:* the last Assembly vote on this bill was at Second Stage on 28 September.
+
+> **BIG DATE** · **Thursday 22 October** · LORDS · Gender medicine (children)
+>
+> **[Age of consent to puberty blockers](https://whatson.parliament.uk/event/cal56747)**, short debate.
+
+## This week
+
+| When | Where | What | Issue |
+|---|---|---|---|
+| Mon 19 Oct | LORDS | [Citizenship teaching](https://whatson.parliament.uk/event/cal56542). *Touches curriculum content.* | Migration |
+
+*Senedd: forward business not collected yet.*
+"""
+
+
+class Edition10Tests(unittest.TestCase):
+    """The Edition 10+ markdown: Big dates blockquotes and single-star italics."""
+
+    def setUp(self):
+        self.html = partner.to_html(partner.redact(EDITION_10), "t")
+
+    def test_no_stray_quote_markers(self):
+        body = self.html.split("<body>", 1)[1]
+        self.assertNotIn("<p>&gt;", body)
+        self.assertNotIn("<p>></p>", body)
+        self.assertNotIn("&gt; ", body)
+
+    def test_each_big_date_is_one_box_with_its_paragraphs(self):
+        boxes = re.findall(r'<blockquote class="banner">(.*?)</blockquote>', self.html, re.S)
+        # The staff note, then the two Big dates.
+        self.assertEqual(len(boxes), 3)
+        self.assertIn("CitizenGO staff edition", boxes[0])
+        self.assertEqual(boxes[1].count("<p>"), 3)
+        self.assertIn("<strong>BIG DATE</strong>", boxes[1])
+        self.assertIn("<em>Context:</em> the last Assembly vote", boxes[1])
+        self.assertEqual(boxes[2].count("<p>"), 2)
+        self.assertIn('<a href="https://whatson.parliament.uk/event/cal56747">', boxes[2])
+
+    def test_sitting_line_italic_not_literal(self):
+        self.assertIn("<p><em>Sitting this week:</em> Commons and Lords sitting", self.html)
+        self.assertNotIn("*Sitting", self.html)
+
+    def test_italics_in_table_cells(self):
+        self.assertIn("<em>Touches curriculum content.</em>", self.html)
+
+    def test_whole_line_italic_stays_a_key_line(self):
+        self.assertIn('<p class="key">Senedd: forward business not collected yet.</p>', self.html)
+
+    def test_bold_is_not_read_as_italic(self):
+        self.assertNotIn("<em>*", self.html)
+        self.assertNotIn("*</em>", self.html)
+
+    def test_the_real_19_october_edition(self):
+        path = os.path.join(ROOT, "editions", "parliamentary-monitor-2026-10-19.md")
+        if not os.path.exists(path):
+            self.skipTest("edition not in this checkout")
+        with open(path, encoding="utf-8") as handle:
+            html = partner.to_html(partner.redact(handle.read()), "t")
+        body = html.split("<body>", 1)[1]
+        self.assertNotIn("<p>&gt;", body)
+        self.assertNotIn("*Sitting this week:*", body)
+        self.assertIn("<em>Sitting this week:</em>", body)
+        boxes = re.findall(r'<blockquote class="banner">(.*?)</blockquote>', body, re.S)
+        self.assertEqual(sum("<strong>BIG DATE</strong>" in b for b in boxes), 3)
+        self.assertTrue(all("<em>Context:</em>" in b for b in boxes if "BIG DATE" in b))
+
+
+class TopicOrderTests(unittest.TestCase):
+    """Question topics in the Breakfast Briefing's order, Migration last."""
+
+    def test_briefing_order_migration_last(self):
+        labels = ["Migration", "Abortion", "Freedom of religion", "Sex based rights",
+                  "Free speech, privacy and civil liberties", "Marriage family", "Prostitution, trafficking and sexual exploitation",
+                  "Parental rights education", "Gender medicine (children)", "Assisted dying"]
+        self.assertEqual(sorted(labels, key=partner.topic_rank), [
+            "Freedom of religion", "Free speech, privacy and civil liberties", "Marriage family",
+            "Parental rights education", "Gender medicine (children)", "Sex based rights", "Abortion",
+            "Assisted dying", "Prostitution, trafficking and sexual exploitation", "Migration"])
+
+    def test_unknown_topic_sits_above_migration(self):
+        self.assertLess(partner.topic_rank("Something new"), partner.topic_rank("Migration"))
+        self.assertGreater(partner.topic_rank("Something new"), partner.topic_rank("Organ donation and transplant ethics"))
+
+    def test_questions_page_groups_in_that_order(self):
+        rows = [{"area": 11, "area_label": "Migration"}] * 5 + [{"area": 1, "area_label": "Abortion"}] + \
+               [{"area": 8, "area_label": "Freedom of religion"}] * 2
+        orig = partner._question_row
+        partner._question_row = lambda r: "| row |"
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                path = partner.build_questions_page(tmp, "2026-10-19", rows)
+                with open(path, encoding="utf-8") as handle:
+                    page = handle.read()
+        finally:
+            partner._question_row = orig
+        heads = re.findall(r"<h2>([^<(]+) \(", page)
+        self.assertEqual(heads, ["Freedom of religion", "Abortion", "Migration"])
 
 
 class SiteTests(unittest.TestCase):
@@ -144,12 +258,31 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("WWW-Authenticate", middleware)
         self.assertIn('type="password"', middleware)
         self.assertIn("503", middleware)
+        # The old address forwards to the new one, before the password box (19 October 2026).
+        self.assertIn('const HOME = "parliamentary-monitor.vercel.app";', middleware)
+        self.assertIn('const OLD = ["parl-monitor-partner.vercel.app"];', middleware)
+        self.assertLess(middleware.index("Response.redirect(url.toString(), 308)"), middleware.index("PARTNER_PASSPHRASE;"))
         with open(os.path.join(tmp, "edition.html")) as handle:
             edition = handle.read()
         self.assertIn('href="/archive/2026-08-03.html"', edition)
         # No tracker built: the edition is the home page, so / never 404s.
         with open(os.path.join(tmp, "index.html")) as handle:
             self.assertEqual(handle.read(), edition)
+
+    def test_favicon_is_committed_and_outside_the_password_gate(self):
+        # Chris, 3 November 2026: the "Chamber" icon. Browsers fetch
+        # /favicon.ico on their own, so no page needs a <link>; the gate must
+        # let it through or the tab shows the password page's blank icon.
+        ico = os.path.join(ROOT, "partner_site", "favicon.ico")
+        with open(ico, "rb") as handle:
+            head = handle.read(6)
+        self.assertEqual(head[:4], b"\x00\x00\x01\x00")  # ICO magic
+        self.assertGreaterEqual(int.from_bytes(head[4:6], "little"), 2)  # 16 and 32 px at least
+        self.assertTrue(os.path.exists(os.path.join(ROOT, "partner_site", "brand", "favicon.svg")))
+        tmp = tempfile.mkdtemp()
+        partner._write_scaffold(tmp)
+        with open(os.path.join(tmp, "middleware.js")) as handle:
+            self.assertIn('matcher: ["/((?!favicon.ico).*)"]', handle.read())
 
     def test_the_tracker_is_the_home_page(self):
         # Christopher, 19 October 2026: "It should be the home of the
@@ -195,3 +328,13 @@ class VotePagesNavTests(unittest.TestCase):
             html = open(path, encoding="utf-8").read()
             self.assertIn('<a href="/ie-votes.html">Ireland</a>', html)
             self.assertIn("Archive:", html)
+
+
+class LinkAttributeTests(unittest.TestCase):
+    def test_a_quote_in_a_link_destination_cannot_open_an_attribute(self):
+        """Source text (a Hansard excerpt in a profile) printing
+        '[x](/a"onmouseover="alert(1))' stays inside href."""
+        out = partner._inline('[x](/a"onmouseover="alert(1)) [y](/b\'onclick=\'z)')
+        self.assertNotIn('"onmouseover', out)
+        self.assertNotIn("'onclick", out)
+        self.assertIn('<a href="/a&quot;onmouseover=&quot;alert(1">x</a>', out)

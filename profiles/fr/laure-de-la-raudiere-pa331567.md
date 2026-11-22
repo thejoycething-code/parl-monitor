@@ -1,0 +1,56 @@
+# Laure de La Raudière
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA331567`
+
+## Length of service
+
+- **Last period ended:** 21 January 2021
+- **Periods:** 20 June 2007 to 21 January 2021 (Assemblée nationale; legislature 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 26 May 2020); Agir ens (27 May 2020 to 21 January 2021).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UMP (first 9 April 2013, last 25 February 2014); LES-REP (first 15 July 2015, last 8 March 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 12 December 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 25 September 2019); UDI-A-I (first 2 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 15 December 2020).
+
+## Votes on our ground (17)
+
+Recorded positions (17): “pour” 9, “contre” 5, “abstention” 3.
+By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “pour” 4, “abstention” 3, “contre” 3; surrogacy and embryology: “pour” 4, “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 8, against it 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Jul 2020 | pour | AGIR-E (at the vote) | [l'amendement de suppression n° 27 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la bio…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2820) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 27 (to delete the provision) to the text “l'amendement de suppression n° 27 de M. Breton et les amendements identiques suivants à…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 28 Jul 2020 | pour | AGIR-E (at the vote) | [l'amendement n° 339 de Mme Genevard et les amendements identiques suivants à l'article premier A du projet de loi relatif à la bioéthique (…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2819) · their vote meant: to adopt amendment 339 to the text “l'amendement n° 339 de Mme Genevard et les amendements identiques suivants à l'article…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 28 Jul 2020 | pour | AGIR-E (at the vote) | [l'amendement n° 1398 de M. Le Fur à l'article premier A du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2818) · their vote meant: to adopt amendment 1398 to the text “l'amendement n° 1398 de M. Le Fur à l'article premier A du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 13 May 2020 | abstention | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) | free speech and civil liberties, tier 1 |
+| 21 Jan 2020 | contre | UDI-A-I (at the vote) | [l'amendement n° 38 de M. Le Fur à l'article premier de la proposition de loi visant à lutter contre les contenus haineux sur internet (nouv…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2421) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 15 Oct 2019 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | UDI-A-I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Oct 2019 | contre | UDI-A-I (at the vote) | [l'amendement n° 2449 de Mme Dubost à l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2107) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 25 Sep 2019 | pour | UDI-I (at the vote) | [l'amendement n° 15 de M. Breton et les amendements identiques suivants à l'article premier du projet de loi relatif à la bioéthique (premiè…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2081) · their vote meant: to adopt amendment 15 to the text “l'amendement n° 15 de M. Breton et les amendements identiques suivants à l'article…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | abstention | UDI-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 4 Jul 2019 | abstention | UDI-I (at the vote) | [l'amendement n° 372 de Mme Frédérique Dumas à l'article 6 de la proposition de loi visant à lutter contre la haine sur internet (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2036) · bill's areas | free speech and civil liberties |
+| 4 Jul 2019 | contre | UDI-I (at the vote) | [l'amendement n° 90 de M. Mélenchon à l'article 3 de la proposition de loi visant à lutter contre la haine sur internet (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2035) · bill's areas | free speech and civil liberties |
+| 4 Jul 2019 | pour | UDI-I (at the vote) | [l'amendement n° 370 de Mme Frédérique Dumas à l'article 3 de la proposition de loi visant à lutter contre la haine sur internet (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2033) · bill's areas | free speech and civil liberties |
+| 4 Jul 2019 | pour | UDI-I (at the vote) | [l'amendement n° 113 de Mme Pau-Langevin et les amendements identiques suivants après l'article premier bis de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2031) · bill's areas | free speech and civil liberties |
+| 4 Jul 2019 | contre | UDI-I (at the vote) | [l'article premier de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2030) · bill's areas | free speech and civil liberties |
+| 3 Jul 2019 | pour | UDI-I (at the vote) | [l'amendement n° 25 de M. Habib à l'article premier de la proposition de loi visant à lutter contre la haine sur internet (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2028) · bill's areas | free speech and civil liberties |
+| 3 Jul 2019 | pour | UDI-I (at the vote) | [l'amendement n° 359 de M. Pupponi à l'article premier de la proposition de loi visant à lutter contre la haine sur internet (première lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2027) · bill's areas | free speech and civil liberties |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -1,6 +1,6 @@
 # Fernández Gonzalez, Svieta Valia
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** juntos-por-el-peru; latest seen in the member list
 - **Constituency or region:** tacna
@@ -13,9 +13,13 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Terms in the source:** 2026-2031, juntos-por-el-peru (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: JP (first 5 August 2026, last 6 October 2026).
+- Recorded at votes in the store: JP (first 5 August 2026, last 29 October 2026); JP (first 29 October 2026, last 29 October 2026); JP (first 10 November 2026, last 17 November 2026).
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -25,9 +29,9 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 14 of 17 recorded vote(s) (3 absent), 2026-08-05 to 2026-10-06.
+- **Plenary votes** (derived): cast a vote in 30 of 33 recorded vote(s) (3 absent), 2026-08-05 to 2026-11-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

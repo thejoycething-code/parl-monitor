@@ -1,0 +1,61 @@
+# Alexandre Freschi
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA720030`
+
+## Length of service
+
+- **Last period ended:** 21 June 2022
+- **Periods:** 21 June 2017 to 21 June 2022 (Assemblée nationale; legislature 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 21 February 2022).
+
+## Votes on our ground (65)
+
+Recorded positions (65): “pour” 41, “contre” 23, “abstention” 1.
+By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 3, “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 27, “contre” 8, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 11, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 64, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 21 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi relative au choix du nom issu de la filiation (nouvelle lecture).; on: Garantir l’égalité et la liberté…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4410) · their vote meant: to pass the text “Garantir l’égalité et la liberté dans l’attribution et le choix du nom” as a whole (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4204) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avorteme…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4203) · their vote meant: to adopt article 2 of the text “l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 5 Oct 2021 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi interdisant les pratiques visant à modifier l'orientation sexuelle ou l'identité de genre d'une personn…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3979) | conversion practices, tier 2 |
+| 8 Apr 2021 | pour | LAREM (at the vote) | [l'amendement n° 2929 de M. Chiche à l'article premier de la proposition de loi donnant le droit à une fin de vie libre et choisie (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3571) | assisted dying, tier 2 |
+| 12 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1557 de M. Coquerel à l'article 22 du projet de loi confortant le respect des principes de la République (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3402) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 21 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3401) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 21 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3400) · bill's areas | religious freedom |
+| 12 Feb 2021 | pour | LAREM (at the vote) | [l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3399) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 2727 du Gouvernement à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3398) · bill's areas | religious freedom |
+| 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 1024 de M. Ravier à l'article 21 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3397) · bill's areas | religious freedom |
+| 11 Feb 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | LAREM (at the vote) | [l'article 20 ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3394) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | LAREM (at the vote) | [l'article 20 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3393) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | LAREM (at the vote) | [l'article 20 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3392) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 2504 de Mme Avia et l'amendement identique suivant après l'article 19 bis du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3391) · bill's areas | religious freedom |
+| 11 Feb 2021 | pour | LAREM (at the vote) | [l'article 19 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3390) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
+| 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
+
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

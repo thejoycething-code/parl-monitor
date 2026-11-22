@@ -1,6 +1,6 @@
 # Neßler Barbara
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** GRÜNE; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 7 Tirol (T)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: GRÜNE (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 132, “Dagegen” 53.
-By area (every vote): abortion: “Dafür” 4; assisted dying: “Dafür” 7, “Dagegen” 5; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 37, “Dagegen” 17; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 42, “Dagegen” 17; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 4; assisted dying: “Dafür” 7, “Dagegen” 5; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 37, “Dagegen” 17; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 42, “Dagegen” 17; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -53,17 +68,17 @@ The latest 20:
 | 25 Feb 2026 | [3-Punkte-Plan für digitalen Kinderschutz (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/745) | XXVIII/A/745 | named on the item (Selbständiger Entschließungsantrag) | parental rights and education |
 | 15 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/32) | XXVIII/AA/32 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
 | 15 Oct 2025 | [Fortpflanzungsmedizingesetz, Änderung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/497) | XXVIII/A/497 | named on the item (Selbständiger Antrag) | surrogacy and embryology |
-| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (GRÜNE, NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
-| 24 Nov 2023 | [Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/gegenstand/XXVII/A/3753) | XXVII/A/3753 | named on the item (Selbständiger Antrag) | marriage and family |
-| 18 Nov 2022 | [Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/gegenstand/XXVII/A/2980) | XXVII/A/2980 | named on the item (Selbständiger Antrag) | marriage and family |
+| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
+| 24 Nov 2023 | [Kinderbetreuungsgeldgesetz, Änderung (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/3753) | XXVII/A/3753 | named on the item (Selbständiger Antrag) | marriage and family |
+| 18 Nov 2022 | [Kinderbetreuungsgeldgesetz, Änderung (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/2980) | XXVII/A/2980 | named on the item (Selbständiger Antrag) | marriage and family |
 | 21 Oct 2022 | [Unterstützung innovativer Pilotprojekte zur besseren Vereinbarkeit von Familie und Beruf in der Tourismusbranche](https://www.parlament.gv.at/gegenstand/XXVII/I/1751) | XXVII/I/1751 | named on the item (Ausschussbericht) | marriage and family |
-| 12 Oct 2022 | [Unterstützung innovativer Pilotprojekte zur besseren Vereinbarkeit von Familie und Beruf in der Tourismusbranche](https://www.parlament.gv.at/gegenstand/XXVII/A/2866) | XXVII/A/2866 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 8 Jul 2022 | [Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/gegenstand/XXVII/A/2718) | XXVII/A/2718 | named on the item (Selbständiger Antrag) | marriage and family |
-| 24 Mar 2022 | [Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/gegenstand/XXVII/A/2417) | XXVII/A/2417 | named on the item (Selbständiger Antrag) | marriage and family |
+| 12 Oct 2022 | [Unterstützung innovativer Pilotprojekte zur besseren Vereinbarkeit von Familie und Beruf in der Tourismusbranche (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/2866) | XXVII/A/2866 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 8 Jul 2022 | [Kinderbetreuungsgeldgesetz, Änderung (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/2718) | XXVII/A/2718 | named on the item (Selbständiger Antrag) | marriage and family |
+| 24 Mar 2022 | [Kinderbetreuungsgeldgesetz, Änderung (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/2417) | XXVII/A/2417 | named on the item (Selbständiger Antrag) | marriage and family |
 | 9 Dec 2021 | [Kinderbetreuungsgeldgesetz](https://www.parlament.gv.at/gegenstand/XXVII/I/1253) | XXVII/I/1253 | named on the item (Ausschussbericht) | marriage and family |
-| 17 Nov 2021 | [Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/gegenstand/XXVII/A/2043) | XXVII/A/2043 | named on the item (Selbständiger Antrag) | marriage and family |
+| 17 Nov 2021 | [Kinderbetreuungsgeldgesetz, Änderung (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/A/2043) | XXVII/A/2043 | named on the item (Selbständiger Antrag) | marriage and family |
 | 3 Dec 2020 | [Kinderbetreuungsgeldgesetz](https://www.parlament.gv.at/gegenstand/XXVII/I/558) | XXVII/I/558 | named on the item (Ausschussbericht) | marriage and family |
-| 17 Nov 2020 | [Sicherstellung der Finanzierung der Hospiz- und Palliativversorgung, im besonderen für Kinder, Jugendliche und junge Erwachsene](https://www.parlament.gv.at/gegenstand/XXVII/A/1021) | XXVII/A/1021 | named on the item (Selbständiger Entschließungsantrag) | assisted dying |
+| 17 Nov 2020 | [Sicherstellung der Finanzierung der Hospiz- und Palliativversorgung, im besonderen für Kinder, Jugendliche und junge Erwachsene (ÖVP, GRÜNE…](https://www.parlament.gv.at/gegenstand/XXVII/A/1021) | XXVII/A/1021 | named on the item (Selbständiger Entschließungsantrag) | assisted dying |
 | 21 Sep 2020 | [Verdoppelung der Familienbeihilfe in Monaten mit coronabedingter Schulschließung](https://www.parlament.gv.at/gegenstand/XXVII/I/369) | XXVII/I/369 | named on the item (Ausschussbericht) | marriage and family |
 | 21 Sep 2020 | [Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/gegenstand/XXVII/I/368) | XXVII/I/368 | named on the item (Bericht und Antrag) | marriage and family |
 
@@ -72,15 +87,28 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 21 May 2026 | [außerschulische Kinderbetreuung in den Ferien - beantwortet durch 5509/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6099) | XXVIII/J/6099 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 2 Jul 2024 | [Zunahme bei Strafverfahren wegen Schulpflichtverletzungen - beantwortet durch 18417/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/19024) | XXVII/J/19024 | named on the item (Schriftliche Anfrage) | parental rights and education |
-| 15 Dec 2023 | [Konversionstherapieverbot und Schutz intergeschlechtlicher Kinder](https://www.parlament.gv.at/gegenstand/XXVII/M/310) | XXVII/M/310 | named on the item (Mündliche Anfrage) | gender medicine and children, conversion practices, sex-based rights |
-| 24 Feb 2022 | [Eckpunkte der Reform im Unterhaltsrecht](https://www.parlament.gv.at/gegenstand/XXVII/M/134) | XXVII/M/134 | named on the item (Mündliche Anfrage) | marriage and family |
+| 2 Jul 2024 | [Zunahme bei Strafverfahren wegen Schulpflichtverletzungen - beantwortet durch 18417/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/J/19024) | XXVII/J/19024 | named on the item (Schriftliche Anfrage) | parental rights and education |
+| 15 Dec 2023 | [Konversionstherapieverbot und Schutz intergeschlechtlicher Kinder (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/M/310) | XXVII/M/310 | named on the item (Mündliche Anfrage) | gender medicine and children, conversion practices, sex-based rights |
+| 24 Feb 2022 | [Eckpunkte der Reform im Unterhaltsrecht (ÖVP)](https://www.parlament.gv.at/gegenstand/XXVII/M/134) | XXVII/M/134 | named on the item (Mündliche Anfrage) | marriage and family |
 
-## Committees and groups (7)
+## Committees and groups (9)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); Ausschuss für Arbeit und Soziales (Ersatzmitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Bildungsausschuss (Schriftführerin, since 26 February 2025); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Tourismusausschuss (Mitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-China (Mitglied); Parlamentarische Gruppe Österreich-Liechtenstein (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | BIV-Grün-Alternativer Verein zur Unterstützung von BürgerInitiativen | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Die Grünen Tirol | Ersatzmitglied Landesvorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Stoppt die Rechten | Obfrau | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

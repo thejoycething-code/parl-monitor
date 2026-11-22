@@ -181,6 +181,54 @@ class LateLayoutTests(unittest.TestCase):
                          (2, 0, ["Bell", "Blais"], [], None))
 
 
+    def test_a_nil_list_takes_no_table_after_it(self):
+        """28 October 2026: "Nays/contre (0)" in its own cell, then a
+        drum-table restating the motion in a 'datawrapper' div. It was read
+        as one Nay name and the division failed the tally check."""
+        html = ('<table class="table drum-table"><tbody><tr><td class="votesProceedingsDoc2col" lang="en">'
+                '<p class="no-indent">Private Members\u2019 Notice of Motion No. 72.</p></td></tr></tbody></table>'
+                '<table class="table drum-table"><tbody><tr><td class="votesProceedingsDoc2col" lang="en">'
+                '<p class="no-indent">Carried on the following division:</p></td></tr></tbody></table>'
+                '<table class="table"><tbody><tr><td><h5 class="divisionHeader"><span lang="en">Ayes</span>'
+                '<span class="sl-hide">/</span><span lang="fr">pour</span> (1)</h5></td></tr></tbody></table>'
+                '<table class="table votesList"><tbody><tr><td><div lang="en">Anand</div>'
+                '<div class="docHide" lang="fr">Anand</div></td></tr></tbody></table>'
+                '<table class="table"><tbody><tr><td><h5 class="divisionHeader"><span lang="en">Nays</span>'
+                '<span class="sl-hide">/</span><span lang="fr">contre</span> (0)</h5></td></tr></tbody></table>'
+                '<table class="table drum-table"><tbody><tr><td><div class="datawrapper">Resolved, That, in the '
+                'opinion of this House, the Government of Ontario should act.</div></td></tr></tbody></table>')
+        d = on.parse_vp(on.vp_events(html))[0][0]
+        self.assertEqual((d["yeas"], d["nays"], d["yea_labels"], d["nay_labels"], d["problem"]),
+                         (1, 0, ["Anand"], [], None))
+
+    def test_the_header_in_its_own_table_cell(self):
+        """Since 28 October 2026 the h5 sits in a plain table cell, closed by
+        '</td></tr></tbody></table>' before the votesList table (the V&P of
+        29 October 2026, read from a GitHub probe on 8 November): 0 names were
+        read and the tally check refused the division."""
+        cell = ('<td style="width:25%!important;" colspan="12">\n<div lang="en">{0}</div>\n'
+                '<div class="docHide" lang="fr">{0}</div></td>')
+        html = ('<table class="table drum-table"><tbody><tr><td class="votesProceedingsDoc2col" lang="en">\n'
+                '<p class="no-indent">Second Reading of <strong>Bill 117</strong>, An Act.</p></td>'
+                '<td class="votesProceedingsDoc2col" lang="fr">\n<p>Deuxième lecture.</p></td></tr></tbody></table>'
+                '<table class="table drum-table"><tbody><tr><td class="votesProceedingsDoc2col" lang="en">\n'
+                '<p class="no-indent">Lost on the following division:</p></td>'
+                '<td class="votesProceedingsDoc2col" lang="fr">\n<p>Rejetée par le vote suivant :</p></td>'
+                '</tr></tbody></table>'
+                '<table class="table" style="table-layout:fixed;width:100%;"><tbody>\n<tr>\n<td>\n'
+                '<h5 class="divisionHeader"><span lang="en">Ayes</span><span class="sl-hide">/</span>'
+                '<span lang="fr">pour</span> (2)</h5></td></tr></tbody></table>\n'
+                '<table class="table votesList" style="table-layout:fixed;width:100%;"><tbody>\n<tr>\n'
+                + cell.format("Armstrong") + "\n" + cell.format("Blais") + '</tr></tbody></table>'
+                '<table class="table"><tbody><tr><td>'
+                '<h5 class="divisionHeader"><span lang="en">Nays</span><span class="sl-hide">/</span>'
+                '<span lang="fr">contre</span> (1)</h5></td></tr></tbody></table>\n'
+                '<table class="table votesList"><tbody><tr>' + cell.format("Ford") + '</tr></tbody></table>')
+        d = on.parse_vp(on.vp_events(html))[0][0]
+        self.assertEqual((d["yeas"], d["nays"], d["yea_labels"], d["nay_labels"], d["problem"]),
+                         (2, 1, ["Armstrong", "Blais"], ["Ford"], None))
+        self.assertEqual(d["bill_number"], "117")
+
 class OldLayoutTests(unittest.TestCase):
     """2015: one table, English cell then French, 'AYES / POUR - 95'."""
 

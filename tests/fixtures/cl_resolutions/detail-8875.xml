@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProyectoResolucion xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://opendata.camara.cl/camaradiputados/v1">
+  <Id>8875</Id>
+  <Numero>76</Numero>
+  <FechaIngreso>2026-04-13T17:53:18</FechaIngreso>
+  <Estado Valor="1">En trámite</Estado>
+  <Materia>Solicita a S. E. el Presidente de la República adoptar medidas para modificar y complementar la ley N° 21.545 garantizando la transición a la vida adulta, cobertura de salud efectiva y seguridad para personas con trastorno del espectro autista (tea).</Materia>
+  <Autores>
+    <ParlamentarioAutor>
+      <Orden>3</Orden>
+      <Diputado>
+        <Id>1177</Id>
+        <Nombre>Carolina</Nombre>
+        <ApellidoPaterno>Tello</ApellidoPaterno>
+        <ApellidoMaterno>Rojas</ApellidoMaterno>
+      </Diputado>
+    </ParlamentarioAutor>
+    <ParlamentarioAutor>
+      <Orden>2</Orden>
+      <Diputado>
+        <Id>1127</Id>
+        <Nombre>Lorena</Nombre>
+        <ApellidoPaterno>Fries</ApellidoPaterno>
+        <ApellidoMaterno>Monleón</ApellidoMaterno>
+      </Diputado>
+    </ParlamentarioAutor>
+    <ParlamentarioAutor>
+      <Orden>4</Orden>
+      <Diputado>
+        <Id>1087</Id>
+        <Nombre>Gael</Nombre>
+        <ApellidoPaterno>Yeomans</ApellidoPaterno>
+        <ApellidoMaterno>Araya</ApellidoMaterno>
+      </Diputado>
+    </ParlamentarioAutor>
+    <ParlamentarioAutor>
+      <Orden>1</Orden>
+      <Diputado>
+        <Id>1114</Id>
+        <Nombre>Félix</Nombre>
+        <ApellidoPaterno>Bugueño</ApellidoPaterno>
+        <ApellidoMaterno>Sotelo</ApellidoMaterno>
+      </Diputado>
+    </ParlamentarioAutor>
+  </Autores>
+  <Periodo>
+    <Id>11</Id>
+    <Nombre>2026-2030</Nombre>
+  </Periodo>
+  <RespuestasRecibidas>
+    <Respuesta>
+      <Id>2273</Id>
+      <Numero>8017</Numero>
+      <Fecha>2016-07-13T00:00:00</Fecha>
+      <Remitente>SEÑORA MINISTRA DE RELACIONES EXTERIORES</Remitente>
+      <RemitenteId>8</RemitenteId>
+    </Respuesta>
+  </RespuestasRecibidas>
+</ProyectoResolucion>

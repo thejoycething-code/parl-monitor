@@ -1,6 +1,6 @@
 # Paweł Szefernaker
 
-Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Poland members](index.md).
+Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Poland members](index.md).
 
 - **Party:** PiS; latest seen in the member list
 - **Constituency or region:** Koszalin (40)
@@ -13,14 +13,28 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Periods:** 12 November 2015 to 7 August 2025 (Sejm; term 8, 9, 10; PiS)
 - **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PiS (first 15 May 2024, last 5 August 2025).
+- Recorded at votes in the store: PiS (first 13 November 2023, last 5 August 2025).
 
-## Votes on our ground (96)
+## Votes on our ground (128)
 
-Recorded positions (96): “NO” 44, “YES” 31, “ABSTAIN” 13, “ABSENT” 8.
-By area (every vote): abortion: “NO” 3, “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 4, “YES” 2; parental rights and education: “NO” 18, “ABSTAIN” 12, “YES” 5, “ABSENT” 1; free speech and civil liberties: “NO” 16, “YES” 9, “ABSENT” 6; religious freedom: “YES” 1; marriage and family: “YES” 9, “NO” 7, “ABSTAIN” 1; watched only: “YES” 5, “ABSENT” 1.
+Recorded positions (128): “NO” 58, “YES” 49, “ABSTAIN” 13, “ABSENT” 8.
+By area (every vote): abortion: “YES” 6, “NO” 5; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 6, “YES” 2; parental rights and education: “NO” 23, “ABSTAIN” 12, “YES” 8, “ABSENT” 1; free speech and civil liberties: “NO” 17, “YES” 14, “ABSENT” 6; religious freedom: “YES” 8, “NO” 1; marriage and family: “YES” 13, “NO” 10, “ABSTAIN” 1; surrogacy and embryology: “YES” 4, “NO” 2; watched only: “YES” 5, “ABSENT” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 107, against it 0.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 24, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +61,7 @@ The latest 20:
 | 9 Jul 2025 | YES | PiS (at the vote) | [wniosek mniejszości 4; on: Pkt. 12 Sprawozdanie Komisji o poselskich projektach uchwał:- w sprawie niewprowadzania w życie przepisów aktów…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=38&NrGlosowania=39) · **watched** · bill's areas · their vote meant: to adopt the committee minority's motion to 10/1043 (Resolution against implementing the EU Pact on Migration and Asylum (passed, M.P. 2025 poz. 683)) (by rule, from the vote's wording and the bill) | watched, tier 1 |
 | 9 Jul 2025 | YES | PiS (at the vote) | [wniosek mniejszości 3; on: Pkt. 12 Sprawozdanie Komisji o poselskich projektach uchwał:- w sprawie niewprowadzania w życie przepisów aktów…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=38&NrGlosowania=38) · **watched** · bill's areas · their vote meant: to adopt the committee minority's motion to 10/1043 (Resolution against implementing the EU Pact on Migration and Asylum (passed, M.P. 2025 poz. 683)) (by rule, from the vote's wording and the bill) | watched, tier 1 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

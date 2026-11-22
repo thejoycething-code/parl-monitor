@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en-GB" data-edition="be"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Belgium · Parliamentary Monitor · CitizenGO</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Built by src/home_page.py from the week's edition. Agreed mockup: docs/cgo-dashboard-mockup.html
+   (Campaign direction, docs/cgo-app-mockups.html 3, with the tools sidebar). */
+:root { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+.app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+/* ---------- main ---------- */
+.main { min-width:0; }
+.hero { background:var(--blue); color:#fff; padding:1.3rem 2rem 4.6rem; position:relative; }
+.topline { display:flex; align-items:center; gap:.8rem; }
+.search { flex:1; max-width:30rem; background:#ffffff26; border:1px solid #ffffff40; border-radius:999px; padding:.45rem .9rem; font-size:.85rem; color:#ffffffD9; }
+.topline .btn { margin-left:auto; border:1px solid #ffffff66; color:#fff; border-radius:999px; padding:.35rem .9rem; font-size:.8rem; font-weight:700; }
+.hero .ed { margin-top:1.4rem; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; opacity:.85; }
+.hero h1 { font-size:2rem; font-weight:900; margin:.25rem 0 .8rem; letter-spacing:-.01em; line-height:1.15; max-width:52rem; }
+.sitting { display:flex; flex-wrap:wrap; gap:.4rem; }
+.sitting span { background:#ffffff26; border-radius:999px; padding:.2rem .7rem; font-size:.78rem; }
+.sitting span b { font-weight:700; }
+.sitting span.off { background:#00000026; }
+/* The cards ride up over the blue band, so they sit above it (28 October 2026: with no key-debate box
+   the hero, then z-index:20, hid the top of Next 7 days and the Calendar). The search results (.sres,
+   z-index:50) still open over the cards: the hero no longer makes a stacking context of its own. */
+.wrap { padding:0 2rem 3rem; margin-top:-3.3rem; position:relative; z-index:1; }
+.bigs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.big { background:var(--card); border-radius:16px; padding:1.05rem 1.15rem 1.1rem; box-shadow:0 6px 20px #4285f41f; border-top:5px solid var(--red); display:flex; flex-direction:column; }
+.big .when { font-size:.72rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:var(--red); }
+.big .where { display:inline-block; margin-left:.3rem; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .5rem; vertical-align:.1em; }
+.big b { display:block; color:var(--head); font-size:1rem; line-height:1.3; margin:.4rem 0 .45rem; }
+.big p { margin:0; font-size:.84rem; }
+.big .ctx { margin-top:auto; padding-top:.6rem; font-size:.78rem; border-top:1px solid var(--line); }
+.big .iss { display:inline-block; margin-top:.5rem; font-size:.7rem; font-weight:700; color:var(--blue); }
+.grid { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:1rem; margin-top:1rem; align-items:start; }
+.col { display:flex; flex-direction:column; gap:1rem; min-width:0; }
+.card { background:var(--card); border-radius:16px; padding:1.15rem 1.25rem; min-width:0; }
+.card h2 { font-size:1.05rem; font-weight:900; color:var(--head); margin:0 0 .25rem; display:flex; justify-content:space-between; align-items:baseline; gap:.6rem; }
+.card h2 a { font-size:.78rem; font-weight:500; white-space:nowrap; }
+.card .sub { font-size:.8rem; opacity:.8; margin:0 0 .7rem; }
+/* An empty section keeps its card and says why (src/home_template.py, 23 October 2026). */
+.card .gap { font-size:.84rem; color:#8A9097; font-style:italic; margin:.2rem 0 0; }
+.sitting span.gap { font-style:italic; }
+.pill { display:inline-block; font-size:.64rem; font-weight:700; border-radius:999px; padding:.06rem .5rem; white-space:nowrap; }
+.p-c { background:#E6F4EA; color:var(--green-d); } .p-l { background:#FCE8E6; color:#C0392B; } .p-ni { background:#EEE6FB; color:#6A3FC2; }
+.p-jc { background:#E8F0FE; color:var(--blue-d); } .p-of { background:#FFF6D6; color:var(--amber-d); } .p-gov { background:#EEF1F6; color:var(--ink); }
+.issue { font-size:.72rem; color:var(--blue); font-weight:500; }
+.day { display:grid; grid-template-columns:3.1rem minmax(0,1fr); gap:.85rem; padding:.65rem 0; border-top:1px solid var(--line); }
+.day:first-of-type { border-top:0; }
+.dt { text-align:center; background:#EEF4FF; border-radius:10px; padding:.3rem 0; color:var(--blue); font-weight:900; line-height:1.1; align-self:start; }
+.dt small { display:block; font-weight:500; font-size:.64rem; text-transform:uppercase; }
+.dt.bigd { background:var(--red); color:#fff; }
+.ev { font-size:.88rem; color:var(--head); padding:.15rem 0; }
+.ev .why { display:block; font-size:.8rem; color:var(--ink); margin-top:.1rem; }
+.later { display:grid; grid-template-columns:4.6rem minmax(0,1fr); gap:.6rem; padding:.45rem 0; border-top:1px solid var(--line); font-size:.85rem; }
+.later .d { font-weight:700; color:var(--head); font-size:.8rem; }
+.vote { padding:.7rem 0; border-top:1px solid var(--line); }
+.vote:first-of-type { border-top:0; }
+.vote .t { font-size:.88rem; color:var(--head); display:flex; justify-content:space-between; gap:.6rem; }
+.vote .t b { white-space:nowrap; }
+.vbar { display:flex; height:.65rem; border-radius:999px; overflow:hidden; margin:.35rem 0 .2rem; background:#EEF1F6; }
+.vbar i { display:block; }
+.vote .meta { font-size:.74rem; opacity:.8; display:flex; justify-content:space-between; }
+.bills { width:100%; border-collapse:collapse; font-size:.84rem; }
+.bills th { text-align:left; font-size:.68rem; letter-spacing:.06em; text-transform:uppercase; color:#8A9097; font-weight:700; padding:.3rem .4rem; border-bottom:1px solid var(--line); }
+.bills td { padding:.55rem .4rem; border-bottom:1px solid var(--line); vertical-align:top; }
+.bills td b { color:var(--head); font-weight:500; }
+.bills .lg { font-size:.7rem; opacity:.75; display:block; }
+.stg { min-width:12rem; }
+.trk { display:flex; gap:2px; margin-top:.3rem; max-width:16rem; }
+.trk i { flex:1; height:.42rem; border-radius:2px; background:#E3E8F0; }
+.trk i.done, .trk i.now { background:var(--blue); }
+.trk i.l { background:#F3D1CF; } .trk i.l.done, .trk i.l.now { background:#C0392B; }
+.trk i.s.done, .trk i.s.now, .trk i.ni.done, .trk i.ni.now { background:var(--violet); }
+.trk i.now { box-shadow:0 0 0 2px #fff, 0 0 0 3px currentColor; color:var(--blue); }
+.trk i.l.now { color:#C0392B; } .trk i.s.now, .trk i.ni.now { color:var(--violet); }
+.trk-l { display:flex; justify-content:space-between; max-width:16rem; font-size:.58rem; color:#8A9097; margin-top:.15rem; }
+.mv { font-size:.64rem; font-weight:900; border-radius:999px; padding:.06rem .5rem; white-space:nowrap; }
+.mv.new { background:var(--red); color:#fff; } .mv.up { background:#E6F4EA; color:var(--green-d); } .mv.same { background:#EEF1F6; color:#8A9097; }
+.decide { background:#FFF6D6; border:1px solid #F5DE8A; border-radius:16px; padding:1rem 1.15rem; }
+.decide h2 { font-size:.95rem; margin:0 0 .35rem; color:#7A5800; font-weight:900; }
+.decide p { margin:0; font-size:.85rem; color:#5E4600; }
+.pet { padding:.6rem 0; border-top:1px solid var(--line); font-size:.86rem; }
+.pet:first-of-type { border-top:0; }
+.pet b { color:var(--head); font-weight:500; display:block; }
+.meter { height:.5rem; background:#EEF1F6; border-radius:999px; overflow:hidden; margin:.35rem 0 .15rem; position:relative; }
+.meter i { display:block; height:100%; background:var(--blue); border-radius:999px; }
+.meter u { position:absolute; top:-2px; bottom:-2px; width:2px; background:#2B2F33; }
+.pet .meta { font-size:.74rem; opacity:.8; display:flex; justify-content:space-between; }
+.q { padding:.6rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.q:first-of-type { border-top:0; }
+.q .who { font-size:.74rem; opacity:.8; }
+.q b { color:var(--head); font-weight:500; display:block; margin:.1rem 0; }
+.face { display:flex; align-items:center; gap:.7rem; padding:.55rem 0; border-top:1px solid var(--line); font-size:.85rem; }
+.face:first-of-type { border-top:0; }
+.av { width:2.4rem; height:2.4rem; flex:none; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:900; color:#fff; font-size:.8rem; }
+.face small { display:block; font-size:.74rem; opacity:.8; }
+.face .st2 { margin-left:auto; font-weight:900; font-size:.72rem; border-radius:999px; padding:.15rem .6rem; white-space:nowrap; }
+.pub { padding:.45rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.pub:first-of-type { border-top:0; }
+.pub .meta { font-size:.72rem; opacity:.75; }
+.am { display:flex; gap:.6rem; padding:.55rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.am:first-of-type { border-top:0; }
+.am .lbl { flex:none; font-weight:900; color:var(--blue); width:4.6rem; font-size:.8rem; overflow-wrap:anywhere; }
+.am .who { font-size:.74rem; opacity:.8; }
+.si { display:flex; gap:.8rem; align-items:center; font-size:.84rem; }
+.si .badge { flex:none; background:#F0ECFB; color:var(--violet); font-weight:900; border-radius:12px; padding:.5rem .6rem; font-size:.75rem; text-align:center; line-height:1.1; }
+.cov { font-size:.76rem; opacity:.8; margin-top:1rem; padding:0 .2rem; }
+.cov li { margin:.15rem 0; }
+.burger { display:none; }
+
+.cal-top { display:flex; align-items:center; justify-content:space-between; margin:.2rem 0 .4rem; }
+.cal-top b { font-size:.88rem; color:var(--head); }
+.cal-nav { border:0; background:var(--line); color:var(--ink); width:1.7rem; height:1.7rem; border-radius:8px; font-size:1.05rem; cursor:pointer; line-height:1; }
+.cal-nav:disabled { opacity:.35; cursor:default; }
+.cal-g { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:.2rem; text-align:center; font-size:.78rem; }
+.cal-h { font-size:.64rem; font-weight:700; color:#8A9097; padding-bottom:.1rem; }
+.cal-d { position:relative; display:block; padding:.32rem 0 .42rem; border-radius:8px; border:0; background:none; font:inherit; color:var(--ink); }
+button.cal-d { cursor:pointer; font-weight:700; color:var(--head); }
+button.cal-d:hover { background:#E8F0FE; }
+.cal-d.has::after, .cal-d.hot::after { content:""; position:absolute; left:50%; bottom:.14rem; width:.32rem; height:.32rem; margin-left:-.16rem; border-radius:50%; background:var(--blue); }
+.cal-d.hot { background:#FCE8E6; color:#C0392B; } .cal-d.hot::after { background:var(--red); }
+.cal-d.past { opacity:.4; }
+.cal-d.today { box-shadow:inset 0 0 0 2px var(--blue); }
+.cal-d.sel { background:var(--blue); color:#FFF; } .cal-d.sel::after { background:#FFF; }
+.cal-k { display:inline-block; width:.5rem; height:.5rem; border-radius:50%; background:var(--blue); margin:0 .25rem 0 0; vertical-align:.05em; }
+.cal-k.hot { background:var(--red); margin-left:.5rem; }
+.cal.js .cal-m:not(.on) { display:none; }
+/* This week and the calendar side by side (20 October 2026). */
+.wk2 { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:1rem; align-items:start; }
+.wk2 > .card { margin:0; }
+.wk2-side { display:flex; flex-direction:column; gap:1rem; min-width:0; } .wk2-side > .card { margin:0; }
+.cal-key { margin:.5rem 0 0 !important; }
+.fa { border-top:2px solid var(--line); margin-top:.7rem; padding-top:.3rem; }
+.fa > summary { display:flex; align-items:baseline; gap:.6rem; cursor:pointer; list-style:none; padding:.4rem 0; }
+.fa > summary::-webkit-details-marker { display:none; }
+.fa.fa-none { display:flex; flex-wrap:wrap; gap:.6rem; align-items:baseline; padding:.7rem 0 .2rem; font-size:.86rem; }
+.fa.fa-none span { color:#8A9097; }
+.fa > summary b { color:var(--head); font-size:.98rem; white-space:nowrap; }
+.fa > summary span { font-size:.82rem; color:var(--ink); }
+.fa > summary span b { font-size:inherit; }
+.fa > summary i { margin-left:auto; font-style:normal; font-size:.78rem; font-weight:700; color:var(--blue); white-space:nowrap; }
+.fa[open] > summary i { visibility:hidden; }
+.day.flash { animation:flash 1.6s ease; }
+@keyframes flash { 0% { background:#E8F0FE; } 100% { background:transparent; } }
+@media (max-width: 980px) { .wk2 { grid-template-columns:minmax(0,1fr); } }
+.cal-m + .cal-m { margin-top:.8rem; } .cal.js .cal-m + .cal-m { margin-top:0; }
+@media (max-width: 600px) {
+  table.cardable, table.cardable tbody, table.cardable tr, table.cardable td { display:block; width:100%; }
+  table.cardable tr:first-child { display:none; }
+  table.cardable tr { border-top:1px solid var(--line); padding:.55rem 0; }
+  table.cardable td { border:0; padding:.12rem 0; }
+  table.cardable td:empty { display:none; }
+  table.cardable td[data-l]:not([data-l="Bill"]):not([data-l="Case"])::before { content:attr(data-l); display:block; font-size:.6rem;
+    font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#8A9097; }
+  .tw { overflow-x:visible; }
+  .stg { min-width:0; }
+}
+@media (max-width: 980px) {
+  .app { grid-template-columns:minmax(0,1fr); }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:40; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .burger { display:block; background:none; border:0; color:#fff; font-size:1.4rem; cursor:pointer; padding:0; }
+  .hero { padding:1rem 1rem 4.2rem; } .hero h1 { font-size:1.5rem; } .topline .btn { display:none; }
+  .wrap { padding:0 1rem 2rem; }
+  .bigs, .grid { grid-template-columns:minmax(0,1fr); }
+}
+
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+.big.b1 { border-top-color:#F2B10C; } .big.b1 .when { color:#B07F00; }
+.big.b2 { border-top-color:var(--blue); } .big.b2 .when { color:var(--blue); }
+.big b a { color:inherit; }
+.av.with { background:var(--green-d); } .av.against { background:#C0392B; } .av.neutral { background:#8A9097; }
+.st2.with { background:#E6F4EA; color:var(--green-d); } .st2.against { background:#FCE8E6; color:#C0392B; } .st2.neutral { background:#EEF1F6; color:var(--ink); }
+.face small { max-width:30rem; }
+.amh { color:var(--head); font-weight:500; }
+.si .meta { font-size:.78rem; opacity:.85; }
+.tw { overflow-x:auto; }
+ul.plain { margin:.2rem 0; padding-left:1.1rem; font-size:.86rem; } ul.plain li { margin:.3rem 0; }
+.para { font-size:.86rem; margin:.4rem 0; }
+blockquote { margin:.5rem 0; padding:.5rem .8rem; border-left:4px solid var(--blue); background:#F4F7FC; border-radius:0 8px 8px 0; font-size:.86rem; }
+.decide ul { margin:.3rem 0 0; padding-left:1.1rem; font-size:.86rem; color:#5E4600; }
+.dt { min-height:2.6rem; }
+details.reveal > summary { cursor:pointer; list-style:none; font-size:.82rem; font-weight:700; color:var(--blue); padding:.5rem 0 .2rem; }
+details.reveal > summary::-webkit-details-marker { display:none; }
+/* The search box (Christopher, 20 October 2026): questions, Bills, MPs and more,
+   from search.json (src/site_search.py), as you type. */
+.srch { position:relative; flex:1; max-width:40rem; }
+.srch input { width:100%; border:0; border-radius:999px; padding:.6rem 1rem .6rem 2.3rem; font:inherit; font-size:.92rem; color:var(--head);
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238A9097' stroke-width='2.5'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E") no-repeat .85rem 50%; }
+.srch input:focus { outline:3px solid #ffffff80; }
+.sres { position:absolute; left:0; right:0; top:calc(100% + .4rem); z-index:50; background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:var(--ink); }
+.sres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.sres a { display:block; padding:.45rem .6rem; border-radius:9px; color:var(--head); text-decoration:none; }
+.sres a:hover, .sres a.on { background:#EEF4FF; }
+.sres a b { font-weight:500; } .sres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.sres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.sres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:var(--blue); border-top:1px solid var(--line); margin-top:.3rem; }
+.topline .btn:hover { text-decoration:none; background:#ffffff1f; }
+
+/* ---------- v4 home (Christopher's markup, 19 October 2026) ---------- */
+.full { margin-top:1rem; } .full:empty { display:none; }
+.bigwrap .sub { margin-bottom:.8rem; }
+.tl { position:relative; height:3.6rem; margin:0 .5rem .6rem; }
+.tl-line { position:absolute; left:0; right:0; top:1.1rem; height:3px; background:linear-gradient(90deg,var(--blue),var(--red)); border-radius:3px; }
+.tl-today { position:absolute; top:0; transform:translateX(-50%); font-size:.66rem; font-weight:900; color:var(--blue); text-transform:uppercase; }
+.tl-node { position:absolute; top:.55rem; transform:translateX(-50%); text-align:center; }
+.tl-node i { display:block; width:1.2rem; height:1.2rem; margin:0 auto; border-radius:50%; background:#fff; border:4px solid var(--red); }
+.tl-node span { display:block; margin-top:.3rem; font-size:.72rem; font-weight:900; color:var(--head); white-space:nowrap; }
+.tl-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:.8rem; }
+.tl-card { background:var(--bg); border-radius:12px; padding:.8rem .9rem; }
+.tl-card > b { display:block; color:var(--head); margin:.35rem 0; font-size:.92rem; line-height:1.3; }
+.tl-top { display:flex; align-items:center; gap:.5rem; }
+.cdn { margin-left:auto; font-size:.72rem; font-weight:900; color:var(--red); text-transform:uppercase; letter-spacing:.05em; white-space:nowrap; }
+.cdn.past { color:#8A9097; }
+.ichip { display:inline-block; font-size:.7rem; font-weight:700; color:var(--blue); background:#EEF4FF; border-radius:999px; padding:.1rem .55rem; margin:0 .3rem .25rem 0; }
+.ctx2 { font-size:.8rem; margin-top:.35rem; } .ctx2 b { font-weight:700; }
+.lst > div { padding:.45rem 0; border-top:1px solid var(--line); font-size:.86rem; } .lst > div:first-child { border-top:0; }
+.chg { font-size:.62rem; font-weight:700; border-radius:5px; padding:.08rem .38rem; background:#E6F0FF; color:var(--blue); margin-right:.3rem; }
+.chg.new { background:#FDECEB; color:var(--red); } .chg.up { background:#E6F4EA; color:var(--green-d); }
+.grp { font-size:.66rem; font-weight:900; letter-spacing:.07em; text-transform:uppercase; color:#8A9097; margin:.7rem 0 .1rem; }
+.grp:first-of-type { margin-top:.2rem; }
+details.more > summary { list-style:none; cursor:pointer; text-align:center; font-size:.78rem; font-weight:700; color:var(--blue);
+  background:var(--bg); border-radius:8px; padding:.4rem; margin-top:.4rem; }
+details.more > summary::-webkit-details-marker { display:none; }
+details.more > summary::after { content:" ▾"; } details.more[open] > summary::after { content:" ▴"; }
+details.more[open] > summary { margin-bottom:.2rem; }
+.sp { padding:.6rem 0; border-top:1px solid var(--line); font-size:.86rem; } .sp:first-of-type { border-top:0; }
+.sp-top { display:flex; align-items:center; gap:.45rem; margin-bottom:.2rem; }
+.sp-kind { font-size:.72rem; color:#8A9097; } .sp-d { margin-left:auto; font-size:.72rem; font-weight:700; color:#8A9097; white-space:nowrap; }
+.src { font-size:.62rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; border-radius:5px; padding:.08rem .4rem; color:#fff; white-space:nowrap; }
+.src-parl { background:#2E7D4F; } .src-gov { background:#1D70B8; } .src-nhs { background:#005EB8; } .src-oth { background:#8A9097; }
+.sp a { font-weight:500; } .sp-why { font-size:.8rem; margin-top:.2rem; } .sp .meta { font-size:.72rem; opacity:.75; margin-top:.15rem; }
+.qg { border-top:1px solid var(--line); }
+.qg > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:.5rem; padding:.65rem 0; }
+.qg > summary::-webkit-details-marker { display:none; }
+.qg > summary b { color:var(--head); }
+.qg > summary span { font-size:.72rem; font-weight:700; background:#EEF4FF; color:var(--blue); border-radius:999px; padding:.05rem .5rem; }
+.qg > summary::after { content:"▾"; margin-left:auto; color:var(--blue); } .qg[open] > summary::after { content:"▴"; }
+.qa { background:var(--bg); border-radius:12px; padding:.7rem .85rem; margin:0 0 .6rem; }
+.qa-top { display:flex; gap:.6rem; align-items:baseline; } .qa-top a { font-weight:700; }
+.qa-d { margin-left:auto; font-size:.72rem; color:#8A9097; white-space:nowrap; }
+.qa-who { font-size:.78rem; margin:.15rem 0 .35rem; } .qa-who b { font-weight:500; color:var(--head); }
+.key { display:inline-block; font-size:.6rem; font-weight:900; letter-spacing:.06em; color:#fff; background:var(--red);
+  border-radius:4px; padding:.06rem .4rem; margin-right:.1rem; align-self:center; }
+.qa.is-key { box-shadow:inset 3px 0 0 var(--red); }
+.qa-why { font-size:.86rem; color:var(--head); border-left:3px solid var(--red); padding-left:.55rem; }
+.qa details summary { cursor:pointer; font-size:.76rem; font-weight:700; color:var(--blue); margin-top:.45rem; }
+.qa-q, .qa-a { font-size:.8rem; margin-top:.4rem; } .qa-q p { margin:.1rem 0; }
+.qa-q span, .qa-a span { display:block; font-size:.64rem; font-weight:900; text-transform:uppercase; letter-spacing:.06em; color:#8A9097; }
+.pp-row { display:grid; grid-template-columns:3rem minmax(0,1fr); gap:.7rem; align-items:start; padding:.6rem 0; border-top:1px solid var(--line); }
+.pp-row:first-of-type { border-top:0; }
+.pp-row .ph, .pp-row .av { width:3rem; height:3rem; border-radius:50%; object-fit:cover; object-position:50% 20%; background:var(--line); }
+.pp-b a { font-weight:700; } .pp-b small { display:block; font-size:.72rem; color:#8A9097; } .pp-b p { margin:.2rem 0 0; font-size:.8rem; }
+.pp-b .st2 { display:inline-block; margin-left:.2rem; font-weight:900; font-size:.68rem; border-radius:999px; padding:.1rem .5rem; vertical-align:.1em; }
+.ptag{display:inline-block;font:900 .62rem/1.35 Roboto,-apple-system,sans-serif;letter-spacing:.01em;border-radius:5px;padding:.05rem .32rem;margin-right:.35rem;vertical-align:.08em;white-space:nowrap}
+</style></head><body>
+<div class="app">
+<nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/be/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇧🇪</span><span><b>Belgium</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="cur" aria-current="page">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/be/" class="on"><span class="nic">◉</span>Home</a><a href="/be/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/be-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/be/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/be/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-be" class=""><span class="nic">◐</span>5CA tracker</a><a href="/be/5ca-sheets-kamer.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/be/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/be/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/be/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/be/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/be/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#be" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/be/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/be/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/be/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/be/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/be/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/be/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/be/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + (p.speakers ? p.speakers + ' speakers &middot; pack ready' : 'Prep pack ready before the debate') + '</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/be/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/be/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt">' + (e.url ? '<a class="b1" href="' + esc(e.url) + '" target="_blank" rel="noopener">The agenda</a>' : '') + '<a class="b2" href="/be/debate-packs.html">Debate packs</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/be/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/be\/(index\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav>
+<div class="main">
+  <header class="hero" data-sec="header">
+    <div class="topline"><button class="burger" onclick="document.getElementById('side').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+      <div class="srch" id="srch"><input id="sq" type="search" autocomplete="off" placeholder="Search questions, Bills, MPs, peers, petitions, issues …" aria-label="Search the monitor">
+        <div class="sres" id="sres" hidden></div></div></div>
+    <div class="ed">Belgium · Chambre des représentants / Kamer van volksvertegenwoordigers and Sénat / Senaat · Week of Monday 16 November 2026</div>
+    <h1>This week in the Chambre des représentants / Kamer van volksvertegenwoordigers and Sénat / Senaat</h1>
+    <div class="sitting"><span class="">Chamber sitting (plenary Thu 19 Nov)</span><span class="">Commission Du Tourisme Et Du Patrimoine: on its agenda Mon 16, Tue 17, Wed 18 and Thu 19 Nov</span><span class="">Commission de la Santé, de L'environnement Et de L'action Sociale: on its agenda Mon 16, Tue 17, Wed 18 and Thu 19 Nov</span><span class="">Commissie Voor Welzijn, Volksgezondheid, Gezin, Armoedebestrijding En Gelijke Kansen: on its agenda Tue 17, Wed 18 and Thu 19 Nov</span><span class="">Commission de L'aménagement Du Territoire, de la Mobilité Et des Pouvoirs Locaux: on its agenda Mon 16, Tue 17, Wed 18 and Thu 19 Nov</span><span class="">Commission Égalité des Chances Et Droits des Femmes: on its agenda Mon 16, Tue 17, Wed 18, Thu 19 and Fri 20 Nov</span></div>
+  </header>
+  <div class="wrap">
+    
+    
+    <div class="grid">
+      <div class="col"><div data-sec="this-week" class="card"><h2>This week · Mon 16 to Sun 22 November</h2><div class="day" id="day-2026-11-16"><span class="dt"><small>Mon</small>16</span><div><div class="ev"><span class="pill p-gov">COMMISSION DU TOURISME ET DU PATRIMOINE</span> <a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc49.pdf">Rapport d'activités de la Commission nationale pour les droits de l'enfant pour l'année</a>, committee business <span class="issue">parental rights and education</span></div></div></div><div class="day" id="day-2026-11-17"><span class="dt"><small>Tue</small>17</span><div><div class="ev"><span class="pill p-gov">COMMISSION DE LA SANTÉ, DE L&#x27;ENVIRONNEMENT ET DE L&#x27;ACTION SOCIALE</span> <a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc53.pdf">Contrat de gestion 2026-2030 de la Caisse publique wallonne d'allocations familiales (FAMIWAL)</a>, committee business; also on the agenda: Rapport d'activités de la Caisse publique wallonne d'allocations familiales pour l'année; Rapport d'évaluation du contrat de gestion 2020-2025 de la Caisse publique wallonne; Rapport d'évaluation thématique du Groupe d'experts sur la lutte contre la violence à <span class="issue">sex-based rights · marriage and family</span></div><div class="ev"><span class="pill p-gov">COMMISSIE VOOR WELZIJN, VOLKSGEZONDHEID, GEZIN, ARMOEDEBESTRIJDING EN GELIJKE KANSEN</span> <a href="https://docs.vlaamsparlement.be/files/pfile?id=2388004">Ontwerp van decreet tot wijziging van het decreet van 12 juli 2013 betreffende de integrale jeugdhulp, van het decreet van 15 februari 2019 betreffende het jeugddelinquentierecht en van artikel 47 van het decreet van 17</a>, bill stage <span class="issue">marriage and family</span></div><div class="ev"><span class="pill p-gov">COMMISSION DE L&#x27;AMÉNAGEMENT DU TERRITOIRE, DE LA MOBILITÉ ET DES POUVOIRS LOCAUX</span> <a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc51.pdf">Proposition de décret relatif aux cultes modifiant le Code de la démocratie locale et de la décentralisation et abrogeant des dispositions diverses, déposée par M. Collignon, Mme Dejardin, M. Devin, Mme De Rodder,</a>, bill stage <span class="issue">religious freedom</span></div><div class="ev"><span class="pill p-gov">COMMISSION ÉGALITÉ DES CHANCES ET DROITS DES FEMMES</span> <a href="https://weblex.irisnet.be/display_pdf.php?info=convoc_fr&amp;key=35593">Question orale d'Aline Godfrin à Ahmed Laaouej, ministre du Gouvernement de la Région de Bruxelles-Capitale chargé de l'Action sociale et des Solidarités, des Pouvoirs locaux</a>, questions; also on the agenda: Question orale d'Emel Köse à Ahmed Laaouej, ministre du Gouvernement de la Région de; Question orale jointe de Kristela Bytyçi concernant les suites données à l'avis du <span class="issue">sex-based rights</span></div><div class="ev"><span class="pill p-gov">COMMISSIE VOOR WELZIJN, VOLKSGEZONDHEID, GEZIN, ARMOEDEBESTRIJDING EN GELIJKE KANSEN</span> <a href="https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2089784">Vraag om uitleg van Jeremie Vaneeckhout aan Caroline Gennez, Vlaams minister van Welzijn en Armoedebestrijding, Cultuur en Gelijke Kansen</a>, committee business; also on the agenda: Vraag om uitleg van Suzy Wouters aan Caroline Gennez <span class="issue">marriage and family</span></div></div></div><div class="day" id="day-2026-11-18"><span class="dt"><small>Wed</small>18</span><div><div class="ev"><span class="pill p-gov">CHAMBER</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K219&amp;status=final&amp;number=2&amp;date=2026-11-18">Vraag van Nahima Lanjri (cd&amp;v) over "De extra week geboorteverlof" (56020513C)</a>, Commissie voor Sociale Zaken, Werk en Pensioenen; also on the agenda: Vraag van Sarah Schlitz over "Het Interfederaal LGBTQI+-Actieplan en de studie over het; Vraag van Sophie Thémont over "Werkgelegenheidssteun voor vrouwen die het slachtoffer <span class="issue">sex-based rights · marriage and family</span></div><div class="ev"><span class="pill p-gov">CHAMBER</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K009&amp;status=final&amp;number=2&amp;date=2026-11-18">Vraag van Funda Oru (Vooruit) over "Het contactverbod bij partnergeweld" (56020797C)</a>, Commissie voor Justitie; also on the agenda: Vraag van Sam Van Rooy (VB) over "De geldstromen naar niet-erkende moskeeën" (56020858C) <span class="issue">sex-based rights · religious freedom</span></div><div class="ev"><span class="pill p-gov">CHAMBER</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K224&amp;status=final&amp;number=1&amp;date=2026-11-18">Vraag van Frieda Gijbels (N-VA) over "De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie" (56019937C)</a>, Commissie voor Gezondheid en Gelijke Kansen; also on the agenda: Vraag van Irina De Knop over "Het voorontwerp van wet inzake euthanasie bij verworven; Vraag van Carmen Ramlot (Les Engagés) over "Palliatieve zorg voor kinderen" (56020697C); Vraag van Katleen Bury over "Het risico op hersenvliestumor bij bepaalde anticonceptiva" and 1 more on our issues <span class="issue">abortion · assisted dying</span></div><div class="ev"><span class="pill p-gov">CHAMBER</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K010&amp;status=final&amp;number=1&amp;date=2026-11-18">Vraag van Dieter Keuten (VB) over "De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad" (56018760C)</a>, Commissie voor Buitenlandse Betrekkingen; also on the agenda: Vraag van Michel De Maegd over "De door Rusland opgezette mensenhandel vanuit sommige; Samengevoegde vragen:; Vraag van Meyrem Almaci over "De Amerikaanse voorbehoedsmiddelenstock in Geel" <span class="issue">abortion · free speech and civil liberties · religious freedom · prostitution and trafficking</span></div></div></div><div class="day" id="day-2026-11-19"><span class="dt"><small>Thu</small>19</span><div><div class="ev"><span class="pill p-gov">CHAMBER</span> <a href="https://www.lachambre.be/emeeting/?organ=plen&amp;status=final&amp;number=1&amp;date=2026-11-19">Wetsvoorstel (Nahima Lanjri, Franky Demon) tot flexibilisering van het pleegouder- en adoptieverlof, nr. 1894/1.</a>, plenary; also on the agenda: Wetsvoorstel tot wijziging van diverse bepalingen voor wat betreft het opheffen van de <span class="issue">religious freedom · marriage and family</span></div></div></div><div class="fa fa-none"><b>Further afield</b> <span>Nothing on our issues in the published agendas yet.</span></div></div><div data-sec="ministers" class="card"><h2>What ministers were asked, and what they said <a href="/be/edition.html">Read them all →</a></h2><p class="para">Written answers on our issues.</p></div><div data-sec="parliamentarians" class="card"><h2>Parliamentarians on our issues <a href="/5ca-countries.html#cc-be">5CA →</a></h2><p class="sub">The five clearest placements on the 5CA sheets, strongest first: confirmed readings of recorded votes and speeches. Placements marked automatic come from verdicts on our settled positions (config/settled_positions.yaml), not signed off.</p><div class="pp-row"><span class="av with">GP</span><div class="pp-b"><a href="#">Goffin Philippe</a> <span class="st2 with">With us, strongly</span><small><span class="ptag" style="background:#5B6770;color:#FFFFFF" title="MR">MR</span></small><p>Abortion (Kamer): placed on a vote, 4 months ago; strong (recorded vote, signed reading). Placed on 2 other issues too.</p></div></div><div class="pp-row"><span class="av against">VR</span><div class="pp-b"><a href="#">Van Rooy Sam</a> <span class="st2 against">Against us, strongly</span><small><span class="ptag" style="background:#5B6770;color:#FFFFFF" title="VB">VB</span></small><p>Free speech and civil liberties (Kamer): placed on a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record).</p></div></div><div class="pp-row"><span class="av with">PB</span><div class="pp-b"><a href="#">Pas Barbara</a> <span class="st2 with">With us, strongly</span><small><span class="ptag" style="background:#5B6770;color:#FFFFFF" title="VB">VB</span></small><p>Abortion (Kamer): placed on a vote, 4 months ago; strong (recorded vote, signed reading). Placed on 2 other issues too.</p></div></div><div class="pp-row"><span class="av against">HR</span><div class="pp-b"><a href="#">Hedebouw Raoul</a> <span class="st2 against">Against us, strongly</span><small><span class="ptag" style="background:#5B6770;color:#FFFFFF" title="PVDA-PTB">PVDA-PTB</span></small><p>Abortion (Kamer): placed on a vote, 4 months ago; strong (recorded vote, signed reading). Placed on 2 other issues too.</p></div></div><div class="pp-row"><span class="av with">VH</span><div class="pp-b"><a href="#">Van Hoof Els</a> <span class="st2 with">With us, strongly</span><small><span class="ptag" style="background:#5B6770;color:#FFFFFF" title="cd&amp;v">cd&amp;v</span></small><p>Abortion (Kamer): placed on a vote, 4 months ago; strong (recorded vote, signed reading). Placed on 2 other issues too.</p></div></div><p class="sub" style="margin:.5rem 0 0"><a href="/5ca-countries.html#cc-be">All 410 placed on the 5CA sheets →</a></p></div></div>
+      <div class="col"><div data-sec="calendar" class="card cal"><h2>Calendar <a href="/be/tracker/#calendar">Full calendar →</a></h2><div class="cal-m" data-i="0"><div class="cal-top"><button type="button" class="cal-nav" data-step="-1" aria-label="Previous month">&#8249;</button><b>November 2026</b><button type="button" class="cal-nav" data-step="1" aria-label="Next month">&#8250;</button></div><div class="cal-g"><span class="cal-h">M</span><span class="cal-h">T</span><span class="cal-h">W</span><span class="cal-h">T</span><span class="cal-h">F</span><span class="cal-h">S</span><span class="cal-h">S</span><span></span><span></span><span></span><span></span><span></span><span></span><span class="cal-d" data-date="2026-11-01">1</span><span class="cal-d" data-date="2026-11-02">2</span><span class="cal-d" data-date="2026-11-03">3</span><span class="cal-d" data-date="2026-11-04">4</span><span class="cal-d" data-date="2026-11-05">5</span><span class="cal-d" data-date="2026-11-06">6</span><span class="cal-d" data-date="2026-11-07">7</span><span class="cal-d" data-date="2026-11-08">8</span><span class="cal-d" data-date="2026-11-09">9</span><span class="cal-d" data-date="2026-11-10">10</span><span class="cal-d" data-date="2026-11-11">11</span><span class="cal-d" data-date="2026-11-12">12</span><span class="cal-d" data-date="2026-11-13">13</span><span class="cal-d" data-date="2026-11-14">14</span><span class="cal-d" data-date="2026-11-15">15</span><button type="button" class="cal-d has" data-date="2026-11-16" title="COMMISSION DU TOURISME ET DU PATRIMOINE: Rapport d&#x27;activités de la Commission nationale pour les droits de l&#x27;enfant pour l&#x27;année">16</button><button type="button" class="cal-d has" data-date="2026-11-17" title="COMMISSION DE LA SANTÉ, DE L&#x27;ENVIRONNEMENT ET DE L&#x27;ACTION SOCIALE: Contrat de gestion 2026-2030 de la Caisse publique wallonne d&#x27;allocations familiales (FAMIWAL); COMMISSIE VOOR WELZIJN, VOLKSGEZONDHEID, GEZIN, ARMOEDEBESTRIJDING EN GELIJKE KANSEN: Ontwerp van decreet tot wijziging van het decreet van 12 juli 2013 betreffende de integrale jeugdhulp, van het decreet van 15 februari 2019 betreffende het jeugddelinquentierecht en van artikel 47 van het decreet van 17; COMMISSION DE L&#x27;AMÉNAGEMENT DU TERRITOIRE, DE LA MOBILITÉ ET DES POUVOIRS LOCAUX: Proposition de décret relatif aux cultes modifiant le Code de la démocratie locale et de la décentralisation et abrogeant des dispositions diverses, déposée par M. Collignon, Mme Dejardin, M. Devin, Mme De Rodder,; COMMISSION ÉGALITÉ DES CHANCES ET DROITS DES FEMMES: Question orale d&#x27;Aline Godfrin à Ahmed Laaouej, ministre du Gouvernement de la Région de Bruxelles-Capitale chargé de l&#x27;Action sociale et des Solidarités, des Pouvoirs locaux; COMMISSIE VOOR WELZIJN, VOLKSGEZONDHEID, GEZIN, ARMOEDEBESTRIJDING EN GELIJKE KANSEN: Vraag om uitleg van Jeremie Vaneeckhout aan Caroline Gennez, Vlaams minister van Welzijn en Armoedebestrijding, Cultuur en Gelijke Kansen">17</button><button type="button" class="cal-d has" data-date="2026-11-18" title="CHAMBER: Vraag van Dieter Keuten (VB) over &quot;De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad&quot; (56018760C); CHAMBER: Vraag van Frieda Gijbels (N-VA) over &quot;De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie&quot; (56019937C); CHAMBER: Vraag van Funda Oru (Vooruit) over &quot;Het contactverbod bij partnergeweld&quot; (56020797C); CHAMBER: Vraag van Nahima Lanjri (cd&amp;v) over &quot;De extra week geboorteverlof&quot; (56020513C)">18</button><button type="button" class="cal-d has" data-date="2026-11-19" title="CHAMBER: Wetsvoorstel (Nahima Lanjri, Franky Demon) tot flexibilisering van het pleegouder- en adoptieverlof, nr. 1894/1.">19</button><span class="cal-d" data-date="2026-11-20">20</span><span class="cal-d" data-date="2026-11-21">21</span><span class="cal-d" data-date="2026-11-22">22</span><span class="cal-d" data-date="2026-11-23">23</span><span class="cal-d" data-date="2026-11-24">24</span><span class="cal-d" data-date="2026-11-25">25</span><span class="cal-d" data-date="2026-11-26">26</span><span class="cal-d" data-date="2026-11-27">27</span><span class="cal-d" data-date="2026-11-28">28</span><span class="cal-d" data-date="2026-11-29">29</span><span class="cal-d" data-date="2026-11-30">30</span></div></div><p class="sub cal-key"><i class="cal-k has"></i>business <i class="cal-k hot"></i>important date · click a day to go to it</p></div><div data-sec="what-changed" class="card"><h2>What changed since last Monday</h2><p class="sub">From the tracker, against its snapshot of 9 Nov.</p><div class="lst"><div><span class="chg new">NEW</span> <a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc49.pdf">Rapport d&#x27;activités de la Commission nationale pour les droits de l&#x27;enfant pour l&#x27;année</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc53.pdf">Contrat de gestion 2026-2030 de la Caisse publique wallonne d&#x27;allocations familiales (FAMIWAL)</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://docs.vlaamsparlement.be/files/pfile?id=2388004">Ontwerp van decreet tot wijziging van het decreet van 12 juli 2013 betreffende de integrale jeugdhulp, van het decreet…</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc51.pdf">Proposition de décret relatif aux cultes modifiant le Code de la démocratie locale et de la décentralisation et…</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://weblex.irisnet.be/display_pdf.php?info=convoc_fr&amp;key=35593">Question orale d&#x27;Aline Godfrin à Ahmed Laaouej, ministre du Gouvernement de la Région de Bruxelles-Capitale chargé de…</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2089784">Vraag om uitleg van Jeremie Vaneeckhout aan Caroline Gennez, Vlaams minister van Welzijn en Armoedebestrijding,…</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K219&amp;status=final&amp;number=2&amp;date=2026-11-18">Vraag van Nahima Lanjri (cd&amp;v) over &quot;De extra week geboorteverlof&quot; (56020513C)</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K009&amp;status=final&amp;number=2&amp;date=2026-11-18">Vraag van Funda Oru (Vooruit) over &quot;Het contactverbod bij partnergeweld&quot; (56020797C)</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K224&amp;status=final&amp;number=1&amp;date=2026-11-18">Vraag van Frieda Gijbels (N-VA) over &quot;De toename van het aantal gevallen van euthanasie bij patiënten met…</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/emeeting/?organ=comm_K010&amp;status=final&amp;number=1&amp;date=2026-11-18">Vraag van Dieter Keuten (VB) over &quot;De onthouding van België bij de stemming in verband met de Chat Control-verordening…</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/emeeting/?organ=plen&amp;status=final&amp;number=1&amp;date=2026-11-19">Wetsvoorstel (Nahima Lanjri, Franky Demon) tot flexibilisering van het pleegouder- en adoptieverlof, nr. 1894/1.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://fr.const-court.be/public/f/2026/2026-128f.pdf">Arrêt n° 128/2026: Ordonnance de la Commission communautaire commune du 25 avril 2019 « réglant l&#x27;octroi des…</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://fr.const-court.be/public/f/2026/2026-126f.pdf">Arrêt n° 126/2026: Loi du 3 mai 2024 « portant des dispositions en matière du travail du sexe sous contrat de travail »</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&amp;language=fr&amp;cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&amp;legislat=56&amp;dossierID=1894">Wetsvoorstel tot flexibilisering van het pleegouder- en adoptieverlof.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&amp;language=fr&amp;cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&amp;legislat=56&amp;dossierID=1887">Voorstel van resolutie wat betreft palliatieve sedatie en in het bijzonder continue diepe sedatie.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-Bxxx-1442-0637-2026202713426.xml">Turkije. - Lgbtqi+&#x27;en.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B053-1445-1167-2025202610545.xml">Belastingverminderingen voor een vervangingsinkomen en het huwelijksquotiënt.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B052-1442-0472-2025202610471.xml">Interlandelijke adoptie.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B051-1443-0997-2025202610164.xml">Voorschriften anticonceptie.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B051-1446-1079-2025202610146.xml">Evaluatie van de wetgeving inzake het levenloos kind en registratie in het sterrenregister.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B051-1443-0993-2025202610091.xml">Palliatieve noodmedicatie.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B049-1443-0959-2025202609771.xml">Impact van remgeldverhoging op contraceptiva.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B049-1443-0957-2025202609742.xml">Rol en financiering van Eurotransplant in het Belgische transplantatiebeleid.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B049-1443-0933-2025202609584.xml">De opname van geboorteverlof.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&amp;language=nl&amp;cfm=qrvaXml.cfm?legislat=56&amp;dossierID=56-B049-1443-0932-2025202609583.xml">De opname van adoptieverlof.</a> on the tracker</div><div><span class="chg new">NEW</span> <a href="https://www.lachambre.be/doc/PCRI/html/56/ip145x.html">Wetsontwerp tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de…</a> on the tracker</div><div><span class="chg">GONE</span> <b>Wetsvoorstel tot wijziging van het Wetboek van economisch recht en de wet van 29 februari 2024 tot invoering van boek…</b> left the tracker</div></div></div><div data-sec="statements" class="card"><h2>Statements and publications <a href="/statements.html">All →</a></h2><p class="sub">From the last 8 weeks, newest first, each with its source.</p><div class="grp">Government, on our issues</div><div class="sp"><div class="sp-top"><span class="src src-oth">igvm-iefh.belgium.be</span><span class="sp-kind">Publication</span><span class="sp-d">27 Oct</span></div><a href="https://igvm-iefh.belgium.be/fr/actualites/pour-une-meilleure-protection-des-personnes-transgenres-et-intersexes-contre-les">Pour une meilleure protection des personnes transgenres et intersexes contre les discours de haine et la discrimination en Belgique</a><div class="meta">Institut pour l&#x27;égalité des femmes et des hommes · Free speech, privacy and civil liberties</div></div><div class="sp"><div class="sp-top"><span class="src src-oth">igvm-iefh.belgium.be</span><span class="sp-kind">Press release</span><span class="sp-d">16 Oct</span></div><a href="https://igvm-iefh.belgium.be/fr/presse/le-gouvernement-federal-fait-appel-aux-createurrices-de-contenu-pour-sensibiliser-les-jeunes">Le Gouvernement fédéral fait appel aux créateur·rice·s de contenu pour sensibiliser les jeunes au sexisme et aux violences de genre</a><div class="meta">Institut pour l&#x27;égalité des femmes et des hommes · Gender medicine children · Sex based rights</div></div><details class="more"><summary>1 more publication</summary><div class="sp"><div class="sp-top"><span class="src src-oth">igvm-iefh.belgium.be</span><span class="sp-kind">Press release</span><span class="sp-d">5 Oct</span></div><a href="https://igvm-iefh.belgium.be/fr/presse/campagne-sur-les-violences-sexuelles-numeriques">« Jusqu’au jour où c’est ta photo qui tourne » : une campagne sur les violences sexuelles numériques</a><div class="meta">Institut pour l&#x27;égalité des femmes et des hommes · Free speech, privacy and civil liberties</div></div></details></div><div data-sec="edms" class="card"><h2>Early day motions</h2><p class="gap">Early day motions are a House of Commons procedure, with no equivalent collected for Belgium.</p></div><div data-sec="courts" class="card"><h2>Courts</h2><p class="sub">Court rulings.</p><ul class="plain"><li><strong>Court ruling</strong> · be:126/2026 · 12 Nov · prostitution and trafficking · tier 1</li><li><strong>Court ruling</strong> · be:128/2026 · 12 Nov · marriage and family · tier 2</li></ul><p class="para"><em>Arrêt n° 126/2026: Loi du 3 mai 2024 « portant des dispositions en matière du travail du sexe sous contrat de travail »</em></p><p class="para">Ruling of the Cour constitutionnelle, case Arrêt n° 126/2026, Recours en annulation.</p><p class="para">Decision as the court words it: “Rejet du recours (compte tenu de ce qui est dit en B.19 et en B.30.2)”</p><p class="para"><a href="https://fr.const-court.be/public/f/2026/2026-126f.pdf">Source</a></p><p class="para"><em>Arrêt n° 128/2026: Ordonnance de la Commission communautaire commune du 25 avril 2019 « réglant l'octroi des prestations familiales » (article 39, alinéa 2, 1° et 2°)</em></p><p class="para">Ruling of the Cour constitutionnelle, case Arrêt n° 128/2026, Questions préjudicielles.</p><p class="para">Decision as the court words it: “Non-violation (article 39, 2°, de l'ordonnance de la Commission communautaire commune du 25 avril 2019, en ce qu'il dispose qu'en vue de la comparaison des montants d'allocations familiales, allocataire par allocataire, personne physique, pour le mois de décembre 2019, il doit être tenu compte des enfants bénéficiaires qui, « sans préjudice de l'application du droit de l'Union européenne et des co”</p><p class="para"><a href="https://fr.const-court.be/public/f/2026/2026-128f.pdf">Source</a></p></div></div>
+    </div>
+    <div class="full"><div data-sec="bills" class="card"><h2>Bills we track, all legislatures</h2><table class="bills cardable"><tr><th>Bill</th><th>Progress</th><th>Next</th></tr><tr><td data-l="Bill"><b>56/1071</b><span class="lg">- · free speech and civil liberties</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1080</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/109</b><span class="lg">- · prostitution and trafficking</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1112</b><span class="lg">- · surrogacy and embryology</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1122</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1150</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1266</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1303</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/133</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1338</b><span class="lg">- · assisted dying</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/134</b><span class="lg">- · surrogacy and embryology</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/149</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/151</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1520</b><span class="lg">- · free speech and civil liberties</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/153</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1656</b><span class="lg">- · free speech and civil liberties</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/170</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/1713</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/183</b><span class="lg">- · assisted dying</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/199</b><span class="lg">- · surrogacy and embryology</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/204</b><span class="lg">- · marriage and family</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/270</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/30</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/335</b><span class="lg">- · gender medicine and children</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/35</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/368</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/40</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/42</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/428</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/429</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/44</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/594</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/60</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/63</b><span class="lg">- · free speech and civil liberties</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/749</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/755</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/783</b><span class="lg">- · surrogacy and embryology</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/822</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>56/94</b><span class="lg">- · surrogacy and embryology</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>bru/24-29/A-8</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>cocom/24-29/B-39</b><span class="lg">- · marriage and family</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>pw/2024-2025/227</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>vl/2024-2025/232</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>vl/2025-2026/552</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>vl/2025-2026/594</b><span class="lg">- · religious freedom</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>vl/2025-2026/704</b><span class="lg">- · marriage and family</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>vl/2025-2026/763</b><span class="lg">- · marriage and family</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b>vl/2025-2026/897</b><span class="lg">- · abortion</span></td><td data-l="Stage" class="stg"></td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/parlementaire-initiatieven/2085085">Voorstel van resolutie over de bescherming van Maria Shahbaz en de aanpak van gedwongen bekeringen en kindhuwelijken in Pakistan</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">te behandelen in commissie</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/verzoekschriften/2084841">Verzoekschrift over de aangekondigde verlaging van de leeftijdsgrens voor het Groeipakket</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">verwezen naar commissie</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.pfwb.be/documents-parlementaires/document-qo-001865167">Mise en place d'un plan d'action de lutte contre l'islamophobie dans le cadre du plan interfédéral</a></b><span class="lg">FWB · Free speech, privacy and civil liberties</span></td><td data-l="Stage" class="stg">-</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.pfwb.be/documents-parlementaires/document-qo-001865112">Retard dans le recensement des féminicides en Belgique et moyens consacrés à la lutte contre les violences faites aux femmes</a></b><span class="lg">FWB · Sex based rights</span></td><td data-l="Stage" class="stg">-</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/parlementaire-initiatieven/2079449">Ontwerp van decreet tot wijziging van het decreet van 12 juli 2013 betreffende de integrale jeugdhulp, van het decreet van 15 februari 2019 betreffende het…</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">verwezen naar commissie</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/verzoekschriften/2081944">Verzoekschrift over de herziening van de aangekondigde leeftijdsverlaging van het Groeipakket</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">verwezen naar commissie</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/parlementaire-initiatieven/2076792">Voorstel van resolutie over de voortzetting van interlandelijke adoptie met strengere voorwaarden en scherper toezicht</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">te behandelen in commissie</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/verzoekschriften/2076759">Verzoekschrift over de kinderbijslag voor kinderen geboren voor 2019</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">verwezen naar commissie</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/verzoekschriften/2075563">Verzoekschrift over de afbouw/beperking van de leeftijdstoeslagen vóór kinderen geboren voor 1 januari 2019 in het Vlaams groeipakket</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">ingediend</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://www.vlaamsparlement.be/parlementaire-documenten/verzoekschriften/2074720">Verzoekschrift over de maatregelen in het groeipakket</a></b><span class="lg">VL · Marriage family</span></td><td data-l="Stage" class="stg">verwezen naar commissie</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/MOTION/701_1.pdf">Projet de motion déposé en conclusion de l'interpellation de Mme Roberty à M. Coppieters, Ministre de la Santé, de l'Environnement, des Solidarités et de…</a></b><span class="lg">PW · Marriage family</span></td><td data-l="Stage" class="stg">Retiré par ses auteurs en date du 14 octobre 2026</td><td data-l="Next"></td></tr><tr><td data-l="Bill"><b><a href="https://nautilus.parlement-wallon.be/Archives/2026_2027/MOTION/700_1.pdf">Projet de motion déposé en conclusion de l'interpellation de Mme Roberty à M. Coppieters, Ministre de la Santé, de l'Environnement, des Solidarités et de…</a></b><span class="lg">PW · Marriage family</span></td><td data-l="Stage" class="stg">Retiré par ses auteurs en date du 14 octobre 2026</td><td data-l="Next"></td></tr></table></div></div>
+    <ul class="cov"><li><b>Coverage notes:</b> Countdown: the tables read the latest agenda run (country_agenda), 11 row(s) on our ground or watched to Sun 17 Jan; the collector reads 63 days ahead where the source publishes that far.; Government publications (gov_docs): nothing on our ground in the window.; Secondary legislation: not tracked (the Moniteur belge / Belgisch Staatsblad disallows /eli/, /cgi/, /mopdf/ and every listing path in robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); the Council of State lists royal decrees only after publication, by matter and without titles (its texts under /dbx/ are disallowed), and no route gives drafts, since its opinions on draft decrees are published only once the decree is (checked 20 October 2026)).; Big dates are rows the free session judge scored 3 (0 of 11 row(s) read so far); a row it has not read shows on its tier and is never a big date.; Store last read 14 November 2026.; Dossier pages carry no history, so there are no stage moves; new dossiers are those deposited in the week.; The week ahead is the Chamber's plenary and committee agendas (eMeeting), published about a week ahead.; The Senate is not collected yet. Written questions are listed by their titles; the minister's answer is read from the question's own page.; Said in the chamber: 1 report(s) read in the window, 113 speeches in them, 5 on our ground (each speech matched in its own words, never the whole sitting).; Questions: 1 batch(es) read in the window, 41 questions in them, 2 on our ground.; Petitions and consultations: Chamber petitions (mijnopinie / monopinion): read 14 November 2026, 141 listed, 7 on our ground (475 petitions on the platform, 141 open).; Communities and regions read (last read): Flanders 14 Nov, French Community 14 Nov, Wallonia 14 Nov, Brussels 14 Nov, Brussels (COCOM) 14 Nov.; Parlement de la Fédération Wallonie-Bruxelles: partial; the full document index is an Algolia search whose key sits in the site's code (not used); read instead: the newest-documents page (18 cards) and the plenary agendas, so a busy week's older documents can be missed.; Parlement francophone bruxellois not read: its documents are a Plone faceted search loaded by script, with no list or feed to read; not built yet (a small assembly, few decrees).; Parlament der Deutschsprachigen Gemeinschaft not read: pdg.be (and ostbelgienlive.be, ostbelgienrecht.be) answer every request, robots.txt included, with a Cloudflare bot challenge; never bypassed.; Raad van de Vlaamse Gemeenschapscommissie not read: the VGC council publishes regulations and minutes as PDFs on vgc.be only; not built yet.; Of the community and regional parliaments only the Flemish Parliament publishes its recorded votes as data; the others print them in PDF reports, not read. Titles are classified with taxonomy-nl (Dutch) and taxonomy-fr (French) for Belgium.; Week ahead (the Chamber's eMeeting agenda service): read 14 November 2026, 468 point(s), 18 on our ground or watched; the agenda reaches 19 November 2026; next sitting 19 November 2026.; <strong>Left out by the noise filters</strong> (config/edition-noise-be.yaml, config/edition-mute-be.yaml; never a watched item): nothing.; Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li></ul>
+  </div>
+</div>
+</div>
+<script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+
+// Big dates: countdowns and the today marker, worked out on the day the page is read.
+(function () {
+  const day = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  document.querySelectorAll('.cdn[data-date]').forEach(el => {
+    if (!el.dataset.date) return;
+    const n = Math.round((day(el.dataset.date) - now) / 864e5);
+    el.textContent = n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n > 1 ? 'in ' + n + ' days' : 'Passed';
+    el.classList.toggle('past', n < 0);
+  });
+  const tl = document.querySelector('.tl[data-start]'), mark = tl && tl.querySelector('.tl-today');
+  if (mark) {
+    const a = day(tl.dataset.start), b = day(tl.dataset.end), f = (now - a) / ((b - a) || 1);
+    if (f >= 0 && f <= 1) { mark.style.left = (4 + 92 * f) + '%'; mark.hidden = false; }
+  }
+  // The calendar: one month at a time, today marked; a day jumps to its row in
+  // This week or, opening it first, Further afield.
+  const cal = document.querySelector('.card.cal');
+  if (cal) {
+    cal.classList.add('js');
+    const iso = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+    const months = [...cal.querySelectorAll('.cal-m')];
+    cal.querySelectorAll('.cal-d[data-date]').forEach(d => { d.classList.toggle('today', d.dataset.date === iso); d.classList.toggle('past', d.dataset.date < iso); });
+    let i = Math.max(0, months.findIndex(m => m.querySelector('.cal-d.today')));
+    const show = () => months.forEach((m, k) => { m.classList.toggle('on', k === i);
+      m.querySelector('[data-step="-1"]').disabled = k === 0; m.querySelector('[data-step="1"]').disabled = k === months.length - 1; });
+    cal.querySelectorAll('.cal-nav').forEach(b => b.onclick = () => { i = Math.min(months.length - 1, Math.max(0, i + +b.dataset.step)); show(); });
+    cal.querySelectorAll('button.cal-d').forEach(b => b.onclick = () => {
+      const row = document.getElementById('day-' + b.dataset.date);
+      if (!row) return;
+      const fold = row.closest('details'); if (fold) fold.open = true;
+      row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      row.classList.remove('flash'); void row.offsetWidth; row.classList.add('flash'); });
+    show();
+  }
+})();
+// Search (20 October 2026): loads search.json on first use; every word must
+// match; results grouped by kind, MPs and Bills first; arrows and Enter work.
+(function () {
+  const box = document.getElementById('sq'), res = document.getElementById('sres');
+  if (!box) return;
+  let rows = null, hits = [], sel = -1;
+  const ORDER = ["MP", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, words) => { let out = esc(s); words.forEach(w => { if (w.length > 1) out = out.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return out; };
+  const load = () => rows ? Promise.resolve(rows) : fetch('/be/search.json').then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  function run() {
+    const q = box.value.trim(), words = fold(q).split(/\s+/).filter(Boolean);
+    if (!words.length) { res.hidden = true; return; }
+    load().then(all => {
+      hits = all.filter(x => words.every(w => x.f.includes(w)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(words[0]) - fold(a.t).startsWith(words[0])));
+      const groups = {}; hits.slice(0, 40).forEach(x => (groups[x.k] = groups[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(groups).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, words) + '</b><small>' + mark(x.s, words) + '</small></a>').join("")).join("") +
+          '<a class="all" href="/be/tracker/#tracker/all">Search everything we track →</a>'
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div><a class="all" href="/be/tracker/#tracker/all">Browse everything we track →</a>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const links = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(links.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      links.forEach((a, i) => a.classList.toggle('on', i === sel)); if (links[sel]) links[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = links[sel >= 0 ? sel : 0]; if (a) location.href = a.href; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!document.getElementById('srch').contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();
+</script>
+<script>window.HOME_SIT = [];</script><style>
+.day.past{display:none}.wk-past-on .day.past{display:flex;opacity:.55}
+.day.today .dt{outline:3px solid #d93025;outline-offset:2px}
+.live-today{font:900 .62rem Roboto,sans-serif;letter-spacing:.1em;color:#d93025;margin-left:.35rem;vertical-align:.1em}
+.live-new{font:900 .6rem Roboto,sans-serif;background:#d93025;color:#fff;border-radius:999px;padding:.12rem .38rem;margin-right:.3rem;vertical-align:.12em}
+.live-past{background:none;border:0;padding:.4rem 0 0;font:700 .8rem Roboto,sans-serif;color:#2F6FE0;cursor:pointer}
+.day.empty .dt{opacity:.6}.day.empty .why-empty{color:#8A9097;font-size:.85rem;padding-top:.45rem}
+.day.weekend .dt{background:transparent;border:1px dashed #cfd7e4}
+.live-range{font:500 .8rem Roboto,sans-serif;color:#8A9097;margin-left:.5rem}
+.hero.live{padding-bottom:1.2rem}.hero.live h1{font-size:1.45rem;margin:.2rem 0 .7rem}.hero.live+.wrap{margin-top:1rem}
+.wrap>.grid:first-child{margin-top:0}
+.st-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;max-width:60rem}
+.st-tile{background:#ffffff24;border-radius:12px;padding:.55rem .7rem;font-size:.8rem;line-height:1.35}
+.st-tile b{display:block;font:900 .9rem Roboto,sans-serif}
+.st-tile .st{display:inline-block;font:900 .62rem Roboto,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:.1rem .45rem;margin:.25rem 0 .15rem}
+.st-tile .st.on{background:#fff;color:#1a56c4}.st-tile .st.off{background:#00000026;color:#fff}
+@media (max-width:900px){.st-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cal-live .cal-g{grid-template-columns:repeat(7,1fr)}.cal-live .cal-d.past{opacity:.4}.cal-live .cal-d.now{outline:2px solid #20242a;font-weight:900}
+.cal-live .cal-wk{grid-column:1/-1;font:700 .62rem Roboto,sans-serif;letter-spacing:.1em;color:#8A9097;text-transform:uppercase;text-align:left;margin-top:.2rem}
+</style><script>
+(function(){
+  // Home as a live page (24 and 25 October 2026). Everything below is worked
+  // out in the browser from today's date, so the page rolls over at midnight
+  // without a rebuild: the week card is the next seven days (W1), Further
+  // afield the fourteen after (kept folded), the calendar four weeks from this
+  // Sunday (C2), the hero a status board for each legislature (H3), and an
+  // empty day says why (the sitting calendar, window.HOME_SIT).
+  var SIT = window.HOME_SIT || [], DAY = 864e5;
+  function iso(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function parse(s){ var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function add(d, n){ var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+  function wd(d){ return d.toLocaleDateString('en-GB', {weekday:'short'}); }
+  function short(d){ return wd(d) + ' ' + d.getDate() + ' ' + d.toLocaleDateString('en-GB', {month:'short'}); }
+  var now = new Date(), T = new Date(now.getFullYear(), now.getMonth(), now.getDate()), today = iso(T);
+
+  // ---- the sitting calendar ----
+  // the last day each published sitting list reaches: beyond it, the usual pattern, marked "expected"
+  var upto = {}; SIT.forEach(function(r){ if (r[1] === 'chamber' || r[1] === 'plenary') upto[r[0]] = upto[r[0]] && upto[r[0]] > r[3] ? upto[r[0]] : r[3]; });
+  function period(leg, day, kinds){ for (var i = 0; i < SIT.length; i++) { var r = SIT[i];
+    if (r[0] === leg && kinds.indexOf(r[1]) >= 0 && r[2] <= day && day <= r[3]) return r; } return null; }
+  var LEGS = {
+    Westminster: function(d){ var s = iso(d), w = d.getDay(); if (w === 0 || w === 6) return {on:false, why:'weekend'};
+      var c = period('Commons', s, ['recess', 'non-sitting']), l = period('Lords', s, ['recess', 'non-sitting']);
+      if (c && l) return {on:false, why:c[1] === 'recess' ? 'recess' : 'not sitting', p:c};
+      return {on:true, who:(c ? 'Lords' : l ? 'Commons' : 'Commons and Lords')}; },
+    Holyrood: function(d){ var s = iso(d), w = d.getDay(), r = period('Holyrood', s, ['recess']), c = period('Holyrood', s, ['chamber']);
+      if (c) return {on:true, at:c[4]};
+      if (r) return {on:false, why:'recess', p:r};
+      if (upto.Holyrood && s <= upto.Holyrood) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no chamber business'};
+      if (w < 2 || w > 4) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no chamber business'}; return {on:true, expected:true}; },
+    Senedd: function(d){ var s = iso(d), p = period('Senedd', s, ['plenary']); return p ? {on:true, at:p[4] && /\d[:.]\d/.test(p[4]) ? p[4] : ''} : {on:false, why:'no plenary'}; },
+    'NI Assembly': function(d){ var s = iso(d), w = d.getDay(), r = period('NI Assembly', s, ['recess']), p = period('NI Assembly', s, ['plenary']);
+      if (p) return {on:true, at:p[4]};
+      if (r) return {on:false, why:'recess', p:r};
+      if (upto['NI Assembly'] && s <= upto['NI Assembly']) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no plenary'};
+      if (w < 1 || w > 2) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no plenary'}; return {on:true, expected:true}; }
+  };
+  function next(leg, from){ for (var i = 1; i <= 130; i++) { var d = add(from, i); if (LEGS[leg](d).on) return d; } return null; }
+  function whyEmpty(d){
+    var w = d.getDay();
+    if (!SIT.length) return w === 0 || w === 6 ? 'Weekend.' : 'Nothing on our issues on the published agendas.';
+    if (w === 0 || w === 6) return 'Weekend: nothing sits.';
+    var on = [], off = [];
+    Object.keys(LEGS).forEach(function(k){ var st = LEGS[k](d);
+      if (st.on) on.push((k === 'Westminster' ? st.who : k) + (st.expected ? ' (expected)' : ''));
+      else if (st.why === 'recess') off.push(k === 'Westminster' ? 'Commons and Lords in recess' : k + ' in recess');
+      else if (k === 'Westminster' && st.why === 'not sitting') off.push('Commons and Lords not sitting'); });
+    if (!on.length) return 'Nothing sits' + (off.length ? ': ' + off.join(', ') + '.' : '.');
+    return 'Nothing on our issues. Sitting: ' + on.join(', ') + '.' + (off.length ? ' ' + off.join(', ') + '.' : '');
+  }
+
+  // ---- W1: the next seven days, then fourteen in Further afield ----
+  var all = [].slice.call(document.querySelectorAll('.day[id^="day-"]'));
+  var events = {};
+  all.forEach(function(el){ var k = el.id.slice(4); var big = !!el.querySelector('.dt.bigd');
+    events[k] = events[k] ? (events[k] === 'hot' || big ? 'hot' : 'has') : (big ? 'hot' : 'has'); });
+  var fa = document.querySelector('details.fa'), card = all.length ? all[0].closest('.card') : null;
+  var main = null; all.forEach(function(el){ if (!main && !el.closest('details.fa')) main = el.parentNode; });
+  if (card && SIT.length) {
+    if (!main) { main = document.createElement('div'); var h2 = card.querySelector('h2'); h2.parentNode.insertBefore(main, h2.nextSibling); }
+    var byDay = {}; all.forEach(function(el){ byDay[el.id.slice(4)] = el; });
+    var anchor = main.querySelector('.day') || null, past = 0;
+    all.forEach(function(el){ if (el.id.slice(4) < today && !el.closest('details.fa')) { el.classList.add('past'); past++; } });
+    [].slice.call(main.querySelectorAll('.day:not([id])')).forEach(function(el){ el.classList.add('past'); past++; });   // the edition's "All week"
+    var before = fa && fa.parentNode === main ? fa : null;
+    var tail = null;
+    for (var i = 0; i < 7; i++) {
+      var d = add(T, i), k = iso(d), el = byDay[k];
+      if (!el) {
+        el = document.createElement('div'); el.className = 'day empty' + (d.getDay() === 0 || d.getDay() === 6 ? ' weekend' : ''); el.id = 'day-' + k;
+        el.innerHTML = '<span class="dt"><small>' + wd(d) + '</small>' + d.getDate() + '</span><div class="why-empty">' + whyEmpty(d) + '</div>';
+      }
+      main.insertBefore(el, before);
+      if (k === today) { el.classList.add('today'); var t = el.querySelector('.ev') || el.querySelector('.why-empty'); if (t) t.insertAdjacentHTML('afterbegin', '<span class="live-today">TODAY</span> '); }
+    }
+    [].slice.call(main.querySelectorAll('p.sub')).forEach(function(p){ main.insertBefore(p, before); });
+    if (past) {
+      var b = document.createElement('button'); b.className = 'live-past';
+      var lab = function(on){ return (on ? 'Hide ' : 'Show ') + past + ' earlier day' + (past > 1 ? 's' : ''); };
+      b.textContent = lab(false); b.onclick = function(){ b.textContent = lab(main.classList.toggle('wk-past-on')); };
+      main.insertBefore(b, main.firstChild);
+    }
+    var h = card.querySelector('h2'); if (h) { var a = h.querySelector('a'); h.innerHTML = 'Next 7 days<span class="live-range">' + short(T) + ' – ' + short(add(T, 6)) + '</span>'; if (a) h.appendChild(a); }
+    if (fa) {
+      var box = fa, items = 0, key = null, last = null;
+      [].slice.call(fa.querySelectorAll('.day')).forEach(function(el){ el.remove(); });
+      for (var j = 7; j < 21; j++) { var dd = add(T, j), kk = iso(dd), e2 = byDay[kk];
+        if (e2 && e2.parentNode !== main) { box.appendChild(e2); items += e2.querySelectorAll('.ev').length; last = dd;
+          if (!key && e2.querySelector('.dt.bigd')) key = [dd, e2]; } }
+      var first = key || (function(){ var x = box.querySelector('.day'); return x ? [parse(x.id.slice(4)), x] : null; })();
+      var sum = fa.querySelector('summary span');
+      if (!items) { fa.outerHTML = '<div class="fa fa-none"><b>Further afield</b> <span>Nothing on our issues in the 14 days to ' + short(add(T, 20)) + '.</span></div>'; }
+      else if (sum && first) {
+        var ev = first[1].querySelector('.ev a') || first[1].querySelector('.ev');
+        var title = (ev ? ev.textContent : '').replace(/\s+/g, ' ').trim(); if (title.length > 60) title = title.slice(0, 58).replace(/\s\S*$/, '') + '…';
+        sum.innerHTML = (key ? 'Next key date: ' : 'Next: ') + '<b>' + short(first[0]) + '</b>, ' + title.replace(/[&<>]/g, '') + ' · ' + items + ' item' + (items > 1 ? 's' : '') + ' to ' + short(last);
+      }
+    }
+  }
+
+  // ---- C2: the calendar, four weeks from this Sunday ----
+  var cal = document.querySelector('.card.cal');
+  if (cal) {
+    var sun = add(T, -T.getDay()), cells = ['S','M','T','W','T','F','S'].map(function(x){ return '<span class="cal-h">' + x + '</span>'; });
+    for (var w = 0; w < 4; w++) {
+      cells.push('<span class="cal-wk">' + (w === 0 ? 'This week' : w === 1 ? 'Next week' : 'From ' + short(add(sun, 7 * w))) + '</span>');
+      for (var q = 0; q < 7; q++) { var cd = add(sun, 7 * w + q), ck = iso(cd), cls = events[ck] || '';
+        if (ck < today) cls += ' past'; if (ck === today) cls += ' now';
+        cells.push(events[ck] ? '<button type="button" class="cal-d ' + cls + '" data-date="' + ck + '">' + cd.getDate() + '</button>' : '<span class="cal-d ' + cls + '" data-date="' + ck + '">' + cd.getDate() + '</span>'); }
+    }
+    var head = cal.querySelector('h2');
+    [].slice.call(cal.querySelectorAll('.cal-m')).forEach(function(m){ m.remove(); });
+    var g = document.createElement('div'); g.className = 'cal-m cal-live on';
+    g.innerHTML = '<div class="cal-top"><b>' + short(sun) + ' – ' + short(add(sun, 27)) + '</b></div><div class="cal-g">' + cells.join('') + '</div>';
+    head.parentNode.insertBefore(g, head.nextSibling);
+    g.addEventListener('click', function(ev){ var b = ev.target.closest('button.cal-d'); if (!b) return;
+      var target = document.getElementById('day-' + b.dataset.date);
+      if (!target) { location.href = '/be/tracker/#calendar'; return; }
+      var det = target.closest('details'); if (det) det.open = true;
+      if (target.classList.contains('past')) { var m2 = target.parentNode; if (!m2.classList.contains('wk-past-on')) { var pb = m2.querySelector('.live-past'); if (pb) pb.click(); } }
+      target.scrollIntoView({behavior:'smooth', block:'center'}); });
+  }
+
+  // ---- H3: the status board in the hero ----
+  var hero = document.querySelector('.hero');
+  if (hero && SIT.length) {
+    var tiles = Object.keys(LEGS).map(function(k){
+      var st = LEGS[k](T), nx = st.on ? null : next(k, T), line = '', label;
+      if (st.on) label = (k === 'Senedd' || k === 'NI Assembly' ? 'Plenary today' : k === 'Holyrood' ? 'Chamber today' : 'Sitting today') + (st.at ? ' · ' + st.at : '') + (st.expected ? ' (expected)' : '');
+      else if (st.why === 'recess') label = (st.p && st.p[3] === today ? 'Recess ends today' : 'Recess' + (st.p && st.p[3] ? ' until ' + short(parse(st.p[3])) : ''));
+      else label = 'Not sitting today';
+      if (nx) { var ns = LEGS[k](nx); line = (ns.expected ? 'Expected ' : '') + (k === 'Senedd' || k === 'NI Assembly' ? (ns.expected ? 'plenary ' : 'Next plenary ') : k === 'Holyrood' ? (ns.expected ? 'chamber ' : 'Chamber back ') : 'Back ') + short(nx) + (ns.at ? ', ' + ns.at : ''); }
+      else if (st.on) { var after = next(k, T), as = after ? LEGS[k](after) : null; line = after ? 'Next ' + short(after) + (as.at ? ', ' + as.at : '') + (as.expected ? ' (expected)' : '') : ''; }
+      if (k === 'Westminster') { for (var z = 1; z <= 21; z++) { var rz = period('Commons', iso(add(T, z)), ['recess']); if (rz && rz[2] > today) { line += (line ? ' · ' : '') + 'recess ' + short(parse(rz[2])); break; } } }
+      return '<div class="st-tile"><b>' + k + '</b><span class="st ' + (st.on ? 'on' : 'off') + '">' + label + '</span><br><span>' + line + '</span></div>';
+    });
+    var ed = hero.querySelector('.ed'); if (ed) ed.textContent = 'United Kingdom · ' + T.toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+    var sittingNow = Object.keys(LEGS).filter(function(k){ return LEGS[k](T).on; });
+    var h1 = hero.querySelector('h1'); if (h1) h1.textContent = sittingNow.length ? 'Sitting today: ' + sittingNow.map(function(k){ return k === 'Westminster' ? LEGS[k](T).who : k; }).join(', ') : 'Nothing sits today';
+    var sit = hero.querySelector('.sitting'); if (sit) { sit.className = 'st-board'; sit.innerHTML = tiles.join(''); }
+    hero.classList.add('live');
+  }
+
+  // ---- NEW since the reader's last visit ----
+  var KEY = 'pm-home-seen', seen = null, items2 = document.querySelectorAll('.ev, .lst > div, .q, .later');
+  try { seen = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+  var now_seen = [];
+  items2.forEach(function(el){
+    var h = 0, t = (el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+    for (var i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+    now_seen.push(h);
+    if (seen && seen.indexOf(h) < 0) el.insertAdjacentHTML('afterbegin', '<span class="live-new">NEW</span>');
+  });
+  try { localStorage.setItem(KEY, JSON.stringify(now_seen)); } catch (e) {}
+})();
+</script></body></html>

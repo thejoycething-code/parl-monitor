@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht
 
-> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Readings of its votes awaiting confirmation: 1. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-11 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -35,13 +35,13 @@ Family & Education
 
 What: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: Überwiesen an den Bundesrat (last recorded event: 2026-09-22). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 100 with us, 80 against, 21 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht (25.4557)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: Überwiesen an den Bundesrat (2026-09-22)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11.
+- 5CA summary: 100 with us, 80 against, 21 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Ratsmitglieder).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 200; allies (++): 1; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Nationalrat (Ratsmitglieder).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11.
+1. **Vote arithmetic:** 100 with us, 80 against, 21 undecided or with no record (Nationalrat).
 2. **Earlier votes:** 2026-09-22 'Proposition de la majorité et du CF (Adopter la motion)' (Ja 166, Nein 24, Abst. 5)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -152,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Nationalrat): ++ x1  + x99  0 x21  - x80  -- x0. Targets (Y): 200. The sheet is beside this file: ch-klare-integrationspflichten-gegen-hausliche-gewa-25-4557-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -166,7 +167,10 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2025-12-17; last recorded event 2026-09-22; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `25.4557`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 25.4557 --by NAME`.
-- No watched or tier-1 vote on this bill in the store yet.
+- Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
+  - `nr-38765` 2026-09-22 Proposition de la majorité et du CF (Adopter la motion): needs reading
+- Confirm in docs/5ca-ch-readings.md (tick, then `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME`).
+- 5CA: NR sex-based rights, from CONFIRMED readings only. NO SIGNED READINGS for area 5: 12 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2026-09-22 NR 'Proposition de la majorité et du CF (Adopter la motion)' Ja 166, Nein 24, Abst. 5
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
@@ -176,3 +180,5 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

@@ -97,6 +97,16 @@ def _fresh(datum, until):
         return True
 
 
+def _areas(r, key, watched, wl):
+    """The store's areas; for a watched item the store gave none (its title
+    carries no taxonomy-de term), the watchlist entry's own, as Switzerland
+    does (src/editions/ch.py)."""
+    areas = ce.areas_of(r["areas"])
+    if watched and not areas:
+        areas = ce.areas_of((wl.get(key) or {}).get("areas") or [])
+    return areas
+
+
 def _vorgaenge(conn, since, until, wl):
     out = []
     for r in ce.rows(conn, "SELECT * FROM de_vorgaenge WHERE ({0}) OR ({1})".format(
@@ -129,7 +139,7 @@ def _vorgaenge(conn, since, until, wl):
         elif r["stand"]:
             take += "; stage: {0}".format(r["stand"])
         date = r["moved_date"] if kind == "moved" else (r["datum"] or r["first_seen"])
-        out.append(ce.item("de", kind, key, ce.day(date), r["titel"], ce.areas_of(r["areas"]),
+        out.append(ce.item("de", kind, key, ce.day(date), r["titel"], _areas(r, key, w, wl),
                            r["tier"], w, status=r["stand"], url=dip_url(key, r["titel"]),
                            terms=r["matched_terms"], takeaway=take))
     return out
@@ -166,7 +176,7 @@ def _votes(conn, since, until, wl):
             take += "; committee: {0}".format(ce.clip(r["committee"], 120))
         if r["inherited_from"]:
             take += "; areas from the Drucksache it voted on"
-        out.append(ce.vote("de", key, r["date"], r["label"], ce.areas_of(r["areas"]), r["tier"],
+        out.append(ce.vote("de", key, r["date"], r["label"], _areas(r, key, w, wl), r["tier"],
                            w, lines, url=r["document_url"] or poll_url(key),
                            terms=r["matched_terms"], takeaway=take, final=True,
                            own=False if r["inherited_from"] else None,
@@ -208,7 +218,8 @@ def petition_deadlines(conn, today, until, wl):
 
 
 def watchlist(config_dir=None):
-    """config/watchlist-de.yaml's `bills` (DIP Vorgang ids); empty today."""
+    """config/watchlist-de.yaml by key: `vorgaenge` (DIP Vorgang ids) and
+    `votes` (abgeordnetenwatch poll ids), seeded 28 October 2026."""
     got = ce.watchlist_file("de", config_dir)
     return {str(k): v for k, v in (got or {}).items()}
 

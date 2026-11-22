@@ -317,6 +317,44 @@ class RosterTests(unittest.TestCase):
         self.assertEqual([(t["start"], t["end"], t["legislature"]) for t in terms],
                          [("2018-10-01", "2022-10-02", 42), ("2022-10-03", None, 43)])
 
+    def test_a_former_member_keeps_the_id_the_store_gave_him(self):
+        """21 October 2026: off the roster after the general election, the
+        Arthabaska by-election row (printed without a link) minted
+        'x-boissonneault-alex' beside the stored 20141, and 'Boissonneault
+        (PQ)' became ambiguous in six divisions of 11 June 2026."""
+        ridings = {"ARTHABASKA": [{"year": 2025, "by_election": True, "member_id": None,
+                                   "surname": "BOISSONNEAULT", "given": "Alex",
+                                   "party": "Parti québécois", "remark": ""}]}
+        qc.link_ids(ridings, {}, {("boissonneault", "alex"): "20141"})
+        self.assertEqual(ridings["ARTHABASKA"][0]["member_id"], "20141")
+        conn = db.init_db(db.connect(":memory:"))
+        for key in ("20141", "x-boissonneault-alex", "x-tremblay-luc", "x-roy-ann"):
+            sur, giv = key.split("-")[1:] if key.startswith("x-") else ("Boissonneault", "Alex")
+            ps.upsert_member(conn, "qc", key, name="{0} {1}".format(giv, sur), surname=sur.title(),
+                             given=giv.title())
+        self.assertEqual(qc.known_ids(conn), {("boissonneault", "alex"): "20141"})
+        conn.execute("INSERT INTO prov_votes (division_key, position, ordinal, raw_label, member_key) "
+                     "VALUES ('d', 'yea', 1, 'Roy', 'x-roy-ann')")
+        terms = {"20141": ({"surname": "BOISSONNEAULT", "given": "Alex"}, []),
+                 "9": ({"surname": "Roy", "given": "Ann"}, []),
+                 "x-tremblay-luc": ({"surname": "Tremblay", "given": "Luc"}, [])}
+        gone = qc.drop_superseded(conn, terms, log=lambda *a: None)
+        self.assertEqual(gone, ["x-boissonneault-alex"])     # a vote still names x-roy-ann
+        left = {r[0] for r in conn.execute("SELECT member_key FROM prov_members")}
+        self.assertEqual(left, {"20141", "x-tremblay-luc", "x-roy-ann"})
+
+    def test_a_new_members_page_names_the_riding_with_its_article(self):
+        """The members first elected on 5 October 2026: "de la circonscription
+        des Plaines" (the roster's Les Plaines), "des Chutes-de-la-Chaudière"."""
+        page = ("<p>Élu député de la circonscription des Plaines aux élections générales du "
+                "5 octobre 2026</p><p>Élue députée de la circonscription du Lac-Saint-Jean aux "
+                "élections partielles du 17 mars 2025</p>")
+        self.assertEqual(qc.parse_mandates(page), [("Lac-Saint-Jean", "2025-03-17", True),
+                                                   ("Plaines", "2026-10-05", False)])
+        self.assertTrue(qc.same_riding("Plaines", "Les Plaines"))
+        self.assertTrue(qc.same_riding("Chutes-de-la-Chaudière", "Chutes-de-la-Chaudière"))
+        self.assertFalse(qc.same_riding("Plaines", "La Pinière"))
+
     def test_display_case_never_matters_for_matching(self):
         self.assertEqual(qc.display_case("SAINT-HENRI–SAINTE-ANNE"), "Saint-Henri–Sainte-Anne")
         self.assertEqual(qc.display_case("D'AMOURS"), "D'Amours")
@@ -787,6 +825,22 @@ class MemberPagesTests(unittest.TestCase):
         sources = {r[0] for r in self.conn.execute(
             "SELECT source FROM prov_member_terms WHERE member_key='17837'")}
         self.assertEqual(sources, {"depcir", "member-page"})
+
+    def test_a_biography_run_into_its_tab_heading(self):
+        """'Boulet (CAQ)', five divisions of 11 June 2026: Jean Boulet's page
+        (10 November 2026) prints 'Dépenses Biographie Élu député de la
+        Coalition avenir Québec dans Trois-Rivières en 2018. Réélu en 2022.'
+        and the heading hid the first sentence."""
+        url = "https://www.assnat.qc.ca/fr/deputes/boulet-jean-17899/index.html"
+        self.client.gets[url] = ("<a>Projets de loi</a><a>Dépenses</a><h2>Biographie</h2><p>Élu député de "
+                                 "la Coalition avenir Québec dans Trois-Rivières en 2018. Réélu en 2022.</p>"
+                                 "<p>Ministre du Travail du 18 octobre 2018 au 20 octobre 2022.</p>")
+        ps.upsert_member(self.conn, "qc", "17899", name="Jean Boulet", surname="Boulet", given="Jean",
+                         party="CAQ", page_url=url)
+        ps.replace_terms(self.conn, "qc", "17899", [{"legislature": 42, "party": "CAQ", "riding": "Trois-Rivières",
+                                                     "start": "2018-10-01", "end": "2022-10-02"}], "depcir")
+        pages = qc.MemberPages(_ctx(self.client, conn=self.conn), pn.Resolver.from_conn(self.conn, "qc"))
+        self.assertEqual(pages.resolve("Boulet", "2026-06-11")[0], "17899")
 
     def test_an_initial_printed_as_part_of_the_name(self):
         """'H. Plante' (2014) is Marc H. Plante; his given-name initial is M."""
@@ -1344,3 +1398,59 @@ class TardifByExclusionTests(unittest.TestCase):
                                                  division_key="qc-42-2-2022-02-09-225")
         self.assertFalse(ok)
         self.assertIsNone(votes[1]["member_key"])
+
+
+class ConsentedVoteTests(unittest.TestCase):
+    """11 June 2026, vote no. 60 (Bill 10): announced 102 Pour, then the
+    House consented to record the member for l'Acadie's "pour"; the annex
+    lists 103 and the reviewed total follows it."""
+
+    KEY = "qc-43-3-2026-06-11-60"
+
+    def test_the_consented_vote_replaces_the_announced_total(self):
+        total, note = pn.ReviewedDivisions.load("qc").total(self.KEY, "Yea", 102)
+        self.assertEqual(total, 103)
+        self.assertIn("replaces the record's printed 102", note)
+
+    def test_a_reprinted_body_is_left_alone(self):
+        total, note = pn.ReviewedDivisions.load("qc").total(self.KEY, "Yea", 103)
+        self.assertEqual(total, 103)
+        self.assertIn("not used", note)
+
+
+class GroupPositionTests(unittest.TestCase):
+    """10 December 2021, vote no. 185 (Bill 5): the annex prints all 116
+    under POUR; the Journal records PLQ, QS and PQ contre (group vote)."""
+
+    KEY = "qc-42-2-2021-12-10-185"
+
+    class Stub:
+        def resolve(self, name, date, legislature=None, document=None, lazy=True):
+            return "k" + name, "stub"
+
+    def annex(self, extra_plq=0):
+        caq = ["M{0} (CAQ)".format(i) for i in range(72)] + ["Ouellette (IND)"]
+        opp = ["P{0} (PLQ)".format(i) for i in range(27 + extra_plq)] + \
+              ["Q{0} (QS)".format(i) for i in range(10)] + ["R{0} (PQ)".format(i) for i in range(6)]
+        names = caq + opp
+        return {"heading": "Sur la motion de M. Girard", "labels": {"Yea": names}, "counts": {"Yea": len(names)}}
+
+    def body(self):
+        return {"number": "185", "totals": {"Yea": 73, "Nay": 43, "Abstain": 0}}
+
+    def test_the_groups_the_journal_records_against_are_moved(self):
+        votes, ok, note, _ = qc.resolve_division(self.body(), self.annex(), self.Stub(), "2021-12-10", 42,
+                                                 reviewed=pn.ReviewedDivisions.load("qc"), division_key=self.KEY)
+        self.assertTrue(ok, note)
+        nay = [v["raw_label"] for v in votes if v["position"] == "Nay"]
+        self.assertEqual(len(nay), 43)
+        self.assertNotIn("Ouellette (IND)", nay)
+        self.assertIn("PLQ/PQ/QS as Nay", note)
+
+    def test_nothing_moves_when_the_count_differs(self):
+        votes, ok, note, _ = qc.resolve_division(self.body(), self.annex(extra_plq=1), self.Stub(), "2021-12-10",
+                                                 42, reviewed=pn.ReviewedDivisions.load("qc"),
+                                                 division_key=self.KEY)
+        self.assertFalse(ok)
+        self.assertIn("reviewed group position not used", note)
+        self.assertFalse([v for v in votes if v["position"] == "Nay"])

@@ -1,14 +1,8 @@
 name: Hungary weekly
 on:
-  schedule:
-    # Wednesday 03:00 UTC, retry 05:00 UTC (10 October 2026). Phase 0 reads
-    # the Magyar Közlöny, which publishes most weekdays; the Országgyűlés
-    # sits on Mondays and Tuesdays, so Wednesday morning also leaves room for
-    # phase 1's votes. Clear of every other workflow's cron: Wednesday holds
-    # 05:30 (coverage), 07:00, 10:00, 12:00, 18:00, 21:00 and 23:00 only;
-    # Saturday is full.
-    - cron: "0 3 * * 3"
-    - cron: "0 5 * * 3"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh hu-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:
@@ -83,18 +77,27 @@ jobs:
     # 150 issues, ten minutes at one request every 2 s), cut at 30 minutes by
     # the collector's own budget and resumed by the next run
     # (docs/hungary-scope.md). Later weeks read the week's new issues.
-    timeout-minutes: 45
+    # Since 20 October 2026 the W-API step (tools/hu_rollcalls.py, at most 20
+    # minutes) and the amendment text (5) follow the gazette (30 at most, only
+    # on its first run): on GitHub collector_budget.sh prints each cap whole.
+    # The W-API step also reads each member's kepviselo record (every term
+    # since 1990, 20 October 2026; at most 7 of its 20 minutes, the first run).
+    timeout-minutes: 75
     env:
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml
+        # pypdf: the amendment PDFs (src/amendtext_hu.py, src/prov_fetch.pdf_text).
+        run: pip install pyyaml pypdf
       - name: Fetch the store
         id: fetch
         env:
@@ -103,8 +106,11 @@ jobs:
       - name: Fetch the raw archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
-      - name: Magyar Közlöny contents and the Hungarian edition; publish
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
+      - name: Magyar Közlöny contents, the W-API's votes and papers, and the Hungarian edition; publish
         # jobs/hu-weekly.sh is shared with the Mac Mini runner. It publishes
         # the raw archive and then the store itself (tools/raw_state.py,
         # then tools/db_state.py), only when the collector finished, gaps
@@ -116,6 +122,11 @@ jobs:
           # The edition DMs Chris alone (src/country_edition.py forces his id).
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_DM_USER_ID: U05LJP0BT61
+          # The Országgyűlés's W-API access code (tools/hu_rollcalls.py), never
+          # printed: src/hu_wapi.py redacts it from every message and archive.
+          # GitHub's runners are not covered by the Office's IP exception, so a
+          # CAPTCHA here is a gap and the gazette is still published.
+          HU_WAPI_TOKEN: ${{ secrets.HU_WAPI_TOKEN }}
         run: bash jobs/hu-weekly.sh | tee /tmp/hu-weekly.log
       - name: Health summary
         if: always()
@@ -123,7 +134,7 @@ jobs:
           {
             echo "## Hungary weekly"
             echo '```'
-            grep -hE "hu-gazette:|store:|\[gap\]" /tmp/hu-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
+            grep -hE "hu-gazette:|hu-rollcalls:|store:|\[gap\]" /tmp/hu-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/hu-weekly.log 2>/dev/null \
                       || true; } | awk '{s+=$1} END {print s+0}')

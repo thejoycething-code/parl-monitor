@@ -615,9 +615,8 @@ HEARTBEAT = "FR Senat"
 def stamp(conn, today):
     """The step's own heartbeat (tools/coverage.py AWAITING_FIRST_RUN): the
     weekly it belongs to had its heartbeat before this step's tables existed."""
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/fr_senat.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/fr_senat.py")
     conn.commit()
 
 

@@ -162,6 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Subject: WATCHED `00502-2026-2031-CD`, no link, areas 1 (abortion), 9 (marriage and family).
 - Topic runner-up: Family & Education.
 - Watchlist note: Amends Ley 32671, which made June the Month of Life and the Family, to fix a Day of the Family. Nothing in the title is a safe term: 'familia' alone would match every family-farming and police-family bill.
+- Session judge: This only fixes a commemorative Day of the Family within Peru's Month of Life and the Family. A symbolic, friendly measure with no policy change, so background only.
 - Key dates: introduced 2026-10-02; last recorded event 2026-10-02; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `00502-2026-2031-CD` = with is a DRAFT (Amends Ley 32671, which made June the Month of Life and the Family, to fix a Day of the Family. Nothing in the title is a safe term: 'familia' alone would ma...). Confirm with `python3 tools/country_5ca.py --cc pe --confirm-direction 00502-2026-2031-CD --by NAME`; the ask, the storytelling line and the campaign name wait for it.
@@ -173,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

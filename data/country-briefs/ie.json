@@ -1,0 +1,66 @@
+{
+ "ie-artificial-intelligence-companion-services-prote-2026-93": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "89160f35272f713ef52f0727b962073c405ed0301ff612a4c548c69381f69877",
+  "generated": "2026-10-21",
+  "key": "2026/93",
+  "ready": false,
+  "sha": "0ea77064d61fafba51e4b75353542d598b57cad677167a9e43fa61133eda1067",
+  "title": "Artificial Intelligence Companion Services (Protection of Children) Bill 2026"
+ },
+ "ie-harassment-harmful-communications-and-related-of-2026-13": {
+  "changelog": [
+   "2026-10-30 tools/country_briefs.py drafted every cell",
+   "2026-11-06 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "34e19be43fa6124f28eb87a77a15d50353b70d1390686b4d517690e500735b11",
+  "generated": "2026-10-30",
+  "key": "2026/13",
+  "ready": false,
+  "sha": "4a187c51e0314501d98cc9502685344ad685e4d3266d8f2c463a2b7a2dc32979",
+  "title": "Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026"
+ },
+ "ie-media-regulation-bill-2026-2026-19": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-30 tools/country_briefs.py refreshed by the builder",
+   "2026-11-06 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "3fbc19cd99a3f68f8a11f01f749d7d8c65457f6bff37a52e0b57335c03a0df21",
+  "generated": "2026-10-21",
+  "key": "2026/19",
+  "ready": false,
+  "sha": "804e3940cda34c559d8ebfbbfb8c241113ff8d967b550a7067977b44c281d500",
+  "title": "Media Regulation Bill 2026"
+ },
+ "ie-non-binary-and-intersex-recognition-bill-2026-2026-92": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-30 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "0b3398f24982b2dfeadb364efa7c53fa3b01678b79ef601719abb1918d773bef",
+  "generated": "2026-10-21",
+  "key": "2026/92",
+  "ready": false,
+  "sha": "330e51212e4ea8d75ae52bf82ba7fd4b2c408ac63ac52b14c278edd90abd0354",
+  "title": "Non-Binary and Intersex Recognition Bill 2026"
+ },
+ "ie-strategic-lawsuits-against-public-participation-2026-76": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-30 tools/country_briefs.py refreshed by the builder",
+   "2026-11-06 tools/country_briefs.py refreshed by the builder",
+   "2026-11-13 tools/country_briefs.py refreshed by the builder",
+   "2026-11-20 tools/country_briefs.py refreshed by the builder"
+  ],
+  "content": "dcd02e659a2510ae1370539dff6db5667daba7419da37514eefaf76291450dcb",
+  "generated": "2026-10-21",
+  "key": "2026/76",
+  "ready": false,
+  "sha": "4c4250c0e5db8edb8ec548a5d6896f5d91d177072ba1302058376e6369d1b88d",
+  "title": "Strategic Lawsuits against Public Participation Bill 2026"
+ }
+}

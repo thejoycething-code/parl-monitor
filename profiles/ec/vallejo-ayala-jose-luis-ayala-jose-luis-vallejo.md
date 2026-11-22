@@ -1,19 +1,20 @@
 # VALLEJO AYALA JOSÉ LUIS
 
-Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Ecuador members](index.md).
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `AYALA JOSE LUIS VALLEJO`
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “NO” 1, “SI” 1.
-By area (every vote): marriage and family: “SI” 1; prostitution and trafficking: “NO” 1.
+Recorded positions (3): “SI” 2, “NO” 1.
+By area (every vote): marriage and family: “SI” 1; prostitution and trafficking: “NO” 1, “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: to approve the text “Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | NO | not known (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 

@@ -543,3 +543,15 @@ so that a failure is a gap and not a lost week. The order is
 - CanLII key for provincial appeal courts?
 - Should witness testimony feed any reader-facing index, or stay collected
   only?
+
+## Senators' declarations and the Scrutiny of Regulations committee (20 October 2026, branch `gaps-anglo`)
+
+- The Senate Ethics Officer's public disclosure summaries
+  (seo-cse.sencanada.ca): `src/member_registers.py`, source
+  `ca-senate-disclosure`, the family members' section never read, scans not
+  read.
+- REGS minutes (parl.ca) name each file by SOR/SI number with the
+  committee's decision: a 'committee' step in
+  `src/secondary_leg_sources/ca.py`.
+- Written-question response text: still no legitimate route (token-gated).
+  Details: docs/country-parity-handover.md, last section.

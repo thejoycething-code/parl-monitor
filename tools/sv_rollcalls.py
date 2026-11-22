@@ -241,8 +241,8 @@ def dictamen_key(legislature, comision_id, numero):
     return "{0}/{1}/{2}".format(legislature, comision_id, numero)
 
 
-def pieza_key(legislature, session, orden):
-    return "{0}/{1}/{2}A".format(legislature, session, orden)
+def pieza_key(legislature, sitting, orden):
+    return "{0}/{1}/{2}A".format(legislature, sitting, orden)
 
 
 # --- the vote PDF --------------------------------------------------------------------
@@ -685,6 +685,8 @@ def pull_days(conn, client, today, legislature, tax=None, log=print, budget=None
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "session archive {0}: {1}".format(day, str(exc)[:200]))
             log("  [gap] session archive {0}: {1}".format(day, str(exc)[:120]))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             gaps += 1
             continue
         sessions = payload.get("sesiones") or []
@@ -717,6 +719,7 @@ def pull_days(conn, client, today, legislature, tax=None, log=print, budget=None
                     archivos = more.get("archivos")
                 except (FetchError, ValueError) as exc:
                     _gap(conn, today, "session files {0}: {1}".format(s.get("codigo"), str(exc)[:200]))
+                    conn.commit()
                     gaps += 1
                     continue
             leg = s.get("legislatura") or legislature
@@ -728,6 +731,7 @@ def pull_days(conn, client, today, legislature, tax=None, log=print, budget=None
             for p in piezas:
                 if p["orden"] is not None:
                     store_pieza(conn, leg, _int(s.get("sesion")), skey, p, tax, today)
+            conn.commit()
         conn.execute("INSERT INTO sv_vote_days (day, legislature, sessions, archived, fetched_at) "
                      "VALUES (?,?,?,1,?) ON CONFLICT(day) DO UPDATE SET sessions=excluded.sessions, "
                      "archived=1, fetched_at=excluded.fetched_at", (day, legislature, len(sessions), today))

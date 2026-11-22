@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu
 
-> **NOT READY: awaiting sign-off. CitizenGO's position on this bill has not been confirmed by a named person yet. Readings of its votes awaiting confirmation: 44. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. CitizenGO's position on this bill has not been confirmed by a named person yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-11 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -35,13 +35,13 @@ Family & Education
 
 What: Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sejm. Where it stands: Rozpatrywanie na forum Sejmu wniosku Prezydenta (last recorded event: 2026-09-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 217 with us, 242 against, 1 undecided or with no record (Sejm). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (10/2111)
 - Who: [CAMPAIGNER: who brought it]; Sejm
 - Stage: Rozpatrywanie na forum Sejmu wniosku Prezydenta (2026-09-17)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sejm: KO 156, PiS 147, RozwojPlus 40, PSL-TD 32, Lewica 21, Konfederacja 16, Centrum 15, Polska2050 15, niez. 7, Demokracja 4, Razem 4, Konfederacja_KP 3.
+- 5CA summary: 217 with us, 242 against, 1 undecided or with no record (Sejm).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Sejm (posłowie).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 18; allies (++): 200; firm opponents (--): 242, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Sejm (posłowie).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Sejm: KO 156, PiS 147, RozwojPlus 40, PSL-TD 32, Lewica 21, Konfederacja 16, Centrum 15, Polska2050 15, niez. 7, Demokracja 4, Razem 4, Konfederacja_KP 3.
+1. **Vote arithmetic:** 217 with us, 242 against, 1 undecided or with no record (Sejm).
 2. **Earlier votes:** 2026-05-29 'poprawka 63' (Za 230, Przeciw 199); 2026-05-29 'poprawka 64' (Za 229, Przeciw 201); 2026-09-17 'głosowanie nad ponownym uchwaleniem ustawy' (Za 232, Przeciw 200)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -152,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-5CA awaiting sign-off. Readings of this bill's votes waiting for a named person: 44. Nobody is placed and no target is set until they are confirmed.
+Five Column Analysis (Sejm): ++ x200  + x17  0 x1  - x0  -- x242. Targets (Y): 18. The sheet is beside this file: pl-rzadowy-projekt-ustawy-przepisy-wprowadzajace-us-10-2111-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,21 +168,9 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2025-12-30; last recorded event 2026-09-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `10/2111` = against is a DRAFT (Implementing act for 10/2110.). Confirm with `python3 tools/country_5ca.py --cc pl --confirm-direction 10/2111 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
-- Readings of this bill's watched or tier-1 votes: 44 on file, 0 confirmed, 44 waiting.
-  - `pl-10-51-73` 2026-02-13 wniosek o odrzucenie projektu w pierwszym czytaniu.: draft
-  - `pl-10-58-2` 2026-05-27 wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o...: draft
-  - `pl-10-58-100` 2026-05-29 poprawka 66: draft
-  - `pl-10-58-101` 2026-05-29 poprawka 67: draft
-  - `pl-10-58-102` 2026-05-29 poprawka 68: draft
-  - `pl-10-58-103` 2026-05-29 głosowanie nad całością projektu.: draft
-  - `pl-10-58-63` 2026-05-29 wniosek o odrzucenie w całości projektu.: draft
-  - `pl-10-58-64` 2026-05-29 poprawki nr 1, 38 oraz 44-46: draft
-  - `pl-10-58-65` 2026-05-29 poprawka 2: draft
-  - `pl-10-58-66` 2026-05-29 poprawka nr 3, wniosek mniejszości nr 1: draft
-  - `pl-10-58-67` 2026-05-29 poprawka nr 4, wniosek mniejszości nr 2: draft
-  - `pl-10-58-68` 2026-05-29 poprawka nr 5, wniosek mniejszości nr 3: draft
-  - and 32 more
+- Readings of this bill's watched or tier-1 votes: 44 on file, 44 confirmed, 0 waiting.
 - Confirm in docs/5ca-pl-readings.md (tick, then `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME`).
+- 5CA: sejm marriage and family, from CONFIRMED readings only. Readings for area 9: 72 signed, 2 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (44), newest last:
   - 2026-05-29 sejm 'poprawka 60' Za 229, Przeciw 197
   - 2026-05-29 sejm 'poprawka 61' Za 231, Przeciw 199
@@ -197,3 +186,6 @@ Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-18 tools/country_briefs.py refreshed by the builder
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-25 tools/country_briefs.py refreshed by the builder
+- 2026-11-01 tools/country_briefs.py refreshed by the builder

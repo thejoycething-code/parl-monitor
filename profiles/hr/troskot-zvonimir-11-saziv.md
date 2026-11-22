@@ -1,6 +1,6 @@
 # Troskot, Zvonimir
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** Most; as listed, not party at the vote, X6
 - **Constituency or region:** VII. izborna jedinica
@@ -9,11 +9,16 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
+- **Terms in the source:** saziv 10, Most; saziv 11, Most (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 26 September 2024 to 25 September 2026 (the Sabor's transcripts, seen in debate 85 time(s))
+- MOST: 16 May 2024 to 11 November 2026 (the Sabor's transcripts, seen in debate 100 time(s))
 
 ## Votes on our ground (9)
 
@@ -32,7 +37,14 @@ Every vote:
 | 14 Mar 2025 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2023. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2023-godinu-podnositeljica?t=152680&tid=213318) | parental rights and education, tier 2 |
 | 14 Mar 2025 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2023. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2023-godinu?t=152678&tid=213317) | sex-based rights, tier 2 |
 | 11 Oct 2024 | abstained | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) | free speech and civil liberties, tier 1 |
-| 21 Jun 2024 | against | Most (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
+| 21 Jun 2024 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
+
+## Committees and groups (31)
+
+- **Committees:** Odbor za financije i državni proračun (Članovi); Odbor za gospodarstvo (Članovi); Odbor za Hrvate izvan Republike Hrvatske (Potpredsjednik); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za obranu (Članovi); Odbor za pravosuđe (Predsjednik).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Azerbajdžan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Brazil (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Čile (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Egipat (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Filipini (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Gruzija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indonezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Iran (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kazahstan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kirgistan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kolumbija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mongolija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Peru (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Tadžikistan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Turkmenistan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Uzbekistan (Članovi).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

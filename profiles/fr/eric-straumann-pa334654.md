@@ -1,0 +1,60 @@
+# Éric Straumann
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA334654`
+
+## Length of service
+
+- **Last period ended:** 28 July 2020
+- **Periods:** 20 June 2007 to 28 July 2020 (Assemblée nationale; legislature 13, 14, 15)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 28 July 2020).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UMP (first 3 February 2013, last 17 March 2015); LES-REP (first 26 January 2016, last 5 April 2016); LR (first 4 July 2017, last 15 July 2020).
+
+## Votes on our ground (15)
+
+Recorded positions (15): “pour” 8, “contre” 5, “abstention” 2.
+By area (every vote): assisted dying: “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “abstention” 1; surrogacy and embryology: “pour” 5, “contre” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 13 May 2020 | contre | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 28 Jan 2020 | pour | LR (at the vote) | [la proposition de résolution relative à la prise en compte des droits de l'enfant dans les travaux de l'Assemblée nationale (art. 34-1 de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2422) | parental rights and education, tier 2 |
+| 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
+| 15 Oct 2019 | contre | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'article 29 A du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2138) · their vote meant: to adopt article 29 of the text “l'article 29 A du projet de loi relatif à la bioéthique (première lecture).” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2137) · their vote meant: to adopt amendment 1355 to the text “l'amendement n° 1355 de M. Philippe Vigier à l'article 29 A du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2334 de M. Gérard après l'article 21 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2136) · their vote meant: to adopt amendment 2334 to the text “l'amendement n° 2334 de M. Gérard après l'article 21 du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 8 Oct 2019 | contre | LR (at the vote) | [l'amendement n° 2427 de Mme Obono et l'amendement identique suivant après l'article 21 du projet de loi relatif à la bioéthique (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2135) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 7 Oct 2019 | contre | LR (at the vote) | [l'amendement n° 1812 de M. Saulignac après l'article 19 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2129) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 7 Oct 2019 | contre | LR (at the vote) | [l'amendement n° 781 de M. Berta et les amendements identiques suivants après l'article 19 du projet de loi relatif à la bioéthique (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2128) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 2 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2322 de M. Lachaud à l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2106) · their vote meant: to adopt amendment 2322 to the text “l'amendement n° 2322 de M. Lachaud à l'article 3 du projet de loi relatif à la bioéthique…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 1 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2580 de M. Brindeau à l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2104) · their vote meant: to adopt amendment 2580 to the text “l'amendement n° 2580 de M. Brindeau à l'article 3 du projet de loi relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 17 Mar 2015 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
+| 3 Feb 2013 | abstention | UMP (at the vote) | [le sous-amendement n° 5369 rectifié de Mme Schmid à l'amendement n° 5039 de Mme Narassiguin après l'article 1er du projet de loi portant ou…](https://www.assemblee-nationale.fr/dyn/14/scrutins/121) | marriage and family, tier 1 |
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Nov 2012 | [Versement des allocations familiales et de l'allocation de rentrée scolaire au service d'aide à l'enfance lorsque l'enfant a été confié à c…](https://www.assemblee-nationale.fr/dyn/14/dossiers/allocations_service_aide_enfance) | DLR5L14N29248 | first author (initiator of the dossier) | marriage and family |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

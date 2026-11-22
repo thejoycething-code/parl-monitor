@@ -1,0 +1,38 @@
+# Tim McLeod
+
+Saskatchewan, Legislative Assembly of Saskatchewan. From the parliamentary monitor's store; positions are as the record gives them. Index: [Saskatchewan members](index.md).
+
+- **Party:** SP; latest seen in the member list
+- **Constituency:** Moose Jaw North
+- **Status:** sitting, on the legislature's current list
+- **Role:** Member of the Legislative Assembly (MLA)
+- **Source id:** `tim-mcleod`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 29th Legislature: SP, Moose Jaw North; 30 November 2020 to 16 May 2024 (hansard-cover)
+- 30th Legislature: SP, Moose Jaw North; 25 November 2024 to 10 November 2026 (hansard-cover)
+
+## 5CA placement
+
+- Parental rights education (Saskatchewan): **++**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- From the provincial sheets (data/5ca/prov-5ca-sk-*.csv, tools/prov_5ca.py).
+
+## Votes on our ground (10)
+
+Recorded positions (10): “Yea” 8, “Nay” 2. Only divisions whose printed totals match the names read are shown.
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Third Reading (it was agreed to, 40-12)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231020Minutes.pdf) | parental rights education |
+| 19 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was agreed to, 32-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was agreed to, 32-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was agreed to, 32-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Nay | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was negatived, 11-33)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Nay | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was negatived, 11-33)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was agreed to, 33-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was agreed to, 33-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Committee of the Whole (it was agreed to, 32-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
+| 19 October 2023 | Yea | SP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Second Reading (it was agreed to, 37-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |

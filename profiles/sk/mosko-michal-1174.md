@@ -1,6 +1,6 @@
 # Moško, Michal
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Trenčiansky
@@ -12,14 +12,19 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 9, HLAS – sociálna demokracia (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HLAS - SD (first 8 December 2023, last 27 February 2024).
+- Recorded at votes in the store: HLAS - SD (first 14 November 2023, last 28 February 2024).
 
 ## Votes on our ground (436)
 
 Recorded positions (436): “P (proti)” 416, “Z (za)” 15, “? (zdržal sa)” 3, “0 (neprítomný)” 2.
 By area (every vote): sex-based rights: “? (zdržal sa)” 1; parental rights and education: “? (zdržal sa)” 1; religious freedom: “P (proti)” 14, “Z (za)” 4, “0 (neprítomný)” 1; marriage and family: “P (proti)” 402, “Z (za)” 11, “? (zdržal sa)” 2, “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 431 vote(s): with their party's majority 431, against it 0.
 
 The latest 20:
 

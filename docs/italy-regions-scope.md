@@ -1,5 +1,8 @@
 # Italy's regional councils (IT3): scope and first build
 
+28 October 2026: Lazio and Toscana are built too (section "Lazio and
+Toscana" below), so six councils are read.
+
 12 October 2026, branch `regions-it`. Live-probed from the laptop (UK) with
 `src/http.py`'s user agent (`CitizenGO-ParlMonitor/1.0 (contact:
 cjoyce@citizengo.net)`), unreachable hosts retried from the Mac Mini (also
@@ -50,14 +53,14 @@ and then by source quality.
 | # | Council | Pop. | Source(s) | Format | robots.txt | UK | Status |
 |---|---|---|---|---|---|---|---|
 | 1 | **Lombardia** | 10.0 | dati.lombardia.it "CRL - Elenco PDL" (8muw-8v6p), Socrata SODA; also members, groups, laws | JSON API | Crawl-delay 1; API paths allowed | yes | **BUILT** |
-| 2 | Lazio | 5.7 | consiglio.regione.lazio.it (`?vw=` PHP views) | HTML | disallows the Aula agendas and reports binaries and `?vw=elencolavoriaula` | yes | Not built: no bill list found outside the disallowed views in this pass; a later pass should look for a `?vw=` bill list |
+| 2 | **Lazio** | 5.7 | atticrl.regione.lazio.it ("Atti consiliari", linked from the council's menu), public JSON API | JSON API | atticrl disallows only account, logs, users, management and api-docs paths | yes | **BUILT 28 October 2026** (below) |
 | 3 | **Campania** | 5.6 | cr.campania.it/leggi-progetti/proposte (Drupal view, newest first, 10 a page); RSS is news only | HTML | allows | yes | **BUILT** (no status in the list) |
 | 4 | Sicilia (ARS) | 4.8 | dati.ars.sicilia.it "Disegni di Legge" search | HTML form | the search backend `/icaro/` is **disallowed** | yes | Blocked by robots.txt. The Aula sitting pages on www.ars.sicilia.it are allowed (an agenda, later) |
 | 5 | Veneto | 4.85 | consiglioveneto.it | | robots.txt itself refused | **403 Access Denied** (Akamai), laptop and Mini | Blocked: a bot refusal is never worked around |
 | 6 | Emilia-Romagna | 4.45 | assemblea.emr.it (Plone/Volto); Demetra laws DB | HTML/JS | disallows `/search` and `/@@search` | yes | Not built: the acts database was not found without the disallowed search; worth a look at the site's REST API with the council's agreement |
 | 7 | Piemonte | 4.25 | cr.piemonte.it; Arianna laws CSV (smartdatanet.it) | | not readable | timed out from the laptop; answered once from the Mini, then nothing | Unreachable |
 | 8 | Puglia | 3.9 | consiglio.puglia.it | | **`User-agent: *` / `Disallow: /`** | yes | Blocked by robots.txt |
-| 9 | Toscana | 3.65 | consiglio.regione.toscana.it (ASP.NET `default.aspx?nome=...` banca dati) | HTML forms | not read (timed out first, answered on retry) | slow | Not built. High relevance: Toscana's 2025 regional assisted-dying law (l.r. 16/2025). A later pass on its banca dati |
+| 9 | **Toscana** | 3.65 | iterlegis.consiglio.regione.toscana.it ("Iter legis", linked from the council's "Leggi atti documenti"), public JSON API | JSON API | iterlegis disallows only account, audits, logs, users, management and api-docs paths; the council site has none (404) | yes | **BUILT 28 October 2026** (below). High relevance: Toscana's 2025 regional assisted-dying law (l.r. 16/2025, legislature XI, before this reader's window) |
 | 10 | Calabria | 1.84 | consiglioregionale.calabria.it/portale/BancheDati/PL (bill search forms), OpenData CSVs (members, organs) | HTML forms, CSV | allows these paths | yes | Not built: forms; feasible later (members CSV now) |
 | 11 | Sardegna | 1.57 | consiglio.regione.sardegna.it (CNAME consregsardegna.it) | | | timed out (www host NXDOMAIN) | Unreachable |
 | 12 | Liguria | 1.5 | the council's pages inside regione.liguria.it (Joomla), atom/rss of the council's home page | HTML, feed of news | no robots.txt (404) | yes | Not built: the feed is news; the acts pages were not reduced to a list |
@@ -123,6 +126,63 @@ publish members as open data; not read in Phase 1.
 Measured on 12 October 2026, first full run into a scratch store: 958 acts,
 22 on our ground (Lombardia 4 of 254, Campania 2 of 69, Marche 4 of 72,
 Trento 12 of 563), about 40 seconds.
+
+## Lazio and Toscana (built 28 October 2026)
+
+Chris, 28 October 2026 (the decision `next-councils-order` in
+config/decisions-it.yaml): "Lazio, then Toscana". Probed from Chris's laptop
+the same day (38 requests through `GuardedClient`, our UA; the cloud
+container cannot reach either host). The raw probe pages were trimmed into
+`tests/fixtures/it_regions/lazio_*.json` and `toscana_*.json`.
+
+Neither council's own site lists its bills: both link out to a JHipster app
+with a public JSON API. No search form, POST or postback is involved.
+
+- **Lazio, `laz`** (atticrl.regione.lazio.it). `GET /api/public/legislaturas/incorso`
+  gives the legislature in course (XII is id 5). Then, for each of
+  `propostedilegge` (proposte di legge, tipoAtto 1, and di deliberazione
+  consiliare, tipoAtto 2), `mozionis`, `risoluzionis`, `odgs` and `odg-grs`
+  (ordini del giorno collegati to a bill), its `/count` and the pages
+  (`legislaturaId.in=5&page=N&size=100&sort=id,desc`) until the count is
+  read. Size 100 is honoured. XII on 28 October 2026: 304 PL, 66 PDC, 407
+  mozioni, 3 risoluzioni, 11 ordini del giorno, 367 collegati: about 1,160
+  acts in about 21 requests. Keys `laz/XII/pl-304`, `pdc-66`, `moz-407`,
+  `ris-3`, `odg-11`, `odggr-367`. Status: the council's "In corso" /
+  "Concluso" with the outcome (`approvata`, `ritirata`) and the law
+  (`l.r. 18/2026`); dated by the outcome, withdrawal, approval or law date,
+  so a conclusion is a stage move on the source's own date. The API has no
+  committee stages. A record whose `statoAtto` is not PUBBLICATO is dropped
+  (the app shows only those). There is no per-act page: the link is the act's
+  PDF where it has one, else the app's list for its kind.
+- **Toscana, `tos`** (iterlegis.consiglio.regione.toscana.it).
+  `GET /api/public/attos?page=N&size=100&sort=id,desc&type=T&legislaturaSearch=12`
+  for each of PDL, PDLS, PDLP, MOZIONE, PDRIS, ODG and PDD, until a short
+  page. XII on 28 October 2026: 55 PDL, 1 PDLS, 1 PDLP, 246 mozioni, 24
+  proposte di risoluzione, 761 ordini del giorno (numbering restarts each
+  legislature) and 121 proposte di deliberazione: about 1,210 acts in about
+  17 requests of up to 1 MB each. Keys `tos/XII/pdl-55`, `mozione-243`,
+  `pdris-23`, `odg-774`. The current state (`statoCorrente`: Presentato,
+  Commissione, Aula, Approvato, Respinto, Ritirato, Decaduto, Inammissibile)
+  is dated by the source. The label comes from the title's own head
+  ("Mozione n. 243 - ...", stripped from the title). Link:
+  `https://iterlegis.consiglio.regione.toscana.it/#/atto/<id>` (the app's
+  public `atto-view` state; AngularJS 1.5, so `#/`, not `#!/`). On 28
+  October the app itself rendered a blank page for an anonymous visitor
+  (its `/api/account` answered 500), the home page too, so the link may show
+  nothing until the council fixes it.
+- **Personal data (Toscana).** Iter legis serves each proponent's email,
+  phone, PEC, address and codice fiscale, and staff accounts in the state
+  history. None is stored or archived: the reader fetches with
+  `archive=False` and archives `tos_slim()`'s copy (names, role, group,
+  states and dates). `tests/test_it_regions.py` checks it.
+- Not read yet: Lazio's interpellanze, interrogazioni and nomine (in the
+  app's bundle, not probed). Toscana's written answers (`RISPOSTA_SCRITTA`),
+  `PDR`, the act documents (`/api/public/documenti/...`) and the sittings
+  (`/api/public/sedute`). Neither API carries a roll call.
+- A term the new titles suggest (APPLIED 6 November 2026, Chris: "Yes"):
+  Toscana's mozione 243 'Istituzione della "Culla per la Vita"' does not
+  match, because area 1 tier 2 has only the plural "culle per la vita". The
+  singular "culla per la vita" would catch it.
 
 ## Terms the regional titles suggest (APPLIED 12 October 2026, taxonomy-it v0.3)
 

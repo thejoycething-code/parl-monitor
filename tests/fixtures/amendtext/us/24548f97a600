@@ -1,0 +1,29 @@
+{
+    "pagination": {
+        "count": 1
+    },
+    "request": {
+        "amendmentNumber": "2307",
+        "amendmentType": "samdt",
+        "amendmentUrl": "https://api.congress.gov/v3/amendment/119/samdt/2307?format=json",
+        "congress": "119",
+        "contentType": "application/json",
+        "format": "json"
+    },
+    "textVersions": [
+        {
+            "date": "2025-06-05T04:00:00Z",
+            "formats": [
+                {
+                    "type": "PDF",
+                    "url": "https://www.congress.gov/119/crec/2025/06/05/171/96/CREC-2025-06-05-pt1-PgS3259-5.pdf"
+                },
+                {
+                    "type": "HTML",
+                    "url": "https://www.congress.gov/119/crec/2025/06/05/171/96/modified/CREC-2025-06-05-pt1-PgS3259-5.htm"
+                }
+            ],
+            "type": "Submitted"
+        }
+    ]
+}

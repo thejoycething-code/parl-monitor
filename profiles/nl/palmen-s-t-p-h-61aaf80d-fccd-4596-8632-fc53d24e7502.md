@@ -1,46 +1,63 @@
 # Palmen, S.T.P.H.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
-- **Party:** NSC; latest seen in the member list (the group used for derived positions)
+- **Party:** NSC; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `61aaf80d-fccd-4596-8632-fc53d24e7502`
 
 ## Length of service
 
-- Not in the service source read (nl-fractiezetels, 11 October 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
+- **Last period ended:** 11 December 2024
+- **Periods:** 6 December 2023 to 11 December 2024 (Tweede Kamer; Nieuw Sociaal Contract)
+- **What the source covers:** every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977). Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (269)
+Group spells, as the source dates them: Nieuw Sociaal Contract (6 December 2023 to 11 December 2024).
+
+## 5CA placement
+
+- abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-04-16; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-21; weak (automatic verdict, not signed off)).
+- gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-11-26; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-05; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
+
+## Votes on our ground (102)
 
 Recorded positions (1): “Voor” 1.
-DERIVED positions (268, from the group's vote, X5; not recorded per member): “Voor” 176, “Tegen” 92.
-By area (every vote): abortion: “Voor” 13, “Tegen” 11; assisted dying: “Voor” 22, “Tegen” 5; gender medicine and children: “Voor” 5, “Tegen” 4; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 31, “Tegen” 15; parental rights and education: “Voor” 15, “Tegen” 7; free speech and civil liberties: “Voor” 23, “Tegen” 14; religious freedom: “Voor” 18, “Tegen” 13; marriage and family: “Voor” 9, “Tegen” 8; surrogacy and embryology: “Tegen” 3, “Voor” 3; prostitution and trafficking: “Voor” 41, “Tegen” 17; organ donation: “Voor” 7.
+DERIVED positions (101, from the group's vote, X5; not recorded per member): “Voor” 66, “Tegen” 35.
+By area (every vote): abortion: “Tegen” 3, “Voor” 3; assisted dying: “Voor” 9, “Tegen” 4; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 6; parental rights and education: “Voor” 11, “Tegen” 1; free speech and civil liberties: “Voor” 8, “Tegen” 2; religious freedom: “Voor” 8, “Tegen” 5; marriage and family: “Tegen” 3, “Voor” 2; prostitution and trafficking: “Voor” 18, “Tegen” 12.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Gewijzigde motie van het lid Stoffer c.s. over zich actief verzetten tegen pogingen om abortus als mensenrecht op te nemen in Europese verd…](https://www.tweedekamer.nl/zoeken?qry=2025Z18595) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Stoffer c.s. over zich actief verzetten tegen…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van de leden Buijsse en Rajkowski over sociale media aan de Digital Services Act houden](https://www.tweedekamer.nl/zoeken?qry=2025Z18557) · their vote meant: to adopt the motion “Motie: Motie van de leden Buijsse en Rajkowski over sociale media aan de Digital Services…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 2 Oct 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Ergin over de Wet gedeeltelijk verbod gezichtsbedekkende kleding intrekken](https://www.tweedekamer.nl/zoeken?qry=2025Z18555) | religious freedom, tier 2 |
-| 2 Oct 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Ergin over platforms met daarop moslimhaat sancties opleggen indien niet adequaat wordt ingegrepen](https://www.tweedekamer.nl/zoeken?qry=2025Z18554) | religious freedom, tier 2 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Ergin over een landelijk actieplan tegen moslimhaat](https://www.tweedekamer.nl/zoeken?qry=2025Z18553) | religious freedom, tier 2 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van de leden Patijn en Saris over onderzoeken hoe een minimumbedrag opgenomen kan worden in het ouderschaps- en geboorteverlof](https://www.tweedekamer.nl/zoeken?qry=2025Z18527) | marriage and family, tier 2 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Becker over het aantal tewerkstellingsvergunningen voor imams van buiten Nederland terugdringen](https://www.tweedekamer.nl/zoeken?qry=2025Z18504) | religious freedom, tier 2 |
-| 2 Oct 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid El Abassi over een nationaal actieplan tegen moskeediscriminatie en haatincidenten](https://www.tweedekamer.nl/zoeken?qry=2025Z18490) | religious freedom, tier 2 |
-| 2 Oct 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Dobbe over een vergoeding voor de abortuszorg van niet Wlz-gerechtigde vrouwen](https://www.tweedekamer.nl/zoeken?qry=2025Z18394) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Stultiens over de academische vrijheid beter in de wet borgen](https://www.tweedekamer.nl/zoeken?qry=2025Z18358) · their vote meant: to adopt the motion “Motie: Motie van het lid Stultiens over de academische vrijheid beter in de wet borgen” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Diederik van Dijk c.s. over aansluiten bij het initiatief om leeftijdsgrenzen en verplichte leeftijdsverificatie op alle…](https://www.tweedekamer.nl/zoeken?qry=2025Z18237) | parental rights and education, tier 2 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van de leden Ceder en Six Dijkstra over een interdepartementale taskforce leeftijdsverificatie oprichten](https://www.tweedekamer.nl/zoeken?qry=2025Z18232) | parental rights and education, tier 2 |
-| 2 Oct 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Ceder over landen met de doodstraf voor godslastering of afvalligheid weren uit de VN-Mensenrechtenraad](https://www.tweedekamer.nl/zoeken?qry=2025Z18122) · their vote meant: to adopt the motion “Motie: Motie van het lid Ceder over landen met de doodstraf voor godslastering of…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
-| 30 Sep 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Becker c.s. over een herbezinning op de rol, positionering en capaciteit van Veilig Thuis bij femicide, huiselijk geweld…](https://www.tweedekamer.nl/zoeken?qry=2025Z17622) | sex-based rights, tier 2 |
-| 30 Sep 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Wijen-Nass over in beleid rondom femicide en gendergerelateerd geweld expliciet aandacht besteden aan groepen met een ver…](https://www.tweedekamer.nl/zoeken?qry=2025Z17522) | sex-based rights, tier 2 |
-| 30 Sep 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Wijen-Nass over een aanzienlijk hogere strafmaat voor huwelijken onder dwang](https://www.tweedekamer.nl/zoeken?qry=2025Z17521) | sex-based rights, marriage and family, tier 2 |
-| 30 Sep 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Van Meijeren over onderzoeken welke motieven ten grondslag liggen aan moord- en doodslagzaken in Nederland](https://www.tweedekamer.nl/zoeken?qry=2025Z17520) · bill's areas | sex-based rights, tier 2 |
-| 30 Sep 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Diederik van Dijk over een integraal actieplan tegen seksualisering in de samenleving](https://www.tweedekamer.nl/zoeken?qry=2025Z17517) · bill's areas | sex-based rights, tier 2 |
-| 30 Sep 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van de leden Timmermans en Mutluer over aanvullende maatregelen tegen femicide](https://www.tweedekamer.nl/zoeken?qry=2025Z17516) | sex-based rights, tier 2 |
-| 30 Sep 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van de leden Timmermans en Mutluer over één bewindspersoon verantwoordelijk maken voor een aanpak van geweld tegen vrouwen](https://www.tweedekamer.nl/zoeken?qry=2025Z17515) · bill's areas | sex-based rights, tier 2 |
+| 10 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Ceder over samen met TRE verkennen op welke manier belemmeringen bij functiebehoud van kerkgebouwen kunnen worden weggeno…](https://www.tweedekamer.nl/zoeken?qry=2024Z20122) | religious freedom, tier 2 |
+| 5 Dec 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van de leden Blaauw en Wilders over geen deelname van mannen aan competities in de vrouwensport](https://www.tweedekamer.nl/zoeken?qry=2024Z20003) | sex-based rights, tier 2 |
+| 5 Dec 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Van Zanten over wettelijke verankering van de zelfstandigheid van de redacties van kleine levensbeschouwingen binnen het…](https://www.tweedekamer.nl/zoeken?qry=2024Z19964) · bill's areas | religious freedom, tier 2 |
+| 5 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Ceder over verkennen op welke manier de schermtijd voor kinderen tot 2 jaar kan worden beperkt](https://www.tweedekamer.nl/zoeken?qry=2024Z19958) | parental rights and education, tier 2 |
+| 3 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Stoffer c.s. over de subsidie voor relationele en seksuele vorming ook beschikbaar stellen zonder de verplichtingen van h…](https://www.tweedekamer.nl/zoeken?qry=2024Z19718) · their vote meant: to adopt the motion “Motie: Motie van het lid Stoffer c.s. over de subsidie voor relationele en seksuele…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 3 Dec 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Dobbe over met een plan van aanpak komen voor gelijke toegang tot noodzakelijke palliatieve zorg](https://www.tweedekamer.nl/zoeken?qry=2024Z19611) | assisted dying, tier 2 |
+| 3 Dec 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Dobbe over geen omzetplafonds meer inzetten in de palliatieve zorg](https://www.tweedekamer.nl/zoeken?qry=2024Z19610) | assisted dying, tier 2 |
+| 3 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over bezien hoe huisartsen een vergoeding kunnen krijgen voor de behandelwens- en levenseindegesprekken…](https://www.tweedekamer.nl/zoeken?qry=2024Z19609) | assisted dying, tier 2 |
+| 3 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Joseph over zorgverzekeraars verplichten om structureel de knelpunten in de beschikbaarheid en kwaliteit van palliatieve…](https://www.tweedekamer.nl/zoeken?qry=2024Z19608) | assisted dying, tier 2 |
+| 3 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Van der Plas c.s. over de NZa een analyse laten maken van de toegankelijkheid van palliatieve zorg in relatie tot budgetp…](https://www.tweedekamer.nl/zoeken?qry=2024Z19607) | assisted dying, tier 2 |
+| 3 Dec 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Slagt-Tichelman over nazorg voor nabestaanden van patiënten binnen de palliatieve zorg waar nodig structureel inbedden](https://www.tweedekamer.nl/zoeken?qry=2024Z19606) | assisted dying, tier 2 |
+| 3 Dec 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Paulusma c.s. over met een duurzame oplossing komen om hospicezorg toegankelijk te houden](https://www.tweedekamer.nl/zoeken?qry=2024Z19605) | assisted dying, tier 2 |
+| 3 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van de leden Van der Werf en Kathmann over komen tot een richtlijn voor schermtijd als bijsluiter bij de verkoop van devices](https://www.tweedekamer.nl/zoeken?qry=2024Z18050) | parental rights and education, tier 2 |
+| 3 Dec 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van de leden Kathmann en Van der Werf over één nationale richtlijn voor verantwoorde schermtijd en telefoongebruik voor verschillende…](https://www.tweedekamer.nl/zoeken?qry=2024Z18048) | parental rights and education, tier 2 |
+| 26 Nov 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Ceder c.s. over in de kabinetsvisie op sekswerk ingaan op mogelijkheden voor het tegengaan van arbeidsmigratie in het kad…](https://www.tweedekamer.nl/zoeken?qry=2024Z19146) · their vote meant: to adopt the motion “Motie: Motie van het lid Ceder c.s. over in de kabinetsvisie op sekswerk ingaan op…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 26 Nov 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Boswijk c.s. over in kaart brengen in welke gemeenten waar ondermijning en uitbuiting veelvuldig voorkomen een interventi…](https://www.tweedekamer.nl/zoeken?qry=2024Z19127) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Boswijk c.s. over in kaart brengen in welke gemeenten waar…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 26 Nov 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Emiel van Dijk over een voorstel om ngo's die als schakel binnen de mensensmokkel- en mensenhandelketen een cruciale rol…](https://www.tweedekamer.nl/zoeken?qry=2024Z19116) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 26 Nov 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Stoffer c.s. over het vaker ontmoeten van christenen tijdens werkbezoeken aan landen waar veel christenvervolging plaatsv…](https://www.tweedekamer.nl/zoeken?qry=2024Z19064) · their vote meant: to adopt the motion “Motie: Motie van het lid Stoffer c.s. over het vaker ontmoeten van christenen tijdens…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 26 Nov 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Dobbe c.s. over na 2025 de financiële steun voortzetten voor vrouwenrechten, gendergelijkheid, seksuele en reproductieve…](https://www.tweedekamer.nl/zoeken?qry=2024Z18913) | abortion, sex-based rights, tier 2 |
+| 26 Nov 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van de leden Gabriëls en Bamenga over het actief ontkrachten van desinformatie over Nederlandse waterprojecten](https://www.tweedekamer.nl/zoeken?qry=2024Z18696) | free speech and civil liberties, tier 2 |
 
-249 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

@@ -1,0 +1,39 @@
+{
+ "cc": "ca",
+ "date": "2026-10-22",
+ "built": "2026-10-22",
+ "sample": false,
+ "subject": "45-1/S-231",
+ "title": "Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code (medical assistance in dying).—( Honourable Senator Housakos )",
+ "ids": [
+  "45-1/S-231",
+  "agenda:sen-op-93-senate-public-bills-second-reading-6",
+  "agenda:sen-op-94-senate-public-bills-second-reading-6",
+  "agenda:sen-op-95-senate-public-bills-second-reading-6"
+ ],
+ "areas": [
+  2
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "sen-op-93-senate-public-bills-second-reading-6",
+  "sen-op-94-senate-public-bills-second-reading-6",
+  "sen-op-95-senate-public-bills-second-reading-6"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "SENATE",
+  "matched_by": "45-1/S-231"
+ }
+}

@@ -1,32 +1,47 @@
 {
-  "empty:govuk_docs": {
-    "first": "2026-10-16",
-    "reported": "2026-10-16",
-    "reported_age": null
+  "feed:ar_bills": {
+    "first": "2026-11-12",
+    "reported": "2026-11-19",
+    "reported_age": 19
   },
-  "empty:it_senate_amendments": {
-    "first": "2026-10-13",
-    "reported": "2026-10-13",
-    "reported_age": null
+  "feed:br_seat_events": {
+    "first": "2026-11-22",
+    "reported": "2026-11-22",
+    "reported_age": 15
   },
-  "empty:mi_downloads": {
-    "first": "2026-10-13",
-    "reported": "2026-10-13",
-    "reported_age": null
+  "feed:eu_consultations": {
+    "first": "2026-11-18",
+    "reported": "2026-11-18",
+    "reported_age": 11
   },
-  "empty:pe_regional_norms": {
-    "first": "2026-10-13",
-    "reported": "2026-10-13",
-    "reported_age": null
+  "feed:gt_initiatives": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
   },
-  "empty:uk_petition_counts": {
-    "first": "2026-10-16",
-    "reported": "2026-10-16",
-    "reported_age": null
+  "feed:gt_members": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
   },
-  "empty:uk_petitions": {
-    "first": "2026-10-16",
-    "reported": "2026-10-16",
-    "reported_age": null
+  "feed:gt_sessions": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
+  },
+  "lost:Argentina weekly:ar_bills": {
+    "first": "2026-11-15",
+    "reported": "2026-11-22",
+    "reported_age": 22
+  },
+  "lost:EU weekly:eu_consultations": {
+    "first": "2026-11-22",
+    "reported": "2026-11-22",
+    "reported_age": 15
+  },
+  "pipeline:Guatemala weekly": {
+    "first": "2026-11-19",
+    "reported": "2026-11-19",
+    "reported_age": 19
   }
 }

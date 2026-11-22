@@ -19,6 +19,13 @@
     <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
     <string>uy-weekly</string>
   </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <!-- 80 minutes (20 October 2026): the laws' 45-minute cap, the decrees'
+         ten and 25 for the publish and later steps (jobs/uy-weekly.sh). -->
+    <key>JOB_TIMEOUT</key>
+    <string>4800</string>
+  </dict>
   <key>StartCalendarInterval</key>
   <array>
     <dict><key>Weekday</key><integer>0</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>0</integer></dict>

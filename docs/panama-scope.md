@@ -473,3 +473,40 @@ countries".
 ## Daily sweep of new items (built 11 October 2026, branch `gaps-day-sweep`)
 
 Phase list: **done**. A same-day alert for new items on our ground, a step of the daily vote-briefs job (`jobs/vote-briefs-daily.sh`, one DM to Chris), read through the Latam alerts' own reader and rule (`src/latam.py`, `tools/latam_alerts.py`: watched, or tier 1 with the minimum evidence) and de-duplicated against `data/latam-alerts/pa.json` both ways, so nothing is sent twice with the alert step after the weekly collection (`src/country_day_sweep.py`, `src/day_sweep_sources.py`). Read every daily run: segLegis's newest 20 items. Stage histories stay weekly. See docs/mac-mini.md, "Daily sweep of new items for the new countries", and `docs/day-sweep-samples/`.
+
+## Gazette, vote tallies, and segLegis (20 October 2026, branch `gaps-latam`)
+
+**segLegis is now refused.** sistemas.asamblea.gob.pa's robots.txt answers
+HTTP 500 (still on 20 October 2026), which the guard reads as "Disallow: /":
+`tools/pa_rollcalls.py` recorded the gap on 17 October and pa_bills have not
+moved since 11 October. The request to bhislop@asamblea.gob.pa (12 October)
+is the route; Legispan (below) also carries bills and could be a later
+alternative.
+
+**Vote tallies (new).** The Asamblea votes electronically and publishes no
+member positions, but the Secretario General reads each tally aloud and the
+plenary acta prints it. Legispan (legispan.asamblea.gob.pa), the Asamblea's
+legislative search, serves every plenary acta with its full text through
+`/api/search/record?...&type=PLENARY` (robots.txt answers the app's page: no
+rules). `tools/pa_tallies.py` (new table `pa_tallies`) stores each tally
+with the Proyecto de Ley the acta names last before it and the debate, joined
+to pa_bills (term 2024-2029); the Latam edition shows a tally on a bill on
+our ground as a vote with totals only (`src/latam.items_pa_tallies`). Member
+names are printed only for the 1 July elections of officers. A step of
+`jobs/pa-weekly.sh`. Live on 20 October 2026 (a 400-day first read into a
+scratch database built from store sha cd398c87f1c2): 101 actas read (15
+September 2025 to 31 August 2026; actas appear about seven weeks late), 281
+tallies, 132 tied to a stored bill, 5 on a bill on our ground (for example
+the Instituto Nacional de la Mujer bill, second debate, 32-26 on 23 March
+2026), no gaps.
+
+**Gaceta Oficial (new).** www.gacetaoficial.gob.pa's robots.txt allows all,
+but every HTML page answers an Incapsula challenge (never requested). The
+issue PDFs are served directly at
+`/storage/gacetas/<y>/<m>/<n>[_A]/GacetaNo_<n>[a]_<ymd>.pdf`; page 1 is the
+CONTENIDO. `src/gov_doc_sources/pa.py` walks the issue numbers from a
+committed ledger (`data/gov-docs-state/pa.json`, seed 30637 of 19 October
+2026), asking 2 KB of each candidate (a 404 costs nothing), then the
+lettered extras; `src/secondary_leg_sources/pa.py` mirrors the regulations
+on our ground. Live on 20 October 2026, walked from issue 30630: 22 issues
+(30631 to 30637D, 10 to 19 October), 97 instruments, 40 probes, no gaps.

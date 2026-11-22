@@ -1,6 +1,6 @@
 # Wurm Peter
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 7 Tirol (T)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (29 October 2013 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (305)
+
+DERIVED positions (305, from the group's vote, X5; not recorded per member): “Dafür” 161, “Dagegen” 144.
+By area (every vote): abortion: “Dafür” 8, “Dagegen” 7; assisted dying: “Dafür” 12, “Dagegen” 8; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 46, “Dafür” 27; parental rights and education: “Dafür” 10, “Dagegen” 4; free speech and civil liberties: “Dagegen” 6, “Dafür” 5; religious freedom: “Dafür” 27, “Dagegen” 15; marriage and family: “Dafür” 55, “Dagegen” 50; surrogacy and embryology: “Dafür” 5, “Dagegen” 3; prostitution and trafficking: “Dafür” 5, “Dagegen” 3; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -43,9 +58,9 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+285 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (7)
+## Questions on our ground (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -56,12 +71,42 @@ The latest 20:
 | 18 Jun 2025 | [Rechtliche Inkonsistenz bei Entscheidungsbefugnissen Minderjähriger im Zusammenhang mit postmortalen Organspenden - beantwortet durch 2216/…](https://www.parlament.gv.at/gegenstand/XXVIII/J/2650) | XXVIII/J/2650 | named on the item (Schriftliche Anfrage) | organ donation |
 | 17 Jun 2025 | [Rechtliche Inkonsistenz bei Entscheidungsbefugnissen Minderjähriger im Zusammenhang mit postmortalen Organspenden - beantwortet durch 2134/…](https://www.parlament.gv.at/gegenstand/XXVIII/J/2643) | XXVIII/J/2643 | named on the item (Schriftliche Anfrage) | organ donation |
 | 27 Mar 2025 | [Islamismus in Tirol - beantwortet durch 857/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/768) | XXVIII/J/768 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 22 May 2014 | [finanzielle "Sterbehilfe" für Trafikanten - beantwortet durch 1458/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/1541) | XXV/J/1541 | named on the item (Schriftliche Anfrage) | assisted dying |
+| 27 Mar 2014 | [Familienbeihilfe für ausländische Kinder im EU- und EWR-Raum - beantwortet durch 1146/AB, Zu 1146/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/J/1245) | XXV/J/1245 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 27 Mar 2014 | [Familienbeihilfe für ausländische Kinder im EU- und EWR-Raum, deren Eltern ihren Lebensmittelpunkt in Tirol hatten - beantwortet durch 1145…](https://www.parlament.gv.at/gegenstand/XXV/J/1181) | XXV/J/1181 | named on the item (Schriftliche Anfrage) | marriage and family |
 
-## Committees and groups (10)
+## Committees and groups (17)
 
 - **Committees:** **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Arbeit und Soziales (Mitglied, since 26 February 2025); Ausschuss für Arbeit und Soziales (Obmannstellvertreter, since 26 February 2025); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Mitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Obmann, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 25 February 2025); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 6 March 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Australien, Neuseeland, Ozeanien (Mitglied); Parlamentarische Gruppe Österreich-Brasilien, Guyana, Suriname (Obmann); Parlamentarische Gruppe Österreich-Griechenland, Zypern, Malta (Mitglied); Parlamentarische Gruppe Österreich-Israel (Mitglied); Parlamentarische Gruppe Österreich-Spanien, Portugal, Andorra (Mitglied); Parlamentarische Gruppe Österreich-Südkorea, Südostasien (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2026 |  | 2 (von 1.151 bis 4.000 Euro) | 2026-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Ibk-Land | Bezirksparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Mils | Obmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Landesfinanzreferent | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Präsidiumsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Wirtschaft Tirol | Landesfinanzreferent | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Wirtschaft Tirol | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Landesgericht Innsbruck | Laienrichter für Arbeitsrecht | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichische parlamentarische Gesellschaft (ÖPG) | Präsident | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SC Mils 05 | Obmann Stv. | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wirtschaftskammer Tirol | Abgeordneter Wirtschaftsparlament | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | WKÖ | Mitglied des Bundesgremiums Lebensmittelhandel | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | SERO Handels GmbH FN 239818z | Geschäftsführer (ab 31.10.2024) | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | SPAK Handels GmbH, 6068 Mils | Geschäftsführer+Gesellschafter mit Sperrminorität | Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

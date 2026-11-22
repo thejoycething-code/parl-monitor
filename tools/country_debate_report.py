@@ -14,8 +14,8 @@ for approval, then (only after explicit approval) a Slack canvas for him alone.
     python3 tools/country_debate_report.py --report data/debate-reports/<folder> --publish [--force]
     python3 tools/country_debate_report.py --prompt          # the session judge's instruction
 
-Countries: the ones whose speeches we store (src/chamber_store.py):
-{countries}. Speeches come from the store (`<cc>_speeches`, the weekly's
+Countries: the ones whose speeches we store (src/chamber_store.py, and
+Canada's ca_speeches through src/ca_country_source.py): {countries}. Speeches come from the store (`<cc>_speeches`, the weekly's
 chamber step), from the source the same day (--live: the country's own
 collector into memory, nothing written), or from a clip pack's recorded
 passages (--from-clips). Votes, meanings and readings come from the store and
@@ -87,7 +87,7 @@ def render(folder, config_dir=None, reads_path=None, log=print):
     the translations; store the checks. Returns (inputs, report, social, problems, state)."""
     from src import country_live as cl
     inp = _inputs(folder)
-    entries = c5.load(inp["cc"], config_dir)[0]
+    entries = cdr.load_entries(inp["cc"], config_dir)
     translations = cdr.write_translations(folder, inp)
     state = _state(folder)
     reads_path = reads_path or state.get("reads")
@@ -143,6 +143,9 @@ def generate(args):
         if not cc or not args.date:
             raise SystemExit("give --country and --date (or --from-clips)")
         date = args.date
+        if args.live and cc == "ca":
+            raise SystemExit("ca: no live read for Canada; use the store (ca_speeches, the Canada "
+                             "weekly's Hansard step)")
         if args.live:
             from src import country_clips as clips
             rows = cdr.from_live(cc, date, clips._client(cc))

@@ -138,8 +138,15 @@ def years_to_read(conn, today, from_year=None):
 
 
 def _gap(conn, today, detail):
+    """Record a gap and commit it at once. Every caller goes on to its next
+    request, and an uncommitted gap row holds the store's write lock across
+    that request (13 November 2026: four paths did, a failed position or
+    bill-record fetch among them, while the history backfill ran other
+    countries' collectors beside this one; Brazil's votes plan died on
+    "database is locked" on 23 October)."""
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                  (today, FEED, detail))
+    conn.commit()
 
 
 # --- parsing: Câmara ---------------------------------------------------------
@@ -400,6 +407,8 @@ def pull_camara_year(conn, client, today, year, log=print):
                                           "camara-{0}-{1}".format(name, year))
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "camara {0} {1}: {2}".format(name, year, exc))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] camara {0} {1}: {2}".format(name, year, str(exc)[:80]))
             if name == "votacoes":
                 return 0, 1
@@ -421,11 +430,28 @@ def pull_camara_year(conn, client, today, year, log=print):
 def pull_camara_positions(conn, client, today, log=print, limit=None, budget=None):
     """Every Câmara division still without its positions, newest first.
     Returns (fetched, gaps). A run cut short resumes here next time."""
-    pending = conn.execute(
-        "SELECT division_key, source_id, date FROM br_divisions WHERE chamber='camara' "
-        "AND COALESCE(positions_fetched, 0)=0 ORDER BY date DESC, division_key").fetchall()
+    # Our ground first, then the plenary, then the rest, newest first in
+    # each (30 October 2026). Newest first alone left 55 votes on our ground
+    # (35 of them plenary roll calls of 2010-2016 whose positions the API
+    # holds) behind 1,165 committee votes, because the budget ran out first.
+    #
+    # Then this legislature's votes before older ones, and committee votes the
+    # year file records with no Sim last of all (13 November 2026). The 2010
+    # backfill left 470 plenary votes of 2010-2015 and 1,166 such committee
+    # votes waiting (1,107 of them symbolic, with no roll call: 342 of the 349
+    # "no positions returned" gaps of 29 October), and 154 committee roll
+    # calls of this legislature, the newest of 4 November, sat behind them.
+    rows = conn.execute(
+        "SELECT division_key, source_id, date, areas, organ, yes FROM br_divisions "
+        "WHERE chamber='camara' AND COALESCE(positions_fetched, 0)=0 "
+        "ORDER BY date DESC, division_key").fetchall()
+    current = "{0}-01-01".format(LEGISLATURE_START_YEAR)
+    pending = sorted(rows, key=lambda r: (not on_our_ground(json.loads(r[3] or "[]")),
+                                          r[4] != "PLEN" and not r[5],
+                                          (r[2] or "") < current,
+                                          r[4] != "PLEN"))
     done = gaps = 0
-    for dkey, sid, date in pending:
+    for dkey, sid, date, _areas, _organ, _yes in pending:
         if limit is not None and done >= limit:
             log("  fetch cap ({0}) reached; {1} vote(s) left for the next run "
                 "-- disclosed, not silent".format(limit, len(pending) - done))
@@ -442,11 +468,36 @@ def pull_camara_positions(conn, client, today, log=print, limit=None, budget=Non
             gaps += 1
             continue
         positions = parse_camara_votos(raw)
+        if not positions and symbolic(conn, dkey):
+            # A committee's symbolic vote: the year file counts only the
+            # members it names as voting against or abstaining ("Aprovado o
+            # Parecer contra os votos dos Deputados Flavinho e Mandetta") and
+            # records no Sim at all. There is no roll call to fetch; asked
+            # every run, 349 of them were listed as gaps on 29 October 2026.
+            # Marked 2 (no roll call exists), said once, never asked again.
+            conn.execute("UPDATE br_divisions SET positions_fetched=2 WHERE division_key=?", (dkey,))
+            conn.commit()
+            log("  camara votos {0}: a symbolic committee vote, no roll call".format(sid))
+            continue
         if not positions:
             # A vote the year file counts as nominal but the API holds no
             # position for: a hole in the source, said, and retried next run.
-            _gap(conn, today, "camara votos {0}: no positions returned".format(sid))
-            log("  [gap] camara votos {0}: no positions returned".format(sid))
+            # After HOLE_DAYS different days of the same answer it is marked
+            # 3 (a hole in the source) and no longer asked (15 November 2026:
+            # one such 2026 vote, 2160856-58, kept the history backfill's
+            # since-2010 period "partial" on every run, and so never done).
+            detail = "camara votos {0}: no positions returned".format(sid)
+            _gap(conn, today, detail)
+            seen = conn.execute("SELECT COUNT(DISTINCT edition) FROM gaps WHERE feed=? AND "
+                                "detail=?", (FEED, detail)).fetchone()[0]
+            if seen >= HOLE_DAYS and (date or "9999") < _days_ago(today, HOLE_AGE_DAYS):
+                conn.execute("UPDATE br_divisions SET positions_fetched=3 WHERE division_key=?",
+                             (dkey,))
+                conn.commit()
+                log("  camara votos {0}: no positions on {1} days; a hole in the source, not "
+                    "asked again".format(sid, seen))
+                continue
+            log("  [gap] " + detail)
             gaps += 1
             continue
         store_positions(conn, dkey, positions, date, "camara", today)
@@ -455,13 +506,31 @@ def pull_camara_positions(conn, client, today, log=print, limit=None, budget=Non
     return done, gaps
 
 
+HOLE_DAYS = 3        # days a nominal vote answered no positions before it is a hole
+HOLE_AGE_DAYS = 30   # and only once the vote is this old (late records still land)
+
+
+def _days_ago(today, days):
+    return (datetime.date.fromisoformat(today) - datetime.timedelta(days=days)).isoformat()
+
+
+def symbolic(conn, dkey):
+    """True for a committee vote the year file records with no Sim: a
+    symbolic vote whose only named members are those against or
+    abstaining. Never the plenary."""
+    row = conn.execute("SELECT organ, yes FROM br_divisions WHERE division_key=?", (dkey,)).fetchone()
+    return bool(row) and row[0] != "PLEN" and not row[1]
+
+
 def pull_bill_details(conn, client, today, log=print, budget=None):
     """The Câmara record of every bill a division is about, read once, for
-    its keywords, detailed ementa and status. Returns (read, gaps)."""
+    its keywords, detailed ementa and status, the bills of the latest votes
+    first. Returns (read, gaps)."""
     pending = conn.execute(
-        "SELECT DISTINCT b.bill_key, b.camara_id FROM br_bills b JOIN br_divisions d "
+        "SELECT b.bill_key, b.camara_id FROM br_bills b JOIN br_divisions d "
         "ON d.bill_key=b.bill_key WHERE b.camara_id IS NOT NULL "
-        "AND COALESCE(b.detail_fetched, 0)=0 ORDER BY b.bill_key").fetchall()
+        "AND COALESCE(b.detail_fetched, 0)=0 GROUP BY b.bill_key, b.camara_id "
+        "ORDER BY MAX(d.date) DESC, b.bill_key").fetchall()
     done = gaps = 0
     for key, cid in pending:
         if budget is not None and budget.exhausted():
@@ -507,7 +576,7 @@ def pull_senado_year(conn, client, today, year, log=print):
 
 def pull_members(conn, client, today, log=print):
     """The deputies and senators in office. Returns (count, gaps)."""
-    rows, gaps = [], 0
+    rows, gaps, reset = [], 0, []
     for url, slug, parse in (
             ("{0}/deputados?itens=1000".format(CAMARA_API), "camara-deputados", parse_camara_deputados),
             ("{0}/senador/lista/atual.json".format(SENADO), "senado-senadores", parse_senadores)):
@@ -515,13 +584,18 @@ def pull_members(conn, client, today, log=print):
             got = parse(client.get_json(url, FEED, slug))
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(slug, exc))
+            conn.commit()
             log("  [gap] {0}: {1}".format(slug, str(exc)[:80]))
             gaps += 1
             continue
         chamber = got[0]["chamber"] if got else None
         if chamber:
-            conn.execute("UPDATE br_members SET in_office=0 WHERE chamber=?", (chamber,))
+            reset.append(chamber)
         rows += got
+    # Both lists are fetched before any write: the reset and the upserts that
+    # follow are one transaction, never held open across the next request.
+    for chamber in reset:
+        conn.execute("UPDATE br_members SET in_office=0 WHERE chamber=?", (chamber,))
     for m in rows:
         conn.execute(br_store.MEMBER_UPSERT,
                      (m["member_key"], m["chamber"], m["source_id"], m["name"], m["party"],
@@ -625,12 +699,24 @@ def run(conn, client, today, years, budget=None, limit=None, members=True, camar
             gaps += g
             log("br-rollcalls: Senado {0}: {1} nominal vote(s) with positions".format(year, stored))
     if camara:
-        done, g = pull_camara_positions(conn, client, today, log=log, limit=limit, budget=budget)
-        gaps += g
-        log("br-rollcalls: Câmara positions fetched for {0} vote(s)".format(done))
+        # The bill records before the positions (20 October 2026). A bill's
+        # keywords decide whether its votes are on our ground at all (the
+        # Câmara's indexers write the words its ementa leaves out), and the
+        # positions drain took every run's whole budget: on 10 October 1,509
+        # vote positions spent the 2,700 s and on 17 October the 60 s left,
+        # so not one of the 787 bill records had ever been read and every
+        # Câmara bill was classified on its ementa alone. Both are one-off
+        # backlogs that shrink each run; this order spends the budget on the
+        # one that changes what the edition shows.
         done, g = pull_bill_details(conn, client, today, log=log, budget=budget)
         gaps += g
         log("br-rollcalls: {0} Câmara bill record(s) read".format(done))
+        # Classified before the drain too, so this run's new votes on our
+        # ground are fetched first (pull_camara_positions sorts on areas).
+        reclassify(conn, tax=tax, log=log)
+        done, g = pull_camara_positions(conn, client, today, log=log, limit=limit, budget=budget)
+        gaps += g
+        log("br-rollcalls: Câmara positions fetched for {0} vote(s)".format(done))
     reclassify(conn, tax=tax, log=log)
     return gaps
 

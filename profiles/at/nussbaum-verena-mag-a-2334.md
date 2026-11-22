@@ -1,6 +1,6 @@
 # Nussbaum Verena, Mag.a
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6A Graz und Umgebung (St)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (9 November 2017 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (241)
+
+DERIVED positions (241, from the group's vote, X5; not recorded per member): “Dafür” 166, “Dagegen” 75.
+By area (every vote): abortion: “Dafür” 5, “Dagegen” 1; assisted dying: “Dafür” 15, “Dagegen” 3; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 40, “Dagegen” 27; parental rights and education: “Dagegen” 8, “Dafür” 4; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 22, “Dagegen” 8; marriage and family: “Dafür” 59, “Dagegen” 19; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 6, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -43,29 +58,49 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 10 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/70) | XXVIII/AA/70 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 10 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/70) | XXVIII/AA/70 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
 | 5 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE](https://www.parlament.gv.at/gegenstand/XXVIII/I/511) | XXVIII/I/511 | named on the item (Ausschussbericht) | marriage and family |
 | 30 Apr 2026 | [Organtransplantationsgesetz](https://www.parlament.gv.at/gegenstand/XXVIII/I/478) | XXVIII/I/478 | named on the item (Ausschussbericht) | organ donation |
 
-## Questions on our ground (3)
+## Questions on our ground (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 8 Jul 2020 | [Verfahrensdauer für Gewährung der erhöhten Familienbeihilfe - beantwortet durch 2671/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/2710) | XXVII/J/2710 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 8 Jul 2020 | [Verfahrensdauer für Gewährung der erhöhten Familienbeihilfe - beantwortet durch 2747/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/2709) | XXVII/J/2709 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 8 Jul 2020 | [Familienbeihilfe für subsidiär Schutzberechtigte mit Behinderungen - beantwortet durch 2746/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/2708) | XXVII/J/2708 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 8 Jul 2020 | [Verfahrensdauer für Gewährung der erhöhten Familienbeihilfe - beantwortet durch 2671/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/2710) | XXVII/J/2710 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 8 Jul 2020 | [Verfahrensdauer für Gewährung der erhöhten Familienbeihilfe - beantwortet durch 2747/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/2709) | XXVII/J/2709 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 8 Jul 2020 | [Familienbeihilfe für subsidiär Schutzberechtigte mit Behinderungen - beantwortet durch 2746/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/2708) | XXVII/J/2708 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 14 Jun 2018 | [Förderung der Vereinbarkeit von Familie und Beruf (ÖVP)](https://www.parlament.gv.at/gegenstand/XXVI/M/28) | XXVI/M/28 | named on the item (Mündliche Anfrage) | marriage and family |
 
-## Committees and groups (11)
+## Committees and groups (13)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Schriftführerin, since 26 February 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Schriftführerin, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Arbeit und Soziales (Mitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Ersatzmitglied, since 26 February 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Geschäftsordnungsausschuss (Schriftführerin, since 24 October 2024); Landesverteidigungsausschuss (Ersatzmitglied, since 26 February 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 (Ersatzmitglied, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Australien, Neuseeland, Ozeanien (Mitglied); Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2024 |  | 4 (von 8.001 bis 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Landesvorstand SPÖ Frauen Steiermark | Mitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Regionalvorstand SPÖ Frauen Graz | Vorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Regionalvorstand SPÖ Graz | Stv. Vorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein für Gewaltprävention, Opferhilfe und Opferschutz | Obfrau Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Jugend am Werk Steiermark | Vizepräsidentin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein nowa | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | ÖGB/ GPA | Stv. Landesgeschäftsführerin GPA Steiermark | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

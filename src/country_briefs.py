@@ -51,6 +51,18 @@ editions carry no brief line, so neither do the country editions. Since 11
 October 2026 the Sunday editions-session-judge job puts these briefs on Drive
 as Sheets, NOT READY in the title until they are READY (tools/country_drive.py,
 src/country_drive.py); nothing here changed for it.
+
+THE OLDER EDITIONS (21 October 2026, parity package 3). Canada, the US,
+Ireland, Australia and the EU (OWN) draft briefs too, in English with their
+own Asana lists (EN CA, EN US, EN IE, EN AU; the EU's list is the
+campaigner's call). Canada's adapter emits its bills; the other four
+adapters emit only votes, so their bills come from each store's bill table
+(own_bills: us_bills, ie_bills, au_bills, eu_dossiers), an unwatched bill
+their triage scored 0 or 1 left out. Their agenda points mark a watched bill
+as moving and are never subjects themselves (a sitting is not a bill). Their
+5CA is their own tools' (data/5ca/<cc>-5ca-*.csv), so the brief points there
+instead of building one; the bill's direction is signed by hand as
+`bill_directions` in config/<cc>_stance.yaml, as for every country.
 """
 
 from __future__ import annotations
@@ -69,6 +81,7 @@ import sqlite3
 import yaml
 
 from src import brief_phrases
+from src import fca_cells
 from src import country5ca as c5
 from src import readings5ca as r5
 
@@ -201,10 +214,117 @@ def _items(conn, cc, since, until, config_dir=None):
     else:
         country = ce.adapter(cc)
         wl = ce.watchlist_of(country, config_dir)
-        got = country.items(conn, since, until, wl) or []
+        got = (country.items(conn, since, until, wl) or []) + own_bills(conn, cc, since, until, wl)
         got, _ = ce.noise_for(country).split(got, config_dir)
     got, _ = edition_judge.split(edition_judge.annotate(conn, got))
     return got, wl, country
+
+
+# The editions their own monitors render (21 October 2026, parity package 3).
+# Their reader adapters (src/editions/{us,ie,au,eu}.py) emit recorded votes
+# but no bill items, so their bills are read here from each store's own
+# bill table, in the item shape the adapters use (country_edition.item):
+# kind "law" once enacted, "new" when the latest event is the
+# introduction, "moved" otherwise; areas and tier as the collector's
+# classification stored them. Canada's adapter emits its bills itself.
+OWN = ("ca", "us", "ie", "au", "eu")
+
+
+def _own_us(conn, wl):
+    from src import country_edition as ce
+    from src.editions import us
+    keys = list(wl)
+    sql = ("SELECT * FROM us_bills WHERE tier = 1" + (" OR bill_key IN ({0})".format(
+        ",".join("?" * len(keys))) if keys else ""))
+    out = []
+    for r in ce.rows(conn, sql, keys):
+        date = ce.day(r["latest_action_at"] or r["introduced"])
+        kind = "law" if r["law"] else ("new" if date == ce.day(r["introduced"]) else "moved")
+        out.append(ce.item("us", kind, r["bill_key"], date, "{0}: {1}".format(
+            us.bill_label(r["bill_key"]), ce.clean(r["title"])), ce.areas_of(r["areas"]), r["tier"],
+            r["bill_key"] in wl, status=ce.clean(r["latest_action"]) or None,
+            url=us.bill_url(r["bill_key"]),
+            takeaway="Sponsored by {0}".format(ce.clean(r["sponsor_name"])) if r["sponsor_name"] else None))
+        out[-1]["triage"] = r["triage_score"]
+    return out
+
+
+def _own_ie(conn, wl):
+    from src import country_edition as ce
+    keys = list(wl)
+    sql = ("SELECT * FROM ie_bills WHERE tier = 1" + (" OR bill_key IN ({0})".format(
+        ",".join("?" * len(keys))) if keys else ""))
+    out = []
+    for r in ce.rows(conn, sql, keys):
+        date = ce.day(r["last_stage_at"] or r["introduced"])
+        kind = "law" if r["act"] else ("new" if date == ce.day(r["introduced"]) else "moved")
+        status = ce.clean(r["last_stage"] or r["status"]) or None
+        if not r["alive"]:
+            status = "lapsed" if not r["act"] else status
+        out.append(ce.item("ie", kind, r["bill_key"], date, ce.clean(r["title"]),
+                           ce.areas_of(r["areas"]), r["tier"], r["bill_key"] in wl,
+                           status=status, url=r["url"]))
+        out[-1]["triage"] = r["triage_score"]
+    return out
+
+
+def _own_au(conn, wl):
+    from src import country_edition as ce
+    keys = list(wl)
+    sql = ("SELECT * FROM au_bills WHERE tier = 1" + (" OR bill_id IN ({0})".format(
+        ",".join("?" * len(keys))) if keys else ""))
+    out = []
+    for r in ce.rows(conn, sql, keys):
+        date = ce.day(r["assent_date"] or r["last_stage_date"] or r["first_date"])
+        kind = "law" if r["assent_date"] or r["act_id"] else (
+            "new" if date == ce.day(r["first_date"]) else "moved")
+        out.append(ce.item("au", kind, r["bill_id"], date, ce.clean(r["title"]),
+                           ce.areas_of(r["areas"]), r["tier"], r["bill_id"] in wl,
+                           status=ce.clean(r["last_stage"]) or None,
+                           url="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/"
+                               "Bills_Search_Results/Result?bId={0}".format(r["bill_id"])))
+        out[-1]["triage"] = r["triage_score"]
+    return out
+
+
+def _own_eu(conn, wl):
+    from src import country_edition as ce
+    out = []
+    for r in ce.rows(conn, "SELECT * FROM eu_dossiers"):
+        areas = [int(a) for a in str(r["areas"] or "").replace(" ", "").split(",") if a.isdigit()]
+        date = ce.day(r["moved_date"] or r["first_seen"])
+        out.append(ce.item("eu", "moved", r["process_id"], date, ce.clean(r["title"]), areas, None,
+                           True, status=ce.clean(r["stage"]) or None,
+                           url="https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?"
+                               "reference={0}".format(r["label"]),
+                           takeaway=r["label"]))
+    return out
+
+
+OWN_BILLS = {"us": _own_us, "ie": _own_ie, "au": _own_au, "eu": _own_eu}
+
+
+LOW_TRIAGE = (0, 1)
+# An OWN edition's 5CA is its own tool's (tools/{ca,us,ie,au}_5ca.py,
+# tools/make_eu_5ca.py), from signed readings only; the brief points to it.
+FCA_OWN = ("In this edition's own 5CA sheets (data/5ca/{cc}-5ca-*.csv, signed readings only); "
+           "not copied into this brief.")
+
+
+def own_bills(conn, cc, since, until, wl):
+    """The bills of an OWN edition dated in (since, until], as items. An
+    unwatched bill its edition's triage scored 0 or 1 (the collector's
+    triage_score, the session judge's since 16 October 2026) is left out, as
+    the editions leave it out; an unscored one stays."""
+    reader = OWN_BILLS.get(cc)
+    if reader is None:
+        return []
+    try:
+        got = reader(conn, wl)
+    except sqlite3.OperationalError:
+        return []
+    return [it for it in got if it.get("date") and since <= it["date"] <= until
+            and (it["watched"] or it.get("triage") not in LOW_TRIAGE)]
 
 
 def concluded(it):
@@ -256,6 +376,12 @@ def subjects(conn, cc, today, recent_days=RECENT_DAYS, config_dir=None):
         except Exception:                                    # noqa: BLE001
             ahead = []
     for a in ahead:
+        if cc in OWN:
+            # An OWN edition's agenda point is a sitting, not a bill: it marks
+            # its watched bill as moving and adds nothing of its own.
+            if a.get("watch_key") and a["watch_key"] in bills:
+                recent_keys.add(a["watch_key"])
+            continue
         # A bill on the current agenda is live and moving, whatever the edition
         # calls new (Croatia's first day of records is a baseline, not news).
         if a.get("key") and a["key"] not in bills and a.get("kind") == "agenda":
@@ -403,13 +529,26 @@ def five_columns(conn, cc, subject, state, today):
     """The 5CA for the brief: kind 'na' (no member votes in the source),
     'wait' (nothing confirmed places anyone here) or 'placed' (rows from
     CONFIRMED readings only, src/country5ca.build_rows)."""
+    if cc in OWN:
+        return {"kind": "own"}
     if cc not in c5.SPECS:
         return {"kind": "na"}
     entries = state["entries"]
+    # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. The
+    # automatic verdicts of unsigned votes place at + or - only, labelled
+    # [AUTOMATIC]; a signed reading still wins (src/country5ca.build_rows).
+    automatic = {}
+    try:
+        from src import vote_verdicts as vv
+        automatic = vv.automatic(conn, cc)
+        entries = c5.with_automatic(conn, cc, entries, automatic)
+    except Exception:                                   # noqa: BLE001 - the brief stands without
+        automatic, entries = {}, state["entries"]
     excluded = r5.excluded_areas(ROOT)
     areas = [a for a in subject["areas"] if a not in excluded]
     chambers = sorted({str(r.get("chamber") or "") for r, _, _ in state["readings"]})
-    confirmed = [e for e in entries.values() if r5.status(e) == "confirmed"]
+    confirmed = [e for e in entries.values() if r5.status(e) == "confirmed"
+                 or (str(e.get("key")) in automatic and r5.status(e) in r5.UNSIGNED)]
     if not chambers:
         chambers = sorted({str(e.get("chamber") or "") for e in confirmed
                            if set(e.get("areas") or []) & set(areas)})
@@ -418,10 +557,12 @@ def five_columns(conn, cc, subject, state, today):
             if not any(area in (e.get("areas") or []) and str(e.get("chamber") or "") == ch
                        for e in confirmed):
                 continue
-            rows, listed, _ = c5.build_rows(conn, cc, ch, area, entries, today)
+            rows, listed, _ = c5.build_rows(conn, cc, ch, area, entries, today, automatic=automatic)
             signed = [e for e in listed if r5.status(e) == "confirmed"]
+            auto = r5.automatic_count([str(e["key"]) for e in listed],
+                                      {str(e["key"]): e for e in listed}, automatic)
             placed = [r for r in rows if r["column"] != "0"]
-            if not (signed and placed):
+            if not ((signed or auto) and placed):
                 continue
             s, u = r5.area_counts([{"division_key": str(e["key"])} for e in listed],
                                   {str(e["key"]): e for e in listed})
@@ -433,7 +574,8 @@ def five_columns(conn, cc, subject, state, today):
                 r["target"] = "N" if r["column"] in ("++", "--") else "Y"
             return {"kind": "placed", "chamber": ch, "area": area, "rows": rows, "tally": tally,
                     "signed": s, "unsigned": u,
-                    "footer": r5.readings_line(s, u, "area {0}".format(area)),
+                    "footer": r5.readings_line(s, u, "area {0}".format(area), automatic=auto),
+                    "automatic": auto,
                     "targets": sum(1 for r in rows if r["sitting"] and r["target"] == "Y")}
     return {"kind": "wait"}
 
@@ -521,6 +663,9 @@ def build(conn, cc, subject, cfg, today, generated=None, config_dir=None):
         path = "{0} {1} {2}".format(P["path_head"], fca_summary, ph("ph_routes", "Background / Context"))
     elif fca["kind"] == "na":
         fca_summary = P["fca_na"]
+        path = "{0} {1}".format(P["path_head"], ph("ph_routes", "Background / Context"))
+    elif fca["kind"] == "own":
+        fca_summary = FCA_OWN.format(cc=cc)
         path = "{0} {1}".format(P["path_head"], ph("ph_routes", "Background / Context"))
     else:
         fca_summary = P["path_wait"]
@@ -701,6 +846,8 @@ def build(conn, cc, subject, cfg, today, generated=None, config_dir=None):
     # 5CA block
     if fca["kind"] == "na":
         fca_text = P["fca_na"]
+    elif fca["kind"] == "own":
+        fca_text = FCA_OWN.format(cc=cc)
     elif fca["kind"] == "wait":
         fca_text = (P["fca_wait"].format(n=len(state["pending"])) if state["readings"]
                     else P["fca_novote"] + " " + P["path_wait"])
@@ -784,6 +931,8 @@ def builder_notes(cc, subject, state, fca, votes, ccfg, lang, today, nxt, earlie
             fca["chamber"], area_labels.get(fca["area"], fca["area"]), fca["footer"]))
     elif fca["kind"] == "na":
         out.append("5CA: none; the {0} source publishes no member votes.".format(cc.upper()))
+    elif fca["kind"] == "own":
+        out.append("5CA: " + FCA_OWN.format(cc=cc))
     if votes:
         out.append("Recorded votes on the bill ({0}), newest last:".format(len(votes)))
         for v in votes[-6:]:
@@ -897,7 +1046,8 @@ def render_5ca_csv(b):
 
     def row(r):
         marks = ["1" if c == r["column"] else "0" for c in r5.COLUMNS]
-        comment = " | ".join(r["comments"]) if r["n_events"] else "No recorded position"
+        # One cell a sheet can hold (src/fca_cells.py, 19 November 2026).
+        comment = fca_cells.cap(" | ".join(r["comments"])) if r["n_events"] else "No recorded position"
         return [r["decision_maker"], "1"] + marks + [r["target"], comment, "", ""]
 
     rows = sorted((r for r in fca["rows"] if r["sitting"]), key=lambda r: r["decision_maker"])

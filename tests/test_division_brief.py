@@ -167,9 +167,15 @@ class OneMessageTests(unittest.TestCase):
 
 class WiringTests(unittest.TestCase):
     def test_the_watch_runs_on_sitting_days_and_holds_no_store(self):
+        import plistlib
         src = open(os.path.join(ROOT, ".github", "workflows", "division-watch.yml"), encoding="utf-8").read()
-        self.assertIn("* * 5", src)                 # Fridays: Private Members' Bills
-        self.assertIn("* * 1-4", src)
+        # The sitting days are the Mac Mini's slots since 22 October 2026
+        # (GitHub keeps no cron): Mon-Thu, and Fridays for Private Members' Bills.
+        with open(os.path.join(ROOT, "ops", "launchd",
+                               "net.citizengo.parlmonitor.division-watch.plist"), "rb") as fh:
+            days = {s["Weekday"] for s in plistlib.load(fh)["StartCalendarInterval"]}
+        self.assertEqual(days, {1, 2, 3, 4, 5})
+        self.assertNotIn("cron:", src)
         # The work lives in jobs/division-watch.sh, shared with the Mac Mini.
         self.assertIn("jobs/division-watch.sh", src)
         job = open(os.path.join(ROOT, "jobs", "division-watch.sh"), encoding="utf-8").read()
@@ -179,43 +185,106 @@ class WiringTests(unittest.TestCase):
         self.assertIn("# mini_run: no-store", job)  # and the Mini does not pull one either
 
     def test_a_failure_is_reported(self):
-        alert = open(os.path.join(ROOT, ".github", "workflows", "alert.yml"), encoding="utf-8").read()
-        self.assertIn('"Division watch"', alert)
+        """By the Mac Mini's runner (alert.yml went on 22 October 2026)."""
+        self.assertTrue(os.path.exists(os.path.join(
+            ROOT, "ops", "launchd", "net.citizengo.parlmonitor.division-watch.plist")))
+        runner = open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8").read()
+        self.assertIn("tools/alert_failure.py", runner)
 
 
 class DeployTrackerTests(unittest.TestCase):
-    """Sign-off to site on the day (Christopher, 2026-09-07)."""
+    """Sign-off to site on the day (Christopher, 2026-09-07). On the Mac Mini
+    since 22 October 2026 (jobs/deploy-tracker.sh, tools/mini_run.sh
+    deploy-tracker); the workflow runs the same script as a manual fallback."""
 
     def _src(self):
         return open(os.path.join(ROOT, ".github", "workflows", "deploy-tracker.yml"), encoding="utf-8").read()
+
+    def _job(self):
+        return open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8").read()
 
     def test_manual_only_reads_the_store_and_never_writes_it(self):
         src = self._src()
         self.assertIn("workflow_dispatch:", src)
         self.assertNotIn("schedule:", src)
         self.assertIn("db_state.py --pull", src)
-        self.assertNotIn("db_state.py --push", src)
-        self.assertNotIn("parl-monitor.db.json", src)
+        self.assertIn("bash jobs/deploy-tracker.sh", src)
+        for text in (src, self._job()):
+            self.assertNotIn("db_state.py --push", text)
+            self.assertNotIn("parl-monitor.db.json", text)
         self.assertIn("group: parl-monitor-state", src)   # never pulls mid-publish
+        self.assertNotIn("mini_run: no-store", self._job())  # the Mini pulls it first
+
+    def test_the_header_says_the_mini_is_primary(self):
+        head = self._src().split("\non:", 1)[0]
+        self.assertIn("THE MAC MINI IS PRIMARY", head)
+        self.assertIn("tools/mini_run.sh deploy-tracker", head)
 
     def test_the_suite_gates_the_deploy(self):
         """The suite runs AFTER the build and BEFORE the deploy (ff3fd38a,
         29 Sept 2026): it must test the page about to ship. Run first, it
         tested the committed page, and a stale page blocked its own rebuild."""
-        src = self._src()
-        self.assertLess(src.index("make_vote_tracker.py"), src.index("unittest discover"))
-        self.assertLess(src.index("unittest discover"), src.index("vercel@latest deploy"))
+        src = self._job()
+        gate = "python3 -m pytest -q -n auto -p no:cacheprovider"   # in parallel since 20 October 2026
+        # The build is make_country_votes.py since the MP tracker went (23 October 2026: Chris, "Remove the partner vote trackers").
+        self.assertLess(src.index("make_country_votes.py"), src.index(gate))
+        self.assertLess(src.index(gate), src.index("deploy partner_site --prod"))
+        # The runner has neither by default: the workflow installs both.
+        self.assertIn("pytest-xdist==", self._src())
+
+    def test_skip_suite_is_a_hand_input_off_by_default(self):
+        import yaml
+        doc = yaml.safe_load(self._src())
+        inputs = (doc.get("on", doc.get(True)) or {})["workflow_dispatch"]["inputs"]
+        self.assertIs(inputs["skip_suite"]["default"], False)
+        self.assertIn("SKIP_SUITE: ${{ inputs.skip_suite }}", self._src())
+        self.assertIn('if [ "${SKIP_SUITE:-}" = "true" ]; then', self._job())
+
+    def _sandbox(self):
+        """A HOME with no ~/runner/env and a PATH where python3 always fails,
+        so the job can never reach a real step (no pull, no deploy) whatever
+        machine runs the suite."""
+        home = tempfile.mkdtemp()
+        stub = os.path.join(home, "bin")
+        os.makedirs(stub)
+        with open(os.path.join(stub, "python3"), "w", encoding="utf-8") as fh:
+            fh.write("#!/bin/sh\nexit 1\n")
+        os.chmod(os.path.join(stub, "python3"), 0o755)
+        os.symlink("/usr/bin/dirname", os.path.join(stub, "dirname"))
+        runner = os.path.join(home, "runner")
+        return home, runner, {"PATH": stub + ":/bin", "HOME": home, "RUNNER_HOME": runner}
 
     def test_a_missing_deploy_token_fails_loudly(self):
-        """The Monday publish may skip the deploy; this workflow exists to deploy."""
-        block = self._src().split("Deploy partner site", 1)[1]
-        self.assertIn("exit 1", block.split("npx", 1)[0])
+        """The Monday publish may skip the deploy; this job exists to deploy.
+        Run for real: no token anywhere, and it stops before building."""
+        import subprocess
+        _home, _runner, env = self._sandbox()
+        out = subprocess.run(["bash", os.path.join(ROOT, "jobs", "deploy-tracker.sh")],
+                             env=env, capture_output=True, text=True, timeout=60)
+        self.assertEqual(out.returncode, 1)
+        self.assertIn("VERCEL_TOKEN is not set", out.stderr)
+        self.assertIn("runner/env", out.stderr)
+        self.assertNotIn("raw_state", out.stdout + out.stderr)
 
-    def test_it_is_alerted_on_and_in_the_runbook(self):
-        alert = open(os.path.join(ROOT, ".github", "workflows", "alert.yml"), encoding="utf-8").read()
-        self.assertIn('"Deploy tracker"', alert)
+    def test_the_token_is_read_from_the_runner_env_and_never_printed(self):
+        """~/runner/env holds plain assignments; the job reads the token from
+        it (mini_run.sh does not export it). Here the token is found, so the
+        job gets past that check and stops at the next missing tool (npx)."""
+        import subprocess
+        _home, runner, env = self._sandbox()
+        os.makedirs(runner)
+        with open(os.path.join(runner, "env"), "w", encoding="utf-8") as fh:
+            fh.write("VERCEL_TOKEN=tok-not-a-real-one-123\n")
+        out = subprocess.run(["bash", os.path.join(ROOT, "jobs", "deploy-tracker.sh")],
+                             env=env, capture_output=True, text=True, timeout=60)
+        self.assertNotEqual(out.returncode, 0)
+        self.assertNotIn("VERCEL_TOKEN is not set", out.stderr)
+        self.assertIn("npx is not on PATH", out.stderr)
+        self.assertNotIn("tok-not-a-real-one-123", out.stdout + out.stderr)
+
+    def test_it_is_in_the_runbook(self):
         runbook = open(os.path.join(ROOT, "docs", "runbook-2026-09-11.md"), encoding="utf-8").read()
-        self.assertIn("gh workflow run deploy-tracker.yml", runbook)
+        self.assertIn("mini_run.sh deploy-tracker", runbook)
         self.assertIn("gh workflow run division-watch.yml", runbook)
 
 

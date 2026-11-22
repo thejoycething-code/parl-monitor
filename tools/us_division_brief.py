@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""US same-day vote brief: House roll calls (and Senate votes, from GitHub).
+"""US same-day vote brief: House roll calls, and Senate votes from the Congressional Record.
 
     python3 tools/us_division_brief.py                       # House, the last 2 days
-    python3 tools/us_division_brief.py --chamber senate      # Senate (GitHub's network only)
+    python3 tools/us_division_brief.py --chamber senate --source record   # Senate, the Record
+    python3 tools/us_division_brief.py --chamber senate      # Senate, senate.gov (refuses us)
     python3 tools/us_division_brief.py --since 2026-09-15 --no-dm --out /tmp/x
 
 Christopher, 9 October 2026: "start the same-day vote briefs" (parity with
@@ -30,6 +31,22 @@ answers GitHub's runners, so the Senate half runs only on GitHub, in its own
 ungated job of us-division-watch.yml. The menu (one request per session)
 lists every vote with its date; each vote in the window is read from its
 own file, whose amendment purpose is part of its own text.
+
+SENATE FROM THE CONGRESSIONAL RECORD (6 November 2026: Chris, "Yes" to
+moving it). senate.gov has refused GitHub's runners too since 24-30 October
+(403 and a bot challenge), so the GitHub Senate cron failed every morning
+from 27 October and is gone. `--source record` reads the Senate's roll calls
+from the Record on www.govinfo.gov, as tools/us_senate_record.py does for the
+store (the same parser, the same Daily Digest shortcut), and runs on the Mac
+Mini after the House half. The Record prints a day's votes the next day, so
+these briefs come a day late, and its window is RECORD_WINDOW_DAYS (Friday's
+votes can appear on Monday). Names are surnames: they are matched to the
+sitting senators of congress-legislators' legislators-current.json (one
+keyless file; this job neither pulls nor writes the store), and a name
+nobody or two senators answer to is left out and said in the brief. A roll call whose lists do not
+add up is not briefed. A brief is keyed as senate.gov's would be
+('senate-119-2-253'), so a vote is never briefed twice whichever source
+saw it first.
 """
 
 from __future__ import annotations
@@ -45,7 +62,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import filter as filt, us_store, vote_brief  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import us_rollcalls as usr  # noqa: E402  (read-only: its parsers and classifier)
 
@@ -55,6 +72,9 @@ CLERK_PAGE = "https://clerk.house.gov/Votes/{0}{1}"
 SENATE_PAGE = ("https://www.senate.gov/legislative/LIS/roll_call_votes/vote{0}{1}/"
                "vote_{0}_{1}_{2:05d}.htm")
 WINDOW_DAYS = 2
+RECORD_WINDOW_DAYS = 5
+RECORD_DAY = "https://www.govinfo.gov/app/details/{0}"
+LEGISLATORS_URL = "https://unitedstates.github.io/congress-legislators/legislators-current.json"
 MAX_ROLL = 2048          # no House session has reached 1,000 roll calls
 PARTY = {"R": "Republican", "D": "Democrat", "I": "Independent"}
 HOUSE_POSITIONS = ("Yea", "Nay", "Present", "Not Voting")
@@ -219,15 +239,19 @@ def house_votes(client, since, today, tax, wl, key=None, log=print):
     return out
 
 
-def senate_votes(client, since, today, tax, wl, log=print):
+def senate_votes(client, since, today, tax, wl, log=print, sleep=None):
     out, cache = [], {}
     congress = us_store.congress_on(today)
     for session, year in enumerate(usr.congress_years(congress), start=1):
         if year < int(since[:4]) or year > int(today[:4]):
             continue
+        # The menu is the run's door: asked up to three times, 20 s then 60 s
+        # apart, when refused (24 October 2026: Chris, "add the retry").
         try:
-            raw = client.get_bytes(usr.SENATE_MENU.format(congress, session), FEED,
-                                   "senate-menu-{0}-{1}".format(congress, session))
+            raw = retry_refused(client, lambda: client.get_bytes(
+                usr.SENATE_MENU.format(congress, session), FEED,
+                "senate-menu-{0}-{1}".format(congress, session)),
+                "Senate menu {0}-{1}".format(congress, session), sleep=sleep, log=log)
         except FetchError as exc:
             log("  [gap] Senate menu {0}-{1}: {2} (senate.gov refuses some networks; it "
                 "answers GitHub)".format(congress, session, str(exc)[:60]))
@@ -250,6 +274,93 @@ def senate_votes(client, since, today, tax, wl, log=print):
     return out
 
 
+def roster_conn(raw):
+    """An in-memory store holding only the sitting senators of
+    congress-legislators' legislators-current.json, for the Record's roster
+    (us_senate_record.Roster reads us_members). Official names, as the store
+    keeps them; party as the store's letter."""
+    import json
+    import sqlite3
+    from src import db
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    n = 0
+    for m in json.loads(raw):
+        term = (m.get("terms") or [{}])[-1]
+        if term.get("type") != "sen":
+            continue
+        name = (m.get("name") or {}).get("official_full") or "{0} {1}".format(
+            m.get("name", {}).get("first", ""), m.get("name", {}).get("last", "")).strip()
+        party = {"Republican": "R", "Democrat": "D", "Independent": "I"}.get(
+            term.get("party"), (term.get("party") or "?")[:1])
+        conn.execute("INSERT INTO us_members (bioguide, name, party, state, chamber, lis_id) "
+                     "VALUES (?,?,?,?, 'senate', ?)",
+                     (m["id"]["bioguide"], name, party, term.get("state"), m["id"].get("lis")))
+        n += 1
+    if n < 90:
+        raise ValueError("only {0} senators in legislators-current.json".format(n))
+    return conn
+
+
+def record_votes(client, since, today, tax, wl, conn, log=print):
+    """Senate roll calls from the Congressional Record days since..today."""
+    import us_record as rec
+    import us_senate_record as usrec
+    out, cache = [], {}
+    try:
+        days = sorted(rec.list_days_sitemap(client, since, today), key=lambda p: p["dateIssued"])
+    except FetchError as exc:
+        log("  [gap] the Record's sitemap did not answer: {0}".format(str(exc)[:80]))
+        raise
+    roster = usrec.Roster(conn, us_store.congress_on(today))
+    for pkg in days:
+        pid, date = pkg["packageId"], pkg["dateIssued"]
+        try:
+            granules = rec.parse_mods(client.get_bytes(rec.MODS.format(pid), FEED,
+                                                       "mods-{0}".format(pid)))
+        except (FetchError, ValueError) as exc:
+            log("  [gap] {0} MODS: {1}".format(pid, str(exc)[:70]))
+            continue
+        dd = usrec.read_digest(client, pid, granules)
+        if dd is not None and dd[0] == 0:
+            continue
+        first = usrec.granules_to_read(granules, dd[2] if dd else None)
+        todo = first + [g for g in usrec.granules_to_read(granules) if g not in first]
+        found = set()
+        for g in todo:
+            if dd is not None and len(found) >= dd[0] and g not in first:
+                break
+            try:
+                text = rec.page_text(client.get_bytes(rec.PAGE.format(pid, g["granule_id"]),
+                                                      FEED, g["granule_id"]))
+            except FetchError as exc:
+                log("  [gap] {0}: {1}".format(g["granule_id"], str(exc)[:70]))
+                continue
+            for d in usrec.parse_record_votes(text):
+                if d["roll"] in found:
+                    continue
+                found.add(d["roll"])
+                congress, session = us_store.congress_on(date), us_store.session_on(date)
+                if d["error"]:
+                    log("  [gap] Senate vote {0} of {1}: {2}; not briefed".format(
+                        d["roll"], date, d["error"]))
+                    continue
+                unknown = usrec.resolve(d, roster)
+                d.update(congress=congress, session=session, date=date)
+                bill = bill_record(client, usr.legis_bill_key(d.get("legis_num"), congress), cache)
+                v = to_vote(d, bill, tax, wl)
+                v["links"].append(("the day's Congressional Record", RECORD_DAY.format(pid)))
+                v["notes"].append("Read from the Congressional Record (senate.gov refuses our "
+                                  "networks); names are matched by surname.")
+                if unknown:
+                    v["notes"].append("Not matched to a senator, so left out: {0}.".format(
+                        ", ".join(unknown)))
+                out.append(v)
+        if dd is not None and len(found) < dd[0]:
+            log("  [gap] {0}: the Digest counts {1} roll call(s), the Record printed {2}".format(
+                pid, dd[0], len(found)))
+    return out
+
+
 def menu_dates(raw, year):
     """[(vote number, issue, ISO date)] from a Senate session menu ('18-Dec')."""
     root = ET.fromstring(raw)
@@ -266,9 +377,11 @@ def menu_dates(raw, year):
     return out
 
 
-def collect(client, chamber, since, today, log=print):
+def collect(client, chamber, since, today, log=print, conn=None):
     tax = filt.load_taxonomy(usr.TAXONOMY)
     wl = usr.empty_watchlist()
+    if chamber == "senate" and conn is not None:
+        return record_votes(client, since, today, tax, wl, conn, log)
     if chamber == "senate":
         return senate_votes(client, since, today, tax, wl, log)
     return house_votes(client, since, today, tax, wl, usr.congress_key(), log)
@@ -278,6 +391,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--chamber", choices=("house", "senate"), default="house")
+    ap.add_argument("--source", choices=("senate.gov", "record"), default="senate.gov",
+                    help="the Senate's source: its own files, or the Congressional Record")
     ap.add_argument("--since", default="", help="YYYY-MM-DD (default: {0} days ago)".format(WINDOW_DAYS))
     ap.add_argument("--today", default="", help="YYYY-MM-DD (default: today, UTC)")
     ap.add_argument("--force", action="store_true", help="rewrite and resend briefs that exist")
@@ -286,12 +401,25 @@ def main():
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     args = ap.parse_args()
     today = args.today or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-    since = args.since or vote_brief.window_start(today, WINDOW_DAYS)
+    record = args.chamber == "senate" and args.source == "record"
+    since = args.since or vote_brief.window_start(
+        today, RECORD_WINDOW_DAYS if record else WINDOW_DAYS)
     client = guard(HttpClient(raw_dir=args.raw_dir), FEED)
+    conn = None
+    if record:
+        try:
+            conn = roster_conn(client.get_bytes(LEGISLATORS_URL, FEED, "legislators-current"))
+        except (FetchError, ValueError, KeyError) as exc:
+            print("  [gap] Senate from the Record: no senator roster ({0}); Senate not "
+                  "briefed this run".format(str(exc)[:80]))
+            return 1
     try:
-        votes = collect(client, args.chamber, since, today)
+        votes = collect(client, args.chamber, since, today, conn=conn)
     except FetchError:
         return 1
+    finally:
+        if conn is not None:
+            conn.close()
     vote_brief.run("us", votes, out_dir=args.out, force=args.force, dm=not args.no_dm)
     return 0
 

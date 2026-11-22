@@ -1,6 +1,6 @@
 # OSORIO MARIN SANTIAGO
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** ALIANZA VERDE; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** CALDAS
@@ -13,6 +13,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 16 Oct 2025 | ESTRUCTURA DE DONACIONES,TRASPLANTES Y COMPONENTES ANATÓMICOS | camara/2025/428 | author | organ donation |
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Cuarta (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

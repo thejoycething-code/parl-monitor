@@ -9,7 +9,8 @@
     python3 tools/country_debate_pack.py --pack data/packs/it-2026-10-14-... --onside
 
 A manual command, like tools/debate_pack.py (UK) and tools/de_debate_pack.py
-(Germany): no scheduled job. Reads the store read-only; fetches nothing, calls
+(Germany); the weeklies make packs for the coming fortnight's big debates
+with tools/country_debate_packs.py (21 October 2026). Reads the store read-only; fetches nothing, calls
 no AI, posts nothing. Writes data/packs/<cc>-<date>-<slug>/.
 
 --find narrows by the item's own words or keys; --item names the bill,

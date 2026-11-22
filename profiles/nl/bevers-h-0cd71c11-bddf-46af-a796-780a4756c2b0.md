@@ -1,6 +1,6 @@
 # Bevers, H.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `0cd71c11-bddf-46af-a796-780a4756c2b0`
@@ -13,11 +13,28 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (18 January 2022 to 5 December 2023); VVD (4 July 2024 to 11 May 2026).
 
-## Votes on our ground (430)
+## 5CA placement
 
-Recorded positions (13): “Tegen” 9, “Voor” 4.
-DERIVED positions (417, from the group's vote, X5; not recorded per member): “Voor” 219, “Tegen” 198.
-By area (every vote): abortion: “Tegen” 31, “Voor” 18; assisted dying: “Tegen” 16, “Voor” 10; gender medicine and children: “Tegen” 4, “Voor” 2; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 41, “Tegen” 16; parental rights and education: “Voor” 36, “Tegen” 29; free speech and civil liberties: “Tegen” 36, “Voor” 32; religious freedom: “Tegen” 26, “Voor” 21; marriage and family: “Voor” 22, “Tegen” 18; surrogacy and embryology: “Tegen” 15, “Voor” 14; prostitution and trafficking: “Voor” 30, “Tegen” 22; organ donation: “Voor” 4, “Tegen” 3.
+- abortion (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-25; weak (automatic verdict, not signed off)).
+- conversion practices (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-09; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-09; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-02-04; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
+
+## Votes on our ground (459)
+
+Recorded positions (14): “Tegen” 9, “Voor” 5.
+DERIVED positions (445, from the group's vote, X5; not recorded per member): “Voor” 233, “Tegen” 212.
+By area (every vote): abortion: “Tegen” 32, “Voor” 18; assisted dying: “Tegen” 16, “Voor” 10; gender medicine and children: “Tegen” 4, “Voor” 3; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 41, “Tegen” 17; parental rights and education: “Voor” 37, “Tegen” 29; free speech and civil liberties: “Tegen” 44, “Voor” 38; religious freedom: “Tegen” 26, “Voor” 24; marriage and family: “Voor” 22, “Tegen” 20; surrogacy and embryology: “Tegen” 15, “Voor” 14; prostitution and trafficking: “Voor” 35, “Tegen” 25; organ donation: “Voor” 4, “Tegen” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +61,7 @@ The latest 20:
 | 7 Apr 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Stoffer over het beperken van de registratieplicht tot grotere scholen; on: Wijziging van de Leerplichtwet 1969 en e…](https://www.tweedekamer.nl/zoeken?qry=2026Z06337) · **watched** · bill's areas · their vote meant: rejected the amendment, so the registration duty applies to schools of every size (read by the free session judge) | parental rights and education, tier 2 |
 | 7 Apr 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Stoffer over een register van artsen, pedagogen en psychologen met specifieke bekwaamheid op het terrein van kindere…](https://www.tweedekamer.nl/zoeken?qry=2026Z06271) · **watched** · bill's areas · their vote meant: rejected the amendment, so no such register would be created (read by the free session judge) | parental rights and education, tier 2 |
 
-410 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+439 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

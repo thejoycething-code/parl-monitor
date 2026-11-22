@@ -33,13 +33,13 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: PROYECTO DE LEY "MODIFICACION DE LOS ARTICULOS 210 (PROCEDIMIENTO) Y 440 (ACTOS DE LA AUDIENCIA inciso e.) DE LA LEY 603 CODIGO DE LAS FAMILIAS Y EL PROCESO FAMILIAR". Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Legislativa Plurinacional. Where it stands: Proyecto de Ley en Tratamiento (last recorded event: 2026-09-18). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PROYECTO DE LEY "MODIFICACION DE LOS ARTICULOS 210 (PROCEDIMIENTO) Y 440 (ACTOS DE LA AUDIENCIA inciso e.) DE LA LEY 603 CODIGO DE LAS FAMILIAS Y EL PROCESO FAMILIAR". Who: [CAMPAIGNER: who brought it]. The decision lies with the Asamblea Legislativa Plurinacional. Where it stands: Proyecto de Ley en Tratamiento (last recorded event: 2026-11-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PROYECTO DE LEY "MODIFICACION DE LOS ARTICULOS 210 (PROCEDIMIENTO) Y 440 (ACTOS DE LA AUDIENCIA inciso e.) DE LA LEY 603 CODIGO DE LAS FAMILIAS Y EL PROCESO FAMILIAR" (PL 788/2025-2026 CD)
 - Who: [CAMPAIGNER: who brought it]; Asamblea Legislativa Plurinacional
-- Stage: Proyecto de Ley en Tratamiento (2026-09-18)
+- Stage: Proyecto de Ley en Tratamiento (2026-11-17)
 - Next date: none published
 - 5CA summary: N/A: this parliament publishes no member votes, so there is no 5CA.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the Asamblea Legislativa Plurinacional (asambleístas).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-09-18: PROYECTO DE LEY "MODIFICACION DE LOS ARTICULOS 210 (PROCEDIMIENTO) Y 440 (ACTOS DE LA AUDIENCIA inciso e.) DE LA LEY..., stage 'Proyecto de Ley en Tratamiento'.
+2026-11-17: PROYECTO DE LEY "MODIFICACION DE LOS ARTICULOS 210 (PROCEDIMIENTO) Y 440 (ACTOS DE LA AUDIENCIA inciso e.) DE LA LEY..., stage 'Proyecto de Ley en Tratamiento'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,7 +161,8 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the BO store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: WATCHED `PL 788/2025-2026 CD`, https://diputados.gob.bo/leyes/pl-no-788-2025-2026/, areas 9 (marriage and family).
 - Watchlist note: Amends Ley 603, Codigo de las Familias y del Proceso Familiar (arts 210, 440)
-- Key dates: introduced 2026-09-18; last recorded event 2026-09-18; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Session judge: A narrow amendment to hearing procedure in Bolivia's Families Code. Background only unless the text touches substantive family law, so no action yet.
+- Key dates: introduced 2026-11-17; last recorded event 2026-11-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `PL 788/2025-2026 CD` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 788/2025-2026 CD --by NAME`.
 - 5CA: none; the BO source publishes no member votes.
@@ -172,3 +173,6 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-11-15 tools/country_briefs.py refreshed by the builder
+- 2026-11-22 tools/country_briefs.py refreshed by the builder

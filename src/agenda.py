@@ -22,6 +22,23 @@ WHAT A COUNTRY SUPPLIES (src/agendas/<cc>.py):
     def fetch(client, today, days, log=print) -> Fetched
     def resolve(conn, refs) -> refs    # optional: printed numbers to store keys
 
+and optionally, for a part of the source that may refuse us while another
+collector stores the same records (Canada, 22 October 2026):
+
+    def fill_from_store(conn, today, days, fetched, log=print) -> Fetched
+
+or, in place of `fetch`, for a country whose forward schedule is already
+read into the store by its own collector (19 October 2026: Ireland's
+tools/ie_schedule.py, the US's tools/us_schedule.py, Australia's
+tools/au_schedule.py, the EU's tools/eu_agenda.py and eu_committees.py):
+
+    def read_store(conn, today, days, log=print) -> Fetched
+
+which turns those rows into points without a second request to the source.
+The collector stays the one reader of the source (its fixtures, its gaps,
+its own edition sections); the module only maps what it stored. Run the
+agenda step AFTER the collector, in the same job.
+
 `fetch` reads the source through src/http.py (archived to data/raw/) and
 returns `Fetched(points, horizon, next_sitting, note, gaps)`. A point is a
 dict built with `point()`. Its `refs` are candidate keys already in the
@@ -184,7 +201,16 @@ def _empty_watchlist():
 
 
 def bill_rows(conn, bills, keys):
-    """{key: (areas, tier, title)} for the keys present in the bill table."""
+    """{key: (areas, tier, title)} for the keys present in the bill table.
+    `bills` may also be a tuple of such specs (20 October 2026: Australia's
+    points name an instrument's Register ID or a bill's ParlInfo ID, two
+    tables): each is asked, the first that holds a key wins."""
+    if bills and isinstance(bills[0], (tuple, list)):
+        out = {}
+        for spec in bills:
+            for k, v in bill_rows(conn, spec, [k for k in keys if k not in out]).items():
+                out[k] = v
+        return out
     if not bills or not keys:
         return {}
     table, keycol, titlecol = bills[:3]
@@ -281,6 +307,11 @@ def store(conn, cc, points, today):
 
 
 def record_run(conn, cc, today, result, n_ground):
+    # A history backfill run (PM_BACKFILL=1, 23 October 2026: Chris,
+    # "backfill everyone back to 2010") is not the weekly's run: its row
+    # would say the weekly's step ran. src/db.step_heartbeat, for run tables.
+    if os.environ.get("PM_BACKFILL") == "1":
+        return
     conn.execute(
         "INSERT INTO country_agenda_runs (cc, run_date, items, on_ground, horizon, "
         "next_sitting, note) VALUES (?,?,?,?,?,?,?) ON CONFLICT(cc, run_date) DO UPDATE SET "
@@ -291,6 +322,22 @@ def record_run(conn, cc, today, result, n_ground):
     conn.commit()
 
 
+def adapter_or_latam(cc):
+    """The country's edition adapter (src/editions/<cc>.py) or, for a Latam
+    country, which has none (its edition is the monthly src/latam.py), a
+    minimal one: taxonomy-es for its code and config/watchlist-<cc>.yaml
+    (added 21 October 2026 for Colombia, src/agendas/co.py)."""
+    from src import country_edition as ce
+    from src import latam
+    try:
+        return ce.adapter(cc)
+    except ImportError:
+        if cc not in latam.COLLECTED:
+            raise
+    return ce.Country(cc=cc, name=latam.NAMES.get(cc, cc), chamber="", language="es",
+                      taxonomies=(("taxonomy-es.yaml", cc),), items=lambda *a, **k: [])
+
+
 def collect(conn, cc, client, today, days=FETCH_DAYS, config_dir=None, log=print,
             mod=None, country=None):
     """One country's agenda: fetch, classify, store. Returns (points, on
@@ -298,9 +345,17 @@ def collect(conn, cc, client, today, days=FETCH_DAYS, config_dir=None, log=print
     from src import country_edition as ce
     from src import db
     mod = mod or module(cc)
-    country = country or ce.adapter(cc)
+    country = country or adapter_or_latam(cc)
     ensure_schema(conn)
-    result = mod.fetch(client, today, days, log)
+    if hasattr(mod, "read_store"):
+        result = mod.read_store(conn, today, days, log)
+    else:
+        result = mod.fetch(client, today, days, log)
+        # A part of the source that refused us may be filled from what another
+        # collector stored (22 October 2026: Canada's House committee meetings
+        # from openparliament.ca while the House refuses us, src/agendas/ca.py).
+        if hasattr(mod, "fill_from_store"):
+            result = mod.fill_from_store(conn, today, days, result, log)
     for g in result.gaps:
         db.record_gap(conn, "{0}-agenda".format(cc), g, today)
     if result.gaps and not result.points:

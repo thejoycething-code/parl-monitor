@@ -1,5 +1,5 @@
 """The Australian vote tracker and member profiles (src/au_profiles.py,
-tools/make_au_votes.py, templates/au-votes.html). Small in-memory stores and
+src/older_vote_pages.py on the shared template since 23 October 2026). Small in-memory stores and
 temporary stance files; no network.
 
 The rule under test: a vote's direction is a SIGNED human judgement. With a
@@ -31,7 +31,13 @@ def _load(name):
     return mod
 
 
-mk = _load("make_au_votes")
+# (23 October 2026: Chris, 'Move them onto the shared template'): tools/make_au_votes.py and
+# templates/au-votes.html are gone. The data tests below now read the same data
+# through src/older_vote_pages.older_data (the old build_data, moved), and the
+# page tests render the page the shared builder makes (src/older_vote_pages.build,
+# templates/country-votes.html, tools/make_country_votes.py).
+from src import country_votes as cv  # noqa: E402
+from src import older_vote_pages as ovp  # noqa: E402
 
 MEMBERS = [  # person, name, party, house, electorate, phid, current
     ("101", "Ann Ally", "Liberal Party", "senate", "Tasmania", "AB1", 1),
@@ -116,7 +122,16 @@ def stance_file(signed_keys=()):
 def build(signed_keys=()):
     path = stance_file(signed_keys)
     try:
-        return mk.build_data(store(), stance_path=path, today="2026-10-09")
+        return ovp.older_data(store(), "au", "2026-10-09", stance_path=path)
+    finally:
+        os.unlink(path)
+
+
+def shared_page(signed_keys=()):
+    """The shared template's page for the fixture store (23 October 2026: Chris, 'Move them onto the shared template')."""
+    path = stance_file(signed_keys)
+    try:
+        return cv.render_page(ovp.build(store(), "au", "2026-10-09", stance_path=path))
     finally:
         os.unlink(path)
 
@@ -179,7 +194,7 @@ class UnsignedShowsNoDirectionTests(unittest.TestCase):
         self.assertEqual(data["placements"], {})
 
     def test_drafted_wording_never_reaches_the_page(self):
-        page = mk.render(build())
+        page = shared_page()
         for token in ("WHYAYE", "WHYNO", "AYEMEANS", "REASON-y"):
             self.assertNotIn(token, page)
         self.assertNotIn('"direction":', page)
@@ -193,7 +208,7 @@ class SignedShowsDirectionTests(unittest.TestCase):
         self.assertEqual(d["reading"], "signed")
         self.assertEqual(d["direction"]["ours"], "Nay")
         self.assertNotIn("direction", by_key(data)["senate-2026-09-14-1"])
-        self.assertIn("WHYNO-against", mk.render(data))
+        self.assertIn("WHYNO-against", shared_page(signed_keys=("senate-2026-09-17-8",)))
 
     def test_signed_reading_places_members_in_5ca(self):
         data = build(signed_keys=("senate-2026-09-17-8",))
@@ -209,11 +224,14 @@ class SignedShowsDirectionTests(unittest.TestCase):
 
 class PageTests(unittest.TestCase):
     def test_render_embeds_data_and_escapes_script_close(self):
-        page = mk.render(build())
+        page = shared_page()
         self.assertNotIn("/*__DATA__*/", page)
         blob = re.search(r"const DATA = (\{.*?\});\n", page, re.S).group(1)
         self.assertEqual(len(json.loads(blob)["divisions"]), 3)
-        self.assertEqual(page.lower().count("</script>"), 1)
+        # The shared template's script and the member card's (src/member_cards.py):
+        # no </script> from the data blob (23 October 2026: Chris, 'Move them onto the shared template').
+        self.assertEqual(page.lower().count("</script>"),
+                         cv.render_page({"name": "x", "cc": "au"}).lower().count("</script>"))
 
     def test_main_writes_the_page_from_a_store_file(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -223,11 +241,11 @@ class PageTests(unittest.TestCase):
             src.backup(dst)
             dst.close()
             out = os.path.join(tmp, "au-votes.html")
-            stance = stance_file()
-            try:
-                self.assertEqual(mk.main(["--db", dbp, "--out", out, "--stance", stance]), 0)
-            finally:
-                os.unlink(stance)
+            # The shared builder writes the page (23 October 2026: Chris, 'Move them onto the shared template'); it reads
+            # config/au_stance.yaml, so the fixture's drafts are not used here.
+            mcv = _load("make_country_votes")
+            self.assertEqual(mcv.main(["--db", dbp, "--out", tmp, "--country", "au",
+                                       "--date", "2026-10-09"]), 0)
             with open(out, encoding="utf-8") as fh:
                 self.assertIn("How did your MP or senator vote?", fh.read())
 
@@ -237,18 +255,19 @@ class PageTests(unittest.TestCase):
 
 
 class WiringTests(unittest.TestCase):
-    def test_weekly_builds_the_page_after_the_5ca_and_commits_it(self):
+    # (23 October 2026: Chris, 'Move them onto the shared template'): the weekly no longer builds the page (it was
+    # "builds the page after the 5CA and commits it"); the shared builder does,
+    # at every deploy and in the Sunday editions-session-judge job.
+    def test_weekly_no_longer_builds_the_page(self):
         with open(os.path.join(ROOT, "jobs", "au-weekly.sh"), encoding="utf-8") as fh:
             script = fh.read()
-        self.assertLess(script.index("tools/au_5ca.py --all"), script.index("tools/make_au_votes.py"))
-        self.assertLess(script.index("tools/make_au_votes.py"), script.rindex("tools/db_state.py --push"))
-        self.assertRegex(script, r"make_au_votes\.py[^\n]*\\\n\s*\|\| echo \"  \[gap\]")
-        commit = re.search(r"^# mini_run: commit (.+)$", script, re.M).group(1).split()
-        self.assertIn("partner_site", commit)
-        self.assertIn("docs", commit)
-        with open(os.path.join(ROOT, ".github", "workflows", "au-weekly.yml"), encoding="utf-8") as fh:
-            add = next(ln for ln in fh.read().splitlines() if ln.strip().startswith("git add "))
-        self.assertEqual({p.rstrip("/") for p in add.split()[2:]} - {"data"}, set(commit))
+        self.assertNotIn("python3 tools/make_au_votes.py", script)
+        self.assertFalse(os.path.exists(os.path.join(ROOT, "tools", "make_au_votes.py")))
+        self.assertFalse(os.path.exists(os.path.join(ROOT, "templates", "au-votes.html")))
+        self.assertFalse(os.path.exists(os.path.join(ROOT, "docs", "au-votes.html")))
+        with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as fh:
+            self.assertIn("python3 tools/make_country_votes.py", fh.read())
+        self.assertIn("au", cv.ADAPTED)
 
 
 if __name__ == "__main__":

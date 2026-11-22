@@ -723,7 +723,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XVII/171782"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Votação do recurso da decisão do PAR:"
     "on": "Altera a Lei n.º 38/2018, de 7 de agosto e estabelece o quadro jurídico da sua implementação"
     dated: "2026-03-20"
@@ -774,7 +776,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XVII/172100"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissão de Assuntos Constitucionais, Direitos, Liberdade e Garantias, sem votação, por 60 dias, do Projeto de Lei n.º 630/XVII"
     "on": "Altera o Código Penal balizando os limites da ação penal no respeito pela liberdade de expressão"
     dated: "2026-06-12"
@@ -995,3 +999,19 @@ divisions:
     why_nay: "Voted Contra on XVII/R/1144 (Opposition to the European Democracy Shield): against passing it, against CitizenGO's position."
     reasoning: "Area 7 (free speech and civil liberties). Bill direction on file for XVII/R/1144 (a draft): passing it is WITH us -- Opposition to the European Democracy Shield; rejected 25 September 2026. This vote is a vote on the whole text or the motion itself, so A favor is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "XVII/193131"
+    status: needs_reading
+    title: "Votação na generalidade:"
+    "on": "Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho"
+    dated: "2026-10-16"
+    chamber: "ar"
+    areas: [10]
+    watched: "XVII/J/623"
+    result: "Aprovado"
+    lobbies: "A favor: PSD 89, CH 60, IL 9, CDS-PP 2. Abstain: PS 58, L 6, PCP 3, BE 1, JPP 1, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVII/J/623: CitizenGO's position on 'Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"

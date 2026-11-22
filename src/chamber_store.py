@@ -37,7 +37,13 @@ QUESTIONS are short: the question's title and, where the source gives it, its
 subject index and summary, through src/filter.filter_item (tier 1 or 2). The
 ANSWER never lends an area (a minister's words are not the asker's ground) and
 is never pasted into an edition: the row keeps at most whether and when it
-was answered.
+was answered. Since 19 October 2026 the question's full text and the
+government's answer are read for the questions on our ground by
+src/pq_answers.py (tools/pq_answers.py, a reader per country), which stores
+both whole in pq_answers, may add to a row the areas whose tier-1 term is in
+the QUESTION's own words (src/amendtext.gated; the answer still lends none),
+and puts one line under the question in the edition: who answered, when, and
+one sentence of the answer.
 
 IN THE EDITION (src/country_edition.py, kinds "speech" and "question"):
 speeches are grouped by debate, one entry per debate in the window (its days
@@ -69,15 +75,48 @@ COUNTRIES = {
     "fr": ("speeches", "questions"),
     "br": ("questions", "speeches"),
     "pt": ("questions",),
-    "be": ("speeches",),
+    "be": ("speeches", "questions"),   # written questions since 19 October 2026 (tools/be_chamber.py)
     # Remaining speech coverage (11 October 2026, branch gaps-speeches):
     # Croatia (the Sabor's transcripts), Slovakia (the NR SR's debate
     # record), and speeches added to Poland (the Sejm's per-statement
     # transcripts) and Brazil (the Câmara's plenary speeches). Additive:
     # each country's existing feed keeps its tables and its step order.
-    "hr": ("speeches",),
+    "hr": ("speeches", "questions"),      # questions: e-Doc cards (19 October 2026)
     "sk": ("speeches",),
+    # Canada: House of Commons written questions only (19 October 2026,
+    # tools/ca_chamber.py); Canada's speeches are ca_speeches (tools/ca_hansard.py).
+    "ca": ("questions",),
+    # Parity packages 10 and 11 (21 October 2026, branch speeches-questions):
+    # Italy (the Camera's stenografici and its sindacato ispettivo through
+    # dati.camera.it), Portugal's speeches (the Diário da Assembleia, I Série,
+    # beside its questions), Argentina (the Senate's versiones taquigráficas
+    # and its pedidos de informes) and Hungary (the W-API's felszólalások).
+    "it": ("speeches", "questions"),
+    "ar": ("speeches", "questions"),
+    "hu": ("speeches",),
 }
+# Portugal's speeches joined its questions on 21 October 2026 (additive).
+COUNTRIES["pt"] = ("questions", "speeches")
+# Mexico's proposiciones con punto de acuerdo (23 October 2026: Chris, 'Try
+# everything here now'): the Gaceta's Anexo III, read on GitHub's runners by
+# tools/mx_gaceta.py, kind 'proposicion'. Speeches since 29 October 2026
+# (Chris approved): the Crónica's versiones estenográficas and Diario de los
+# Debates, read on the runners by tools/mx_chamber.py.
+COUNTRIES["mx"] = ("questions", "speeches")
+
+
+# The Dominican Republic (13 November 2026: Chris, "proceed filling other
+# gaps"): the Cámara de Diputados' Debates and Actas (tools/do_chamber.py).
+COUNTRIES["do"] = ("speeches",)
+# Guatemala (19 November 2026: Chris, "Yes please"): the Congreso's Diario de
+# Sesiones, February 2024 to September 2026, sent as PDFs in answer to
+# information request 727-2026 and read from a folder on the Mac Mini
+# (tools/gt_chamber.py --dir; congreso.gob.gt's robots.txt disallows *.pdf).
+COUNTRIES["gt"] = ("speeches",)
+# Countries with no src/editions/<cc>.py: the taxonomy files their chamber
+# collector reads (as their vote collector does).
+NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),),
+                         "gt": (("taxonomy-es.yaml", "gt"),)}
 
 
 def heartbeat(cc):
@@ -89,8 +128,65 @@ def heartbeat(cc):
 # sittings, the month the new countries were built.
 FIRST_RUN_FROM = "2026-09-01"
 
+# THE QUESTIONS' ONE-OFF BACKFILL (21 October 2026, branch pq-answers-fix).
+# The parity audit found the French, Portuguese, Brazilian and Belgian answer
+# readers finding every question unanswered, and the Dutch and Polish ones
+# thin. Not a reader bug: each reader, asked live that day, reads answered
+# questions correctly (FR QE 12000, PT P/1830, NL 2026Z19366, PL I 10/19596),
+# and the questions on our ground were all tabled since FIRST_RUN_FROM, too
+# recent to be answered. Governments take months: of the Assemblée's
+# questions écrites tabled in September 2026, 48 of 806 had an answer on 21
+# October, against 401 of 560 a year before; Portugal's, 43 of 191; the
+# Câmara's RICs of early September were still with its Mesa, not yet sent to
+# the minister; every Dutch one of September had a delay notice. Croatia's
+# e-Doc walk only ever read since its last lookback (8 questions, none on our
+# ground) because its speeches had already made its first run. So, ONCE per
+# country, the questions step reads back to QUESTIONS_FROM: the questions
+# whose answers are coming in now. Marked done in <cc>_record_reads
+# (QUESTIONS_BACKFILL_DOC) when the step finished inside its budget with no
+# gap; a run the budget or a failed list stopped tries again next week. Countries with an answer reader
+# that needed it only; the others keep their window.
+QUESTIONS_FROM = "2026-03-01"
+QUESTIONS_BACKFILL = ("fr", "pt", "br", "be", "nl", "pl", "hr")
+QUESTIONS_BACKFILL_DOC = "questions-backfill:" + QUESTIONS_FROM
+# THE WHOLE TERM FOR THE LEADERS (23 October 2026: Chris, parity for the
+# leaders). The UK keeps every written question of the session with its
+# answer; March 2026 left the Netherlands without the Kamer's first four
+# months and Poland without two and a half years of its term. These read
+# back to the start of the current term instead, once, by the same rule
+# (first, marked done in <cc>_record_reads under their own date only when
+# the step finished in its budget with no gap). France reads its whole
+# legislature every week from its dumps (tools/fr_chamber.py), so needs none.
+QUESTIONS_TERM_FROM = {
+    "nl": "2025-11-12",         # the Tweede Kamer installed after the election of 29 October 2025
+    "pl": "2023-11-13",         # the Sejm's 10th term
+}
+
+
+def questions_from(cc):
+    """How far back this country's questions are read once: the start of the
+    term for the leaders (QUESTIONS_TERM_FROM), else QUESTIONS_FROM."""
+    return QUESTIONS_TERM_FROM.get(cc, QUESTIONS_FROM)
+
+
+def backfill_doc(cc):
+    return "questions-backfill:" + questions_from(cc)
+
+
+def questions_backfill_due(conn, cc):
+    """True when this country's questions have not yet been read back to
+    questions_from(cc)."""
+    if cc not in QUESTIONS_BACKFILL or "questions" not in COUNTRIES.get(cc, ()):
+        return False
+    try:
+        return conn.execute("SELECT 1 FROM {0}_record_reads WHERE doc_id=?".format(cc),
+                            (backfill_doc(cc),)).fetchone() is None
+    except Exception:                                   # noqa: BLE001 - no table yet
+        return False
+
 SPEECH_CAP = 20000          # a whole speech, as Germany keeps (src/stance.py reads it)
 EXCERPT = 260
+WHYLINE_EXCERPT = 120       # the excerpt kept beside a speech's English line
 MAX_SPEAKERS = 6            # speakers named under one debate in the edition
 QUESTION_TEXT_CAP = 2000
 
@@ -189,9 +285,14 @@ def load_taxonomies(cc, by_file=False):
     speech to the list of its language (Switzerland)."""
     from src import filter as filt
     import importlib
-    country = importlib.import_module("src.editions.{0}".format(cc)).COUNTRY
+    try:
+        pairs = importlib.import_module("src.editions.{0}".format(cc)).COUNTRY.taxonomies
+    except ImportError:
+        # A country with no edition adapter (the Dominican Republic, 13
+        # November 2026): the list its own collector already reads.
+        pairs = NO_EDITION_TAXONOMIES[cc]
     out = {}
-    for fname, code in country.taxonomies:
+    for fname, code in pairs:
         path = os.path.join(ROOT, "config", fname)
         if os.path.exists(path):
             out[fname] = filt.load_taxonomy(path, country=code)
@@ -410,8 +511,8 @@ def read_state(conn, cc, doc_id):
 
 def stamp(conn, heartbeat, today, note):
     """A STEP heartbeat in source_runs (tools/coverage.py AWAITING_FIRST_RUN)."""
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (heartbeat, today, os.environ.get("GITHUB_RUN_ID"), note))
+    from src import db
+    db.step_heartbeat(conn, heartbeat, today, note)
 
 
 def gap(conn, feed, detail, log=print):
@@ -439,6 +540,13 @@ QUESTION_KINDS = {
     "written": "Written question", "oral": "Oral question",
     "interpellation": "Interpellation", "request": "Request for information",
     "government": "Question to the government", "urgent": "Urgent question",
+    # The French Sénat's (tools/fr_chamber.py, 23 October 2026: Chris, parity
+    # for the leaders), told apart from the Assemblée's in the edition's line.
+    "senate written": "Written question (Sénat)", "senate oral": "Oral question (Sénat)",
+    "senate government": "Question to the government (Sénat)",
+    # Mexico's (tools/mx_gaceta.py): a deputy's motion asking the Executive or
+    # another body to act or report, turned to a committee.
+    "proposicion": "Proposición con punto de acuerdo",
 }
 
 
@@ -459,19 +567,53 @@ def _speaker(r):
 # Canada's ca_speeches (src/ca_store.py: Hansard and committee interventions,
 # read by tools/ca_monitor.py) likewise; src/editions/ca.py is a reader too.
 LEGACY = ("de", "ca")
+# The columns of the shared speech table this reader groups on. A
+# <cc>_speeches table without them has its own shape and its own reader
+# (20 October 2026): the EU's eu_speeches (no chamber, debate_id or
+# speaker), Australia's au_speeches (OpenAustralia's parse), Ireland's and
+# the provinces'. Before this check the EU's raised IndexError on "chamber"
+# in every country_edition.gather for the EU, so the EU tracker
+# (src/country_site.py) and its vote timelines read none of the EU's own
+# items; Australia's escaped only because its table has no speech_id to
+# order by, which the reader takes for a missing table.
+SHARED_SPEECH_COLUMNS = ("speech_id", "doc_id", "date", "chamber", "debate_id", "debate",
+                         "speaker", "party", "role", "excerpt", "url", "areas",
+                         "matched_terms", "tier")
+
+
+def shared_speeches(conn, cc):
+    """True when <cc>_speeches has the shared shape (or is missing, which the
+    reader already reads as no rows); False for a table of its own shape."""
+    have = {r[1] for r in conn.execute("PRAGMA table_info({0}_speeches)".format(cc))}
+    return not have or set(SHARED_SPEECH_COLUMNS) <= have
+
+
+def _has_pq_answers(conn):
+    try:
+        return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND "
+                            "name='pq_answers'").fetchone() is not None
+    except Exception:                                   # noqa: BLE001
+        return False
 
 
 def edition_items(conn, cc, since, until, wl):
     """The country's speeches (one item per debate and sitting) and questions
     on our ground in the window, for src/country_edition.py. [] when the
-    country has no such tables, or keeps its own (LEGACY)."""
+    country has no such tables, or keeps its own (LEGACY); no speeches from a
+    speech table of another shape (shared_speeches)."""
     from src import country_edition as ce
-    if cc in LEGACY:
+    if cc in LEGACY or not re.match(r"^[a-z]+$", cc or ""):
         return []
+    from src import country_whylines
+    # The session judge's English line on what each member argued (the 5CA
+    # card's line, src/country_whylines.py, 19 October 2026), when written.
+    said = country_whylines.load(conn, cc)
     out = []
     groups = {}
-    for r in ce.rows(conn, "SELECT * FROM {0}_speeches WHERE {1} ORDER BY date, speech_id"
-                     .format(cc, ce.window_sql("date")), (since, until)):
+    speeches = ce.rows(conn, "SELECT * FROM {0}_speeches WHERE {1} ORDER BY date, speech_id"
+                       .format(cc, ce.window_sql("date")), (since, until)) \
+        if shared_speeches(conn, cc) else []
+    for r in speeches:
         if not ce.areas_of(r["areas"]):
             continue
         # One entry per debate in the window: a bill debated over three days
@@ -489,6 +631,12 @@ def edition_items(conn, cc, since, until, wl):
                 names.append(n)
         lines = []
         for r in rs[:MAX_SPEAKERS]:
+            line = said.get(country_whylines.item_key(cc, "speech", r["speech_id"]))
+            if line:
+                lines.append("{0}{1}: {2} (“{3}”)".format(
+                    _speaker(r), " ({0})".format(ce.short_date(r["date"])) if len(days) > 1 else "",
+                    line.rstrip("."), ce.clip(ce.clean(r["excerpt"]), WHYLINE_EXCERPT)))
+                continue
             lines.append("{0}{1}: “{2}”".format(
                 _speaker(r), " ({0})".format(ce.short_date(r["date"])) if len(days) > 1 else "",
                 ce.clip(ce.clean(r["excerpt"]), EXCERPT)))
@@ -504,8 +652,18 @@ def edition_items(conn, cc, since, until, wl):
                            rs[0]["debate"] or "(debate title not published)", areas,
                            min(tiers) if tiers else None, False, url=rs[-1]["url"],
                            lines=lines, terms=rs[0]["matched_terms"], takeaway=take))
-    for r in ce.rows(conn, "SELECT * FROM {0}_questions WHERE {1} ORDER BY date, question_id"
-                     .format(cc, ce.window_sql("date")), (since, until)):
+    # A question asked before the window whose ANSWER came in it is an item
+    # too (21 October 2026, branch pq-answers-fix: answers take months, so
+    # most arrive for questions the edition listed weeks ago, or never did,
+    # QUESTIONS_FROM); it keeps its asked date and its line says when it
+    # was answered (src/pq_answers.annotate).
+    answered_sql = ""
+    if _has_pq_answers(conn):
+        answered_sql = (" OR question_id IN (SELECT question_key FROM pq_answers WHERE cc=? AND "
+                        "status IN ('answered', 'partial') AND {0})".format(ce.window_sql("answered")))
+    for r in ce.rows(conn, "SELECT * FROM {0}_questions WHERE ({1}){2} ORDER BY date, question_id"
+                     .format(cc, ce.window_sql("date"), answered_sql),
+                     (since, until) + ((cc, since, until) if answered_sql else ())):
         watched = r["question_id"] in wl
         if not ce.on_ground(r["areas"], watched):
             continue
@@ -571,13 +729,34 @@ class Run:
     def __init__(self, cc, conn, client, today, since, budget, taxes, dry_run=False, log=print):
         self.cc, self.conn, self.client, self.today = cc, conn, client, today
         self.since, self.budget, self.taxes = since, budget, taxes
+        # The end of the window, when the history backfill reads a past
+        # period (--until, 23 October 2026: Chris, "backfill everyone back to
+        # 2010"). None: up to today. Only the steps that can bound a list by
+        # date honour it (Netherlands, Brazil); run.today stays the day the
+        # rows are stamped.
+        self.until = None
+        # An earlier term or legislature (--term, the history backfill): only
+        # the steps that take one read it; None is the current.
+        self.term = None
         self.dry_run, self.log = dry_run, log
         self.docs = self.segments = self.speeches = self.questions = self.gaps = 0
+        # Gaps the source itself holds (27 October 2026, Chris approved): a
+        # rerun would record them again (src/history_backfill.PERMANENT_MARK).
+        self.permanent_gaps = 0
         self.stopped = False
 
-    def gap(self, detail):
+    def gap(self, detail, permanent=False):
+        """Record a gap. permanent=True: the source's own, a rerun of the same
+        files would record it again (a speaker id no roster has, a cell the
+        source truncates); anything else (a fetch failure, a refusal, a
+        roster not read) is transient and the period is retried."""
         self.gaps += 1
+        self.permanent_gaps += bool(permanent)
         gap(self.conn, "{0}-chamber".format(self.cc), detail, self.log)
+
+    def only_permanent_gaps(self):
+        """True when this run recorded gaps and every one was permanent."""
+        return bool(self.gaps) and self.gaps == self.permanent_gaps
 
     def speech(self, rec, match):
         self.speeches += 1
@@ -655,6 +834,10 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
     ap.add_argument("--since", help="ISO date; default {0} days back (documents dated "
                                     "after it are read or re-read)".format(lookback_days))
     ap.add_argument("--only", choices=sorted(steps), help="one feed only")
+    ap.add_argument("--term", help="an earlier term or legislature for the steps that take one "
+                                   "(the history backfill): Poland's Sejm term, ...")
+    ap.add_argument("--until", help="ISO date: the window's end, for a past period (the history "
+                                    "backfill); honoured by the steps that can bound a list")
     ap.add_argument("--budget-seconds", type=float, default=budget_seconds)
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     ap.add_argument("--reclassify", action="store_true", help="re-derive areas, offline")
@@ -676,16 +859,43 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
         configure(client)
     run = Run(cc, conn, client, today, since, drain.Budget(args.budget_seconds), taxes,
               dry_run=args.dry_run)
-    for name, fn in steps.items():
+    run.until = args.until
+    run.term = args.term
+    # The questions' one-off backfill (QUESTIONS_FROM): never with an explicit
+    # --since, and its step goes first so the speeches cannot spend its time.
+    back_to = questions_from(cc)
+    backfill = (not args.since and "questions" in steps and questions_backfill_due(conn, cc)
+                and since > back_to)
+    order = list(steps.items())
+    if backfill:
+        order.sort(key=lambda kv: kv[0] != "questions")
+    for name, fn in order:
         if args.only and name != args.only:
             continue
         if run.budget.exhausted():
             run.log("  {0}-chamber: no time left for {1}; next run".format(cc, name))
             break
+        filling = backfill and name == "questions"
+        if filling:
+            run.since = back_to
+            run.log("  {0}-chamber: questions read back to {1} once ({2})".format(
+                cc, back_to, "the term's start" if cc in QUESTIONS_TERM_FROM else "QUESTIONS_FROM"))
+        done, gaps_before = False, run.gaps
         try:
             fn(run)
+            # Done only when the step finished in its budget with no new gap
+            # (a list that failed is read again next run, 22 October 2026).
+            done = not run.stopped and run.gaps == gaps_before
         except Exception as exc:                    # noqa: BLE001
             run.gap("{0} failed: {1}: {2}".format(name, type(exc).__name__, str(exc)[:160]))
+        if filling:
+            run.since = since
+            if done and not args.dry_run:
+                mark_read(conn, cc, backfill_doc(cc), "questions", today, None, 0, 0, 0,
+                          today)
+            elif not done:
+                run.log("  {0}-chamber: the questions backfill did not finish; next run "
+                        "again".format(cc))
         if not args.dry_run:
             conn.commit()
     print("{0}-chamber: {1} document(s) read since {2}, {3} segment(s) in them; {4} speech(es) "
@@ -693,7 +903,9 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
               cc, run.docs, since, run.segments, run.speeches, run.questions,
               " (dry run, nothing stored)" if args.dry_run else "", run.gaps,
               "; stopped by the time budget, the rest next run" if run.stopped else ""))
-    if not args.dry_run and not run.gaps:
+    # A past period (--until, the history backfill) is not the weekly's
+    # step: its heartbeat is left alone.
+    if not args.dry_run and not run.gaps and not args.until and not args.term:
         stamp(conn, heartbeat(cc), today,
               "step heartbeat: tools/{0}_chamber.py".format(cc))
         conn.commit()

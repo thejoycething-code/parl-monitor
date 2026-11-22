@@ -33,15 +33,15 @@ Life
 
 ### 🔒 Background / Context
 
-What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile. Who: Sen. Sensi Filippo ed altri. The decision lies with the Senato della Repubblica. Where it stands: da assegn. a commis. (last recorded event: 2026-10-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile. Who: Sen. Sensi Filippo ed altri. The decision lies with the Camera dei deputati. Where it stands: assegnato (no esame) (last recorded event: 2026-10-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile (19/S.2057)
-- Who: Sen. Sensi Filippo ed altri; Senato della Repubblica
-- Stage: da assegn. a commis. (2026-10-06)
+- Who: Sen. Sensi Filippo ed altri; Camera dei deputati
+- Stage: assegnato (no esame) (2026-10-06)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Senato della Repubblica: FdI 64, PD-IDP 38, LSP-PSd'Az 29, M5S 26, FI-BP-PPE 22, Misto 9, Aut (SVP-PATT, Cb) 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 8, IV-CR 8.
+- 5CA summary: 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 Method:
 1. emails to the parlamentari during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Senato della Repubblica and a PDF of the total for every member
+3. a photographed handover at the Camera dei deputati and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Senato della Repubblica on 2026-11-05. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Camera dei deputati on 2026-11-05. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own parlamentari in the week before 2026-11-05. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Senato della Repubblica. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Camera dei deputati. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-05. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Senato della Repubblica on the eve of 2026-11-05, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Camera dei deputati on the eve of 2026-11-05, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,7 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Senato della Repubblica (parlamentari).
+All members of the Camera dei deputati (parlamentari).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 364; allies (++): 16; firm opponents (--): 35, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,13 +91,13 @@ All members of the Senato della Repubblica (parlamentari).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Senato della Repubblica: FdI 64, PD-IDP 38, LSP-PSd'Az 29, M5S 26, FI-BP-PPE 22, Misto 9, Aut (SVP-PATT, Cb) 8, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 8, IV-CR 8.
+1. **Vote arithmetic:** 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-06: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile, stage 'da assegn. a commis.'.
+2026-10-06: Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile, stage 'assegnato (no esame)'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -133,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Senato della Repubblica in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Camera dei deputati in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Camera dei deputati): ++ x16  + x196  0 x66  - x102  -- x35. Targets (Y): 364. The sheet is beside this file: it-disposizioni-in-materia-di-prevenzione-dell-infe-19-s-2057-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,6 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `19/S.2057`. Add a `bill_directions` line (direction with/against, why) to config/it_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc it --confirm-direction 19/S.2057 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: camera surrogacy and embryology, from CONFIRMED readings only. Readings for area 10: 45 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Italian.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -174,3 +176,8 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-12 tools/country_briefs.py drafted every cell
+- 2026-10-19 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-07 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

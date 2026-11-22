@@ -1,0 +1,432 @@
+# CONFIRMED by Chris 22 October 2026: "Confirm all 15, keep editions DM
+# only". Open entries below still await him.
+#
+# Decisions the CANADA monitor (federal and provinces) is waiting on, and the
+# ones Chris has already made. Same machinery as config/decisions.yaml and
+# config/decisions-de.yaml (src/decisions.py) against its own log, so a
+# why-line that calls something an open decision cannot recur week after
+# week with nobody owning it. Read by tools/ca_monitor.py (the federal
+# edition's "Decisions needed" block) and src/country_home.py (the Canada
+# staff home's card).
+#
+# DRAWN ONLY FROM THE RECORD. Every entry below quotes or cites where it
+# comes from: docs/canada-scope.md, docs/canada-provinces-scope.md,
+# docs/canada-federal-sources-scope.md, the dated notes in the Canadian
+# config files (config/ca_stance.yaml, config/watchlist-ca.yaml,
+# config/watchlist-prov.yaml), the job files and the merged PRs. Nothing is
+# decided here that the record does not show Chris deciding; where the record
+# leaves a question hanging, it is logged as OPEN and AWAITING CHRIS, with no
+# decide-by date, because none was ever set (the block says "no date set"
+# rather than inventing one). Chris confirms, corrects or strikes each entry.
+#
+# Kept SEPARATE from the Westminster and German logs deliberately, for the
+# German log's reason: a Canadian question in another edition's block would
+# be noise to everyone who reads it.
+#
+#   decision:   the question, as a sentence
+#   about:      a phrase found in the item's TITLE, so the block can pair it
+#               with the item and stop the why-line recurring unlogged
+#   owner:      who decides (null = unassigned, and the block says so)
+#   decide_by:  YYYY-MM-DD; the block counts down and marks OVERDUE
+#   opened:     when it was logged (for a decision already made: when the
+#               question was first raised, as the record dates it)
+#   status:     open | decided
+#   decided_on, outcome: filled when decided; shown for two editions, then gone
+#
+# The source of each entry is the "Source:" comment under it (the schema is
+# the German log's, unchanged, so the source lives in the comment as the
+# German log's reasoning does).
+#
+# A why-line calling something an open decision with NO entry here renders as
+# "not yet logged" -- the recurrence is made visible rather than quietly
+# accepted.
+decisions:
+
+  # ======================================================================
+  # DECISIONS (the open ones answered 28 October 2026)
+  # ======================================================================
+
+  - id: edition-readers
+    decision: Does a Canadian campaigner or channel get the Canada editions, or do they stay a DM to Chris alone?
+    about: "Canadian campaigner"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-22
+    outcome: >-
+      They stay a DM to Chris alone; no Canadian campaigner or channel gets
+      them.
+    # Source: Chris, 22 October 2026: "keep editions DM only". Earlier:
+    # docs/canada-scope.md, "Open questions for Christopher" 1 (answered in
+    # part 9 October 2026); the entry `edition-dm-only` below.
+
+  - id: watchlist-review
+    decision: Is the Canadian watchlist confirmed as drafted, in particular C-9 as area 8 (freedom of religion), and does S-228 (sterilization procedures) belong to us?
+    about: "S-228"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: the Canadian watchlist is confirmed as drafted, C-9 as area
+      8 included (Chris, decisions page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-scope.md, "Open questions for
+    # Christopher" 3 ("Someone who campaigns in Canada should confirm the
+    # areas, especially C-9 as area 8 and whether S-228 (sterilization
+    # procedures) belongs to us. S-228 was left out."), and the header of
+    # config/watchlist-ca.yaml: "GROUNDWORK DRAFT (26 September 2026), not
+    # yet reviewed by Christopher or anyone who campaigns in Canada."
+    # Chris's "Accept the watchlists" of 13 October 2026 was the REGIONAL
+    # watchlists' terms round (docs/country-parity-handover.md, "Regional
+    # terms round"), not this file, so it is not counted as an answer.
+
+  - id: denialism-line
+    decision: Is CitizenGO's line against a residential-school "denialism" speech offence settled, so the Senate's RIDR report vote on C-9 can be scored?
+    about: "denialism"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: the line against a "denialism" speech offence is settled,
+      so the RIDR report vote on C-9 can be scored (Chris, decisions
+      page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-scope.md, "What Christopher
+    # decides" 2 ("Is CitizenGO's line against a residential-school
+    # 'denialism' offence settled?"), and config/ca_stance.yaml,
+    # senate-45-1-699935: "confirm it only if CitizenGO's line on denialism
+    # offences is settled". On 2 October 2026 Chris chose to leave that
+    # report unscored (entry `readings-confirmed-2-oct`), which parks the
+    # vote; it does not settle the position.
+
+  - id: sheets-destination
+    decision: Do the Canadian 5CA sheets go anywhere beyond Chris and the staff site?
+    about: "5CA sheet"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      No: the Canadian 5CA sheets stay with Chris and the staff site
+      (Chris, decisions page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-scope.md, "What Christopher
+    # decides" 4: "Say whether the sheets go anywhere. They are written
+    # locally and posted nowhere, like every other 5CA." Since PR #297 (20
+    # October 2026) the country pages on the staff site carry each country's
+    # 5CA behind the partner passphrase, which may already be the answer;
+    # Chris to say.
+
+  - id: ca-reclassify-run
+    decision: Is CA_RECLASSIFY run once on the Mac Mini, re-deriving every stored Commons division's areas (it can take an area OFF a division whose subject no longer earns it)?
+    about: "reclassif"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: CA_RECLASSIFY is run once on the Mac Mini (Chris, decisions
+      page, 28 October 2026).
+    # Answered 28 October 2026. Source: PR #293 (ca-retag-gate, merged 20 October
+    # 2026) and jobs/ca-weekly.sh: "Hand-only, after a taxonomy or gate
+    # change." The gated retag itself (CA_RETAG, additive) was unblocked by
+    # #293; the reclassify is a separate, subtractive switch, and nothing in
+    # the record shows it run or asked for. Command:
+    #   CA_RECLASSIFY=true ~/runner/parl-monitor/tools/mini_run.sh ca-weekly
+
+  - id: commons-written-answers-request
+    decision: Does CitizenGO ask the House of Commons for a documented route to the government response text on the Written Questions site?
+    about: "written question"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-19
+    status: decided
+    decided_on: 2026-10-20
+    outcome: >-
+      Asked: the request was sent on 20 October 2026 to info@parl.gc.ca,
+      asking for the government response text on the Written Questions
+      site. Awaiting a reply (only an automatic acknowledgement so far).
+    # Source: the outreach log (the record of sent emails), Gmail thread
+    # 1a156a11b6f5d829, as relayed 22 October 2026; src/pq_answers_ca.py
+    # (the response text is behind a page token we will not lift; the
+    # request was drafted 19 October); docs/country-parity-handover.md ("The
+    # emailed request stands"). Until a reply, the edition shows "Answered on
+    # <date> by <institution>" with the link and no key line.
+
+  - id: pei-yukon-allowlist
+    decision: Does CitizenGO write to the Clerk of the Yukon Legislative Assembly asking to be allowlisted (or for a data export), since the Assembly sits behind a bot challenge we do not get past?
+    about: "Yukon"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-02
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: CitizenGO writes to the Clerk of the Yukon Legislative
+      Assembly asking to be allowlisted or for a data export (Chris,
+      decisions page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-provinces-scope.md, Yukon ("it is
+    # worth asking (yla@gov.yk.ca)"); no request to Yukon is recorded.
+    # Prince Edward Island WAS asked on 7 October 2026
+    # (assembly@assembly.pe.ca, Gmail thread 1a1147dc08496e71, per the
+    # outreach log relayed 22 October 2026) and is awaiting a reply, so it is
+    # not part of this question.
+
+  - id: charitable-status-check
+    decision: Who verifies the reported Finance Committee recommendation (December 2025) to end "advancement of religion" as a charitable purpose, before anyone campaigns on it?
+    about: "charitable"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: it is verified before anyone campaigns on it; Chris
+      answered "Yes" without naming a person, so Claude checks the
+      record (decisions page, 28 October 2026). Checked the same day:
+      the report is the Finance Committee's pre-budget report of 13
+      December 2024, not December 2025 (Recommendations 429 and 430);
+      Budget 2025 left charitable status intact and Finance said it is
+      not considering the change. Live ground is the committee's 2026
+      pre-budget report, not yet out (docs/canada-scope.md).
+    # UNASSIGNED. Source: docs/canada-scope.md, "Dates that matter": "It has
+    # been reported, and not verified here ... Verify against the committee
+    # report before anyone campaigns on it." Not addressed to Chris in the
+    # record; logged so it has an owner.
+
+  # ======================================================================
+  # DECIDED BY CHRIS (newest first)
+  # ======================================================================
+
+  - id: no-social-clips
+    decision: Do the country editions, Canada's included, get social clips or posts?
+    about: "social clip"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-20
+    outcome: >-
+      Not yet ("not yet", 20 October 2026, repeated 21 October). Debate packs
+      reach staff on the country pages only; nothing is sent, no Slack, no
+      DM, no social clips.
+    # Source: src/country_pages.py ("social clips: Christopher, 20 October
+    # 2026, 'not yet'"), PR #297; src/country_packs_auto.py ("No Slack, no
+    # DM, no social clips (Chris, 21 October 2026: 'not yet')").
+
+  - id: settled-positions-verdicts
+    decision: Are Canadian votes with no signed reading given an automatic verdict from CitizenGO's settled positions?
+    about: "verdict"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-20
+    outcome: >-
+      Yes: "Apply scores for me based on our settled positions. No human
+      check needed." Canada is one of the countries covered. A signed reading
+      always wins; an automatic verdict is labelled "automatic, not signed
+      off". The same day Chris set version 2 of the positions in his own
+      words (embryology and IVF, privacy and Digital ID, conversion-practice
+      bans, prostitution, same-sex marriage).
+    # Source: PR #298 (country-verdicts), config/settled_positions.yaml,
+    # docs/positions-2026-10-20.md, src/vote_verdicts.py (CanadaSource).
+
+  - id: maid-tier-1
+    decision: Is MAiD ("medical assistance in dying") a tier-1 term?
+    about: "medical assistance in dying"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-20
+    outcome: >-
+      Yes: "raise MAiD to tier 1" (taxonomy v1.29), in the shared English
+      taxonomy, so Westminster gets it too. The Canadian retag that applies
+      it to stored rows was unblocked by #293 the same day.
+    # Source: PR #268 (maid-tier1); docs/canada-scope.md had left it as
+    # "Christopher's call" (the tier-2 recall trap); PR #293.
+
+  - id: greg-round-1
+    decision: Which of Greg's round 1 amendments (16 October call) are applied to the Canadian 5CA?
+    about: "Combatting Hate"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-19
+    outcome: >-
+      Greg's calls from the round 1 cards applied and the rest of his cards
+      ignored ("Apply Greg's knowledge but ignore the rest of the cards"): the
+      Commons and Senate C-9 readings and the New Brunswick 2020 reading
+      amended as Greg called them, Peter Milobar neutral, Greg's Ontario PC
+      cap, and the GO Transit item's tag fixed (taxonomy v1.28). The amended
+      values are in config/ca_stance.yaml and config/prov_member_amendments.yaml.
+    # Chris's words in full, 19 October 2026: "Make it a --, fix the GO
+    # transit fare item. Apply Greg's knowledge but ignore the rest of the
+    # cards." (The edition never prints a reading's value, so the outcome
+    # above names the readings and leaves the values to the stance files.)
+    # Source: PR #249 (greg-r1-amendments), PR #250 (greg-rules),
+    # config/ca_stance.yaml ("AMENDED 19 October 2026 ... Christopher: 'Make
+    # it a --'"), config/prov_member_amendments.yaml.
+
+  - id: senate-committees
+    decision: Are Senate committee transcripts and committee reports collected?
+    about: "Senate committee"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-02
+    status: decided
+    decided_on: 2026-10-12
+    outcome: >-
+      Yes: "Build both." SOCI, LCJC and RIDR in full, SECD by study title,
+      and committee reports (House and Senate) with government responses, in
+      the Canada weekly.
+    # Source: docs/canada-scope.md, "Senate committee transcripts, built 12
+    # October 2026"; PR #157 (ca-senate-committees).
+
+  - id: stance-signer
+    decision: Who signs the Canadian 5CA readings?
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: >-
+      Chris, as for every country: "Me for all, for now." Greg (Canada
+      reviewer) amends.
+    # Source: docs/country-decisions-2026-10-11.md; PR #122;
+    # config/stance_signers.yaml.
+
+  - id: c218-reading
+    decision: Is the C-218 second-reading reading (MAID, mental disorder) confirmed?
+    about: "C-218"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-10
+    outcome: >-
+      Confirmed: "confirm the C-218 reading" (commons-45-1-177), so its
+      voters are placed on assisted dying.
+    # Source: PR #62 (draft), PR #63 (ca-c218-confirm); config/ca_stance.yaml.
+
+  - id: edition-dm-only
+    decision: Who reads the Canada federal edition?
+    about: "Canada Federal Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-09
+    outcome: >-
+      Chris alone, as a DM, like the US and Irish editions; nothing posts to
+      a channel. The provinces edition (9 October) is the same.
+    # Source: tools/ca_monitor.py docstring; docs/canada-scope.md, "The
+    # Canada federal edition, built 9 October 2026" and "Open questions" 1;
+    # PR #41 (ca-edition), PR #46 (prov-edition). Whether anyone else gets it
+    # later is the open entry `edition-readers`.
+
+  - id: delegated-scoring
+    decision: Who scores the Canadian backfill readings?
+    about: "backfill"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-08
+    status: decided
+    decided_on: 2026-10-08
+    outcome: >-
+      Claude on Chris's delegation: "Score for me and Greg can amend if
+      necessary." The 2010-2024 drafts were confirmed; C-51 and S-7 stay
+      evidence only (migration).
+    # Source: config/ca_stance.yaml header ("CONFIRMED, 8 October 2026, ON
+    # DELEGATION").
+
+  - id: roxannes-law-tag
+    decision: Does Roxanne's Law (40-3/C-510, coerced abortion) keep the assisted-dying tag it took from "coercion"?
+    about: "C-510"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-08
+    status: decided
+    decided_on: 2026-10-08
+    outcome: >-
+      No: "Remove the tag." Area 1, not area 2, on the bill, its division and
+      its ten debate speeches, by a reviewed correction.
+    # Source: docs/canada-scope.md (config/ca_area_corrections.yaml);
+    # config/ca_area_corrections.yaml.
+
+  - id: ontario-bill-28
+    decision: Is Ontario Bill 28 (Keeping Students in Class Act, 2022) area 7 or no area?
+    about: "Keeping Students in Class"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-02
+    status: decided
+    decided_on: 2026-10-03
+    outcome: >-
+      Kept as area 7, as evidence of the notwithstanding-clause precedent,
+      but never scored in the 5CA (its three divisions are placeable: false).
+    # Source: docs/canada-provinces-scope.md, "Decisions needed (Manitoba and
+    # Ontario build)"; config/watchlist-prov.yaml ("Christopher decided 3 Oct
+    # 2026"); config/prov_stance.yaml.
+
+  - id: readings-confirmed-2-oct
+    decision: Are the drafted Canadian 5CA readings confirmed, and what happens to the Senate RIDR report on C-9?
+    about: "RIDR"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-02
+    outcome: >-
+      "Confirm the readings and leave the Senate report unscored." The RIDR
+      report vote is evidence only. C-16 (the Protecting Victims Act) was
+      reviewed the same day and left undrafted: its eight divisions are
+      evidence only. On 3 October the 2010-2024 landmark readings were
+      confirmed too ("Confirm all the readings ...", with one Senate reading
+      set by Chris; config/ca_stance.yaml).
+    # Source: config/ca_stance.yaml header and senate-45-1-699935;
+    # docs/canada-scope.md, "What Christopher decides" 1-3.
+
+  - id: provinces-scope
+    decision: Which provinces and territories does the monitor cover?
+    about: "Nunavut"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-09-26
+    status: decided
+    decided_on: 2026-10-02
+    outcome: >-
+      All provinces ("all provinces", Quebec built early, with its own French
+      term list); "Leave NL blank, skip NWT and Nunavut, add SDIR": no
+      hand-keyed NL party before the 51st Assembly, the two consensus
+      territories not collected, and SDIR joins the federal key committees.
+      PEI and Yukon are out of reach behind bot challenges (open entry
+      `pei-yukon-allowlist`).
+    # Source: docs/canada-provinces-scope.md, "Decisions, 2 October 2026
+    # (afternoon)" and "Quebec (step 7, built early at Christopher's 'all
+    # provinces')"; docs/canada-scope.md "Open questions" 2.
+
+  - id: manitoba-canlii-committees
+    decision: Is Manitoba collected, is a CanLII key sought, and which federal committees are read?
+    about: "CanLII"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-02
+    status: decided
+    decided_on: 2026-10-02
+    outcome: >-
+      "Go with your defaults and collect Manitoba. No CanLII key for now."
+      Manitoba is collected (we stop if it names us or asks); no CanLII key,
+      so provincial appeal courts stay out; every meeting of the key
+      committees, others by study title; witness testimony collected for
+      internal use only, never reader-facing.
+    # Source: docs/canada-provinces-scope.md, "Decisions (Christopher, 2
+    # October 2026)"; answers docs/canada-federal-sources-scope.md
+    # "Questions for Christopher".

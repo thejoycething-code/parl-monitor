@@ -1,0 +1,902 @@
+[
+{
+"productId": 126085,
+"name": "Bill 13 - The Income Tax Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 13 of 2025&nbsp;An Act to amend The Income Tax Act, 2000</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T22:30:22Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill013-2025"
+},
+{
+"productId": 126086,
+"name": "Bill 14 - The Power Corporation Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 14 of 2025 An Act to amend The Power Corporation Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T22:33:40Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill014-2025"
+},
+{
+"productId": 126087,
+"name": "Bill 15 - The Alcohol and Gaming Regulation Amendment Act, 2025/Loi modificative de 2025 sur la réglementation des boissons alcoolisées et des jeux de hasard",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 15 of 2025 An Act to amend The Alcohol and Gaming Regulation Act, 1997/PROJET DE LOI<br />n&deg; 15&nbsp;Loi modifiant la Loi de 1997 sur la r&eacute;glementation des boissons alcoolis&eacute;es et des jeux de hasard</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T22:45:15Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill015-2025"
+},
+{
+"productId": 126088,
+"name": "Bill 16 - The Provincial Sales Tax Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 16 of 2025 An Act to amend The Provincial Sales Tax Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T22:48:54Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill016-2025"
+},
+{
+"productId": 126089,
+"name": "Bill 17 - The Saskatchewan Commercial Innovation Incentive (Patent Box) Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 17 of 2025 An Act to amend The Saskatchewan Commercial&nbsp;Innovation Incentive (Patent Box) Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T22:51:31Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill017-2025"
+},
+{
+"productId": 126090,
+"name": "Bill 18 - The Regulated Health Professions Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 18 of 2025 An Act respecting Regulated Health Professions and making consequential amendments to other Acts</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T22:59:24Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill018-2025"
+},
+{
+"productId": 126091,
+"name": "Bill 19 - The Regulated Health Professions Consequential Amendments Act, 2025/Loi de 2025 corrélative de la loi intitulée The Regulated Health Professions Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 19 of 2025 An Act to make consequential amendments resulting from the enactment of The Regulated Health Professions Act/PROJET DE LOI&nbsp;n&deg; 19 Loi portant modifications corr&eacute;latives par suite de l&rsquo;&eacute;diction&nbsp;de la loi intitul&eacute;e The Regulated Health Professions Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T23:05:21Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill019-2025"
+},
+{
+"productId": 126092,
+"name": "Bill 20 - The Small and Medium Enterprise (SME) Investment Tax Credit Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 20 of 2025 An Act respecting the Small and Medium Enterprise (SME) Investment Tax Credit</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T23:12:24Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill020-2025"
+},
+{
+"productId": 126093,
+"name": "Bill 21 - The Construction Codes (Derelict Buildings) Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 21 of 2025 An Act to amend The Construction Codes Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-04-29T23:15:18Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill021-2025"
+},
+{
+"productId": 126206,
+"name": "Bill 22 - The King’s Bench Amendment Act, 2025/Loi modificative de 2025 sur la Cour du Banc du Roi",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>Bill No. 22&nbsp;of 2025 An Act to amend The King&rsquo;s Bench Act/PROJET DE LOI&nbsp;n&deg;&nbsp;22 Loi modificative de 2025 sur la Cour du Banc du Roi</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-05-15T20:40:33Z",
+"inactiveTimestamp": "9999-12-31T00:00:00Z",
+"author": null,
+"customIdentifier": "Bill022-2025"
+},
+{
+"productId": 126258,
+"name": "Bill 23 - The Appropriation Act, 2025 (No. 1)",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 23 of 2025 An Act granting to His Majesty certain sums of Money for the&nbsp;Public Service for the Fiscal Years ending respectively on March 31, 2025 and March 31, 2026</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-05-06T21:32:11Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill023-2025"
+},
+{
+"productId": 127686,
+"name": "Bill 24 - The Saskatchewan Internal Trade Promotion Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;24 of 2025 An Act respecting the Removal of Trade Barriers to Goods and Services&nbsp;between Saskatchewan and other Jurisdictions within Canada</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T17:59:09Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill024-2025"
+},
+{
+"productId": 127687,
+"name": "Bill 25 - The Income Tax (Miscellaneous) Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;25 of 2025 An Act to amend The Income Tax Act, 2000</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T18:03:29Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill025-2025"
+},
+{
+"productId": 127688,
+"name": "Bill 26 - The Miscellaneous Statutes Repeal Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;26 of 2025 An Act to repeal miscellaneous Public and Private Statutes</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-19T21:54:12Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill026-2025"
+},
+{
+"productId": 127689,
+"name": "Bill 27 - The Statute Law Amendment Act, 2025/Loi de 2025 modifiant le droit législatif",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;27 of 2025 An Act to amend the Statute Law/Loi modifiant le droit l&eacute;gislatif</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T18:31:57Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill027-2025"
+},
+{
+"productId": 127690,
+"name": "Bill 28 - The Public Libraries Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;28 of 2025 An Act to amend The Public Libraries Act, 1996</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T19:29:32Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill028-2025"
+},
+{
+"productId": 127691,
+"name": "Bill 29 - The Tailgating Act/Loi sur les rassemblements d’avant-match",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;29 of 2025 An Act to amend The Alcohol and Gaming Regulation Act, 1997/PROJET DE LOI&nbsp;n&deg; 29 Loi modifiant la Loi de 1997 sur la r&eacute;glementation des boissons alcoolis&eacute;es et des jeux de hasard</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T19:37:46Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill029-2025"
+},
+{
+"productId": 127692,
+"name": "Bill 30 - The Inter-jurisdictional Support Orders Amendment Act, 2025/Loi modificative de 2025 sur les ordonnances alimentaires interterritoriales",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;30 of 2025 An Act to amend The Inter-jurisdictional Support Orders Act and to make a consequential amendment to another Act/PROJET DE LOI&nbsp;n&deg; 30 Loi modifiant la Loi sur les ordonnances alimentaires interterritoriales et apportant une modification corr&eacute;lative &agrave; une autre loi</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T19:48:16Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill0309-2025"
+},
+{
+"productId": 127693,
+"name": "Bill 31 - The Defamation Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;31 of 2025 An Act respecting Defamation&nbsp;and making consequential amendments to other Acts</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-19T22:15:48Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill031-2025"
+},
+{
+"productId": 127694,
+"name": "Bill 32 - The Defamation Consequential Amendments Act, 2025/Loi de 2025 corrélative de la loi intitulée The Defamation Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;32 of 2025 An Act to make consequential amendments resulting from&nbsp;the enactment of The Defamation Act/PROJET DE LOI&nbsp;n&deg; 32&nbsp;Loi portant modifications corr&eacute;latives par suite de&nbsp;l&rsquo;&eacute;diction de la loi intitul&eacute;e The Defamation Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T21:08:37Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill032-2025"
+},
+{
+"productId": 127695,
+"name": "Bill 33 - The Credit Union Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;33 of 2025 An Act to amend The Credit Union Act, 1998 and to make&nbsp;consequential amendments to other Acts</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T21:28:49Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill033-2025"
+},
+{
+"productId": 127696,
+"name": "Bill 34 - The Cyberstalking and Coercive Control Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;34 of 2025 An Act to amend The Victims of Interpersonal Violence Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-11T21:45:38Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill034-2025"
+},
+{
+"productId": 127698,
+"name": "Bill 35 - The Mineral Resources Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;35 of 2025 An Act to amend The Mineral Resources Act, 1985</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-12T16:59:27Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill035-2025"
+},
+{
+"productId": 127699,
+"name": "Bill 36 - The Change of Name Amendment Act, 2025/Loi modificative de 2025 sur le changement de nom",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;36 of 2025 An Act to amend The Change of Name Act, 1995/PROJET DE LOI&nbsp;n&deg; 36&nbsp;Loi modifiant la Loi de 1995 sur le changement de nom</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-12T17:22:48Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill036-2025"
+},
+{
+"productId": 127700,
+"name": "Bill 37 - The Vital Statistics Amendment Act, 2025/Loi modificative de 2025 sur les services de l’état civil",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;37 of 2025 An Act to amend The Vital Statistics Act, 2009/PROJET DE LOI&nbsp;n&deg; 37 Loi modifiant la Loi de 2009 sur les services de l&rsquo;&eacute;tat civil</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-12T17:49:55Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill037-2025"
+},
+{
+"productId": 127701,
+"name": "Bill 38 - The Building Schools Faster Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;38 of 2025 An Act respecting Land Acquisition for New Schools&nbsp;and making related amendments to&nbsp;The Planning and Development Act, 2007</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-12T17:53:54Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill038-2025"
+},
+{
+"productId": 127702,
+"name": "Bill 39 - The Building Schools Faster Consequential Amendment Act, 2025/Loi de 2025 corrélative de la loi intitulée The Building Schools Faster Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;39 of 2025 An Act to make a consequential amendment resulting from&nbsp;the enactment of The Building Schools Faster Act/PROJET DE LOI&nbsp;n&deg; 39&nbsp;Loi portant modification corr&eacute;lative par suite de l&rsquo;&eacute;diction de la&nbsp;loi intitul&eacute;e The Building Schools Faster Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-12T18:00:41Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill039-2025"
+},
+{
+"productId": 127703,
+"name": "Bill 40 - The Animal Protection Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 40 of 2025 An Act to amend The Animal Protection Act, 2018</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-12T18:12:01Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill040-2025"
+},
+{
+"productId": 127704,
+"name": "Bill 41 - The Heritage Recognition (From Many Peoples, Strength) Act/Loi sur la reconnaissance du patrimoine (Nos origines multiples, notre force)",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 41 of 2025 An Act recognizing the Heritages of Saskatchewan People/PROJET DE LOI&nbsp;n&deg; 41&nbsp;Loi reconnaissant les patrimoines des gens de la Saskatchewan</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-12T18:16:28Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill041-2025"
+},
+{
+"productId": 127539,
+"name": "Bill 42 - The Saskatchewan Firearms Amendment Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No.&nbsp;42 of 2025 An Act to amend The Saskatchewan Firearms Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-04T20:10:16Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill042-2025"
+},
+{
+"productId": 127773,
+"name": "Bill 43 - The Municipalities Modernization and Red Tape Reduction Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 43 of 2025&nbsp;An Act to amend The Cities Act, The Municipalities Act&nbsp;and The Northern Municipalities Act, 2010 and to&nbsp;make Consequential Amendments to other Acts</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2025-12-17T17:32:38Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "Bill043-2025"
+},
+{
+"productId": 127971,
+"name": "Bill 44 - The Co-operatives Act, 2025/Loi de 2025 sur les coopératives",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 44 of 2025 An Act respecting Co‑operatives, repealing certain Acts and making consequential amendments to other Acts/PROJET DE LOI&nbsp;n&deg; 44&nbsp;Loi concernant les coop&eacute;ratives, abrogeant certaines lois et apportant des modif ications corr&eacute;latives &agrave; d&rsquo;autres lois</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-01-21T18:57:51Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill044-2025"
+},
+{
+"productId": 127972,
+"name": "Bill 45 - The Co-operatives Consequential Amendments Act, 2025",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 45 of 2025 An Act to make consequential amendments resulting from the&nbsp;enactment of The Co-operatives Act, 2025</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-01-21T19:14:22Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "Bill045-2025"
+},
+{
+"productId": 127973,
+"name": "Bill 46 - The Appropriation Act, 2025 (No. 2)",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 46 of 2025 An Act granting to His Majesty certain sums of Money for the Public Service for the Fiscal Year ending on March 31, 2026</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-01-21T19:26:44Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "Bill046-2025"
+},
+{
+"productId": 127974,
+"name": "Bill 47 - The Response to Illicit Drugs Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 47 of 2025 An Act respecting Responses to and&nbsp;Remedies for Illicit Drug-Related Wrongs</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-22T22:53:38Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "Bill047-2025"
+},
+{
+"productId": 127979,
+"name": "Bill 48 - The Compassionate Intervention Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>BILL No. 48 of 2025 An Act respecting Compassionate Intervention&nbsp;for Substance Use Disorders and&nbsp;making consequential amendments to certain Acts</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 4,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "First Reading Bills",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-01-21T20:32:25Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "Bill048-2025"
+}
+]

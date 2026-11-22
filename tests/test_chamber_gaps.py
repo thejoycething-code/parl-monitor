@@ -13,6 +13,10 @@ Fixtures (trimmed from the live sources, 11 October 2026):
       on the 2027 budget, with the House's interjections
   tests/fixtures/pl/transcript-66-2026-10-08-248.html.gz  Grzegorz Lorek's
       statement on the abortion-pill vending machine (Oświadczenia)
+  tests/fixtures/pl/transcript-pdf-66-2026-10-08-pages.txt.gz  seven of the
+      180 pages of the 8 October 2026 day record (/transcripts/pdf) as pypdf
+      reads them (21 October 2026): the morning, the budget debate, the
+      members' statements, the day's close, the appendix's first page
   tests/fixtures/sk/rozprava-p1.html.gz  the first page of the NR SR's debate
       record on 11 October 2026, trimmed to six rows, with its pager
   tests/fixtures/br/discursos-2026-08.xml.gz  three plenary speeches of the
@@ -74,6 +78,12 @@ class FakeClient:
     def get_text(self, url, feed, slug, **kw):
         return self._find(url, self.routes)
 
+    def get_bytes(self, url, feed, slug, **kw):
+        body = self._find(url, self.routes)
+        if isinstance(body, Exception):
+            raise body
+        return body
+
     def post_form(self, url, fields, feed, slug, **kw):
         self.fetched.append("POST " + fields.get("__EVENTARGUMENT", ""))
         return self.posts[fields.get("__EVENTARGUMENT")]
@@ -95,7 +105,10 @@ class SchemaTests(unittest.TestCase):
         # Additive: Poland and Brazil keep their questions.
         self.assertIn("pl_questions", cs.tables("pl"))
         self.assertIn("br_questions", cs.tables("br"))
-        self.assertNotIn("hr_questions", cs.tables("hr"))
+        # Croatia's written questions joined on 19 October 2026 (src/pq_answers.py);
+        # Slovakia's stay in sk_interpellations.
+        self.assertIn("hr_questions", cs.tables("hr"))
+        self.assertNotIn("sk_questions", cs.tables("sk"))
         self.assertTrue(set(cs.TABLES) <= set(db.TABLES))
         names = {r[0] for r in store().execute("SELECT name FROM sqlite_master")}
         self.assertTrue({"hr_speeches", "sk_speeches", "pl_speeches", "br_speeches"} <= names)
@@ -107,6 +120,9 @@ class SchemaTests(unittest.TestCase):
             self.assertIn(cc, sv.COUNTRIES)
             self.assertIn(cc, dr.COUNTRIES)
             self.assertIn(cc, dr.LANGUAGES)
+            if cc == "br":      # the Senate's shorthand notes since 29 October 2026
+                self.assertIn(cc, cl.COUNTRIES)
+                continue
             # Collected, but none measured as a same-day source.
             self.assertNotIn(cc, cl.COUNTRIES)
             self.assertIn("collected", cl.NOT_QUALIFYING[cc])
@@ -262,6 +278,108 @@ class PolandTests(unittest.TestCase):
         self.assertFalse([f for f in client.fetched if "/transcripts/" in f])
 
 
+class PolandDayRecordTests(unittest.TestCase):
+    """The day's whole record (the PDF) cut by the statement list (21 October
+    2026, branch pl-speeches-fast). The fixture is seven pages of 8 October
+    2026's record as pypdf reads them: the morning, the budget debate, the
+    members' statements, the day's close and the appendix's first page."""
+
+    @classmethod
+    def setUpClass(cls):
+        import pl_chamber
+        cls.pl = pl_chamber
+        cls.text = fixture("pl", "transcript-pdf-66-2026-10-08-pages.txt.gz")
+        cls.listed = json.loads(fixture("pl", "transcripts-66-2026-10-08-sample.json.gz"))
+
+    def test_the_record_is_cut_at_each_listed_speaker(self):
+        got = self.pl.split_day(self.text, self.listed["statements"])
+        self.assertEqual(sorted(got), [1, 2, 3, 6, 111, 248])
+        self.assertTrue(got[2]["text"].startswith("Szanowna Pani Marszałek! Wysoka Izbo! Mam "
+                                                  "zaszczyt przedstawić"))
+        self.assertTrue(got[248]["text"].startswith("Szanowny Panie Marszałku! Wysoka Izbo! "
+                                                    "Aborcjoniści"))
+        for n, seg in got.items():
+            # the chair's words, the page furniture and the House's noise are cut
+            for noise in ("Wicemarszałek", "posiedzenie Sejmu w dniu", "(Oklaski)",
+                          "Głos z sali"):
+                self.assertNotIn(noise, seg["text"], (n, noise))
+        self.assertIn("przedsiębiorców", got[2]["text"])       # a line-end hyphen joined
+        self.assertEqual(got[6]["head"], "Projekty ustaw dotyczące ustawy budżetowej na rok 2027")
+        self.assertIn("porządku dziennego", got[2]["before"])  # the chair opened the point
+        self.assertEqual(got[248]["head"], "Oświadczenia poselskie")
+        self.assertEqual(got[1]["head"], None)                 # the day's first page
+        # The unspoken statement, from the appendix: its club line cut, its group's point.
+        self.assertEqual(got[111]["points"], (29, 30))
+        self.assertTrue(got[111]["text"].startswith("Panie Marszałku! Wysoka Izbo! Panie Ministrze!"))
+        # (the sample list names nobody after him, so his cut runs on here)
+        self.assertNotIn("Koalicja Obywatelska", got[111]["text"][:300])
+
+    def test_the_point_is_read_where_it_may_change(self):
+        seg = {"head": "A", "before": "Dziękuję bardzo."}
+        self.assertFalse(self.pl.point_changes(seg, "A"))
+        self.assertTrue(self.pl.point_changes(seg, "B"))
+        self.assertTrue(self.pl.point_changes(dict(seg, before="Przystępujemy do rozpatrzenia "
+                                                   "punktu 31. porządku dziennego"), "A"))
+
+    def _routes(self, pdf):
+        lorek = fixture("pl", "transcript-66-2026-10-08-248.html.gz")
+        budget = fixture("pl", "transcript-66-2026-10-08-6.html.gz")
+        routes = {
+            "/term10/proceedings": [{"number": 66, "dates": ["2026-10-08"]}],
+            "/proceedings/66/2026-10-08/transcripts": self.listed,
+            "/proceedings/66/2026-10-08/transcripts/pdf": pdf,
+            "/transcripts/248": lorek,
+        }
+        for n in (2, 3, 6, 111):
+            routes["/2026-10-08/transcripts/{0}".format(n)] = budget
+        return routes
+
+    def test_collect_from_the_day_record(self):
+        client = FakeClient(self._routes(b"%PDF-1.7 the day"))
+        conn = store()
+        conn.execute("INSERT INTO pl_members (mp_key, term, mp_id, name, club) VALUES "
+                     "('10/216', 10, 216, 'Grzegorz Lorek', 'PiS')")
+        old = (self.pl.PDF_MIN, self.pl.day_text)
+        self.pl.PDF_MIN, self.pl.day_text = 1, lambda raw: self.text
+        try:
+            self.pl.speeches(run_for("pl", conn, client, "2026-10-01"))
+        finally:
+            self.pl.PDF_MIN, self.pl.day_text = old
+        pages = sorted(f for f in client.fetched if "/transcripts/" in f and "pdf" not in f)
+        # The first statement's page for its point, and 3's and Lorek's, where
+        # the running head changed (the day's first page prints none); 6 and
+        # the unspoken 111 come from the PDF alone.
+        self.assertEqual(pages, ["/2026-10-08/transcripts/2", "/2026-10-08/transcripts/3",
+                                 "/transcripts/248"])
+        rows = dict(conn.execute("SELECT speech_id, debate FROM pl_speeches").fetchall())
+        self.assertEqual(rows["66/2026-10-08#248"], "Oświadczenia")
+        sources = dict(conn.execute("SELECT doc_id, version FROM pl_record_reads WHERE feed = "
+                                    "'speech-file'").fetchall())
+        self.assertEqual(sources["66/2026-10-08#6"], "day-pdf")
+        self.assertEqual(sources["66/2026-10-08#111"], "day-pdf")
+        self.assertIsNone(sources["66/2026-10-08#2"])
+        reads = dict(conn.execute("SELECT doc_id, status FROM pl_record_reads WHERE feed = "
+                                  "'speeches'").fetchall())
+        self.assertEqual(reads, {"66/2026-10-08": "read"})
+        row = conn.execute("SELECT speaker, party, person_id FROM pl_speeches WHERE speech_id = "
+                           "'66/2026-10-08#248'").fetchone()
+        self.assertEqual(tuple(row), ("Grzegorz Lorek", "PiS", "10/216"))
+
+    def test_a_day_record_that_is_not_a_pdf_falls_back(self):
+        client = FakeClient(self._routes(b"<html>busy</html>"))
+        conn = store()
+        old = self.pl.PDF_MIN
+        self.pl.PDF_MIN = 1
+        try:
+            self.pl.speeches(run_for("pl", conn, client, "2026-10-01"))
+        finally:
+            self.pl.PDF_MIN = old
+        pages = sorted(f for f in client.fetched if "/transcripts/" in f and "pdf" not in f)
+        self.assertEqual(len(pages), 5)                    # every statement, one at a time
+        self.assertEqual(conn.execute("SELECT status FROM pl_record_reads WHERE doc_id = "
+                                      "'66/2026-10-08'").fetchone()[0], "read")
+
+
 class SlovakiaTests(unittest.TestCase):
 
     @classmethod
@@ -339,8 +457,53 @@ class BrazilTests(unittest.TestCase):
                  "<p>O SR. FULANO (PL - SP) - E concluo.</p>")
         self.assertEqual(self.br.speech_words(mixed).split(), "Falo do aborto. E concluo.".split())
 
+    def test_labels_split_across_source_lines_before_2022(self):
+        # 15 November 2026: pages before 2022 break the label inside its bold
+        # tag, so every one read as empty (samples from the Mini's archive).
+        old = self.br.speech_words(fixture("br", "texto-15-2019-n-187360-4.html.gz"))
+        self.assertTrue(old.startswith("Sr. Presidente, apesar de ser Deputado por Minas"))
+        cpi = self.br.speech_words(fixture("br", "texto-126-2021-497441-3.html.gz"))
+        self.assertGreater(len(cpi), 2000)
+        self.assertNotIn("ALICE PORTUGAL", cpi)
+        new = self.br.speech_words(fixture("br", "texto-216-2023-3335585-1.html.gz"))
+        self.assertEqual(len(new), 2227)                 # unchanged from 2022 on
+
+    def test_senate_speeches_by_date_and_their_own_words(self):
+        # 13 November 2026: the Senate's speeches were never collected. The
+        # list by date (fixture: 3 of October 2026's 244, captured from the
+        # Mini) gives the Senate's summary and index; 524318 and 524315 are
+        # on our ground by them and read whole, 524604 is not.
+        import json as _json
+        listed = self.br.listed_senado_speeches(
+            _json.loads(fixture("br", "senado-discursos-2026-10.json.gz")))
+        self.assertEqual(sorted(sp["id"] for sp in listed), ["524315", "524318", "524604"])
+        own = ("A SRA. DAMARES ALVES (Bloco Parlamentar Aliança/REPUBLICANOS - DF. Para discursar.) "
+               "– Sr. Presidente, defendo a vida desde a concepção e sou contra o aborto e a "
+               "legalização do aborto no Brasil.\n"
+               "O SR. PRESIDENTE (Davi Alcolumbre. Bloco Parlamentar Democracia/UNIÃO - AP) – "
+               "Obrigado, Senadora.")
+        off = "O SR. PAULO PAIM (Bloco Parlamentar/PT - RS) – Falo da escala 6x1 e do descanso."
+        client = FakeClient({"ListarDiscursosPlenario": "<sessoesDiscursos/>",
+                             "plenario/lista/discursos": fixture("br", "senado-discursos-2026-10.json.gz"),
+                             "texto-integral/524318": own, "texto-integral/524315": off,
+                             "texto-integral/524604": fixture("br", "senado-texto-524604.txt.gz")})
+        conn = store()
+        conn.execute("INSERT INTO br_members (member_key, chamber, source_id, name, uf) VALUES "
+                     "('senado-6335', 'senado', '6335', 'Damares Alves', 'DF')")
+        self.br.speeches(run_for("br", conn, client, "2026-10-01"))
+        self.assertNotIn("texto-integral/524604", client.fetched)
+        rows = conn.execute("SELECT speech_id, speaker, person_id, role, chamber, text FROM "
+                            "br_speeches").fetchall()
+        self.assertEqual([r[:5] for r in rows],
+                         [("sf-524318", "Damares Alves", "senado-6335", "member", "Senado Federal")])
+        self.assertNotIn("Obrigado, Senadora", rows[0][5])
+        client.fetched.clear()
+        self.br.speeches(run_for("br", conn, client, "2026-10-01"))
+        self.assertNotIn("texto-integral/524318", client.fetched)   # remembered
+
     def test_only_summaries_on_our_ground_are_read_whole(self):
-        client = FakeClient({"ListarDiscursosPlenario": self.xml, "TextoHTML.asp": self.page})
+        client = FakeClient({"ListarDiscursosPlenario": self.xml, "TextoHTML.asp": self.page,
+                             "plenario/lista/discursos": {"DiscursosSessao": {}}})
         conn = store()
         conn.execute("INSERT INTO br_members (member_key, chamber, source_id, name, uf) VALUES "
                      "('camara-220574', 'camara', '220574', 'Cabo Gilberto Silva', 'PB')")
@@ -355,3 +518,41 @@ class BrazilTests(unittest.TestCase):
         client.fetched.clear()
         self.br.speeches(run_for("br", conn, client, "2026-08-01"))
         self.assertNotIn("TextoHTML.asp", client.fetched)   # remembered, not fetched again
+
+    def test_an_empty_text_is_not_read_and_asked_again_by_a_new_reader(self):
+        # 15 November 2026: 3,175 Câmara texts before 2022 came back with no
+        # words and were marked read, so never asked again.
+        client = FakeClient({"ListarDiscursosPlenario": self.xml,
+                             "TextoHTML.asp": "<html><p>Sessão sem rótulo</p></html>",
+                             "plenario/lista/discursos": {"DiscursosSessao": {}}})
+        conn = store()
+        run = run_for("br", conn, client, "2026-08-01")
+        self.br.speeches(run)
+        self.assertEqual(client.fetched.count("TextoHTML.asp"), 1)
+        self.assertEqual([tuple(r) for r in conn.execute(
+                             "SELECT status, version, chars FROM br_record_reads "
+                             "WHERE feed = 'speech-file'")],
+                         [("empty", self.br.EMPTY_READER, 0)])
+        self.assertTrue(conn.execute("SELECT 1 FROM gaps WHERE detail LIKE "
+                                     "'%came back with no words (Câmara)%'").fetchone())
+        self.assertTrue(run.only_permanent_gaps())
+        client.fetched.clear()
+        self.br.speeches(run_for("br", conn, client, "2026-08-01"))
+        self.assertNotIn("TextoHTML.asp", client.fetched)   # same reader: not again
+        # A row marked read with no words by the old code, or empty under an
+        # older reader, is asked again.
+        conn.execute("UPDATE br_record_reads SET status='read', version=NULL "
+                     "WHERE feed='speech-file'")
+        client.routes["TextoHTML.asp"] = self.page
+        self.br.speeches(run_for("br", conn, client, "2026-08-01"))
+        self.assertEqual(client.fetched.count("TextoHTML.asp"), 1)
+        self.assertEqual(conn.execute("SELECT status FROM br_record_reads WHERE "
+                                      "feed = 'speech-file'").fetchone()[0], "read")
+
+    def test_senate_lists_stay_inside_a_month(self):
+        # 15 November 2026: 25 February to 27 March failed in every year.
+        import datetime
+        for start, end in self.br.windows("2010-01-01", "2026-12-31",
+                                          self.br.SENADO_WINDOW_DAYS):
+            a, b = datetime.date.fromisoformat(start), datetime.date.fromisoformat(end)
+            self.assertLess((b - a).days, 28)

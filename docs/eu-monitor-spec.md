@@ -85,7 +85,9 @@ happens when the wiring is approved.
    - **MEP enrichment**: country + political group per MEP (719/743;
      the rest between groups, NULL never guessed), incremental weekly.
    - **"How did your MEP vote?"** (templates/eu-votes.html via
-     tools/make_eu_tracker.py): search by name or country, verdict-led
+     tools/make_eu_tracker.py; REMOVED 23 October 2026, Chris: "Remove the
+     partner vote trackers": eu-votes.html is now the shared template's,
+     tools/make_country_votes.py): search by name or country, verdict-led
      cards, group-cohesion lines. The gate is structural: unsigned
      divisions ship WITHOUT verdict fields in the page data, so an
      unsigned meaning cannot be coloured.
@@ -123,10 +125,18 @@ nothing.
    dated with the rest counted per sitting. 204-empty and 404 both mean
    "agenda not yet published" and stay quiet (measured live). First run
    caught the 15 Sep Democracy Shield special-committee debate via a
-   v1.5 term. **Committee agendas (LIBE/FEMM/JURI/EMPL) remain an open
-   probe**: EP Open Data carries no committee meetings, and the eMeeting
-   service is an Angular shell whose backend the blind probe did not
-   find -- needs browser XHR discovery.
+   v1.5 term. **Committee agendas -- BUILT 20 October 2026 (branch
+   gaps-europe).** EP Open Data still carries no committee meetings or
+   agendas (checked against the API's own enums); eMeeting's agenda route
+   (/emeeting/plmrep/OJ/oj?reference=<meetingReference>) gives each
+   point with its OEIL procedure, rapporteurs, vote block and deadlines.
+   tools/eu_committees.py reads every committee's meetings and their
+   agendas into `eu_cmte_agenda` (src/eu_cmte_agenda.py); the edition's
+   "In committee" lists the points on our ground or on a watched dossier.
+   The horizon is the source's: a meeting is listed only once its draft
+   agenda exists, one to three weeks ahead (6 meetings, 28 points across
+   all 26 committees on 20 October 2026, none for LIBE/FEMM/JURI/EMPL
+   until November's are published; nothing on our ground that day).
 3. **Adopted texts — BUILT (2c).** `tools/eu_texts.py`: the year listing
    (one ~12MB call) filtered to a 60-day window, EN titles taxonomy-
    matched, the edition's "Adopted by the Parliament" section. Doubles as
@@ -219,7 +229,18 @@ Westminster ones.
    unmonitored. Council public votes exist as open data but the portal
    and SPARQL endpoints refused every path probed (404/403); needs a
    browser-network discovery session like eMeeting's. Presidency
-   programmes and Council agendas same.
+   programmes and Council agendas same. Rechecked 20 October 2026:
+   consilium.europa.eu and register.consilium.europa.eu answer a
+   Cloudflare challenge (403, cf-mitigated) to programs, robots.txt
+   included; data.consilium.europa.eu is a placeholder with no /sparql;
+   data.europa.eu's search API is disallowed by its robots.txt. No
+   legitimate route: a gap.
+1b. **Delegated acts -- BUILT 20 October 2026** (src/secondary_leg_sources/eu.py):
+   the EP's DEA and RPS procedures, the Legislative Observatory's
+   transmission date and objection period for those on our ground, the
+   end COUNTED by Regulation 1182/71 (no source prints it) and labelled
+   so; the edition's "Delegated acts: objection periods". Implementing
+   acts have no objection period and are not collected.
 2. **Courts as upstream drivers** -- CJEU and ECtHR judgments create the
    consultations we later catch (JR87 created the NI RE consultation;
    the EP fitness checks follow Strasbourg rulings). A curia/HUDOC press
@@ -436,3 +457,10 @@ tally-based, so a single vote against us anywhere makes an MEP "-". With more
 signed readings almost everyone has one. Westminster's sheet places on the
 strongest act and flags conflicts instead; the EU grid should move to
 `readings5ca.place()` before the backlog is signed in bulk.
+**Moved 28 October 2026** (Chris: "move first, then sign"): `make_eu_5ca.py`
+places through `readings5ca.place()`, the most recent signed act giving the
+direction, and a mixed record flagged with the votes each way. A mixed record
+is + or -, never ++ or -- (Chris, 28 October 2026: "Mixed records + or -.
+Also I don't like the Westminster rule remove it."). On the store of 27
+October's 12 signed readings: ++ 80, + 140, - 458, -- 37 (the tally gave
+++ 74, + 6, - 598, -- 37), before the absence cap.

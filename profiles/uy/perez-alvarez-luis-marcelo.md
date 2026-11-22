@@ -1,6 +1,6 @@
 # PÉREZ ÁLVAREZ, LUIS MARCELO
 
-Uruguay, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Uruguay members](index.md).
+Uruguay, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Uruguay members](index.md).
 
 - **Party:** Colorado; as listed on the member roster
 - **Constituency or region:** Montevideo

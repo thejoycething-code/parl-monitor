@@ -234,6 +234,14 @@ Change log of the interface (additive only):
                    adds the countdown's sitting line, big dates and this
                    week's rows in place of the week-ahead line. Nothing else
                    for adapters to do.
+  19 October 2026  the government's answers (src/pq_answers.py): gather()
+                   adds one line under each "question" item whose answer is
+                   stored in pq_answers (keyed by the item's `key`): who
+                   answered, when, and one sentence of the answer verbatim,
+                   or "No answer yet (due ...)"; the item carries `answer`
+                   (status, dates, ministry, key line) and the countdown's
+                   Key questions table shows it. Nothing for adapters to do,
+                   provided a country's reader keys questions as its items.
 
 Read-only on the store.
 
@@ -261,6 +269,7 @@ from src import edition_review
 from src import latam
 from src import noise as noise_mod
 from src import petitions
+from src import pq_answers
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "config")
@@ -285,8 +294,11 @@ SECTIONS = (
     ("report", "Committee reports", "committee report", "committee reports"),
     ("law", "Laws", "law", "laws"),
     # 10 October 2026 (X8): a constitutional court's rulings on our ground
-    # (src/courts.py); Portugal's adapter adds them.
-    ("ruling", "Constitutional court", "court ruling", "court rulings"),
+    # (src/courts.py); Portugal's adapter adds them. 21 October 2026 (parity
+    # package 6): every edition's top court, constitutional or supreme, so
+    # the heading names neither; each line names its court. "court" stays a
+    # word of it: src/country_home.courts finds the section by it.
+    ("ruling", "Court rulings", "court ruling", "court rulings"),
     # 11 October 2026: petitions and consultations (src/petitions.py), new on
     # our ground, crossing a signature threshold, or closing.
     ("petition", "Petitions and consultations", "petition or consultation",
@@ -347,6 +359,11 @@ class Country:
     # (France's scheduled dossier acts, Croatia's session agenda).
     layout: str = "countdown"
     timeline_extra: Optional[Callable] = None
+    # 22 October 2026: for an edition rendered by its own monitor
+    # (edition_judge.FORWARD_CCS), fn(conn, since, until, wl) -> [item] adding
+    # the items the free session judge scores besides the countdown's
+    # forward rows (Canada: divisions, bills, debates, written questions).
+    judge_items: Optional[Callable] = None
 
     @property
     def period(self):
@@ -631,6 +648,9 @@ def gather(conn, country, since, until, config_dir=None, dropped=None, review=No
     got = list(country.items(conn, since, until, wl) or [])
     got += chamber_store.edition_items(conn, country.cc, since, until, wl)
     got += petitions.edition_items(conn, country.cc, since, until, wl)
+    # The government's answer under each question (src/pq_answers.py): one
+    # line, the key sentence verbatim, never the answer.
+    pq_answers.annotate(conn, country.cc, got)
     if country.kinds:
         got = [it for it in got if it["kind"] in country.kinds]
     kept, out = noise_for(country).split(got, config_dir)
@@ -645,10 +665,13 @@ def gather(conn, country, since, until, config_dir=None, dropped=None, review=No
 def collapse_titles(items):
     """One entry for items of one kind (not votes) with the same title: the
     same written question put to every ministry, its fourteen answers. The
-    entry keeps the first key and lists the others in a line."""
+    entry keeps the first key and lists the others in a line. A debate that
+    says who spoke (its `speakers`: Canada's, one per debate and day, 22
+    October 2026) is never folded: "Criminal Code" debated on four days is
+    four debates, and folding them would drop three days' speakers."""
     out, seen = [], {}
     for it in sorted(items, key=lambda i: (i["date"], i["key"])):
-        if it["kind"] == "vote" or not it["title"]:
+        if it["kind"] == "vote" or not it["title"] or it.get("speakers") is not None:
             out.append(it)
             continue
         k = (it["kind"], noise_mod.fold(it["title"]))
@@ -1090,6 +1113,11 @@ def render_classic(conn, country, today, since=None, sample=False, config_dir=No
     out += ["- " + clean(c) for c in country.coverage]
     out += ["- " + clean(c) for c in chamber_store.coverage_lines(conn, country.cc, since, until)]
     out += ["- " + clean(c) for c in petitions.coverage_lines(conn, country.cc, since, until)]
+    if country.layout != "countdown":
+        # The countdown prints it among its own coverage notes, which every
+        # countdown edition carries (country_countdown.countdown_notes).
+        from src import secondary_leg
+        out += ["- " + clean(c) for c in secondary_leg.coverage_lines(conn, country.cc)]
     for _, _, _, cover in extras:
         out += ["- " + clean(c) for c in cover]
     if country.ahead_note:

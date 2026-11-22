@@ -454,9 +454,55 @@ class AssistedSuicideCapTests(unittest.TestCase):
         root = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
         cfg = stance.load_overrides(_os.path.join(root, "config", "stance_overrides.yaml"))
         row = stance.suggest_rows(conn, 2, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
-        self.assertEqual(row["column"], "+")
-        self.assertIn("CAPPED at + : voted for the assisted suicide Bill", row["comments"])
+        # 15 November 2026 (Chris: "If they switched at Third Reading then
+        # that's a mixed vote and we should put them at 0 despite the change
+        # of heart"): Aye at a reading, No at a later one is fixed at 0.
+        self.assertEqual(row["column"], "0")
+        self.assertIn("FIXED at 0 : voted for an assisted suicide Bill at a reading, then against it", row["comments"])
         self.assertTrue(row["conflict"])
+
+    def _one(self, votes):
+        import sqlite3, os as _os
+        from src import db, members, stance
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        members.cache_put(conn, members.Member(id=1, name="MP", party="Labour", seat="Seat", house="Commons", since="2024-07-04"))
+        conn.execute("UPDATE members SET current_mp = 1")
+        stance.ensure_table(conn)
+        for ref, date, line, sc in votes:
+            conn.execute("INSERT INTO mp_events (member_id, date, kind, ref, line, areas) VALUES (1, ?, 'vote', ?, ?, '[2]')", (date, ref, line))
+            conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', 'm', '2026-09-12')", (ref, sc))
+        conn.commit()
+        root = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+        cfg = stance.load_overrides(_os.path.join(root, "config", "stance_overrides.yaml"))
+        return stance.suggest_rows(conn, 2, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
+
+    def test_an_aye_at_every_reading_outweighs_safeguard_amendments(self):
+        """Julia Buckley (15 Nov 2026): Aye at all three readings, Aye on four
+        safeguard amendments, was + by the count. Chris: a vote for assisted
+        suicide puts them at -."""
+        row = self._one([
+            ("div:c1877:aye", "2024-11-29", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2),
+            ("div:c2060:aye", "2025-06-13", "Voted Aye: Terminally Ill Adults (End of Life) Bill: New Clause 1", 2),
+            ("div:c2061:aye", "2025-06-13", "Voted Aye: Terminally Ill Adults (End of Life) Bill: New Clause 2", 2),
+            ("div:c2066:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: New Clause 16", 2),
+            ("div:c2067:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Amendment 24", 2),
+            ("div:c2071:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Third Reading", -2),
+            ("div:c2428:aye", "2026-09-11", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2)])
+        self.assertEqual(row["column"], "-")
+        self.assertIn("AT MOST - : voted for an assisted suicide Bill at a reading", row["comments"])
+
+    def test_against_in_2015_for_in_2024_is_negative(self):
+        row = self._one([
+            ("div:h1591:no", "2015-09-11", "Voted No: Assisted Dying (No. 2) Bill: That the Bill be now read a Second time.", 2),
+            ("div:c1877:aye", "2024-11-29", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2)])
+        self.assertEqual(row["column"], "-")
+
+    def test_a_member_already_at_minus_two_stays_there(self):
+        row = self._one([
+            ("div:c1877:aye", "2024-11-29", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Second Reading", -2),
+            ("div:c2071:aye", "2025-06-20", "Voted Aye: Terminally Ill Adults (End of Life) Bill: Third Reading", -2)])
+        self.assertEqual(row["column"], "--")
 
     def test_an_aye_on_a_report_stage_amendment_is_not_a_vote_for_the_bill(self):
         """Kruger voted Aye on New Clause 16 (excluding 'burden' motivations), a vote for
@@ -480,6 +526,122 @@ class AssistedSuicideCapTests(unittest.TestCase):
         row = stance.suggest_rows(conn, 2, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
         self.assertEqual(row["column"], "++")
         self.assertNotIn("CAPPED", row["comments"])
+
+
+class DecriminalisationFloorTests(unittest.TestCase):
+    """Chris, 22 Oct 2026: any MP who voted for abortion decriminalisation is --,
+    regardless of their other votes. Before this rule it held only by tie-breaking:
+    a +2 free vote (NI regulations No) could outrank the NC1 Aye."""
+
+    def _row(self, events, area=1):
+        import sqlite3
+        from src import db, members
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        members.cache_put(conn, members.Member(id=1, name="Test MP", party="Labour", seat="Seat", house="Commons", since="2024-07-04"))
+        conn.execute("UPDATE members SET current_mp = 1")
+        stance.ensure_table(conn)
+        for ref, date, line, sc in events:
+            conn.execute("INSERT INTO mp_events (member_id, date, kind, ref, line, areas) VALUES (1, ?, 'vote', ?, ?, ?)",
+                         (date, ref, line, "[%d]" % area))
+            conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', 'm', '2026-10-22')", (ref, sc))
+        conn.commit()
+        cfg = stance.load_overrides(os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "config", "stance_overrides.yaml"))
+        return stance.suggest_rows(conn, area, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
+
+    def test_nc1_aye_is_minus_minus_despite_a_newer_free_vote_for_us(self):
+        row = self._row((("div:c2058:aye", "2025-06-17", "Voted Aye: Crime and Policing Bill Report Stage: New Clause 1", -2),
+                         ("div:c9001:no", "2026-03-01", "Voted No: Abortion (Northern Ireland) Regulations", 2)))
+        self.assertEqual(row["column"], "--")
+        self.assertEqual(row["decided_ref"], "div:c2058:aye")
+        self.assertIn("FIXED at -- : voted to decriminalise abortion", row["comments"])
+
+    def test_2017_motion_aye_is_minus_minus(self):
+        row = self._row((("div:c243:aye", "2017-03-13", "Voted Aye: Reproductive Health (Access to Terminations)", 0),
+                         ("div:c9002:no", "2024-01-01", "Voted No: Abortion something", 2)))
+        self.assertEqual(row["column"], "--")
+
+    def test_member_without_a_floor_vote_is_unaffected(self):
+        row = self._row((("div:c2058:no", "2025-06-17", "Voted No: Crime and Policing Bill Report Stage: New Clause 1", 2),))
+        self.assertEqual(row["column"], "++")
+        self.assertNotIn("FIXED", row["comments"])
+
+    def test_floor_applies_only_on_its_area(self):
+        row = self._row((("div:c2058:aye", "2025-06-17", "Voted Aye: Crime and Policing Bill Report Stage: New Clause 1", 2),), area=2)
+        self.assertEqual(row["column"], "++")
+
+    NC1_NO = ("div:c2058:no", "2025-06-17", "Voted No: Crime and Policing Bill Report Stage: New Clause 1", 2)
+    NI_2021_AYE = ("div:c1022:aye", "2021-04-27", "Voted Aye: Abortion (Northern Ireland) Regulations 2021", -2)
+
+    def test_nc1_no_and_ni_2021_aye_is_mixed_zero(self):
+        # Tom Tugendhat's record: NC1 No, NC106 Aye (in-person consultation), NI 2021 Aye.
+        row = self._row((self.NC1_NO, self.NI_2021_AYE,
+                         ("div:c2059:aye", "2025-06-17", "Voted Aye: Crime and Policing Bill Report Stage: New Clause 106", 2)))
+        self.assertEqual(row["column"], "0")
+        self.assertIn("FIXED at 0 : mixed record", row["comments"])
+        self.assertNotIn("CAPPED", row["comments"])
+
+    def test_mixed_rule_needs_both_votes(self):
+        self.assertEqual(self._row((self.NC1_NO,))["column"], "++")
+        self.assertEqual(self._row((self.NI_2021_AYE,))["column"], "--")
+
+    def test_mixed_rule_applies_only_on_its_area(self):
+        # Off its area the floor never fires (the votes there are a mixed
+        # record, so the stance.mixed_record rule places them instead).
+        self.assertNotEqual(self._row((self.NC1_NO, self.NI_2021_AYE), area=2)["column"], "--")
+
+    # Chris, 15 Nov 2026: a vote for the NI regulations is "a - or mixed":
+    # at most 0, and a member already counting to - stays -.
+    GOOD = (("div:c9101:no", "2023-01-01", "Voted No: Something on abortion", 2),
+            ("div:c9102:no", "2023-02-01", "Voted No: Something else on abortion", 2),
+            ("div:c9103:no", "2023-03-01", "Voted No: A third abortion vote", 2))
+
+    def test_ni_regulations_aye_brings_a_good_record_down_to_zero(self):
+        row = self._row(self.GOOD + (("div:c1324:aye", "2022-06-15",
+                                      "Voted Aye: Abortion (Northern Ireland) Regulations 2022", -1),))
+        self.assertEqual(row["column"], "0")
+        self.assertIn("AT MOST 0 : voted for the Northern Ireland abortion regulations", row["comments"])
+
+    def test_ni_regulations_aye_never_lifts_a_minus(self):
+        bad = (("div:c9104:aye", "2023-01-01", "Voted Aye: A bad abortion vote", -2),
+               ("div:c9105:aye", "2023-02-01", "Voted Aye: Another bad abortion vote", -2))
+        row = self._row(bad + self.GOOD[:1] + (("div:c798:aye", "2020-06-17",
+                                                "Voted Aye: Abortion (Northern Ireland) (No. 2) Regulations 2020", -1),))
+        self.assertEqual(row["column"], "-")
+
+    def test_lords_vote_against_blocking_counts_like_an_aye(self):
+        row = self._row(self.GOOD + (("div:l2517:no", "2021-06-09",
+                                      "Voted No: Abortion (Northern Ireland) Regulations 2021", -1),))
+        self.assertEqual(row["column"], "0")
+
+
+class OverrideScopeTests(unittest.TestCase):
+    """15 Nov 2026: Lords motions to block the NI abortion regulations carry
+    the instrument's own title; their Aye is OUR side, not a vote for it."""
+
+    def _cfg(self):
+        return stance.load_overrides(os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "config", "stance_overrides.yaml"))
+
+    def _scored(self, ref, title):
+        for rule in self._cfg()["overrides"]:
+            d = ref.rsplit(":", 1)[1]
+            if d in rule and stance._rule_matches(rule, title, ref):
+                return rule[d]
+        return None
+
+    def test_commons_approval_aye_is_negative(self):
+        self.assertEqual(self._scored("div:c1022:aye", "Abortion (Northern Ireland) Regulations 2021"), -1)
+
+    def test_lords_blocking_motion_aye_is_our_side(self):
+        self.assertEqual(self._scored("div:l2517:aye", "Abortion (Northern Ireland) Regulations 2021"), 2)
+        self.assertEqual(self._scored("div:l2517:no", "Abortion (Northern Ireland) Regulations 2021"), -2)
+
+    def test_an_unlisted_division_with_the_title_is_left_to_the_classifier(self):
+        self.assertIsNone(self._scored("div:c9999:aye", "Abortion (Northern Ireland) Regulations 2030"))
 
 
 class ExcludedAreaTests(unittest.TestCase):
@@ -734,3 +896,290 @@ class SkipHiddenTests(unittest.TestCase):
         intel.record_event(conn, 3, "2019-07-09", "debate", "hansard:C", "Spoke: C", areas=[7, 11])
         self.assertEqual(sorted(r["ref"] for r in stance.unscored_refs(conn)), ["hansard:A", "hansard:B", "hansard:C"])
         self.assertEqual(sorted(r["ref"] for r in stance.unscored_refs(conn, skip_hidden=True)), ["hansard:A", "hansard:C"])
+
+
+class MixedRecordTests(unittest.TestCase):
+    """Chris, 28 October and 13 November 2026: a mixed voting record is + or -
+    by the majority of votes (13 November: "A compilation of votes should
+    determine the score not just the most recent"), or 0 when the votes split
+    evenly; ++ and -- only
+    for members whose every vote went one way."""
+
+    def test_not_mixed(self):
+        self.assertIsNone(stance.mixed_record([(2, "2026-01-01"), (1, "2026-02-01"), (0, "2026-03-01")]))
+
+    def test_majority_of_votes_gives_direction_not_the_latest(self):
+        col, decider, w, a = stance.mixed_record([(2, "2024-01-01"), (2, "2025-01-01"), (-2, "2026-01-01")])
+        self.assertEqual((col, decider[1], w, a), ("+", "2025-01-01", 2, 1))
+        col, *_ = stance.mixed_record([(-2, "2024-01-01"), (-2, "2025-01-01"), (2, "2026-01-01")])
+        self.assertEqual(col, "-")
+        # Chris's example: a decriminalisation vote and a pro-abortion vote
+        # outweigh one vote against buffer zones, so the member is not "+"
+        # (and the floor then fixes them at --).
+        col, *_ = stance.mixed_record([(-2, "2024-06-17"), (-2, "2023-03-07"), (2, "2025-11-01")])
+        self.assertEqual(col, "-")
+
+    def test_even_split_is_zero(self):
+        self.assertEqual(stance.mixed_record([(2, "2024-01-01"), (-2, "2026-01-01")])[0], "0")
+
+    def test_place_mixed_counts_only_votes(self):
+        scored = [(2, "2026-01-01", "a", "vote"), (-2, "2026-02-01", "b", "debate")]
+        self.assertEqual(stance.place_mixed("++", scored[0], scored), ("++", scored[0], None))
+        scored.append((-1, "2026-03-01", "c", "automatic"))
+        col, best, note = stance.place_mixed("++", scored[0], scored)
+        self.assertEqual(col, "0")
+        self.assertIs(best, scored[0])
+        self.assertIn("split evenly", note)
+
+    def test_uk_sheet_caps_a_mixed_record(self):
+        import sqlite3
+        from src import db, members
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        members.cache_put(conn, members.Member(id=1, name="Mixed MP", party="X", seat="S", house="Commons", since="2010-05-06"))
+        conn.execute("UPDATE members SET current_mp = 1")
+        stance.ensure_table(conn)
+        for ref, date, sc in (("div:c1:aye", "2013-05-21", -2), ("div:c2:no", "2020-01-01", 2),
+                              ("div:c3:no", "2022-01-01", 2)):
+            conn.execute("INSERT INTO mp_events (member_id, date, kind, ref, line, areas) "
+                         "VALUES (1, ?, 'vote', ?, 'Voted', '[9]')", (date, ref))
+            conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', 'm', '2026-09-12')", (ref, sc))
+        conn.commit()
+        row = stance.suggest_rows(conn, 9, full_roster=True, overrides_cfg={}, house="Commons")[0]
+        self.assertEqual(row["column"], "+")
+        self.assertIn("MIXED RECORD: 2 votes with us, 1 against", row["comments"])
+        self.assertEqual(row["decided_ref"], "div:c3:no")
+
+
+class ChampionTests(unittest.TestCase):
+    """Chris, 14 November 2026: ++ is a champion (speaks out, holds office);
+    every vote with us alone is +. -- is unchanged."""
+
+    def ev(self, kind, value):
+        return {"kind": kind, "stance": value}
+
+    def test_votes_only_is_plus(self):
+        evs = [self.ev("vote", 2), self.ev("vote", 2), self.ev("edm-signed", 2)]
+        col, note = stance.champion_test(2, evs, 2)
+        self.assertEqual(col, 1)
+        self.assertIn("NOT A CHAMPION", note)
+        # -- is never touched (Chris: "champion rule for ++ only")
+        self.assertEqual(stance.champion_test(-2, [self.ev("vote", -2)], 1), (-2, None))
+
+    def test_three_own_acts_keep_plus_plus(self):
+        evs = [self.ev("vote", 2), self.ev("debate", 2), self.ev("pq", 1), self.ev("edm", 2)]
+        self.assertEqual(stance.champion_test(2, evs, 2), (2, None))
+        # acts on the other side do not count
+        evs[1] = self.ev("debate", -1)
+        self.assertEqual(stance.champion_test(2, evs, 2)[0], 1)
+
+    def test_appg_office_on_that_side_keeps_plus_plus(self):
+        evs = [self.ev("vote", 2)]
+        self.assertEqual(stance.champion_test(2, evs, 2, {(2, 1)}), (2, None))
+        self.assertEqual(stance.champion_test(2, evs, 2, {(2, -1)})[0], 1)
+
+    def test_single_plus_untouched(self):
+        self.assertEqual(stance.champion_test(1, [], 1), (1, None))
+        self.assertEqual(stance.champion_test(0, [], 1), (0, None))
+
+    def test_appg_offices_reads_latest_register(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE appg_officers (edition, slug, member_id)")
+        conn.executemany("INSERT INTO appg_officers VALUES (?,?,?)", [
+            ("2026-01-01", "pro-life", 7), ("2026-06-29", "dying-well", 8),
+            ("2026-06-29", "humanist", 9), ("2026-06-29", "choice-at-the-end-of-life", 10)])
+        self.assertEqual(stance.appg_offices(conn), {8: {(2, 1)}, 10: {(2, -1)}})
+
+
+class CountryChampionTests(unittest.TestCase):
+    """The same test on every country sheet (Chris, 14 November 2026: "apply
+    5ca logic for all countries, apply everywhere")."""
+
+    def setUp(self):
+        self._was = stance.CHAMPIONS_ON
+        stance.CHAMPIONS_ON = True
+
+    def tearDown(self):
+        stance.CHAMPIONS_ON = self._was
+
+    def test_tuples_and_dicts(self):
+        votes = [(2, "2026-01-01", "a", "vote"), (2, "2026-02-01", "b", "automatic")]
+        col, note = stance.champion_cap("++", votes)
+        self.assertEqual(col, "+")
+        self.assertIn("NOT A CHAMPION", note)
+        own = votes + [(1, "d", "s", "speech"), (2, "d", "q", "question"), (1, "d", "b", "sponsored")]
+        self.assertEqual(stance.champion_cap("++", own), ("++", None))
+        dicts = [{"value": 2, "kind": "speech"}] * 3
+        self.assertEqual(stance.champion_cap("++", dicts, kinds=("speech",)), ("++", None))
+        self.assertEqual(stance.champion_cap("++", dicts, kinds=("question",))[0], "+")
+
+    def test_other_columns_untouched(self):
+        for col in ("+", "0", "-", "--"):
+            self.assertEqual(stance.champion_cap(col, []), (col, None))
+
+    def test_signatures_and_against_acts_do_not_count(self):
+        items = [(2, "d", "x", "motion-signed"), (2, "d", "x", "edm-signed"),
+                 (-2, "d", "x", "speech"), (2, "d", "x", "cosponsored")] * 2
+        self.assertEqual(stance.champion_cap("++", items)[0], "+")
+
+    def test_country_rows_pass_through_the_test(self):
+        from src import stance_pass as sp
+        row = {"column": "++", "comments": []}
+        out = sp._champion(row, [(2, "2026-01-01", "v", "vote")], [])
+        self.assertEqual(out["column"], "+")
+        self.assertTrue(out["comments"][0].startswith("NOT A CHAMPION"))
+
+
+class OpponentTagTests(unittest.TestCase):
+    """Chris, 14 November 2026: leading opponent tags, columns unchanged."""
+
+    def setUp(self):
+        self._was = stance.CHAMPIONS_ON
+        stance.CHAMPIONS_ON = True
+
+    def tearDown(self):
+        stance.CHAMPIONS_ON = self._was
+
+    def test_three_acts_against_tag_a_minus(self):
+        items = [(-2, "d", "v", "vote")] + [(-1, "d", "s", "speech")] * 3
+        note = stance.opponent_tag("--", items)
+        self.assertTrue(note.startswith("LEADING OPPONENT: 3 of their own"))
+        self.assertIsNotNone(stance.opponent_tag("-", items))
+
+    def test_votes_only_or_plus_columns_untagged(self):
+        self.assertIsNone(stance.opponent_tag("--", [(-2, "d", "v", "vote")] * 5))
+        self.assertIsNone(stance.opponent_tag("+", [(-1, "d", "s", "speech")] * 5))
+
+    def test_office_tags(self):
+        self.assertIn("APPG", stance.opponent_tag("--", [], office=True))
+
+    def test_country_rows_get_the_tag_and_keep_the_column(self):
+        from src import stance_pass as sp
+        row = {"column": "--", "comments": []}
+        out = sp._champion(row, [(-2, "d", "v", "vote")], [(-1, "d", "s", "speech")] * 3)
+        self.assertEqual(out["column"], "--")
+        self.assertTrue(out["comments"][0].startswith("LEADING OPPONENT"))
+
+
+class RowItemTests(unittest.TestCase):
+    def test_sqlite_rows_are_read_by_name(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute("SELECT 9 AS member_id, -1 AS stance, 'debate' AS kind "
+                            "UNION ALL SELECT 9, -2, 'pq' UNION ALL SELECT 9, -1, 'edm'").fetchall()
+        was = stance.CHAMPIONS_ON
+        stance.CHAMPIONS_ON = True
+        try:
+            self.assertIsNotNone(stance.opponent_tag("--", rows, stance.CHAMPION_ACT_KINDS))
+        finally:
+            stance.CHAMPIONS_ON = was
+
+
+class ShiftTests(unittest.TestCase):
+    """Chris, 14 November 2026: flag signs of changing position, keep the weighting."""
+
+    def test_latest_against_the_record_is_flagged(self):
+        note = stance.shift_note([(-2, "2020-01-01"), (-2, "2022-01-01"), (2, "2026-01-01")])
+        self.assertTrue(note.startswith("SHIFTING? their most recent vote (2026-01-01) went with us"))
+        self.assertIn("2 of 2 earlier votes against", note)
+        self.assertIn("against us", stance.shift_note([(2, "2020"), (2, "2021"), (-2, "2026")]))
+
+    def test_no_flag_when_latest_agrees_or_record_is_even(self):
+        self.assertIsNone(stance.shift_note([(2, "2020"), (-2, "2021"), (2, "2026")]))
+        self.assertIsNone(stance.shift_note([(2, "2026")]))
+
+    def test_votes_of_reads_every_shape(self):
+        items = [(2, "2020", "a", "vote"), (1, "2021", "b", "speech"), {"value": -1, "date": "2022", "kind": "automatic"}]
+        self.assertEqual(stance._votes_of(items), [(2, "2020"), (-1, "2022")])
+
+
+class AbsenceTests(unittest.TestCase):
+    """Chris, 14 November 2026: an absence adds a flag, the column stays."""
+
+    def test_flags_a_serving_member_with_no_vote(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE member_service (member_id, started, ended, seat)")
+        conn.executemany("INSERT INTO member_service VALUES (?,?,?,?)",
+                         [(1, "2024-07-04", None, "A"), (2, "2024-07-04", None, "B"),
+                          (3, "2026-01-01", None, "C")])
+        ev = lambda ref, stance_, date: {"kind": "vote", "ref": ref, "stance": stance_, "date": date,
+                                         "line": "Voted Aye: Bill X: Third Reading"}
+        events = {1: [ev("div:c9:aye", 2, "2025-06-20")], 2: []}
+        notes = stance.absence_notes(conn, events, [1, 2, 3], min_turnout=1)
+        self.assertEqual(stance.absence_notes(conn, events, [1, 2, 3], min_turnout=2), {})
+        self.assertNotIn(1, notes)
+        self.assertEqual(notes[2], "ABSENT: cast no vote on Bill X: Third Reading (2025-06-20)")
+        self.assertNotIn(3, notes)      # not yet an MP on the day
+
+
+class PartyLineTests(unittest.TestCase):
+    """Chris, 14 November 2026: + or - from a party that plainly and
+    repeatedly whips the issue, for members with no votes of their own."""
+
+    def _conn(self, parties):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE member_party (member_id, party, started, ended)")
+        conn.execute("CREATE TABLE members (id, party)")
+        conn.executemany("INSERT INTO members VALUES (?,?)", parties.items())
+        return conn
+
+    def _events(self, divisions, votes):
+        """votes: {member_id: [stance per division]} (None = no vote)."""
+        out = {}
+        for mid, stances in votes.items():
+            out[mid] = [{"kind": "vote", "ref": "div:c%d:aye" % d, "stance": st,
+                         "date": "2025-0%d-01" % (i + 1), "line": "Voted Aye: Bill %d" % d}
+                        for i, (d, st) in enumerate(zip(divisions, stances)) if st is not None]
+        return out
+
+    def test_three_cohesive_divisions_make_a_line(self):
+        parties = {i: "Labour" for i in range(12)}
+        parties.update({100 + i: "Conservative" for i in range(12)})
+        conn = self._conn(parties)
+        votes = {i: [-1, -1, -1] for i in range(12)}
+        votes.update({100 + i: [1, 1, 1 if i else -1] for i in range(12)})
+        lines = stance.party_lines(conn, self._events([1, 2, 3], votes))
+        self.assertEqual(lines["Labour"][0], -1)
+        self.assertIn("against us on 3 of its 3 divisions", lines["Labour"][1])
+        # 11 of 12 on the third is under 95%: a split, and two is not repeated
+        self.assertNotIn("Conservative", lines)
+
+    def test_two_divisions_are_not_repeated(self):
+        conn = self._conn({i: "Labour" for i in range(12)})
+        lines = stance.party_lines(conn, self._events([1, 2], {i: [-1, -1] for i in range(12)}))
+        self.assertEqual(lines, {})
+
+    def test_free_votes_and_whipping_both_ways_never_count(self):
+        conn = self._conn({i: "Labour" for i in range(12)})
+        ev = self._events([1, 2, 3, 4], {i: [-1, -1, -1, 1] for i in range(12)})
+        self.assertEqual(stance.party_lines(conn, ev), {})          # whipped both ways
+        for evs in ev.values():
+            evs[-1]["line"] = "Voted Aye: Abortion Bill"
+        self.assertEqual(stance.party_lines(conn, ev, free_titles=["Abortion"])["Labour"][0], -1)
+
+    def test_party_at_the_date_of_the_vote(self):
+        conn = self._conn({i: "Independent" for i in range(12)})
+        conn.executemany("INSERT INTO member_party VALUES (?,?,?,?)",
+                         [(i, "Labour (Co-op)", "2024-07-04", None) for i in range(12)])
+        lines = stance.party_lines(conn, self._events([1, 2, 3], {i: [1, 1, 1] for i in range(12)}))
+        self.assertEqual(list(lines), ["Labour"])
+        self.assertEqual(lines["Labour"][0], 1)
+
+    def test_the_real_config_leaves_conscience_issues_out(self):
+        import os
+        cfg = stance.load_overrides(os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), "config", "stance_overrides.yaml"))
+        self.assertEqual(cfg["party_line"]["min_divisions"], 3)
+        self.assertTrue({1, 2}.issubset(set(cfg["party_line"]["exclude_areas"])))
+
+
+class LoaderTests(unittest.TestCase):
+    def test_the_real_config_switches_the_champion_test_on(self):
+        import os
+        cfg = stance.load_overrides(os.path.join(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__))), "config", "stance_overrides.yaml"))
+        self.assertEqual(cfg["champions"], {"min_acts": 3})

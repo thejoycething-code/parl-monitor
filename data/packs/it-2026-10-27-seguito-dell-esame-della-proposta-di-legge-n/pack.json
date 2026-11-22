@@ -1,0 +1,54 @@
+{
+ "cc": "it",
+ "date": "2026-10-27",
+ "built": "2026-10-24",
+ "sample": false,
+ "subject": "19/C.218",
+ "title": "Seguito dell’esame della proposta di legge n. 218 e abbinate - Interventi per la prevenzione e la lotta contro il virus dell’immunodeficienza umana ( HIV ), la sindrome da immunodeficienza acquisita ( AIDS ), il papilloma virus umano ( HPV ) e le infezioni e malattie a trasmissione sessuale",
+ "ids": [
+  "19/C.218",
+  "agenda:20261001-18-6",
+  "agenda:20261014-8-7",
+  "agenda:20261019-7-7",
+  "agenda:20261022-3-8",
+  "agenda:comm-3505-2026-10-28-4"
+ ],
+ "areas": [
+  5
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "camera-vs19_687_019",
+  "camera-vs19_626_001",
+  "camera-vs19_571_044",
+  "camera-vs19_571_042",
+  "camera-vs19_571_036",
+  "camera-vs19_571_035"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "20261001-18-6",
+  "20261014-8-7",
+  "20261019-7-7",
+  "20261022-3-8",
+  "comm-3505-2026-10-28-4"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 405,
+ "watch": [
+  "C:328",
+  "C:488",
+  "C:429"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "CAMERA",
+  "matched_by": "19/C.218"
+ }
+}

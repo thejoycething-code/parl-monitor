@@ -1,0 +1,4777 @@
+{
+ "members": {
+  "102275": {
+   "name": "Michael Barrett",
+   "route": "house-of-commons",
+   "file": "bc185bf25b0fee2b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BarrettMichael_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/102275",
+   "fetched": "2026-11-08",
+   "bytes": 10930,
+   "sitting": true
+  },
+  "102653": {
+   "name": "Scot Davidson",
+   "route": "house-of-commons",
+   "file": "7d161d3e217c66ec.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DavidsonScot_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/102653",
+   "fetched": "2026-11-08",
+   "bytes": 11105,
+   "sitting": true
+  },
+  "104531": {
+   "name": "Mike Kelloway",
+   "route": "house-of-commons",
+   "file": "ff7e29ce54cf4e22.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KellowayMike_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104531",
+   "fetched": "2026-11-08",
+   "bytes": 11227,
+   "sitting": true
+  },
+  "104555": {
+   "name": "Kody Blois",
+   "route": "house-of-commons",
+   "file": "9d1d897dad0fb589.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BloisKody_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104555",
+   "fetched": "2026-11-08",
+   "bytes": 11492,
+   "sitting": true
+  },
+  "104571": {
+   "name": "Jaime Battiste",
+   "route": "house-of-commons",
+   "file": "ca308d779668f04a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BattisteJaime_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104571",
+   "fetched": "2026-11-08",
+   "bytes": 11162,
+   "sitting": true
+  },
+  "104630": {
+   "name": "Sébastien Lemire",
+   "route": "house-of-commons",
+   "file": "c81bde58e49bc300.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LemireSebastien_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104630",
+   "fetched": "2026-11-08",
+   "bytes": 11185,
+   "sitting": true
+  },
+  "104669": {
+   "name": "Yves-François Blanchet",
+   "route": "house-of-commons-wikimedia-commons",
+   "file": "6423d57554aea063.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_%28cropped%29.png/250px-Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_%28cropped%29.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yves-Fran%C3%A7ois_Blanchet_Entrevue_no_smile_2023_(cropped).png",
+   "fetched": "2026-10-22",
+   "bytes": 4511,
+   "sitting": true,
+   "credit": "TVA Nouvelles, CC BY 3.0, via Wikimedia Commons",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "TVA Nouvelles",
+   "source_file": "Yves-François Blanchet Entrevue no smile 2023 (cropped).png",
+   "wikidata": "Q3573412"
+  },
+  "104705": {
+   "name": "Maxime Blanchette-Joncas",
+   "route": "house-of-commons",
+   "file": "bbfc5dd4e678e38a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Blanchette-JoncasMaxime_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104705",
+   "fetched": "2026-11-08",
+   "bytes": 10924,
+   "sitting": true
+  },
+  "104741": {
+   "name": "Martin Champoux",
+   "route": "house-of-commons",
+   "file": "8dd6aeeac9e1e191.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChampouxMartin_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104741",
+   "fetched": "2026-11-08",
+   "bytes": 11115,
+   "sitting": true
+  },
+  "104773": {
+   "name": "Mario Simard",
+   "route": "house-of-commons",
+   "file": "0414b4137e3f2e88.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SimardMario_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104773",
+   "fetched": "2026-11-08",
+   "bytes": 11268,
+   "sitting": true
+  },
+  "104786": {
+   "name": "Alexis Brunelle-Duceppe",
+   "route": "house-of-commons",
+   "file": "c507d4b254712f7e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Brunelle-DuceppeAlexis_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104786",
+   "fetched": "2026-11-08",
+   "bytes": 11080,
+   "sitting": true
+  },
+  "104806": {
+   "name": "Marie-Hélène Gaudreau",
+   "route": "house-of-commons",
+   "file": "20324aa197d53a39.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GaudreauMarie-H%C3%A9l%C3%A8ne_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104806",
+   "fetched": "2026-11-08",
+   "bytes": 11734,
+   "sitting": true
+  },
+  "104947": {
+   "name": "Christine Normandin",
+   "route": "house-of-commons",
+   "file": "093d137fec307b3e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/NormandinChristine_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104947",
+   "fetched": "2026-11-08",
+   "bytes": 10802,
+   "sitting": true
+  },
+  "104957": {
+   "name": "Patricia Lattanzio",
+   "route": "house-of-commons",
+   "file": "7e49fe7a656a7bad.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LattanzioPatricia_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104957",
+   "fetched": "2026-11-08",
+   "bytes": 12343,
+   "sitting": true
+  },
+  "104973": {
+   "name": "Andréanne Larouche",
+   "route": "house-of-commons",
+   "file": "60fda1799f01b86c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LaroucheAndreanne_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104973",
+   "fetched": "2026-11-08",
+   "bytes": 11732,
+   "sitting": true
+  },
+  "104977": {
+   "name": "Élisabeth Brière",
+   "route": "house-of-commons",
+   "file": "e9c632f157a30694.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Bri%C3%A8re%C3%89lisabeth_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104977",
+   "fetched": "2026-11-08",
+   "bytes": 10648,
+   "sitting": true
+  },
+  "105009": {
+   "name": "Annie Koutrakis",
+   "route": "house-of-commons",
+   "file": "efa483e78bc23e22.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KoutrakisAnnie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105009",
+   "fetched": "2026-11-08",
+   "bytes": 11514,
+   "sitting": true
+  },
+  "105031": {
+   "name": "Doug Shipley",
+   "route": "house-of-commons",
+   "file": "f0a3da8523657df4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ShipleyDoug_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105031",
+   "fetched": "2026-11-08",
+   "bytes": 10890,
+   "sitting": true
+  },
+  "105045": {
+   "name": "Maninder Sidhu",
+   "route": "house-of-commons",
+   "file": "259f375df874185e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SidhuManinder_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105045",
+   "fetched": "2026-11-08",
+   "bytes": 11074,
+   "sitting": true
+  },
+  "105052": {
+   "name": "Arpan Khanna",
+   "route": "house-of-commons",
+   "file": "dceeb87edeb49394.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KhannaArpan_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105052",
+   "fetched": "2026-11-08",
+   "bytes": 11159,
+   "sitting": true
+  },
+  "105070": {
+   "name": "Alex Ruff",
+   "route": "house-of-commons",
+   "file": "2520631478209bf7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/44/RuffAlex_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105070",
+   "fetched": "2026-11-08",
+   "bytes": 10848,
+   "sitting": true
+  },
+  "105082": {
+   "name": "Dave Epp",
+   "route": "house-of-commons",
+   "file": "a0c18765ae83b712.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/EppDave_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105082",
+   "fetched": "2026-11-08",
+   "bytes": 10667,
+   "sitting": true
+  },
+  "105088": {
+   "name": "Michael Ma",
+   "route": "house-of-commons",
+   "file": "f4230e0b378180f7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MaMichael_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105088",
+   "fetched": "2026-11-08",
+   "bytes": 10969,
+   "sitting": true
+  },
+  "105120": {
+   "name": "Chris Lewis",
+   "route": "house-of-commons",
+   "file": "a069d0e0bef9522e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LewisChris_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105120",
+   "fetched": "2026-11-08",
+   "bytes": 11578,
+   "sitting": true
+  },
+  "105121": {
+   "name": "Yvan Baker",
+   "route": "house-of-commons",
+   "file": "6ba8bd9ba0e26dff.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BakerYvan_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105121",
+   "fetched": "2026-11-08",
+   "bytes": 10651,
+   "sitting": true
+  },
+  "105186": {
+   "name": "Eric Melillo",
+   "route": "house-of-commons",
+   "file": "81d38e77a2c8e601.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MelilloEric_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105186",
+   "fetched": "2026-11-08",
+   "bytes": 10812,
+   "sitting": true
+  },
+  "105191": {
+   "name": "Anna Roberts",
+   "route": "house-of-commons",
+   "file": "1e35d8b1577b33eb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RobertsAnna_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105191",
+   "fetched": "2026-11-08",
+   "bytes": 10532,
+   "sitting": true
+  },
+  "105210": {
+   "name": "Lianne Rood",
+   "route": "house-of-commons",
+   "file": "c29726fceb28d875.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RoodLianne_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105210",
+   "fetched": "2026-11-08",
+   "bytes": 11348,
+   "sitting": true
+  },
+  "105229": {
+   "name": "Helena Jaczek",
+   "route": "house-of-commons",
+   "file": "98a14e929224d8fd.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JaczekHelena_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105229",
+   "fetched": "2026-11-08",
+   "bytes": 12158,
+   "sitting": true
+  },
+  "105242": {
+   "name": "Adam van Koeverden",
+   "route": "house-of-commons",
+   "file": "afacbe4ba7fb253e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/vanKoeverdenAdam_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105242",
+   "fetched": "2026-11-08",
+   "bytes": 11290,
+   "sitting": true
+  },
+  "105291": {
+   "name": "Philip Lawrence",
+   "route": "house-of-commons",
+   "file": "70b0b3eca2798ab9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LawrencePhilip_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105291",
+   "fetched": "2026-11-08",
+   "bytes": 11227,
+   "sitting": true
+  },
+  "105340": {
+   "name": "Scott Aitchison",
+   "route": "house-of-commons",
+   "file": "93f186a591aabf70.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AitchisonScott_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105340",
+   "fetched": "2026-11-08",
+   "bytes": 11241,
+   "sitting": true
+  },
+  "105410": {
+   "name": "Terry Dowdall",
+   "route": "house-of-commons",
+   "file": "6613baf6b167242a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DowdallTerry_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105410",
+   "fetched": "2026-11-08",
+   "bytes": 11078,
+   "sitting": true
+  },
+  "105422": {
+   "name": "Eric Duncan",
+   "route": "house-of-commons",
+   "file": "41a04570781c6a0d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DuncanEric_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105422",
+   "fetched": "2026-11-08",
+   "bytes": 10868,
+   "sitting": true
+  },
+  "105437": {
+   "name": "Marcus Powlowski",
+   "route": "house-of-commons",
+   "file": "f6c223f4b863acd9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/PowlowskiMarcus_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105437",
+   "fetched": "2026-11-08",
+   "bytes": 10981,
+   "sitting": true
+  },
+  "105480": {
+   "name": "Ryan Turnbull",
+   "route": "house-of-commons",
+   "file": "fea4c6b87e13d6c3.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/TurnbullRyan_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105480",
+   "fetched": "2026-11-08",
+   "bytes": 10995,
+   "sitting": true
+  },
+  "105521": {
+   "name": "Raquel Dancho",
+   "route": "house-of-commons",
+   "file": "35b2fcff3cb42797.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DanchoRaquel_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105521",
+   "fetched": "2026-11-08",
+   "bytes": 11198,
+   "sitting": true
+  },
+  "105559": {
+   "name": "Jeremy Patzer",
+   "route": "house-of-commons",
+   "file": "05f1469ecdb02f6c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/PatzerJeremy_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105559",
+   "fetched": "2026-11-08",
+   "bytes": 11530,
+   "sitting": true
+  },
+  "105581": {
+   "name": "Warren Steinley",
+   "route": "house-of-commons",
+   "file": "9909cd4d5be062e7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SteinleyWarren_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105581",
+   "fetched": "2026-11-08",
+   "bytes": 11040,
+   "sitting": true
+  },
+  "105598": {
+   "name": "Brad Redekopp",
+   "route": "house-of-commons",
+   "file": "1edb4d926765d875.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RedekoppBrad_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105598",
+   "fetched": "2026-11-08",
+   "bytes": 11014,
+   "sitting": true
+  },
+  "105623": {
+   "name": "Greg McLean",
+   "route": "house-of-commons",
+   "file": "ec7ba38c0200772f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McLeanGreg_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105623",
+   "fetched": "2026-11-08",
+   "bytes": 10752,
+   "sitting": true
+  },
+  "105630": {
+   "name": "Jasraj Hallan",
+   "route": "house-of-commons",
+   "file": "116427c338eb0c3e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HallanJasrajSingh_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105630",
+   "fetched": "2026-11-08",
+   "bytes": 10678,
+   "sitting": true
+  },
+  "105689": {
+   "name": "Heather McPherson",
+   "route": "house-of-commons",
+   "file": "d1fc51e8b562e828.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McPhersonHeather_NDP.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105689",
+   "fetched": "2026-11-08",
+   "bytes": 10819,
+   "sitting": true
+  },
+  "105774": {
+   "name": "Tamara Jansen",
+   "route": "house-of-commons",
+   "file": "013e2d836769be63.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JansenTamara_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105774",
+   "fetched": "2026-11-08",
+   "bytes": 11640,
+   "sitting": true
+  },
+  "105807": {
+   "name": "Rob Morrison",
+   "route": "house-of-commons",
+   "file": "8c9fec62435246cd.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MorrisonRob_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105807",
+   "fetched": "2026-11-08",
+   "bytes": 11092,
+   "sitting": true
+  },
+  "105811": {
+   "name": "Tako Van Popta",
+   "route": "house-of-commons",
+   "file": "29c4ccf78a8f6166.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/VanPoptaTako_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105811",
+   "fetched": "2026-11-08",
+   "bytes": 11058,
+   "sitting": true
+  },
+  "105863": {
+   "name": "Helena Konanz",
+   "route": "house-of-commons",
+   "file": "e5e19e22812902a8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KonanzHelena_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105863",
+   "fetched": "2026-11-08",
+   "bytes": 10638,
+   "sitting": true
+  },
+  "105918": {
+   "name": "Patrick Weiler",
+   "route": "house-of-commons",
+   "file": "5a8ceca7a4ac0fd5.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/WeilerPatrick_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/105918",
+   "fetched": "2026-11-08",
+   "bytes": 10920,
+   "sitting": true
+  },
+  "107294": {
+   "name": "Daniel Gobeil",
+   "route": "house-of-commons",
+   "file": "18a2d91fa31090eb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GobeilDaniel_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/107294",
+   "fetched": "2026-11-08",
+   "bytes": 11129,
+   "sitting": true
+  },
+  "108395": {
+   "name": "Branden Leslie",
+   "route": "house-of-commons",
+   "file": "fa7869cd49ac985f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LeslieBranden_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/108395",
+   "fetched": "2026-11-08",
+   "bytes": 10801,
+   "sitting": true
+  },
+  "109867": {
+   "name": "Clifford Small",
+   "route": "house-of-commons",
+   "file": "93feec66cc4eaf9e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SmallClifford_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/109867",
+   "fetched": "2026-11-08",
+   "bytes": 11180,
+   "sitting": true
+  },
+  "109872": {
+   "name": "Carol Anstey",
+   "route": "house-of-commons",
+   "file": "82517628948649f6.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AnsteyCarol_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/109872",
+   "fetched": "2026-11-08",
+   "bytes": 10871,
+   "sitting": true
+  },
+  "109877": {
+   "name": "Joanne Thompson",
+   "route": "house-of-commons",
+   "file": "badbd5d7fbf2419f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ThompsonJoanne_lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/109877",
+   "fetched": "2026-11-08",
+   "bytes": 10727,
+   "sitting": true
+  },
+  "109891": {
+   "name": "Heath MacDonald",
+   "route": "house-of-commons",
+   "file": "2908bdac7116d1c0.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MacDonaldHeath_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/109891",
+   "fetched": "2026-11-08",
+   "bytes": 10846,
+   "sitting": true
+  },
+  "109915": {
+   "name": "Lena Metlege Diab",
+   "route": "house-of-commons",
+   "file": "810aa67f40b4c952.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DiabLenaMetlege_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/109915",
+   "fetched": "2026-11-08",
+   "bytes": 11088,
+   "sitting": true
+  },
+  "110009": {
+   "name": "Dominique Vien",
+   "route": "house-of-commons",
+   "file": "536a72fe00abd8cd.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/VienDominique_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110009",
+   "fetched": "2026-11-08",
+   "bytes": 12493,
+   "sitting": true
+  },
+  "110124": {
+   "name": "Caroline Desrochers",
+   "route": "house-of-commons",
+   "file": "5513cde48bbb41f2.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DesrochersCaroline_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110124",
+   "fetched": "2026-11-08",
+   "bytes": 11365,
+   "sitting": true
+  },
+  "110189": {
+   "name": "Jean-Denis Garon",
+   "route": "house-of-commons",
+   "file": "6eb0029229e89236.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GaronJean-Denis_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110189",
+   "fetched": "2026-11-08",
+   "bytes": 10625,
+   "sitting": true
+  },
+  "110225": {
+   "name": "Sophie Chatel",
+   "route": "house-of-commons",
+   "file": "e24dd51aa5f35876.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChatelSophie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110225",
+   "fetched": "2026-11-08",
+   "bytes": 12527,
+   "sitting": true
+  },
+  "110339": {
+   "name": "Shafqat Ali",
+   "route": "house-of-commons",
+   "file": "cd59804bea8d1266.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AliShafqat_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110339",
+   "fetched": "2026-11-08",
+   "bytes": 10983,
+   "sitting": true
+  },
+  "110365": {
+   "name": "Connie Cody",
+   "route": "house-of-commons",
+   "file": "69fc42d5cad3d5d6.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CodyConnie_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110365",
+   "fetched": "2026-11-08",
+   "bytes": 11082,
+   "sitting": true
+  },
+  "110373": {
+   "name": "Michael Coteau",
+   "route": "house-of-commons",
+   "file": "82cf408f12fd0557.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CoteauMichael_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110373",
+   "fetched": "2026-11-08",
+   "bytes": 10338,
+   "sitting": true
+  },
+  "110415": {
+   "name": "Dan Muys",
+   "route": "house-of-commons",
+   "file": "a1b804985d23ee05.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MuysDan_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110415",
+   "fetched": "2026-11-08",
+   "bytes": 10935,
+   "sitting": true
+  },
+  "110441": {
+   "name": "Ned Kuruc",
+   "route": "house-of-commons",
+   "file": "cadb590616ee52dd.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KurucNed_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110441",
+   "fetched": "2026-11-08",
+   "bytes": 10095,
+   "sitting": true
+  },
+  "110446": {
+   "name": "Lisa Hepfner",
+   "route": "house-of-commons",
+   "file": "377c8295c49d504b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HepfnerLisa_lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110446",
+   "fetched": "2026-11-08",
+   "bytes": 11371,
+   "sitting": true
+  },
+  "110454": {
+   "name": "Shelby Kramp-Neuman",
+   "route": "house-of-commons",
+   "file": "2adb5fa2006c9638.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Kramp-NeumanShelby_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110454",
+   "fetched": "2026-11-08",
+   "bytes": 11583,
+   "sitting": true
+  },
+  "110459": {
+   "name": "Jenna Sudds",
+   "route": "house-of-commons",
+   "file": "954fe1cf8ad94d38.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SuddsJenna_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110459",
+   "fetched": "2026-11-08",
+   "bytes": 11795,
+   "sitting": true
+  },
+  "110502": {
+   "name": "Arielle Kayabaga",
+   "route": "house-of-commons",
+   "file": "03047f45bb009c44.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KayabagaArielle_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110502",
+   "fetched": "2026-11-08",
+   "bytes": 10811,
+   "sitting": true
+  },
+  "110534": {
+   "name": "Iqwinder Gaheer",
+   "route": "house-of-commons",
+   "file": "64ce633ba0a2ecc2.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GaheerIqwinder_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110534",
+   "fetched": "2026-11-08",
+   "bytes": 11277,
+   "sitting": true
+  },
+  "110538": {
+   "name": "Rechie Valdez",
+   "route": "house-of-commons",
+   "file": "9744eb23a71af257.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ValdezRechie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110538",
+   "fetched": "2026-11-08",
+   "bytes": 11565,
+   "sitting": true
+  },
+  "110572": {
+   "name": "Yasir Naqvi",
+   "route": "house-of-commons",
+   "file": "7cd481f46ef870c9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/NaqviYasir_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110572",
+   "fetched": "2026-11-08",
+   "bytes": 10872,
+   "sitting": true
+  },
+  "110649": {
+   "name": "Adam Chambers",
+   "route": "house-of-commons",
+   "file": "b67dd9ac768eea37.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChambersAdam_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110649",
+   "fetched": "2026-11-08",
+   "bytes": 11164,
+   "sitting": true
+  },
+  "110663": {
+   "name": "Viviane Lapointe",
+   "route": "house-of-commons",
+   "file": "4a7ddd7fdceb3fae.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LapointeViviane_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110663",
+   "fetched": "2026-11-08",
+   "bytes": 11300,
+   "sitting": true
+  },
+  "110665": {
+   "name": "Melissa Lantsman",
+   "route": "house-of-commons",
+   "file": "c457f637d72cebce.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LantsmanMelissa_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110665",
+   "fetched": "2026-11-08",
+   "bytes": 11421,
+   "sitting": true
+  },
+  "110706": {
+   "name": "Kathy Borrelli",
+   "route": "house-of-commons",
+   "file": "32c3e13c68319add.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BorrelliKathy_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110706",
+   "fetched": "2026-11-08",
+   "bytes": 11097,
+   "sitting": true
+  },
+  "110791": {
+   "name": "Buckley Belanger",
+   "route": "house-of-commons",
+   "file": "553079ac9b6fe586.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BelangerBuckley_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110791",
+   "fetched": "2026-11-08",
+   "bytes": 10868,
+   "sitting": true
+  },
+  "110800": {
+   "name": "Fraser Tolmie",
+   "route": "house-of-commons",
+   "file": "6072cae5f2805631.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/TolmieFraser_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110800",
+   "fetched": "2026-11-08",
+   "bytes": 11012,
+   "sitting": true
+  },
+  "110918": {
+   "name": "Laila Goodridge",
+   "route": "house-of-commons",
+   "file": "416c32d4e27df58b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GoodridgeLaila_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/110918",
+   "fetched": "2026-11-08",
+   "bytes": 11684,
+   "sitting": true
+  },
+  "111007": {
+   "name": "Frank Caputo",
+   "route": "house-of-commons",
+   "file": "a2cb12e70a2c257b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CaputoFrank_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/111007",
+   "fetched": "2026-11-08",
+   "bytes": 10868,
+   "sitting": true
+  },
+  "111025": {
+   "name": "Tamara Kronis",
+   "route": "house-of-commons",
+   "file": "d33108220ce5d5e8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KronisTamara_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/111025",
+   "fetched": "2026-11-08",
+   "bytes": 11052,
+   "sitting": true
+  },
+  "111067": {
+   "name": "Parm Bains",
+   "route": "house-of-commons",
+   "file": "f3b06520c2f87581.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BainsParm_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/111067",
+   "fetched": "2026-11-08",
+   "bytes": 10702,
+   "sitting": true
+  },
+  "111109": {
+   "name": "Brendan Hanley",
+   "route": "house-of-commons",
+   "file": "fd744af682738993.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HanleyBrendan_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/111109",
+   "fetched": "2026-11-08",
+   "bytes": 10955,
+   "sitting": true
+  },
+  "111116": {
+   "name": "Lori Idlout",
+   "route": "house-of-commons",
+   "file": "712978cb50d0c749.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/IdloutLori_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/111116",
+   "fetched": "2026-11-08",
+   "bytes": 9478,
+   "sitting": true
+  },
+  "114349": {
+   "name": "Charles Sousa",
+   "route": "house-of-commons",
+   "file": "e1249bc1ad01fe9c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SousaCharles_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/114349",
+   "fetched": "2026-11-08",
+   "bytes": 10947,
+   "sitting": true
+  },
+  "115736": {
+   "name": "Anna Gainey",
+   "route": "house-of-commons",
+   "file": "8d3411752f5ac7be.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GaineyAnna_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/115736",
+   "fetched": "2026-11-08",
+   "bytes": 8195,
+   "sitting": true
+  },
+  "115744": {
+   "name": "Ben Carr",
+   "route": "house-of-commons",
+   "file": "ace65471c74eb470.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CarrBen_lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/115744",
+   "fetched": "2026-11-08",
+   "bytes": 11287,
+   "sitting": true
+  },
+  "116022": {
+   "name": "Shuvaloy Majumdar",
+   "route": "house-of-commons",
+   "file": "b7b57fd77bbc2740.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MajumdarShuvaloy_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/116022",
+   "fetched": "2026-11-08",
+   "bytes": 11492,
+   "sitting": true
+  },
+  "118689": {
+   "name": "Jamil Jivani",
+   "route": "house-of-commons",
+   "file": "584fa20c94172657.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JivaniJamil_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/118689",
+   "fetched": "2026-11-08",
+   "bytes": 11061,
+   "sitting": true
+  },
+  "119705": {
+   "name": "Leslie Church",
+   "route": "house-of-commons",
+   "file": "4a4a1f212bc577e0.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChurchLeslie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/119705",
+   "fetched": "2026-11-08",
+   "bytes": 10407,
+   "sitting": true
+  },
+  "119991": {
+   "name": "Colin Reynolds",
+   "route": "house-of-commons",
+   "file": "89dcbf246b36c8f8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ReynoldsColin_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/119991",
+   "fetched": "2026-11-08",
+   "bytes": 10636,
+   "sitting": true
+  },
+  "122369": {
+   "name": "Paul Connors",
+   "route": "house-of-commons",
+   "file": "8dac0b0015e6e31f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ConnorsPaul_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122369",
+   "fetched": "2026-11-08",
+   "bytes": 11295,
+   "sitting": true
+  },
+  "122375": {
+   "name": "Tom Osborne",
+   "route": "house-of-commons",
+   "file": "5abfd9dba54906a4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/OsborneTom_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122375",
+   "fetched": "2026-11-08",
+   "bytes": 10615,
+   "sitting": true
+  },
+  "122380": {
+   "name": "Philip Earle",
+   "route": "house-of-commons",
+   "file": "d67e90082574eff8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/EarlePhilip_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122380",
+   "fetched": "2026-11-08",
+   "bytes": 11402,
+   "sitting": true
+  },
+  "122389": {
+   "name": "Jonathan Rowe",
+   "route": "house-of-commons",
+   "file": "41d42c06df29ed56.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RoweJonathan_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122389",
+   "fetched": "2026-11-08",
+   "bytes": 11041,
+   "sitting": true
+  },
+  "122394": {
+   "name": "Kent MacDonald",
+   "route": "house-of-commons",
+   "file": "c18569024ebecc9b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MacDonaldKent_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122394",
+   "fetched": "2026-11-08",
+   "bytes": 11011,
+   "sitting": true
+  },
+  "122419": {
+   "name": "Alana Hirtle",
+   "route": "house-of-commons",
+   "file": "336bb34e0ede9927.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HirtleAlana_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122419",
+   "fetched": "2026-11-08",
+   "bytes": 12646,
+   "sitting": true
+  },
+  "122428": {
+   "name": "Shannon Miedema",
+   "route": "house-of-commons",
+   "file": "e36c031433ef9979.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MiedemaShannon_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122428",
+   "fetched": "2026-11-08",
+   "bytes": 11258,
+   "sitting": true
+  },
+  "122437": {
+   "name": "Braedon Clark",
+   "route": "house-of-commons",
+   "file": "9f533126e95e6bc5.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ClarkBraedon_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122437",
+   "fetched": "2026-11-08",
+   "bytes": 11005,
+   "sitting": true
+  },
+  "122443": {
+   "name": "Jessica Fancy",
+   "route": "house-of-commons",
+   "file": "17c776dc082711c3.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Fancy-LandryJessica_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122443",
+   "fetched": "2026-11-08",
+   "bytes": 11455,
+   "sitting": true
+  },
+  "122462": {
+   "name": "David Myles",
+   "route": "house-of-commons",
+   "file": "67cd0509c779bc97.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MylesDavid_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122462",
+   "fetched": "2026-11-08",
+   "bytes": 10780,
+   "sitting": true
+  },
+  "122473": {
+   "name": "Guillaume Deschênes-Thériault",
+   "route": "house-of-commons",
+   "file": "0261e86b06afc98c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Deschenes-TheriaultGuillaume_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122473",
+   "fetched": "2026-11-08",
+   "bytes": 11450,
+   "sitting": true
+  },
+  "122476": {
+   "name": "Mike Dawson",
+   "route": "house-of-commons",
+   "file": "e165a4b177f560bd.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DawsonMike_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122476",
+   "fetched": "2026-11-08",
+   "bytes": 11233,
+   "sitting": true
+  },
+  "122492": {
+   "name": "Mandy Gull-Masty",
+   "route": "house-of-commons",
+   "file": "06666683b5981a53.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Gull-MastyMandy_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122492",
+   "fetched": "2026-11-08",
+   "bytes": 12462,
+   "sitting": true
+  },
+  "122507": {
+   "name": "Jason Groleau",
+   "route": "house-of-commons",
+   "file": "50a9f401a6ed45c7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GroleauJason_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122507",
+   "fetched": "2026-11-08",
+   "bytes": 10796,
+   "sitting": true
+  },
+  "122518": {
+   "name": "Steeve Lavoie",
+   "route": "house-of-commons",
+   "file": "dbf0b422466b91a6.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LavoieSteeve_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122518",
+   "fetched": "2026-11-08",
+   "bytes": 10832,
+   "sitting": true
+  },
+  "122533": {
+   "name": "Abdelhaq Sari",
+   "route": "house-of-commons",
+   "file": "d20e86019959ab14.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SariAbdelhaq_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122533",
+   "fetched": "2026-11-08",
+   "bytes": 10806,
+   "sitting": true
+  },
+  "122539": {
+   "name": "Louis Villeneuve",
+   "route": "house-of-commons",
+   "file": "937efb434dee7ce6.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/VilleneuveLouis_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122539",
+   "fetched": "2026-11-08",
+   "bytes": 10999,
+   "sitting": true
+  },
+  "122552": {
+   "name": "Nathalie Provost",
+   "route": "house-of-commons",
+   "file": "7c22d6c9ef16f655.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ProvostNathalie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122552",
+   "fetched": "2026-11-08",
+   "bytes": 10984,
+   "sitting": true
+  },
+  "122559": {
+   "name": "Marianne Dandurand",
+   "route": "house-of-commons",
+   "file": "aaf690b6bb8911e9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DandurandMarianne_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122559",
+   "fetched": "2026-11-08",
+   "bytes": 11760,
+   "sitting": true
+  },
+  "122579": {
+   "name": "Alexis Deschênes",
+   "route": "house-of-commons",
+   "file": "54bcf3e8a6c217e9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Desch%C3%AAnesAlexis_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122579",
+   "fetched": "2026-11-08",
+   "bytes": 10611,
+   "sitting": true
+  },
+  "122587": {
+   "name": "Marie-Gabrielle Ménard",
+   "route": "house-of-commons",
+   "file": "94af5e11fef58c94.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/M%C3%A9nardMarie-Gabrielle_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122587",
+   "fetched": "2026-11-08",
+   "bytes": 10697,
+   "sitting": true
+  },
+  "122589": {
+   "name": "Eric St-Pierre",
+   "route": "house-of-commons",
+   "file": "187334f7fea936fc.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/St-PierreEric_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122589",
+   "fetched": "2026-11-08",
+   "bytes": 10811,
+   "sitting": true
+  },
+  "122606": {
+   "name": "Jacques Ramsay",
+   "route": "house-of-commons",
+   "file": "b34ff2178c33939b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RamsayJacques_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122606",
+   "fetched": "2026-11-08",
+   "bytes": 10785,
+   "sitting": true
+  },
+  "122615": {
+   "name": "Claude Guay",
+   "route": "house-of-commons",
+   "file": "871ea93bb3467067.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GuayClaude_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122615",
+   "fetched": "2026-11-08",
+   "bytes": 10819,
+   "sitting": true
+  },
+  "122637": {
+   "name": "Tim Watchorn",
+   "route": "house-of-commons",
+   "file": "b24ca43012ce93fa.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/WatchornTim_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122637",
+   "fetched": "2026-11-08",
+   "bytes": 10831,
+   "sitting": true
+  },
+  "122646": {
+   "name": "Natilien Joseph",
+   "route": "house-of-commons",
+   "file": "9b88293e13a7668b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JosephNatilien_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122646",
+   "fetched": "2026-11-08",
+   "bytes": 10834,
+   "sitting": true
+  },
+  "122656": {
+   "name": "Carlos Leitão",
+   "route": "house-of-commons",
+   "file": "156808a012d982b9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LeitaoCarlos_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122656",
+   "fetched": "2026-11-08",
+   "bytes": 11156,
+   "sitting": true
+  },
+  "122668": {
+   "name": "Bienvenu-Olivier Ntumba",
+   "route": "house-of-commons",
+   "file": "3c30465af68b1a91.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/NtumbaBienvenu-Olivier_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122668",
+   "fetched": "2026-11-08",
+   "bytes": 10574,
+   "sitting": true
+  },
+  "122678": {
+   "name": "Gabriel Hardy",
+   "route": "house-of-commons",
+   "file": "f8f510fce62ca379.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HardyGabriel_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122678",
+   "fetched": "2026-11-08",
+   "bytes": 10949,
+   "sitting": true
+  },
+  "122684": {
+   "name": "Marjorie Michel",
+   "route": "house-of-commons",
+   "file": "464a924ee4ec999f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MichelMarjorie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122684",
+   "fetched": "2026-11-08",
+   "bytes": 12486,
+   "sitting": true
+  },
+  "122709": {
+   "name": "Patrick Bonin",
+   "route": "house-of-commons",
+   "file": "4a3e88abaaeb75ee.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BoninPatrick_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122709",
+   "fetched": "2026-11-08",
+   "bytes": 11069,
+   "sitting": true
+  },
+  "122753": {
+   "name": "Tatiana Auguste",
+   "route": "house-of-commons",
+   "file": "2444d67fb02a60a4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AugusteTatiana_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122753",
+   "fetched": "2026-11-08",
+   "bytes": 10946,
+   "sitting": true
+  },
+  "122756": {
+   "name": "Madeleine Chenette",
+   "route": "house-of-commons",
+   "file": "bab6d6b68bbdb7fa.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChenetteMadeleine_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122756",
+   "fetched": "2026-11-08",
+   "bytes": 11642,
+   "sitting": true
+  },
+  "122773": {
+   "name": "Jennifer McKelvie",
+   "route": "house-of-commons",
+   "file": "5ca275e4a6ea9f94.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McKelvieJennifer_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122773",
+   "fetched": "2026-11-08",
+   "bytes": 10990,
+   "sitting": true
+  },
+  "122788": {
+   "name": "Chris Malette",
+   "route": "house-of-commons",
+   "file": "8c8433e3c976bcb6.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MaletteChristopherJohn_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122788",
+   "fetched": "2026-11-08",
+   "bytes": 10825,
+   "sitting": true
+  },
+  "122801": {
+   "name": "Amandeep Sodhi",
+   "route": "house-of-commons",
+   "file": "f59972f784f7ffd9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SodhiAmandeep_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122801",
+   "fetched": "2026-11-08",
+   "bytes": 11462,
+   "sitting": true
+  },
+  "122825": {
+   "name": "Amarjeet Gill",
+   "route": "house-of-commons",
+   "file": "e20b94576e34c982.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GillAmarjeet_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122825",
+   "fetched": "2026-11-08",
+   "bytes": 11073,
+   "sitting": true
+  },
+  "122850": {
+   "name": "Bruce Fanjoy",
+   "route": "house-of-commons",
+   "file": "ba78591aa125d4df.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FanjoyBruce_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122850",
+   "fetched": "2026-11-08",
+   "bytes": 10788,
+   "sitting": true
+  },
+  "122899": {
+   "name": "Maggie Chi",
+   "route": "house-of-commons",
+   "file": "3893be03a1da7799.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChiMaggie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122899",
+   "fetched": "2026-11-08",
+   "bytes": 10874,
+   "sitting": true
+  },
+  "122911": {
+   "name": "Vince Gasparro",
+   "route": "house-of-commons",
+   "file": "3426ca13f2a88900.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GasparroVince_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122911",
+   "fetched": "2026-11-08",
+   "bytes": 10801,
+   "sitting": true
+  },
+  "122913": {
+   "name": "Andrew Lawton",
+   "route": "house-of-commons",
+   "file": "363b851db7351404.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LawtonAndrew_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122913",
+   "fetched": "2026-11-08",
+   "bytes": 10937,
+   "sitting": true
+  },
+  "122925": {
+   "name": "John Zerucelli",
+   "route": "house-of-commons",
+   "file": "1dc440daae7c7dd5.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ZerucelliJohn_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122925",
+   "fetched": "2026-11-08",
+   "bytes": 10977,
+   "sitting": true
+  },
+  "122933": {
+   "name": "Dominique O'Rourke",
+   "route": "house-of-commons",
+   "file": "2deaa91a1c9855f0.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ORourkeDominique_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122933",
+   "fetched": "2026-11-08",
+   "bytes": 11582,
+   "sitting": true
+  },
+  "122946": {
+   "name": "Aslam Rana",
+   "route": "house-of-commons",
+   "file": "5a0fc5c7f735f54d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RanaAslam_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122946",
+   "fetched": "2026-11-08",
+   "bytes": 11457,
+   "sitting": true
+  },
+  "122959": {
+   "name": "John-Paul Danko",
+   "route": "house-of-commons",
+   "file": "c9020f6d7af797cd.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DankoJohn-Paul_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122959",
+   "fetched": "2026-11-08",
+   "bytes": 11108,
+   "sitting": true
+  },
+  "122975": {
+   "name": "Gaétan Malette",
+   "route": "house-of-commons",
+   "file": "b9172e23bcaadd11.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MaletteGaetan_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122975",
+   "fetched": "2026-11-08",
+   "bytes": 10962,
+   "sitting": true
+  },
+  "122988": {
+   "name": "Kelly DeRidder",
+   "route": "house-of-commons",
+   "file": "13df94129afa5b8e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DeRidderKelly_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122988",
+   "fetched": "2026-11-08",
+   "bytes": 10890,
+   "sitting": true
+  },
+  "122994": {
+   "name": "Matt Strauss",
+   "route": "house-of-commons",
+   "file": "baac75e079850919.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/StraussMatt_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122994",
+   "fetched": "2026-11-08",
+   "bytes": 11199,
+   "sitting": true
+  },
+  "123006": {
+   "name": "Kurt Holman",
+   "route": "house-of-commons",
+   "file": "352d40b5d762f44f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HolmanKurt_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123006",
+   "fetched": "2026-11-08",
+   "bytes": 10910,
+   "sitting": true
+  },
+  "123019": {
+   "name": "Tim Hodgson",
+   "route": "house-of-commons",
+   "file": "7359d17aebdeec7d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HodgsonTimothyEdward_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123019",
+   "fetched": "2026-11-08",
+   "bytes": 10989,
+   "sitting": true
+  },
+  "123027": {
+   "name": "Kristina Tesser Derksen",
+   "route": "house-of-commons",
+   "file": "ec296ba0ca5b5f8b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/TesserDerksenKristina_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123027",
+   "fetched": "2026-11-08",
+   "bytes": 11173,
+   "sitting": true
+  },
+  "123033": {
+   "name": "Fares Al Soud",
+   "route": "house-of-commons",
+   "file": "84726a9adbc01768.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AlSoudFares_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123033",
+   "fetched": "2026-11-08",
+   "bytes": 10834,
+   "sitting": true
+  },
+  "123060": {
+   "name": "Sandra Cobena",
+   "route": "house-of-commons",
+   "file": "9fc12831823d53f2.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CobenaSandra_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123060",
+   "fetched": "2026-11-08",
+   "bytes": 11630,
+   "sitting": true
+  },
+  "123073": {
+   "name": "Fred Davies",
+   "route": "house-of-commons",
+   "file": "21b0a849c1061e1c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DaviesFred_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123073",
+   "fetched": "2026-11-08",
+   "bytes": 10811,
+   "sitting": true
+  },
+  "123081": {
+   "name": "Pauline Rochefort",
+   "route": "house-of-commons",
+   "file": "c58c45cfd6b0de5b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RochefortPauline_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123081",
+   "fetched": "2026-11-08",
+   "bytes": 11213,
+   "sitting": true
+  },
+  "123092": {
+   "name": "Sima Acan",
+   "route": "house-of-commons",
+   "file": "c3b851e7f1d983a7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AcanSima_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123092",
+   "fetched": "2026-11-08",
+   "bytes": 11530,
+   "sitting": true
+  },
+  "123104": {
+   "name": "Rhonda Kirkland",
+   "route": "house-of-commons",
+   "file": "3db9690121357e10.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KirklandRhonda_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123104",
+   "fetched": "2026-11-08",
+   "bytes": 11116,
+   "sitting": true
+  },
+  "123133": {
+   "name": "Emma Harrison",
+   "route": "house-of-commons",
+   "file": "68dc808823562633.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HarrisonHillEmma_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123133",
+   "fetched": "2026-11-08",
+   "bytes": 11093,
+   "sitting": true
+  },
+  "123141": {
+   "name": "Juanita Nathan",
+   "route": "house-of-commons",
+   "file": "b885750fc0806308.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/NathanJuanita_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123141",
+   "fetched": "2026-11-08",
+   "bytes": 11271,
+   "sitting": true
+  },
+  "123144": {
+   "name": "Giovanna Mingarelli",
+   "route": "house-of-commons",
+   "file": "d53cf13a4d144196.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MingarelliGiovanna_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123144",
+   "fetched": "2026-11-08",
+   "bytes": 11909,
+   "sitting": true
+  },
+  "123153": {
+   "name": "Vincent Ho",
+   "route": "house-of-commons",
+   "file": "893862f05801e462.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HoVincent_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123153",
+   "fetched": "2026-11-08",
+   "bytes": 10925,
+   "sitting": true
+  },
+  "123192": {
+   "name": "Chi Nguyen",
+   "route": "house-of-commons",
+   "file": "70b55319497e40e1.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/NguyenChi_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123192",
+   "fetched": "2026-11-08",
+   "bytes": 10921,
+   "sitting": true
+  },
+  "123208": {
+   "name": "Jim Bélanger",
+   "route": "house-of-commons",
+   "file": "e9eb260445b98c66.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BelangerJim_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123208",
+   "fetched": "2026-11-08",
+   "bytes": 10952,
+   "sitting": true
+  },
+  "123214": {
+   "name": "Karim Bardeesy",
+   "route": "house-of-commons",
+   "file": "b2f99d84cb79f968.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BardeesyKarim_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123214",
+   "fetched": "2026-11-08",
+   "bytes": 10877,
+   "sitting": true
+  },
+  "123229": {
+   "name": "Evan Solomon",
+   "route": "house-of-commons",
+   "file": "770b56f941957788.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SolomonEvan_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123229",
+   "fetched": "2026-11-08",
+   "bytes": 10671,
+   "sitting": true
+  },
+  "123248": {
+   "name": "Michael Guglielmin",
+   "route": "house-of-commons",
+   "file": "23e747baa6bfdf53.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GuglielminMichael_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123248",
+   "fetched": "2026-11-08",
+   "bytes": 10799,
+   "sitting": true
+  },
+  "123272": {
+   "name": "Harb Gill",
+   "route": "house-of-commons",
+   "file": "f705a1180450fb5a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GillHarb_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123272",
+   "fetched": "2026-11-08",
+   "bytes": 10859,
+   "sitting": true
+  },
+  "123276": {
+   "name": "Roman Baber",
+   "route": "house-of-commons",
+   "file": "d2fccc075b57b199.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BaberRoman_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123276",
+   "fetched": "2026-11-08",
+   "bytes": 11067,
+   "sitting": true
+  },
+  "123282": {
+   "name": "Jacob Mantle",
+   "route": "house-of-commons",
+   "file": "aa168fcbb1bdefbb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MantleJacob_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123282",
+   "fetched": "2026-11-08",
+   "bytes": 11314,
+   "sitting": true
+  },
+  "123287": {
+   "name": "Grant Jackson",
+   "route": "house-of-commons",
+   "file": "cfc8ba18e2e8394f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JacksonGrant_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123287",
+   "fetched": "2026-11-08",
+   "bytes": 10399,
+   "sitting": true
+  },
+  "123305": {
+   "name": "Ginette Lavack",
+   "route": "house-of-commons",
+   "file": "daa2cb30c80f23bc.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LavackGinette_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123305",
+   "fetched": "2026-11-08",
+   "bytes": 10847,
+   "sitting": true
+  },
+  "123361": {
+   "name": "Steven Bonk",
+   "route": "house-of-commons",
+   "file": "022badea36fe3f33.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BonkSteven_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123361",
+   "fetched": "2026-11-08",
+   "bytes": 10800,
+   "sitting": true
+  },
+  "123372": {
+   "name": "David Bexte",
+   "route": "house-of-commons",
+   "file": "62370ede887db1bf.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BexteDavid_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123372",
+   "fetched": "2026-11-08",
+   "bytes": 10669,
+   "sitting": true
+  },
+  "123382": {
+   "name": "Corey Hogan",
+   "route": "house-of-commons",
+   "file": "b72ec63714559163.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HoganCorey_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123382",
+   "fetched": "2026-11-08",
+   "bytes": 11283,
+   "sitting": true
+  },
+  "123401": {
+   "name": "Dalwinder Gill",
+   "route": "house-of-commons",
+   "file": "076ff7e056f876b5.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GillDalwinder_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123401",
+   "fetched": "2026-11-08",
+   "bytes": 10925,
+   "sitting": true
+  },
+  "123415": {
+   "name": "David McKenzie",
+   "route": "house-of-commons",
+   "file": "08cfa85d2066ea93.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McKenzieDavid_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123415",
+   "fetched": "2026-11-08",
+   "bytes": 10806,
+   "sitting": true
+  },
+  "123418": {
+   "name": "Amanpreet Gill",
+   "route": "house-of-commons",
+   "file": "ca15ee530060cca8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GillAmanpreet_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123418",
+   "fetched": "2026-11-08",
+   "bytes": 11282,
+   "sitting": true
+  },
+  "123447": {
+   "name": "Billy Morin",
+   "route": "house-of-commons",
+   "file": "94dc9c612d111328.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MorinWilliam_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123447",
+   "fetched": "2026-11-08",
+   "bytes": 11313,
+   "sitting": true
+  },
+  "123455": {
+   "name": "Jagsharan Singh Mahal",
+   "route": "house-of-commons",
+   "file": "a709146fda502e58.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MahalJagsharanSingh_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123455",
+   "fetched": "2026-11-08",
+   "bytes": 11026,
+   "sitting": true
+  },
+  "123500": {
+   "name": "Burton Bailey",
+   "route": "house-of-commons",
+   "file": "06f2656ba5bb1d7e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BaileyBurton_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123500",
+   "fetched": "2026-11-08",
+   "bytes": 10986,
+   "sitting": true
+  },
+  "123513": {
+   "name": "William Stevenson",
+   "route": "house-of-commons",
+   "file": "84a97f4d33fb4da3.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/StevensonWilliam_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123513",
+   "fetched": "2026-11-08",
+   "bytes": 10943,
+   "sitting": true
+  },
+  "123517": {
+   "name": "Sukhman Gill",
+   "route": "house-of-commons",
+   "file": "a205253c07a3ed7e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GillSukhman_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123517",
+   "fetched": "2026-11-08",
+   "bytes": 10740,
+   "sitting": true
+  },
+  "123520": {
+   "name": "Wade Chang",
+   "route": "house-of-commons",
+   "file": "b83e117d8c97dbc1.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChangWade_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123520",
+   "fetched": "2026-11-08",
+   "bytes": 10802,
+   "sitting": true
+  },
+  "123552": {
+   "name": "Jeff Kibble",
+   "route": "house-of-commons",
+   "file": "bb6f7e60c0950e8f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KibbleJeff_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123552",
+   "fetched": "2026-11-08",
+   "bytes": 11110,
+   "sitting": true
+  },
+  "123556": {
+   "name": "Jill McKnight",
+   "route": "house-of-commons",
+   "file": "bbf089946f81ec7b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McKnightJill_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123556",
+   "fetched": "2026-11-08",
+   "bytes": 10781,
+   "sitting": true
+  },
+  "123563": {
+   "name": "Stephanie McLean",
+   "route": "house-of-commons",
+   "file": "326634cc8902b4d0.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McLeanStephanie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123563",
+   "fetched": "2026-11-08",
+   "bytes": 10942,
+   "sitting": true
+  },
+  "123583": {
+   "name": "Jake Sawatzky",
+   "route": "house-of-commons",
+   "file": "6e286324cb96e9c2.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SawatzkyJake_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123583",
+   "fetched": "2026-11-08",
+   "bytes": 11099,
+   "sitting": true
+  },
+  "123586": {
+   "name": "Aaron Gunn",
+   "route": "house-of-commons",
+   "file": "77d8328fcff894c5.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GunnAaron_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123586",
+   "fetched": "2026-11-08",
+   "bytes": 10825,
+   "sitting": true
+  },
+  "123608": {
+   "name": "Chak Au",
+   "route": "house-of-commons",
+   "file": "1ff3014ce9600211.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AuChak_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123608",
+   "fetched": "2026-11-08",
+   "bytes": 10916,
+   "sitting": true
+  },
+  "123622": {
+   "name": "Ellis Ross",
+   "route": "house-of-commons",
+   "file": "88d6323cc6df455c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RossEllis_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123622",
+   "fetched": "2026-11-08",
+   "bytes": 11123,
+   "sitting": true
+  },
+  "123625": {
+   "name": "Ernie Klassen",
+   "route": "house-of-commons",
+   "file": "0d23284735855218.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KlassenErnie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123625",
+   "fetched": "2026-11-08",
+   "bytes": 11070,
+   "sitting": true
+  },
+  "123644": {
+   "name": "Gregor Robertson",
+   "route": "house-of-commons",
+   "file": "2c713e0a0abaac32.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RobertsonGregor_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123644",
+   "fetched": "2026-11-08",
+   "bytes": 10903,
+   "sitting": true
+  },
+  "123653": {
+   "name": "Wade Grant",
+   "route": "house-of-commons",
+   "file": "eb53056a82621337.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GrantWade_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123653",
+   "fetched": "2026-11-08",
+   "bytes": 11182,
+   "sitting": true
+  },
+  "123665": {
+   "name": "Will Greaves",
+   "route": "house-of-commons",
+   "file": "0abe5eb2257526dc.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GreavesWilfrid_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123665",
+   "fetched": "2026-11-08",
+   "bytes": 11085,
+   "sitting": true
+  },
+  "123675": {
+   "name": "Rebecca Alty",
+   "route": "house-of-commons",
+   "file": "4b0c65e996559b7e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AltyRebecca_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/123675",
+   "fetched": "2026-11-08",
+   "bytes": 10923,
+   "sitting": true
+  },
+  "141713": {
+   "name": "Doly Begum",
+   "route": "house-of-commons",
+   "file": "de9f918c8b9de437.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BegumDoly_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/141713",
+   "fetched": "2026-11-08",
+   "bytes": 10790,
+   "sitting": true
+  },
+  "1422": {
+   "name": "Gurbux Saini",
+   "route": "house-of-commons",
+   "file": "ad85bdef7d58da6c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SainiGurbux_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/1422",
+   "fetched": "2026-11-08",
+   "bytes": 11409,
+   "sitting": true
+  },
+  "142763": {
+   "name": "Tanveer Shahnawaz",
+   "route": "house-of-commons",
+   "file": "377044458e73c3c3.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ShahnawazTanveer_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/142763",
+   "fetched": "2026-11-08",
+   "bytes": 11704,
+   "sitting": true
+  },
+  "142764": {
+   "name": "Braeden Caley",
+   "route": "house-of-commons",
+   "file": "827d879f72ce5d81.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CaleyBraeden_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/142764",
+   "fetched": "2026-11-08",
+   "bytes": 10634,
+   "sitting": true
+  },
+  "1589": {
+   "name": "Hedy Fry",
+   "route": "house-of-commons",
+   "file": "fc511cfe159f4c99.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FryHedy_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/1589",
+   "fetched": "2026-11-08",
+   "bytes": 11132,
+   "sitting": true
+  },
+  "17210": {
+   "name": "Rob Moore",
+   "route": "house-of-commons",
+   "file": "687599f7c1dbd110.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MooreRob_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/17210",
+   "fetched": "2026-11-08",
+   "bytes": 10779,
+   "sitting": true
+  },
+  "1787": {
+   "name": "Judy A. Sgro",
+   "route": "house-of-commons",
+   "file": "c17cb0f56b50d87f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SgroJudy_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/1787",
+   "fetched": "2026-11-08",
+   "bytes": 10595,
+   "sitting": true
+  },
+  "1809": {
+   "name": "Cheryl Gallant",
+   "route": "house-of-commons",
+   "file": "05968f32c9396cce.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/44/GallantCheryl_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/1809",
+   "fetched": "2026-11-08",
+   "bytes": 11274,
+   "sitting": true
+  },
+  "1813": {
+   "name": "Dominic LeBlanc",
+   "route": "house-of-commons",
+   "file": "33ffc211c361e832.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LeBlancDominic_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/1813",
+   "fetched": "2026-11-08",
+   "bytes": 10978,
+   "sitting": true
+  },
+  "1827": {
+   "name": "Scott Reid",
+   "route": "house-of-commons",
+   "file": "591d7a1085614beb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ReidScott_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/1827",
+   "fetched": "2026-11-08",
+   "bytes": 11099,
+   "sitting": true
+  },
+  "25446": {
+   "name": "Dean Allison",
+   "route": "house-of-commons",
+   "file": "2401a78ab6ce6a56.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AllisonDean_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25446",
+   "fetched": "2026-11-08",
+   "bytes": 10609,
+   "sitting": true
+  },
+  "25453": {
+   "name": "Francis Scarpaleggia",
+   "route": "house-of-commons",
+   "file": "3d74ac306dae61fb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ScarpaleggiaFrancis_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25453",
+   "fetched": "2026-11-08",
+   "bytes": 10778,
+   "sitting": true
+  },
+  "25454": {
+   "name": "Andrew Scheer",
+   "route": "house-of-commons",
+   "file": "aaa64db2b627867d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ScheerAndrew_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25454",
+   "fetched": "2026-11-08",
+   "bytes": 10933,
+   "sitting": true
+  },
+  "25475": {
+   "name": "James Bezan",
+   "route": "house-of-commons",
+   "file": "3460ec6ae8286cb2.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BezanJames_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25475",
+   "fetched": "2026-11-08",
+   "bytes": 11460,
+   "sitting": true
+  },
+  "25488": {
+   "name": "Michael Chong",
+   "route": "house-of-commons",
+   "file": "4876ac68cb132060.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChongMichaelD_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25488",
+   "fetched": "2026-11-08",
+   "bytes": 10954,
+   "sitting": true
+  },
+  "25524": {
+   "name": "Pierre Poilievre",
+   "route": "house-of-commons",
+   "file": "1aecaed7c47b3567.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/PoilievrePierre_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/25524",
+   "fetched": "2026-11-08",
+   "bytes": 7431,
+   "sitting": true
+  },
+  "28286": {
+   "name": "Mark Carney",
+   "route": "house-of-commons",
+   "file": "f291ba79d2ed33b8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CarneyMark_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/28286",
+   "fetched": "2026-11-08",
+   "bytes": 7368,
+   "sitting": true
+  },
+  "2897": {
+   "name": "Elizabeth May",
+   "route": "house-of-commons",
+   "file": "c2c41abbe1ebf319.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MayElizabeth_GP.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/2897",
+   "fetched": "2026-11-08",
+   "bytes": 11380,
+   "sitting": true
+  },
+  "30330": {
+   "name": "Tony Baldinelli",
+   "route": "house-of-commons",
+   "file": "b1796f5379fe4de4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BaldinelliTony_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/30330",
+   "fetched": "2026-11-08",
+   "bytes": 10982,
+   "sitting": true
+  },
+  "30552": {
+   "name": "Kevin Lamoureux",
+   "route": "house-of-commons",
+   "file": "06b42cc4519a6f56.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LamoureuxKevin_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/30552",
+   "fetched": "2026-11-08",
+   "bytes": 11596,
+   "sitting": true
+  },
+  "30645": {
+   "name": "Tim Uppal",
+   "route": "house-of-commons",
+   "file": "bb897a0511ae2614.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/UppalTim_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/30645",
+   "fetched": "2026-11-08",
+   "bytes": 11150,
+   "sitting": true
+  },
+  "31098": {
+   "name": "Sukh Dhaliwal",
+   "route": "house-of-commons",
+   "file": "421fdabfd45d7ef0.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DhaliwalSukh_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/31098",
+   "fetched": "2026-11-08",
+   "bytes": 10953,
+   "sitting": true
+  },
+  "31119": {
+   "name": "Terry Duguid",
+   "route": "house-of-commons",
+   "file": "7ebf8e5cbb81412a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DuguidTerry_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/31119",
+   "fetched": "2026-11-08",
+   "bytes": 10777,
+   "sitting": true
+  },
+  "3306": {
+   "name": "Dan Mazier",
+   "route": "house-of-commons",
+   "file": "ac74982070afd2c7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MazierDan_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/3306",
+   "fetched": "2026-11-08",
+   "bytes": 9813,
+   "sitting": true
+  },
+  "35315": {
+   "name": "Claude DeBellefeuille",
+   "route": "house-of-commons",
+   "file": "27bc2f9680d99ea2.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Debellefeuille_Claude_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/35315",
+   "fetched": "2026-11-08",
+   "bytes": 11054,
+   "sitting": true
+  },
+  "35397": {
+   "name": "Jacques Gourde",
+   "route": "house-of-commons",
+   "file": "a3a09fd7d8968540.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GourdeJacques_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/35397",
+   "fetched": "2026-11-08",
+   "bytes": 11583,
+   "sitting": true
+  },
+  "35600": {
+   "name": "Ben Lobb",
+   "route": "house-of-commons",
+   "file": "ec82827899856300.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/44/LobbBen_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/35600",
+   "fetched": "2026-11-08",
+   "bytes": 10761,
+   "sitting": true
+  },
+  "35857": {
+   "name": "Mike Lake",
+   "route": "house-of-commons",
+   "file": "011acdcb0c393688.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LakeMike_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/35857",
+   "fetched": "2026-11-08",
+   "bytes": 10908,
+   "sitting": true
+  },
+  "35886": {
+   "name": "Chris Warkentin",
+   "route": "house-of-commons",
+   "file": "3d0cacf7fb87f398.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/WarkentinChris_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/35886",
+   "fetched": "2026-11-08",
+   "bytes": 10808,
+   "sitting": true
+  },
+  "35897": {
+   "name": "Blaine Calkins",
+   "route": "house-of-commons",
+   "file": "615bb50e811aa706.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CalkinsBlaine_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/35897",
+   "fetched": "2026-11-08",
+   "bytes": 10909,
+   "sitting": true
+  },
+  "35909": {
+   "name": "Marc Dalton",
+   "route": "house-of-commons",
+   "file": "f3e61f71c536e63a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DaltonMarc_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/35909",
+   "fetched": "2026-11-08",
+   "bytes": 10874,
+   "sitting": true
+  },
+  "376": {
+   "name": "Mario Beaulieu",
+   "route": "house-of-commons",
+   "file": "dad1fec6b6c7ef23.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BeaulieuMario_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/376",
+   "fetched": "2026-11-08",
+   "bytes": 11589,
+   "sitting": true
+  },
+  "413": {
+   "name": "Louis Plamondon",
+   "route": "house-of-commons",
+   "file": "d298aa875385a4e8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/PlamondonLouis_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/413",
+   "fetched": "2026-11-08",
+   "bytes": 11656,
+   "sitting": true
+  },
+  "49344": {
+   "name": "Chris d'Entremont",
+   "route": "house-of-commons",
+   "file": "1ee8d15ce249456c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DEntremontChris_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/49344",
+   "fetched": "2026-11-08",
+   "bytes": 10839,
+   "sitting": true
+  },
+  "54157": {
+   "name": "Sameer Zuberi",
+   "route": "house-of-commons",
+   "file": "b5b86afce40e3c22.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ZuberiSameer_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/54157",
+   "fetched": "2026-11-08",
+   "bytes": 11318,
+   "sitting": true
+  },
+  "58621": {
+   "name": "Alexandra Mendès",
+   "route": "house-of-commons",
+   "file": "6c63192e8675bea4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MendesAlexandra_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/58621",
+   "fetched": "2026-11-08",
+   "bytes": 12020,
+   "sitting": true
+  },
+  "58757": {
+   "name": "Eric Lefebvre",
+   "route": "house-of-commons",
+   "file": "f5e4f343f0d2a20c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LefebvreEric_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/58757",
+   "fetched": "2026-11-08",
+   "bytes": 11034,
+   "sitting": true
+  },
+  "58841": {
+   "name": "Kyle Seeback",
+   "route": "house-of-commons",
+   "file": "3b11fb9a99bd34b4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SeebackKyle_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/58841",
+   "fetched": "2026-11-08",
+   "bytes": 11156,
+   "sitting": true
+  },
+  "58858": {
+   "name": "Robert Oliphant",
+   "route": "house-of-commons",
+   "file": "d1f7b3da29c3cf15.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/OliphantRobert_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/58858",
+   "fetched": "2026-11-08",
+   "bytes": 11168,
+   "sitting": true
+  },
+  "59148": {
+   "name": "Randy Hoback",
+   "route": "house-of-commons",
+   "file": "c696ff330dd8f290.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HobackRandy_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/59148",
+   "fetched": "2026-11-08",
+   "bytes": 10871,
+   "sitting": true
+  },
+  "59156": {
+   "name": "Kelly Block",
+   "route": "house-of-commons",
+   "file": "a9c06b5c0943df69.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BlockKelly_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/59156",
+   "fetched": "2026-11-08",
+   "bytes": 11054,
+   "sitting": true
+  },
+  "59235": {
+   "name": "Blake Richards",
+   "route": "house-of-commons",
+   "file": "1f9cfbf86fa3d2ca.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RichardsBlake_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/59235",
+   "fetched": "2026-11-08",
+   "bytes": 10967,
+   "sitting": true
+  },
+  "59293": {
+   "name": "Ron McKinnon",
+   "route": "house-of-commons",
+   "file": "884cbdf1f68dd372.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McKinnonRon_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/59293",
+   "fetched": "2026-11-08",
+   "bytes": 11573,
+   "sitting": true
+  },
+  "59294": {
+   "name": "Zoe Royer",
+   "route": "house-of-commons",
+   "file": "e860bacab25fbd2c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RoyerZoe_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/59294",
+   "fetched": "2026-11-08",
+   "bytes": 10900,
+   "sitting": true
+  },
+  "59325": {
+   "name": "Don Davies",
+   "route": "house-of-commons",
+   "file": "70adad7968a0a056.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DaviesDon_NDP.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/59325",
+   "fetched": "2026-11-08",
+   "bytes": 11003,
+   "sitting": true
+  },
+  "63908": {
+   "name": "Bernard Généreux",
+   "route": "house-of-commons",
+   "file": "cbcff9de5ef4f54a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GenereuxBernard_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/63908",
+   "fetched": "2026-11-08",
+   "bytes": 11611,
+   "sitting": true
+  },
+  "71270": {
+   "name": "Sean Casey",
+   "route": "house-of-commons",
+   "file": "9eb647931fcb5c91.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CaseySean_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71270",
+   "fetched": "2026-11-08",
+   "bytes": 11108,
+   "sitting": true
+  },
+  "71323": {
+   "name": "John Williamson",
+   "route": "house-of-commons",
+   "file": "3d73296d7b0e1541.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/44/WilliamsonJohn_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71323",
+   "fetched": "2026-11-08",
+   "bytes": 10895,
+   "sitting": true
+  },
+  "71337": {
+   "name": "Angelo Iacono",
+   "route": "house-of-commons",
+   "file": "28ec4c88fcb3ce9c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/IaconoAngelo_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71337",
+   "fetched": "2026-11-08",
+   "bytes": 10889,
+   "sitting": true
+  },
+  "71454": {
+   "name": "Pierre Paul-Hus",
+   "route": "house-of-commons",
+   "file": "eca1783d679f678f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Paul_HusPierre_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71454",
+   "fetched": "2026-11-08",
+   "bytes": 10782,
+   "sitting": true
+  },
+  "71692": {
+   "name": "Peter Fonseca",
+   "route": "house-of-commons",
+   "file": "91bddde551912982.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FonsecaPeter_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71692",
+   "fetched": "2026-11-08",
+   "bytes": 11193,
+   "sitting": true
+  },
+  "71738": {
+   "name": "Anita Vandenbeld",
+   "route": "house-of-commons",
+   "file": "58f895cf240c5c7b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/VandenbeldAnita_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71738",
+   "fetched": "2026-11-08",
+   "bytes": 10833,
+   "sitting": true
+  },
+  "71762": {
+   "name": "Costas Menegakis",
+   "route": "house-of-commons",
+   "file": "5b1407e629f2daab.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MenegakisCostas_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71762",
+   "fetched": "2026-11-08",
+   "bytes": 10832,
+   "sitting": true
+  },
+  "71902": {
+   "name": "Michelle Rempel Garner",
+   "route": "house-of-commons",
+   "file": "66b96faa498dbd3e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RempelGarnerMichelle_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71902",
+   "fetched": "2026-11-08",
+   "bytes": 8156,
+   "sitting": true
+  },
+  "71986": {
+   "name": "Mark Strahl",
+   "route": "house-of-commons",
+   "file": "11e67223737c851d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/StrahlMark_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/71986",
+   "fetched": "2026-11-08",
+   "bytes": 10941,
+   "sitting": true
+  },
+  "72023": {
+   "name": "Taleeb Noormohamed",
+   "route": "house-of-commons",
+   "file": "ce9d8f83a9df0942.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/NoormohamedTaleeb_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/72023",
+   "fetched": "2026-11-08",
+   "bytes": 11026,
+   "sitting": true
+  },
+  "72029": {
+   "name": "Dan Albas",
+   "route": "house-of-commons",
+   "file": "a246413fb55f9a41.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/44/AlbasDan_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/72029",
+   "fetched": "2026-11-08",
+   "bytes": 11525,
+   "sitting": true
+  },
+  "72035": {
+   "name": "Bob Zimmer",
+   "route": "house-of-commons",
+   "file": "9be3eb320a7d402b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ZimmerBob_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/72035",
+   "fetched": "2026-11-08",
+   "bytes": 11068,
+   "sitting": true
+  },
+  "84672": {
+   "name": "Ted Falk",
+   "route": "house-of-commons",
+   "file": "61399cf6468fde42.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FalkTed_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/84672",
+   "fetched": "2026-11-08",
+   "bytes": 11051,
+   "sitting": true
+  },
+  "84882": {
+   "name": "Corey Tochor",
+   "route": "house-of-commons",
+   "file": "6519694ee1c50ae1.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/TochorCorey_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/84882",
+   "fetched": "2026-11-08",
+   "bytes": 10923,
+   "sitting": true
+  },
+  "86261": {
+   "name": "John Barlow",
+   "route": "house-of-commons",
+   "file": "5995102ab18c15d0.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BarlowJohn_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/86261",
+   "fetched": "2026-11-08",
+   "bytes": 11645,
+   "sitting": true
+  },
+  "87121": {
+   "name": "Leah Gazan",
+   "route": "house-of-commons",
+   "file": "c6de24818a43a57d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GazanLeah_NDP.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/87121",
+   "fetched": "2026-11-08",
+   "bytes": 11202,
+   "sitting": true
+  },
+  "88308": {
+   "name": "Robert Morrissey",
+   "route": "house-of-commons",
+   "file": "02109b8b663d7d57.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MorrisseyRobertJ_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88308",
+   "fetched": "2026-11-08",
+   "bytes": 10758,
+   "sitting": true
+  },
+  "88316": {
+   "name": "Sean Fraser",
+   "route": "house-of-commons",
+   "file": "c80820af4aadb140.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/44/FraserSean_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88316",
+   "fetched": "2026-11-08",
+   "bytes": 10774,
+   "sitting": true
+  },
+  "88323": {
+   "name": "Darren Fisher",
+   "route": "house-of-commons",
+   "file": "179b447585aafc53.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FisherDarren_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88323",
+   "fetched": "2026-11-08",
+   "bytes": 10798,
+   "sitting": true
+  },
+  "88350": {
+   "name": "Serge Cormier",
+   "route": "house-of-commons",
+   "file": "32952ba6e9f05715.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CormierSerge_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88350",
+   "fetched": "2026-11-08",
+   "bytes": 11287,
+   "sitting": true
+  },
+  "88364": {
+   "name": "Ginette Petitpas Taylor",
+   "route": "house-of-commons",
+   "file": "d2806ac03c24268c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/PetitpasTaylorGinette_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88364",
+   "fetched": "2026-11-08",
+   "bytes": 10659,
+   "sitting": true
+  },
+  "88368": {
+   "name": "Wayne Long",
+   "route": "house-of-commons",
+   "file": "278766bf9884ddab.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LongWayne_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88368",
+   "fetched": "2026-11-08",
+   "bytes": 11115,
+   "sitting": true
+  },
+  "88369": {
+   "name": "Richard Bragdon",
+   "route": "house-of-commons",
+   "file": "2e1317767b004de9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BragdonRichard_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88369",
+   "fetched": "2026-11-08",
+   "bytes": 11234,
+   "sitting": true
+  },
+  "88384": {
+   "name": "Mélanie Joly",
+   "route": "house-of-commons",
+   "file": "bd35cc55ad71948e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JolyM%C3%A9lanie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88384",
+   "fetched": "2026-11-08",
+   "bytes": 10848,
+   "sitting": true
+  },
+  "88394": {
+   "name": "Stéphane Lauzon",
+   "route": "house-of-commons",
+   "file": "8f421516f813affb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LauzonSt%C3%A9phane_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88394",
+   "fetched": "2026-11-08",
+   "bytes": 10944,
+   "sitting": true
+  },
+  "88418": {
+   "name": "Yves Perron",
+   "route": "house-of-commons",
+   "file": "46fbb9664b550b21.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/PerronYves_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88418",
+   "fetched": "2026-11-08",
+   "bytes": 10750,
+   "sitting": true
+  },
+  "88422": {
+   "name": "Xavier Barsalou-Duval",
+   "route": "house-of-commons",
+   "file": "33f9432c3fc7aa9a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Barsalou-DuvalXavier_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88422",
+   "fetched": "2026-11-08",
+   "bytes": 10795,
+   "sitting": true
+  },
+  "88453": {
+   "name": "Anju Dhillon",
+   "route": "house-of-commons",
+   "file": "6ff06e26e0f77229.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DhillonAnju_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88453",
+   "fetched": "2026-11-08",
+   "bytes": 9791,
+   "sitting": true
+  },
+  "88468": {
+   "name": "Steven MacKinnon",
+   "route": "house-of-commons",
+   "file": "689e048771c13b84.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MacKinnonSteven_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88468",
+   "fetched": "2026-11-08",
+   "bytes": 10884,
+   "sitting": true
+  },
+  "88478": {
+   "name": "Greg Fergus",
+   "route": "house-of-commons",
+   "file": "ee738fc2d76b95fe.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FergusGreg_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88478",
+   "fetched": "2026-11-08",
+   "bytes": 11450,
+   "sitting": true
+  },
+  "88485": {
+   "name": "Gabriel Ste-Marie",
+   "route": "house-of-commons",
+   "file": "a0beb04f21010864.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Ste-MarieGabriel_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88485",
+   "fetched": "2026-11-08",
+   "bytes": 12134,
+   "sitting": true
+  },
+  "88515": {
+   "name": "Fayçal El-Khoury",
+   "route": "house-of-commons",
+   "file": "aeb74c55acd3ac65.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ElKhouryFay%C3%A7al_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88515",
+   "fetched": "2026-11-08",
+   "bytes": 11382,
+   "sitting": true
+  },
+  "88521": {
+   "name": "Sherry Romanado",
+   "route": "house-of-commons",
+   "file": "b012558d00231ed4.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/RomanadoSherry_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88521",
+   "fetched": "2026-11-08",
+   "bytes": 11461,
+   "sitting": true
+  },
+  "88532": {
+   "name": "Joël Lightbound",
+   "route": "house-of-commons",
+   "file": "fb2726b240613c5b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LightboundJoel_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88532",
+   "fetched": "2026-11-08",
+   "bytes": 11223,
+   "sitting": true
+  },
+  "88535": {
+   "name": "Gérard Deltell",
+   "route": "house-of-commons",
+   "file": "e6571252bff8648a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DeltellGerard_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88535",
+   "fetched": "2026-11-08",
+   "bytes": 11014,
+   "sitting": true
+  },
+  "88538": {
+   "name": "Marilène Gill",
+   "route": "house-of-commons",
+   "file": "1b58cdf1f43b1b24.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GillMaril%C3%A8ne_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88538",
+   "fetched": "2026-11-08",
+   "bytes": 11230,
+   "sitting": true
+  },
+  "88541": {
+   "name": "Luc Berthold",
+   "route": "house-of-commons",
+   "file": "0c92dcc13792204b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BertholdLuc_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88541",
+   "fetched": "2026-11-08",
+   "bytes": 11084,
+   "sitting": true
+  },
+  "88552": {
+   "name": "Luc Thériault",
+   "route": "house-of-commons",
+   "file": "eb828f7538bc0882.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/Th%C3%A9riaultLuc_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88552",
+   "fetched": "2026-11-08",
+   "bytes": 10776,
+   "sitting": true
+  },
+  "88558": {
+   "name": "Anthony Housefather",
+   "route": "house-of-commons",
+   "file": "37a596c33879f299.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HousefatherAnthony_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88558",
+   "fetched": "2026-11-08",
+   "bytes": 11354,
+   "sitting": true
+  },
+  "88567": {
+   "name": "Rachel Bendayan",
+   "route": "house-of-commons",
+   "file": "89f77a5bcc85e92d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BendayanRachel_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88567",
+   "fetched": "2026-11-08",
+   "bytes": 11618,
+   "sitting": true
+  },
+  "88601": {
+   "name": "Linda Lapointe",
+   "route": "house-of-commons",
+   "file": "653d96fdbf1e668d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LapointeLinda_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88601",
+   "fetched": "2026-11-08",
+   "bytes": 11705,
+   "sitting": true
+  },
+  "88605": {
+   "name": "Rhéal Éloi Fortin",
+   "route": "house-of-commons",
+   "file": "bf01a427319b1684.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FortinRh%C3%A9al_BQ.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88605",
+   "fetched": "2026-11-08",
+   "bytes": 11241,
+   "sitting": true
+  },
+  "88633": {
+   "name": "François-Philippe Champagne",
+   "route": "house-of-commons",
+   "file": "974b696cb15231a3.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChampagneFrancois-Philippe_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88633",
+   "fetched": "2026-11-08",
+   "bytes": 10893,
+   "sitting": true
+  },
+  "88649": {
+   "name": "Peter Schiefke",
+   "route": "house-of-commons",
+   "file": "4b817ab289f22062.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SchiefkePeter_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88649",
+   "fetched": "2026-11-08",
+   "bytes": 10691,
+   "sitting": true
+  },
+  "88660": {
+   "name": "Marc Miller",
+   "route": "house-of-commons",
+   "file": "2ffba94f6f0ac63f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MillerMarc_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88660",
+   "fetched": "2026-11-08",
+   "bytes": 10716,
+   "sitting": true
+  },
+  "88674": {
+   "name": "John Brassard",
+   "route": "house-of-commons",
+   "file": "e1eda1b3f0ffa517.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BrassardJohn_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88674",
+   "fetched": "2026-11-08",
+   "bytes": 11125,
+   "sitting": true
+  },
+  "88698": {
+   "name": "Ruby Sahota",
+   "route": "house-of-commons",
+   "file": "fb0d3de90d469098.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SahotaRuby_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88698",
+   "fetched": "2026-11-08",
+   "bytes": 11890,
+   "sitting": true
+  },
+  "88703": {
+   "name": "Sonia Sidhu",
+   "route": "house-of-commons",
+   "file": "58e2229bbca8e52e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SidhuSonia_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88703",
+   "fetched": "2026-11-08",
+   "bytes": 10909,
+   "sitting": true
+  },
+  "88715": {
+   "name": "Karina Gould",
+   "route": "house-of-commons",
+   "file": "a88d2833a374744c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GouldKarina_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88715",
+   "fetched": "2026-11-08",
+   "bytes": 10729,
+   "sitting": true
+  },
+  "88721": {
+   "name": "Julie Dzerowicz",
+   "route": "house-of-commons",
+   "file": "e0e4cb58598f6e4c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DzerowiczJulie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88721",
+   "fetched": "2026-11-08",
+   "bytes": 11192,
+   "sitting": true
+  },
+  "88748": {
+   "name": "James Maloney",
+   "route": "house-of-commons",
+   "file": "19514f7c34fb984f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MaloneyJames_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88748",
+   "fetched": "2026-11-08",
+   "bytes": 11204,
+   "sitting": true
+  },
+  "88770": {
+   "name": "Jamie Schmale",
+   "route": "house-of-commons",
+   "file": "49d246ac411d8bd5.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SchmaleJamie_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88770",
+   "fetched": "2026-11-08",
+   "bytes": 10959,
+   "sitting": true
+  },
+  "88802": {
+   "name": "Mark Gerretsen",
+   "route": "house-of-commons",
+   "file": "0e4976a653322e6f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GerretsenMark_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88802",
+   "fetched": "2026-11-08",
+   "bytes": 11862,
+   "sitting": true
+  },
+  "88810": {
+   "name": "Tim Louis",
+   "route": "house-of-commons",
+   "file": "b5480fb6d995de08.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LouisTim_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88810",
+   "fetched": "2026-11-08",
+   "bytes": 11127,
+   "sitting": true
+  },
+  "88827": {
+   "name": "Peter Fragiskatos",
+   "route": "house-of-commons",
+   "file": "2aa598bfa9851370.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FragiskatosPeter_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88827",
+   "fetched": "2026-11-08",
+   "bytes": 10860,
+   "sitting": true
+  },
+  "88849": {
+   "name": "Iqra Khalid",
+   "route": "house-of-commons",
+   "file": "97b41640b87988de.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KhalidIqra_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88849",
+   "fetched": "2026-11-08",
+   "bytes": 11477,
+   "sitting": true
+  },
+  "88917": {
+   "name": "John Nater",
+   "route": "house-of-commons",
+   "file": "41ca786cb0a5ac3c.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/NaterJohn_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88917",
+   "fetched": "2026-11-08",
+   "bytes": 11403,
+   "sitting": true
+  },
+  "88934": {
+   "name": "Chris Bittle",
+   "route": "house-of-commons",
+   "file": "d978200930b73381.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BittleChris_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88934",
+   "fetched": "2026-11-08",
+   "bytes": 11894,
+   "sitting": true
+  },
+  "88938": {
+   "name": "Marilyn Gladu",
+   "route": "house-of-commons",
+   "file": "cf73cdbdd8ea2dc7.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GladuMarilyn_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88938",
+   "fetched": "2026-11-08",
+   "bytes": 10724,
+   "sitting": true
+  },
+  "88944": {
+   "name": "Terry Sheehan",
+   "route": "house-of-commons",
+   "file": "369094200faac016.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SheehanTerry_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88944",
+   "fetched": "2026-11-08",
+   "bytes": 10799,
+   "sitting": true
+  },
+  "88950": {
+   "name": "Salma Zahid",
+   "route": "house-of-commons",
+   "file": "a539b8360348cd1a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ZahidSalma_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88950",
+   "fetched": "2026-11-08",
+   "bytes": 11918,
+   "sitting": true
+  },
+  "88958": {
+   "name": "Leslyn Lewis",
+   "route": "house-of-commons",
+   "file": "ca87259727543de3.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LewisLeslyn_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88958",
+   "fetched": "2026-11-08",
+   "bytes": 10869,
+   "sitting": true
+  },
+  "88984": {
+   "name": "Patty Hajdu",
+   "route": "house-of-commons",
+   "file": "66bd6c75fd37a70a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HajduPatty_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88984",
+   "fetched": "2026-11-08",
+   "bytes": 10855,
+   "sitting": true
+  },
+  "88994": {
+   "name": "Julie Dabrusin",
+   "route": "house-of-commons",
+   "file": "e1970126e9ba6b61.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DabrusinJulie_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/88994",
+   "fetched": "2026-11-08",
+   "bytes": 11446,
+   "sitting": true
+  },
+  "89000": {
+   "name": "Bardish Chagger",
+   "route": "house-of-commons",
+   "file": "1beda92b06c4f4f8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChaggerBardish_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89000",
+   "fetched": "2026-11-08",
+   "bytes": 10988,
+   "sitting": true
+  },
+  "89010": {
+   "name": "Ali Ehsassi",
+   "route": "house-of-commons",
+   "file": "b26550bc3febbb64.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/EhsassiAli_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89010",
+   "fetched": "2026-11-08",
+   "bytes": 10962,
+   "sitting": true
+  },
+  "89020": {
+   "name": "Ahmed Hussen",
+   "route": "house-of-commons",
+   "file": "2333cf8e20de3f5a.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/HussenAhmed_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89020",
+   "fetched": "2026-11-08",
+   "bytes": 10637,
+   "sitting": true
+  },
+  "89027": {
+   "name": "Doug Eyolfson",
+   "route": "house-of-commons",
+   "file": "1d1fdce30b56e1cb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/EyolfsonDoug_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89027",
+   "fetched": "2026-11-08",
+   "bytes": 10718,
+   "sitting": true
+  },
+  "89080": {
+   "name": "Michael Kram",
+   "route": "house-of-commons",
+   "file": "d9042ae39341642e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KramMichael_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89080",
+   "fetched": "2026-11-08",
+   "bytes": 10871,
+   "sitting": true
+  },
+  "89084": {
+   "name": "Kevin Waugh",
+   "route": "house-of-commons",
+   "file": "854723f1e54c00cd.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/WaughKevin_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89084",
+   "fetched": "2026-11-08",
+   "bytes": 10064,
+   "sitting": true
+  },
+  "89130": {
+   "name": "Pat Kelly",
+   "route": "house-of-commons",
+   "file": "eaf9ae7c05aa2d62.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KellyPat_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89130",
+   "fetched": "2026-11-08",
+   "bytes": 11049,
+   "sitting": true
+  },
+  "89136": {
+   "name": "Tom Kmiec",
+   "route": "house-of-commons",
+   "file": "3e0e520167683de3.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KmiecTom_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89136",
+   "fetched": "2026-11-08",
+   "bytes": 11430,
+   "sitting": true
+  },
+  "89150": {
+   "name": "Kerry Diotte",
+   "route": "house-of-commons",
+   "file": "3bcfea22d0dedfee.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DiotteKerry_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89150",
+   "fetched": "2026-11-08",
+   "bytes": 10613,
+   "sitting": true
+  },
+  "89156": {
+   "name": "Ziad Aboultaif",
+   "route": "house-of-commons",
+   "file": "d7acf5859fc3e14b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AboultaifZiad_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89156",
+   "fetched": "2026-11-08",
+   "bytes": 10898,
+   "sitting": true
+  },
+  "89167": {
+   "name": "Matt Jeneroux",
+   "route": "house-of-commons",
+   "file": "51e8652ed3614716.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JenerouxMatt_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89167",
+   "fetched": "2026-11-08",
+   "bytes": 10976,
+   "sitting": true
+  },
+  "89171": {
+   "name": "Eleanor Olszewski",
+   "route": "house-of-commons",
+   "file": "fa426dd11c2e3bde.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/OlszewskiEleanor_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89171",
+   "fetched": "2026-11-08",
+   "bytes": 11485,
+   "sitting": true
+  },
+  "89179": {
+   "name": "Kelly McCauley",
+   "route": "house-of-commons",
+   "file": "02d65dbea0886d0d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McCauleyKelly_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89179",
+   "fetched": "2026-11-08",
+   "bytes": 10855,
+   "sitting": true
+  },
+  "89198": {
+   "name": "Shannon Stubbs",
+   "route": "house-of-commons",
+   "file": "549b8e8ed8e28cfe.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/StubbsShannon_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89198",
+   "fetched": "2026-11-08",
+   "bytes": 11091,
+   "sitting": true
+  },
+  "89200": {
+   "name": "Rachael Thomas",
+   "route": "house-of-commons",
+   "file": "1c5518b115c6747f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ThomasRachael_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89200",
+   "fetched": "2026-11-08",
+   "bytes": 11480,
+   "sitting": true
+  },
+  "89211": {
+   "name": "Arnold Viersen",
+   "route": "house-of-commons",
+   "file": "48bbafd47daca10b.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ViersenArnold_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89211",
+   "fetched": "2026-11-08",
+   "bytes": 10638,
+   "sitting": true
+  },
+  "89219": {
+   "name": "Michael Cooper",
+   "route": "house-of-commons",
+   "file": "d69c33962e1433e1.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/CooperMichael_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89219",
+   "fetched": "2026-11-08",
+   "bytes": 11520,
+   "sitting": true
+  },
+  "89226": {
+   "name": "Garnett Genuis",
+   "route": "house-of-commons",
+   "file": "0c57aa8ac8f99440.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GenuisGarnett_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89226",
+   "fetched": "2026-11-08",
+   "bytes": 11651,
+   "sitting": true
+  },
+  "89236": {
+   "name": "Terry Beech",
+   "route": "house-of-commons",
+   "file": "ba7b07254c3f68c9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BeechTerry_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89236",
+   "fetched": "2026-11-08",
+   "bytes": 10978,
+   "sitting": true
+  },
+  "89249": {
+   "name": "Todd Doherty",
+   "route": "house-of-commons",
+   "file": "993994c6654de104.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DohertyTodd_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89249",
+   "fetched": "2026-11-08",
+   "bytes": 10649,
+   "sitting": true
+  },
+  "89259": {
+   "name": "Scott Anderson",
+   "route": "house-of-commons",
+   "file": "c51892c8319d1dad.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AndersonScott_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89259",
+   "fetched": "2026-11-08",
+   "bytes": 10892,
+   "sitting": true
+  },
+  "89263": {
+   "name": "Gord Johns",
+   "route": "house-of-commons",
+   "file": "e7b17d057ef93ec9.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/JohnsGord_NDP.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89263",
+   "fetched": "2026-11-08",
+   "bytes": 11362,
+   "sitting": true
+  },
+  "89279": {
+   "name": "Stephen Fuhr",
+   "route": "house-of-commons",
+   "file": "690c254ac8e0d90f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FuhrStephen_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89279",
+   "fetched": "2026-11-08",
+   "bytes": 11199,
+   "sitting": true
+  },
+  "89289": {
+   "name": "Brad Vis",
+   "route": "house-of-commons",
+   "file": "51145c17bb81e29f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/VisBrad_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89289",
+   "fetched": "2026-11-08",
+   "bytes": 10890,
+   "sitting": true
+  },
+  "89294": {
+   "name": "Mel Arnold",
+   "route": "house-of-commons",
+   "file": "a1697c02dc943822.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ArnoldMel_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89294",
+   "fetched": "2026-11-08",
+   "bytes": 11098,
+   "sitting": true
+  },
+  "89339": {
+   "name": "Randeep Sarai",
+   "route": "house-of-commons",
+   "file": "79ef23d0fc0a8b6d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/SaraiRandeep_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89339",
+   "fetched": "2026-11-08",
+   "bytes": 11205,
+   "sitting": true
+  },
+  "89346": {
+   "name": "Jenny Kwan",
+   "route": "house-of-commons",
+   "file": "77ba5fc4f63e7395.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KwanJenny_NDP.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89346",
+   "fetched": "2026-11-08",
+   "bytes": 10869,
+   "sitting": true
+  },
+  "89407": {
+   "name": "Joël Godin",
+   "route": "house-of-commons",
+   "file": "e68bd9ab3950dd7d.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/GodinJo%C3%ABl_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89407",
+   "fetched": "2026-11-08",
+   "bytes": 11042,
+   "sitting": true
+  },
+  "89408": {
+   "name": "Jean-Yves Duclos",
+   "route": "house-of-commons",
+   "file": "a314936081bb0def.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/DuclosJean-Yves_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89408",
+   "fetched": "2026-11-08",
+   "bytes": 11453,
+   "sitting": true
+  },
+  "89449": {
+   "name": "Gary Anandasangaree",
+   "route": "house-of-commons",
+   "file": "5510f767b896b311.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AnandasangareeGary_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89449",
+   "fetched": "2026-11-08",
+   "bytes": 10914,
+   "sitting": true
+  },
+  "89464": {
+   "name": "Rebecca Chartrand",
+   "route": "house-of-commons",
+   "file": "95ce6d83f4806792.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/ChartrandRebecca_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/89464",
+   "fetched": "2026-11-08",
+   "bytes": 11554,
+   "sitting": true
+  },
+  "90964": {
+   "name": "Danielle Martin",
+   "route": "house-of-commons",
+   "file": "3f1db6d61640448e.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MartinDanielle_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/90964",
+   "fetched": "2026-11-08",
+   "bytes": 11035,
+   "sitting": true
+  },
+  "92209": {
+   "name": "Marie-France Lalonde",
+   "route": "house-of-commons",
+   "file": "5abb11acf779ebe1.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LalondeMarie-France_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/92209",
+   "fetched": "2026-11-08",
+   "bytes": 11917,
+   "sitting": true
+  },
+  "94305": {
+   "name": "Glen Motz",
+   "route": "house-of-commons",
+   "file": "8b1fe65c07d38178.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/MotzGlen_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/94305",
+   "fetched": "2026-11-08",
+   "bytes": 10853,
+   "sitting": true
+  },
+  "9486": {
+   "name": "David McGuinty",
+   "route": "house-of-commons",
+   "file": "cfd386bbeb00d0dc.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/McGuintyDavidJ_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/9486",
+   "fetched": "2026-11-08",
+   "bytes": 11007,
+   "sitting": true
+  },
+  "96081": {
+   "name": "Anita Anand",
+   "route": "house-of-commons",
+   "file": "668ad49a51b5ca91.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/AnandAnita_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/96081",
+   "fetched": "2026-11-08",
+   "bytes": 11351,
+   "sitting": true
+  },
+  "96350": {
+   "name": "Emmanuella Lambropoulos",
+   "route": "house-of-commons",
+   "file": "e4d9089717060a38.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LambropoulosEmmanuella_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/96350",
+   "fetched": "2026-11-08",
+   "bytes": 11568,
+   "sitting": true
+  },
+  "96356": {
+   "name": "Mona Fortier",
+   "route": "house-of-commons",
+   "file": "9400272cdae59616.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FortierMona_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/96356",
+   "fetched": "2026-11-08",
+   "bytes": 11149,
+   "sitting": true
+  },
+  "96367": {
+   "name": "Stephanie Kusie",
+   "route": "house-of-commons",
+   "file": "344b51245988b8ff.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/KusieStephanie_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/96367",
+   "fetched": "2026-11-08",
+   "bytes": 11227,
+   "sitting": true
+  },
+  "98079": {
+   "name": "Dane Lloyd",
+   "route": "house-of-commons",
+   "file": "37cb34db068dc1cb.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/LloydDane_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/98079",
+   "fetched": "2026-11-08",
+   "bytes": 10850,
+   "sitting": true
+  },
+  "98747": {
+   "name": "Jean Yip",
+   "route": "house-of-commons",
+   "file": "8e5bb1e911c55d10.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/YipJean_Lib.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/98747",
+   "fetched": "2026-11-08",
+   "bytes": 11187,
+   "sitting": true
+  },
+  "98749": {
+   "name": "Rosemarie Falk",
+   "route": "house-of-commons",
+   "file": "4db2e842e1e366a8.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/FalkRosemarie_CPC.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/98749",
+   "fetched": "2026-11-08",
+   "bytes": 10532,
+   "sitting": true
+  },
+  "senator-101": {
+   "name": "Tkachuk, David",
+   "route": "senate",
+   "file": "151e6ece26092b42.jpg",
+   "image_url": "https://sencanada.ca/media/365211/sen_pho_tkachuk_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/101/",
+   "fetched": "2026-10-22",
+   "bytes": 4119,
+   "sitting": true
+  },
+  "senator-103": {
+   "name": "Watt, Charlie",
+   "route": "senate",
+   "file": "a54529c1c59e69c8.jpg",
+   "image_url": "https://sencanada.ca/media/368703/sen_pho_wattcharlie_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/103/",
+   "fetched": "2026-10-22",
+   "bytes": 4146,
+   "sitting": true
+  },
+  "senator-132": {
+   "name": "Joyal, Serge",
+   "route": "senate",
+   "file": "2cf02b09d3986f34.jpg",
+   "image_url": "https://sencanada.ca/media/365432/sen_pho_joyal_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/132/",
+   "fetched": "2026-10-22",
+   "bytes": 3750,
+   "sitting": true
+  },
+  "senator-142": {
+   "name": "Fraser, Joan",
+   "route": "senate",
+   "file": "b3130a78ae7bc665.jpg",
+   "image_url": "https://sencanada.ca/media/368682/sen_pho_fraserjoan_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/142/",
+   "fetched": "2026-10-22",
+   "bytes": 4689,
+   "sitting": true
+  },
+  "senator-149": {
+   "name": "Furey, George J.",
+   "route": "senate",
+   "file": "1093a2ddfe16962d.jpg",
+   "image_url": "https://sencanada.ca/media/365413/sen_pho_furey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/149/",
+   "fetched": "2026-10-22",
+   "bytes": 3782,
+   "sitting": true
+  },
+  "senator-152": {
+   "name": "Sibbeston, Nick G.",
+   "route": "senate",
+   "file": "815b84b1bb00497d.jpg",
+   "image_url": "https://sencanada.ca/media/368698/sen_pho_sibbestonnick_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/152/",
+   "fetched": "2026-10-22",
+   "bytes": 5620,
+   "sitting": true
+  },
+  "senator-159": {
+   "name": "Cordy, Jane",
+   "route": "senate",
+   "file": "6682cc45b3309c51.jpg",
+   "image_url": "https://sencanada.ca/media/kqmhicqa/sen_pho_cordy_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/159/",
+   "fetched": "2026-10-22",
+   "bytes": 4073,
+   "sitting": true
+  },
+  "senator-163": {
+   "name": "Hubley, Elizabeth",
+   "route": "senate",
+   "file": "78028a411041d14e.jpg",
+   "image_url": "https://sencanada.ca/media/368685/sen_pho_hubleyelizabeth_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/163/",
+   "fetched": "2026-10-22",
+   "bytes": 4144,
+   "sitting": true
+  },
+  "senator-168": {
+   "name": "Jaffer, Mobina S. B.",
+   "route": "senate",
+   "file": "0dd435910e4421b2.jpg",
+   "image_url": "https://sencanada.ca/media/365430/sen_pho_jaffer_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/168/",
+   "fetched": "2026-10-22",
+   "bytes": 4058,
+   "sitting": true
+  },
+  "senator-170": {
+   "name": "Day, Joseph A.",
+   "route": "senate",
+   "file": "6ae60b61c2809054.jpg",
+   "image_url": "https://sencanada.ca/media/365383/sen_pho_day_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/170/",
+   "fetched": "2026-10-22",
+   "bytes": 3908,
+   "sitting": true
+  },
+  "senator-2": {
+   "name": "Andreychuk, A. Raynell",
+   "route": "senate",
+   "file": "30b3e25952975361.jpg",
+   "image_url": "https://sencanada.ca/media/368673/sen_pho_andreychuckraynell_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2/",
+   "fetched": "2026-10-22",
+   "bytes": 4546,
+   "sitting": true
+  },
+  "senator-206019": {
+   "name": "Harder, Peter",
+   "route": "senate",
+   "file": "f7fafdc1ecccd6d4.jpg",
+   "image_url": "https://sencanada.ca/media/pm0pxoe5/sen_pho_harder_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206019/",
+   "fetched": "2026-10-22",
+   "bytes": 4049,
+   "sitting": true
+  },
+  "senator-206043": {
+   "name": "Gagné, Raymonde",
+   "route": "senate",
+   "file": "b6d2d3d5c57c27f9.jpg",
+   "image_url": "https://sencanada.ca/media/pidajfsc/sen_pho_gagne_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206043/",
+   "fetched": "2026-10-22",
+   "bytes": 3662,
+   "sitting": true
+  },
+  "senator-206050": {
+   "name": "Lankin, Frances",
+   "route": "senate",
+   "file": "81409df56352d0ce.jpg",
+   "image_url": "https://sencanada.ca/media/365440/sen_pho_lankin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206050/",
+   "fetched": "2026-10-22",
+   "bytes": 5400,
+   "sitting": true
+  },
+  "senator-206052": {
+   "name": "Omidvar, Ratna",
+   "route": "senate",
+   "file": "466fc142b3f1b3b0.jpg",
+   "image_url": "https://sencanada.ca/media/365277/sen_pho_omidvar_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206052/",
+   "fetched": "2026-10-22",
+   "bytes": 4573,
+   "sitting": true
+  },
+  "senator-206054": {
+   "name": "Petitclerc, Chantal",
+   "route": "senate",
+   "file": "e58cf90b4164b1ce.jpg",
+   "image_url": "https://sencanada.ca/media/g34f1f54/sen_pho_petitclerc_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206054/",
+   "fetched": "2026-10-22",
+   "bytes": 3713,
+   "sitting": true
+  },
+  "senator-206056": {
+   "name": "Pratte, André",
+   "route": "senate",
+   "file": "3e4d383996a53f40.jpg",
+   "image_url": "https://sencanada.ca/media/365244/sen_pho_pratte_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206056/",
+   "fetched": "2026-10-22",
+   "bytes": 4055,
+   "sitting": true
+  },
+  "senator-206060": {
+   "name": "Sinclair, Murray",
+   "route": "senate",
+   "file": "3f23c3aeaef47b19.jpg",
+   "image_url": "https://sencanada.ca/media/365229/sen_pho_sinclair_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206060/",
+   "fetched": "2026-10-22",
+   "bytes": 4032,
+   "sitting": true
+  },
+  "senator-207794": {
+   "name": "Woo, Yuen Pau",
+   "route": "senate",
+   "file": "324292b4658284a0.jpg",
+   "image_url": "https://sencanada.ca/media/3b1gnvrh/sen_pho_woo_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207794/",
+   "fetched": "2026-10-22",
+   "bytes": 3765,
+   "sitting": true
+  },
+  "senator-207795": {
+   "name": "Bovey, Patricia",
+   "route": "senate",
+   "file": "9d3a8780b3c672a6.jpg",
+   "image_url": "https://sencanada.ca/media/365267/sen_pho_bovey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207795/",
+   "fetched": "2026-10-22",
+   "bytes": 4422,
+   "sitting": true
+  },
+  "senator-207798": {
+   "name": "Cormier, René",
+   "route": "senate",
+   "file": "c6abe8c0f1b71cad.jpg",
+   "image_url": "https://sencanada.ca/media/bsgbexch/sen_pho_cormier_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207798/",
+   "fetched": "2026-10-22",
+   "bytes": 3650,
+   "sitting": true
+  },
+  "senator-207800": {
+   "name": "Hartling, Nancy J.",
+   "route": "senate",
+   "file": "dfa82d4a780ff366.jpg",
+   "image_url": "https://sencanada.ca/media/y23hofmj/sen_pho_hartling_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207800/",
+   "fetched": "2026-10-22",
+   "bytes": 4205,
+   "sitting": true
+  },
+  "senator-207802": {
+   "name": "Pate, Kim",
+   "route": "senate",
+   "file": "0865722d211e9aa3.jpg",
+   "image_url": "https://sencanada.ca/media/njtnhamx/sen_pho_pate_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207802/",
+   "fetched": "2026-10-22",
+   "bytes": 3870,
+   "sitting": true
+  },
+  "senator-207804": {
+   "name": "Dean, Tony",
+   "route": "senate",
+   "file": "b5376b30d74d4c75.jpg",
+   "image_url": "https://sencanada.ca/media/udqfumdz/sen_pho_dean_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207804/",
+   "fetched": "2026-10-22",
+   "bytes": 3694,
+   "sitting": true
+  },
+  "senator-207806": {
+   "name": "Griffin, Diane F.",
+   "route": "senate",
+   "file": "851e9067e42733fe.jpg",
+   "image_url": "https://sencanada.ca/media/365422/sen_pho_griffin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207806/",
+   "fetched": "2026-10-22",
+   "bytes": 4850,
+   "sitting": true
+  },
+  "senator-207808": {
+   "name": "Bernard, Wanda Thomas",
+   "route": "senate",
+   "file": "ef394c69d8debd28.jpg",
+   "image_url": "https://sencanada.ca/media/mejfthej/sen_pho_bernard_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207808/",
+   "fetched": "2026-10-22",
+   "bytes": 4070,
+   "sitting": true
+  },
+  "senator-207810": {
+   "name": "Marwah, Sabi",
+   "route": "senate",
+   "file": "a99e49ae0535c1b2.jpg",
+   "image_url": "https://sencanada.ca/media/365346/sen_pho_marwah_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207810/",
+   "fetched": "2026-10-22",
+   "bytes": 4120,
+   "sitting": true
+  },
+  "senator-207812": {
+   "name": "Wetston, Howard",
+   "route": "senate",
+   "file": "48881d21c7689e93.jpg",
+   "image_url": "https://sencanada.ca/media/365210/sen_pho_wetston_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207812/",
+   "fetched": "2026-10-22",
+   "bytes": 4029,
+   "sitting": true
+  },
+  "senator-207814": {
+   "name": "Moncion, Lucie",
+   "route": "senate",
+   "file": "787b4934da4c42a0.jpg",
+   "image_url": "https://sencanada.ca/media/m1hge4bp/sen_pho_moncion_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207814/",
+   "fetched": "2026-10-22",
+   "bytes": 4059,
+   "sitting": true
+  },
+  "senator-207816": {
+   "name": "Dupuis, Renée",
+   "route": "senate",
+   "file": "03c8492fe3e94d12.jpg",
+   "image_url": "https://sencanada.ca/media/365399/sen_pho_dupuis_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207816/",
+   "fetched": "2026-10-22",
+   "bytes": 4284,
+   "sitting": true
+  },
+  "senator-207818": {
+   "name": "McPhedran, Marilou",
+   "route": "senate",
+   "file": "ca3fdc0f0b848614.jpg",
+   "image_url": "https://sencanada.ca/media/xuqgx0ay/sen_pho_mcphedran_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207818/",
+   "fetched": "2026-10-22",
+   "bytes": 3433,
+   "sitting": true
+  },
+  "senator-207820": {
+   "name": "Boniface, Gwen",
+   "route": "senate",
+   "file": "b74eef94bfdba1b1.jpg",
+   "image_url": "https://sencanada.ca/media/z0rcvach/com_pho_boniface_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207820/",
+   "fetched": "2026-10-22",
+   "bytes": 4181,
+   "sitting": true
+  },
+  "senator-207927": {
+   "name": "Forest, Éric",
+   "route": "senate",
+   "file": "4e54830d367c7e80.jpg",
+   "image_url": "https://sencanada.ca/media/v5gn1nkr/sen_pho_forest_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207927/",
+   "fetched": "2026-10-22",
+   "bytes": 4050,
+   "sitting": true
+  },
+  "senator-208003": {
+   "name": "Gold, Marc",
+   "route": "senate",
+   "file": "05ac020ec08bf908.jpg",
+   "image_url": "https://sencanada.ca/media/365417/sen_pho_gold_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208003/",
+   "fetched": "2026-10-22",
+   "bytes": 3918,
+   "sitting": true
+  },
+  "senator-208005": {
+   "name": "Mégie, Marie-Françoise",
+   "route": "senate",
+   "file": "b346be0f3b39e7cd.jpg",
+   "image_url": "https://sencanada.ca/media/unjhgh4v/sen_pho_megie_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208005/",
+   "fetched": "2026-10-22",
+   "bytes": 4579,
+   "sitting": true
+  },
+  "senator-208007": {
+   "name": "Saint-Germain, Raymonde",
+   "route": "senate",
+   "file": "0c91d401320e67f3.jpg",
+   "image_url": "https://sencanada.ca/media/01nnhkfd/sen_pho_saint-germain_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208007/",
+   "fetched": "2026-10-22",
+   "bytes": 3332,
+   "sitting": true
+  },
+  "senator-208170": {
+   "name": "Galvez, Rosa",
+   "route": "senate",
+   "file": "427b9b14f4d796f1.jpg",
+   "image_url": "https://sencanada.ca/media/10kfuetn/sen_pho_galvez_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208170/",
+   "fetched": "2026-10-22",
+   "bytes": 3920,
+   "sitting": true
+  },
+  "senator-208172": {
+   "name": "Christmas, Dan",
+   "route": "senate",
+   "file": "40a9b0b0dde1f12d.jpg",
+   "image_url": "https://sencanada.ca/media/365281/sen_pho_christmas_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208172/",
+   "fetched": "2026-10-22",
+   "bytes": 3751,
+   "sitting": true
+  },
+  "senator-21": {
+   "name": "Cools, Anne C.",
+   "route": "senate",
+   "file": "cf0aaf2e5e359ff7.jpg",
+   "image_url": "https://sencanada.ca/media/368676/sen_pho_coolsanne_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/21/",
+   "fetched": "2026-10-22",
+   "bytes": 3824,
+   "sitting": true
+  },
+  "senator-210483": {
+   "name": "Richards, David",
+   "route": "senate",
+   "file": "a04fb3b6a5cf6dbe.jpg",
+   "image_url": "https://sencanada.ca/media/dy4jis1j/sen_pho_richards_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/210483/",
+   "fetched": "2026-10-22",
+   "bytes": 4033,
+   "sitting": true
+  },
+  "senator-211689": {
+   "name": "McCallum, Mary Jane",
+   "route": "senate",
+   "file": "23535745c46592dd.jpg",
+   "image_url": "https://sencanada.ca/media/jksppaqb/sen_pho_mccallum_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/211689/",
+   "fetched": "2026-10-22",
+   "bytes": 3561,
+   "sitting": true
+  },
+  "senator-211695": {
+   "name": "Coyle, Mary",
+   "route": "senate",
+   "file": "3e505100373675f9.jpg",
+   "image_url": "https://sencanada.ca/media/0wqdqvir/sen_pho_coyle_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/211695/",
+   "fetched": "2026-10-22",
+   "bytes": 3483,
+   "sitting": true
+  },
+  "senator-212389": {
+   "name": "Deacon, Marty",
+   "route": "senate",
+   "file": "b9d405635f7c20a4.jpg",
+   "image_url": "https://sencanada.ca/media/03tehv0q/sen_pho_deaconm_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/212389/",
+   "fetched": "2026-10-22",
+   "bytes": 3594,
+   "sitting": true
+  },
+  "senator-212390": {
+   "name": "Black, Robert",
+   "route": "senate",
+   "file": "b4c956ecf433a9ba.jpg",
+   "image_url": "https://sencanada.ca/media/4xlb0fam/sen_pho_black_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/212390/",
+   "fetched": "2026-10-22",
+   "bytes": 3972,
+   "sitting": true
+  },
+  "senator-212685": {
+   "name": "Boyer, Yvonne",
+   "route": "senate",
+   "file": "e0cdd22deda4137d.jpg",
+   "image_url": "https://sencanada.ca/media/eafhrjpy/sen_pho_boyer_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/212685/",
+   "fetched": "2026-10-22",
+   "bytes": 4434,
+   "sitting": true
+  },
+  "senator-213909": {
+   "name": "Ravalia, Mohamed-Iqbal",
+   "route": "senate",
+   "file": "1e17549bec8a5a61.jpg",
+   "image_url": "https://sencanada.ca/media/cwen5ay0/sen_pho_ravalia_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/213909/",
+   "fetched": "2026-10-22",
+   "bytes": 3751,
+   "sitting": true
+  },
+  "senator-213956": {
+   "name": "Dalphond, Pierre J.",
+   "route": "senate",
+   "file": "90a2681815a9608e.jpg",
+   "image_url": "https://sencanada.ca/media/jzcgtom3/sen_pho_dalphond_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/213956/",
+   "fetched": "2026-10-22",
+   "bytes": 3787,
+   "sitting": true
+  },
+  "senator-213958": {
+   "name": "Dasko, Donna",
+   "route": "senate",
+   "file": "9789e6f3e7419ab6.jpg",
+   "image_url": "https://sencanada.ca/media/wcrjo2ow/sen_pho_dasko_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/213958/",
+   "fetched": "2026-10-22",
+   "bytes": 3659,
+   "sitting": true
+  },
+  "senator-214082": {
+   "name": "Deacon, Colin",
+   "route": "senate",
+   "file": "73ded0698870e36e.jpg",
+   "image_url": "https://sencanada.ca/media/xllg2j35/sen_pho_deacon-colin_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/214082/",
+   "fetched": "2026-10-22",
+   "bytes": 3946,
+   "sitting": true
+  },
+  "senator-214107": {
+   "name": "Miville-Dechêne, Julie",
+   "route": "senate",
+   "file": "20defd4e659bcbe6.jpg",
+   "image_url": "https://sencanada.ca/media/wlhl22jx/sen_pho_miville-dechene_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/214107/",
+   "fetched": "2026-10-22",
+   "bytes": 4043,
+   "sitting": true
+  },
+  "senator-217405": {
+   "name": "Busson, Bev",
+   "route": "senate",
+   "file": "170d384677560051.jpg",
+   "image_url": "https://sencanada.ca/media/u3yegw0q/sen_pho_busson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217405/",
+   "fetched": "2026-10-22",
+   "bytes": 3688,
+   "sitting": true
+  },
+  "senator-217413": {
+   "name": "Klyne, Marty",
+   "route": "senate",
+   "file": "b56de3a6818b4af8.jpg",
+   "image_url": "https://sencanada.ca/media/1nshiaty/sen_pho_klyne_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217413/",
+   "fetched": "2026-10-22",
+   "bytes": 3757,
+   "sitting": true
+  },
+  "senator-217512": {
+   "name": "Boehm, Peter M.",
+   "route": "senate",
+   "file": "26c4b91bd791c542.jpg",
+   "image_url": "https://sencanada.ca/media/ztdetwhw/sen_pho_boehm_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217512/",
+   "fetched": "2026-10-22",
+   "bytes": 3419,
+   "sitting": true
+  },
+  "senator-217514": {
+   "name": "LaBoucane-Benson, Patti",
+   "route": "senate",
+   "file": "f31d26fc350b4798.jpg",
+   "image_url": "https://sencanada.ca/media/lrflewsq/sen_pho_laboucane-benson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217514/",
+   "fetched": "2026-10-22",
+   "bytes": 3665,
+   "sitting": true
+  },
+  "senator-217516": {
+   "name": "Simons, Paula",
+   "route": "senate",
+   "file": "37a8f8674f773d64.jpg",
+   "image_url": "https://sencanada.ca/media/tffoquhj/sen_pho_simons_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217516/",
+   "fetched": "2026-10-22",
+   "bytes": 4119,
+   "sitting": true
+  },
+  "senator-217624": {
+   "name": "Francis, Brian",
+   "route": "senate",
+   "file": "526547aa188bc3bd.jpg",
+   "image_url": "https://sencanada.ca/media/mc3n2kqs/sen_pho_francis_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217624/",
+   "fetched": "2026-10-22",
+   "bytes": 4575,
+   "sitting": true
+  },
+  "senator-218927": {
+   "name": "Anderson, Dawn",
+   "route": "senate",
+   "file": "8c58c344628a7c44.jpg",
+   "image_url": "https://sencanada.ca/media/nmemnah0/sen_pho_anderson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218927/",
+   "fetched": "2026-10-22",
+   "bytes": 3670,
+   "sitting": true
+  },
+  "senator-218929": {
+   "name": "Kutcher, Stan",
+   "route": "senate",
+   "file": "d620156813174e5e.jpg",
+   "image_url": "https://sencanada.ca/media/r1vfsa0k/sen_pho_kutcher_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218929/",
+   "fetched": "2026-10-22",
+   "bytes": 3440,
+   "sitting": true
+  },
+  "senator-218931": {
+   "name": "Moodie, Rosemary",
+   "route": "senate",
+   "file": "258140d469944ed7.jpg",
+   "image_url": "https://sencanada.ca/media/zjwmzdwg/sen_pho_moodie_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218931/",
+   "fetched": "2026-10-22",
+   "bytes": 3754,
+   "sitting": true
+  },
+  "senator-218933": {
+   "name": "Duncan, Pat",
+   "route": "senate",
+   "file": "9e2c9d3b4c2b8e1d.jpg",
+   "image_url": "https://sencanada.ca/media/tsjitw0d/sen_pho_duncan_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218933/",
+   "fetched": "2026-10-22",
+   "bytes": 4092,
+   "sitting": true
+  },
+  "senator-221573": {
+   "name": "Loffreda, Tony",
+   "route": "senate",
+   "file": "88369e147bc271b2.jpg",
+   "image_url": "https://sencanada.ca/media/pcqnmbxq/sen_pho_loffreda_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/221573/",
+   "fetched": "2026-10-22",
+   "bytes": 3901,
+   "sitting": true
+  },
+  "senator-221886": {
+   "name": "Cotter, Brent",
+   "route": "senate",
+   "file": "78e5be6db6bfb8b0.jpg",
+   "image_url": "https://sencanada.ca/media/audflolx/sen_pho_cotter_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/221886/",
+   "fetched": "2026-10-22",
+   "bytes": 4104,
+   "sitting": true
+  },
+  "senator-225261": {
+   "name": "Quinn, Jim",
+   "route": "senate",
+   "file": "062c79915ea7e561.jpg",
+   "image_url": "https://sencanada.ca/media/2fck44iv/sen_pho_quinn_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225261/",
+   "fetched": "2026-10-22",
+   "bytes": 3832,
+   "sitting": true
+  },
+  "senator-225262": {
+   "name": "Yussuff, Hassan",
+   "route": "senate",
+   "file": "863765fecb47999a.jpg",
+   "image_url": "https://sencanada.ca/media/tytkt0gi/sen_pho_yussuff_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225262/",
+   "fetched": "2026-10-22",
+   "bytes": 3602,
+   "sitting": true
+  },
+  "senator-225263": {
+   "name": "Clement, Bernadette",
+   "route": "senate",
+   "file": "37d3941628544fd4.jpg",
+   "image_url": "https://sencanada.ca/media/ipcdgb5s/sen_pho_clement_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225263/",
+   "fetched": "2026-10-22",
+   "bytes": 4190,
+   "sitting": true
+  },
+  "senator-225323": {
+   "name": "Arnot, David M.",
+   "route": "senate",
+   "file": "992140c32fef4256.jpg",
+   "image_url": "https://sencanada.ca/media/gpnlejy1/sen_pho_arnot_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225323/",
+   "fetched": "2026-10-22",
+   "bytes": 3846,
+   "sitting": true
+  },
+  "senator-225325": {
+   "name": "Audette, Michèle",
+   "route": "senate",
+   "file": "47f7aa5208ea0f00.jpg",
+   "image_url": "https://sencanada.ca/media/i0pdebyo/sen_pho_audette_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225325/",
+   "fetched": "2026-10-22",
+   "bytes": 3470,
+   "sitting": true
+  },
+  "senator-225327": {
+   "name": "Gerba, Amina",
+   "route": "senate",
+   "file": "6ad4a9a2b322d8d8.jpg",
+   "image_url": "https://sencanada.ca/media/utonnu0t/sen_pho_gerba_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225327/",
+   "fetched": "2026-10-22",
+   "bytes": 3558,
+   "sitting": true
+  },
+  "senator-225329": {
+   "name": "Gignac, Clément",
+   "route": "senate",
+   "file": "12477428068276d9.jpg",
+   "image_url": "https://sencanada.ca/media/z2ec4my2/sen_pho_gignac_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225329/",
+   "fetched": "2026-10-22",
+   "bytes": 3808,
+   "sitting": true
+  },
+  "senator-225331": {
+   "name": "Sorensen, Karen",
+   "route": "senate",
+   "file": "7d4379a935a5735a.jpg",
+   "image_url": "https://sencanada.ca/media/dfdob5tv/sen_pho_sorensen_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225331/",
+   "fetched": "2026-10-22",
+   "bytes": 4333,
+   "sitting": true
+  },
+  "senator-227907": {
+   "name": "Osler, Flordeliz (Gigi)",
+   "route": "senate",
+   "file": "522039af19aff525.jpg",
+   "image_url": "https://sencanada.ca/media/jhyfi0mi/sen_pho_osler_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/227907/",
+   "fetched": "2026-10-22",
+   "bytes": 3931,
+   "sitting": true
+  },
+  "senator-227909": {
+   "name": "Shugart, Ian",
+   "route": "senate",
+   "file": "8b4c8014607a73a5.jpg",
+   "image_url": "https://sencanada.ca/media/bhunf1gl/sen_pho_shugart_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/227909/",
+   "fetched": "2026-10-22",
+   "bytes": 3534,
+   "sitting": true
+  },
+  "senator-229677": {
+   "name": "Greenwood, Margo",
+   "route": "senate",
+   "file": "326ac438df21dcb0.jpg",
+   "image_url": "https://sencanada.ca/media/fj2nn02k/sen_pho_greenwood_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229677/",
+   "fetched": "2026-10-22",
+   "bytes": 3230,
+   "sitting": true
+  },
+  "senator-229861": {
+   "name": "Burey, Sharon",
+   "route": "senate",
+   "file": "915d545fba8260fe.jpg",
+   "image_url": "https://sencanada.ca/media/kkmciyn2/sen_pho_burey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229861/",
+   "fetched": "2026-10-22",
+   "bytes": 3965,
+   "sitting": true
+  },
+  "senator-229863": {
+   "name": "Cardozo, Andrew",
+   "route": "senate",
+   "file": "cedb805397ea4a68.jpg",
+   "image_url": "https://sencanada.ca/media/3yci5cjk/sen_pho_cardozo_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229863/",
+   "fetched": "2026-10-22",
+   "bytes": 4365,
+   "sitting": true
+  },
+  "senator-229864": {
+   "name": "Patterson, Rebecca",
+   "route": "senate",
+   "file": "fd7f7ced92744404.jpg",
+   "image_url": "https://sencanada.ca/media/izdcqinz/sen_pho_patterson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229864/",
+   "fetched": "2026-10-22",
+   "bytes": 3888,
+   "sitting": true
+  },
+  "senator-2753": {
+   "name": "Ringuette, Pierrette",
+   "route": "senate",
+   "file": "e7f2a79f6973a14f.jpg",
+   "image_url": "https://sencanada.ca/media/ikultfz5/sen_pho_ringuette_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2753/",
+   "fetched": "2026-10-22",
+   "bytes": 3868,
+   "sitting": true
+  },
+  "senator-2754": {
+   "name": "Massicotte, Paul J.",
+   "route": "senate",
+   "file": "c9cfaf714c6f53c6.jpg",
+   "image_url": "https://sencanada.ca/media/cvoldnej/sen_pho_massicotte_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2754/",
+   "fetched": "2026-10-22",
+   "bytes": 3661,
+   "sitting": true
+  },
+  "senator-2755": {
+   "name": "Downe, Percy E.",
+   "route": "senate",
+   "file": "9007cadfda3e1d7d.jpg",
+   "image_url": "https://sencanada.ca/media/riuielkr/sen_pho_downe_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2755/",
+   "fetched": "2026-10-22",
+   "bytes": 3615,
+   "sitting": true
+  },
+  "senator-2759": {
+   "name": "Mercer, Terry M.",
+   "route": "senate",
+   "file": "eb65b0c66279a8ef.jpg",
+   "image_url": "https://sencanada.ca/media/365330/sen_pho_mercer_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2759/",
+   "fetched": "2026-10-22",
+   "bytes": 3950,
+   "sitting": true
+  },
+  "senator-2760": {
+   "name": "Munson, Jim",
+   "route": "senate",
+   "file": "f015a5b37d013cab.jpg",
+   "image_url": "https://sencanada.ca/media/365317/sen_pho_munson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2760/",
+   "fetched": "2026-10-22",
+   "bytes": 4042,
+   "sitting": true
+  },
+  "senator-2774": {
+   "name": "Eggleton, Art",
+   "route": "senate",
+   "file": "93d5284de7548cc0.jpg",
+   "image_url": "https://sencanada.ca/media/368680/sen_pho_eggletonart_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2774/",
+   "fetched": "2026-10-22",
+   "bytes": 3747,
+   "sitting": true
+  },
+  "senator-2776": {
+   "name": "Dyck, Lillian Eva",
+   "route": "senate",
+   "file": "2b5000024c614dca.jpg",
+   "image_url": "https://sencanada.ca/media/365401/sen_pho_dyck_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2776/",
+   "fetched": "2026-10-22",
+   "bytes": 4203,
+   "sitting": true
+  },
+  "senator-2778": {
+   "name": "Mitchell, Grant",
+   "route": "senate",
+   "file": "76c577642d87880f.jpg",
+   "image_url": "https://sencanada.ca/media/365328/sen_pho_mitchell_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2778/",
+   "fetched": "2026-10-22",
+   "bytes": 4117,
+   "sitting": true
+  },
+  "senator-2779": {
+   "name": "McCoy, Elaine",
+   "route": "senate",
+   "file": "8d4491f559c59025.jpg",
+   "image_url": "https://sencanada.ca/media/365341/sen_pho_mccoy_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2779/",
+   "fetched": "2026-10-22",
+   "bytes": 4359,
+   "sitting": true
+  },
+  "senator-2780": {
+   "name": "Tardif, Claudette",
+   "route": "senate",
+   "file": "53eb77e06e093f3d.jpg",
+   "image_url": "https://sencanada.ca/media/368700/sen_pho_tardifclaudette_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2780/",
+   "fetched": "2026-10-22",
+   "bytes": 4988,
+   "sitting": true
+  },
+  "senator-2785": {
+   "name": "Dawson, Dennis",
+   "route": "senate",
+   "file": "ef970785cd38535d.jpg",
+   "image_url": "https://sencanada.ca/media/365382/sen_pho_dawson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2785/",
+   "fetched": "2026-10-22",
+   "bytes": 4599,
+   "sitting": true
+  },
+  "senator-2787": {
+   "name": "Campbell, Larry W.",
+   "route": "senate",
+   "file": "aa3c6ba4b6a9be86.jpg",
+   "image_url": "https://sencanada.ca/media/365273/sen_pho_campbell_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2787/",
+   "fetched": "2026-10-22",
+   "bytes": 3929,
+   "sitting": true
+  },
+  "senator-2792": {
+   "name": "Lovelace Nicholas, Sandra M.",
+   "route": "senate",
+   "file": "0bba02d444241208.jpg",
+   "image_url": "https://sencanada.ca/media/365442/sen_pho_lovelace-nicholas_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2792/",
+   "fetched": "2026-10-22",
+   "bytes": 3725,
+   "sitting": true
+  },
+  "senator-2798": {
+   "name": "Manning, Fabian",
+   "route": "senate",
+   "file": "2d84546a3007e708.jpg",
+   "image_url": "https://sencanada.ca/media/psrfhiws/sen_pho_manning_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2798/",
+   "fetched": "2026-10-22",
+   "bytes": 3438,
+   "sitting": true
+  },
+  "senator-2800": {
+   "name": "Greene, Stephen",
+   "route": "senate",
+   "file": "c63bd371d253d834.jpg",
+   "image_url": "https://sencanada.ca/media/jclpuavw/sen_pho_greene_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2800/",
+   "fetched": "2026-10-22",
+   "bytes": 3817,
+   "sitting": true
+  },
+  "senator-2801": {
+   "name": "MacDonald, Michael L.",
+   "route": "senate",
+   "file": "4aa8e2100c9592e5.jpg",
+   "image_url": "https://sencanada.ca/media/gocpeh02/sen_pho_macdonald_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2801/",
+   "fetched": "2026-10-22",
+   "bytes": 3663,
+   "sitting": true
+  },
+  "senator-2802": {
+   "name": "Duffy, Michael",
+   "route": "senate",
+   "file": "9fce7bb450c39c9e.jpg",
+   "image_url": "https://sencanada.ca/media/365395/sen_pho_duffy_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2802/",
+   "fetched": "2026-10-22",
+   "bytes": 3865,
+   "sitting": true
+  },
+  "senator-2803": {
+   "name": "Mockler, Percy",
+   "route": "senate",
+   "file": "5d2632ea463f4d98.jpg",
+   "image_url": "https://sencanada.ca/media/365324/sen_pho_mockler_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2803/",
+   "fetched": "2026-10-22",
+   "bytes": 3778,
+   "sitting": true
+  },
+  "senator-2809": {
+   "name": "Eaton, Nicole",
+   "route": "senate",
+   "file": "8530137e5ce46109.jpg",
+   "image_url": "https://sencanada.ca/media/365403/sen_pho_eaton_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2809/",
+   "fetched": "2026-10-22",
+   "bytes": 4631,
+   "sitting": true
+  },
+  "senator-2811": {
+   "name": "Wallin, Pamela",
+   "route": "senate",
+   "file": "846bf3e696eb6f0d.jpg",
+   "image_url": "https://sencanada.ca/media/h5ebetkz/sen_pho_wallin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2811/",
+   "fetched": "2026-10-22",
+   "bytes": 3966,
+   "sitting": true
+  },
+  "senator-2812": {
+   "name": "Raine, Nancy Greene",
+   "route": "senate",
+   "file": "4ffc2f4a117363d5.jpg",
+   "image_url": "https://sencanada.ca/media/368695/sen_pho_rainenancy_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2812/",
+   "fetched": "2026-10-22",
+   "bytes": 4617,
+   "sitting": true
+  },
+  "senator-2813": {
+   "name": "Martin, Yonah",
+   "route": "senate",
+   "file": "408094370fb4df0d.jpg",
+   "image_url": "https://sencanada.ca/media/tn2oodro/sen_pho_martin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2813/",
+   "fetched": "2026-10-22",
+   "bytes": 4133,
+   "sitting": true
+  },
+  "senator-2814": {
+   "name": "Neufeld, Richard",
+   "route": "senate",
+   "file": "99b814c04649875a.jpg",
+   "image_url": "https://sencanada.ca/media/365315/sen_pho_neufeld_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2814/",
+   "fetched": "2026-10-22",
+   "bytes": 4065,
+   "sitting": true
+  },
+  "senator-2815": {
+   "name": "Lang, Daniel",
+   "route": "senate",
+   "file": "4925b2a6ca51aee0.jpg",
+   "image_url": "https://sencanada.ca/media/368688/sen_pho_langdavid_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2815/",
+   "fetched": "2026-10-22",
+   "bytes": 4189,
+   "sitting": true
+  },
+  "senator-2817": {
+   "name": "Brazeau, Patrick",
+   "route": "senate",
+   "file": "cba056346edacdf3.jpg",
+   "image_url": "https://sencanada.ca/media/cpgo0kxe/sen_pho_brazeau_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2817/",
+   "fetched": "2026-10-22",
+   "bytes": 3676,
+   "sitting": true
+  },
+  "senator-2818": {
+   "name": "Housakos, Leo",
+   "route": "senate",
+   "file": "e4debd60db89ae91.jpg",
+   "image_url": "https://sencanada.ca/media/phaivdmh/sen_pho_housakos_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2818/",
+   "fetched": "2026-10-22",
+   "bytes": 3837,
+   "sitting": true
+  },
+  "senator-2841": {
+   "name": "Carignan, Claude",
+   "route": "senate",
+   "file": "edb51daa5bfbbea9.jpg",
+   "image_url": "https://sencanada.ca/media/phznjx2v/sen_pho_carignan_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2841/",
+   "fetched": "2026-10-22",
+   "bytes": 3668,
+   "sitting": true
+  },
+  "senator-2851": {
+   "name": "Demers, Jacques",
+   "route": "senate",
+   "file": "44dba713521eeceb.jpg",
+   "image_url": "https://sencanada.ca/media/368678/sen_pho_demersjacques_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2851/",
+   "fetched": "2026-10-22",
+   "bytes": 4464,
+   "sitting": true
+  },
+  "senator-2853": {
+   "name": "Frum, Linda",
+   "route": "senate",
+   "file": "8c00e280754b6163.jpg",
+   "image_url": "https://sencanada.ca/media/365410/sen_pho_furey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2853/",
+   "fetched": "2026-10-22",
+   "bytes": 4647,
+   "sitting": true
+  },
+  "senator-2855": {
+   "name": "Ogilvie, Kelvin Kenneth",
+   "route": "senate",
+   "file": "ed78da8f4bdd62ef.jpg",
+   "image_url": "https://sencanada.ca/media/368694/sen_pho_ogilviekenneth_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2855/",
+   "fetched": "2026-10-22",
+   "bytes": 3856,
+   "sitting": true
+  },
+  "senator-2857": {
+   "name": "Patterson, Dennis Glen",
+   "route": "senate",
+   "file": "01ee5f85688de28b.jpg",
+   "image_url": "https://sencanada.ca/media/365252/sen_pho_patterson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2857/",
+   "fetched": "2026-10-22",
+   "bytes": 4175,
+   "sitting": true
+  },
+  "senator-2858": {
+   "name": "Plett, Donald Neil",
+   "route": "senate",
+   "file": "f363cb70921d7d75.jpg",
+   "image_url": "https://sencanada.ca/media/oxsbzhh5/sen_pho_plett_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2858/",
+   "fetched": "2026-10-22",
+   "bytes": 4001,
+   "sitting": true
+  },
+  "senator-2859": {
+   "name": "Seidman, Judith G.",
+   "route": "senate",
+   "file": "965da0b6e05929f3.jpg",
+   "image_url": "https://sencanada.ca/media/01ooqr2f/sen_pho_seidman_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2859/",
+   "fetched": "2026-10-22",
+   "bytes": 4340,
+   "sitting": true
+  },
+  "senator-2860": {
+   "name": "Stewart Olsen, Carolyn",
+   "route": "senate",
+   "file": "993aa02579c8c9fc.jpg",
+   "image_url": "https://sencanada.ca/media/365225/sen_pho_stewartolsen_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2860/",
+   "fetched": "2026-10-22",
+   "bytes": 3915,
+   "sitting": true
+  },
+  "senator-2863": {
+   "name": "Runciman, Bob",
+   "route": "senate",
+   "file": "201a0aa21ec0850e.jpg",
+   "image_url": "https://sencanada.ca/media/368697/sen_pho_runcimanbob_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2863/",
+   "fetched": "2026-10-22",
+   "bytes": 4471,
+   "sitting": true
+  },
+  "senator-2865": {
+   "name": "Boisvenu, Pierre-Hugues",
+   "route": "senate",
+   "file": "f612697392149270.jpg",
+   "image_url": "https://sencanada.ca/media/365263/sen_pho_boisvenu_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2865/",
+   "fetched": "2026-10-22",
+   "bytes": 4036,
+   "sitting": true
+  },
+  "senator-2866": {
+   "name": "Marshall, Elizabeth",
+   "route": "senate",
+   "file": "2ddb67a22cbf76db.jpg",
+   "image_url": "https://sencanada.ca/media/p2lbqiqx/sen_pho_marshall_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2866/",
+   "fetched": "2026-10-22",
+   "bytes": 3796,
+   "sitting": true
+  },
+  "senator-2867": {
+   "name": "Poirier, Rose-May",
+   "route": "senate",
+   "file": "45e80b2b971ed84e.jpg",
+   "image_url": "https://sencanada.ca/media/4uwlew2f/sen_pho_poirier_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2867/",
+   "fetched": "2026-10-22",
+   "bytes": 4153,
+   "sitting": true
+  },
+  "senator-2869": {
+   "name": "Ataullahjan, Salma",
+   "route": "senate",
+   "file": "7518fb901bb1b52e.jpg",
+   "image_url": "https://sencanada.ca/media/1rwbdsyz/sen_pho_ataullahja_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2869/",
+   "fetched": "2026-10-22",
+   "bytes": 4266,
+   "sitting": true
+  },
+  "senator-2870": {
+   "name": "Smith, Larry W.",
+   "route": "senate",
+   "file": "07b744a5aefbef56.jpg",
+   "image_url": "https://sencanada.ca/media/r03d0lss/sen_pho_smith_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2870/",
+   "fetched": "2026-10-22",
+   "bytes": 3316,
+   "sitting": true
+  },
+  "senator-3336": {
+   "name": "Verner, Josée",
+   "route": "senate",
+   "file": "704a19fdacd7f4da.jpg",
+   "image_url": "https://sencanada.ca/media/psahkdbx/sen_pho_verner_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3336/",
+   "fetched": "2026-10-22",
+   "bytes": 3780,
+   "sitting": true
+  },
+  "senator-3549": {
+   "name": "Unger, Betty",
+   "route": "senate",
+   "file": "69088213f71b3273.jpg",
+   "image_url": "https://sencanada.ca/media/368701/sen_pho_ungerbetty_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3549/",
+   "fetched": "2026-10-22",
+   "bytes": 4807,
+   "sitting": true
+  },
+  "senator-3551": {
+   "name": "Maltais, Ghislain",
+   "route": "senate",
+   "file": "9c825ea275f79849.jpg",
+   "image_url": "https://sencanada.ca/media/368689/sen_pho_maltaisghislain_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3551/",
+   "fetched": "2026-10-22",
+   "bytes": 3966,
+   "sitting": true
+  },
+  "senator-3553": {
+   "name": "Doyle, Norman E.",
+   "route": "senate",
+   "file": "002fcfe7dc919b57.jpg",
+   "image_url": "https://sencanada.ca/media/365393/sen_pho_doyle_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3553/",
+   "fetched": "2026-10-22",
+   "bytes": 4073,
+   "sitting": true
+  },
+  "senator-3555": {
+   "name": "Dagenais, Jean-Guy",
+   "route": "senate",
+   "file": "3462ff986b309e7d.jpg",
+   "image_url": "https://sencanada.ca/media/llajblix/sen_pho_dagenais_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3555/",
+   "fetched": "2026-10-22",
+   "bytes": 3818,
+   "sitting": true
+  },
+  "senator-3561": {
+   "name": "White, Vernon",
+   "route": "senate",
+   "file": "1bfe4d02f5d7de07.jpg",
+   "image_url": "https://sencanada.ca/media/365207/sen_pho_white_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3561/",
+   "fetched": "2026-10-22",
+   "bytes": 3519,
+   "sitting": true
+  },
+  "senator-3562": {
+   "name": "Bellemare, Diane",
+   "route": "senate",
+   "file": "7a138700b7810165.jpg",
+   "image_url": "https://sencanada.ca/media/365081/sen_pho_bellemare_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3562/",
+   "fetched": "2026-10-22",
+   "bytes": 4330,
+   "sitting": true
+  },
+  "senator-3563": {
+   "name": "Enverga, Tobias C. Jr.",
+   "route": "senate",
+   "file": "82a88aa2372fb646.jpg",
+   "image_url": "https://sencanada.ca/media/368681/sen_pho_envergatobias_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3563/",
+   "fetched": "2026-10-22",
+   "bytes": 4087,
+   "sitting": true
+  },
+  "senator-3564": {
+   "name": "Ngo, Thanh Hai",
+   "route": "senate",
+   "file": "518c9a6164067e37.jpg",
+   "image_url": "https://sencanada.ca/media/365313/sen_pho_ngo_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3564/",
+   "fetched": "2026-10-22",
+   "bytes": 4415,
+   "sitting": true
+  },
+  "senator-3565": {
+   "name": "McInnis, Thomas J.",
+   "route": "senate",
+   "file": "cea00451dc63e6d2.jpg",
+   "image_url": "https://sencanada.ca/media/365339/sen_pho_mcinnis_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3565/",
+   "fetched": "2026-10-22",
+   "bytes": 3932,
+   "sitting": true
+  },
+  "senator-3566": {
+   "name": "McIntyre, Paul E.",
+   "route": "senate",
+   "file": "f739bc3b59aadd3d.jpg",
+   "image_url": "https://sencanada.ca/media/365337/sen_pho_mcintyre_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3566/",
+   "fetched": "2026-10-22",
+   "bytes": 4090,
+   "sitting": true
+  },
+  "senator-3567": {
+   "name": "Black, Douglas",
+   "route": "senate",
+   "file": "e8bc088fe5942504.jpg",
+   "image_url": "https://sencanada.ca/media/365255/sen_pho_black_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3567/",
+   "fetched": "2026-10-22",
+   "bytes": 3589,
+   "sitting": true
+  },
+  "senator-3568": {
+   "name": "Wells, David M.",
+   "route": "senate",
+   "file": "7498ec488bf7ae41.jpg",
+   "image_url": "https://sencanada.ca/media/s40fucit/sen_pho_wells-d_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3568/",
+   "fetched": "2026-10-22",
+   "bytes": 3480,
+   "sitting": true
+  },
+  "senator-3569": {
+   "name": "Beyak, Lynn",
+   "route": "senate",
+   "file": "3f25fb01d8d38af5.jpg",
+   "image_url": "https://sencanada.ca/media/365253/sen_pho_beyak_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3569/",
+   "fetched": "2026-10-22",
+   "bytes": 4279,
+   "sitting": true
+  },
+  "senator-3570": {
+   "name": "Oh, Victor",
+   "route": "senate",
+   "file": "ed446fa0b8cb7090.jpg",
+   "image_url": "https://sencanada.ca/media/365311/sen_pho_oh_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3570/",
+   "fetched": "2026-10-22",
+   "bytes": 4295,
+   "sitting": true
+  },
+  "senator-3571": {
+   "name": "Batters, Denise",
+   "route": "senate",
+   "file": "097ef3ac1ae7acfb.jpg",
+   "image_url": "https://sencanada.ca/media/jqzobltq/sen_pho_batters_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3571/",
+   "fetched": "2026-10-22",
+   "bytes": 3617,
+   "sitting": true
+  },
+  "senator-3577": {
+   "name": "Tannas, Scott",
+   "route": "senate",
+   "file": "67ba60b506cccd56.jpg",
+   "image_url": "https://sencanada.ca/media/csjlraxb/sen_pho_tannas_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3577/",
+   "fetched": "2026-10-22",
+   "bytes": 3642,
+   "sitting": true
+  },
+  "senator-50": {
+   "name": "Kenny, Colin",
+   "route": "senate",
+   "file": "7a64c7ff45800cca.jpg",
+   "image_url": "https://sencanada.ca/media/368687/sen_pho_kennycolin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/50/",
+   "fetched": "2026-10-22",
+   "bytes": 3840,
+   "sitting": true
+  }
+ },
+ "missing": {
+  "104669": {
+   "checked": "2026-11-08",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/45/BlanchetYves-François_BQ.jpg",
+   "why": "fetch failed: 'ascii' codec can't encode character '\\xe7' in position 74: ordinal not in range(128)"
+  },
+  "senator-174": {
+   "checked": "2026-11-08",
+   "why": "no photo for this member",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/174/",
+   "checked_by": {
+    "house-of-commons-wikimedia-commons": "2026-10-22"
+   }
+  }
+ },
+ "country": "ca",
+ "routes": [
+  {
+   "route": "house-of-commons",
+   "chamber": "House of Commons",
+   "legislature": "45th Parliament",
+   "licence_class": "unclear_used",
+   "licence": "no photo licence published; the House's notices bar commercial use (used on Chris's instruction, 12 October 2026)",
+   "terms_url": "https://www.ourcommons.ca/en/important-notices",
+   "credit": "House of Commons of Canada (official portrait; non-commercial use)",
+   "fetched": true,
+   "hold": null
+  },
+  {
+   "route": "house-of-commons-wikimedia-commons",
+   "chamber": "House of Commons (Wikimedia Commons)",
+   "legislature": "45th Parliament",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
+  },
+  {
+   "route": "senate",
+   "chamber": "Senate",
+   "legislature": "45th Parliament",
+   "licence_class": "internal",
+   "licence": "educational, research, review or news reporting use (Senate IP notice)",
+   "terms_url": "https://sencanada.ca/en/intellectual-property/",
+   "credit": "Senate of Canada (official portrait; non-commercial use)",
+   "fetched": true,
+   "hold": null
+  }
+ ],
+ "migrated": [
+  "house-of-commons-wikimedia-commons",
+  "house-of-commons-wikimedia-commons/2"
+ ]
+}

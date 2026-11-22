@@ -1,16 +1,24 @@
 # TORO ORJUELA MAURICIO ANDRÉS
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** ALIANZA VERDE; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
 - **Source id:** `camara/toro orjuela mauricio andres`
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 8 Sep 2026 | COMISIÓN NACIONAL DE VERDAD Y REPARACIÓN CLERICAL | camara/2026/331 | author | religious freedom |
+|  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
+|  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión Legal de Ética y Estatuto del Congresista (Integrante); Comisión Sexta (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

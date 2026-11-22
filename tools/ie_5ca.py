@@ -24,6 +24,13 @@ What can place a member, once a reading is signed:
     sponsored by an office, never placed.
 What never places anyone: STAON (a recorded abstention: no direction).
 
+AUTOMATIC VERDICTS (21 October 2026, src/readings5ca.py): a division with no
+signed reading and an automatic verdict from our settled positions
+(src/vote_verdicts.py) scores its Ta and Nil at +1 / -1, never +/-2, weighs
+under every signed act (weight 1), is never decisive for the absence rule,
+and is labelled AUTOMATIC; such a division is listed on its area even with
+no stance entry.
+
 WHICH DIVISIONS ARE LISTED. A division is evidence on an area when its own
 text matched the area, or the stance file reads it, or it is a stage question
 (not an amendment) on a bill the stance file reads. Amendment votes that only
@@ -52,11 +59,12 @@ sys.path.insert(0, ROOT)
 
 from src import db, ie_store, intel  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
+from src import stance_pass as sp  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "ie_stance.yaml")
 DOC_PATH = os.path.join(ROOT, "docs", "5ca-ie-readings.md")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
-WEIGHTS = {"vote": 5, "sponsored": 3}
+WEIGHTS = {"vote": 5, "sponsored": 3, r5.AUTO_KIND: r5.AUTO_WEIGHT}
 SIDE = {"Yes": "yea", "No": "nay"}
 SAID = {"Yes": "TA", "No": "NIL", "Abstain": "STAON"}
 LABELS = {"yea": "Ta (Yes)", "nay": "Nil (No)"}
@@ -66,10 +74,12 @@ def _areas(text):
     return json.loads(text or "[]")
 
 
-def listed(d, area, entries, bill_entries):
+def listed(d, area, entries, bill_entries, automatic=None):
     if area not in _areas(d["areas"]):
         return False
     if d["division_key"] in entries or area in _areas(d["own_areas"]):
+        return True
+    if d["division_key"] in (automatic or {}):
         return True
     amendment = "amendment" in (d["subject"] or "").lower()
     return not amendment and d["bill_key"] in bill_entries
@@ -82,14 +92,18 @@ def held_seat(m, date):
     return (m["start_date"] or "") <= date and (not m["end_date"] or m["end_date"] >= date)
 
 
-def build_rows(conn, area, chamber, entries, bill_entries, today=None):
+def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic=None):
+    """(rows, divisions listed, the latest decisive division). `automatic`:
+    {division key: verdict} from src/readings5ca.automatic_verdicts (None:
+    signed readings only, as before 21 October 2026)."""
+    automatic = automatic or {}
     today = today or datetime.date.today().isoformat()
     members = {r["member_code"]: dict(r) for r in conn.execute("SELECT * FROM ie_members")}
     sitting = {k for k, m in members.items() if m["house"] == chamber and not m["end_date"]}
     divisions = [dict(r) for r in conn.execute(
         "SELECT * FROM ie_divisions WHERE house_key LIKE ? ORDER BY date, division_key",
         (chamber + "/%",))]
-    divisions = [d for d in divisions if listed(d, area, entries, bill_entries)]
+    divisions = [d for d in divisions if listed(d, area, entries, bill_entries, automatic)]
     votes = {d["division_key"]: {r["member_code"]: (r["position"], r["party"]) for r in conn.execute(
         "SELECT member_code, position, party FROM ie_votes WHERE division_key=?", (d["division_key"],))}
         for d in divisions}
@@ -115,9 +129,9 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None):
                 r["lines"].append(label + " [abstention recorded: no direction]")
                 continue
             r["voted"] = True
-            s, why = r5.value(entry, SIDE[position])
+            s, why, kind = r5.score(entry, SIDE[position], automatic.get(d["division_key"]))
             if s is not None:
-                r["scored"].append((s, d["date"] or "", label, "vote"))
+                r["scored"].append((s, d["date"] or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 120)))
             else:
                 r["lines"].append("{0} [{1}]".format(label, r5.not_placed(entry)))
@@ -145,6 +159,13 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None):
         else:
             r["lines"].append("{0} [{1}]".format(label, r5.not_placed(entry)))
 
+    # THE STANCE PASS (23 October 2026: Chris, "Do whatever else is possible
+    # for parity"; src/stance_pass.py): the free judge's AUTOMATIC readings of
+    # a member's own words on this area place by Canada's rule
+    # (stance_pass.finish_row), only where no signed reading does.
+    for pid, got in sp.member_reads(conn, "ie", area).items():
+        if pid in sitting or pid in per:
+            rec(pid).setdefault("read", []).extend(got)
     decisive = r5.decisive([d for d in divisions if not d["committee"]], entries)
     latest = decisive[-1] if decisive else None
     rows = []
@@ -160,26 +181,32 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None):
                 cap = ("CAPPED at +: no Ta/Nil on the latest signed decisive division ({0}, {1}). "
                        "++ means 'will vote with us'; a member who missed it is the contact "
                        "list.".format(latest["date"], r5.clip(latest["debate_title"], 60)))
-        rows.append(r5.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name"),
+        rows.append(sp.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name"),
                                   m.get("party"), m.get("represents"), is_sitting,
-                                  cap_note=cap, today=today))
+                                  cap_note=cap, today=today,
+                                  read=r.get("read")))
     return r5.sort_rows(rows), divisions, latest
 
 
-def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print):
-    rows, divisions, latest = build_rows(conn, area, chamber, entries, bill_entries)
+def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print, automatic=None):
+    rows, divisions, latest = build_rows(conn, area, chamber, entries, bill_entries,
+                                         automatic=automatic)
     if not any(r["n_events"] for r in rows):
         return None
     name = names.get(area, "area {0}".format(area))
     path = os.path.join(out_dir, "ie-5ca-{0}-{1}.csv".format(chamber, r5.slug(name)))
     signed, unsigned = r5.area_counts(divisions, entries)
-    tally = r5.write_sheet(path, rows, r5.readings_line(signed, unsigned, name))
+    auto = r5.automatic_count([d["division_key"] for d in divisions], entries, automatic)
+    footer = r5.readings_line(signed, unsigned, name, auto)
+    if any(r.get("speech_reading") for r in rows):
+        footer += " " + sp.READ_NOTE          # 23 October 2026, src/stance_pass.py
+    tally = r5.write_sheet(path, rows, footer)
     sitting = [r for r in rows if r["sitting"]]
     log("{0} {1}: {2} sitting (+{3} former), {4} with evidence, {5} placed; {6} division(s), "
-        "readings {7} signed / {8} unsigned -> {9}".format(
+        "readings {7} signed / {8} -> {9}".format(
             chamber, name, len(sitting), len(rows) - len(sitting),
             sum(1 for r in rows if r["n_events"]), sum(1 for r in sitting if r["column"] != "0"),
-            len(divisions), signed, unsigned,
+            len(divisions), signed, "{0} unsigned{1}".format(unsigned, ", {0} automatic".format(auto) if auto else ""),
             os.path.relpath(path, ROOT) if path.startswith(ROOT) else path))
     log("    " + "  ".join("{0} x{1}".format(c, tally[c]) for c in r5.COLUMNS))
     if latest is not None:
@@ -238,16 +265,20 @@ def main():
         return 1
     names = intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
     conn = ie_store.ensure_schema(db.init_db(db.connect(args.db)))
+    automatic = r5.automatic_verdicts(conn, "ie")
     areas = sorted(a for a in names if a not in excluded) if args.all else [args.area]
     chambers = ("dail", "seanad") if args.all else (args.chamber,)
     written = 0
     for chamber in chambers:
         for area in areas:
-            written += run(conn, area, chamber, entries, bill_entries, names, args.out_dir) is not None
+            written += run(conn, area, chamber, entries, bill_entries, names, args.out_dir,
+                           automatic=automatic) is not None
     counts = r5.file_counts(entries, bill_entries)
     print("\n{0} sheet(s). config/ie_stance.yaml: {confirmed} signed, {unplaceable} signed "
           "evidence-only, {draft} DRAFT (unsigned), {unread} unread.".format(written, **counts))
-    if not counts["confirmed"]:
+    print("  {0} automatic verdict(s) from our settled positions (src/vote_verdicts.py) place at "
+          "+ or - only, never ++ or --.".format(len(automatic)))
+    if not counts["confirmed"] and not automatic:
         print("  NO SIGNED READINGS: nobody is placed; every sheet is an evidence list.\n"
               "  Sign in docs/5ca-ie-readings.md, then --sign-from-doc.")
     print("  Target is blank: the campaigner's call. Never posted anywhere.")

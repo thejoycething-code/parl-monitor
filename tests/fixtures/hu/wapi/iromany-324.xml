@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iromany szam="T/324" izon="324" href="/web/guest/iromanyok_mobil?iromany=%7B%22id%22%3A%22309a7016-4932-469f-949d-49c03e457304%22%7D">
+  <cim>
+        Magyarország Alaptörvényének tizenhetedik módosítása
+    </cim>
+  <tulajdonsagok>
+    <tulajdonsag nev="Típus" ertek="Alaptörvény elfogadására, illetve módosítására irányuló javaslat" />
+    <tulajdonsag nev="Főtípus" ertek="törvényjavaslat" />
+    <tulajdonsag nev="Jelleg" ertek="módosító" />
+    <tulajdonsag nev="Benyújtva" ertek="2026.07.04." />
+    <tulajdonsag nev="Átiktatott változat" ertek="" />
+    <tulajdonsag nev="Régi irományszám" ertek="" />
+    <tulajdonsag nev="Állapot" ertek="kihirdetve" />
+    <tulajdonsag nev="Tárgyalási mód" ertek="sürgős tárgyalásban" />
+    <tulajdonsag nev="Kihirdetés száma" ertek="" />
+    <tulajdonsag nev="MK száma" ertek="92" />
+    <tulajdonsag nev="Kihirdetés dátuma" ertek="2026.07.18." />
+    <tulajdonsag nev="Megjegyzés" ertek="" />
+    <tulajdonsag nev="Benyújtó(k)" ertek="kormány (igazságügyi miniszter)" />
+    <tulajdonsag nev="Irományszöveg" ertek="szöveges PDF" href="https://www.parlament.hu/irom43/00324/00324.pdf" />
+  </tulajdonsagok>
+  <nem_onallo_ind_stat utolso_sorszam="15">
+    <stat tipus="Bizottsági bejelentés részletes vita lefolytatásáról" ervenyes="1" osszesen="1" />
+    <stat tipus="Bizottsági jelentés részletes vitáról" ervenyes="2" osszesen="2" />
+    <stat tipus="Bizottság kijelölése részletes vita lefolytatására" ervenyes="1" osszesen="1" />
+    <stat tipus="Egységes javaslat" ervenyes="1" osszesen="1" />
+    <stat tipus="Előterjesztői tájékoztató" ervenyes="1" osszesen="1" />
+    <stat tipus="Köztársasági elnöknek aláírásra megküldött törvény szövege" ervenyes="1" osszesen="1" />
+    <stat tipus="Módosító javaslat" ervenyes="3" osszesen="3" />
+    <stat tipus="Módosító javaslat fenntartásának kérése" ervenyes="1" osszesen="1" />
+    <stat tipus="Összegző jelentés" ervenyes="1" osszesen="1" />
+    <stat tipus="Összegző módosító javaslat" ervenyes="1" osszesen="1" />
+    <stat tipus="Részletes vitát lezáró bizottsági módosító javaslat" ervenyes="1" osszesen="1" />
+    <stat tipus="Sürgősségi javaslat" ervenyes="1" osszesen="1" />
+  </nem_onallo_ind_stat>
+  <esemenyek>
+    <esemeny>
+      <datum>2026.07.06.</datum>
+      <leiras>bizottság kijelölve részletes vita lefolytatására</leiras>
+      <kapcsolodik>Igazságügyi és Alkotmányügyi Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.06.</datum>
+      <leiras>bizottság bejelentette részletes vita lefolytatását</leiras>
+      <kapcsolodik>Magyarországi Nemzetiségek Bizottsága</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.06.</datum>
+      <leiras>döntött a részletes vitában megtárgyalandó szerkezeti egységekről</leiras>
+      <kapcsolodik>Magyarországi Nemzetiségek Bizottsága</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.06.</datum>
+      <leiras>felkért szószóló</leiras>
+      <kapcsolodik>Magyarországi Nemzetiségek Bizottsága</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.06.</datum>
+      <leiras>sürgősségi javaslat elfogadva</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>14/35</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.06.</datum>
+      <leiras>Döntés sürgős tárgyalásról</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>Általános vita lefolytatása</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>általános vita megkezdve</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>15/27</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>előterjesztő nyitóbeszéde</leiras>
+      <kapcsolodik>miniszter</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>15/28</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>vezérszónoki felszólalás</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>15/30</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>vezérszónoki felszólalás</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>15/32</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>vezérszónoki felszólalás</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>15/34</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>vezérszónoki felszólalás</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>15/36</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>vezérszónoki felszólalás</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>15/38</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>Ismerteti a bizottság véleményét</leiras>
+      <kapcsolodik>Magyarországi Nemzetiségek Bizottsága</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>15/40</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>általános vita lezárva</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>15/231</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>Előadói válasz</leiras>
+      <kapcsolodik>miniszter</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>15/232</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.07.</datum>
+      <leiras>részletesvita-szakasz megnyitva</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.08.</datum>
+      <leiras>a részletes vitát lefolytatta és lezárta</leiras>
+      <kapcsolodik>Magyarországi Nemzetiségek Bizottsága</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.08.</datum>
+      <leiras>a bizottság előadója</leiras>
+      <kapcsolodik>Magyarországi Nemzetiségek Bizottsága</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.08.</datum>
+      <leiras>részletesvita-szakasz lezárva</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.08.</datum>
+      <leiras>a bizottság előadója</leiras>
+      <kapcsolodik>Igazságügyi és Alkotmányügyi Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.08.</datum>
+      <leiras>a részletes vitát lefolytatta és lezárta</leiras>
+      <kapcsolodik>Igazságügyi és Alkotmányügyi Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.08.</datum>
+      <leiras>a kisebbségi vélemény előadója</leiras>
+      <kapcsolodik>Igazságügyi és Alkotmányügyi Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.08.</datum>
+      <leiras>előterjesztői tájékoztató benyújtva (46. § (1) b) pont)</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.09.</datum>
+      <leiras>Törvényalkotási Bizottság eljárását megkezdte</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.09.</datum>
+      <leiras>HHSZ 46. § szerinti eljárását lefolytatta</leiras>
+      <kapcsolodik>Törvényalkotási Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.09.</datum>
+      <leiras>a bizottság előadója</leiras>
+      <kapcsolodik>Törvényalkotási Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.09.</datum>
+      <leiras>Törvényalkotási Bizottság eljárását befejezte</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>Bizottsági jelentések és az összegző módosító javaslat vitája</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>Ismerteti a bizottság véleményét</leiras>
+      <kapcsolodik>Törvényalkotási Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>16/115</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>bizottsági jelentések és az összegző módosító javaslat vitája megkezdve</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>16/114</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>Ismerteti a bizottság véleményét</leiras>
+      <kapcsolodik>Igazságügyi és Alkotmányügyi Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>16/119</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>Bizottság kisebbségi véleményének ismertetése</leiras>
+      <kapcsolodik>Igazságügyi és Alkotmányügyi Bizottság</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>16/125</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>Ismerteti a bizottság véleményét</leiras>
+      <kapcsolodik>Magyarországi Nemzetiségek Bizottsága</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>16/127</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>bizottsági jelentések és az összegző módosító javaslat vitája lezárva</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas>16/132</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>Előadói válasz</leiras>
+      <kapcsolodik>miniszter</kapcsolodik>
+      <megjegyzes />
+      <felszolalas>16/133</felszolalas>
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.13.</datum>
+      <leiras>Országgyűlés elnöke aláírta és megküldte a köztársasági elnöknek</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.18.</datum>
+      <leiras>Köztársasági elnök aláírta</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+    <esemeny>
+      <datum>2026.07.18.</datum>
+      <leiras>Magyar Közlönyben kihirdetve</leiras>
+      <kapcsolodik />
+      <megjegyzes />
+      <felszolalas />
+    </esemeny>
+  </esemenyek>
+  <bizottsagi_esemenyek />
+  <szavazasok>
+    <szavazas>
+      <datum>2026.07.06.14:22:31</datum>
+      <ok>sürgősségi javaslat elfogadva</ok>
+      <igen_db>137</igen_db>
+      <nem_db>52</nem_db>
+      <tart_db>0</tart_db>
+      <eredmeny>Elfogadva</eredmeny>
+    </szavazas>
+  </szavazasok>
+  <targyalao_bizottsagok>
+    <bizottsag>
+      <nev>Igazságügyi és Alkotmányügyi Bizottság</nev>
+      <jogcim>Kijelölt bizottság</jogcim>
+      <allapot>tárgyalás lezárva</allapot>
+      <allapottipus>a biz. a tárgyalást lezárta</allapottipus>
+      <jogszab>32. § (1) bekezdés</jogszab>
+      <targyresz>
+                    </targyresz>
+    </bizottsag>
+    <bizottsag>
+      <nev>Magyarországi Nemzetiségek Bizottsága</nev>
+      <jogcim>Vitához kapcsolódó bizottság</jogcim>
+      <allapot>tárgyalás lezárva</allapot>
+      <allapottipus>a biz. a tárgyalást lezárta</allapottipus>
+      <jogszab>32. § (2) bekezdés</jogszab>
+      <targyresz>
+                                1-11.cikk (a törvényjavaslat egésze), 
+                                1.preambulum
+                    </targyresz>
+    </bizottsag>
+    <bizottsag>
+      <nev>Törvényalkotási Bizottság</nev>
+      <jogcim>Törvényalkotási Bizottság eljárása</jogcim>
+      <allapot />
+      <allapottipus />
+      <jogszab>46. §</jogszab>
+      <targyresz>
+                    </targyresz>
+    </bizottsag>
+  </targyalao_bizottsagok>
+</iromany>

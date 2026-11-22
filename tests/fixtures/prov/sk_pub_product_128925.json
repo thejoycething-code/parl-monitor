@@ -1,0 +1,63 @@
+{
+ "productId": 128925,
+ "name": "Bill 49 - The Income Tax Amendment Act, 2026",
+ "nameFrench": null,
+ "shortDescriptionEnglish": "<p>BILL&nbsp;No. 49 of 2026 An Act to amend The Income Tax Act, 2000</p>",
+ "shortDescriptionFrench": null,
+ "longDescriptionEnglish": null,
+ "longDescriptionFrench": null,
+ "agencyId": 47,
+ "agencyBranchId": null,
+ "productSubTypeId": 4,
+ "productSubType": {
+  "productSubTypeId": 4,
+  "productTypeId": 5,
+  "productType": {
+   "productTypeId": 5,
+   "description": "Legislation"
+  },
+  "description": "First Reading Bills",
+  "active": true
+ },
+ "productStatusType": "ACTIVE",
+ "productFormatSortType": "DESCRIPTION",
+ "productPublicationDate": "2026-06-11",
+ "activeTimestamp": "2026-06-11T19:59:07Z",
+ "inactiveTimestamp": "9999-12-31T06:00:00Z",
+ "author": null,
+ "customIdentifier": "Bill049-2026",
+ "contactAddressId": 46,
+ "productNtsMaps": [],
+ "productFormats": [
+  {
+   "productFormatId": 154709,
+   "productId": 128925,
+   "productFormatMediumType": "DIGITAL",
+   "productFormatType": "PDF",
+   "taxExemptionType": "NONE",
+   "isPrimary": true,
+   "productVersion": null,
+   "language": "English",
+   "description": null,
+   "price": 0.0,
+   "formatPublicationDate": null,
+   "activeTimestamp": "2026-06-11T19:57:11Z",
+   "inactiveTimestamp": null,
+   "pageCount": 12,
+   "digitalAttributes": {
+    "productFormatDigitalId": 82440,
+    "productFormatId": 154709,
+    "fileName": "Bill-49-2026.pdf",
+    "contentType": "application/pdf",
+    "fileSize": 159451
+   }
+  }
+ ],
+ "topics": null,
+ "productFormatCount": 1,
+ "productRelationCount": 0,
+ "productInfoCount": 0,
+ "productTopicCount": 1,
+ "productCategoriesCount": 1,
+ "popularity": 0.0
+}

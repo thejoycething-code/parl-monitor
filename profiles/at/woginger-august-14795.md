@@ -1,6 +1,6 @@
 # Wöginger August
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4B Innviertel (O)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: ÖVP (20 December 2002 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 127, “Dagegen” 58.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (389)
+
+DERIVED positions (389, from the group's vote, X5; not recorded per member): “Dafür” 247, “Dagegen” 142.
+By area (every vote): abortion: “Dafür” 10, “Dagegen” 6; assisted dying: “Dafür” 19, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 49, “Dagegen” 33; parental rights and education: “Dafür” 16, “Dagegen” 6; free speech and civil liberties: “Dafür” 14, “Dagegen” 3; religious freedom: “Dafür” 32, “Dagegen” 20; marriage and family: “Dafür” 79, “Dagegen” 65; surrogacy and embryology: “Dafür” 9, “Dagegen” 1; prostitution and trafficking: “Dafür” 8, “Dagegen” 3; organ donation: “Dafür” 5.
 
 The latest 20:
 
@@ -43,21 +58,44 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+369 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 2 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/42) | XXVIII/AAA/42 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
+| 2 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/42) | XXVIII/AAA/42 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
 | 20 Sep 2023 | [Der Turbo für die Kinderbetreuung - 4,5 Milliarden Euro bringen echte Wahlfreiheit für die Eltern.](https://www.parlament.gv.at/gegenstand/XXVII/AS/51) | XXVII/AS/51 | named on the item (Aktuelle Stunde) | marriage and family |
-| 24 Feb 2022 | [Hospiz- und Palliativfondsgesetz - HosPalFG](https://www.parlament.gv.at/gegenstand/XXVII/AA/225) | XXVII/AA/225 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
+| 24 Feb 2022 | [Hospiz- und Palliativfondsgesetz - HosPalFG (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/AA/225) | XXVII/AA/225 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
+| 9 Oct 2009 | [Kinderbetreuungsgeldgesetz, Väter-Karenzgesetz, Mutterschutzgesetz 1979, Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz, Landarb…](https://www.parlament.gv.at/gegenstand/XXIV/I/362) | XXIV/I/362 | named on the item (Ausschussbericht) | marriage and family |
 
-## Committees and groups (12)
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Mar 2015 | [das Kinderbetreuungsgeldkonto (SPÖ)](https://www.parlament.gv.at/gegenstand/XXV/M/92) | XXV/M/92 | named on the item (Mündliche Anfrage) | marriage and family |
+
+## Committees and groups (13)
 
 - **Committees:** **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Arbeit und Soziales (Mitglied, since 26 February 2025); Ausschuss für Arbeit und Soziales (Obmannstellvertreter, since 9 September 2026); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Geschäftsordnungsausschuss (Obmann, since 24 October 2024); Hauptausschuss (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Obmannstellvertreter, since 24 October 2024); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Mitglied, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Deutschland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖAAB | Bundesobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖAAB Bezirksleitung Schärding | Bezirksobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP | Mitglied Bundesparteivorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Bezirksleitung Schärding | Bezirksparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Oberösterreich | Mitglied Landesparteivorstand (bis 24.04.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP-Oberösterreich | Landesparteiobmann-Stellvertreter (bis 24.04.2026) | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # VARGAS SOLER JUAN CARLOS
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOLIVAR - ANTIOQUIA
@@ -11,6 +11,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 16 Sep 2025 | REFORMA A INJURIAS Y CALUMNIAS | camara/2025/346 | author | free speech and civil liberties |
+
+## Committees and groups (5)
+
+- **Committees:** Comisión de Paz y Posconflicto (Vicepresidente); Comisión Legal de Cuentas (Integrante); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Quinta (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

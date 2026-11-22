@@ -58,13 +58,14 @@ TAXONOMY = os.path.join(ROOT, "config", "taxonomy-de.yaml")
 
 # Kept in one place so the edition, the DM and any later surface cannot
 # drift: the version the note names must be the version the file carries.
-TAXONOMY_VERSION = "v0.6"
+TAXONOMY_VERSION = "v0.7"
 
 # Who has checked the taxonomy. One string, shared by the edition, the DM and
 # the canvas lead, because the DM is the surface most likely to be forwarded
 # on its own.
-TAXONOMY_STATUS = ("signed off by Christopher on 29 September 2026; the "
-                   "German team may still refine it")
+TAXONOMY_STATUS = ("signed off by Christopher on 29 September 2026 and "
+                   "read as German by Claude at his instruction on 28 "
+                   "October 2026; the German team may still refine it")
 
 HONESTY = (
     "> **How to read the areas.** Every area on this page comes from "
@@ -265,8 +266,48 @@ def ours(conn, table, datecol, limit=None):
         if "no such table" not in str(exc):
             raise
         return []
+    got = watched(conn, table)
+    if got:
+        rows = sorted(list(rows) + got, reverse=True,
+                      key=lambda r: (99 if r["triage_score"] is None else r["triage_score"],
+                                     r[datecol] or ""))
     rows = reviewed(table, rows)
     return rows[:limit] if limit else rows
+
+
+WATCH_KEYS = {"de_vorgaenge": "vorgang_id", "de_divisions": "vote_id"}
+
+
+def watched(conn, table, wl=None):
+    """Watched rows the store gave no area (config/watchlist-de.yaml, keyed
+    by DIP Vorgang id and poll id, seeded 28 October 2026), as dicts carrying
+    the entry's areas, so a watched bill whose title no German term matches
+    still reaches the edition. Rows with areas of their own come through
+    ours() already, with those areas."""
+    col = WATCH_KEYS.get(table)
+    if col is None:
+        return []
+    if wl is None:
+        from src import latam
+        wl = latam.watchlist("de")
+    if not wl:
+        return []
+    keys = list(wl)
+    sql = ("SELECT * FROM {0} WHERE (areas IS NULL OR areas = '[]') AND {1} AND "
+           "CAST({2} AS TEXT) IN ({3})".format(table, degate.SHOWN_SQL, col,
+                                               ",".join("?" * len(keys))))
+    try:
+        found = conn.execute(sql, keys).fetchall()
+    except sqlite3.OperationalError as exc:
+        if "no such table" not in str(exc):
+            raise
+        return []
+    out = []
+    for r in found:
+        areas = sorted({int(a) for a in (wl[str(r[col])].get("areas") or [])})
+        if areas:
+            out.append(dict(r, areas=json.dumps(areas)))
+    return out
 
 
 def fraktion_split(conn, vote_id):
@@ -310,14 +351,19 @@ def divisions(conn, bundestag=True):
     """
     test = "=" if bundestag else "!="
     try:
-        return reviewed("de_divisions", conn.execute(
+        rows = conn.execute(
             "SELECT * FROM de_divisions WHERE parliament {0} ? AND areas "
             "IS NOT NULL AND areas != '[]' AND {1} ORDER BY date DESC".format(
-                test, degate.SHOWN_SQL), (BUNDESTAG,)).fetchall())
+                test, degate.SHOWN_SQL), (BUNDESTAG,)).fetchall()
     except sqlite3.OperationalError as exc:
         if "no such table" not in str(exc):
             raise           # see ours(): a swallowed query bug reads as calm
         return []
+    got = [r for r in watched(conn, "de_divisions")
+           if (str(r["parliament"]) == BUNDESTAG) == bundestag]
+    if got:
+        rows = sorted(list(rows) + got, key=lambda r: r["date"] or "", reverse=True)
+    return reviewed("de_divisions", rows)
 
 
 # WHERE A VORGANG HAS GOT TO, and therefore whether it is still worth a
@@ -492,6 +538,22 @@ MOVEMENT_NOTE = (
     "stood still.*")
 
 
+def _answer_line(conn, vorgang_id):
+    """The Bundesregierung's answer to a question, as one line: who answered,
+    when, and the answer's key sentence verbatim (src/pq_answers.py,
+    tools/pq_answers.py --cc de); '-' while nothing is stored."""
+    from src import pq_answers
+    try:
+        r = conn.execute("SELECT * FROM pq_answers WHERE cc='de' AND question_key=?",
+                         (str(vorgang_id),)).fetchone()
+    except sqlite3.Error:                               # a store before pq_answers
+        return "-"
+    if r is None:
+        return "-"
+    cols = [d[0] for d in conn.execute("SELECT * FROM pq_answers LIMIT 0").description]
+    return oneline(pq_answers.edition_line(dict(zip(cols, r)))).replace("|", "/")
+
+
 def of_type(rows, types):
     return [r for r in rows if (r["vorgangstyp"] or "") in types]
 
@@ -546,7 +608,11 @@ def band(closes, today):
 
 
 def petitions(conn, today):
-    """Open for co-signature, on our ground, closing soonest first."""
+    """Open for co-signature, on our ground, closing soonest first.
+
+    The petitions the committee has DECIDED (de_petition_decisions, #544)
+    are not in the edition: they are the staff site's petitions page
+    (src/country_pages.py), and tools/de_triage.py exempts them."""
     if not SHOW_PETITIONS:
         return []
     try:
@@ -783,8 +849,14 @@ def render_edition(conn, today, review=None, draft_until=None, write=True):
     if not write:
         return text
     path = os.path.join(ROOT, "editions", "de-monitor-{0}.md".format(today))
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(text)
+    # Never a rewrite that goes backwards (19 October 2026): the edition of
+    # 18 October, built by GitHub's backup weekly from a fresh agenda run whose
+    # store then failed to publish, was re-rendered on the Monday by the Mini's
+    # session judge from a store without that run, and its tables went blank.
+    # An edition built from a newer agenda run than this store holds stands
+    # (src/monitor_countdown.stale_rewrite); the job logs a [gap].
+    from src import monitor_countdown as mc
+    mc.write_guarded(conn, "de", path, text)
     return path
 
 
@@ -945,40 +1017,87 @@ def countdown(conn, today, vgs=None):
             "board_next": board_next, "inherited": inherited}
 
 
-def key_questions(vgs, today, limit=6):
-    """Kleine and Große Anfragen on our ground dated in the last three weeks,
-    scored 2 or 3 by the judge (unscored: tier 1 counts 2), one Fraktion's
-    questions of one day on one area as one row, best first; as
-    src/country_countdown.render_key_questions reads them."""
+ANSWERED_QUESTION_TYPES = KEY_QUESTION_TYPES + ("Schriftliche Frage", "Mündliche Frage")
+
+
+def stored_answers(conn):
+    """{vorgang id: pq_answers row} for the Bundestag's questions whose answer
+    src/pq_answers_de.py has read from DIP; {} when the store has none."""
+    if conn is None:
+        return {}
+    try:
+        rows = conn.execute("SELECT question_key, status, answered, due, ministry, answered_by, asker, "
+                            "key_line, url FROM pq_answers WHERE cc='de'").fetchall()
+    except Exception:                                   # noqa: BLE001 - pre-migration store
+        return {}
+    return {str(r["question_key"]): dict(r) for r in rows}
+
+
+def key_questions(vgs, today, limit=6, conn=None):
+    """Key questions, as the UK's (src/countdown.key_questions): the questions
+    on our ground the Federal Government ANSWERED in the last three weeks, and
+    the Kleine and Große Anfragen dated in them, scored 2 or 3 by the judge
+    (unscored: tier 1 counts 2), one asker's questions of one day on one area
+    as one row, best first; as src/country_countdown.render_key_questions
+    reads them. With `conn`, a row's why is the session judge's two-sentence
+    line where written (src/country_whylines.py, 19 October 2026).
+
+    THE ANSWERS (23 October 2026: Chris, 'Do whatever else is possible for
+    parity'). The 441 answers src/pq_answers_de.py has read from DIP (the
+    Antwort Drucksache of a Kleine or Große Anfrage, a Schriftliche Frage's
+    block in the week's collected Drucksache, a Mündliche Frage's turn in the
+    Plenarprotokoll) now reach the block: a Schriftliche or Mündliche Frage
+    answered in the window is a row, dated by its answer, under the member
+    who asked, and every row carries the answering ministry and the answer's
+    key line, one sentence verbatim (never the answer: CLAUDE.md)."""
     since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=21)).isoformat()
+    answers = stored_answers(conn)
     picked = []
     for r in vgs:
-        if (r["vorgangstyp"] or "") not in KEY_QUESTION_TYPES or hidden_only(r):
+        typ = (r["vorgangstyp"] or "")
+        if typ not in ANSWERED_QUESTION_TYPES or hidden_only(r):
             continue
+        a = answers.get(str(r["vorgang_id"]))
+        got = a if a and a["status"] in ("answered", "partial") and a["answered"] else None
         d = str(r["datum"] or "")[:10]
-        if not d or d < since or d > today:
+        if got and since <= got["answered"][:10] <= today:
+            d = got["answered"][:10]
+        elif typ not in KEY_QUESTION_TYPES or not d or d < since or d > today:
             continue
         s = _score(r)
         s = s if s is not None else (2 if r["tier"] == 1 else 1)
         if s >= 2:
-            picked.append((s, d, r))
+            picked.append((s, d, r, a))
     clusters, index = [], {}
-    for s, d, r in sorted(picked, key=lambda x: (-x[0], x[1])):
-        asker = oneline(r["initiative"] or "")
+    for s, d, r, a in sorted(picked, key=lambda x: (-x[0], x[1])):
+        asker = oneline(r["initiative"] or "") or oneline((a or {}).get("asker") or "")
         area = (visible_areas(r) or [0])[0]
         k = (asker.lower() or str(r["vorgang_id"]), d, area)
         c = index.get(k)
         if c is None:
+            answered = "beantwortet" == (r["stand"] or "").strip().lower() or (
+                a is not None and a["status"] in ("answered", "partial"))
             c = {"date": d, "asker": asker, "party": "", "addressee": "",
-                 "answered": "answered" if "beantwortet" == (r["stand"] or "").strip().lower() else None,
+                 "answered": "answered" if answered else None,
                  "score": s, "url": _dip(r["vorgang_id"], r["titel"]), "why": _why(r).strip() or None,
-                 "areas": visible_areas(r), "refs": [], "titles": [], "where": "BUNDESTAG"}
+                 "areas": visible_areas(r), "refs": [], "titles": [], "where": "BUNDESTAG",
+                 "answer": None}
             index[k] = c
             clusters.append(c)
+        if a is not None and (c["answer"] is None or (a.get("key_line") and not c["answer"].get("key_line"))):
+            c["answer"] = {"status": a["status"], "answered": a["answered"], "due": a["due"],
+                           "ministry": a["ministry"], "key_line": a["key_line"]}
         c["refs"].append(str(r["vorgang_id"]))
         t = _clip(oneline(r["titel"]), 160)
         if t and t not in c["titles"]:
             c["titles"].append(t)
+    if conn is not None:
+        from src import country_whylines
+        lines = country_whylines.load(conn, "de")
+        for c in clusters:
+            line = country_whylines.question_line(lines, "de", c["refs"])
+            if line:
+                c["why"], c["whyline"] = line, True
     clusters.sort(key=lambda c: c["date"] or "", reverse=True)
     clusters.sort(key=lambda c: -c["score"])
     return clusters[:limit]
@@ -1046,12 +1165,13 @@ def _render_edition(conn, today, review=None, draft_until=None):
     out += cd.render_table(further, ce.AREA_LABELS) if further else \
         ["*Nothing on our issues in the published agendas yet.*"]
     out.append("")
-    kq = key_questions(vgs, today)
+    kq = key_questions(vgs, today, conn=conn)
     block = ccd.render_key_questions(kq)
     if block:
         out.append(block.replace("several from one member on one day as one row",
-                                 "Kleine and Große Anfragen, several from one Fraktion on one day "
-                                 "as one row"))
+                                 "Kleine and Große Anfragen and the questions the Federal Government "
+                                 "answered, several from one Fraktion or member on one day as one row, "
+                                 "each with the answer's key line where DIP's answer has been read"))
     pets = take("Open for co-signature")
     if pets:
         pets[0] = pets[0].replace("## Open for co-signature", "## Petitions · open for co-signature", 1)
@@ -1061,6 +1181,18 @@ def _render_edition(conn, today, review=None, draft_until=None):
     block = ccd.render_publications(pubs, _country())
     if block:
         out.append(block)
+    # The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    # parity for the leaders): the Verordnungen on our ground in sec_leg
+    # (src/secondary_leg_sources/de.py: every Rechtsverordnung in DIP with its
+    # Bundesrat and Bundestag steps and promulgation, the ministries' drafts
+    # from gov docs), each with its procedure and status, as the other
+    # countdown editions print it (src/country_countdown.secondary_leg_block).
+    # When it prints, the older Reference table of Rechtsverordnung Vorgänge
+    # (stage words only) is left out, so nothing shows twice.
+    block = ccd.secondary_leg_block(conn, ["de"], (ws - datetime.timedelta(days=7)).isoformat(), today)
+    if block:
+        out.append(block)
+        take("Secondary legislation")
     dec = take("Decisions needed")
     if dec:
         out += dec
@@ -1097,8 +1229,10 @@ def countdown_notes(conn, today, cdn, pub_note, kq):
              "sittings), {0} row(s) on our ground to {1}{2}. The committee feed's publication "
              "dates (de_agenda) no longer make the week ahead.".format(
                  len(rows), cd.day_label(he.isoformat()),
-                 "; agenda read {0}".format(cd.day_label(run[0])) if run else
+                 "; agenda read {0} (agenda run {1})".format(cd.day_label(run[0]), run[0]) if run else
                  "; no agenda run is stored yet, so the tables hold only petition deadlines")]
+    if run and run[5]:
+        notes.append("The agenda's own state: {0}.".format(oneline(run[5]).rstrip(".")))
     if cdn["missing"]:
         notes.append("Sitting days: no published calendar read for {0}, so the line leaves it out."
                      .format(" or ".join(cdn["missing"])))
@@ -1106,6 +1240,8 @@ def countdown_notes(conn, today, cdn, pub_note, kq):
         notes.append("The Landtage's forward agendas: not collected yet (regional_agenda).")
     if pub_note:
         notes.append(pub_note)
+    from src import secondary_leg
+    notes += secondary_leg.coverage_lines(conn, "de")      # 23 October 2026: Chris, parity for the leaders
     if cdn["gone"]:
         from src import country_edition as ce
         notes.append("Left out of the tables: {0}.".format(ce.dropped_text(cdn["gone"])))
@@ -1115,8 +1251,8 @@ def countdown_notes(conn, today, cdn, pub_note, kq):
                  "row itself); a row with no score shows on its tier and is never a big date."
                  .format(judged, len(rows), cdn["inherited"]))
     if not kq:
-        notes.append("Key questions: no Kleine or Große Anfrage on our ground scored 2 or 3 (or "
-                     "tier 1 while unread) in the last three weeks.")
+        notes.append("Key questions: no Kleine or Große Anfrage, and no question answered, on our "
+                     "ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.")
     return notes
 
 
@@ -1334,16 +1470,17 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
                      "below; the rest are counted by type.*")
         lines.append("")
         if top_qs:
-            lines.append("| Question | Type | Areas | Stage | Why it matters |")
-            lines.append("|---|---|---|---|---|")
+            lines.append("| Question | Type | Areas | Stage | Why it matters | Answer |")
+            lines.append("|---|---|---|---|---|---|")
             for r in top_qs[:12]:
-                lines.append("| [{0}]({1}) | {2} | {3} | {4} | {5} |".format(
+                lines.append("| [{0}]({1}) | {2} | {3} | {4} | {5} | {6} |".format(
                     oneline(r["titel"] or "?").replace("|", "/"),
                     _dip(r["vorgang_id"], r["titel"]),
                     (r["vorgangstyp"] or "?").replace("|", "/"),
                     _areas(r, names) or "?",
                     (r["stand"] or "?").replace("|", "/"),
-                    _why(r).strip().replace("|", "/") or "-"))
+                    _why(r).strip().replace("|", "/") or "-",
+                    _answer_line(conn, r["vorgang_id"])))
             lines.append("")
             if len(top_qs) > 12:
                 lines.append("_...and {0} more scored 3._".format(
@@ -1593,6 +1730,11 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
 
     # --- Who spoke, on our issues ---
     sp, (protos, first_read, last_read) = speeches(conn, today)
+    # The session judge's English line on what each member argued (the 5CA
+    # card's line, src/country_whylines.py, 19 October 2026), in place of the
+    # German excerpt where written.
+    from src import country_whylines
+    said = country_whylines.load(conn, "de")
     lines.append("## Parliamentarians on our issues ({0})".format(len(sp)))
     lines.append("")
     if sp:
@@ -1611,7 +1753,8 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
                 r["date"] or "?", who.replace("|", "/"),
                 (r["party"] or "-").replace("|", "/"),
                 _areas(r, names) or "?",
-                " ".join((r["excerpt"] or "-").split())[:190].replace("|", "/")))
+                (said.get(country_whylines.item_key("de", "speech", r["speech_id"]))
+                 or " ".join((r["excerpt"] or "-").split())[:190]).replace("|", "/")))
         lines.append("")
         if len(sp) > 20:
             lines.append("_...and {0} more in the window._".format(len(sp) - 20))

@@ -58,6 +58,9 @@ jobs:
       # the right thing to act on.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -72,7 +75,12 @@ jobs:
         # One tar per day folder, only the folders whose content moved.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        # The evidence stance scoring reads across day folders
+        # (src/stance.build_text_map): questions, Hansard and EDMs.
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos --feeds pq_,hansard_,edm_
       - name: Write secrets file
         run: |
           cat > config/secrets.yaml <<EOF

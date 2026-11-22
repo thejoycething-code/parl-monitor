@@ -61,6 +61,12 @@ watches:
   source: bill
   bill: 4254
   min_speakers: 8
+- date: '2026-10-21'
+  house: Commons
+  term: Child-like Sexual Abuse Dolls (Offences) Bill
+  area: 6
+  note: 'auto: Debate; Child-like Sexual Abuse Dolls (Offences) Bill'
+  source: auto
 - date: '2026-10-22'
   house: Commons
   term: Immigration and Asylum Bill
@@ -83,6 +89,18 @@ watches:
   source: bill
   bill: 4254
   min_speakers: 8
+- date: '2026-10-27'
+  house: Lords
+  term: Courts and Tribunals Bill - second reading
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
+- date: '2026-10-28'
+  house: Lords
+  term: 'Border Security, Asylum and Immigration Act 2025 (Specified '
+  area: 11
+  note: 'auto: Orders and regulations; border security; immigration'
+  source: auto
 - date: '2026-10-28'
   house: Lords
   term: Health Bill
@@ -99,6 +117,25 @@ watches:
   source: bill
   bill: 4254
   min_speakers: 8
+- date: '2026-10-29'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-10-29'
+  house: Lords
+  term: 'Online Safety Act 2023: Platform Categorisation'
+  area: 7
+  note: 'same-day: 9 speakers by the net; Online Safety Act; online safety'
+  source: same-day
+  min_speakers: 8
+- date: '2026-11-02'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
 - date: '2026-11-03'
   house: Commons
   term: Immigration and Asylum Bill
@@ -123,6 +160,18 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-10'
+  house: Lords
+  term: Courts and Tribunals Bill – committee stage (day one) - part
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
+- date: '2026-11-10'
+  house: Lords
+  term: Tobacco and Vapes Act 2026 (Display of Tobacco Products) (Co
+  area: 7
+  note: 'auto: Orders and regulations; age verification'
+  source: auto
 - date: '2026-11-11'
   house: Lords
   term: Health Bill
@@ -131,6 +180,37 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-12'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-16'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-16'
+  house: Lords
+  term: Courts and Tribunals Bill - committee stage (day 2)
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
+- date: '2026-11-17'
+  house: Commons
+  term: Immigration and Asylum Bill
+  area: 11
+  note: 'Immigration and Asylum Bill: Report stage (bill 4254)'
+  source: bill
+  bill: 4254
+- date: '2026-11-17'
+  house: Commons
+  term: 'Immigration and Asylum Bill: Remaining stages'
+  area: 11
+  note: 'auto: Legislation; Immigration and Asylum Bill; immigration'
+  source: auto
 - date: '2026-11-17'
   house: Lords
   term: Health Bill
@@ -139,6 +219,18 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-19'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-20'
+  house: Lords
+  term: Complications from Abortions (Annual Report) Bill - second r
+  area: 1
+  note: 'auto: Legislation; abortions'
+  source: auto
 - date: '2026-11-23'
   house: Lords
   term: Health Bill
@@ -155,3 +247,9 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-26'
+  house: Commons
+  term: Islamophobia Awareness Month
+  area: 7
+  note: 'auto: Westminster Hall debate; Islamophobia'
+  source: auto

@@ -343,8 +343,12 @@ channel that matters most to CitizenGO.
 
 ### Not available
 
-- **Staenderat positions before spring 2022** in machine-readable form (only
-  the Amtliches Bulletin protocols, from 2014, as PDF).
+- **Staenderat positions before spring 2014** (the council voted by show of
+  hands). From spring 2014 to winter 2021 the name-list votes are read from
+  the Bulletin's PDF protocols since 13 November 2026 (src/ch_sr_bulletin.py,
+  tests/fixtures/ch/sr_bulletin/PROBE.md): about 1,800 votes, the final
+  votes, votes on the whole, spending-brake votes and votes on request; the
+  other ~2,300 have totals only and are not stored.
 - **Petitions to Parliament** exist only as businesses (153 in the 52nd
   legislature, type "Pet."); there is no e-petition site with signature
   counts.
@@ -559,3 +563,30 @@ Examples:
 - "Konversionsmassnahmen: Bundesrat offen für gesetzliche Regelung auf Bundesebene", `press_release`, Der Schweizerische Bundesrat, 2 September 2026 (areas 4, 5).
 - "Individualbesteuerung tritt 2032 in Kraft", `press_release`, Der Schweizerische Bundesrat, 19 August 2026 (area 9).
 - Mirrored, off our ground: "Änderung der Verordnung über die Schweizerische Nationalbibliothek (Dépôt légal numérique)", `regulation_draft`, Bundesverwaltung, closed 12 October 2026.
+
+## Committees: the committees' published decisions (29 October 2026, branch `ch-committee-releases`)
+
+Committee meetings stay confidential (Art. 47 ParlG): no agenda, minutes or
+evidence. What each committee publishes after a meeting is a press release
+with its decisions (`/press-releases/Pages/mm-<committee>-<n|s>-<date>.aspx`).
+`tools/ch_committee_releases.py` reads them in German into
+`ch_committee_releases` / `ch_committee_decisions` (one decision per section,
+or per business where a section cites several), classified per passage with
+taxonomy-atch (IVG masked, #104) plus watchlist-ch; a step of the Swiss
+weekly, at most ten minutes. Found through parlament.ch's sitemap (recent
+releases only), the links between releases, and, for the backfill to
+December 2023, the Internet Archive's CDX index of the folder (discovery
+only, approved by Chris on 29 October 2026: "Yes it can"; the site's own news search runs through /_vti_bin/, which robots.txt
+disallows). `/ch/committees.html`: a card per business on our issues, each
+meeting's decision a line linked to its release, and the committees with
+their seats (mi_groups). Partial by nature: decisions only, as the
+committee words them.
+
+## Constituencies (29 October 2026)
+
+`/ch/constituencies.html` and a page per canton (`/ch/constituencies/<cd>.html`), the UK's Constituencies page for the federal edition, built like Brazil's (#536): the canton is the constituency, the Nationalrat is elected there by list PR (the six one-seat cantons by plurality), so each canton's record is seats and party strength per party at each election, the members elected, and the Ständerat's races.
+
+- **Results** (`tools/pull_ch_seat_results.py`, `src/ch_seat_results.py`): five BFS files on `dam-api.bfs.admin.ch` (robots.txt 404), listed by opendata.swiss's BFS datasets: the Nationalrat time series by canton and party 1991-2023 (asset 28845369), the 2023 candidates (28845350, 103 MB, only the 200 elected kept, never birth date, profession, residence or sex), the Ständerat's two 2023 rounds (28845370, 30010704) and the party names (28845355). All under opendata.swiss `terms_by` (open use, the source named). Each is read once (about a minute, measured on the Mini), then re-stamped weekly; Data health watches `ch_seat_events`.
+- **Not used**: `ogd-static.voteinfo-app.ch` (robots.txt answered 403); the 2019 candidate and Ständerat files (`terms_by_ask`: commercial use needs permission). 2019 is on the pages through the time series (seats and shares).
+- **Boundaries**: swisstopo swissBOUNDARIES3D 2026-01, the canton layer, by `tools/fetch_boundaries.py --ch` (LV95 simplified in metres, then swisstopo's approximate formulas to WGS84; 109 KB). Free geodata, © swisstopo. Moutier is in Jura on the 2026 map; it voted in Bern in 2023.
+- **2027**: the election of 24 October 2027 will be new BFS assets; add them to `src/ch_seat_results.FILES`.

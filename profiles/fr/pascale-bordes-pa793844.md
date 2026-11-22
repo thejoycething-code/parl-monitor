@@ -1,6 +1,6 @@
 # Pascale Bordes
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -14,24 +14,34 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to 13 April 2026).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (226)
+## Votes on our ground (264)
 
-Recorded positions (226): “pour” 146, “contre” 68, “abstention” 12.
-By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 141, “contre” 34, “abstention” 11; sex-based rights: “abstention” 1, “pour” 1; marriage and family: “contre” 33, “pour” 2.
+Recorded positions (264): “pour” 166, “contre” 81, “abstention” 17.
+By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 2; assisted dying: “pour” 150, “contre” 40, “abstention” 13; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; marriage and family: “contre” 36, “pour” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 245 vote(s): with their party's majority 242, against it 3.
+With us or against us, on the 141 recorded vote(s) with a verdict: with us 135, against us 6 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 18 Dec 2025 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4839) · their vote meant: to pass, as a whole, the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law (read by the free session judge) | abortion, tier 1 |
-| 18 Dec 2025 | contre | RN (at the vote) | [l'article 2 de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4838) · their vote meant: to reject article 2 of that bill, leaving it out of the text (read by the free session judge) | abortion, tier 1 |
-| 18 Dec 2025 | pour | RN (at the vote) | [l'article premier de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la légis…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4837) · their vote meant: adopting article 1 of the bill recognising the harm suffered by people convicted under the abortion laws, and by all women, before the 1975 law legalising abortion (read by the free session judge) | abortion, tier 1 |
+| 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 18 Dec 2025 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4839) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass, as a whole, the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law (read by the free session judge) | abortion, tier 1 |
+| 18 Dec 2025 | contre | RN (at the vote) | [l'article 2 de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4838) · **with us** (confirmed reading) · their vote meant: to reject article 2 of that bill, leaving it out of the text (read by the free session judge) | abortion, tier 1 |
+| 18 Dec 2025 | pour | RN (at the vote) | [l'article premier de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la légis…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4837) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: adopting article 1 of the bill recognising the harm suffered by people convicted under the abortion laws, and by all women, before the 1975 law legalising abortion (read by the free session judge) | abortion, tier 1 |
 | 26 Jun 2025 | pour | RN (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | RN (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2741) | marriage and family, tier 2 |
@@ -48,7 +58,7 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 195 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2730) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 194 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2729) | marriage and family, tier 2 |
 
-206 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+244 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

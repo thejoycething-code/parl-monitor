@@ -1,0 +1,2294 @@
+{
+ "members": {
+  "senado/100": {
+   "name": "Eliana Rina Acosta Quispe",
+   "route": "camara-de-senadores",
+   "file": "16502a7500ccd367.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0802757-b4f8-47d8-82db-819079cae7c2_1764722763.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 6007,
+   "sitting": true
+  },
+  "senado/101": {
+   "name": "Marcelino Flores Ordoñez",
+   "route": "camara-de-senadores",
+   "file": "b89d7fb15250621c.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a080280d-3ac3-4232-9a79-4a8e543f700f_1764722882.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5186,
+   "sitting": true
+  },
+  "senado/102": {
+   "name": "José Manuel Ormachea Mendieta",
+   "route": "camara-de-senadores",
+   "file": "9107f73fb453ede7.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a08028a1-0132-429a-b6db-b2b993f1da17_1764722978.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4666,
+   "sitting": true
+  },
+  "senado/103": {
+   "name": "Claudia Mallon Vargas",
+   "route": "camara-de-senadores",
+   "file": "abae9780a298828e.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0802aab-22b3-4b1b-b78c-06ad8d9c34c8_1764723321.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 6147,
+   "sitting": true
+  },
+  "senado/104": {
+   "name": "Abdon Porcel Arancibia",
+   "route": "camara-de-senadores",
+   "file": "fbbc6ec771c2f6e9.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0802b77-383c-43a0-86b6-2034d9d08627_1764723454.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4827,
+   "sitting": true
+  },
+  "senado/105": {
+   "name": "José Sánchez Aguilar",
+   "route": "camara-de-senadores",
+   "file": "94fe38fa722a7cb0.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0802c09-7f44-488d-a895-1db603ebcbd3_1764723550.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5099,
+   "sitting": true
+  },
+  "senado/106": {
+   "name": "Cintia Monica Puerta Campos",
+   "route": "camara-de-senadores",
+   "file": "68affb46a9431d8f.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a136f8e6-0c79-4850-b886-51646393f0ad_1772574761.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4643,
+   "sitting": true
+  },
+  "senado/107": {
+   "name": "Nicanor Gonzalo Cochi Condori",
+   "route": "camara-de-senadores",
+   "file": "dab45a0cb8be8578.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0802d47-81b6-4d59-9d34-c83654e30851_1764723759.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5193,
+   "sitting": true
+  },
+  "senado/108": {
+   "name": "Hugo Marcelo Cortez Calvimontes",
+   "route": "camara-de-senadores",
+   "file": "87ba4ebc8883b4eb.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a08037be-5156-40fd-afd2-3062ba859278_1764725514.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5504,
+   "sitting": true
+  },
+  "senado/109": {
+   "name": "Leonardo Roca Eguez",
+   "route": "camara-de-senadores",
+   "file": "985c9e70c2915ebb.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0812cb7-c456-4e1d-a613-02f1f405ef23_1764766614.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4618,
+   "sitting": true
+  },
+  "senado/110": {
+   "name": "Branko Goran Marinkovic Jovicevic",
+   "route": "camara-de-senadores",
+   "file": "14bba4c588a5d435.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a288394c-6a29-4bcc-a6b8-241839e09f95_1787059605.jpeg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4023,
+   "sitting": true
+  },
+  "senado/111": {
+   "name": "Hugo Marcelo Cortrez Calvimontes",
+   "route": "camara-de-senadores",
+   "file": "4dd5573b4cca989f.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c33a0-d36b-47e8-aca3-814e591dd6d4_1772112168.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4523,
+   "sitting": true
+  },
+  "senado/112": {
+   "name": "Jesus Humberto Suarez Eguez",
+   "route": "camara-de-senadores",
+   "file": "70c8b696c2f88a3a.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c40e3-662f-4b3e-80b7-02b03d7b63bc_1772114392.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3418,
+   "sitting": true
+  },
+  "senado/113": {
+   "name": "Manfred Leo Perez Hassenteufel",
+   "route": "camara-de-senadores",
+   "file": "bc75d0085aec84f8.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c6761-fb13-4967-a671-6f31edcdc95c_1772120851.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3332,
+   "sitting": true
+  },
+  "senado/114": {
+   "name": "Roxana Mamani Colquehuanca",
+   "route": "camara-de-senadores",
+   "file": "44790a0e49767a86.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c6849-b909-403a-83d6-3b4f864116b7_1772121002.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4279,
+   "sitting": true
+  },
+  "senado/115": {
+   "name": "Lorgio Fernando Pareja Saucedo",
+   "route": "camara-de-senadores",
+   "file": "56362e7e165558e6.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c6981-a122-4626-9a41-51f406d1773d_1772121207.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4500,
+   "sitting": true
+  },
+  "senado/116": {
+   "name": "Villma Colque Camacho",
+   "route": "camara-de-senadores",
+   "file": "7ff7ba82c360dccf.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c6b23-c4a4-4855-b157-498f3f6aed35_1772121481.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4854,
+   "sitting": true
+  },
+  "senado/117": {
+   "name": "Aldo Sergio Villegas Mora",
+   "route": "camara-de-senadores",
+   "file": "8a6843763dd7a863.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c6bff-d36f-4a11-b939-741ad5e22607_1772121625.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3267,
+   "sitting": true
+  },
+  "senado/118": {
+   "name": "Lenny Mayra Ayala Justiniano",
+   "route": "camara-de-senadores",
+   "file": "5c5ebdec36e8e9ff.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c6d51-8f85-453a-b8f2-60e10d64ed22_1772121846.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3798,
+   "sitting": true
+  },
+  "senado/119": {
+   "name": "Richard Espada Ugarte",
+   "route": "camara-de-senadores",
+   "file": "c2f935b6acd60d2f.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7025-dc80-4a8b-8055-f696b8940bf2_1772122321.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3856,
+   "sitting": true
+  },
+  "senado/120": {
+   "name": "Ilse Fátima Davila Arancibia",
+   "route": "camara-de-senadores",
+   "file": "d619b596d235cd12.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7271-ea90-418f-b61a-8c711e1b3ecf_1772122707.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5080,
+   "sitting": true
+  },
+  "senado/121": {
+   "name": "Reina Isabel Pallares Morales",
+   "route": "camara-de-senadores",
+   "file": "2a5ff03eff0edde2.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7368-1776-414d-8cbe-920ac2e0d69e_1772122868.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4424,
+   "sitting": true
+  },
+  "senado/122": {
+   "name": "Edwin López Quiroga",
+   "route": "camara-de-senadores",
+   "file": "90699617518bd330.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c74b9-adc4-4657-96be-ad80fe4970a8_1772123089.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4372,
+   "sitting": true
+  },
+  "senado/123": {
+   "name": "Claudia Cardenas Velásquez",
+   "route": "camara-de-senadores",
+   "file": "fd930e9c0be8e9b0.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c75e5-81ba-4172-98d8-f6154a6f72f8_1772123286.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3500,
+   "sitting": true
+  },
+  "senado/124": {
+   "name": "Freddy Rioja Melgar",
+   "route": "camara-de-senadores",
+   "file": "4534ce67a9e145c4.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c76df-6f70-4cb3-bd4b-4ba842bdf528_1772123449.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3562,
+   "sitting": true
+  },
+  "senado/125": {
+   "name": "Marcelo Matias Cardona Ibañez",
+   "route": "camara-de-senadores",
+   "file": "d79858c65c015027.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c77c5-c88d-404f-94fd-2812b0a71fc5_1772123600.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4456,
+   "sitting": true
+  },
+  "senado/126": {
+   "name": "Carolina Giese Urresti",
+   "route": "camara-de-senadores",
+   "file": "fa0064a9ff780df9.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c788a-6d9f-4d6b-bed5-91c040d47856_1772123729.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3923,
+   "sitting": true
+  },
+  "senado/127": {
+   "name": "Apolinar Rivera Muñoz",
+   "route": "camara-de-senadores",
+   "file": "0e9a0f849869ec7c.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c79d9-c102-4ab7-88a3-8424bf0ccf5c_1772123949.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3382,
+   "sitting": true
+  },
+  "senado/128": {
+   "name": "Mabel Giordano Sonnenschein",
+   "route": "camara-de-senadores",
+   "file": "01d3a0b769bae406.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7aaa-eb9a-4456-a2f5-262d03e53ca4_1772124086.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3754,
+   "sitting": true
+  },
+  "senado/129": {
+   "name": "Marco Antonio Segovia Vargas",
+   "route": "camara-de-senadores",
+   "file": "655cf58a312428bc.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7bde-c684-484f-a981-0667ea4d777a_1772124288.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3179,
+   "sitting": true
+  },
+  "senado/130": {
+   "name": "Ramiro Mamani Ramirez",
+   "route": "camara-de-senadores",
+   "file": "3715f74d90b5f009.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7cf5-af33-4886-8bee-b611c5cd2861_1772124471.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4209,
+   "sitting": true
+  },
+  "senado/131": {
+   "name": "Susana Gabriela Ruiz Zuleta",
+   "route": "camara-de-senadores",
+   "file": "0828f9f4973dbae8.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7df6-edea-449d-a839-21097ba72eea_1772124639.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3492,
+   "sitting": true
+  },
+  "senado/132": {
+   "name": "Cinthya Inga Gutierrez Gúzman",
+   "route": "camara-de-senadores",
+   "file": "f0ed152f5093fd2c.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7ea7-2880-4acd-a518-8f1407946da9_1772124755.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3527,
+   "sitting": true
+  },
+  "senado/133": {
+   "name": "Sichard Hans Soraide Castedo",
+   "route": "camara-de-senadores",
+   "file": "14f2776673d900f7.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c7f89-7d51-4ab9-a450-702eb049b3dd_1772124903.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4902,
+   "sitting": true
+  },
+  "senado/134": {
+   "name": "Roger Mamani Coronado",
+   "route": "camara-de-senadores",
+   "file": "3252f39332e79c5f.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c8051-715d-422b-bc15-f6366b6cf14e_1772125034.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3392,
+   "sitting": true
+  },
+  "senado/135": {
+   "name": "Luzmaya Zelaya Vega",
+   "route": "camara-de-senadores",
+   "file": "d36fa080ca436022.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c8135-a653-4adf-8538-a1b3d42c80f0_1772125184.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3951,
+   "sitting": true
+  },
+  "senado/136": {
+   "name": "Marcela Guerrero Vilca",
+   "route": "camara-de-senadores",
+   "file": "063f3f49a21df600.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c81e5-2d7c-4d6f-be7f-5361a8fa76f9_1772125299.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3032,
+   "sitting": true
+  },
+  "senado/137": {
+   "name": "Nilton Condori Alanoca",
+   "route": "camara-de-senadores",
+   "file": "1b8a0b593a9058f8.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c8299-da06-4b91-98d5-8a1a415ee20f_1772125417.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4140,
+   "sitting": true
+  },
+  "senado/138": {
+   "name": "María Elena Pachacute Ticona",
+   "route": "camara-de-senadores",
+   "file": "d23bdd8866625a4f.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c8374-e099-42f1-8db5-f015f7bdbab8_1772125561.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4427,
+   "sitting": true
+  },
+  "senado/139": {
+   "name": "Rolando Vacaflor Gabriel Arana",
+   "route": "camara-de-senadores",
+   "file": "8b7558969e926f95.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c8489-da8f-4ce4-a722-60db571adb28_1772125742.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3927,
+   "sitting": true
+  },
+  "senado/140": {
+   "name": "Royer Iván Mamani García",
+   "route": "camara-de-senadores",
+   "file": "b0b192b9e129db94.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c8542-d77f-41c7-a23b-d9e0b4074dc8_1772125863.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4153,
+   "sitting": true
+  },
+  "senado/141": {
+   "name": "Jorge Antonio Quispe Flores",
+   "route": "camara-de-senadores",
+   "file": "ea9ad56e04f97246.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12c85f2-e756-4f4e-8bf3-f7d7fba5d002_1772125979.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3486,
+   "sitting": true
+  },
+  "senado/142": {
+   "name": "Kathia Natalia Miserendino Romero",
+   "route": "camara-de-senadores",
+   "file": "8c12b104b9635b7c.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12d15ea-2b30-41e7-8c73-01f5cf844282_1772150132.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3756,
+   "sitting": true
+  },
+  "senado/143": {
+   "name": "Victor Severo Quispe Santander",
+   "route": "camara-de-senadores",
+   "file": "5e8643b643558a9c.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12d176a-5186-4d97-aca0-60d3d2965c39_1772150384.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4458,
+   "sitting": true
+  },
+  "senado/144": {
+   "name": "Cesia Roca Escalante",
+   "route": "camara-de-senadores",
+   "file": "d8c1090c55dfefcf.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a12d2f5c-dfa5-4408-94bd-13d9224b13f4_1772154402.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3637,
+   "sitting": true
+  },
+  "senado/73": {
+   "name": "Carmen Soledad Chapeton Tancara",
+   "route": "camara-de-senadores",
+   "file": "101ad566698a29f4.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a06fd69f-cebc-46de-8111-835070f577e4_1764022026.jpeg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4128,
+   "sitting": true
+  },
+  "senado/74": {
+   "name": "Rosa Tatiana Añez Carrasco",
+   "route": "camara-de-senadores",
+   "file": "98f49ae76b1fadbd.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a06fde13-544a-41b7-b8e2-39d0c7596760_1764023276.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3880,
+   "sitting": true
+  },
+  "senado/75": {
+   "name": "Kathia Lisbeth Quiroga Fernández",
+   "route": "camara-de-senadores",
+   "file": "f552c9789a941cc7.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a06fdfed-53ce-4139-85f8-aede9c046521_1764023586.jpeg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4325,
+   "sitting": true
+  },
+  "senado/76": {
+   "name": "Yasmin Estivariz Villarroel",
+   "route": "camara-de-senadores",
+   "file": "56409c108e62614e.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a06fe09c-0984-4663-9c74-6ef7d933c27d_1764023701.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 6999,
+   "sitting": true
+  },
+  "senado/77": {
+   "name": "Julio Diego Romaña Galindo",
+   "route": "camara-de-senadores",
+   "file": "876d6ac925903fbe.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a06fe14f-1ba0-4629-a9b5-ff163dbc2ab0_1764023818.jpeg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4107,
+   "sitting": true
+  },
+  "senado/78": {
+   "name": "Diego Esteban Mateo Ávila Navajas",
+   "route": "camara-de-senadores",
+   "file": "72aa39ecc0088912.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a06fe1fb-160d-481a-b856-e7af58548cfb_1764023931.jpeg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4200,
+   "sitting": true
+  },
+  "senado/79": {
+   "name": "Ernesto Suarez Sattori",
+   "route": "camara-de-senadores",
+   "file": "7758d076c78e1111.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d7f80-5261-4c8a-8fe7-d7b6cdec1328_1764608704.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5306,
+   "sitting": true
+  },
+  "senado/80": {
+   "name": "Carol Carlo Duran",
+   "route": "camara-de-senadores",
+   "file": "bb04f1f27865977f.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d805e-7786-44d2-a28a-541c42a0e74c_1764608850.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5016,
+   "sitting": true
+  },
+  "senado/81": {
+   "name": "Cesar Mentasti Padilla",
+   "route": "camara-de-senadores",
+   "file": "8cb33e1d698a8e68.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d9033-fb74-493d-8a8d-095482776fa6_1764611506.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4392,
+   "sitting": true
+  },
+  "senado/82": {
+   "name": "Erick Nelson Soruco Alpire",
+   "route": "camara-de-senadores",
+   "file": "b43355f449fbe5cb.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d915d-b234-449c-9d45-3770933378e9_1764611701.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4906,
+   "sitting": true
+  },
+  "senado/83": {
+   "name": "Bertha Cartagena Sánchez",
+   "route": "camara-de-senadores",
+   "file": "fddbbe9b876dcb0d.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d922a-8725-48d9-9fc0-94b79a0d1899_1764611836.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5401,
+   "sitting": true
+  },
+  "senado/84": {
+   "name": "Daniel Antonio Ortiz Velásquez",
+   "route": "camara-de-senadores",
+   "file": "875233da22df17b7.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d9313-069f-4ca0-936c-4c29013edd1f_1764611988.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5318,
+   "sitting": true
+  },
+  "senado/85": {
+   "name": "Jose Roca Haensel",
+   "route": "camara-de-senadores",
+   "file": "bf6f163b612decf3.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d93ce-9288-4bd5-9a23-0209f558a508_1764612111.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5058,
+   "sitting": true
+  },
+  "senado/86": {
+   "name": "María Isabel Moreno Cortez",
+   "route": "camara-de-senadores",
+   "file": "e615b300d9512d7e.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d947b-e6cc-4a8f-b5c0-3f46e1969b02_1764612225.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5260,
+   "sitting": true
+  },
+  "senado/87": {
+   "name": "Leonor Rosalva Romero Gutierrez",
+   "route": "camara-de-senadores",
+   "file": "e0fe4e157b66a678.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d955d-ffc2-47b9-856d-76bd9485a546_1764612373.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5041,
+   "sitting": true
+  },
+  "senado/88": {
+   "name": "Wanda Ximena Medrano Hervas",
+   "route": "camara-de-senadores",
+   "file": "dce747a1d97e1756.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d962c-d5b6-429c-8b54-34a98a447cff_1764612508.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5666,
+   "sitting": true
+  },
+  "senado/89": {
+   "name": "Teresa Alarcon Arana",
+   "route": "camara-de-senadores",
+   "file": "652838836f556d2c.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d972d-398c-45de-8973-19c484fd3fd5_1764612676.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5862,
+   "sitting": true
+  },
+  "senado/90": {
+   "name": "Betty Canaviri Villanueva",
+   "route": "camara-de-senadores",
+   "file": "1dcba00befd5ec5b.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d9bdd-33d8-4a36-8a02-74453b13908a_1764613463.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5447,
+   "sitting": true
+  },
+  "senado/91": {
+   "name": "Ana María Crispin Choque",
+   "route": "camara-de-senadores",
+   "file": "01ae4feaa2b0ee3e.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a07d9ca3-7fc9-4523-9417-279e2fe6e66a_1764613593.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5194,
+   "sitting": true
+  },
+  "senado/92": {
+   "name": "Bertha Nurmy Gutierrez Meneses",
+   "route": "camara-de-senadores",
+   "file": "60771763cfd74702.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a2884972-7251-4a1f-a1f4-ff33f2565f76_1787062314.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5667,
+   "sitting": true
+  },
+  "senado/93": {
+   "name": "Tomasa Yarhui Jacome",
+   "route": "camara-de-senadores",
+   "file": "fd7a2b04c95094a2.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0801e15-ed81-413d-b669-972ae120b9fe_1764721210.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 6380,
+   "sitting": true
+  },
+  "senado/94": {
+   "name": "Ana Karina Velasco Añez",
+   "route": "camara-de-senadores",
+   "file": "dcb25012d530ecbc.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0801ee3-bb59-4068-bf4c-30714ce79d86_1764721344.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5413,
+   "sitting": true
+  },
+  "senado/95": {
+   "name": "Freddy Castillo Chavez",
+   "route": "camara-de-senadores",
+   "file": "bdc64425f13f73a6.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0801f72-8f21-46e1-9f48-c62fcc916f68_1764721438.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 4526,
+   "sitting": true
+  },
+  "senado/96": {
+   "name": "Wilder Veliz Armas Veliz Armas",
+   "route": "camara-de-senadores",
+   "file": "c337f719f2dbc7c5.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0801fe9-2fa6-4cf3-899f-3be63b95f6e0_1764721516.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5545,
+   "sitting": true
+  },
+  "senado/97": {
+   "name": "Judith Rosario Garcia Coca",
+   "route": "camara-de-senadores",
+   "file": "9a7b75e18820b2b5.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a2f107f4-0f94-41ed-ab8d-ecf483ae1465_1791561042.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 3675,
+   "sitting": true
+  },
+  "senado/98": {
+   "name": "María Antonieta Alcón Sánchez",
+   "route": "camara-de-senadores",
+   "file": "626db4ec080dc414.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a0802166-67a0-4076-9ac1-2b6aee07d0d8_1764721766.jpg",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5334,
+   "sitting": true
+  },
+  "senado/99": {
+   "name": "Paola Limbania López Zeballos",
+   "route": "camara-de-senadores",
+   "file": "aaeac6b503246aec.jpg",
+   "image_url": "https://apisi.senado.gob.bo/images/a08026a8-5551-4716-996f-3e88aca3a78d_1764722648.png",
+   "page_url": "https://senado.gob.bo/",
+   "fetched": "2026-10-22",
+   "bytes": 5347,
+   "sitting": true
+  }
+ },
+ "missing": {
+  "diputados/42934": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/adelia-cruz-paz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/adriana-estefania-aguirre-castellanos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/adriana-paola-jimenez-ramirez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/aida-luz-tuchani-lurici": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/aime-michel-hecker-urresti": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/alejandro-blasco-medinaceli-avila": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/alejandro-jorge-reyes-careaga": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/alejandro-julian-lopez-ramirez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/alexandra-edith-boero-gareca": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/alicia-rojas-vargas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/alvaro-bernardo-cazasola-soria-galvarro": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/amparo-teran-perez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ana-maria-quiroga-ramirez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/anahi-nayely-rocha-rodas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/anahi-ojopi-vidal": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/anais-merlin-guzman": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/andrea-alejandra-ballivian-vargas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/andres-lombardo-medina-sotomayor": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ariel-emel-checa-rodriguez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/armin-lluta-chuquimia": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/basilia-cruz-bernal": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/beatriz-sarzuri-laura": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/bernarda-miroslava-garcia-vidaurre": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/brayan-mamani-casas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/brizeida-karen-veliz-munoz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/carla-echevarria-gutierrez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/carlos-hernan-arrien-cronembold": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/carlos-hugo-idagua-flores": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/carlos-silvestre-alarcon-mondonio": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/carmen-mauricio-quispe": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/carmen-ruelas-pardo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/catherine-pinto-veneros": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/cecilia-huaynoca-guzman": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/cecilia-isabel-requena-zarate": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/christian-mendez-gutierrez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/cindy-chacon-rodriguez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/cinthia-olga-olguin-medina": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/cintya-lidia-ruiz-farfan": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/claudia-andrea-herbas-siles": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/claudia-bilbao-espinoza": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/claudia-estela-ramirez-estevez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/claudia-flores-cossio": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/clotilde-padilla-solis": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/constancio-gutierrez-catacora": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/cruzcaya-sidia-borda-mercado": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/daniel-elvis-alcala-quispe": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/daniel-fernandez-ibarra": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/daniela-cabrera-guillen": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/danitza-mejia-figueredo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/david-antonio-montano-iriarte": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/dayler-andrade-duchen": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/denisse-janine-balladares-villamor": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/diana-romero-saavedra": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/diego-alejandro-copa-ocampo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/diego-andres-branez-leanos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/diego-caseres-barron": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/dina-ie-guaguasubera": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/dionicia-maxima-chura-ticona": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/durymar-merelis-genaro": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/edgar-jose-zegarra-bernal": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/edgar-manolo-rojas-paz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/eduardo-fausto-llanos-cruz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/edwin-huiza-sandagorda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/edwin-marshel-portocarrero-ponce": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/edwin-valda-abalo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/efracy-cielo-berrios-mendez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/egidio-arce-escalera": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ela-miranda-yapovenda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/eliana-condori-tola": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/eliseo-antezana-nunez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/emilio-barrera-ramos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/erodita-apala-villca": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/estefania-gomez-morales": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/esther-salvatierra-landivar": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/estibaliz-bravo-guardia": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/eugenio-vargas-villarroel": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/evelin-mayra-pinaya-condori": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/felipe-daza-rodriguez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/felipe-ramirez-martinez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/flavia-barbery-ramos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/freddy-camacho-calizaya": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/fredy-antonio-villalobos-quenta": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/gabriel-angel-justiniano-castro": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/gabriel-corvera-sittyc": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/gabriela-apaza-cespedes": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/gabriela-pacello-guillen": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/genia-esther-sosa-segundo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/germain-caballero-vargas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/gimber-zeballos-lijeron": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/glenda-marlene-aguilera-padilla": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/grace-brithania-santelices-castro": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/guillermo-arturo-mendoza-eguino": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/guindalina-suarez-rodriguez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/gustavo-gutierrez-rivero": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/gustavo-ricardo-mangudo-soliz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/hector-alexis-cardon-campos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/helen-patricia-patino-butron": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/henrry-antonio-balderrama-candia": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/herlan-catala-campos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/herminio-fernandez-thola": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/hidelberto-marquez-marca": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/hinosencio-adalid-carbajal-miranda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/hortencia-masapaija-noza": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/huascar-mendivil-cavero": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/humberto-antonio-lopez-choque": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/iber-antonio-pino-obarrio": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ingrith-rosmery-espinoza-cuba": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/israel-merida-martinez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ivon-gabriela-justiniano-carrasco": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/jaime-aramayo-zuniga": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/jhaneline-kerdy-cortez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/jhobana-ricaldi-rodriguez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/jhony-ayala-soliz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/jorge-luis-quecano-colque": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/jose-luis-porcel-marquina": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/jose-maldonado-gemio-2": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/josias-leonardo-yujo-cuellar": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-carlos-grimaldis-pantoja": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-cruz-cuellar": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-fernando-del-granado-cosio": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-francisco-elwing-aramayo-bernal": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-jose-torres-flores": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-justo-chavez-pereira": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-pablo-quispe-miranda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juan-sandro-rodriguez-sanchez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juana-chauca-chauca": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juana-mendez-cababa": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/juancarlospomatapia": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/judith-oporto-mamani": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/julieta-bertha-jimenez-gutierrez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/julio-cesar-tuarek-carvajal-gonzales": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/karina-patricia-liebers-caceres": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/kattia-juvenila-arando-sandoval": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/kelly-andrea-velarde-arancibia": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/lenny-calderon-cossio": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/leon-colomi-mamani": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/leonardo-salguero-machicado": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/lidia-rojas-rojas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/liliana-marcela-villena-romero": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/liliana-mary-nancy-echenique-sanchez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/lily-margoth-zurita-zelada": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/lissa-amanda-claros-lora": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/litner-feliberto-butron-villanueva": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/litzie-nadir-orellana-arcienega": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/liz-betty-balhuarte-piluy": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/lorena-guiselle-gareca-mealla": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/lorena-violeta-ramirez-vega": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/lucero-celeste-justiniano-oropeza": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/luis-andres-pena-stierlin": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/luis-edgardo-chavez-vaca": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/luis-fernando-laredo-arellano": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/luis-fernando-vargas-roman": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/luis-rodrigo-fuenzalida-cardona": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/luzmila-aurora-patino-morales": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/macedonio-vargas-gabriel": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/margarita-mendoza-chavarria": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/margot-cecilia-soliz-salinas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-angelica-villena-guachalla": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-antonia-karageorge-palacios": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-elena-vildozo-eyzaguirre": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-esther-gongora-miranda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-fernanda-vargas-soruco": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-jose-soruco-chacon": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-khaline-moreno-cardenas-2": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-nel-alvarado-sevilla": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-raquel-ponce-siles": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/maria-renee-penaloza-munoz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/marina-isabel-cachambi-alvarez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/mario-bernardo-reinoso-lizarraga": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/mario-choque-cruz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/mario-lima-paz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/marlene-gonzales-coper": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/marlene-miranda-palma": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/mauricio-alejandro-taboada-ortega": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/mayra-alejandra-buitriago-alvarez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/milka-rojas-grageda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/milton-ysrael-morales-rojas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/miriam-lineth-rodriguez-vallejos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/monica-fernandez-rivero": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/nathaly-abril-chuquimia-rivas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/nathaly-tovias-claure": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/nelson-emer-rojas-condori": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/nestor-rodriguez-cespedes": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/nicole-sofia-rocha-rios": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/norma-maria-tarradelles-del-hage": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ofelia-alejandra-zurita-medrano": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/omar-antonio-muriel-vasquez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/omar-ricardo-salvatierra-arauz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/oscar-alejandro-garcia-hoyos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/oscar-ricardo-bustamante-de-la-zerda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/pablo-ernesto-avila-quaino": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/pablo-maito-moye": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/pablo-revollo-echeverria": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/pablo-roberto-barrientos-costas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/pamela-jaldin-velez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/patricia-magin-arancibia-ibanez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/paul-rivera-aguada": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/pedro-javier-vaca-novoa": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rafael-dario-lopez-mercado": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ramiro-florencio-alanoca-condori": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/raul-alfonso-parraga-melendez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/reinaldo-seas-pimentel": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rene-arebayo-corimayo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/reynaldo-sanchez-hilario": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ricardo-xavier-rada-zeballos": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/richard-nilson-lopez-martinez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/roberto-carlos-rodriguez-llanqui": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/roberto-julio-castro-salazar": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rodolfo-garcia-encinas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rodrigo-antonio-loma": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rodrigo-condori-mamani": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/roger-blanco-mustafa": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/roger-labardens-vargas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rolando-kobayashi-rojas": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rolando-santos-pacheco-chavez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/romel-mercado-zabala": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/romulo-villca-robles": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rori-terrazas-montano": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rosario-daniela-anagua-poveda": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/rosaura-perales": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ruben-horacio-calizaya-gutierrez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ruddy-javier-pantaleon-saravia": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ruth-miriam-solano-mamani": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/salma-tobias-paz": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sandra-arminda-rivero-maldonado": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sandra-hinojosa-nunez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sandra-reina-vilacahua-romano": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sandra-virginia-surco-aruquipa": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/santiago-ticona-yupari": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sealtiel-casanovas-arias": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sergio-luis-vasquez-jordan": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/shirley-vargas-paco": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/silvia-candia-espejo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/silvia-marlene-ardaya-arze": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sindy-karina-donaire-oropeza": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/sonia-sinani-callisaya": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/susana-carola-campos-elio": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/tania-bacilia-cayoja-alcon": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/veronica-lafuente-vasquez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/victor-huaranca-mamani": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/vladimir-diaz-jorge": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/walter-pinto-mollinedo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/william-marcelo-solis-valencia": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/wilson-anez-yamba": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/ximena-arispe-bernabe": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/xiomara-ramirez-gonzales": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/yahir-yesith-vincenti-camacho": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/yazmin-guizada-arteaga": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/yerez-montenegro-merida": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/yhamil-avigail-herrera-cusicanqui": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/yhaqui-quispe-ramirez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/yhercina-mendez-tarifa": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/yvis-sanez-cardo": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "diputados/zacarias-huarachi-lopez": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-23"
+   }
+  }
+ },
+ "country": "bo",
+ "routes": [
+  {
+   "route": "camara-de-senadores",
+   "chamber": "Cámara de Senadores",
+   "legislature": "2025-2030",
+   "licence_class": "unclear_used",
+   "licence": "no terms found",
+   "terms_url": "https://senado.gob.bo/",
+   "credit": "Cámara de Senadores de Bolivia (official portrait)",
+   "fetched": true,
+   "hold": null
+  },
+  {
+   "route": "camara-de-diputados",
+   "chamber": "Cámara de Diputados",
+   "legislature": "2025-2030",
+   "licence_class": "not_allowed",
+   "licence": "all rights reserved",
+   "terms_url": "https://diputados.gob.bo/",
+   "credit": "",
+   "fetched": false,
+   "hold": "all rights reserved (not allowed)"
+  },
+  {
+   "route": "camara-de-diputados-wikimedia-commons",
+   "chamber": "Cámara de Diputados (Wikimedia Commons)",
+   "legislature": "2025-2030",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
+  }
+ ]
+}

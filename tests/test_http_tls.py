@@ -24,6 +24,9 @@ class TlsContextTests(unittest.TestCase):
         ctx = http.tls_context()
         subjects = [dict(x[0] for x in c["subject"]).get("commonName") for c in ctx.get_ca_certs()]
         self.assertIn("Sectigo Public Server Authentication CA OV R36", subjects)
+        # The Azores assembly (agenda.alra.pt) serves its leaf alone (21 October 2026).
+        self.assertIn("digicert-global-g2-tls-rsa-sha256-2020-ca1.pem", names)
+        self.assertIn("DigiCert Global G2 TLS RSA SHA256 2020 CA1", subjects)
 
 
 if __name__ == "__main__":

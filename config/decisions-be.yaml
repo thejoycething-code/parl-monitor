@@ -1,0 +1,248 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the BELGIUM monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Belgian campaigner or channel get the Belgian edition, or does it stay a DM to Chris alone?"
+    about: "Chambre Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/belgium-scope.md:12 (\"delivered to Christopher alone (a Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: moniteur-eli-line
+    decision: "Does the (unsent) FPS Justice permission email for the Moniteur belge also ask for the ELI listing paths (ejustice.just.fgov.be/eli/arrete/YYYY/MM), which robots.txt disallows, and is it sent?"
+    about: "Moniteur"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send it with the ELI line" on the decisions page,
+      28 October 2026. His note: "Send it with the ELI line if it
+      hasn't gone already."
+    options:
+      - "send it with the ELI line"
+      - "send it without"
+      - "don't send; keep the gap"
+    recommended: "send it with the ELI line"
+    reason: "it is the only route to royal decrees; Logius said yes to the same kind of request on 22 October"
+    source: "docs/robots-runtime.md:721; docs/country-parity-handover.md:2437, 2444-2446; docs/belgium-scope.md:519; PR #275. PARKED by Chris on 20 October 2026 (\"Park both decisions for now. I'll return to them\", per Chris's session notes, not in the repo)"
+
+  - id: euthanasia-leave
+    decision: "Is 56/1338 (bereavement leave around planned euthanasia) settled as against us, so its final vote 56/143/5 (134-0-1) can be scored?"
+    about: "rouwverlof"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "against us, sign the vote" on the decisions page,
+      28 October 2026. His note: "A little mixed so only a - not a --"
+    options:
+      - "against us, sign the vote"
+      - "mark the vote not placeable (near-unanimous)"
+      - "with us"
+    recommended: "against us, sign the vote"
+    reason: "it treats euthanasia as a scheduled event in employment law, and a brief waits on it"
+    source: "config/be_stance.yaml:135-141, 263-290; docs/5ca-be-shortlist.md (#1)"
+
+  - id: clip-agreement
+    decision: "The Chamber has not answered the request for short credited clips: chase pri@dekamer.be, wait, or drop clips?"
+    about: "lachambre"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "wait" on the decisions page, 28 October 2026.
+    options:
+      - "chase once"
+      - "wait"
+      - "drop clips"
+    recommended: "wait"
+    reason: "social clips are \"not yet\" for every country (20 October), so nothing is blocked"
+    source: "docs/country-parity-handover.md:207-210, 1207; config/clip-sources.yaml:204-206"
+
+  - id: german-community
+    decision: "Does CitizenGO write to the German-speaking Community's parliament, which sits wholly behind a Cloudflare challenge?"
+    about: "Deutschsprachigen"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "write asking to be allowlisted" on the decisions
+      page, 28 October 2026.
+    options:
+      - "write asking to be allowlisted"
+      - "leave it as a gap"
+    recommended: "leave it as a gap"
+    reason: "it covers about 80,000 people; ask only if a campaign needs it"
+    source: "docs/belgium-regions-scope.md:44, 125-131, 242"
+
+  - id: senate-portraits
+    decision: "Do the Belgian Senate's portraits count as internal use?"
+    about: "Senaat"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "yes" on the decisions page, 28 October 2026.
+    options:
+      - "yes"
+      - "leave"
+    recommended: "leave"
+    reason: "the Senate is on no vote page"
+    source: "docs/portraits-logos-licences.md:182-183, 293-294"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Belgian (Dutch and French) term list as a native speaker, using the review pack of 20 October?"
+    about: "euthanasie"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/be.md:22-26; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: religious-symbols
+    decision: "Which side are Belgian religious-symbol bans?"
+    about: "religious symbol"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "With us, veils included (12 October, reversing 11 October's \"against us\"); 56/149, 428, 429 set with."
+    source: "docs/country-decisions-2026-10-12.md:15-16, 75-77; PR #125"
+
+  - id: scope-calls
+    decision: "What is in scope for Belgium?"
+    about: "stillborn"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Stillborn-child bills area 1 (BE3); religious symbols and laicity in (BE4); labour trafficking area 12 (BE5). No verbatim words."
+    source: "docs/country-decisions-2026-10-10.md:60-61"
+
+  - id: full-edition
+    decision: "Is Belgium a votes-only edition?"
+    about: "votes-only"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "No: the full edition; BE6's votes-only step is superseded now the terms are approved."
+    source: "docs/country-decisions-2026-10-10.md:348-349"
+
+  - id: regions-watchlist
+    decision: "Are the Belgian regional watchlists accepted?"
+    about: "regional watchlist"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-13
+    status: decided
+    decided_on: 2026-10-13
+    outcome: "\"Accept the watchlists, apply the terms after measuring\"."
+    source: "docs/belgium-regions-scope.md:152"
+
+  - id: chamber-portraits
+    decision: "Are Chamber photos used though the licence is unclear?"
+    about: "portrait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Use the photos anyway where possible\"."
+    source: "docs/portraits-logos-licences.md:185-189"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

@@ -29,16 +29,45 @@ OPEN_PHRASE = re.compile(
     re.IGNORECASE)
 SHOW_DECIDED_DAYS = 14
 
+# DRAFT LOGS (23 October 2026, Chris: "Draft the decisions logs for me"). A
+# log Claude drafted from the record for Chris to review carries a top-level
+# `draft: true` (and the header DRAFT_HEADER); an entry appended to a live
+# log for review carries its own `draft: true`. A draft is never confirmed:
+# a draft log that also says `confirmed` is refused. Draft entries may add
+# the review keys below to the schema; the country home labels them, and an
+# edition's block leaves them out (render) until Chris confirms them.
+# An entry Chris has answered carries `draft: false` and stays out of the
+# file's draft (28 October 2026: he answered every open question on the
+# decisions page; the entries Claude drafted as already decided await his
+# review, so the files stay drafts).
+DRAFT_HEADER = "# DRAFT for Chris's review"
+DRAFT_KEYS = ("options", "recommended", "reason", "source", "draft")
+
+
+def _read(path):
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as handle:
+        return yaml.safe_load(handle) or {}
+
+
+def meta(path=PATH):
+    """{"draft": bool, "drafted": "YYYY-MM-DD" or None} for a log file."""
+    cfg = _read(path)
+    return {"draft": bool(cfg.get("draft")), "drafted": _iso(cfg.get("drafted"))}
+
 
 def load(path=PATH):
-    if not os.path.exists(path):
-        return []
-    with open(path, encoding="utf-8") as handle:
-        cfg = yaml.safe_load(handle) or {}
+    cfg = _read(path)
+    file_draft = bool(cfg.get("draft"))
+    if file_draft and cfg.get("confirmed"):
+        raise ValueError("decisions log: a draft cannot also be confirmed")
     out = []
     for d in cfg.get("decisions") or []:
         if not d.get("id") or not d.get("decision"):
             raise ValueError("decisions.yaml: every entry needs an id and a decision")
+        if file_draft and d.get("draft") is not False:
+            d = dict(d, draft=True)
         out.append(d)
     return out
 
@@ -107,10 +136,26 @@ def _status(row):
     return "{0} day{1} left".format(row["days_left"], "" if row["days_left"] == 1 else "s")
 
 
+def _drafts_line(n):
+    return ("{0} draft {1} Chris's review in the decisions log (docs/decisions-review-2026-10-23.md); "
+            "not shown until confirmed.".format(n, "entry awaits" if n == 1 else "entries await"))
+
+
 def render(rows):
-    """Markdown for the block, or None when there is nothing to decide."""
+    """Markdown for the block, or None when there is nothing to decide.
+
+    Draft entries (awaiting Chris's review) are left out of the edition and
+    counted in one line, so an unconfirmed question is never presented as a
+    decision the edition is waiting on."""
+    if rows:
+        drafts = sum(1 for k in ("open", "decided") for r in rows[k] if r.get("draft"))
+        rows = dict(rows, open=[r for r in rows["open"] if not r.get("draft")],
+                    decided=[r for r in rows["decided"] if not r.get("draft")])
+    else:
+        drafts = 0
     if not rows or not (rows["open"] or rows["decided"] or rows["unlogged"]):
-        return None
+        return None if not drafts else (
+            "## Decisions needed\n\n*{0}*\n".format(_drafts_line(drafts)))
     out = ["## Decisions needed", ""]
     if rows["open"]:
         out.append("| Decision | Owner | Decide by | Status |")
@@ -123,7 +168,7 @@ def render(rows):
     if rows["decided"]:
         out.append("*Decided since last edition:*")
         for r in rows["decided"]:
-            out.append("- {0} — **{1}** ({2}{3})".format(
+            out.append("- {0}: **{1}** ({2}{3})".format(
                 r["decision"], r.get("outcome") or "decided", r["decided_on"],
                 ", " + r["owner"] if r.get("owner") else ""))
         out.append("")
@@ -132,5 +177,8 @@ def render(rows):
                    "(needs an owner and a date):*")
         for u in rows["unlogged"]:
             out.append("- {0}".format(u["title"]))
+        out.append("")
+    if drafts:
+        out.append("*{0}*".format(_drafts_line(drafts)))
         out.append("")
     return "\n".join(out)

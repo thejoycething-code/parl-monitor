@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:ar-row-8b4ce347d4-20261116@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Date: Proyecto de declaración: De preocupación ante la persecución\, censura y silenciamiento que sufre la dra. virginia aparicio\, investigadora de la estación espacial agropecuaria (eea) de balcarce
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Committee business\, comisión de asuntos constitucionales y justicia
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_ASUNTOS_CONSTITUCIONALES_Y_JUSTICIA_10824.pdf?x=315212053
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-cea571b427-20261116@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Date: Proyecto de ley: Creando la figura de cuidado permanente para niñas\, niños y adolescentes sin cuidados parentales\, con el fin de garantizar el derecho a la vida familiar
+CATEGORIES:Abortion
+DESCRIPTION:Bill stage\, comisión de asuntos constitucionales y justicia
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_ASUNTOS_CONSTITUCIONALES_Y_JUSTICIA_10824.pdf?x=315212053
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-09c9fd880e-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Proyecto de ley: Creando el programa provincial de prevención de ludopatía infantil y adolescente en entornos digitales en el territorio de la provincia
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Bill stage\, comisión de juegos de azar\, lotería y prevención de la ludopatía
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_JUEGOS_DE_AZAR,_LOTERIA_Y_PREVENCION_DE_LA_LUDOPATIA_10810.pdf?x=981121573
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-9580910b76-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Proyecto de ley: Derogación ley 14783\, estableciendo para la administración pública obligatoriedad de ocupar en una proporción no inferior al 1% de su personal a personas travestis\, transexuales y transgénero
+CATEGORIES:Sex based rights
+DESCRIPTION:Bill stage\, comisión de género y diversidad\; also on the agenda: proyecto de ley: derogación ley 15134\, estableciendo la capacitación obligatoria en la\; proyecto de ley: sustituyendo el artículo 2 de la ley 15100
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_GENERO_Y_DIVERSIDAD_10812.pdf?x=880365727
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-34d5f6a2c5-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Proyecto de declaración: De beneplácito al libro "olivia michi y el respeto"\, de paula mercogliano\, que busca la lectura guiada y compartida de adultos/as y niños/as para aportar sobre el respeto\, las diversidades
+CATEGORIES:Sex based rights
+DESCRIPTION:Committee business\, comisión de asuntos culturales
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_ASUNTOS_CULTURALES_10813.pdf?x=2049886042
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-29c0d4bf6b-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Proyecto de declaración: De beneplácito por conmemorarse un nuevo aniversario de la sanción de la ley de paridad de género
+CATEGORIES:Sex based rights\,Marriage family
+DESCRIPTION:Bill stage\, comisión de mujer\; also on the agenda: proyecto de ley: estableciendo una pensión graciable\, mensual y vitalicia\; proyecto de ley: garantizando la limpieza\, descontaminación\; proyecto de ley: modificación ley 12569 y sus modificatorias and 1 more on our issues
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_MUJER_10823.pdf?x=93163922
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-c2c7dd7238-20261120@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Date: Proyecto de declaración: De preocupación ante los alarmantes datos difundidos sobre violencia sexual infantil en la república argentina\, los cuales reflejan una grave problemática social que afecta a niños
+CATEGORIES:Sex based rights\,Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Committee business\, comisión de niñez\, adolescencia y familia
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_NINEZ,_ADOLESCENCIA_Y_FAMILIA_10819.pdf?x=1854559861
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-f50143d9b3-20261120@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Date: Proyecto de ley: Incorporando la leyenda "grooming: la prevención nos conecta"\, en las boletas emitidas por la agencia de recaudación de la provincia y en la facturación de las empresas prestadoras de servicios
+CATEGORIES:Sex based rights\,Parental rights education\,Free speech\, privacy and civil liberties\,Marriage family\,Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Bill stage\, comisión de niñez\, adolescencia y familia\; also on the agenda: proyecto de ley: instituye como el "día de acción para la protección de niños\; proyecto de ley: instituye el 28 de septiembre de cada año como el "día del acogimiento
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_NINEZ,_ADOLESCENCIA_Y_FAMILIA_10819.pdf?x=1854559861
+END:VEVENT
+END:VCALENDAR

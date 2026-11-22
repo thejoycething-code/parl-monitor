@@ -40,6 +40,17 @@ github_half() {
   local branch since run_id=
   branch=$(git rev-parse --abbrev-ref HEAD)
   since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+  # IN A COLLECT LANE (tools/mini_run.sh step 0c; 14 November 2026) the
+  # Mini holds no lock, so GitHub must not publish: it runs with stage_only,
+  # collects on a copy with change capture on and hands its change back as
+  # the artifact "half-stage", which goes into this job's stage folder; the
+  # save merges it with the lane's own under the lock. No store pull here:
+  # the lane's copy must stay the one its capture began on.
+  local stage_mode=
+  if [ "${COLLECT_PHASE:-}" = collect ] && [ -n "${COLLECT_STAGE:-}" ]; then
+    stage_mode=1
+    set -- "$@" -f stage_only=true
+  fi
   if ! gh workflow run "$workflow" -R "$repo" --ref "$branch" "$@"; then
     echo "  github-half: could not dispatch $workflow"
     return 3
@@ -51,14 +62,97 @@ github_half() {
              --jq "[.[] | select(.createdAt >= \"$since\")][0].databaseId // empty")
     [ -n "$run_id" ] && break
   done
-  if [ -n "$run_id" ] && gh run watch "$run_id" -R "$repo" --exit-status >/dev/null \
-     && [ "$(gh run view "$run_id" -R "$repo" --json jobs \
-             --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"')" = "success" ]; then
-    echo "  github-half: run $run_id of $workflow published; fetching the store again"
+  # Judge the run by its pull job, not the whole run (21 October 2026): run
+  # 39613757664 published the store from its pull job, then failed in a later
+  # job; the Mini read "failed", never fetched the store again, and its own
+  # week was refused at db_state.py --push ("the store moved under you"). So
+  # wait for the run to end whatever its result, and whenever a run started,
+  # fetch the branch and the store again before going on: a store the run
+  # did not publish is already current and costs one check.
+  if [ -n "$run_id" ]; then
+    # Poll once a minute, and ride out API errors (15 November 2026: three
+    # Mexico history shards side by side, each `gh run watch` asking every
+    # 3 s, spent the account's 5,000 API calls an hour; all three halves
+    # read "staged nothing" while their runs were still working).
+    # SAY WHAT GOES WRONG, AND STOP BEFORE THE JOB'S CLOCK (19 November 2026:
+    # the first Guatemala history run finished on GitHub at 14:49, but every
+    # status look here failed silently until the 6,000 s JOB_TIMEOUT killed
+    # the job at 15:40, so its staged change was never fetched). A failed
+    # look is logged (the first and every tenth), and the wait ends while
+    # there is still time to fetch the artifact: GITHUB_HALF_RESERVE seconds
+    # (default 600) before JOB_TIMEOUT, counted on this shell's SECONDS.
+    local status= polls=0 err= reserve="${GITHUB_HALF_RESERVE:-600}"
+    echo "  github-half: waiting for run $run_id of $workflow"
+    while :; do
+      err=$(mktemp)
+      status=$(gh run view "$run_id" -R "$repo" --json status --jq .status 2>"$err") || {
+        status=
+        if [ $((polls % 10)) -eq 0 ]; then
+          echo "  github-half: status look $((polls + 1)) failed: $(head -c 200 "$err" | tr '\n' ' ')"
+        fi
+      }
+      rm -f "$err"
+      [ "$status" = completed ] && break
+      polls=$((polls + 1))
+      if [ "$polls" -ge "${GITHUB_HALF_MAX_POLLS:-240}" ]; then
+        echo "  github-half: run $run_id still '${status:-unknown}' after $polls look(s); giving up the wait"
+        break
+      fi
+      if [ -n "${JOB_TIMEOUT:-}" ] && [ $((SECONDS + reserve)) -ge "$JOB_TIMEOUT" ]; then
+        echo "  github-half: run $run_id still '${status:-unknown}' with ${reserve}s of the job's clock left; fetching what it staged"
+        break
+      fi
+      sleep "${GITHUB_HALF_POLL:-60}"
+    done
+    local pulled= tries
+    for tries in 1 2 3 4 5 6 7 8 9 10; do
+      pulled=$(gh run view "$run_id" -R "$repo" --json jobs \
+               --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"' 2>/dev/null) \
+        && [ -n "$pulled" ] && break
+      sleep "${GITHUB_HALF_POLL:-60}"
+    done
+    if [ -n "$stage_mode" ]; then
+      local got="$COLLECT_STAGE/.half-$run_id" f
+      rm -rf "$got"
+      local fetched=
+      for tries in 1 2 3 4 5; do
+        rm -rf "$got"
+        gh run download "$run_id" -R "$repo" -n half-stage -D "$got" >/dev/null 2>"$got.err" \
+          && { fetched=1; rm -f "$got.err"; break; }
+        echo "  github-half: artifact fetch $tries failed: $(head -c 200 "$got.err" 2>/dev/null | tr '\n' ' ')"
+        rm -f "$got.err"
+        [ "$pulled" = missing ] && break   # no pull job: nothing was staged
+        sleep "${GITHUB_HALF_POLL:-60}"
+      done
+      if [ -n "$fetched" ]; then
+        # Data first, each stage's .json last: a stage without its .json is
+        # never applied (tools/collect_stage.py pending).
+        for f in "$got"/* "$got"/.[!.]*; do
+          [ -e "$f" ] || continue
+          case "$f" in *.json) ;; *) mv -f "$f" "$COLLECT_STAGE/" ;; esac
+        done
+        for f in "$got"/*.json; do [ -e "$f" ] && mv -f "$f" "$COLLECT_STAGE/"; done
+        rm -rf "$got"
+        if [ "$pulled" = "success" ]; then
+          echo "  github-half: run $run_id of $workflow staged its change for this job's save"
+          return 0
+        fi
+        echo "  github-half: run $run_id of $workflow: its pull job ended '$pulled'; what it staged is kept"
+        return 1
+      fi
+      rm -rf "$got"
+      echo "  github-half: run $run_id of $workflow staged nothing (pull job '$pulled')"
+      return 1
+    fi
     git pull -q --rebase --autostash origin "$branch"
     python3 tools/db_state.py --pull
-    return 0
+    if [ "$pulled" = "success" ]; then
+      echo "  github-half: run $run_id of $workflow published; store fetched again"
+      return 0
+    fi
+    echo "  github-half: run $run_id of $workflow: its pull job ended '$pulled'; store fetched again anyway"
+    return 1
   fi
-  echo "  github-half: run ${run_id:-none} of $workflow failed or never started"
+  echo "  github-half: run none of $workflow never started"
   return 1
 }

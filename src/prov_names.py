@@ -40,6 +40,7 @@ date, the printed form, the member and the evidence.
 
 from __future__ import annotations
 
+import copy
 import os
 import re
 import unicodedata
@@ -295,12 +296,27 @@ def is_party_only(term):
 _ALIAS_FIELDS = ("printed", "member", "date", "document", "verified_against", "why")
 
 
+_RECORD_MEMO = {}       # path -> (the file's bytes, its parsed YAML)
+
+
 def load_record(prov, path=None):
-    """The province's section of config/prov_record.yaml ({} when none)."""
+    """The province's section of config/prov_record.yaml ({} when none).
+
+    Parsed once per content (20 October 2026). The New Brunswick reader asks
+    for its reviewed journal_urls once per sitting day, and each ask parsed
+    the whole file again: 0.15 s a time, 68 times in one collect, ten seconds
+    of a single test. The file is still read every time and parsed again
+    whenever its bytes differ, so an edit (or a test's own temporary record)
+    is seen at once; each caller gets its own deep copy, so nothing one
+    caller does to its section can reach another's."""
     path = path or RECORD
-    with open(path, encoding="utf-8") as fh:
-        raw = yaml.safe_load(fh) or {}
-    return (raw.get("provinces") or {}).get(prov) or {}
+    with open(path, "rb") as fh:
+        body = fh.read()
+    memo = _RECORD_MEMO.get(path)
+    if memo is None or memo[0] != body:
+        memo = (body, yaml.safe_load(body.decode("utf-8")) or {})
+        _RECORD_MEMO[path] = memo
+    return copy.deepcopy((memo[1].get("provinces") or {}).get(prov) or {})
 
 
 def load_aliases(prov, path=None):
@@ -477,6 +493,16 @@ _DIVISION_FACT_FIELDS = {
     # moved to the position the proclaimed result and the Journal show.
     "list_positions": ("division", "printed_position", "position", "count", "document", "hansard",
                        "quoted", "why"),
+    # 10 November 2026: during Quebec's group votes (14 September 2021
+    # order) the leaders answer for their groups; where the annex prints the
+    # whole House under one heading, the members of the groups the Journal
+    # records on the other side are moved there, by printed party.
+    # 10 November 2026: a name the record prints over its own count, which
+    # the Hansard roll of the same division does not read (Saskatchewan's
+    # Minutes of 31 October 2019 print Vermette among ten NDP members).
+    "struck_labels": ("division", "position", "printed", "document", "hansard", "quoted", "why"),
+    "group_positions": ("division", "printed_position", "position", "groups", "count", "document",
+                        "hansard", "quoted", "why"),
 }
 REVIEWED = "reviewed, config/prov_record.yaml"
 
@@ -545,6 +571,52 @@ class ReviewedDivisions:
             return a["position"], "the record prints these {0} under {1}; Hansard reads them as {2} " \
                                   "({3!r}; {4})".format(count, printed_position, a["position"], quoted, REVIEWED)
         return printed_position, None
+
+    def strike(self, division_key, labels, printed):
+        """(labels, notes): `labels` ({position: [label]}) less a printed
+        label a reviewed `struck_labels` entry names for THIS division, its
+        last occurrence. Only while that list prints more names than the
+        record's own count for the side (`printed`), so a corrected record
+        is left alone."""
+        notes = []
+        for a in self.facts(division_key).get("struck_labels", []):
+            position, label = a["position"], str(a["printed"])
+            names = list(labels.get(position) or [])
+            total = (printed or {}).get(position)
+            if total is None or len(names) <= int(total) or label not in names:
+                notes.append("reviewed strike of {0!r} not used: the {1} list prints {2} name(s) for a count "
+                             "of {3}".format(label, position, len(names), total))
+                continue
+            k = len(names) - 1 - names[::-1].index(label)
+            labels = dict(labels)
+            labels[position] = names[:k] + names[k + 1:]
+            notes.append("{0} {1!r} struck: printed over the count; Hansard reads {2!r} ({3})".format(
+                position, label, " ".join(str(a["quoted"]).split()), REVIEWED))
+        return labels, notes
+
+    def group_position(self, division_key, labels, party):
+        """(labels, notes): `labels` with the members of reviewed GROUPS moved
+        from the printed position to the one the Journal records, for ONE
+        division. `party(label)` is the party as printed. Applied only while
+        exactly `count` printed names of those groups stand under
+        `printed_position`; otherwise nothing moves and the note says so."""
+        notes = []
+        for a in self.facts(division_key).get("group_positions", []):
+            frm, to, groups = a["printed_position"], a["position"], set(a["groups"])
+            names = list(labels.get(frm) or [])
+            moving = [n for n in names if party(n) in groups]
+            if len(moving) != int(a["count"]) or labels.get(to):
+                notes.append("reviewed group position not used: the record prints {0} name(s) of {1} under "
+                             "{2}, not {3}".format(len(moving), "/".join(sorted(groups)), frm, a["count"]))
+                continue
+            quoted = " ".join(str(a["quoted"]).split())
+            labels = dict(labels)
+            labels[frm] = [n for n in names if party(n) not in groups]
+            labels[to] = moving
+            notes.append("the record prints all under {0}; the Journal records {1} as {2}, so their {3} "
+                         "member(s) are moved ({4!r}; {5})".format(frm, "/".join(sorted(groups)), to,
+                                                                   len(moving), quoted, REVIEWED))
+        return labels, notes
 
     def bill(self, division_key, printed):
         """(number, note): the reviewed bill for a division whose record
@@ -821,6 +893,11 @@ def split_name_run(lines, vocab):
             if tuple(fold(c).rstrip("*") for c in chunk) in vocab:
                 take = k
                 break
+        # 'Clarke, N.': a surname, its comma and the initial that tells two
+        # members of one surname apart (Yukon's 35th) are one label.
+        if parts[i + take - 1].endswith(",") and i + take < len(parts) \
+                and re.fullmatch(r"(?:[A-Z]\.)+", parts[i + take]):
+            take += 1
         labels.append(" ".join(parts[i:i + take]))
         i += take
     return labels

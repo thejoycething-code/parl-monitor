@@ -85,7 +85,9 @@ def build_message(calls, tax, wl, top=None, checks=None):
         # Never "0 open": the listing was not read, so the number is unknown.
         lines += ["*Calls for input*",
                   "COULD NOT READ the OHCHR calls listing this run, so open calls "
-                  "are unknown, not zero. See the check log.", ""]
+                  "are unknown, not zero. No permitted route exists while OHCHR's "
+                  "Cloudflare challenge stands; the access request is in "
+                  "docs/un-access-requests.md. See the check log.", ""]
     else:
         lines += ["*Calls for input*",
                   "Written submissions the UN is currently inviting. "
@@ -107,7 +109,9 @@ def build_message(calls, tax, wl, top=None, checks=None):
                       "Draft TEXTS could not be read ({0}); titles come from iGov's list "
                       "({1} GA plenary and Third Committee drafts), which lags, so a draft "
                       "it does not list yet is unknown, not absent. Drafts named by PGA "
-                      "letters and Journal agendas are caught too.".format(why, igov.count), ""]
+                      "letters and Journal agendas are caught too. No permitted route to "
+                      "the texts; the access request is in docs/un-access-requests.md."
+                      .format(why, igov.count), ""]
         else:
             lines += ["*Draft resolutions*",
                       "COULD NOT READ docs.un.org this run ({0}), so new drafts are unknown, "
@@ -173,7 +177,7 @@ def main():
         conn.close()
     top = un_signals.render_top(un_signals.due_soon(got.signals, today),
                                 un_signals.first_signs(got.signals, today, new_ids=new_ids),
-                                today)
+                                today, unread=un_forward.first_sign_gaps(got.checks))
     text = build_message(got.calls, tax, wl, top=top, checks=got.checks)
     unread = UNREAD if got.checks.unread() else 0
     if dry_run:

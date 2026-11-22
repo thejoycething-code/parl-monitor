@@ -230,6 +230,35 @@ class GapTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions WHERE "
                                       "division_key='camara-2611313-31'").fetchone()[0], 1)
 
+    def test_a_vote_with_no_positions_on_three_days_is_a_hole_not_asked_again(self):
+        # 15 November 2026: one 2021 committee vote with no positions kept
+        # the history backfill's since-2010 period partial on every run.
+        pages = camara_pages()
+        url = "{0}/votacoes/2611313-31/votos".format(brr.CAMARA_API)
+        pages[url] = {"dados": []}
+        conn = store()
+        client = FakeClient(pages)
+        days = ["2026-12-01", "2026-12-02", "2026-12-03"]
+        results = [brr.run(conn, client, d, [2026], log=quiet, members=False, senado=False)
+                   for d in days]
+        self.assertEqual(results, [1, 1, 0])
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions WHERE "
+                                      "division_key='camara-2611313-31'").fetchone()[0], 3)
+        before = len(client.asked)
+        self.assertEqual(brr.run(conn, client, "2026-12-04", [2026], log=quiet, members=False,
+                                 senado=False), 0)
+        self.assertFalse(any("2611313-31" in u for u in client.asked[before:]))
+
+    def test_a_recent_vote_without_positions_stays_a_gap(self):
+        pages = camara_pages()
+        url = "{0}/votacoes/2611313-31/votos".format(brr.CAMARA_API)
+        pages[url] = {"dados": []}
+        conn = store()
+        client = FakeClient(pages)
+        for d in ("2026-09-10", "2026-09-11", "2026-09-12"):
+            self.assertEqual(brr.run(conn, client, d, [2026], log=quiet, members=False,
+                                     senado=False), 1)
+
     def test_the_budget_stops_the_position_drain_and_says_so(self):
         class Spent:
             def exhausted(self):
@@ -244,6 +273,131 @@ class GapTests(unittest.TestCase):
         self.assertTrue(any("budget: Câmara vote positions" in l for l in lines))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM br_divisions WHERE chamber='camara' "
                                       "AND positions_fetched=0").fetchone()[0], 3)
+
+
+    def test_the_bill_records_come_before_the_positions(self):
+        """20 October 2026: the positions drain had taken every run's budget,
+        so no Câmara bill record (its keywords decide whether its votes are on
+        our ground) had ever been read. A budget that allows one request now
+        spends it on a bill record, the latest vote's bill first."""
+        class OneRequest:
+            def __init__(self, client):
+                self.client, self.start = client, None
+
+            def exhausted(self):
+                if self.start is None:
+                    self.start = len(self.client.asked)
+                return len(self.client.asked) - self.start >= 1
+
+            def disclose(self, what, done):
+                return "budget: " + what
+
+        conn = store()
+        client = FakeClient(camara_pages())
+        lines = []
+        brr.run(conn, client, TODAY, [2026], budget=OneRequest(client), log=lines.append)
+        asked = [u for u in client.asked if "/proposicoes/" in u or "/votos" in u]
+        self.assertEqual(len(asked), 1)
+        self.assertIn("/proposicoes/", asked[0])
+        latest = conn.execute("SELECT b.camara_id FROM br_divisions d JOIN br_bills b ON "
+                              "b.bill_key=d.bill_key WHERE d.chamber='camara' AND b.camara_id "
+                              "IS NOT NULL ORDER BY d.date DESC LIMIT 1").fetchone()[0]
+        self.assertTrue(asked[0].endswith("/proposicoes/{0}".format(latest)))
+        self.assertTrue(any("budget: Câmara vote positions" in l for l in lines))
+
+
+class PositionOrderTests(unittest.TestCase):
+    """30 October 2026: committee symbolic votes and the drain's order."""
+
+    def _division(self, conn, sid, date, organ, yes, no, areas="[]"):
+        brr.store_division(conn, {"chamber": "camara", "source_id": sid, "date": date, "organ": organ,
+                                  "description": "x", "result": "approved", "yes": yes, "no": no,
+                                  "other": 0, "secret": 0}, TODAY)
+        conn.execute("UPDATE br_divisions SET areas=? WHERE source_id=?", (areas, sid))
+
+    def test_a_symbolic_committee_vote_is_marked_once_and_not_a_gap(self):
+        # "Aprovado o Parecer contra os votos dos Deputados Flavinho e
+        # Mandetta": the API answers {"dados": []} (probed 30 October 2026).
+        conn = store()
+        self._division(conn, "1046197-43", "2018-08-14", "CSAUDE", 0, 2)
+        client = FakeClient({"{0}/votacoes/1046197-43/votos".format(brr.CAMARA_API): {"dados": []}})
+        done, gaps = brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual((done, gaps), (0, 0))
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions").fetchone()[0], 2)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 0)
+        brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual(len(client.asked), 1)
+        # Re-reading the year file keeps the mark.
+        self._division(conn, "1046197-43", "2018-08-14", "CSAUDE", 0, 2)
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions").fetchone()[0], 2)
+
+    def test_an_empty_plenary_roll_call_is_still_a_gap(self):
+        conn = store()
+        self._division(conn, "19319-71", "2015-10-20", "PLEN", 318, 79)
+        client = FakeClient({"{0}/votacoes/19319-71/votos".format(brr.CAMARA_API): {"dados": []}})
+        self.assertEqual(brr.pull_camara_positions(conn, client, TODAY, log=quiet), (0, 1))
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions").fetchone()[0], 0)
+
+    def test_our_ground_then_the_plenary_then_the_rest(self):
+        conn = store()
+        self._division(conn, "9-1", "2026-10-01", "CCJC", 10, 2)
+        self._division(conn, "9-2", "2026-09-01", "PLEN", 300, 100)
+        self._division(conn, "9-3", "2015-10-20", "PLEN", 318, 79, areas='[1]')
+        self._division(conn, "9-4", "2013-01-01", "CSAUDE", 0, 1, areas='[1]')
+        client = FakeClient({})
+        brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual([u.split("/")[-2] for u in client.asked], ["9-3", "9-4", "9-2", "9-1"])
+
+
+    def test_this_legislature_first_and_likely_symbolic_committee_votes_last(self):
+        # 13 November 2026: 154 committee roll calls of 2023-2026 waited
+        # behind 470 plenary votes of 2010-2015, and 1,166 committee votes
+        # with no Sim (nearly all symbolic) sat among them.
+        conn = store()
+        self._division(conn, "8-1", "2012-05-02", "PLEN", 250, 30)
+        self._division(conn, "8-2", "2026-11-04", "CCJC", 12, 3)
+        self._division(conn, "8-3", "2019-06-11", "CSAUDE", 0, 2)
+        self._division(conn, "8-4", "2025-03-12", "PLEN", 300, 90)
+        self._division(conn, "8-5", "2014-04-08", "CFT", 9, 1)
+        client = FakeClient({})
+        brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual([u.split("/")[-2] for u in client.asked],
+                         ["8-4", "8-2", "8-1", "8-5", "8-3"])
+
+
+class LockTests(unittest.TestCase):
+    """13 November 2026: no request is ever made with a write open."""
+
+    class Watching(FakeClient):
+        def __init__(self, pages, conn):
+            super().__init__(pages)
+            self.conn, self.open_at = conn, []
+
+        def get_json(self, url, feed, slug, archive=True, **kw):
+            if self.conn.in_transaction:
+                self.open_at.append(url)
+            return super().get_json(url, feed, slug, archive=archive, **kw)
+
+    def test_failed_fetches_never_hold_the_write_lock_into_the_next_request(self):
+        pages = camara_pages()
+        for url in list(pages):
+            if "/votos" in url or "/proposicoes/" in url:
+                pages[url] = FetchError(url, "f", "s", 4, "timed out")
+        conn = store()
+        client = self.Watching(pages, conn)
+        self.assertGreater(brr.run(conn, client, TODAY, [2026], log=quiet), 1)
+        self.assertEqual(client.open_at, [])
+
+    def test_an_empty_plenary_answer_never_holds_the_write_lock(self):
+        conn = store()
+        PositionOrderTests._division(None, conn, "19319-71", "2015-10-20", "PLEN", 318, 79)
+        PositionOrderTests._division(None, conn, "19319-72", "2015-10-20", "PLEN", 300, 70)
+        conn.commit()
+        empty = {"dados": []}
+        client = self.Watching({"{0}/votacoes/19319-71/votos".format(brr.CAMARA_API): empty,
+                                "{0}/votacoes/19319-72/votos".format(brr.CAMARA_API): empty}, conn)
+        self.assertEqual(brr.pull_camara_positions(conn, client, TODAY, log=quiet), (0, 2))
+        self.assertEqual(client.open_at, [])
 
 
 class RenumberTests(unittest.TestCase):

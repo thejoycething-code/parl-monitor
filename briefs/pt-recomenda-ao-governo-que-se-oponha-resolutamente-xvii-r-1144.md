@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Recomenda ao Governo que se oponha resolutamente à adopção do European Democracy Shield
 
-> **NOT READY: awaiting sign-off. CitizenGO's position on this bill has not been confirmed by a named person yet. Readings of its votes awaiting confirmation: 1. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. CitizenGO's position on this bill has not been confirmed by a named person yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-10 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -35,13 +35,13 @@ Freedom
 
 What: Recomenda ao Governo que se oponha resolutamente à adopção do European Democracy Shield. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Votação final (last recorded event: 2026-09-25). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 71 with us, 158 against, 482 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Recomenda ao Governo que se oponha resolutamente à adopção do European Democracy Shield (XVII/R/1144)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
 - Stage: Votação final (2026-09-25)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+- 5CA summary: 71 with us, 158 against, 482 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assembleia da República (deputados).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 553; allies (++): 0; firm opponents (--): 158, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Assembleia da República (deputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+1. **Vote arithmetic:** 71 with us, 158 against, 482 undecided or with no record (Assembleia da República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-5CA awaiting sign-off. Readings of this bill's votes waiting for a named person: 1. Nobody is placed and no target is set until they are confirmed.
+Five Column Analysis (Assembleia da República): ++ x0  + x71  0 x482  - x0  -- x158. Targets (Y): 553. The sheet is beside this file: pt-recomenda-ao-governo-que-se-oponha-resolutamente-xvii-r-1144-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -166,9 +167,9 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2026-07-09; last recorded event 2026-09-25; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `XVII/R/1144` = with is a DRAFT (Opposition to the European Democracy Shield; rejected 25 September 2026.). Confirm with `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/1144 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
-- Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
-  - `XVII/182933` 2026-09-25 Votação final:: draft
+- Readings of this bill's watched or tier-1 votes: 1 on file, 1 confirmed, 0 waiting.
 - Confirm in docs/5ca-pt-readings.md (tick, then `python3 tools/country_5ca.py --cc pt --sign-from-doc --by NAME`).
+- 5CA: ar free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 7 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (1), newest last:
   - 2026-09-25 ar 'Votação final:'  Rejeitado
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Portuguese (Portugal).
@@ -179,3 +180,6 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

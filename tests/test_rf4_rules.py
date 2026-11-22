@@ -79,5 +79,28 @@ class RF4RulesTest(unittest.TestCase):
             self.assertIsNone(re.search(pattern, text, re.I), pattern)
 
 
+
+
+class ItemHouse(unittest.TestCase):
+    """A Lords item's brief takes the Lords 5CA (18 November 2026): items carry
+    their House in items.legislature; before, every item got the Commons sheet."""
+
+    def test_house_from_legislature(self):
+        self.assertEqual(mb._item_house({"legislature": "Lords"}), "Lords")
+        self.assertEqual(mb._item_house({"legislature": "Commons"}), "Commons")
+        self.assertIsNone(mb._item_house({"legislature": "Holyrood"}))
+        self.assertIsNone(mb._item_house({"legislature": None}))
+        self.assertIsNone(mb._item_house({}))
+
+
+class FiveColumnTargets(unittest.TestCase):
+    """The 5CA sheet's Target column follows Chris's brief-filling instructions
+    (18 November 2026): Y for 0, + and -, N for ++ and --."""
+
+    def test_target_rule(self):
+        self.assertEqual([mb.target_of(c) for c in ("++", "+", "0", "-", "--")], ["N", "Y", "Y", "Y", "N"])
+        self.assertIn("drafts", mb.DRAFT_NOTE)
+
+
 if __name__ == "__main__":
     unittest.main()

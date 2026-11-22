@@ -1,6 +1,6 @@
 # Šmilňák, Martin
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Prešovský
@@ -12,14 +12,26 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 9, Kresťanskodemokratické hnutie (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: KDH (first 8 December 2023, last 25 November 2025).
+- Recorded at votes in the store: KDH (first 14 November 2023, last 29 January 2026).
 
 ## Votes on our ground (703)
 
 Recorded positions (703): “Z (za)” 239, “? (zdržal sa)” 207, “0 (neprítomný)” 190, “P (proti)” 65, “N (nehlasoval)” 2.
-By area (every vote): abortion: “Z (za)” 14, “? (zdržal sa)” 10, “0 (neprítomný)” 9; gender medicine and children: “Z (za)” 18, “? (zdržal sa)” 9, “P (proti)” 4; sex-based rights: “? (zdržal sa)” 12, “Z (za)” 12, “0 (neprítomný)” 9, “P (proti)” 5; parental rights and education: “Z (za)” 50, “0 (neprítomný)” 45, “? (zdržal sa)” 29, “P (proti)” 8; free speech and civil liberties: “P (proti)” 45, “Z (za)” 9, “? (zdržal sa)” 4, “0 (neprítomný)” 3; religious freedom: “Z (za)” 29, “? (zdržal sa)” 16, “P (proti)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 1; marriage and family: “Z (za)” 183, “? (zdržal sa)” 174, “0 (neprítomný)” 166, “P (proti)” 16, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 9, “? (zdržal sa)” 7, “P (proti)” 3; organ donation: “? (zdržal sa)” 11, “Z (za)” 6, “0 (neprítomný)” 1.
+By area (every vote): abortion: “Z (za)” 14, “? (zdržal sa)” 10, “0 (neprítomný)” 9; sex-based rights: “? (zdržal sa)” 12, “Z (za)” 12, “0 (neprítomný)” 9, “P (proti)” 5; parental rights and education: “Z (za)” 50, “0 (neprítomný)” 45, “? (zdržal sa)” 29, “P (proti)” 8; free speech and civil liberties: “P (proti)” 45, “Z (za)” 9, “? (zdržal sa)” 4, “0 (neprítomný)” 3; religious freedom: “Z (za)” 29, “? (zdržal sa)” 16, “P (proti)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 1; marriage and family: “Z (za)” 183, “? (zdržal sa)” 174, “0 (neprítomný)” 166, “P (proti)” 16, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 9, “? (zdržal sa)” 7, “P (proti)” 3; organ donation: “? (zdržal sa)” 11, “Z (za)” 6, “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 294, against it 3.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1.
 
 The latest 20:
 

@@ -1,6 +1,6 @@
 # Brandstötter Henrike
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: NEOS (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/at-5ca-*.csv): 2 of these 11 rest on speech readings.
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 122, “Dagegen” 63.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 17, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 18, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -50,39 +65,52 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 3 Jun 2026 | [Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Geschlecht](https://www.parlament.gv.at/gegenstand/XXVIII/I/509) | XXVIII/I/509 | named on the item (Ausschussbericht) | sex-based rights |
-| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 21 Nov 2023 | [Endlich aktiv werden und Abteilung gegen Desinformation einrichten!](https://www.parlament.gv.at/gegenstand/XXVII/A/3699) | XXVII/A/3699 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
-| 21 Nov 2023 | [Schwangerschaftsabbrüche sicherstellen](https://www.parlament.gv.at/gegenstand/XXVII/A/3697) | XXVII/A/3697 | named on the item (Selbständiger Entschließungsantrag) | abortion |
+| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (SPÖ, ÖVP, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 21 Nov 2023 | [Endlich aktiv werden und Abteilung gegen Desinformation einrichten! (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/3699) | XXVII/A/3699 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
+| 21 Nov 2023 | [Schwangerschaftsabbrüche sicherstellen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/3697) | XXVII/A/3697 | named on the item (Selbständiger Entschließungsantrag) | abortion |
 | 15 Dec 2022 | [Gewalt gegen Frauen - Forderung einer einheitlichen Definition des Begriffs "Femizid" zur verbesserten kriminalstatistischen Erfassung und…](https://www.parlament.gv.at/gegenstand/XXVII/UEA/985) | XXVII/UEA/985 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights |
-| 21 Sep 2022 | [5-Punkte-Plan gegen Fake News und Desinformation](https://www.parlament.gv.at/gegenstand/XXVII/A/2751) | XXVII/A/2751 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
-| 23 Jun 2022 | [Runder Tisch zu Hassverbrechen gegen LGBTIQ Personen](https://www.parlament.gv.at/gegenstand/XXVII/A/2668) | XXVII/A/2668 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 21 Sep 2022 | [5-Punkte-Plan gegen Fake News und Desinformation (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2751) | XXVII/A/2751 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
+| 23 Jun 2022 | [Runder Tisch zu Hassverbrechen gegen LGBTIQ Personen (ÖVP, GRÜNE, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2668) | XXVII/A/2668 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 | 9 Jun 2022 | [Sexualisierte Gewalt und Vergewaltigung als Kriegswaffe in der Ukraine](https://www.parlament.gv.at/gegenstand/XXVII/I/1513) | XXVII/I/1513 | named on the item (Ausschussbericht) | prostitution and trafficking |
-| 18 May 2022 | [Gewalt gegen Frauen - Definition von Femizid zur Erfassung in der Kriminalstatistik](https://www.parlament.gv.at/gegenstand/XXVII/A/2532) | XXVII/A/2532 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 18 May 2022 | [Gewalt gegen Frauen - Definition von Femizid zur systematischen Erfassung in der Kriminalstatistik](https://www.parlament.gv.at/gegenstand/XXVII/A/2531) | XXVII/A/2531 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 27 Apr 2022 | [Sexualisierte Gewalt und Vergewaltigung als Kriegswaffe in der Ukraine](https://www.parlament.gv.at/gegenstand/XXVII/UEA/819) | XXVII/UEA/819 | named on the item (Unselbständiger Entschließungsantrag) | prostitution and trafficking |
-| 27 Apr 2022 | [Sexualisierte Gewalt und Vergewaltigung als Kriegswaffe in der Ukraine](https://www.parlament.gv.at/gegenstand/XXVII/A/2446) | XXVII/A/2446 | named on the item (Selbständiger Entschließungsantrag) | prostitution and trafficking |
-| 23 Feb 2022 | [Gewalt gegen Frauen - Unabhängige staatliche Koordinierungsstelle im Kampf gegen Femizide im BKA einrichten](https://www.parlament.gv.at/gegenstand/XXVII/A/2265) | XXVII/A/2265 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 23 Feb 2022 | [Gewalt gegen Frauen - Femizide und geschlechtsspezifische Tatmotive in Kriminalstatistik gesondert erfassen](https://www.parlament.gv.at/gegenstand/XXVII/A/2263) | XXVII/A/2263 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 23 Feb 2022 | [Gewalt gegen Frauen - Femizide und geschlechtsspezifische Tatmotive in Kriminalstatistik gesondert erfassen](https://www.parlament.gv.at/gegenstand/XXVII/A/2259) | XXVII/A/2259 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 15 Dec 2021 | [3-Punkte-Plan gegen Fake News und Desinformation](https://www.parlament.gv.at/gegenstand/XXVII/UEA/737) | XXVII/UEA/737 | named on the item (Unselbständiger Entschließungsantrag) | free speech and civil liberties |
-| 15 Dec 2021 | [3-Punkte-Plan gegen Fake News und Desinformation](https://www.parlament.gv.at/gegenstand/XXVII/A/2143) | XXVII/A/2143 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
-| 8 Mar 2021 | [Geschlechtergerechtigkeitsprüfung und gleichstellungspolitische Folgenabschätzung von Hilfs- und Unterstützungsmaßnahmen der Regierung](https://www.parlament.gv.at/gegenstand/XXVII/A/1385) | XXVII/A/1385 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 18 May 2022 | [Gewalt gegen Frauen - Definition von Femizid zur Erfassung in der Kriminalstatistik (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2532) | XXVII/A/2532 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 18 May 2022 | [Gewalt gegen Frauen - Definition von Femizid zur systematischen Erfassung in der Kriminalstatistik (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2531) | XXVII/A/2531 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 27 Apr 2022 | [Sexualisierte Gewalt und Vergewaltigung als Kriegswaffe in der Ukraine (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/819) | XXVII/UEA/819 | named on the item (Unselbständiger Entschließungsantrag) | prostitution and trafficking |
+| 27 Apr 2022 | [Sexualisierte Gewalt und Vergewaltigung als Kriegswaffe in der Ukraine (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2446) | XXVII/A/2446 | named on the item (Selbständiger Entschließungsantrag) | prostitution and trafficking |
+| 23 Feb 2022 | [Gewalt gegen Frauen - Unabhängige staatliche Koordinierungsstelle im Kampf gegen Femizide im BKA einrichten (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2265) | XXVII/A/2265 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 23 Feb 2022 | [Gewalt gegen Frauen - Femizide und geschlechtsspezifische Tatmotive in Kriminalstatistik gesondert erfassen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2263) | XXVII/A/2263 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 23 Feb 2022 | [Gewalt gegen Frauen - Femizide und geschlechtsspezifische Tatmotive in Kriminalstatistik gesondert erfassen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2259) | XXVII/A/2259 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 15 Dec 2021 | [3-Punkte-Plan gegen Fake News und Desinformation (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/737) | XXVII/UEA/737 | named on the item (Unselbständiger Entschließungsantrag) | free speech and civil liberties |
+| 15 Dec 2021 | [3-Punkte-Plan gegen Fake News und Desinformation (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2143) | XXVII/A/2143 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
+| 8 Mar 2021 | [Geschlechtergerechtigkeitsprüfung und gleichstellungspolitische Folgenabschätzung von Hilfs- und Unterstützungsmaßnahmen der Regierung (NEO…](https://www.parlament.gv.at/gegenstand/XXVII/A/1385) | XXVII/A/1385 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 
 ## Questions on our ground (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 21 Mar 2024 | [Konsequenzen des Hass im Netz Gesetzes - beantwortet durch 17621/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18186) | XXVII/J/18186 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
-| 21 Mar 2024 | [Konsequenzen des Hass im Netz Gesetzes - beantwortet durch 17613/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18185) | XXVII/J/18185 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
-| 30 Jun 2022 | [Familienbonus Plus Werbung - beantwortet durch 11229/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/11534) | XXVII/J/11534 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 22 Apr 2021 | [arbeitsmarktpolitische Maßnahmen speziell für Frauen und Alleinerziehende](https://www.parlament.gv.at/gegenstand/XXVII/M/72) | XXVII/M/72 | named on the item (Mündliche Anfrage) | marriage and family |
-| 9 Jul 2020 | [Dokumentationsstelle für politischen Islam und Diskriminierung von Frauen](https://www.parlament.gv.at/gegenstand/XXVII/M/36) | XXVII/M/36 | named on the item (Mündliche Anfrage) | religious freedom |
+| 21 Mar 2024 | [Konsequenzen des Hass im Netz Gesetzes - beantwortet durch 17621/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/18186) | XXVII/J/18186 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 21 Mar 2024 | [Konsequenzen des Hass im Netz Gesetzes - beantwortet durch 17613/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/18185) | XXVII/J/18185 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 30 Jun 2022 | [Familienbonus Plus Werbung - beantwortet durch 11229/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/11534) | XXVII/J/11534 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 22 Apr 2021 | [arbeitsmarktpolitische Maßnahmen speziell für Frauen und Alleinerziehende (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/M/72) | XXVII/M/72 | named on the item (Mündliche Anfrage) | marriage and family |
+| 9 Jul 2020 | [Dokumentationsstelle für politischen Islam und Diskriminierung von Frauen (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/M/36) | XXVII/M/36 | named on the item (Mündliche Anfrage) | religious freedom |
 
-## Committees and groups (13)
+## Committees and groups (17)
 
-- **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 4 November 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Gleichbehandlungsausschuss (Obfraustellvertreterin, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Mitglied, since 10 November 2025)** (on our ground: the justice committee); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 24 November 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Landesverteidigungsausschuss (Mitglied, since 9 September 2026); Sportausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Ersatzmitglied, since 9 September 2026); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 4 November 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Gleichbehandlungsausschuss (Obfraustellvertreterin, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Mitglied, since 10 November 2025)** (on our ground: the justice committee); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 24 November 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Landesverteidigungsausschuss (Mitglied, since 9 September 2026); Landesverteidigungsausschuss (Schriftführerin, since 22 October 2026); Sportausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Ersatzmitglied, since 9 September 2026); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Afrika südlich der Sahara (Mitglied); Parlamentarische Gruppe Österreich-Nordafrika (Ägypten, Algerien, Libyen, Marokko, Tunesien) (Mitglied); Parlamentarische Gruppe Österreich-Ukraine (Obfrau).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 voraussichtlich (von 1 bis 1.150 Euro) für 2024 |  | 1 voraussichtlich (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Autorin | Autorin | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

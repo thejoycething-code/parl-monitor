@@ -7,6 +7,10 @@
 Jobs now run in two places, the Mac Mini first and GitHub as the backup, and
 neither one's failure alerts say what the other did. This says it all at once:
 
+  * stalled Mini runs first (20 October 2026, tools/stall_check.py): a run
+    with a start line and no done or FAILED line past its JOB_TIMEOUT plus a
+    margin, or a job holding the runner lock that long. The stall watch DMs
+    them within half an hour; this repeats them every morning;
   * what ran in the last 24 hours on the Mini (from its own logs) and on
     GitHub, what failed, and what is running or queued now;
   * GitHub Actions minutes: the last 24 hours by trigger, the 7-day
@@ -286,6 +290,85 @@ def store_size(sidecar_path):
     return out
 
 
+RAW_WARN_BYTES = 50 * 10 ** 9
+
+
+def raw_size(sidecar_path):
+    """A line on the raw archive's size on GitHub (13 November 2026, Chris:
+    keep every day for now, look again at about 50 GB), from data/raw.json.
+    None when the sidecar cannot be read."""
+    try:
+        with open(sidecar_path, encoding="utf-8") as handle:
+            folders = (json.load(handle) or {}).get("folders") or {}
+    except (OSError, ValueError):
+        return None
+    total = sum(int((f or {}).get("bytes") or 0) for f in folders.values())
+    if not total:
+        return None
+    line = "• raw archive on GitHub: {0:.1f} GB in {1} folder(s)".format(total / 1e9, len(folders))
+    if total >= RAW_WARN_BYTES:
+        line = ("• :warning: raw archive on GitHub: {0:.1f} GB, past {1:.0f} GB: time to decide how many "
+                "days to keep (docs/mac-mini.md)").format(total / 1e9, RAW_WARN_BYTES / 1e9)
+    return [line]
+
+
+def disk_lines():
+    """The Mini's free disk (tools/disk_check.py; 14 November 2026)."""
+    try:
+        import disk_check
+        line = disk_check.health_line()
+    except Exception:                                        # noqa: BLE001
+        return []
+    return [line] if line else []
+
+
+PASS_PAT_WARN_DAYS = 14
+
+
+def pass_lines(runner=None, now=None):
+    """The Mini's secrets from Proton Pass (tools/mini_secrets.sh, 22 November
+    2026): a warning when the last rebuild failed, when the last good copy is
+    over a day old, or when the runner's PAT expires within 14 days
+    (PASS_PAT_EXPIRES=YYYY-MM-DD in ~/runner/settings). Silent otherwise, and
+    silent without the marker ~/runner/secrets-from-pass."""
+    runner = runner or os.path.join(os.path.expanduser("~"), "runner")
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    if not os.path.exists(os.path.join(runner, "secrets-from-pass")):
+        return []
+
+    def read(name):
+        try:
+            with open(os.path.join(runner, name), encoding="utf-8") as handle:
+                return handle.read().strip()
+        except OSError:
+            return ""
+
+    out = []
+    good, error = read("secrets-state/last-good"), read("secrets-state/last-error")
+    if error:
+        out.append("• :warning: secrets from Proton Pass: the last rebuild failed ({0}); jobs run on "
+                   "the copy from {1}".format(error[:160], good or "before the switch"))
+    elif good:
+        try:
+            when = datetime.datetime.strptime(good, "%Y-%m-%dT%H:%M:%SZ").replace(
+                tzinfo=datetime.timezone.utc)
+            if now - when > datetime.timedelta(days=1):
+                out.append("• :warning: secrets from Proton Pass: last rebuilt {0}".format(good))
+        except ValueError:
+            pass
+    for line in read("settings").splitlines():
+        if line.startswith("PASS_PAT_EXPIRES="):
+            try:
+                day = datetime.date.fromisoformat(line.split("=", 1)[1].strip().strip("'\""))
+            except ValueError:
+                continue
+            left = (day - now.date()).days
+            if left <= PASS_PAT_WARN_DAYS:
+                out.append("• :warning: the Mini's Proton Pass PAT expires {0} ({1} days): make a new "
+                           "one and replace it in the Keychain (docs/mac-mini.md)".format(day, left))
+    return out
+
+
 def london(when):
     try:
         from zoneinfo import ZoneInfo
@@ -294,14 +377,46 @@ def london(when):
         return when.strftime("%a %H:%MZ")
 
 
+BULK_LOGIN = "Open States bulk files now need a login"   # tools/us_states.BULK_LOGIN
+
+
+def source_warnings(full):
+    """Lines for a source that changed under us, from each job's LATEST run
+    whatever its age (a weekly says it once a week; this repeats it every
+    morning until a run reads it again): Open States' bulk files answering
+    with a sign-in page (22 November 2026)."""
+    last = {}
+    for job, started, outcome, gaps in full or []:
+        last[job] = (started, gaps)
+    out = []
+    for job, (started, gaps) in sorted(last.items()):
+        hit = [g for g in gaps if BULK_LOGIN in g]
+        if hit:
+            out.append("• :warning: {0} ({1} at {2}, {3} session file(s)); the state "
+                       "legislatures fall back to the API's daily cap".format(
+                           BULK_LOGIN, job, london(started), len(hit)))
+    return out
+
+
 def render(now, mini, github, overdue, running_job, minutes=None, countries=None,
-           moved=0, country_jobs=(), store=None):
+           moved=0, country_jobs=(), store=None, stalls=None, warnings=None):
     """The summary text. `countries`: the lines of src/country_health.section,
     placed after the Mini and GitHub runs; `moved`: how many overdue sources
     that section took out of the general list (said in its heading);
     `country_jobs`: the jobs whose failures that section names, so the Mini
-    list does not name them twice."""
+    list does not name them twice; `stalls`: tools/stall_check's findings,
+    first, and not named again as "never finished"."""
     out = ["*parl-monitor health, {0} London*".format(london(now))]
+    stalled = set()
+    if stalls:
+        import stall_check
+        out.append("\n*Stalled Mini runs*")
+        for stall in stalls:
+            stalled.add(stall["job"])
+            out.append("• :rotating_light: " + stall_check.line(stall, now, london))
+    if warnings:
+        out.append("\n*Sources that changed*")
+        out.extend(warnings)
 
     out.append("\n*Mac Mini, last 24h*")
     if mini is None:
@@ -319,7 +434,7 @@ def render(now, mini, github, overdue, running_job, minutes=None, countries=None
                 continue
             out.append("• :x: {0} at {1}: {2}".format(job, london(started), outcome[10:][:160]))
         for job, started, outcome in mini:
-            if outcome == "running" and job != running_job:
+            if outcome == "running" and job != running_job and job not in stalled:
                 if job in country_jobs:
                     hidden += 1
                     continue
@@ -427,11 +542,20 @@ def main(argv=None):
         countries = ["\n*Country editions (new countries)*",
                      "• the country section failed: {0}".format(str(exc)[:160])]
     offline = "--offline" in argv
+    stalls = None
+    try:
+        import stall_check
+        stalls = stall_check.check(now, logs=logs)
+    except Exception as exc:                                # noqa: BLE001
+        print("stall check failed: {0}".format(exc))
     text = render(now, read_mini(logs, since, full), None if offline else read_github(since),
                   rest, running, None if offline else minutes_or_none(now),
                   countries=countries, moved=moved,
                   country_jobs=country_health.all_jobs() if countries else (),
-                  store=store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")))
+                  store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
+                  + (raw_size(os.path.join(ROOT, "data", "raw.json")) or [])
+                  + disk_lines() + pass_lines() or None,
+                  stalls=stalls, warnings=source_warnings(full))
     print(text)
     if "--dm" in argv:
         from src import publish

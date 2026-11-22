@@ -1,0 +1,59 @@
+# Zajačik, Vladimír
+
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
+
+- **Party:** -; latest seen in the member list
+- **Constituency or region:** Košický
+- **Elected on the list of:** OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ
+- **Source id:** `1095`
+
+## Length of service
+
+- **Terms in the source:** term 8, OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: OĽANO (first 24 March 2020, last 20 December 2022).
+
+## Votes on our ground (131)
+
+Recorded positions (131): “Z (za)” 55, “? (zdržal sa)” 50, “P (proti)” 17, “0 (neprítomný)” 9.
+By area (every vote): abortion: “? (zdržal sa)” 35, “P (proti)” 7, “0 (neprítomný)” 2; sex-based rights: “Z (za)” 4, “P (proti)” 3, “0 (neprítomný)” 1, “? (zdržal sa)” 1; parental rights and education: “Z (za)” 36, “? (zdržal sa)” 11, “P (proti)” 5, “0 (neprítomný)” 4; free speech and civil liberties: “Z (za)” 1; religious freedom: “0 (neprítomný)” 2, “Z (za)” 1; marriage and family: “Z (za)” 10, “? (zdržal sa)” 7, “P (proti)” 2, “0 (neprítomný)” 1; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 53, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 9 May 2023 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 a 2. Návrh poslancov Národnej rady Slovenskej republiky Petra PELL…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50156) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. E. Tomáš. Návrh poslancov Národnej rady Slovenskej republiky Petra PE…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50157) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
+| 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 8, 10 až 16, 18 až 20 a 22 až 59. Vládny návrh zákona, ktorým s…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50109) | parental rights and education, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 17 až 21. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50110) | parental rights and education, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcom návrhu zo spoločnej správy výborov - bod 9. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50111) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. R. Vašečka. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50112) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. B. Gröhling. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 24…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50113) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. J. Žitňanská. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 2…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50114) | parental rights and education, tier 2 |
+| 9 May 2023 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. J. Habánik. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50115) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50116) | parental rights and education, tier 2 |
+| 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školsk…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50118) | parental rights and education, tier 2 |
+| 3 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 530/2003 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50058) | free speech and civil liberties, tier 2 |
+| 30 Mar 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49946) | parental rights and education, tier 2 |
+| 28 Mar 2023 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o návrhu uznesenia. Návrh poslankýň Národnej rady Slovenskej republiky Anny ANDREJUVOVEJ a Anny ZÁBORSKEJ na prijatie uznesenia…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49846) | sex-based rights, tier 1 |
+| 21 Mar 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49732) | parental rights and education, tier 2 |
+| 21 Mar 2023 | P (proti) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Jozefa LUKÁČA, Anny…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49753) | sex-based rights, tier 2 |
+| 21 Mar 2023 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO,…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49770) | parental rights and education, marriage and family, tier 2 |
+| 21 Mar 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Jany ŽITŇANSKEJ, Vla…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=49760) | parental rights and education, tier 2 |
+
+111 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the vote page groups each member under (no club: independent). Positions are the Národná rada's codes, with its word beside each.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

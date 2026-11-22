@@ -1,0 +1,366 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Constituencies · Switzerland · CitizenGO staff</title><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+
+.cs-bar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; background:#fff; border-radius:14px; box-shadow:0 1px 3px #2B2F3314; padding:.55rem .7rem; margin-bottom:.75rem; }
+.cs-bar input, .cs-bar select { font:500 .86rem Roboto, sans-serif; border:1.5px solid #D6E4FD; border-radius:999px; padding:.45rem .9rem; background:#fff; }
+.cs-qw { position:relative; flex:1; min-width:14rem; display:flex; } .cs-qw input { flex:1; width:100%; }
+.cs-sug { position:absolute; top:calc(100% + 4px); left:0; right:0; background:#fff; border-radius:12px; box-shadow:0 8px 24px #0002; z-index:1000; overflow:hidden; }
+.cs-sug button { display:grid; width:100%; text-align:left; border:0; background:none; padding:.5rem .8rem; cursor:pointer; font:500 .86rem Roboto, sans-serif; color:#20242a; }
+.cs-sug button:hover, .cs-sug button:first-child { background:#F4F7FC; } .cs-sug small { color:#8A9097; font-size:.74rem; }
+.cs-seg { display:inline-flex; background:#EEF1F6; border-radius:999px; padding:3px; gap:2px; }
+.cs-seg button { border:0; background:none; font:700 .8rem Roboto, sans-serif; color:#5F6670; padding:.42rem .75rem; border-radius:999px; cursor:pointer; }
+.cs-seg button.on { background:#fff; color:#4285f4; box-shadow:0 1px 2px #0002; }
+.cs-tot { background:#fff; border-radius:14px; box-shadow:0 1px 3px #2B2F3314; padding:.65rem .8rem; margin-bottom:.75rem; display:grid; gap:.45rem; }
+.cs-tot .h { display:flex; gap:.6rem; align-items:baseline; flex-wrap:wrap; } .cs-tot .h b { font:900 1rem Roboto, sans-serif; } .cs-tot .h span { color:#8A9097; font-size:.8rem; }
+.cs-hemiw { display:grid; grid-template-columns:15rem minmax(0,1fr); gap:1rem; align-items:center; } .cs-hemi { width:100%; display:block; }
+@media (max-width: 700px) { .cs-hemiw { grid-template-columns:1fr; } .cs-hemi { max-width:15rem; } }
+.cs-chips { display:flex; flex-wrap:wrap; gap:.4rem; } .cs-chips span { display:inline-flex; gap:.4rem; align-items:center; padding:.25rem .6rem; border-radius:999px; background:#F4F7FC; font-size:.82rem; }
+.cs-chips i { width:.6rem; height:.6rem; border-radius:2px; display:inline-block; }
+.cs-mapwrap { display:grid; grid-template-columns:minmax(0,1fr) 19rem; gap:.75rem; margin-bottom:1rem; }
+#cs-map { height:38rem; border-radius:14px; background:#dbe7f3; }
+.cs-leg { display:flex; flex-wrap:wrap; gap:.75rem; font-size:.76rem; color:#5F6670; margin-top:.4rem; } .cs-leg i { display:inline-block; width:.62rem; height:.62rem; border-radius:2px; margin-right:.3rem; vertical-align:-1px; }
+.cs-panel { background:#fff; border-radius:14px; box-shadow:0 1px 3px #2B2F3314; padding:.85rem; display:grid; gap:.5rem; align-content:start; font-size:.84rem; max-height:38rem; overflow:auto; }
+.cs-panel h3 { margin:0; font:900 1.05rem Roboto, sans-serif; } .cs-mu { color:#8A9097; } .cs-panel a { color:#2F6FE0; font-weight:700; text-decoration:none; }
+.cs-lvl { font:700 .64rem Roboto, sans-serif; letter-spacing:.1em; color:#8A9097; text-transform:uppercase; margin-top:.25rem; }
+.cs-who { display:grid; grid-template-columns:2.4rem minmax(0,1fr) auto; gap:.6rem; align-items:center; }
+.cs-av { width:2.4rem; height:2.4rem; border-radius:50%; display:grid; place-items:center; color:#fff; font:900 .8rem Roboto, sans-serif; text-shadow:0 0 2px #0006; }
+.cs-av { overflow:hidden; } .cs-av img, .cs-av2 img { width:100%; height:100%; object-fit:cover; display:block; }
+.cs-av2 { width:1.7rem; height:1.7rem; border-radius:50%; display:grid; place-items:center; color:#fff; font:900 .62rem Roboto, sans-serif; overflow:hidden; text-shadow:0 0 2px #0006; flex:none; }
+.cs-rp2 { display:grid; grid-template-columns:1.7rem minmax(0,1fr); gap:.5rem; align-items:center; }
+.cs-rp { display:grid; grid-template-columns:.62rem minmax(0,1fr); gap:.45rem; align-items:start; } .cs-rp > i { width:.62rem; height:.62rem; border-radius:2px; margin-top:.3rem; }
+.cs-bar2 { display:flex; height:.75rem; border-radius:4px; overflow:hidden; gap:2px; } .cs-bar2 i { display:block; height:100%; }
+.cs-hist { display:flex; gap:2px; } .cs-hist i { flex:1; height:.85rem; border-radius:2px; }
+.cs-btns { display:flex; gap:.4rem; } .cs-btns a { flex:1; text-align:center; padding:.45rem; border-radius:8px; background:#EEF1F6; font-size:.78rem; }
+.cs-badge { display:inline-block; font:700 .68rem Roboto, sans-serif; padding:.12rem .45rem; border-radius:999px; background:#FFF3CD; color:#6b5300; }
+.cs-wrap { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; overflow-x:auto; }
+table.cs { border-collapse:collapse; width:100%; font-size:.88rem; min-width:42rem; }
+.cs th { font:700 .66rem Roboto, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; text-align:left; padding:.65rem .8rem; border-bottom:1px solid #E3E8F0; cursor:pointer; white-space:nowrap; }
+.cs td { padding:.6rem .8rem; border-bottom:1px solid #EEF1F6; }
+.cs td a { color:#20242a; font-weight:700; text-decoration:none; } .cs td a:hover { color:#2F6FE0; }
+.cs td.n, .cs th.n { font-variant-numeric:tabular-nums; text-align:right; } .cs .mg { color:#B80000; font-weight:700; }
+.cs-sw { display:inline-block; width:.6rem; height:.6rem; border-radius:2px; margin-right:.35rem; }
+.cs-chip { font:700 .72rem Roboto, sans-serif; padding:.2rem .45rem; border-radius:5px; background:#EEF1F6; color:#5F6670; }
+.cs-chip.s2, .cs-chip.s1 { background:#E9F6EA; color:#2E7D32; } .cs-chip.sm1, .cs-chip.sm2 { background:#FCEBEA; color:#B23A35; }
+.cs-note, .cs-foot { color:#8A9097; font-size:.8rem; } .cs-foot a { color:#2F6FE0; }
+.sp-card { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; padding:1rem 1.15rem; display:grid; gap:.5rem; align-content:start; min-width:0; }
+.sp-card a { color:#2F6FE0; font-weight:700; text-decoration:none; }
+.sp-card h3 { margin:0; font:900 1rem Roboto, sans-serif; display:flex; justify-content:space-between; align-items:center; gap:.5rem; flex-wrap:wrap; }
+.sp-row3 { display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:.85rem; margin:.85rem 0; }
+.sp-two { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:.85rem; align-items:start; }
+.sp-kv { width:100%; border-collapse:collapse; font-size:.86rem; } .sp-kv td { padding:.4rem .3rem; border-bottom:1px solid #EEF1F6; vertical-align:top; } .sp-kv td:first-child { color:#8A9097; width:6.5rem; }
+#sp-mini { height:15rem; border-radius:10px; background:#dbe7f3; }
+.sp-chart { position:relative; } .sp-chart svg { width:100%; height:auto; display:block; overflow:visible; }
+.sp-tip { position:absolute; pointer-events:none; background:#fff; border:1px solid #E3E8F0; box-shadow:0 4px 14px #0002; border-radius:8px; padding:.5rem .65rem; font-size:.78rem; min-width:11rem; display:none; z-index:5; }
+.sp-tip b { display:block; margin-bottom:.25rem; } .sp-tip div { display:flex; justify-content:space-between; gap:.75rem; } .sp-tip i { display:inline-block; width:.5rem; height:.5rem; border-radius:2px; margin-right:.3rem; }
+details.sp-el { border-top:1px solid #EEF1F6; padding:.4rem 0; } details.sp-el summary { cursor:pointer; font-size:.84rem; }
+.sp-gain { font:700 .64rem Roboto, sans-serif; background:#FFF3CD; color:#6b5300; border-radius:4px; padding:.05rem .35rem; margin-left:.25rem; }
+.sp-card .cs { min-width:0; } .sp-tw { overflow-x:auto; } .sp-tw .cs td, .sp-tw .cs th { padding:.45rem .5rem; }
+.sp-card { overflow:hidden; } details.sp-el[open] summary { margin-bottom:.35rem; }
+.cs tr.won td { font-weight:700; } .cs tr.sum td { color:#8A9097; }
+@media (max-width: 900px) { .cs-mapwrap, .sp-two, .sp-row3 { grid-template-columns:1fr; } #cs-map { height:26rem; } }
+</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/ch/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇨🇭</span><span><b>Switzerland</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="cur" aria-current="page">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/ch/" class=""><span class="nic">◉</span>Home</a><a href="/ch/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/ch-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/ch/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/ch/constituencies.html" class="on"><span class="nic">⌂</span>Constituencies</a><a href="/ch/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-ch" class=""><span class="nic">◐</span>5CA tracker</a><a href="/ch/5ca-sheets-nr.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/ch/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/ch/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/ch/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/ch/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/ch/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#ch" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/ch/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/ch/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ch/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/ch/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/ch/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/ch/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + (p.speakers ? p.speakers + ' speakers &middot; pack ready' : 'Prep pack ready before the debate') + '</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/ch/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/ch/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt">' + (e.url ? '<a class="b1" href="' + esc(e.url) + '" target="_blank" rel="noopener">The agenda</a>' : '') + '<a class="b2" href="/ch/debate-packs.html">Debate packs</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/ch/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/ch\/(index\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/ch/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page"><header class="b-head"><div class="b-ey">Switzerland · Nationalrat and Ständerat</div><h1 class="b-h1">Constituencies</h1></header><p class="cs-note" style="margin:0 0 .75rem">The canton is the constituency. The Nationalrat&#x27;s 200 seats are shared out among the 26 cantons by population (at least one each); each canton elects its members by list proportional representation, a party&#x27;s seats coming from its lists&#x27; votes across the canton, and the six cantons with one seat (UR, OW, NW, GL, AR, AI) elect by plurality. So a canton&#x27;s record is seats and vote share per party at each election, not a single member&#x27;s seat. The Ständerat has two members a canton (one for OW, NW, BS, BL, AR and AI), elected under cantonal law: by majority in most cantons, often over two rounds, by proportional representation in Jura and Neuchâtel, and at the Landsgemeinde in Appenzell Innerrhoden.</p><div class="cs-bar"><div class="cs-seg" id="cs-tabs"><button data-l="all" class="on">Switzerland</button><button data-l="German-speaking">German-speaking</button><button data-l="French-speaking">French-speaking</button><button data-l="Italian-speaking">Italian-speaking</button><button data-l="Multilingual">Multilingual</button></div><div class="cs-seg" id="cs-mode"><button data-c="party" class="on">Most seats</button><button data-c="share">Strongest party</button></div><span class="cs-qw"><input id="cs-q" type="search" placeholder="Canton, party or person elected" aria-label="Canton, party or person elected" autocomplete="off"></span><span class="cs-note" id="cs-n"></span></div><div class="cs-tot" id="cs-tot"></div><div class="cs-mapwrap"><div><div id="cs-map"></div><div class="cs-leg" id="cs-leg"></div></div><div class="cs-panel" id="cs-panel"><h3>Click a canton</h3><span class="cs-mu">Who it elected.</span></div></div><div class="cs-wrap" id="cs-body"></div><p class="cs-foot">The 26 cantons, each one constituency for the Nationalrat (1 to 36 seats in 2023) and for the Ständerat. Map colours: the party with the most Nationalrat members elected in the canton at the 2023 general election (22 October), ties drawn in the first party's colour; or the party with the largest share of the canton's Nationalrat vote ("party strength"). The tabs group the cantons by official language. The next general election is on 24 October 2027. Moutier moved from Bern to Jura on 1 January 2026; the map is the 2026 boundaries, the 2023 results are Bern&#x27;s and Jura&#x27;s of their day. Results: Federal Statistical Office (BFS), Nationalrat and Ständerat election statistics, via opendata.swiss (open use, source to be named): the Nationalrat by canton and party since 1991, the members elected in 2023 and the Ständerat's 2023 rounds. Parties under the name of their day (CVP and BDP before Die Mitte, 2021); "Others" is the BFS's Übrige, every smaller party and independent together. The BFS&#x27;s files are under opendata.swiss&#x27;s &quot;open use, the source must be provided&quot; terms. Boundaries: © swisstopo, swissBOUNDARIES3D 2026, free geodata (open use, the source named). Built 16 November 2026.</p><script>
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function getJSON(u){ return fetch(u).then(function(r){ return r.json(); }); }
+var LAND = {color:'#b9c1cc', weight:.6, fillColor:'#E3E7EC', fillOpacity:1};
+var NOTE = {'Ireland':'Ireland · a separate state', 'Isle of Man':'Isle of Man · Crown Dependency, governed by Tynwald'};
+window.CS = {"seats":{"ZH":{"n":"Zürich","s":"zh","rg":"German-speaking","yr":2023,"seats":36,"chips":[["SVP",10,"#3A7D2C"],["SP",8,"#E3001B"],["FDP",5,"#1F5FAD"],["GLP",4,"#B7D334"],["GRÜNE",4,"#84B414"],["Mitte",3,"#F18B00"],["EVP",1,"#D9A62E"],["EDU",1,"#8B5A3C"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",27.35,"#3A7D2C"],"shares":[["SVP",27.35,"#3A7D2C"],["SP",21.14,"#E3001B"],["FDP",12.45,"#1F5FAD"],["GLP",12.37,"#B7D334"],["GRÜNE",9.93,"#84B414"]],"sr":[["Daniel Jositsch","SP","#E3001B"],["Tiana Angelina Moser","GLP","#B7D334"]],"top":[["Jacqueline Badran","SP",150529,"#E3001B"],["Gregor Rutz","SVP",139650,"#3A7D2C"],["Alfred Heer","SVP",131951,"#3A7D2C"]],"strip":[["1991","#3A7D2C","SVP",20.16],["1995","#3A7D2C","SVP",25.46],["1999","#3A7D2C","SVP",32.48],["2003","#3A7D2C","SVP",33.39],["2007","#3A7D2C","SVP",33.92],["2011","#3A7D2C","SVP",29.84],["2015","#3A7D2C","SVP",30.68],["2019","#3A7D2C","SVP",26.7],["2023","#3A7D2C","SVP",27.35]]},"BE":{"n":"Bern","s":"be","rg":"Multilingual","yr":2023,"seats":24,"chips":[["SVP",8,"#3A7D2C"],["SP",5,"#E3001B"],["GRÜNE",3,"#84B414"],["GLP",3,"#B7D334"],["Mitte",2,"#F18B00"],["FDP",1,"#1F5FAD"],["EVP",1,"#D9A62E"],["EDU",1,"#8B5A3C"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",30.86,"#3A7D2C"],"shares":[["SVP",30.86,"#3A7D2C"],["SP",20.68,"#E3001B"],["GRÜNE",10.75,"#84B414"],["GLP",10.49,"#B7D334"],["Mitte",8.14,"#F18B00"]],"sr":[["Flavia Wasserfallen","SP","#E3001B"],["Werner Salzmann","SVP","#3A7D2C"]],"top":[["Werner Salzmann","SVP",122105,"#3A7D2C"],["Lars Guggisberg","SVP",121468,"#3A7D2C"],["Flavia Wasserfallen","SP",119677,"#E3001B"]],"strip":[["1991","#3A7D2C","SVP",26.33],["1995","#3A7D2C","SVP",26.01],["1999","#3A7D2C","SVP",28.55],["2003","#3A7D2C","SVP",29.62],["2007","#3A7D2C","SVP",33.58],["2011","#3A7D2C","SVP",28.99],["2015","#3A7D2C","SVP",33.12],["2019","#3A7D2C","SVP",30.03],["2023","#3A7D2C","SVP",30.86]]},"LU":{"n":"Luzern","s":"lu","rg":"German-speaking","yr":2023,"seats":9,"chips":[["Mitte",3,"#F18B00"],["SVP",2,"#3A7D2C"],["SP",2,"#E3001B"],["FDP",1,"#1F5FAD"],["GRÜNE",1,"#84B414"]],"pt":"Mitte","c":"#F18B00","tie":false,"st":["Mitte",27.9,"#F18B00"],"shares":[["Mitte",27.9,"#F18B00"],["SVP",25.78,"#3A7D2C"],["FDP",15.42,"#1F5FAD"],["SP",13.65,"#E3001B"],["GRÜNE",8.11,"#84B414"]],"sr":[["Damian Müller","FDP","#1F5FAD"],["Andrea Gmür","Mitte","#F18B00"]],"top":[["Franz Grüter","SVP",47054,"#3A7D2C"],["Leo Müller","Mitte",40222,"#F18B00"],["Vroni Thalmann-Bieri","SVP",39287,"#3A7D2C"]],"strip":[["1991","#E07B00","CVP",48.62],["1995","#E07B00","CVP",37.31],["1999","#E07B00","CVP",33.82],["2003","#E07B00","CVP",29.42],["2007","#E07B00","CVP",30.22],["2011","#E07B00","CVP",27.11],["2015","#3A7D2C","SVP",28.52],["2019","#E07B00","CVP",25.49],["2023","#F18B00","Mitte",27.9]]},"UR":{"n":"Uri","s":"ur","rg":"German-speaking","yr":2023,"seats":1,"chips":[["Mitte",1,"#F18B00"]],"pt":"Mitte","c":"#F18B00","tie":false,"st":["Mitte",62.36,"#F18B00"],"shares":[["Mitte",62.36,"#F18B00"],["SVP",35.34,"#3A7D2C"],["Others",2.3,"#9AA0A6"],["CVP",null,"#E07B00"],["SP",null,"#E3001B"]],"sr":[["Heidi Z'graggen","Mitte","#F18B00"],["Josef Dittli","FDP","#1F5FAD"]],"top":[["Simon Stadler","Mitte",8283,"#F18B00"]],"strip":[["1991","#1F5FAD","FDP",93.15],["1995","#1F5FAD","FDP",86.02],["1999","#1F5FAD","FDP",81.66],["2003","#1F5FAD","FDP",36.64],["2007","#1F5FAD","FDP",87.26],["2011","#1F5FAD","FDP",74.27],["2015","#3A7D2C","SVP",44.08],["2019","#E07B00","CVP",39.21],["2023","#F18B00","Mitte",62.36]]},"SZ":{"n":"Schwyz","s":"sz","rg":"German-speaking","yr":2023,"seats":4,"chips":[["SVP",2,"#3A7D2C"],["FDP",1,"#1F5FAD"],["Mitte",1,"#F18B00"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",35.86,"#3A7D2C"],"shares":[["SVP",35.86,"#3A7D2C"],["FDP",19.64,"#1F5FAD"],["Mitte",17.57,"#F18B00"],["SP",10.91,"#E3001B"],["Others",9.52,"#9AA0A6"]],"sr":[["Petra Gössi","FDP","#1F5FAD"],["Pirmin Schwander","SVP","#3A7D2C"]],"top":[["Marcel Dettling","SVP",30922,"#3A7D2C"],["Roman Bürgi","SVP",18549,"#3A7D2C"],["Petra Gössi","FDP",16398,"#1F5FAD"]],"strip":[["1991","#E07B00","CVP",32.81],["1995","#E07B00","CVP",27.35],["1999","#3A7D2C","SVP",35.85],["2003","#3A7D2C","SVP",43.65],["2007","#3A7D2C","SVP",44.95],["2011","#3A7D2C","SVP",37.98],["2015","#3A7D2C","SVP",42.63],["2019","#3A7D2C","SVP",36.89],["2023","#3A7D2C","SVP",35.86]]},"OW":{"n":"Obwalden","s":"ow","rg":"German-speaking","yr":2023,"seats":1,"chips":[["SVP",1,"#3A7D2C"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",52.35,"#3A7D2C"],"shares":[["SVP",52.35,"#3A7D2C"],["FDP",47.65,"#1F5FAD"],["CVP",null,"#E07B00"],["SP",null,"#E3001B"],["Others",null,"#9AA0A6"]],"sr":[["Erich Ettlin","Mitte","#F18B00"]],"top":[["Monika Rüegger","SVP",8224,"#3A7D2C"]],"strip":[["1991","#E07B00","CVP",95.29],["1995","#E07B00","CVP",94.15],["1999","#E07B00","CVP",null],["2003","#E07B00","CVP",66.4],["2007","#3A7D2C","SVP",32.94],["2011","#9AA0A6","Others",56.9],["2015","#9AA0A6","Others",65.47],["2019","#3A7D2C","SVP",37.28],["2023","#3A7D2C","SVP",52.35]]},"NW":{"n":"Nidwalden","s":"nw","rg":"German-speaking","yr":2023,"seats":1,"chips":[["Mitte",1,"#F18B00"]],"pt":"Mitte","c":"#F18B00","tie":false,"st":["Mitte",45.34,"#F18B00"],"shares":[["Mitte",45.34,"#F18B00"],["SVP",39.87,"#3A7D2C"],["FDP",14.79,"#1F5FAD"],["CVP",null,"#E07B00"]],"sr":[["Hans Wicki","FDP","#1F5FAD"]],"top":[["Regina Durrer-Knobel","Mitte",8026,"#F18B00"]],"strip":[["1991","#E07B00","CVP",97.69],["1995","#1F5FAD","FDP",48.11],["1999","#1F5FAD","FDP",90.43],["2003","#1F5FAD","FDP",88.52],["2007","#1F5FAD","FDP",null],["2011","#3A7D2C","SVP",45.23],["2015","#3A7D2C","SVP",82.82],["2019","#3A7D2C","SVP",64.2],["2023","#F18B00","Mitte",45.34]]},"GL":{"n":"Glarus","s":"gl","rg":"German-speaking","yr":2023,"seats":1,"chips":[["SVP",1,"#3A7D2C"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",42.59,"#3A7D2C"],"shares":[["SVP",42.59,"#3A7D2C"],["Mitte",31.23,"#F18B00"],["SP",23.4,"#E3001B"],["Others",2.77,"#9AA0A6"],["GRÜNE",null,"#84B414"]],"sr":[["Benjamin Mühlemann","FDP","#1F5FAD"],["Mathias Zopfi","GRÜNE","#84B414"]],"top":[["Markus Schnyder","SVP",5388,"#3A7D2C"]],"strip":[["1991","#E3001B","SP",53.69],["1995","#E3001B","SP",83.9],["1999","#E3001B","SP",85.67],["2003","#E3001B","SP",67.12],["2007","#E3001B","SP",55.55],["2011","#F2D100","BDP",61.71],["2015","#F2D100","BDP",51.47],["2019","#F2D100","BDP",63.03],["2023","#3A7D2C","SVP",42.59]]},"ZG":{"n":"Zug","s":"zg","rg":"German-speaking","yr":2023,"seats":3,"chips":[["SVP",1,"#3A7D2C"],["Mitte",1,"#F18B00"],["GRÜNE",1,"#84B414"]],"pt":"SVP","c":"#3A7D2C","tie":true,"st":["SVP",30.24,"#3A7D2C"],"shares":[["SVP",30.24,"#3A7D2C"],["Mitte",24.94,"#F18B00"],["GRÜNE",16.24,"#84B414"],["FDP",12.96,"#1F5FAD"],["GLP",6.2,"#B7D334"]],"sr":[["Peter Hegglin","Mitte","#F18B00"],["Matthias Michel","FDP","#1F5FAD"]],"top":[["Gerhard Pfister","Mitte",16522,"#F18B00"],["Thomas Aeschi","SVP",15196,"#3A7D2C"],["Manuela Weichelt","GRÜNE",7609,"#84B414"]],"strip":[["1991","#E07B00","CVP",34.19],["1995","#E07B00","CVP",27.11],["1999","#E07B00","CVP",26.36],["2003","#3A7D2C","SVP",27.7],["2007","#3A7D2C","SVP",29.09],["2011","#3A7D2C","SVP",28.31],["2015","#3A7D2C","SVP",30.46],["2019","#3A7D2C","SVP",26.61],["2023","#3A7D2C","SVP",30.24]]},"FR":{"n":"Fribourg","s":"fr","rg":"Multilingual","yr":2023,"seats":7,"chips":[["SVP",2,"#3A7D2C"],["Mitte",2,"#F18B00"],["SP",1,"#E3001B"],["FDP",1,"#1F5FAD"],["GRÜNE",1,"#84B414"]],"pt":"SVP","c":"#3A7D2C","tie":true,"st":["SVP",25.8,"#3A7D2C"],"shares":[["SVP",25.8,"#3A7D2C"],["SP",20.58,"#E3001B"],["Mitte",19.89,"#F18B00"],["FDP",13.3,"#1F5FAD"],["GRÜNE",11.83,"#84B414"]],"sr":[["Isabelle Chassot","Mitte","#F18B00"],["Johanna Gapany","FDP","#1F5FAD"]],"top":[["Pierre-André Page","SVP",31145,"#3A7D2C"],["Valérie Piller Carrard","SP",24923,"#E3001B"],["Nicolas Kolly","SVP",23307,"#3A7D2C"]],"strip":[["1991","#E07B00","CVP",36.83],["1995","#E07B00","CVP",35.95],["1999","#E07B00","CVP",33.72],["2003","#E07B00","CVP",25.38],["2007","#E07B00","CVP",24.77],["2011","#E3001B","SP",26.68],["2015","#3A7D2C","SVP",25.93],["2019","#E3001B","SP",21.23],["2023","#3A7D2C","SVP",25.8]]},"SO":{"n":"Solothurn","s":"so","rg":"German-speaking","yr":2023,"seats":6,"chips":[["SVP",2,"#3A7D2C"],["Mitte",1,"#F18B00"],["FDP",1,"#1F5FAD"],["SP",1,"#E3001B"],["GRÜNE",1,"#84B414"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",28.72,"#3A7D2C"],"shares":[["SVP",28.72,"#3A7D2C"],["Mitte",17.86,"#F18B00"],["FDP",17.39,"#1F5FAD"],["SP",17.24,"#E3001B"],["GRÜNE",9.25,"#84B414"]],"sr":[["Pirmin Bischof","Mitte","#F18B00"],["Franziska Roth","SP","#E3001B"]],"top":[["Christian Imark","SVP",29625,"#3A7D2C"],["Rémy Wyssmann","SVP",21264,"#3A7D2C"],["Franziska Roth","SP",18174,"#E3001B"]],"strip":[["1991","#1F5FAD","FDP",32.77],["1995","#1F5FAD","FDP",25.45],["1999","#E3001B","SP",27.19],["2003","#E3001B","SP",25.37],["2007","#3A7D2C","SVP",27.1],["2011","#3A7D2C","SVP",24.33],["2015","#3A7D2C","SVP",28.83],["2019","#3A7D2C","SVP",25.91],["2023","#3A7D2C","SVP",28.72]]},"BS":{"n":"Basel-Stadt","s":"bs","rg":"German-speaking","yr":2023,"seats":4,"chips":[["SP",1,"#E3001B"],["GRÜNE",1,"#84B414"],["LPS",1,"#5C86C4"],["GLP",1,"#B7D334"]],"pt":"SP","c":"#E3001B","tie":true,"st":["SP",31.8,"#E3001B"],"shares":[["SP",31.8,"#E3001B"],["GRÜNE",17.13,"#84B414"],["SVP",13.64,"#3A7D2C"],["LPS",10.33,"#5C86C4"],["GLP",9.14,"#B7D334"]],"sr":[["Eva Herzog","SP","#E3001B"]],"top":[["Sarah Wyss","SP",22032,"#E3001B"],["Sibel Arslan","GRÜNE",14239,"#84B414"],["Patricia von Falkenstein","LPS",9792,"#5C86C4"]],"strip":[["1991","#E3001B","SP",25.3],["1995","#E3001B","SP",35.53],["1999","#E3001B","SP",33.26],["2003","#E3001B","SP",40.92],["2007","#E3001B","SP",35.16],["2011","#E3001B","SP",29.12],["2015","#E3001B","SP",33.31],["2019","#E3001B","SP",32.65],["2023","#E3001B","SP",31.8]]},"BL":{"n":"Basel-Landschaft","s":"bl","rg":"German-speaking","yr":2023,"seats":7,"chips":[["SVP",2,"#3A7D2C"],["SP",2,"#E3001B"],["FDP",1,"#1F5FAD"],["Mitte",1,"#F18B00"],["GRÜNE",1,"#84B414"]],"pt":"SVP","c":"#3A7D2C","tie":true,"st":["SVP",28.9,"#3A7D2C"],"shares":[["SVP",28.9,"#3A7D2C"],["SP",24.69,"#E3001B"],["FDP",14.23,"#1F5FAD"],["Mitte",10.59,"#F18B00"],["GRÜNE",10.0,"#84B414"]],"sr":[["Maya Graf","GRÜNE","#84B414"]],"top":[["Eric Nussbaumer","SP",33859,"#E3001B"],["Samira Marti","SP",32885,"#E3001B"],["Thomas de Courten","SVP",29610,"#3A7D2C"]],"strip":[["1991","#1F5FAD","FDP",24.76],["1995","#E3001B","SP",25.32],["1999","#E3001B","SP",23.34],["2003","#3A7D2C","SVP",26.49],["2007","#3A7D2C","SVP",28.54],["2011","#3A7D2C","SVP",26.95],["2015","#3A7D2C","SVP",29.78],["2019","#3A7D2C","SVP",25.15],["2023","#3A7D2C","SVP",28.9]]},"SH":{"n":"Schaffhausen","s":"sh","rg":"German-speaking","yr":2023,"seats":2,"chips":[["SVP",1,"#3A7D2C"],["SP",1,"#E3001B"]],"pt":"SVP","c":"#3A7D2C","tie":true,"st":["SVP",39.07,"#3A7D2C"],"shares":[["SVP",39.07,"#3A7D2C"],["SP",27.42,"#E3001B"],["FDP",12.2,"#1F5FAD"],["GLP",6.78,"#B7D334"],["GRÜNE",4.78,"#84B414"]],"sr":[["Hannes Germann","SVP","#3A7D2C"],["Simon Stocker","SP","#E3001B"]],"top":[["Thomas Hurter","SVP",12649,"#3A7D2C"],["Martina Munz","SP",8686,"#E3001B"]],"strip":[["1991","#E3001B","SP",34.15],["1995","#E3001B","SP",37.81],["1999","#1F5FAD","FDP",40.41],["2003","#E3001B","SP",39.69],["2007","#3A7D2C","SVP",39.09],["2011","#3A7D2C","SVP",39.86],["2015","#3A7D2C","SVP",45.29],["2019","#3A7D2C","SVP",39.45],["2023","#3A7D2C","SVP",39.07]]},"AR":{"n":"Appenzell Ausserrhoden","s":"ar","rg":"German-speaking","yr":2023,"seats":1,"chips":[["SVP",1,"#3A7D2C"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",47.65,"#3A7D2C"],"shares":[["SVP",47.65,"#3A7D2C"],["FDP",35.72,"#1F5FAD"],["Mitte",15.9,"#F18B00"],["Others",0.73,"#9AA0A6"]],"sr":[["Andrea Caroni","FDP","#1F5FAD"]],"top":[["David Zuberbühler","SVP",8502,"#3A7D2C"]],"strip":[["1991","#9AA0A6","Others",52.47],["1995","#1F5FAD","FDP",36.44],["1999","#3A7D2C","SVP",37.54],["2003","#1F5FAD","FDP",41.06],["2007","#1F5FAD","FDP",71.98],["2011","#1F5FAD","FDP",51.51],["2015","#3A7D2C","SVP",36.09],["2019","#3A7D2C","SVP",49.46],["2023","#3A7D2C","SVP",47.65]]},"AI":{"n":"Appenzell Innerrhoden","s":"ai","rg":"German-speaking","yr":2023,"seats":1,"chips":[["Mitte",1,"#F18B00"]],"pt":"Mitte","c":"#F18B00","tie":false,"st":["Mitte",86.66,"#F18B00"],"shares":[["Mitte",86.66,"#F18B00"],["Others",10.91,"#9AA0A6"],["SVP",2.43,"#3A7D2C"],["CVP",null,"#E07B00"],["SP",null,"#E3001B"]],"sr":[["Daniel Fässler","Mitte","#F18B00"]],"top":[["Thomas Rechsteiner","Mitte",2423,"#F18B00"]],"strip":[["1991","#E07B00","CVP",98.71],["1995","#E07B00","CVP",85.41],["1999","#E07B00","CVP",73.54],["2003","#E07B00","CVP",69.16],["2007","#E07B00","CVP",84.56],["2011","#E07B00","CVP",76.1],["2015","#E07B00","CVP",76.31],["2019","#E07B00","CVP",61.27],["2023","#F18B00","Mitte",86.66]]},"SG":{"n":"St. Gallen","s":"sg","rg":"German-speaking","yr":2023,"seats":12,"chips":[["SVP",5,"#3A7D2C"],["Mitte",2,"#F18B00"],["FDP",2,"#1F5FAD"],["SP",2,"#E3001B"],["GRÜNE",1,"#84B414"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",34.48,"#3A7D2C"],"shares":[["SVP",34.48,"#3A7D2C"],["Mitte",18.83,"#F18B00"],["FDP",14.45,"#1F5FAD"],["SP",12.73,"#E3001B"],["GRÜNE",8.66,"#84B414"]],"sr":[["Benedikt Würth","Mitte","#F18B00"],["Esther Friedli","SVP","#3A7D2C"]],"top":[["Mike Egger","SVP",70471,"#3A7D2C"],["Lukas Reimann","SVP",60643,"#3A7D2C"],["Roland Rino Büchel","SVP",56077,"#3A7D2C"]],"strip":[["1991","#E07B00","CVP",35.81],["1995","#E07B00","CVP",30.98],["1999","#3A7D2C","SVP",27.61],["2003","#3A7D2C","SVP",33.08],["2007","#3A7D2C","SVP",35.8],["2011","#3A7D2C","SVP",31.52],["2015","#3A7D2C","SVP",35.8],["2019","#3A7D2C","SVP",31.32],["2023","#3A7D2C","SVP",34.48]]},"GR":{"n":"Graubünden","s":"gr","rg":"Multilingual","yr":2023,"seats":5,"chips":[["SVP",2,"#3A7D2C"],["Mitte",1,"#F18B00"],["SP",1,"#E3001B"],["FDP",1,"#1F5FAD"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",30.59,"#3A7D2C"],"shares":[["SVP",30.59,"#3A7D2C"],["Mitte",23.86,"#F18B00"],["SP",17.77,"#E3001B"],["FDP",13.74,"#1F5FAD"],["GLP",6.25,"#B7D334"]],"sr":[["Stefan Engler","Mitte","#F18B00"],["Martin Schmid","FDP","#1F5FAD"]],"top":[["Martin Candinas","Mitte",28400,"#F18B00"],["Magdalena Martullo-Blocher","SVP",21795,"#3A7D2C"],["Jon Pult","SP",21290,"#E3001B"]],"strip":[["1991","#E07B00","CVP",25.49],["1995","#3A7D2C","SVP",26.95],["1999","#3A7D2C","SVP",27.0],["2003","#3A7D2C","SVP",33.86],["2007","#3A7D2C","SVP",34.7],["2011","#3A7D2C","SVP",24.49],["2015","#3A7D2C","SVP",29.73],["2019","#3A7D2C","SVP",29.94],["2023","#3A7D2C","SVP",30.59]]},"AG":{"n":"Aargau","s":"ag","rg":"German-speaking","yr":2023,"seats":16,"chips":[["SVP",7,"#3A7D2C"],["SP",3,"#E3001B"],["FDP",2,"#1F5FAD"],["Mitte",2,"#F18B00"],["GLP",1,"#B7D334"],["GRÜNE",1,"#84B414"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",35.49,"#3A7D2C"],"shares":[["SVP",35.49,"#3A7D2C"],["SP",16.42,"#E3001B"],["FDP",13.05,"#1F5FAD"],["Mitte",12.0,"#F18B00"],["GLP",8.49,"#B7D334"]],"sr":[["Thierry Burkart","FDP","#1F5FAD"],["Marianne Binder-Keller","Mitte","#F18B00"]],"top":[["Benjamin Giezendanner","SVP",93141,"#3A7D2C"],["Martina Bircher","SVP",77305,"#3A7D2C"],["Thomas Burgherr","SVP",74396,"#3A7D2C"]],"strip":[["1991","#3A7D2C","SVP",17.86],["1995","#3A7D2C","SVP",19.82],["1999","#3A7D2C","SVP",31.77],["2003","#3A7D2C","SVP",34.55],["2007","#3A7D2C","SVP",36.19],["2011","#3A7D2C","SVP",34.74],["2015","#3A7D2C","SVP",37.99],["2019","#3A7D2C","SVP",31.53],["2023","#3A7D2C","SVP",35.49]]},"TG":{"n":"Thurgau","s":"tg","rg":"German-speaking","yr":2023,"seats":6,"chips":[["SVP",3,"#3A7D2C"],["Mitte",1,"#F18B00"],["FDP",1,"#1F5FAD"],["SP",1,"#E3001B"]],"pt":"SVP","c":"#3A7D2C","tie":false,"st":["SVP",40.29,"#3A7D2C"],"shares":[["SVP",40.29,"#3A7D2C"],["Mitte",15.34,"#F18B00"],["FDP",10.75,"#1F5FAD"],["SP",10.25,"#E3001B"],["GRÜNE",8.52,"#84B414"]],"sr":[["Brigitte Häberli-Koller","Mitte","#F18B00"],["Jakob Stark","SVP","#3A7D2C"]],"top":[["Diana Gutjahr","SVP",42993,"#3A7D2C"],["Manuel Strupler","SVP",41463,"#3A7D2C"],["Pascal Schmid","SVP",37401,"#3A7D2C"]],"strip":[["1991","#3A7D2C","SVP",23.69],["1995","#3A7D2C","SVP",27.02],["1999","#3A7D2C","SVP",33.22],["2003","#3A7D2C","SVP",41.04],["2007","#3A7D2C","SVP",42.35],["2011","#3A7D2C","SVP",38.67],["2015","#3A7D2C","SVP",39.87],["2019","#3A7D2C","SVP",36.67],["2023","#3A7D2C","SVP",40.29]]},"TI":{"n":"Ticino","s":"ti","rg":"Italian-speaking","yr":2023,"seats":8,"chips":[["FDP",2,"#1F5FAD"],["SVP",2,"#3A7D2C"],["Mitte",1,"#F18B00"],["Lega",1,"#25408F"],["SP",1,"#E3001B"],["GRÜNE",1,"#84B414"]],"pt":"FDP","c":"#1F5FAD","tie":true,"st":["FDP",21.15,"#1F5FAD"],"shares":[["FDP",21.15,"#1F5FAD"],["Mitte",17.68,"#F18B00"],["SVP",15.06,"#3A7D2C"],["Lega",13.48,"#25408F"],["SP",12.5,"#E3001B"]],"sr":[["Marco Chiesa","SVP","#3A7D2C"],["Fabio Regazzi","Mitte","#F18B00"]],"top":[["Alex Farinelli","FDP",27868,"#1F5FAD"],["Fabio Regazzi","Mitte",24651,"#F18B00"],["Piero Marchesi","SVP",20977,"#3A7D2C"]],"strip":[["1991","#1F5FAD","FDP",29.43],["1995","#1F5FAD","FDP",30.47],["1999","#1F5FAD","FDP",27.69],["2003","#1F5FAD","FDP",29.79],["2007","#1F5FAD","FDP",28.11],["2011","#1F5FAD","FDP",24.85],["2015","#1F5FAD","FDP",23.73],["2019","#1F5FAD","FDP",20.53],["2023","#1F5FAD","FDP",21.15]]},"VD":{"n":"Vaud","s":"vd","rg":"French-speaking","yr":2023,"seats":19,"chips":[["SP",6,"#E3001B"],["FDP",4,"#1F5FAD"],["SVP",4,"#3A7D2C"],["GRÜNE",3,"#84B414"],["GLP",1,"#B7D334"],["Mitte",1,"#F18B00"]],"pt":"SP","c":"#E3001B","tie":false,"st":["SP",25.28,"#E3001B"],"shares":[["SP",25.28,"#E3001B"],["FDP",22.37,"#1F5FAD"],["SVP",19.16,"#3A7D2C"],["GRÜNE",13.51,"#84B414"],["GLP",7.54,"#B7D334"]],"sr":[["Pierre-Yves Maillard","SP","#E3001B"],["Pascal Broulis","FDP","#1F5FAD"]],"top":[["Pierre-Yves Maillard","SP",73626,"#E3001B"],["Roger Nordmann","SP",55530,"#E3001B"],["Samuel Bendahan","SP",55404,"#E3001B"]],"strip":[["1991","#1F5FAD","FDP",26.35],["1995","#1F5FAD","FDP",23.44],["1999","#1F5FAD","FDP",24.99],["2003","#E3001B","SP",21.7],["2007","#3A7D2C","SVP",22.41],["2011","#E3001B","SP",25.16],["2015","#1F5FAD","FDP",26.84],["2019","#1F5FAD","FDP",23.34],["2023","#E3001B","SP",25.28]]},"VS":{"n":"Valais","s":"vs","rg":"Multilingual","yr":2023,"seats":8,"chips":[["Mitte",3,"#F18B00"],["SVP",2,"#3A7D2C"],["FDP",1,"#1F5FAD"],["SP",1,"#E3001B"],["GRÜNE",1,"#84B414"]],"pt":"Mitte","c":"#F18B00","tie":false,"st":["Mitte",35.39,"#F18B00"],"shares":[["Mitte",35.39,"#F18B00"],["SVP",24.47,"#3A7D2C"],["FDP",14.66,"#1F5FAD"],["SP",14.3,"#E3001B"],["GRÜNE",8.41,"#84B414"]],"sr":[["Beat Rieder","Mitte","#F18B00"],["Marianne Maret","Mitte","#F18B00"]],"top":[["Sidney Kamerzin","Mitte",31398,"#F18B00"],["Philipp Matthias Bregy","Mitte",28872,"#F18B00"],["Benjamin Roduit","Mitte",28575,"#F18B00"]],"strip":[["1991","#E07B00","CVP",54.38],["1995","#E07B00","CVP",54.88],["1999","#E07B00","CVP",51.41],["2003","#E07B00","CVP",47.89],["2007","#E07B00","CVP",44.92],["2011","#E07B00","CVP",39.9],["2015","#E07B00","CVP",39.79],["2019","#E07B00","CVP",34.78],["2023","#F18B00","Mitte",35.39]]},"NE":{"n":"Neuchâtel","s":"ne","rg":"French-speaking","yr":2023,"seats":4,"chips":[["SP",1,"#E3001B"],["FDP",1,"#1F5FAD"],["SVP",1,"#3A7D2C"],["GRÜNE",1,"#84B414"]],"pt":"SP","c":"#E3001B","tie":true,"st":["SP",22.51,"#E3001B"],"shares":[["SP",22.51,"#E3001B"],["FDP",20.96,"#1F5FAD"],["SVP",17.3,"#3A7D2C"],["GRÜNE",16.49,"#84B414"],["PdA/Sol.",11.67,"#A3171C"]],"sr":[["Baptiste Hurni","SP","#E3001B"],["Céline Vara","GRÜNE","#84B414"]],"top":[["Baptiste Hurni","SP",14025,"#E3001B"],["Damien Cottier","FDP",11603,"#1F5FAD"],["Fabien Fivaz","GRÜNE",10197,"#84B414"]],"strip":[["1991","#E3001B","SP",29.79],["1995","#E3001B","SP",28.15],["1999","#E3001B","SP",27.98],["2003","#E3001B","SP",29.24],["2007","#E3001B","SP",25.92],["2011","#1F5FAD","FDP",26.86],["2015","#1F5FAD","FDP",24.43],["2019","#1F5FAD","FDP",22.35],["2023","#E3001B","SP",22.51]]},"GE":{"n":"Genève","s":"ge","rg":"French-speaking","yr":2023,"seats":12,"chips":[["SP",3,"#E3001B"],["FDP",2,"#1F5FAD"],["GRÜNE",2,"#84B414"],["SVP",2,"#3A7D2C"],["MCR",2,"#C9A400"],["Mitte",1,"#F18B00"]],"pt":"SP","c":"#E3001B","tie":false,"st":["SP",18.35,"#E3001B"],"shares":[["SP",18.35,"#E3001B"],["FDP",15.67,"#1F5FAD"],["GRÜNE",15.37,"#84B414"],["SVP",15.26,"#3A7D2C"],["MCR",12.3,"#C9A400"]],"sr":[["Mauro Poggia","MCR","#C9A400"],["Carlo Sommaruga","SP","#E3001B"]],"top":[["Simone De Montmollin","FDP",32414,"#1F5FAD"],["Cyril Aellen","FDP",30881,"#1F5FAD"],["Christian Dandrès","SP",22700,"#E3001B"]],"strip":[["1991","#E3001B","SP",26.41],["1995","#E3001B","SP",29.96],["1999","#E3001B","SP",19.98],["2003","#E3001B","SP",24.76],["2007","#3A7D2C","SVP",21.06],["2011","#E3001B","SP",19.14],["2015","#1F5FAD","FDP",20.51],["2019","#84B414","GRÜNE",24.61],["2023","#E3001B","SP",18.35]]},"JU":{"n":"Jura","s":"ju","rg":"French-speaking","yr":2023,"seats":2,"chips":[["SP",1,"#E3001B"],["SVP",1,"#3A7D2C"]],"pt":"SP","c":"#E3001B","tie":true,"st":["SP",29.63,"#E3001B"],"shares":[["SP",29.63,"#E3001B"],["Mitte",26.45,"#F18B00"],["SVP",19.1,"#3A7D2C"],["GRÜNE",11.08,"#84B414"],["FDP",8.67,"#1F5FAD"]],"sr":[["Charles Juillard","Mitte","#F18B00"],["Mathilde Crevoisier Crelier","SP","#E3001B"]],"top":[["Pierre-Alain Fridez","SP",6665,"#E3001B"],["Thomas Stettler","SVP",4380,"#3A7D2C"]],"strip":[["1991","#E07B00","CVP",36.04],["1995","#E07B00","CVP",38.18],["1999","#E07B00","CVP",39.19],["2003","#E07B00","CVP",39.45],["2007","#E3001B","SP",36.93],["2011","#E07B00","CVP",33.25],["2015","#E07B00","CVP",27.63],["2019","#E3001B","SP",27.01],["2023","#E3001B","SP",29.63]]}},"year":2023,"next":"24 October 2027"};
+(function(){
+  var D = window.CS, SEATS = D.seats, map, layer, lyr = 'all', mode = 'party', G = null;
+  function norm(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function inRegion(cd){ return lyr === 'all' || (SEATS[cd] && SEATS[cd].rg === lyr); }
+  function codes(){ return Object.keys(SEATS).filter(inRegion); }
+  function panel(h){ document.getElementById('cs-panel').innerHTML = h; }
+  function n(x){ return x == null ? '' : x.toLocaleString('de-CH'); }
+  function fill(s){ return mode === 'party' ? s.c : (s.st ? s.st[2] : '#C9CED6'); }
+
+  function totals(){
+    var el = document.getElementById('cs-tot'), t = {}, pc = {};
+    codes().forEach(function(k){ SEATS[k].chips.forEach(function(c){ t[c[0]] = (t[c[0]] || 0) + c[1]; pc[c[0]] = c[2]; }); });
+    var rows = Object.keys(t).map(function(p){ return [p, pc[p], t[p]]; }).sort(function(a, b){ return b[2] - a[2] || (a[0] > b[0] ? 1 : -1); });
+    var total = rows.reduce(function(a, r){ return a + r[2]; }, 0);
+    if (!total) { el.innerHTML = '<span class="cs-mu">No results stored yet.</span>'; return; }
+    var rings = Math.max(4, Math.round(Math.sqrt(total / 3.2))), R0 = 40, R1 = 118, radii = [], seats = [], cols = [];
+    for (var r = 0; r < rings; r++) radii.push(R0 + (R1 - R0) * r / (rings - 1));
+    var circ = radii.reduce(function(a, x){ return a + x; }, 0), placed = 0;
+    radii.forEach(function(rad, k){ var m = k === rings - 1 ? total - placed : Math.round(total * rad / circ); placed += m;
+      for (var i = 0; i < m; i++) seats.push([Math.PI * (1 - (m === 1 ? .5 : i / (m - 1))), rad]); });
+    seats.sort(function(a, b){ return b[0] - a[0]; });
+    rows.forEach(function(x){ for (var i = 0; i < x[2]; i++) cols.push(x[1]); });
+    var dot = Math.max(1.6, Math.min(5, 82 / Math.sqrt(Math.max(total, 1))));
+    var svg = '<svg viewBox="-125 -125 250 130" class="cs-hemi" role="img" aria-label="' + total + ' Nationalrat members by party">' + seats.map(function(x, i){
+      return '<circle cx="' + (x[1] * Math.cos(x[0])).toFixed(1) + '" cy="' + (-x[1] * Math.sin(x[0])).toFixed(1) + '" r="' + dot + '" fill="' + cols[i] + '"/>'; }).join('') +
+      '<text x="0" y="-6" text-anchor="middle" font-size="22" font-weight="900" fill="#20242a">' + total + '</text></svg>';
+    el.innerHTML = '<div class="cs-hemiw">' + svg + '<div style="display:grid;gap:.45rem"><div class="h"><b>' + total + ' Nationalrat members elected ' + D.year + (lyr === 'all' ? '' : ' in the ' + esc(lyr) + ' cantons') + '</b><span>' +
+      (lyr === 'all' ? (Math.floor(total / 2) + 1) + ' for a majority · ' : '') + 'the next election is on ' + esc(D.next) + '</span></div>' +
+      '<div class="cs-chips">' + rows.map(function(r){ return '<span><i style="background:' + r[1] + '"></i>' + esc(r[0]) + ' <b>' + r[2] + '</b></span>'; }).join('') + '</div></div></div>';
+  }
+
+  function who(x){ return '<div class="cs-rp"><i style="background:' + x[2] + '"></i><span><b>' + esc(x[0]) + '</b> <small class="cs-mu">' + esc(x[1]) + '</small></span></div>'; }
+  function panelSeat(cd){
+    var s = SEATS[cd]; if (!s) return;
+    var h = '<div><h3>' + esc(s.n) + '</h3><span class="cs-mu">' + esc(cd) + ' · ' + esc(s.rg) + (s.seats ? ' · ' + s.seats + ' Nationalrat seat' + (s.seats > 1 ? 's' : '') : '') + '</span></div>';
+    if (s.chips.length) {
+      h += '<div class="cs-lvl">Nationalrat members elected ' + s.yr + ', by party</div><div class="cs-bar2">' + s.chips.map(function(c){ return '<i title="' + esc(c[0]) + ' ' + c[1] + '" style="width:' + (100 * c[1] / s.seats) + '%;background:' + c[2] + '"></i>'; }).join('') + '</div>';
+      h += '<div class="cs-chips">' + s.chips.map(function(c){ return '<span><i style="background:' + c[2] + '"></i>' + esc(c[0]) + ' <b>' + c[1] + '</b></span>'; }).join('') + '</div>';
+    }
+    if (s.shares.length) h += '<div class="cs-lvl">Party strength ' + s.yr + '</div>' + s.shares.slice(0, 4).map(function(p){ return '<div class="cs-rp"><i style="background:' + p[2] + '"></i><span style="display:flex;justify-content:space-between;gap:.4rem"><span>' + esc(p[0]) + '</span><b>' + (p[1] != null ? p[1].toFixed(1) + '%' : '') + '</b></span></div>'; }).join('');
+    if (s.top.length) h += '<div class="cs-lvl">Most-voted members elected</div>' + s.top.map(function(t){ return '<div class="cs-rp"><i style="background:' + t[3] + '"></i><span style="display:flex;justify-content:space-between;gap:.4rem"><span>' + esc(t[0]) + ' <small class="cs-mu">' + esc(t[1]) + '</small></span><b>' + n(t[2]) + '</b></span></div>'; }).join('');
+    if (s.sr.length) h += '<div class="cs-lvl">Ständerat elected ' + s.yr + '</div>' + s.sr.map(who).join('');
+    if (s.strip.length > 1) h += '<div class="cs-lvl">Strongest party, last ' + s.strip.length + ' elections</div><div class="cs-hist">' + s.strip.map(function(x){ return '<i title="' + esc(x[0] + ' · ' + x[2] + ' ' + (x[3] != null ? x[3].toFixed(1) + '%' : '')) + '" style="background:' + x[1] + '"></i>'; }).join('') + '</div>' +
+      '<span class="cs-mu" style="display:flex;justify-content:space-between;font-size:.7rem"><span>' + esc(s.strip[0][0]) + '</span><span>' + esc(s.strip[s.strip.length - 1][0]) + '</span></span>';
+    h += '<div class="cs-btns"><a href="/ch/constituencies/' + s.s + '.html">Canton page →</a></div>';
+    panel(h);
+  }
+
+  function draw(){
+    totals(); table();
+    if (!map || !G) return;
+    if (layer) map.removeLayer(layer);
+    var seen = {}, leg = document.getElementById('cs-leg');
+    layer = L.geoJSON(G, {style:function(f){ var s = SEATS[f.properties.cd] || {}, on = inRegion(f.properties.cd);
+        return {color:'#fff', weight:.8, fillColor:!on ? '#E3E7EC' : (s.c ? fill(s) : '#ccc'), fillOpacity:on ? .88 : .6}; },
+      onEachFeature:function(f, l){ var s = SEATS[f.properties.cd]; if (!s) return; l.bindTooltip(esc(s.n) + ' · ' + (mode === 'party' ? esc(s.pt) + (s.tie ? ' (tied)' : '') : (s.st ? esc(s.st[0]) + ' ' + s.st[1].toFixed(1) + '%' : 'no result')));
+        l.on('click', function(){ panelSeat(f.properties.cd); }); }}).addTo(map);
+    var shown = L.geoJSON({type:'FeatureCollection', features:G.features.filter(function(f){ return inRegion(f.properties.cd); })});
+    if (shown.getLayers().length) map.fitBounds(shown.getBounds().pad(.03));
+    codes().forEach(function(k){ var s = SEATS[k]; if (mode === 'party') seen[s.pt] = s.c; else if (s.st) seen[s.st[0]] = s.st[2]; });
+    leg.innerHTML = Object.keys(seen).sort().map(function(p){ return '<span><i style="background:' + seen[p] + '"></i>' + esc(p) + '</span>'; }).join('') +
+      '<span class="cs-mu">' + (mode === 'party' ? 'the party with the most Nationalrat members elected in ' + D.year + ' in each canton' : 'the party with the largest share of the Nationalrat vote in ' + D.year) + '</span>';
+  }
+
+  var q = document.getElementById('cs-q'), body = document.getElementById('cs-body'), cnt = document.getElementById('cs-n'), sort = 'seats', dir = -1;
+  function table(){
+    var qq = norm(q.value);
+    var rows = codes().map(function(k){ var s = SEATS[k]; return {cd:k, n:s.n, seats:s.seats, party:s.pt, ps:s.chips.length ? s.chips[0][1] : null, np:s.chips.length, st:s.st ? s.st[0] : '', sh:s.st ? s.st[1] : null, sr:s.sr.map(function(x){ return x[0] + ' (' + x[1] + ')'; }).join(', '), rg:s.rg, s:s}; })
+      .filter(function(r){ return !qq || norm(r.n + ' ' + r.cd + ' ' + r.party + ' ' + r.st + ' ' + r.sr + ' ' + r.rg + ' ' + r.s.top.map(function(x){ return x[0]; }).join(' ')).indexOf(qq) >= 0; });
+    rows.sort(function(a, b){ var x = a[sort], y = b[sort]; return (x == null) - (y == null) || (x > y ? 1 : x < y ? -1 : 0) * dir; });
+    body.innerHTML = '<table class="cs"><thead><tr><th data-s="n">Canton</th><th data-s="seats" class="n">Seats</th><th data-s="party">Most seats</th><th data-s="ps" class="n">Its seats</th><th data-s="np" class="n">Parties elected</th><th data-s="st">Strongest party</th><th data-s="sh" class="n">Its share</th><th data-s="sr">Ständerat</th></tr></thead><tbody>' + rows.map(function(r){
+        return '<tr><td><a href="/ch/constituencies/' + r.s.s + '.html">' + esc(r.n) + '</a> <span class="cs-mu">' + esc(r.cd) + '</span></td><td class="n">' + r.seats + '</td><td><i class="cs-sw" style="background:' + r.s.c + '"></i>' + esc(r.party) + (r.s.tie ? ' <span class="cs-mu">(tied)</span>' : '') +
+          '</td><td class="n">' + (r.ps == null ? '' : r.ps) + '</td><td class="n">' + r.np + '</td><td>' + esc(r.st) + '</td><td class="n">' + (r.sh == null ? '' : r.sh.toFixed(1) + '%') + '</td><td>' + esc(r.sr) + '</td></tr>'; }).join('') + '</tbody></table>';
+    cnt.textContent = rows.length + ' cantons';
+    [].forEach.call(body.querySelectorAll('th[data-s]'), function(th){ th.onclick = function(){ dir = sort === th.dataset.s ? -dir : 1; sort = th.dataset.s; table(); }; });
+  }
+  document.getElementById('cs-tabs').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
+    [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); lyr = b.dataset.l; draw(); });
+  document.getElementById('cs-mode').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
+    [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); mode = b.dataset.c; draw(); });
+  q.addEventListener('input', function(){ table(); });
+
+  draw();
+  if (!window.L) { document.getElementById('cs-map').innerHTML = '<p class="cs-note" style="padding:1rem">The map could not load.</p>'; return; }
+  map = L.map('cs-map', {zoomSnap:.25}).setView([46.8, 8.2], 7.5);
+  map.attributionControl.setPrefix('').addAttribution('Boundaries: © swisstopo');
+  getJSON('/geo/ch-cantons.geojson').then(function(j){ G = j; draw(); panelSeat('ZH'); });
+})();
+</script></div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

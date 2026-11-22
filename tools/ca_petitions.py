@@ -207,8 +207,13 @@ class Run:
         self.tax, self.wl, self.limit, self.budget, self.log = tax, wl, limit, budget, log
         self.fetched = self.stored = self.ours = self.gaps = self.empty = 0
         self.stopped = None
+        self.closed = None
 
     def spent(self):
+        if self.closed:
+            # The House closed for the run (src/http's breaker, 22 October
+            # 2026): every later number would be a page never asked for.
+            return True
         if self.limit is not None and self.fetched >= self.limit:
             self.stopped = self.stopped or ("fetch cap ({0}) reached; the rest lands on "
                                             "the next run -- disclosed, not silent".format(self.limit))
@@ -225,6 +230,17 @@ class Run:
             page = self.client.get_text(DETAILS.format(number), FEED,
                                         "petition-" + number, archive=False)
         except FetchError as exc:
+            if getattr(exc, "host_closed", False):
+                # ONE gap for the host, not one per petition number: on 22
+                # October 2026 a refusing House cost 184 requests and 184 gaps.
+                self.fetched -= 1
+                self.closed = str(exc)
+                self.conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                                  (self.today, FEED, "petitions not read from {0}: {1}".format(
+                                      number, exc)))
+                self.log("  [gap] petitions from {0} on not read: {1}".format(number, str(exc)[:120]))
+                self.gaps += 1
+                return None
             self.conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                               (self.today, FEED, "{0}: {1}".format(number, exc)))
             self.log("  [gap] {0}: {1}".format(number, str(exc)[:70]))
@@ -422,7 +438,8 @@ def main():
               n("SELECT COUNT(*) FROM ca_petitions WHERE areas NOT IN ('[]','[11]')"),
               prefix, highest_presented(conn, prefix), highest_e(conn)))
     conn.close()
-    return 1 if run.gaps else 0
+    # 3 = stored what it could, with gaps (the house pattern, 22 October 2026).
+    return 3 if run.gaps else 0
 
 
 if __name__ == "__main__":

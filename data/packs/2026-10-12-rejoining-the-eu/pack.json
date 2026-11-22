@@ -1,0 +1,1378 @@
+{
+ "event_start": "2026-10-12T15:29:38+00:00",
+ "title": "Rejoining the EU",
+ "house": "Commons",
+ "date": "2026-10-12",
+ "ext_id": "3E0103A6-35CB-40F7-8579-61E9B8FF3872",
+ "event": "28fdc1d5-e509-4a4a-a3f6-50b21e28fd55",
+ "divisions": [],
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/28fdc1d5-e509-4a4a-a3f6-50b21e28fd55_0D62A9b/materials/UE7nMtR4jD_0D62A9b/vod-idx.ism/.m3u8",
+ "directions": {
+  "5067": {
+   "stance": 0,
+   "why": "Debate on EU rejoining, unrelated to CitizenGO's policy areas.",
+   "words": 2535
+  },
+  "5031": {
+   "stance": 0,
+   "why": "Debate on EU rejoining, no connection to CitizenGO issues.",
+   "words": 1852
+  },
+  "4384": {
+   "stance": 0,
+   "why": "Opposition response on EU rejoining, not relevant to listed issues.",
+   "words": 1665
+  },
+  "5288": {
+   "stance": 0,
+   "why": "Lib Dem speech on EU membership, unrelated to CitizenGO areas.",
+   "words": 1523
+  },
+  "40": {
+   "stance": 0,
+   "why": "Pro-Brexit economic argument, no bearing on CitizenGO's positions.",
+   "words": 1275
+  },
+  "5344": {
+   "stance": 0,
+   "why": "Speech on EU trade barriers, irrelevant to CitizenGO's agenda.",
+   "words": 1098
+  },
+  "4088": {
+   "stance": 0,
+   "why": "Critique of Brexit's economic effects, unrelated to listed policy areas.",
+   "words": 948
+  },
+  "4858": {
+   "stance": 0,
+   "why": "Debate contesting Brexit statistics, no relevance to CitizenGO issues.",
+   "words": 776
+  },
+  "1440": {
+   "stance": 0,
+   "why": "Speech urging rejoining EU, unrelated to CitizenGO's concerns.",
+   "words": 754
+  },
+  "5299": {
+   "stance": 0,
+   "why": "Speech on Brexit's economic impact, not tied to CitizenGO issues.",
+   "words": 735
+  },
+  "4510": {
+   "stance": 0,
+   "why": "Reflection on Brexit division, irrelevant to CitizenGO's agenda.",
+   "words": 719
+  },
+  "5212": {
+   "stance": 0,
+   "why": "Debate on UK-EU relations, no connection to CitizenGO's positions.",
+   "words": 692
+  },
+  "5216": {
+   "stance": 0,
+   "why": "Speech criticising Brexit, unrelated to CitizenGO's policy areas.",
+   "words": 691
+  },
+  "5199": {
+   "stance": 0,
+   "why": "Personal anecdote on EU relations, no bearing on listed issues.",
+   "words": 682
+  },
+  "4471": {
+   "stance": 0,
+   "why": "Speech on associate EU membership, unrelated to CitizenGO's concerns.",
+   "words": 644
+  },
+  "4382": {
+   "stance": 0,
+   "why": "Pro-rejoin speech, not connected to CitizenGO's specific policy areas.",
+   "words": 585
+  },
+  "5449": {
+   "stance": 0,
+   "why": "Scottish perspective on Brexit, irrelevant to CitizenGO's agenda.",
+   "words": 552
+  },
+  "5268": {
+   "stance": 0,
+   "why": "Critique of Brexit promises, unrelated to CitizenGO's policy areas.",
+   "words": 524
+  },
+  "5321": {
+   "stance": 0,
+   "why": "Speech on Brexit's economic harm, no relevance to CitizenGO issues.",
+   "words": 519
+  },
+  "4676": {
+   "stance": 0,
+   "why": "Pro-EU membership speech, unrelated to CitizenGO's listed concerns.",
+   "words": 509
+  },
+  "5122": {
+   "stance": 0,
+   "why": "Debate on EU rejoining, not relevant to listed CitizenGO areas.",
+   "words": 491
+  },
+  "5208": {
+   "stance": 0,
+   "why": "EU rejoining debate, unrelated to listed CitizenGO issues.",
+   "words": 475
+  },
+  "5102": {
+   "stance": 0,
+   "why": "EU rejoining debate, irrelevant to CitizenGO's listed concerns.",
+   "words": 422
+  },
+  "5078": {
+   "stance": 0,
+   "why": "EU rejoining debate, not related to CitizenGO's policy areas.",
+   "words": 412
+  },
+  "5157": {
+   "stance": 0,
+   "why": "EU rejoining debate, no relevance to listed CitizenGO issues.",
+   "words": 350
+  },
+  "5327": {
+   "stance": 0,
+   "why": "EU rejoining debate exchange, unrelated to CitizenGO areas.",
+   "words": 204
+  },
+  "5064": {
+   "stance": 0,
+   "why": "EU rejoining debate, no bearing on CitizenGO's concerns.",
+   "words": 147
+  },
+  "5165": {
+   "stance": 0,
+   "why": "EU rejoining debate, procedural remarks, irrelevant to listed issues.",
+   "words": 145
+  },
+  "4518": {
+   "stance": 0,
+   "why": "EU rejoining debate, unrelated to CitizenGO's policy focus.",
+   "words": 130
+  },
+  "5213": {
+   "stance": 0,
+   "why": "EU rejoining debate, no relevance to CitizenGO's areas.",
+   "words": 98
+  },
+  "5279": {
+   "stance": 0,
+   "why": "EU rejoining debate, irrelevant to listed CitizenGO issues.",
+   "words": 97
+  },
+  "4671": {
+   "stance": 0,
+   "why": "EU rejoining debate, no bearing on CitizenGO's concerns.",
+   "words": 94
+  },
+  "4656": {
+   "stance": 0,
+   "why": "EU rejoining debate, unrelated to CitizenGO's policy areas.",
+   "words": 92
+  },
+  "4612": {
+   "stance": 0,
+   "why": "EU rejoining debate, irrelevant to listed CitizenGO issues.",
+   "words": 84
+  },
+  "5075": {
+   "stance": 0,
+   "why": "EU rejoining debate, unrelated to CitizenGO's concerns.",
+   "words": 78
+  },
+  "5047": {
+   "stance": 0,
+   "why": "EU rejoining debate, procedural question, no relevance to CitizenGO areas.",
+   "words": 74
+  },
+  "5111": {
+   "stance": 0,
+   "why": "EU rejoining debate, unrelated to CitizenGO's policy focus.",
+   "words": 63
+  },
+  "4425": {
+   "stance": 0,
+   "why": "EU rejoining debate, irrelevant to CitizenGO's listed issues.",
+   "words": 57
+  },
+  "4591": {
+   "stance": 0,
+   "why": "EU rejoining debate, procedural clarification, no relevance.",
+   "words": 51
+  },
+  "5230": {
+   "stance": 0,
+   "why": "Procedural interjections only, no substantive content or relevance.",
+   "words": 26
+  },
+  "5326": {
+   "stance": 0,
+   "why": "Procedural intervention request, no substantive stance shown.",
+   "words": 8
+  },
+  "5336": {
+   "stance": 0,
+   "why": "Procedural marker only, no substantive content.",
+   "words": 1
+  }
+ },
+ "areas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "speakers": [
+  {
+   "key": "5067",
+   "name": "Tony Vaughan",
+   "party": "Lab",
+   "seat": "Folkestone and Hythe",
+   "spans": [
+    [
+     "2026-10-12T00:00:00+01:00",
+     "2026-10-12T00:01:32+01:00"
+    ],
+    [
+     "2026-10-12T16:32:58+01:00",
+     "2026-10-12T16:33:40+01:00"
+    ],
+    [
+     "2026-10-12T16:34:27+01:00",
+     "2026-10-12T16:35:38+01:00"
+    ],
+    [
+     "2026-10-12T16:36:21+01:00",
+     "2026-10-12T16:37:39+01:00"
+    ],
+    [
+     "2026-10-12T16:38:10+01:00",
+     "2026-10-12T16:38:26+01:00"
+    ],
+    [
+     "2026-10-12T16:39:35+01:00",
+     "2026-10-12T16:41:03.442159+01:00"
+    ],
+    [
+     "2026-10-12T16:41:09+01:00",
+     "2026-10-12T16:41:18+01:00"
+    ],
+    [
+     "2026-10-12T16:41:18+01:00",
+     "2026-10-12T16:43:51+01:00"
+    ],
+    [
+     "2026-10-12T16:54:41+01:00",
+     "2026-10-12T16:54:49+01:00"
+    ],
+    [
+     "2026-10-12T18:52:28+01:00",
+     "2026-10-12T18:53:46.674938+01:00"
+    ],
+    [
+     "2026-10-12T18:53:51+01:00",
+     "2026-10-12T18:54:05+01:00"
+    ],
+    [
+     "2026-10-12T18:54:57.656410+01:00",
+     "2026-10-12T18:55:10+01:00"
+    ],
+    [
+     "2026-10-12T18:56:15+01:00",
+     "2026-10-12T18:59:00+01:00"
+    ]
+   ],
+   "first": "2026-10-12T00:00:00+01:00"
+  },
+  {
+   "key": "5031",
+   "name": "Mark Ferguson",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-12T18:37:12+01:00",
+     "2026-10-12T18:39:44+01:00"
+    ],
+    [
+     "2026-10-12T18:44:19+01:00",
+     "2026-10-12T18:45:13.604575+01:00"
+    ],
+    [
+     "2026-10-12T18:44:19+01:00",
+     "2026-10-12T18:45:13.604575+01:00"
+    ],
+    [
+     "2026-10-12T18:45:36+01:00",
+     "2026-10-12T18:47:56+01:00"
+    ],
+    [
+     "2026-10-12T18:48:08+01:00",
+     "2026-10-12T18:48:10+01:00"
+    ],
+    [
+     "2026-10-12T18:48:19+01:00",
+     "2026-10-12T18:48:31+01:00"
+    ],
+    [
+     "2026-10-12T18:48:58+01:00",
+     "2026-10-12T18:48:59+01:00"
+    ],
+    [
+     "2026-10-12T18:48:56+01:00",
+     "2026-10-12T18:48:59+01:00"
+    ],
+    [
+     "2026-10-12T18:50:05+01:00",
+     "2026-10-12T18:50:06.697674+01:00"
+    ],
+    [
+     "2026-10-12T18:50:07.441860+01:00",
+     "2026-10-12T18:50:08+01:00"
+    ],
+    [
+     "2026-10-12T18:50:15+01:00",
+     "2026-10-12T18:50:26+01:00"
+    ],
+    [
+     "2026-10-12T18:51:09+01:00",
+     "2026-10-12T18:51:48+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:37:12+01:00"
+  },
+  {
+   "key": "4384",
+   "name": "Mike Wood",
+   "party": "Con",
+   "seat": "Kingswinford and South Staffordshire",
+   "spans": [
+    [
+     "2026-10-12T18:21:00+01:00",
+     "2026-10-12T18:23:36+01:00"
+    ],
+    [
+     "2026-10-12T18:25:17+01:00",
+     "2026-10-12T18:25:33+01:00"
+    ],
+    [
+     "2026-10-12T18:26:21+01:00",
+     "2026-10-12T18:26:23+01:00"
+    ],
+    [
+     "2026-10-12T18:28:37+01:00",
+     "2026-10-12T18:28:44+01:00"
+    ],
+    [
+     "2026-10-12T18:28:44+01:00",
+     "2026-10-12T18:28:53+01:00"
+    ],
+    [
+     "2026-10-12T18:29:12.736842+01:00",
+     "2026-10-12T18:30:08+01:00"
+    ],
+    [
+     "2026-10-12T18:30:11.375000+01:00",
+     "2026-10-12T18:30:17+01:00"
+    ],
+    [
+     "2026-10-12T18:30:28+01:00",
+     "2026-10-12T18:30:31+01:00"
+    ],
+    [
+     "2026-10-12T18:30:39.775000+01:00",
+     "2026-10-12T18:31:10+01:00"
+    ],
+    [
+     "2026-10-12T18:31:12+01:00",
+     "2026-10-12T18:31:19+01:00"
+    ],
+    [
+     "2026-10-12T18:32:19.477273+01:00",
+     "2026-10-12T18:32:59+01:00"
+    ],
+    [
+     "2026-10-12T18:35:14+01:00",
+     "2026-10-12T18:37:12+01:00"
+    ],
+    [
+     "2026-10-12T18:35:12+01:00",
+     "2026-10-12T18:36:14+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:21:00+01:00"
+  },
+  {
+   "key": "5288",
+   "name": "Dr Al Pinkerton",
+   "party": "LD",
+   "seat": "Surrey Heath",
+   "spans": [
+    [
+     "2026-10-12T18:09:44+01:00",
+     "2026-10-12T18:12:03.318447+01:00"
+    ],
+    [
+     "2026-10-12T18:12:09.110680+01:00",
+     "2026-10-12T18:12:21+01:00"
+    ],
+    [
+     "2026-10-12T18:12:42+01:00",
+     "2026-10-12T18:13:01+01:00"
+    ],
+    [
+     "2026-10-12T18:13:37+01:00",
+     "2026-10-12T18:13:38.935484+01:00"
+    ],
+    [
+     "2026-10-12T18:13:50.173554+01:00",
+     "2026-10-12T18:14:25+01:00"
+    ],
+    [
+     "2026-10-12T18:15:24+01:00",
+     "2026-10-12T18:21:00+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:09:44+01:00"
+  },
+  {
+   "key": "40",
+   "name": "Sir Bernard Jenkin",
+   "party": "Con",
+   "seat": "Harwich and North Essex",
+   "spans": [
+    [
+     "2026-10-12T16:53:24+01:00",
+     "2026-10-12T16:54:41+01:00"
+    ],
+    [
+     "2026-10-12T16:55:00+01:00",
+     "2026-10-12T16:57:39+01:00"
+    ],
+    [
+     "2026-10-12T16:59:06+01:00",
+     "2026-10-12T16:59:14+01:00"
+    ],
+    [
+     "2026-10-12T17:06:17+01:00",
+     "2026-10-12T17:06:25+01:00"
+    ],
+    [
+     "2026-10-12T18:12:03.318447+01:00",
+     "2026-10-12T18:12:09.110680+01:00"
+    ],
+    [
+     "2026-10-12T18:12:21+01:00",
+     "2026-10-12T18:12:28+01:00"
+    ],
+    [
+     "2026-10-12T18:13:08+01:00",
+     "2026-10-12T18:13:37+01:00"
+    ],
+    [
+     "2026-10-12T18:13:38.935484+01:00",
+     "2026-10-12T18:13:39.849462+01:00"
+    ],
+    [
+     "2026-10-12T18:13:41.086022+01:00",
+     "2026-10-12T18:13:42+01:00"
+    ],
+    [
+     "2026-10-12T18:26:23+01:00",
+     "2026-10-12T18:27:14+01:00"
+    ],
+    [
+     "2026-10-12T18:39:44+01:00",
+     "2026-10-12T18:41:02+01:00"
+    ],
+    [
+     "2026-10-12T18:53:46.674938+01:00",
+     "2026-10-12T18:53:51+01:00"
+    ],
+    [
+     "2026-10-12T18:54:41+01:00",
+     "2026-10-12T18:54:57.656410+01:00"
+    ],
+    [
+     "2026-10-12T18:55:10+01:00",
+     "2026-10-12T18:55:18+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:53:24+01:00"
+  },
+  {
+   "key": "5344",
+   "name": "Ben Coleman",
+   "party": "Lab",
+   "seat": "Chelsea and Fulham",
+   "spans": [
+    [
+     "2026-10-12T16:58:37+01:00",
+     "2026-10-12T16:59:06+01:00"
+    ],
+    [
+     "2026-10-12T16:59:06+01:00",
+     "2026-10-12T17:01:21+01:00"
+    ],
+    [
+     "2026-10-12T17:02:06+01:00",
+     "2026-10-12T17:04:00+01:00"
+    ],
+    [
+     "2026-10-12T18:14:25+01:00",
+     "2026-10-12T18:15:21+01:00"
+    ],
+    [
+     "2026-10-12T18:35:12.115385+01:00",
+     "2026-10-12T18:35:20.115385+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:58:37+01:00"
+  },
+  {
+   "key": "4088",
+   "name": "Ms Stella Creasy",
+   "party": "Lab/Co-op",
+   "seat": "Walthamstow",
+   "spans": [
+    [
+     "2026-10-12T17:06:08+01:00",
+     "2026-10-12T17:06:17+01:00"
+    ],
+    [
+     "2026-10-12T17:09:29+01:00",
+     "2026-10-12T17:09:48+01:00"
+    ],
+    [
+     "2026-10-12T17:13:14+01:00",
+     "2026-10-12T17:13:23+01:00"
+    ],
+    [
+     "2026-10-12T18:30:08+01:00",
+     "2026-10-12T18:30:11.375000+01:00"
+    ],
+    [
+     "2026-10-12T18:30:17+01:00",
+     "2026-10-12T18:30:24+01:00"
+    ],
+    [
+     "2026-10-12T18:31:10+01:00",
+     "2026-10-12T18:31:12+01:00"
+    ],
+    [
+     "2026-10-12T18:31:45+01:00",
+     "2026-10-12T18:32:19.477273+01:00"
+    ],
+    [
+     "2026-10-12T18:48:10+01:00",
+     "2026-10-12T18:48:13+01:00"
+    ],
+    [
+     "2026-10-12T18:48:37+01:00",
+     "2026-10-12T18:48:58+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:06:08+01:00"
+  },
+  {
+   "key": "4858",
+   "name": "Danny Kruger",
+   "party": "Reform",
+   "seat": "East Wiltshire",
+   "spans": [
+    [
+     "2026-10-12T17:09:00+01:00",
+     "2026-10-12T17:09:48+01:00"
+    ],
+    [
+     "2026-10-12T17:09:48+01:00",
+     "2026-10-12T17:13:14+01:00"
+    ],
+    [
+     "2026-10-12T17:13:23+01:00",
+     "2026-10-12T17:14:11+01:00"
+    ],
+    [
+     "2026-10-12T17:14:19+01:00",
+     "2026-10-12T17:14:50+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:09:00+01:00"
+  },
+  {
+   "key": "1440",
+   "name": "Pete Wishart",
+   "party": "SNP",
+   "seat": "Perth and Kinross-shire",
+   "spans": [
+    [
+     "2026-10-12T17:19:24+01:00",
+     "2026-10-12T17:21:18+01:00"
+    ],
+    [
+     "2026-10-12T17:22:28+01:00",
+     "2026-10-12T17:24:10+01:00"
+    ],
+    [
+     "2026-10-12T18:44:19+01:00",
+     "2026-10-12T18:44:51+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:19:24+01:00"
+  },
+  {
+   "key": "5299",
+   "name": "Monica Harding",
+   "party": "LD",
+   "seat": "Esher and Walton",
+   "spans": [
+    [
+     "2026-10-12T18:05:14+01:00",
+     "2026-10-12T18:09:44+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:05:14+01:00"
+  },
+  {
+   "key": "4510",
+   "name": "Helen Hayes",
+   "party": "Lab",
+   "seat": "Dulwich and West Norwood",
+   "spans": [
+    [
+     "2026-10-12T17:55:00+01:00",
+     "2026-10-12T17:59:53+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:55:00+01:00"
+  },
+  {
+   "key": "5212",
+   "name": "Dr Scott Arthur",
+   "party": "Lab",
+   "seat": "Edinburgh South West",
+   "spans": [
+    [
+     "2026-10-12T17:43:59.340528+01:00",
+     "2026-10-12T17:44:04.426859+01:00"
+    ],
+    [
+     "2026-10-12T17:52:02+01:00",
+     "2026-10-12T17:53:30+01:00"
+    ],
+    [
+     "2026-10-12T18:28:37+01:00",
+     "2026-10-12T18:28:44+01:00"
+    ],
+    [
+     "2026-10-12T18:28:53+01:00",
+     "2026-10-12T18:29:12.736842+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:43:59.340528+01:00"
+  },
+  {
+   "key": "5216",
+   "name": "Caroline Voaden",
+   "party": "LD",
+   "seat": "South Devon",
+   "spans": [
+    [
+     "2026-10-12T17:36:53+01:00",
+     "2026-10-12T17:41:35+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:36:53+01:00"
+  },
+  {
+   "key": "5199",
+   "name": "Mr Luke Charters",
+   "party": "Lab",
+   "seat": "York Outer",
+   "spans": [
+    [
+     "2026-10-12T17:31:53+01:00",
+     "2026-10-12T17:35:32+01:00"
+    ],
+    [
+     "2026-10-12T17:36:00+01:00",
+     "2026-10-12T17:37:05+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:31:53+01:00"
+  },
+  {
+   "key": "4471",
+   "name": "Rachael Maskell",
+   "party": "Lab/Co-op",
+   "seat": "York Central",
+   "spans": [
+    [
+     "2026-10-12T16:49:44+01:00",
+     "2026-10-12T16:49:46+01:00"
+    ],
+    [
+     "2026-10-12T16:52:05+01:00",
+     "2026-10-12T16:53:24+01:00"
+    ],
+    [
+     "2026-10-12T18:47:56+01:00",
+     "2026-10-12T18:48:08+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:49:44+01:00"
+  },
+  {
+   "key": "4382",
+   "name": "Daniel Zeichner",
+   "party": "Lab",
+   "seat": "Cambridge",
+   "spans": [
+    [
+     "2026-10-12T16:44:50+01:00",
+     "2026-10-12T16:48:50+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:44:50+01:00"
+  },
+  {
+   "key": "5449",
+   "name": "Lara Bird",
+   "party": "SNP",
+   "seat": "Arbroath and Broughty Ferry",
+   "spans": [
+    [
+     "2026-10-12T17:43:00+01:00",
+     "2026-10-12T17:43:59.340528+01:00"
+    ],
+    [
+     "2026-10-12T17:44:04.426859+01:00",
+     "2026-10-12T17:44:35.913669+01:00"
+    ],
+    [
+     "2026-10-12T17:44:41+01:00",
+     "2026-10-12T17:46:09+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:43:00+01:00"
+  },
+  {
+   "key": "5268",
+   "name": "Iqbal Mohamed",
+   "party": "Ind",
+   "seat": "Dewsbury and Batley",
+   "spans": [
+    [
+     "2026-10-12T17:53:30+01:00",
+     "2026-10-12T17:55:00+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:53:30+01:00"
+  },
+  {
+   "key": "5321",
+   "name": "Mr Paul Kohler",
+   "party": "LD",
+   "seat": "Wimbledon",
+   "spans": [
+    [
+     "2026-10-12T16:49:50+01:00",
+     "2026-10-12T16:51:28+01:00"
+    ],
+    [
+     "2026-10-12T16:46:20+01:00",
+     "2026-10-12T16:47:10+01:00"
+    ],
+    [
+     "2026-10-12T16:47:49+01:00",
+     "2026-10-12T16:48:47+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:49:50+01:00"
+  },
+  {
+   "key": "4676",
+   "name": "Marsha De Cordova",
+   "party": "Lab",
+   "seat": "Battersea",
+   "spans": [
+    [
+     "2026-10-12T17:16:55+01:00",
+     "2026-10-12T17:17:50+01:00"
+    ],
+    [
+     "2026-10-12T17:19:24+01:00",
+     "2026-10-12T17:20:58+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:16:55+01:00"
+  },
+  {
+   "key": "5122",
+   "name": "Manuela Perteghella",
+   "party": "LD",
+   "seat": "Stratford-on-Avon",
+   "spans": [
+    [
+     "2026-10-12T17:28:31+01:00",
+     "2026-10-12T17:31:53+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:28:31+01:00"
+  },
+  {
+   "key": "5208",
+   "name": "Perran Moon",
+   "party": "Lab",
+   "seat": "Camborne and Redruth",
+   "spans": [
+    [
+     "2026-10-12T17:24:10+01:00",
+     "2026-10-12T17:24:42+01:00"
+    ],
+    [
+     "2026-10-12T17:24:10+01:00",
+     "2026-10-12T17:24:20+01:00"
+    ],
+    [
+     "2026-10-12T17:25:00+01:00",
+     "2026-10-12T17:27:38+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:24:10+01:00"
+  },
+  {
+   "key": "5102",
+   "name": "Carla Denyer",
+   "party": "Green",
+   "seat": "Bristol Central",
+   "spans": [
+    [
+     "2026-10-12T18:01:13+01:00",
+     "2026-10-12T18:03:14+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:01:13+01:00"
+  },
+  {
+   "key": "5078",
+   "name": "Pippa Heylings",
+   "party": "LD",
+   "seat": "South Cambridgeshire",
+   "spans": [
+    [
+     "2026-10-12T17:00:43+01:00",
+     "2026-10-12T17:03:33+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:00:43+01:00"
+  },
+  {
+   "key": "5157",
+   "name": "Susan Murray",
+   "party": "LD",
+   "seat": "Mid Dunbartonshire",
+   "spans": [
+    [
+     "2026-10-12T18:03:14+01:00",
+     "2026-10-12T18:05:14+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:03:14+01:00"
+  },
+  {
+   "key": "5327",
+   "name": "Vikki Slade",
+   "party": "LD",
+   "seat": "Mid Dorset and North Poole",
+   "spans": [
+    [
+     "2026-10-12T18:23:36+01:00",
+     "2026-10-12T18:24:19+01:00"
+    ],
+    [
+     "2026-10-12T18:50:06.697674+01:00",
+     "2026-10-12T18:50:07.069767+01:00"
+    ],
+    [
+     "2026-10-12T18:50:08+01:00",
+     "2026-10-12T18:50:15+01:00"
+    ],
+    [
+     "2026-10-12T18:50:56+01:00",
+     "2026-10-12T18:51:09+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:23:36+01:00"
+  },
+  {
+   "key": "5064",
+   "name": "Steve Race",
+   "party": "Lab",
+   "seat": "Exeter",
+   "spans": [
+    [
+     "2026-10-12T17:17:50+01:00",
+     "2026-10-12T17:18:54+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:17:50+01:00"
+  },
+  {
+   "key": "5165",
+   "name": "Peter Swallow",
+   "party": "Lab",
+   "seat": "Bracknell",
+   "spans": [
+    [
+     "2026-10-12T18:48:13+01:00",
+     "2026-10-12T18:48:19+01:00"
+    ],
+    [
+     "2026-10-12T18:48:52+01:00",
+     "2026-10-12T18:48:56+01:00"
+    ],
+    [
+     "2026-10-12T18:48:59+01:00",
+     "2026-10-12T18:50:00+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:48:13+01:00"
+  },
+  {
+   "key": "4518",
+   "name": "Tulip Siddiq",
+   "party": "Lab",
+   "seat": "Hampstead and Highgate",
+   "spans": [
+    [
+     "2026-10-12T16:37:39+01:00",
+     "2026-10-12T16:37:48+01:00"
+    ],
+    [
+     "2026-10-12T16:38:26+01:00",
+     "2026-10-12T16:39:20+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:37:39+01:00"
+  },
+  {
+   "key": "5213",
+   "name": "Dr Zubir Ahmed",
+   "party": "Lab",
+   "seat": "Glasgow South West",
+   "spans": [
+    [
+     "2026-10-12T16:33:42+01:00",
+     "2026-10-12T16:34:27+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:33:42+01:00"
+  },
+  {
+   "key": "5279",
+   "name": "Jayne Kirkham",
+   "party": "Lab/Co-op",
+   "seat": "Truro and Falmouth",
+   "spans": [
+    [
+     "2026-10-12T17:24:10+01:00",
+     "2026-10-12T17:24:18+01:00"
+    ],
+    [
+     "2026-10-12T17:24:42+01:00",
+     "2026-10-12T17:25:00+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:24:10+01:00"
+  },
+  {
+   "key": "4671",
+   "name": "Afzal Khan",
+   "party": "Lab",
+   "seat": "Manchester Rusholme",
+   "spans": [
+    [
+     "2026-10-12T16:35:38+01:00",
+     "2026-10-12T16:36:21+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:35:38+01:00"
+  },
+  {
+   "key": "4656",
+   "name": "Layla Moran",
+   "party": "LD",
+   "seat": "Oxford West and Abingdon",
+   "spans": [
+    [
+     "2026-10-12T16:47:23.654391+01:00",
+     "2026-10-12T16:47:49+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:47:23.654391+01:00"
+  },
+  {
+   "key": "4612",
+   "name": "Jamie Stone",
+   "party": "LD",
+   "seat": "Caithness, Sutherland and Easter Ross",
+   "spans": [
+    [
+     "2026-10-12T16:47:10+01:00",
+     "2026-10-12T16:47:49+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:47:10+01:00"
+  },
+  {
+   "key": "5075",
+   "name": "Deirdre Costigan",
+   "party": "Lab",
+   "seat": "Ealing Southall",
+   "spans": [
+    [
+     "2026-10-12T16:32:24+01:00",
+     "2026-10-12T16:32:58+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:32:24+01:00"
+  },
+  {
+   "key": "5047",
+   "name": "James Naish",
+   "party": "Lab",
+   "seat": "Rushcliffe",
+   "spans": [
+    [
+     "2026-10-12T18:45:13.604575+01:00",
+     "2026-10-12T18:45:36+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:45:13.604575+01:00"
+  },
+  {
+   "key": "5111",
+   "name": "Martin Wrigley",
+   "party": "LD",
+   "seat": "Newton Abbot",
+   "spans": [
+    [
+     "2026-10-12T17:01:21+01:00",
+     "2026-10-12T17:01:52+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:01:21+01:00"
+  },
+  {
+   "key": "4425",
+   "name": "Jo Stevens",
+   "party": "Lab",
+   "seat": "Cardiff East",
+   "spans": [
+    [
+     "2026-10-12T17:35:32+01:00",
+     "2026-10-12T17:36:00+01:00"
+    ]
+   ],
+   "first": "2026-10-12T17:35:32+01:00"
+  },
+  {
+   "key": "4591",
+   "name": "Sarah Olney",
+   "party": "LD",
+   "seat": "Richmond Park",
+   "spans": [
+    [
+     "2026-10-12T18:25:33+01:00",
+     "2026-10-12T18:25:59+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:25:33+01:00"
+  },
+  {
+   "key": "5230",
+   "name": "Warinder Juss",
+   "party": "Lab",
+   "seat": "Wolverhampton West",
+   "spans": [
+    [
+     "2026-10-12T16:41:09+01:00",
+     "2026-10-12T16:41:18+01:00"
+    ],
+    [
+     "2026-10-12T16:49:46+01:00",
+     "2026-10-12T16:49:54+01:00"
+    ],
+    [
+     "2026-10-12T17:21:18+01:00",
+     "2026-10-12T17:21:26+01:00"
+    ],
+    [
+     "2026-10-12T17:44:35.913669+01:00",
+     "2026-10-12T17:44:41+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:41:09+01:00"
+  },
+  {
+   "key": "5326",
+   "name": "Edward Morello",
+   "party": "LD",
+   "seat": "West Dorset",
+   "spans": [
+    [
+     "2026-10-12T16:41:03.442159+01:00",
+     "2026-10-12T16:41:09+01:00"
+    ]
+   ],
+   "first": "2026-10-12T16:41:03.442159+01:00"
+  },
+  {
+   "key": "5336",
+   "name": "Helen Maguire",
+   "party": "LD",
+   "seat": "Epsom and Ewell",
+   "spans": [
+    [
+     "2026-10-12T18:50:07.069767+01:00",
+     "2026-10-12T18:50:07.441860+01:00"
+    ]
+   ],
+   "first": "2026-10-12T18:50:07.069767+01:00"
+  }
+ ],
+ "alignment": {
+  "measured_at": "2026-10-20T19:04:00",
+  "ok": true,
+  "tolerance_s": 45.0,
+  "drift_s": 17.559999999753387,
+  "anchors": [
+   {
+    "label": "opener Deirdre Costigan at 0:02:46",
+    "expected_s": 166.0,
+    "heard_s": 153.36000000000004,
+    "offset_s": -12.639999999999958
+   },
+   {
+    "label": "closer Sir Bernard Jenkin at 2:25:03",
+    "expected_s": 8703.0,
+    "heard_s": 8672.800000000247,
+    "offset_s": -30.199999999753345
+   }
+  ],
+  "summary": "opener Deirdre Costigan at 0:02:46: -12.6s; closer Sir Bernard Jenkin at 2:25:03: -30.2s; drift 17.6s"
+ },
+ "drive": {
+  "drive_id": "0AD06aVPwSAYYUk9PVA",
+  "folder_id": "1nXE9iYVxn9TCBNm_CaTone2cmldtp3PC",
+  "url": "https://drive.google.com/drive/folders/1nXE9iYVxn9TCBNm_CaTone2cmldtp3PC",
+  "root": "Parliamentary Monitor",
+  "files": [
+   {
+    "name": "cover-1-list-approved.jpg",
+    "id": "1Nq3fDapz01cK7z6XtNDMa10y9yuPp2rS",
+    "bytes": 125868,
+    "skipped": true
+   },
+   {
+    "name": "cover-2-refunds.jpg",
+    "id": "1bHnHBXssP-nQJg6wUCRLoPi0jmbMs1HY",
+    "bytes": 117799,
+    "skipped": true
+   },
+   {
+    "name": "cover-3-no-refunds-stacked.jpg",
+    "id": "18d9hYd3vmHg_AVwbTwFYundmh4OOJW5W",
+    "bytes": 111293,
+    "skipped": true
+   },
+   {
+    "name": "mega-cut-4x5-1080-captioned.mp4",
+    "id": "1Ohl14hiYlQU-JekmpAxXRJcXzpxEItbQ",
+    "bytes": 49622579,
+    "skipped": true
+   },
+   {
+    "name": "mega-cut-contact-sheet.jpg",
+    "id": "1S1nqExPhOe6D4UYeqwkN01ZGFtio10MQ",
+    "bytes": 63507,
+    "skipped": true
+   },
+   {
+    "name": "mega-cut-vertical-1080-captioned.mp4",
+    "id": "1JkBizXggBHsff0EUXfVOK4g5QUVIwfFB",
+    "bytes": 67988265,
+    "skipped": true
+   },
+   {
+    "name": "speech-01-sir-bernard-jenkin-165324.mp4",
+    "id": "1PwSz6HMXKhD1Mhw9KZg3pQ1ImV1N7OFd",
+    "bytes": 119961863
+   },
+   {
+    "name": "speech-01-sir-bernard-jenkin-165324.srt",
+    "id": "1VWjkI0MULdLKnLAYgGR4LTRPjPEV9cpY",
+    "bytes": 6579
+   },
+   {
+    "name": "speech-02-sir-bernard-jenkin-181203.mp4",
+    "id": "1NdzLQ7-dFzEAiw7IKBIrCDnVDkHgs3e2",
+    "bytes": 21686259
+   },
+   {
+    "name": "speech-02-sir-bernard-jenkin-181203.srt",
+    "id": "1P3iyP2BfMYhLy50y3ps3J91Y4002wViW",
+    "bytes": 1406
+   },
+   {
+    "name": "speech-03-sir-bernard-jenkin-183944.mp4",
+    "id": "1IXb0R29ZmIIymM6kOh62mpobXDA8CX0P",
+    "bytes": 18332102
+   },
+   {
+    "name": "speech-03-sir-bernard-jenkin-183944.srt",
+    "id": "1aU8MRhwoBIgDeNyNDGmfq55rvLCOiWvs",
+    "bytes": 1526
+   },
+   {
+    "name": "speech-04-danny-kruger-170900.mp4",
+    "id": "1xJ1MTn1_oKMYiUFOn4E0CgNtUL_wCUTf",
+    "bytes": 130579339
+   },
+   {
+    "name": "speech-04-danny-kruger-170900.srt",
+    "id": "1Xbasy_s3BnYVzt4cL-oUkWxJ65AxWyMa",
+    "bytes": 7161
+   },
+   {
+    "name": "speech-05-mike-wood-182100.mp4",
+    "id": "104n5Fgvw3RIi2OT2ev1O4P_MUuu7OnJo",
+    "bytes": 371638434
+   },
+   {
+    "name": "speech-05-mike-wood-182100.srt",
+    "id": "1VXtpg7c6Gar1VBtFwnKCKG6KJHNS-giH",
+    "bytes": 15938
+   },
+   {
+    "name": "tight-01-mike-wood-gym-membership-vertical.mp4",
+    "id": "1N0xT4LAXMbcPOzb1s4M8JOmTNqre8bDL",
+    "bytes": 19793921,
+    "skipped": true
+   },
+   {
+    "name": "tight-02-mike-wood-euro-and-schengen-vertical.mp4",
+    "id": "1nEE-O_ALW89rQVUCcu5en98Mpw_S70jN",
+    "bytes": 16174354,
+    "skipped": true
+   },
+   {
+    "name": "tight-03-mike-wood-euro-cents-vertical.mp4",
+    "id": "1IIkHq4ixLZ3EL3H1q52YcauPqeriSOIh",
+    "bytes": 10321404,
+    "skipped": true
+   },
+   {
+    "name": "tight-04-mike-wood-express-train-vertical.mp4",
+    "id": "1_i8AaXGQc96Uy4s7p99DT3gVAvcwLeZ0",
+    "bytes": 18419236,
+    "skipped": true
+   },
+   {
+    "name": "tight-05-mike-wood-surrender-on-an-instalment-plan-vertical.mp4",
+    "id": "1tVPhIVdtWj-UskqW-npwROEYgtbp6fK4",
+    "bytes": 13078873,
+    "skipped": true
+   },
+   {
+    "name": "tight-06-mike-wood-run-by-europe-vertical.mp4",
+    "id": "1A1z2WEK7bNfsUAy19CYAZDTzy0gLQNXZ",
+    "bytes": 6207369,
+    "skipped": true
+   },
+   {
+    "name": "tight-07-mike-wood-front-door-or-back-vertical.mp4",
+    "id": "12mvlyW0SfvxjO-NWHvOVhGOJ1I3ucnIH",
+    "bytes": 6795049,
+    "skipped": true
+   },
+   {
+    "name": "tight-08-sir-bernard-jenkin-the-facts-vertical.mp4",
+    "id": "14pJ4txtskmC8hpRiBR2tCgmDn0WwjdQb",
+    "bytes": 8448665,
+    "skipped": true
+   },
+   {
+    "name": "tight-09-sir-bernard-jenkin-30-billion-a-year-vertical.mp4",
+    "id": "1ZebZiFBBwUX2M-JTztFGzuUwvkuABft6",
+    "bytes": 12106706,
+    "skipped": true
+   },
+   {
+    "name": "tight-10-sir-bernard-jenkin-shackling-ourselves-vertical.mp4",
+    "id": "12cjnbIzifojxi-kuSiq9L2y25UdGiUjt",
+    "bytes": 25219391,
+    "skipped": true
+   },
+   {
+    "name": "tight-11-danny-kruger-ai-and-divergence-vertical.mp4",
+    "id": "1mjGbIYpjQroeiYdXae_nGSOr0DSCNJZ6",
+    "bytes": 11229656,
+    "skipped": true
+   },
+   {
+    "name": "report.md",
+    "id": "19_4l0h790K9XkTTA-XQ0FE1z3Rri4nfR",
+    "bytes": 4868
+   },
+   {
+    "name": "social.md",
+    "id": "10PwSbFkImJy3XvV--URcj_CNRzipJ_HK",
+    "bytes": 1897
+   },
+   {
+    "name": "social-cut.md",
+    "id": "17n9lOOTzN16gqYhN0yq1376G9hiq1K69",
+    "bytes": 5438,
+    "skipped": true
+   },
+   {
+    "name": "speeches-cut.md",
+    "id": "1IwDairuiAhymKSdwhxOIAyjeUbYZQLtv",
+    "bytes": 1005
+   },
+   {
+    "name": "sequence.md",
+    "id": "1x0o9desvgGnjRRDmfCv3GXU1Wi_sdgcJ",
+    "bytes": 3031,
+    "skipped": true
+   },
+   {
+    "name": "roundup.md",
+    "id": "1Ai12VFe39AhJPTNzXbrhs21sc0jgCaAQ",
+    "bytes": 13936,
+    "skipped": true
+   }
+  ],
+  "report_doc": {
+   "id": "1S0TePavL2cF5M2oL1wlnebuQX4T-fEdqhCgRui3ptAo",
+   "url": "https://docs.google.com/document/d/1S0TePavL2cF5M2oL1wlnebuQX4T-fEdqhCgRui3ptAo/edit",
+   "sha": "b91a931a11a1",
+   "folder_id": "1nXE9iYVxn9TCBNm_CaTone2cmldtp3PC"
+  }
+ },
+ "location": "Westminster Hall"
+}

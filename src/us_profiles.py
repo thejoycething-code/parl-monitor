@@ -4,8 +4,10 @@
     data = us_profiles.build(conn, entries, bill_entries, area_names)
 
 Christopher (9 October 2026) asked for member profiles and vote pages with
-parity to the UK, starting with the US. tools/make_us_votes.py renders this
-into partner_site/us-votes.html; nothing here fetches, posts or writes.
+parity to the UK, starting with the US. src/older_vote_pages.py gives this
+to the shared template, partner_site/us-votes.html (tools/make_country_votes.py;
+until 23 October 2026 tools/make_us_votes.py rendered it on a template of its own) (23 October 2026: Chris, 'Move them onto the shared template');
+nothing here fetches, posts or writes.
 
 WHAT A PROFILE HOLDS: identity (Bioguide, party, state and district, chamber,
 in office or not) and the member's record ON OUR GROUND only:
@@ -30,10 +32,45 @@ the page cannot colour what was never signed, structurally (the EU tracker's
 gate). Unsigned divisions carry `reading: "awaiting sign-off"` and nothing
 from the drafted entry, not even its drafted wording of what a Yea meant.
 
+AUTOMATIC VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher:
+"Apply scores for me based on our settled positions. No human check
+needed."). The hard rule above still holds for `direction`. A division with
+no signed reading may instead carry `automatic` ({ours, basis, conf, why}):
+which lobby was with us, read from config/settled_positions.yaml by rules
+or the free session judge, NEVER signed off. The page labels it
+"AUTOMATIC VERDICT, NOT SIGNED OFF" on the card and "WITH US*" / "AGAINST
+US*" (automatic, not signed off) on a member's vote; the drafted entry's
+own wording is still never shown.
+
 COMPACT VOTES. Positions are one string per division, one character per
 member in `members` order: Y Yea, N Nay, P Present, V Not Voting, O any other
 recorded answer, '.' not on
 that roll call (a different chamber, or not yet or no longer a member).
+
+THE PARTY LINE (additive, 19 October 2026, branch country-member-records):
+each roll call's `against` lists the members whose Yea or Nay went against
+their party's majority on it, DERIVED from the roll call by
+src/party_line.py (no whip is published; independents, 'I', never counted).
+LENGTH OF SERVICE (21 October 2026, parity package 12): `service` carries
+each member's service lines from src/member_service.py (every term in
+Congress, congress-legislators), shown under the member card.
+FINANCIAL DISCLOSURES (Chris's decision of 20 October 2026): `disclosures`
+carries each House Member's own entries from their latest annual report
+(src/us_disclosures.py; spouse's, dependent child's and joint entries never
+stored) and `fd_notice` the 5 U.S.C. 13107(c) notice the member view prints
+above them. Senators' reports are not read (the Senate's site requires
+accepting its terms every session).
+CAUCUSES AND COMMITTEES (21 October 2026, branch eu-profiles): `groups`
+carries each member's caucus officer seats (mi_groups source 'us-cmo': the
+Committee on House Administration's list of Congressional Member
+Organizations, which names each caucus's chairs and co-chairs, PR #321) and
+committee and subcommittee seats (source 'us-committees',
+congress-legislators), each flagged on our ground only by the caucus's or
+committee's NAME through the approved config/member-intel-groups.yaml
+(src/member_intel.flag; approved by Chris on 11 October 2026). A flag says
+the group works on our ground, never which side the member is on. The CMO
+list names officers only, never a caucus's ordinary members, and the page
+says so.
 """
 
 from __future__ import annotations
@@ -43,6 +80,7 @@ import json
 
 from src import readings5ca as r5
 from src.partner import HIDDEN_AREAS
+from src.us_disclosures import NOTICE as FD_NOTICE
 
 POS_CODE = {"Yea": "Y", "Nay": "N", "Present": "P", "Not Voting": "V"}
 # Anything else (a name in a Speaker election) is 'O', shown as recorded: never
@@ -151,6 +189,8 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
     """The page's data (module docstring). `placements` is
     {bioguide: {area: {"column", "based_on", "chamber"}}} from SIGNED readings
     only (tools/make_us_votes.py builds it with tools/us_5ca.build_rows)."""
+    from src import vote_verdicts as vv
+    automatic = vv.page_automatic(conn, "us")
     today = today or datetime.date.today().isoformat()
     members, sitting = roster(conn)
 
@@ -256,10 +296,12 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         vs = votes[d["division_key"]]
         codes = ["."] * len(listed)
         parties = {}
+        line_rows = []
         for pid, (position, party, _state) in vs.items():
             code = POS_CODE.get(position or "", "O")
             if pid in index:
                 codes[index[pid]] = code
+                line_rows.append((index[pid], party, code))
             p = parties.setdefault(party or "?", {"Y": 0, "N": 0, "P": 0, "V": 0, "O": 0})
             p[code] += 1
         reading, direction = reading_of(entries.get(d["division_key"]))
@@ -275,11 +317,15 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
             "present": d["present"], "not_voting": d["not_voting"],
             "areas": d["_areas"], "parties": parties, "url": division_url(d),
             "bill_url": bill_url(d["bill_key"]), "pos": "".join(codes),
-            "reading": reading,
+            "reading": reading, "against": derived_against(line_rows),
         }
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
             item["direction"] = direction
+        elif reading != "signed: evidence only" and d["division_key"] in automatic:
+            # AUTOMATIC verdicts (20 October 2026, src/vote_verdicts.py): from our
+            # settled positions, never signed off, and the page labels them so.
+            item["automatic"] = automatic[d["division_key"]]
         out_divs.append(item)
 
     # Bills: one list, and per member [bill index, 'S' sponsored / 'C'
@@ -332,8 +378,106 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         "member_bills": member_bills,
         "speeches": {pid: s for pid, s in speeches.items() if pid in index},
         "placements": out_place,
+        "disclosures": member_disclosures(conn, index),
+        "groups": member_groups(conn, index),
+        "service": member_service(conn, index, today),
+        "fd_notice": FD_NOTICE,
         "readings": {"divisions_signed": signed,
                      "divisions_awaiting": sum(1 for d in out_divs
                                                if d["reading"] == "awaiting sign-off"),
                      "file": r5.file_counts(entries, bill_entries)},
     }
+
+
+def derived_against(rows):
+    """Member indexes whose Y or N went against their party's majority on the
+    roll call, DERIVED from it (src/party_line.py: parties of three or more
+    Yes/No votes, ties and members with no group line left out). The party
+    is the one the Clerk's or the Senate's record names at the vote."""
+    from src import party_line as pl
+    # 'I' is the Clerk's code for independents: no group line to break.
+    rows = [(i, None if (party or "").strip().upper() in ("I", "ID") else party, c)
+            for i, party, c in rows]
+    return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))
+
+
+def member_service(conn, index, today):
+    """{bioguide: [line]} of each member's length of service (21 October 2026,
+    parity package 12): src/member_service.lines over the congress-legislators
+    terms (tools/member_service.py us), Markdown bold kept for the page to
+    render. {} when the store has no US service rows yet."""
+    from src import member_service as ms
+    svc = ms.load(conn, "us")
+    if not svc:
+        return {}
+    return {k: ms.lines("us", s, svc["covers"], today) for k, s in svc["by_key"].items()
+            if k in index}
+
+
+def member_disclosures(conn, index):
+    """{bioguide: {"filed", "url", "year", "note", "items": [[category, text, detail]]}}
+    from the House Members' financial disclosure reports (src/us_disclosures.py,
+    mi_interests source 'us-fd'): the Member's own entries only. Every page
+    that shows them carries us_disclosures.NOTICE (5 U.S.C. 13107(c))."""
+    try:
+        conn.execute("SELECT 1 FROM mi_interests LIMIT 1")
+    except Exception:
+        return {}
+    out = {}
+    for r in conn.execute("SELECT member_key, category, text, role, start, end, declared, url "
+                          "FROM mi_interests WHERE cc='us' AND source='us-fd' AND member_key "
+                          "IS NOT NULL ORDER BY rowid"):
+        if r["member_key"] not in index:
+            continue
+        rec = out.setdefault(r["member_key"], {"filed": r["declared"], "url": r["url"],
+                                               "year": (r["start"] or "")[:4], "note": None,
+                                               "items": []})
+        if r["category"] == "Report filed":
+            rec["note"] = r["role"]
+            continue
+        detail = r["role"] or ""
+        if r["category"].startswith("Schedule H") and r["start"]:
+            detail = "{0} to {1}{2}".format(r["start"], r["end"] or "?",
+                                           ": " + detail if detail else "")
+        rec["items"].append([r["category"], " ".join((r["text"] or "").split())[:300],
+                             detail[:200]])
+    return out
+
+
+GROUP_SOURCES = ("us-cmo", "us-committees")
+
+
+def member_groups(conn, index, config_path=None):
+    """{bioguide: {"caucus": [[name, role, flag]], "committees": [[name, role,
+    flag]]}} from mi_groups (cc 'us'): the caucus officer seats (source
+    'us-cmo') and the committee and subcommittee seats ('us-committees').
+    `flag` is [[areas], why] when config/member-intel-groups.yaml reads the
+    group's name as on our ground, else null. Flagged first, then by name.
+    {} without the table or rows."""
+    from src import member_intel as mi
+    try:
+        rows = conn.execute(
+            "SELECT member_key, source, group_name, role, group_type FROM mi_groups WHERE cc='us' "
+            "AND source IN ({0}) AND member_key IS NOT NULL".format(
+                ",".join("?" * len(GROUP_SOURCES))), GROUP_SOURCES).fetchall()
+    except Exception:
+        return {}
+    flags = mi.load_flags(config_path or mi.CONFIG)
+    out, seen = {}, set()
+    for key, source, name, role, _type in rows:
+        if key not in index or (key, source, name, role) in seen:
+            continue
+        seen.add((key, source, name, role))
+        f = mi.flag(flags, "us", name)
+        if f and not [a for a in f[0] if a not in HIDDEN_AREAS]:
+            f = None                      # migration only: hidden, as everywhere
+        if f:
+            f = ([a for a in f[0] if a not in HIDDEN_AREAS], f[1])
+        slot = "caucus" if source == "us-cmo" else "committees"
+        out.setdefault(key, {"caucus": [], "committees": []})[slot].append(
+            [" ".join((name or "").split()), " ".join((role or "").split()),
+             [list(f[0]), f[1]] if f else None])
+    for rec in out.values():
+        for lst in rec.values():
+            lst.sort(key=lambda g: (g[2] is None, g[0].lower(), g[1]))
+    return out

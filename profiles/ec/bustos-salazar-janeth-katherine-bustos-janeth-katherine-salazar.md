@@ -1,6 +1,6 @@
 # BUSTOS SALAZAR JANETH KATHERINE
 
-Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Ecuador members](index.md).
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `BUSTOS JANETH KATHERINE SALAZAR`
@@ -16,6 +16,12 @@ Every vote:
 |---|---|---|---|---|
 | 7 May 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | NO | not known (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
+
+## Committees and groups (1)
+
+- **Cross-party groups:** Grupo Interparlamentario de Amistad Ecuador - Cuba (Miembro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

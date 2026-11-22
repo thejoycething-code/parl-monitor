@@ -2,9 +2,9 @@
 # Monday publish on the Mac Mini (tools/mini_run.sh monday-publish, Mondays
 # 04:00 London): render the edition, post it to #campaigns-en-gb, create the
 # Asana reading task, run the judge evaluation, then publish the raw archive
-# and the store. The partner site is deployed by GitHub's Deploy tracker,
-# which jobs/monday-publish.after.sh starts once the commit has landed (the
-# Vercel token lives in GitHub). .github/workflows/monday-publish.yml is the
+# and the store. The partner site is deployed by the Deploy tracker on the
+# Mini (jobs/deploy-tracker.sh), which jobs/monday-publish.after.sh queues
+# once the commit has landed (22 October 2026; it ran on GitHub before). .github/workflows/monday-publish.yml is the
 # backup: it skips while this runs (MINI_RUN_MONDAY_PUBLISH) and after it ran.
 #
 # THE SAME STEPS AS THE WORKFLOW, IN ITS ORDER (tests/test_mini_jobs.py holds
@@ -24,13 +24,16 @@
 #
 #     NO_PUBLISH=1   render without the Slack post and the Asana task
 #
-# mini_run: commit config/debate_watch.yaml editions reviews docs/judge-eval.md docs/mp-votes.html partner_site
+# mini_run: commit config/debate_watch.yaml editions reviews docs/judge-eval.md partner_site briefs
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
 # workflow's name; on the Mac Mini there is no GITHUB_WORKFLOW, so name it.
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Monday publish}"
 export PYTHONUNBUFFERED=1
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+export TRACKER_COUNTRIES="${TRACKER_COUNTRIES-all}"
 python3 tools/raw_state.py --pull || exit 1
 python3 tools/backfill_pq_links.py || exit 1
 

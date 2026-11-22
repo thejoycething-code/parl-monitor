@@ -1,6 +1,6 @@
 # Yildirim Selma, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 7 Tirol (T)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (9 November 2017 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 11 rest on speech readings.
+
+## Votes on our ground (241)
+
+DERIVED positions (241, from the group's vote, X5; not recorded per member): “Dafür” 166, “Dagegen” 75.
+By area (every vote): abortion: “Dafür” 5, “Dagegen” 1; assisted dying: “Dafür” 15, “Dagegen” 3; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 40, “Dagegen” 27; parental rights and education: “Dagegen” 8, “Dafür” 4; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 22, “Dagegen” 8; marriage and family: “Dafür” 59, “Dagegen” 19; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 6, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -43,35 +58,57 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
-| 30 Jun 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/51) | XXVIII/AAA/51 | named on the item (Abänderungsantrag im Ausschuss) | assisted dying, **watched** |
-| 15 Dec 2023 | [Den Digital Services Act in der Praxis zum Leben erwecken](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1176) | XXVII/UEA/1176 | named on the item (Unselbständiger Entschließungsantrag) | free speech and civil liberties |
-| 23 Nov 2023 | [Hass im Netz gegen Politiker:innen und Journalist:innen](https://www.parlament.gv.at/gegenstand/XXVII/A/3732) | XXVII/A/3732 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
-| 11 Dec 2020 | [Aus- und Fortbildung von RichterInnen und StaatsanwältInnen in Bezug auf Gewalt gegen Frauen und häusliche Gewalt](https://www.parlament.gv.at/gegenstand/XXVII/A/1176) | XXVII/A/1176 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 10 Dec 2020 | [Begleitmaßnahmen zur tatsächlichen Wirksamkeit der Rechtsmittel bezüglich "Hass im Netz" für Kinder und Jugendliche](https://www.parlament.gv.at/gegenstand/XXVII/UEA/385) | XXVII/UEA/385 | named on the item (Unselbständiger Entschließungsantrag) | free speech and civil liberties |
-| 22 Jan 2020 | [Datenerhebung und Forschung im Bereich häusliche Gewalt und Gewalt gegen Frauen](https://www.parlament.gv.at/gegenstand/XXVII/A/285) | XXVII/A/285 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
+| 30 Jun 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/51) | XXVIII/AAA/51 | named on the item (Abänderungsantrag im Ausschuss) | assisted dying, **watched** |
+| 15 Dec 2023 | [Den Digital Services Act in der Praxis zum Leben erwecken (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1176) | XXVII/UEA/1176 | named on the item (Unselbständiger Entschließungsantrag) | free speech and civil liberties |
+| 23 Nov 2023 | [Hass im Netz gegen Politiker:innen und Journalist:innen (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3732) | XXVII/A/3732 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
+| 11 Dec 2020 | [Aus- und Fortbildung von RichterInnen und StaatsanwältInnen in Bezug auf Gewalt gegen Frauen und häusliche Gewalt (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/1176) | XXVII/A/1176 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 10 Dec 2020 | [Begleitmaßnahmen zur tatsächlichen Wirksamkeit der Rechtsmittel bezüglich "Hass im Netz" für Kinder und Jugendliche (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/385) | XXVII/UEA/385 | named on the item (Unselbständiger Entschließungsantrag) | free speech and civil liberties |
+| 22 Jan 2020 | [Datenerhebung und Forschung im Bereich häusliche Gewalt und Gewalt gegen Frauen (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/285) | XXVII/A/285 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 13 Dec 2018 | [Datenerhebung und Forschung im Bereich häusliche Gewalt und Gewalt gegen Frauen (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/A/538) | XXVI/A/538 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 
 ## Questions on our ground (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 9 Aug 2022 | [Schutz von Gesundheitspersonal gegen Hass im Netz, insbesondere in Bezug auf Corona-Maßnahmengegner∗innen - beantwortet durch 11701/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/12016) | XXVII/J/12016 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 9 Aug 2022 | [Schutz von Gesundheitspersonal gegen Hass im Netz, insbesondere in Bezug auf Corona-Maßnahmengegner∗innen - beantwortet durch 11701/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/12016) | XXVII/J/12016 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 15 Jun 2022 | [Aus- und Fortbildung von RichterInnen und StaatsanwältInnen in Bezug auf Gewalt gegen Frauen und häusliche Gewalt - beantwortet durch 11075…](https://www.parlament.gv.at/gegenstand/XXVII/J/11310) | XXVII/J/11310 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 24 Feb 2022 | [Nationale Strategie gegen Antisemitismus - beantwortet durch 9684/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/9930) | XXVII/J/9930 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 20 Jan 2022 | [Nationale Strategie gegen Antisemitismus - Vorgehen betreffend antisemitischer Literatur - beantwortet durch 9263/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/9526) | XXVII/J/9526 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 24 Feb 2022 | [Nationale Strategie gegen Antisemitismus - beantwortet durch 9684/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/9930) | XXVII/J/9930 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 20 Jan 2022 | [Nationale Strategie gegen Antisemitismus - Vorgehen betreffend antisemitischer Literatur - beantwortet durch 9263/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/9526) | XXVII/J/9526 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (14)
+## Committees and groups (16)
 
 - **Committees:** **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); **Justizausschuss (Obmannstellvertreterin, since 26 February 2025)** (on our ground: the justice committee); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Finanzausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Immunitätsausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Obfrau, since 24 October 2024); Unvereinbarkeitsausschuss (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Schriftführerin, since 24 October 2024); Verfassungsausschuss (Mitglied, since 26 February 2025); Verfassungsausschuss (Schriftführerin, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Finnland, Schweden (Obfrau); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Vorsitzende-Stellvertreterin, since 17 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2024 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2025 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratische Partei Innsbruck | Stellvertretende Bezirksparteivorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratische Partei Innsbruck | Bezirksfrauenvorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratische Partei Österreichs | Mitglied im Bundesparteivorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratische Partei Österreichs | Mitglied im Bundesfrauenpräsidium und -vorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratische Partei Tirol | Stellvertretende Landesparteivorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialdemokratische Partei Tirol | Landesfrauenvorsitzende | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Hypo Tirol Bank AG | Mitglied des Aufsichtsrats (ab 31.03.2025) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Innsbrucker Soziale Dienste GmbH, Innrain 24, 6020 Innsbruck | Aufsichtsrätin | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Finanzamt Innsbruck | Bedienstete im Finanz- oder Bodenschätzungsdienst | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 5 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

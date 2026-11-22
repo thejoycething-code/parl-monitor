@@ -50,6 +50,7 @@ import re
 import ssl
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -61,7 +62,20 @@ from src.robots_guard import guard  # noqa: E402
 
 FEED = "mx-rollcalls"
 LEGISLATURE = 66
-ROMAN = {64: "LXIV", 65: "LXV", 66: "LXVI", 67: "LXVII"}
+# 61-63 (2009-18) added 18 November 2026 (Chris, "Fetch me 2009-18"): the
+# same SITL pages under /LXI_leg/ ... /LXIII_leg/, unread until a trial run.
+ROMAN = {61: "LXI", 62: "LXII", 63: "LXIII", 64: "LXIV", 65: "LXV", 66: "LXVI", 67: "LXVII"}
+# ...but SITL has no LXI-LXIII pages: every request 404s (trial run, 18
+# November 2026). Their votes come from the Gaceta's own vote tables, whose
+# party totals are buttons of a POST form answering with the deputies' names
+# (pull_gaceta_history; probe run 44309836611). No SITL id there: a deputy is
+# keyed by legislature and name.
+GACETA_ONLY = (61, 62, 63)
+# The Gaceta table's rows, by the last digit of its lola[<column><row>] buttons.
+GACETA_SENSES = {1: "A favor", 2: "En contra", 3: "Abstención", 4: "Solo asistencia",
+                 5: "Ausente"}
+# The table's column heads as printed, where they differ from the later SITL's.
+GACETA_PARTIES = {"MRN": "MORENA"}
 TAXONOMY_ES = os.path.join(ROOT, "config", "taxonomy-es.yaml")
 # The country this collector matches for: a shared language list
 # (taxonomy-es, -pt, -nl, -it, -fr, -atch) tags a country's own terms
@@ -162,6 +176,16 @@ def _gap(conn, today, detail):
                  (today, FEED, detail))
 
 
+def parse_shard(text):
+    """'1/3' -> (1, 3); '' -> None."""
+    if not text:
+        return None
+    m = re.match(r"^(\d+)/(\d+)$", text.strip())
+    if not m or int(m.group(2)) < 1 or int(m.group(1)) >= int(m.group(2)):
+        raise argparse.ArgumentTypeError("shard must be K/N with 0 <= K < N")
+    return int(m.group(1)), int(m.group(2))
+
+
 def on_our_ground(areas):
     return any(a not in HIDDEN_AREAS for a in (areas or []))
 
@@ -190,7 +214,9 @@ def parse_members(page):
 def parse_periods(page):
     """[(pert, label)] from SITL's list of periods with votes."""
     seen, out = set(), []
-    for pert, label in re.findall(r'pert=(\d+)"\s*>\s*([^<]+)<', page):
+    # The LXIV's links carry a class after the href (15 November 2026:
+    # 'pert=1" class="linkVerde">'), so anything may sit before the '>'.
+    for pert, label in re.findall(r'pert=(\d+)"[^>]*>\s*([^<]+)<', page):
         if int(pert) not in seen:
             seen.add(int(pert))
             out.append((int(pert), clean(label)))
@@ -216,7 +242,9 @@ def parse_estadistico(page):
     """A vote's totals: {title, date, groups: {group: [6 ints]}, total: [6 ints],
     lists: [(partidot, group)]}. The columns are a favor, en contra,
     abstención, solo asistencia, ausente, total."""
-    body = page.split("GRUPO PARLAMENTARIO", 1)
+    # The LXIV's page writes "Grupo Parlamentario" (raw archive, 15 November
+    # 2026); the LXV's and LXVI's "GRUPO PARLAMENTARIO".
+    body = re.split(r"GRUPO PARLAMENTARIO", page, maxsplit=1, flags=re.I)
     head = body[0]
     title = date = None
     for text in re.findall(r'<span class="Estilo61en\w*[^"]*"[^>]*>(.*?)</span>', head, flags=re.S):
@@ -239,7 +267,7 @@ def parse_estadistico(page):
             link = re.search(r"partidot=(\d+)&(?:amp;)?votaciont=\d+", cells[0])
             name = clean(cells[0])
             nums = [_int(clean(c)) for c in cells[1:]]
-            if name == "TOTAL":
+            if name.upper() == "TOTAL":
                 total = nums
             elif name:
                 groups[name] = nums
@@ -252,7 +280,11 @@ def parse_listado(page):
     """[(iddipt, name, position)] from one group's list on one vote."""
     out = []
     for dipt, name, pos in re.findall(
-            r"iddipt=(\d+)[^\"]*\"[^>]*>(.*?)</a>.*?<span class=\"Estiloparrafoc\">(.*?)</span>",
+            # The position is the next cell's span: class "Estiloparrafoc" on
+            # the LXV/LXVI, "textoNegro" on the LXIV (raw archive, 15 November
+            # 2026), so match the cell, not the class.
+            r"iddipt=(\d+)[^\"]*\"[^>]*>(.*?)</a>\s*</span>\s*</td>\s*<td[^>]*>\s*"
+            r"<span[^>]*>(.*?)</span>",
             page, flags=re.S):
         out.append((int(dipt), clean(name), clean(pos)))
     return out
@@ -386,6 +418,72 @@ def parse_tabla(page):
     if "favor" not in got:
         return None
     return got.get("favor"), got.get("contra", 0), got.get("abstencion", 0)
+
+
+def gaceta_votaciont(tabla):
+    """A stable vote number for a Gaceta table, where SITL gives none:
+    'tabla2ex1-14.php3' -> 221014 (year, ordinary 1 / extraordinary 2,
+    period, table). None for a name of another shape."""
+    m = re.search(r"tabla(\d)(or|ex)(\d)-(\d{1,3})\.php3$", tabla or "")
+    if not m:
+        return None
+    return (int(m.group(1)) * 100000 + (1 if m.group(2) == "or" else 2) * 10000
+            + int(m.group(3)) * 1000 + int(m.group(4)))
+
+
+def parse_gaceta_form(page):
+    """A LXI-LXIII Gaceta vote table: {action, hidden, title, date, parties,
+    cells, groups, total}. cells are (button, count, party, position) for
+    every party cell with deputies in it (the Total column is not asked: its
+    lists carry no party). groups and total as parse_estadistico's: [favor,
+    contra, abstención, quórum, ausente, total]. None if there is no form."""
+    form = re.search(r'<form[^>]*action="([^"]+)"', page, flags=re.I)
+    if not form:
+        return None
+    hidden = dict(re.findall(r'<INPUT TYPE="HIDDEN" NAME="([^"]+)" VALUE="([^"]*)"', page,
+                             flags=re.I))
+    heads = [clean(h) or "" for h in re.findall(r"<b>(.*?)</b>", page, flags=re.S | re.I)]
+    if "Votos" not in heads:
+        return None
+    heads = heads[heads.index("Votos"):]
+    parties = [GACETA_PARTIES.get(h.upper(), h.upper()) for h in heads]
+    title = clean(re.split(r"<p>", hidden.get("nomtit", ""), maxsplit=1, flags=re.I)[0])
+    date = iso_date(clean(hidden.get("nomtit", "").rsplit(">", 1)[-1]) or "")
+    cells, groups, total = [], {}, [0] * 6
+    for name, digits, value in re.findall(
+            r'<input type="submit" name="(lola\[(\d+)\])" value="\s*(\d+)', page, flags=re.I):
+        # lola[<column><row>]: the row is the last digit (lola[111] is the
+        # eleventh column's favor), the column counts from Votos = 0.
+        col, row, value = int(digits[:-1]), int(digits[-1]), int(value)
+        if row not in GACETA_SENSES or col >= len(parties):
+            continue
+        if col == 1:
+            total[row - 1] = value
+            continue
+        party = parties[col]
+        groups.setdefault(party, [0] * 6)[row - 1] = value
+        if value:
+            cells.append((name, value, party, GACETA_SENSES[row]))
+    total[5] = sum(total[:5])
+    for nums in groups.values():
+        nums[5] = sum(nums[:5])
+    return {"action": form.group(1), "hidden": hidden, "title": title, "date": date,
+            "parties": parties[2:], "cells": cells, "groups": groups, "total": total}
+
+
+def parse_gaceta_lista(page):
+    """(count printed in the heading, [names]) from the reply to one button:
+    'Diputados del ... que votaron a favor: 188', then '1:Abdala Carmona
+    Yahleel<br>2:...'. Names as printed: surnames first."""
+    head = re.search(r"que votaron[^:<]*:\s*(\d+)", page)
+    names = [clean(n) for n in re.findall(r"(?:^|>)\s*\d+:([^<]+)<br", page, flags=re.I)]
+    return (int(head.group(1)) if head else None), [n for n in names if n]
+
+
+def name_key(legislature, name):
+    """'63/n:abdala-carmona-yahleel': a deputy the Gaceta names, no SITL id."""
+    slug = re.sub(r"[^a-z0-9]+", "-", fold(name).lower()).strip("-")
+    return "{0}/n:{1}".format(legislature, slug)
 
 
 def gaceta_lists(index_page, folder, legislature=LEGISLATURE):
@@ -617,7 +715,7 @@ def pull_gaceta_votes(conn, client, today, legislature=LEGISLATURE, log=print):
 
 
 def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=None,
-               log=print, budget=None, limit=None, watch_path=None):
+               log=print, budget=None, limit=None, watch_path=None, shard=None):
     """Index every period's votes, then read totals and positions for each
     vote that has none yet, oldest first. A vote whose lists fail keeps
     positions NULL and is retried next run. Returns (new, read, ours, gaps)."""
@@ -642,6 +740,12 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             gaps += 1
             continue
         for vt, date, title in votes:
+            if shard and int(vt) % shard[1] != shard[0]:
+                # Another shard's vote: not even indexed here. Each shard's
+                # staged rows must be its own, or the save merges a later
+                # shard's unread row (positions NULL) over an earlier shard's
+                # read one (15 November 2026: two thirds of the LXIV lost so).
+                continue
             key = "dip-{0}-{1}".format(legislature, vt)
             cur = conn.execute("INSERT OR IGNORE INTO mx_divisions (division_key, chamber, "
                                "legislature, votaciont, pert, period, date, title, first_seen, "
@@ -652,8 +756,14 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             conn.execute("UPDATE mx_divisions SET last_seen=? WHERE division_key=?", (today, key))
         conn.commit()
     todo = conn.execute("SELECT division_key, votaciont, title FROM mx_divisions WHERE "
-                        "legislature=? AND positions IS NULL ORDER BY votaciont",
+                        "legislature=? AND (positions IS NULL OR positions = 0) ORDER BY votaciont",
                         (legislature,)).fetchall()
+    if shard:
+        # Side by side (15 November 2026: Chris, "Can we run these side by
+        # side"): shard (k, n) reads only the votes whose number is k mod n,
+        # so n runs share a legislature without reading a vote twice.
+        k, n = shard
+        todo = [t for t in todo if int(t[1]) % n == k]
     for key, vt, title in todo:
         if limit is not None and read >= limit:
             break
@@ -664,6 +774,14 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
             est = parse_estadistico(decode(client.get_bytes(
                 base + "estadistico_votacion{0}.php?votaciont={1}".format(sfx, vt), FEED,
                 "sitl-{0}-est-{1}".format(legislature, vt))))
+            if not est["lists"]:
+                # No group's list found on the totals page: never store the
+                # vote as read with no positions (15 November 2026: the LXIV
+                # page parsed to no lists and 238 votes were marked
+                # positions = 0 with no mx_votes rows). 0 is read again.
+                raise FetchError("estadistico votaciont={0}".format(vt), FEED,
+                                 "sitl-{0}-est-{1}".format(legislature, vt), 0,
+                                 "no group lists on the totals page")
             positions = []
             for partidot, group in est["lists"]:
                 rows = parse_listado(decode(client.get_bytes(
@@ -674,6 +792,13 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
         except FetchError as exc:
             _gap(conn, today, "sitl vote {0}: {1}".format(vt, exc.cause))
             log("  [gap] sitl vote {0}: {1}".format(vt, str(exc.cause)[:80]))
+            gaps += 1
+            continue
+        if not positions:
+            # Lists found but no deputy read from them: a gap, never a read
+            # stored as positions = 0 (15 November 2026: the LXIV's lists).
+            _gap(conn, today, "sitl vote {0}: no positions in its lists".format(vt))
+            log("  [gap] sitl vote {0}: no positions in its lists".format(vt))
             gaps += 1
             continue
         expected = est["total"][5] if est.get("total") else None
@@ -699,6 +824,125 @@ def pull_votes(conn, client, today, legislature=LEGISLATURE, tax=None, gaceta=No
                      "matched_terms=?, tier=?, last_seen=? WHERE division_key=?",
                      (est["title"], est["date"], t[0], t[1], t[2], t[3], t[4], t[5],
                       json.dumps(est["groups"], ensure_ascii=False), tabla, mx_store.dumps(ini),
+                      len(positions), mx_store.dumps(own.issue_areas), mx_store.dumps(areas),
+                      mx_store.dumps(own.matched_terms), own.tier, today, key))
+        conn.commit()
+        read += 1
+        ours += on_our_ground(areas)
+    return new, read, ours, gaps
+
+
+def gaceta_fields(hidden, button, count):
+    """The form's fields for one button, as Latin-1 bytes: the page is Latin-1
+    and the reply echoes the title back as sent."""
+    fields = {k: v.encode("latin-1", errors="replace") for k, v in hidden.items()}
+    fields[button] = str(count)
+    return fields
+
+
+def pull_gaceta_history(conn, client, today, legislature, tax=None, log=print, budget=None,
+                        limit=None, watch_path=None, shard=None):
+    """The LXI-LXIII's votes, from the Gaceta alone (SITL has none): every
+    period's list of votes indexes the tables; each table not yet read is
+    fetched, and each of its party cells asked for its deputies by name. A
+    vote stores its positions only when every list's names add up to the
+    table's counts; otherwise it is a gap, positions stay NULL and it is read
+    again next run. Returns (new, read, ours, gaps)."""
+    gaps = new = read = ours = 0
+    try:
+        index = decode(client.get_bytes(GACETA + "/gp_votaciones.html", FEED, "gaceta-votaciones"))
+    except FetchError as exc:
+        _gap(conn, today, "gaceta votaciones index: {0}".format(exc.cause))
+        log("  [gap] gaceta votaciones index: {0}".format(str(exc.cause)[:80]))
+        return 0, 0, 0, 1
+    for href in gaceta_lists(index, "Votaciones", legislature):
+        period = href.rsplit("/", 1)[-1].replace(".html", "")
+        try:
+            votes = parse_gaceta_votes(decode(client.get_bytes(
+                GACETA + href, FEED, "gaceta-{0}".format(period))))
+        except FetchError as exc:
+            _gap(conn, today, "gaceta {0}: {1}".format(href, exc.cause))
+            log("  [gap] {0}: {1}".format(href, str(exc.cause)[:80]))
+            gaps += 1
+            continue
+        period = re.sub(r"^vot\d*_", "", period)
+        for tabla, facts in votes.items():
+            vt = gaceta_votaciont(tabla)
+            if vt is None:
+                _gap(conn, today, "gaceta {0}: a table name of unknown shape".format(tabla))
+                log("  [gap] {0}: a table name of unknown shape".format(tabla))
+                gaps += 1
+                continue
+            if shard and vt % shard[1] != shard[0]:
+                continue  # another shard's vote (see pull_votes)
+            key = "dip-{0}-{1}".format(legislature, vt)
+            cur = conn.execute("INSERT OR IGNORE INTO mx_divisions (division_key, chamber, "
+                               "legislature, votaciont, period, date, title, gaceta_tabla, "
+                               "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                               (key, "diputados", legislature, vt, period, facts["date"],
+                                facts["title"], tabla, today, today))
+            new += cur.rowcount
+            conn.execute("UPDATE mx_divisions SET last_seen=? WHERE division_key=?", (today, key))
+        conn.commit()
+    todo = conn.execute("SELECT division_key, votaciont, title, gaceta_tabla FROM mx_divisions "
+                        "WHERE legislature=? AND (positions IS NULL OR positions = 0) "
+                        "AND gaceta_tabla IS NOT NULL ORDER BY votaciont", (legislature,)).fetchall()
+    if shard:
+        todo = [t for t in todo if int(t[1]) % shard[1] == shard[0]]
+    for tried, (key, vt, title, tabla) in enumerate(todo):
+        if limit is not None and tried >= limit:
+            break  # votes asked, read or not
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("votes", read))
+            break
+        slug = tabla.rsplit("/", 1)[-1].replace(".php3", "")
+        try:
+            form = parse_gaceta_form(decode(client.get_bytes(
+                GACETA + tabla, FEED, "gaceta-{0}-{1}".format(legislature, slug))))
+            if not form or not form["cells"]:
+                raise FetchError(GACETA + tabla, FEED, "gaceta-{0}-{1}".format(legislature, slug),
+                                 0, "no vote form or no counts on the table")
+            action = urllib.parse.urljoin(GACETA + tabla, form["action"])
+            positions, short = [], []
+            for button, count, party, position in form["cells"]:
+                cell = re.sub(r"\D", "", button)
+                reply = client.post_form(action, gaceta_fields(form["hidden"], button, count),
+                                         FEED, "gaceta-{0}-{1}-{2}".format(legislature, slug, cell),
+                                         archive=True, encoding="latin-1")
+                printed, names = parse_gaceta_lista(reply)
+                if len(names) != count or (printed is not None and printed != count):
+                    short.append("{0} {1}: {2} name(s) for {3}".format(party, position,
+                                                                     len(names), count))
+                positions += [(name, position, party) for name in names]
+        except FetchError as exc:
+            _gap(conn, today, "gaceta vote {0}: {1}".format(tabla, exc.cause))
+            log("  [gap] gaceta vote {0}: {1}".format(tabla, str(exc.cause)[:80]))
+            gaps += 1
+            continue
+        if short:
+            _gap(conn, today, "gaceta vote {0}: {1}".format(tabla, "; ".join(short)[:300]))
+            log("  [gap] gaceta vote {0}: {1}".format(tabla, "; ".join(short)[:120]))
+            gaps += 1
+            continue
+        for name, position, party in positions:
+            mkey = name_key(legislature, name)
+            conn.execute(
+                "INSERT INTO mx_members (member_key, legislature, dipt, name, party, first_seen, "
+                "last_seen) VALUES (?,?,0,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET "
+                "party=excluded.party, last_seen=excluded.last_seen",
+                (mkey, legislature, name, party, today, today))
+            conn.execute("INSERT OR REPLACE INTO mx_votes (division_key, member_key, position, "
+                         "party) VALUES (?,?,?,?)", (key, mkey, position, party))
+        ini = ini_keys_for(conn, tabla)
+        own = classify(tax, form["title"] or title)
+        areas = division_areas(conn, own, ini, vt, watch_path)
+        t = form["total"]
+        conn.execute("UPDATE mx_divisions SET title=COALESCE(?, title), date=COALESCE(date, ?), "
+                     "favor=?, contra=?, abstencion=?, solo_asistencia=?, ausente=?, total=?, "
+                     "groups=?, ini_keys=?, positions=?, own_areas=?, areas=?, matched_terms=?, "
+                     "tier=?, last_seen=? WHERE division_key=?",
+                     (form["title"], form["date"], t[0], t[1], t[2], t[3], t[4], t[5],
+                      json.dumps(form["groups"], ensure_ascii=False), mx_store.dumps(ini),
                       len(positions), mx_store.dumps(own.issue_areas), mx_store.dumps(areas),
                       mx_store.dumps(own.matched_terms), own.tier, today, key))
         conn.commit()
@@ -783,6 +1027,8 @@ def main(argv=None):
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored iniciativas and votes, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--shard", type=parse_shard, metavar="K/N",
+                    help="read only the votes whose number is K mod N (runs side by side)")
     ap.add_argument("--limit", type=int, help="read positions for at most this many votes")
     ap.add_argument("--dry-run", action="store_true",
                     help="read the periods and the first vote's totals, store nothing")
@@ -815,7 +1061,10 @@ def main(argv=None):
               "watchlist-mx only")
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
-    if not args.no_members:
+    if not args.no_members and args.legislature in GACETA_ONLY:
+        print("mx-rollcalls: no SITL list of deputies for the {0}; deputies come from the "
+              "Gaceta's vote lists".format(ROMAN[args.legislature]))
+    elif not args.no_members:
         try:
             print("mx-rollcalls: {0} sitting deputy(ies)".format(
                 pull_members(conn, client, today, args.legislature)))
@@ -828,10 +1077,17 @@ def main(argv=None):
         gaps += g
         print("mx-rollcalls: {0} iniciativa(s) read, {1} on our ground, {2} gap(s)".format(
             read, ours, g))
-    if not args.no_votes:
+    if not args.no_votes and args.legislature in GACETA_ONLY:
+        new, read, ours, g = pull_gaceta_history(conn, client, today, args.legislature, tax,
+                                                 budget=budget, limit=args.limit,
+                                                 shard=args.shard)
+        gaps += g
+        print("mx-rollcalls: {0} new vote(s) indexed from the Gaceta, {1} read with positions, "
+              "{2} on our ground, {3} gap(s)".format(new, read, ours, g))
+    elif not args.no_votes:
         gaceta = pull_gaceta_votes(conn, client, today, args.legislature)
         new, read, ours, g = pull_votes(conn, client, today, args.legislature, tax, gaceta,
-                                        budget=budget, limit=args.limit)
+                                        budget=budget, limit=args.limit, shard=args.shard)
         gaps += g
         print("mx-rollcalls: {0} new vote(s) indexed, {1} read with positions, {2} on our "
               "ground, {3} gap(s); {4} Gaceta table(s) known, {5} older vote(s) newly linked"

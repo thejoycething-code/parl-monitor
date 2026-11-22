@@ -144,7 +144,7 @@ class ReaderAdapter(Base):
         self.assertEqual(v["rebels"], ["Eve Liberal (Liberal)"])
         self.assertEqual(len(v["positions"]), 5)
         self.assertIn("division No. 177", v["takeaway"])
-        self.assertEqual(v["url"], "https://www.ourcommons.ca/members/en/votes/45/1/177")
+        self.assertEqual(v["url"], "https://www.ourcommons.ca/Members/en/votes/45/1/177")
         s = votes["senate-45-1-555"]
         self.assertTrue(s["url"].startswith("https://sencanada.ca/en/in-the-chamber/votes/details/555/"))
         self.assertTrue(s["final"])
@@ -179,13 +179,17 @@ class Profiles(Base):
         self.assertEqual(eve.votes[0]["party"], "Liberal")
         self.assertEqual(eve.votes[0]["basis"], mp.AT_VOTE)
         self.assertEqual(m["senator-9"].chamber, "Senate")
-        self.assertEqual(m["senator-9"].votes[0]["party"], "ISG")
+        self.assertEqual(m["senator-9"].votes[0]["party"], "Independent Senators Group")
         self.assertEqual([a["key"] for a in m["2"].authored], ["45-1/C-218"])
         out = os.path.join(self.dir, "profiles")
         written, _ = mp.write(data, out)
         self.assertEqual(written, 6)
+        # The Senate's 'Doe, Jane' is shown as 'Jane Doe' (22 October 2026);
+        # the profile file keeps the name it was always written under.
         with open(os.path.join(out, "ca", "index.md"), encoding="utf-8") as fh:
-            self.assertIn("Doe, Jane", fh.read())
+            self.assertIn("[Jane Doe](doe-jane-senator-9.md)", fh.read())
+        with open(os.path.join(out, "ca", "doe-jane-senator-9.md"), encoding="utf-8") as fh:
+            self.assertTrue(fh.read().startswith("# The Honourable Jane Doe\n"))
 
 
 class VotePages(Base):
@@ -288,7 +292,11 @@ class WeekAhead(unittest.TestCase):
                 def get_text(self, url, feed, slug, **kw):
                     return next(v for k, v in routes.items() if k in url)
             n, ours, gaps = agenda.collect(conn, "ca", Client(), TODAY, log=lambda *a: None)
-            self.assertEqual((n, gaps), (93, 0))
+            # 93 points of business, and since 19 October 2026 the calendar's 35
+            # sitting days to the horizon as plenary points (the sitting-days line).
+            self.assertEqual((n, gaps), (128, 0))
+            self.assertEqual(conn.execute("SELECT COUNT(*) FROM country_agenda WHERE cc='ca' AND "
+                                          "item_id LIKE 'house-sitting-%'").fetchone()[0], 35)
             self.assertGreaterEqual(ours, 2)               # S-231 and S-240 are watched
             run = agenda.latest_run(conn, "ca")
             self.assertEqual(run[4], "2026-10-19")         # next sitting, from the calendar
@@ -361,7 +369,7 @@ class VoteBriefs(Base):
                     dm=True, directory=ledger, log=lambda *a: None,
                     sender=lambda *a: self.fail("nothing is sent on a first pass"))
         self.assertEqual(n, 0)
-        self.assertEqual(len(cvb.load("ca", ledger)["sent"]), 1)
+        self.assertEqual(len(cvb.load("ca", ledger)["seed"]), 1)   # seed, not sent (22 Oct)
 
     def test_daily_reader_reads_todays_commons_divisions(self):
         self.assertIn("ca", vs.DAILY)

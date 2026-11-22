@@ -1,0 +1,37 @@
+# Melanie Mark
+
+British Columbia, Legislative Assembly of British Columbia. From the parliamentary monitor's store; positions are as the record gives them. Index: [British Columbia members](index.md).
+
+- **Party:** British Columbia New Democratic Party; latest seen in the member list
+- **Constituency:** Vancouver-Mount Pleasant
+- **Status:** former member
+- **Role:** Member of the Legislative Assembly (MLA)
+- **Source id:** `89`
+
+## Terms
+
+Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
+
+- 40th Legislature: British Columbia New Democratic Party, Vancouver-Mount Pleasant; 23 June 2013 to now (api)
+- 40th Legislature: British Columbia New Democratic Party, seat not recorded; 23 February 2016 to 16 March 2017 (party-hansard)
+- 41th Legislature: British Columbia New Democratic Party, seat not recorded; 22 June 2017 to 14 August 2020 (party-hansard)
+- 41th Legislature: British Columbia New Democratic Party, Vancouver-Mount Pleasant; 22 June 2017 to now (api)
+- 42th Legislature: British Columbia New Democratic Party, seat not recorded; 7 December 2020 to 6 April 2023 (party-hansard)
+- 42th Legislature: British Columbia New Democratic Party, Vancouver-Mount Pleasant; 7 December 2020 to 21 September 2024 (api)
+
+## Votes on our ground (2)
+
+Recorded positions (2): “Nay” 2. Only divisions whose printed totals match the names read are shown.
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 6 March 2019 | Nay | British Columbia New Democratic Party (at the vote) | [Bill 2 Protection of Public Participation Act Committee of the Whole (Amendment negatived on the following division, 35-42)](https://lims.leg.bc.ca/hdms/file/Debates/41st4th/20190306pm-Hansard-n216.html#216B:1855) | free speech, privacy and civil liberties |
+| 19 February 2019 | Nay | British Columbia New Democratic Party (at the vote) | [Bill 2 Protection of Public Participation Act Motion (Amendment negatived on the following division, 36-40)](https://lims.leg.bc.ca/hdms/file/Debates/41st4th/20190219am-Hansard-n200.html#200B:1150) | free speech, privacy and civil liberties |
+
+## Debates on our ground they spoke in (1)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 8 March 2017 | [INTERNATIONAL WOMEN’S DAY AND PREVENTION OF SEXUAL VIOLENCE](https://lims.leg.bc.ca/hdms/file/Debates/40th6th/20170308pm-Hansard-v43n3.htm) | 1 | free speech, privacy and civil liberties | As we celebrate, I’d like to share some remarks my constituent Marion Pollack so eloquently made: “I cannot be free until women of colour and indigenous women a |

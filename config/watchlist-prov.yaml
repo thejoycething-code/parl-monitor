@@ -66,7 +66,8 @@ terms:
     why: "Quebec Bill 21 / Bill 94 subject, in the English titles. The French layer carries 'signe* religieux'."
   - term: "notwithstanding clause"
     areas: []
-    why: "No area of its own: listed so the judge sees it. Alberta Bill 9 (2025) and Ontario Bill 28 (2022) turn on it; the bill KEY gives the areas where they are ours."
+    not_before: '\s*\(\s*(?:[a-z]{1,5}|\d+(?:\.\d+)?)\s*\)'
+    why: "No area of its own: listed so the judge sees it. Alberta Bill 9 (2025) and Ontario Bill 28 (2022) turn on it; the bill KEY gives the areas where they are ours. not_before: 'notwithstanding clause (a)' is drafting for a cross-reference, not s.33 (SK Co-operatives Act, 2025, Bill 44, 28 Oct 2026)."
   - term: "operate notwithstanding"
     with: ["Charter"]
     areas: []

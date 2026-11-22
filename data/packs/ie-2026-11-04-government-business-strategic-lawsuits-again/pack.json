@@ -1,0 +1,35 @@
+{
+ "cc": "ie",
+ "date": "2026-11-04",
+ "built": "2026-10-30",
+ "sample": false,
+ "subject": "2026/76",
+ "title": "Government Business: Strategic Lawsuits against Public Participation Bill 2026 - Report and Final Stages (Department of Justice, Home Affairs and Migration), (to conclude within 1 hour)",
+ "ids": [
+  "2026/76",
+  "agenda:dail/2026-11-04/20:45/10"
+ ],
+ "areas": [
+  7
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "dail/2026-11-04/20:45/10"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "DÁIL",
+  "matched_by": "2026/76"
+ }
+}

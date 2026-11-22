@@ -1,0 +1,166 @@
+{
+ "OgdSearchResult": {
+  "OgdDocumentResults": {
+   "Hits": {
+    "@pageNumber": "1",
+    "@pageSize": "100",
+    "#text": "3"
+   },
+   "OgdDocumentReference": [
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_II_901",
+        "Applikation": "BgblAuth",
+        "Organ": "BMJ (Bundesministerium für Justiz)",
+        "Einbringer": "BMJ (Bundesministerium für Justiz)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/901/20261020"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "TEST: Fortpflanzungsmedizin-Verordnung 2026",
+        "Titel": "TEST ROW, not a real BGBl: Verordnung der Bundesministerin für Justiz über die Fortpflanzungsmedizin (Fortpflanzungsmedizin-Verordnung 2026)",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/901/20261020",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. II Nr. 901/2026",
+         "Teil": "Teil2",
+         "Ausgabedatum": "2026-10-20",
+         "Typ": "Verordnung"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_901/BGBLA_2026_II_901.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_901/BGBLA_2026_II_901.html"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_901/BGBLA_2026_II_901.pdfsig"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_I_902",
+        "Applikation": "BgblAuth",
+        "Organ": "Parlament",
+        "Einbringer": "Parlament",
+        "ImportTimestamp": {
+         "@xsi:nil": "true"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/902/20261021"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "TEST: Leihmutterschaftsverbotsgesetz",
+        "Titel": "TEST ROW, not a real BGBl: Bundesgesetz über das Verbot der Leihmutterschaft (Leihmutterschaftsverbotsgesetz)",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/902/20261021",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. I Nr. 902/2026",
+         "Teil": "Teil1",
+         "Ausgabedatum": "2026-10-21",
+         "Typ": "Bundesgesetz"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_902/BGBLA_2026_I_902.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_902/BGBLA_2026_I_902.html"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_902/BGBLA_2026_I_902.pdfsig"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_II_903",
+        "Applikation": "BgblAuth",
+        "Organ": "BMIMI (Bundesministerium für Innovation, Mobilität und Infrastruktur)",
+        "Einbringer": "BMIMI (Bundesministerium für Innovation, Mobilität und Infrastruktur)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/903/20261019"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "TEST: Straßenverkehrszeichen-Verordnung",
+        "Titel": "TEST ROW, not a real BGBl: Verordnung über Verkehrszeichen",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/903/20261019",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. II Nr. 903/2026",
+         "Teil": "Teil2",
+         "Ausgabedatum": "2026-10-19",
+         "Typ": "Verordnung"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_903/BGBLA_2026_II_903.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_903/BGBLA_2026_II_903.html"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_903/BGBLA_2026_II_903.pdfsig"
+          }
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

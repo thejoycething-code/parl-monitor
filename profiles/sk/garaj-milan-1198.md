@@ -1,6 +1,6 @@
 # Garaj, Milan
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Nitriansky
@@ -12,14 +12,25 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 9, Slovenská národná strana (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SNS (first 8 December 2023, last 24 September 2026).
+- Recorded at votes in the store: SNS (first 14 November 2023, last 29 September 2026).
 
 ## Votes on our ground (777)
 
 Recorded positions (777): “P (proti)” 524, “Z (za)” 197, “? (zdržal sa)” 40, “0 (neprítomný)” 11, “N (nehlasoval)” 5.
-By area (every vote): abortion: “Z (za)” 20, “P (proti)” 12, “? (zdržal sa)” 10, “0 (neprítomný)” 1; gender medicine and children: “P (proti)” 13, “Z (za)” 13, “? (zdržal sa)” 4, “0 (neprítomný)” 1; sex-based rights: “Z (za)” 21, “P (proti)” 11, “? (zdržal sa)” 7, “0 (neprítomný)” 4; parental rights and education: “Z (za)” 84, “P (proti)” 51, “? (zdržal sa)” 22, “0 (neprítomný)” 2, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 38, “Z (za)” 36, “? (zdržal sa)” 3; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 452, “Z (za)” 109, “? (zdržal sa)” 20, “0 (neprítomný)” 7, “N (nehlasoval)” 5; surrogacy and embryology: “Z (za)” 11, “P (proti)” 4, “? (zdržal sa)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+By area (every vote): abortion: “Z (za)” 20, “P (proti)” 12, “? (zdržal sa)” 10, “0 (neprítomný)” 1; sex-based rights: “Z (za)” 21, “P (proti)” 11, “? (zdržal sa)” 7, “0 (neprítomný)” 4; parental rights and education: “Z (za)” 84, “P (proti)” 51, “? (zdržal sa)” 22, “0 (neprítomný)” 2, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 38, “Z (za)” 36, “? (zdržal sa)” 3; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 452, “Z (za)” 109, “? (zdržal sa)” 20, “0 (neprítomný)” 7, “N (nehlasoval)” 5; surrogacy and embryology: “Z (za)” 11, “P (proti)” 4, “? (zdržal sa)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 724 vote(s): with their party's majority 724, against it 0.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1.
 
 The latest 20:
 
@@ -32,7 +43,7 @@ The latest 20:
 | 23 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58350) · bill's areas | parental rights and education, marriage and family |
 | 23 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 305/2005 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58347) | parental rights and education, marriage and family, tier 2 |
 | 16 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. P. Puškárová. Návrh poslankyne Národnej rady Slovenskej republiky Pau…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58270) · their vote meant: to adopt the amendments put forward in the debate by deputy Puškárová to the bill amending Slovakia's Family Act (read by the free session judge) | marriage and family, tier 1 |
-| 16 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa m…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58272) · their vote meant: to pass, as a whole, the bill amending Slovakia's Family Act (print 1254) at third reading (read by the free session judge) | marriage and family, tier 1 |
+| 16 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa m…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58272) · **with us** (confirmed reading) · their vote meant: to pass, as a whole, the bill amending Slovakia's Family Act (print 1254) at third reading (read by the free session judge) | marriage and family, tier 1 |
 | 15 Sep 2026 | P (proti) | SNS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Plaváková. Návrh poslancov Národnej rady Slovenskej republiky Pauly P…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58250) · their vote meant: against adopting those amendments, leaving the bill's text as it stood (read by the free session judge) | marriage and family, tier 1 |
 | 15 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Puškárová. Návrh poslancov Národnej rady Slovenskej republiky Pauly P…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58251) · their vote meant: to adopt the amendments put forward in the debate by deputy Puškárová to the Family Act amendment bill (print 1252) (read by the free session judge) | marriage and family, tier 1 |
 | 15 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁK…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58252) · their vote meant: to pass, as a whole at second reading, the Family Act amendment bill (print 1252) as amended in debate (read by the free session judge) | marriage and family, tier 1 |

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:it-row-6f36356775-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Modifiche alla legge 11 febbraio 1992\, n. 157\, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio
+CATEGORIES:Freedom of religion
+DESCRIPTION:Xiii commissione (agricoltura)
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=17&shadow_organo_parlamentare=3513
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-31f6e21e3d-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 2562 Kelany\, C. 1385 Iezzi e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)
+CATEGORIES:Freedom of religion
+DESCRIPTION:I commissione (affari costituzionali\, della presidenza del consiglio e interni)
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=18&shadow_organo_parlamentare=3501
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-73664b5130-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: rappresentanti della Rete nazionale per il contrasto ai fenomeni e ai discorsi d'odio
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Vii commissione (cultura\, scienza e istruzione)
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202611&slGiorno=19&shadow_organo_parlamentare=3507
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-0d48cfcb61-20261212@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Closes: Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere\, la redistribuzione del lavoro di cura
+CATEGORIES:Marriage family
+DESCRIPTION:A signature drive for mandatory equal parental leave\, framed around birth rates and family. It touches family policy but not our core areas\, and is still collecting signatures.
+URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002
+END:VEVENT
+END:VCALENDAR

@@ -1,6 +1,6 @@
 # Brigitte Barèges
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -14,6 +14,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); NI (8 July 2024 to 18 July 2024); AD (19 July 2024 to 11 September 2024); UDR (12 September 2024 to 11 July 2025).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024).
@@ -22,6 +27,8 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 Recorded positions (89): “contre” 50, “pour” 38, “abstention” 1.
 By area (every vote): assisted dying: “pour” 36, “contre” 14, “abstention” 1; sex-based rights: “contre” 3; marriage and family: “contre” 33, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 84, against it 1.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 27, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

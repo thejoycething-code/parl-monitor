@@ -1,0 +1,36 @@
+{
+ "cc": "de",
+ "date": "2026-11-05",
+ "built": "2026-11-01",
+ "sample": false,
+ "subject": "21/6926",
+ "title": "TOP 14: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Bildung, Familie, Senioren, Frauen und Jugend (13. Ausschuss) zu dem Antrag der Abgeordneten Kerstin Przygodda, Martin Reichardt, Sebastian Maack, weiterer Abgeordneter und der Fraktion der AfD Verhinderung von Zwangsverheiratungen und Kinderehen in Deutschland",
+ "ids": [
+  "21/6926",
+  "agenda:plenary:21/105:TOP 14"
+ ],
+ "areas": [
+  9,
+  12
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "plenary:21/105:TOP 14"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary",
+  "score": 2,
+  "where": "BUNDESTAG",
+  "matched_by": "21/6926"
+ }
+}

@@ -1,0 +1,139 @@
+<!-- The member card (src/member_cards.py, 22 October 2026): the UK "How did your
+     MP vote?" card (templates/vote-tracker.html, renderMP) as one component for
+     every country's vote page. Every class is prefixed mc- so no page's own CSS
+     (or the staff site's sidebar, whose .nav once restyled a page's links) can
+     reach it. memberCard(o) returns the card's HTML; every field is optional
+     and a missing one draws nothing. -->
+<style>
+.mc-card{background:#fff;border:1px solid #E4E6E9;border-radius:12px;margin:22px 0 18px;overflow:hidden;
+  box-shadow:0 8px 30px rgba(32,38,45,.08);font-family:'Roboto',system-ui,-apple-system,'Segoe UI',sans-serif}
+.mc-head{display:flex;gap:20px;align-items:flex-start;padding:24px 26px;background:#4285f4;color:#fff;flex-wrap:wrap}
+.mc-av{position:relative;width:78px;height:78px;border-radius:50%;flex:none;background:#fff;display:flex;
+  align-items:center;justify-content:center;font-weight:700;font-size:26px;color:#4285f4;border:3px solid #fff;
+  overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.mc-av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mc-id{flex:1;min-width:215px}
+.mc-id h2{font-weight:700;font-size:28px;line-height:1.1;color:#fff;margin:0}
+.mc-meta{display:flex;gap:6px 16px;flex-wrap:wrap;align-items:center;margin-top:7px;font-size:14.5px;font-weight:300;color:#eaf1fe}
+.mc-meta .mc-party{font-weight:500;color:#fff}
+.mc-meta .mc-since{font-size:12.5px;color:#cfe0fc}
+.mc-chip{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:baseline;
+  box-shadow:0 0 0 1.5px rgba(255,255,255,.85)}
+.mc-line{font-size:12.5px;color:#dbe6fb;margin-top:6px}
+.mc-line b{color:#fff;font-weight:500}
+.mc-line a,.mc-head a{color:#fff;font-weight:500;text-decoration:underline}
+.mc-pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.mc-pill{font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:11px;
+  background:rgba(255,255,255,.2);color:#fff}
+.mc-pill.g{background:rgba(255,255,255,.32)}
+.mc-more{font-size:11px;color:#cfe0fc;align-self:center}
+.mc-right{display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin-left:auto}
+.mc-contact{width:214px;background:rgba(255,255,255,.13);border-radius:8px;padding:11px 13px 12px;text-align:left}
+.mc-contact h3{margin:0 0 8px;font-size:9.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#dbe6fb}
+.mc-contact .l{display:block;font-size:9.5px;font-weight:700;letter-spacing:.06em;color:#bcd3f7;margin-bottom:1px}
+.mc-contact .v{display:block;font-size:12.5px;color:#fff;margin-bottom:8px;word-break:break-word;line-height:1.35;font-weight:400;text-decoration:none}
+.mc-credit{font-size:11px;color:#dbe6fb;margin-top:8px}
+.mc-sum{padding:13px 26px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9aa1a9;
+  border-bottom:1px solid #E4E6E9;background:#FBFCFD}
+.mc-sum b{color:#4285f4}
+.mc-sum .mc-good{color:#2E7D32}.mc-sum .mc-bad{color:#B23A35}.mc-sum .mc-reb{color:#8a5a2b}
+.mc-stance{padding:12px 26px 14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;border-bottom:1px solid #E4E6E9}
+.mc-stance .k{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b9098;margin-right:6px}
+.mc-stance a{margin-left:auto;font-size:12.5px;font-weight:500;color:#2f6fe0}
+.mc-5{border-radius:5px;padding:3px 9px;font-weight:700;font-size:11.5px;letter-spacing:.02em}
+.mc-5.p{background:#E9F6EA;color:#2E7D32;border:1px solid #BFE3C2}
+.mc-5.m{background:#FCEBEA;color:#B23A35;border:1px solid #F3C4C1}
+.mc-5.z{background:#F2F3F5;color:#8b9098}
+.mc-foot{padding:10px 26px;font-size:13px;color:#6c727a;display:flex;gap:16px;flex-wrap:wrap}
+.mc-foot a{color:#2f6fe0}
+@media(max-width:640px){.mc-head{padding:20px 18px}.mc-right{align-items:stretch;width:100%;margin-left:0}
+  .mc-contact{width:100%}.mc-sum,.mc-stance,.mc-foot{padding-left:18px;padding-right:18px}}
+</style>
+<script>
+/* memberCard(o): the UK card. o = {name, style (a courtesy style printed before the
+   name as the UK card prints a title: "The Honourable" for a Canadian senator), photo, photoTitle, credit, party, colour,
+   seat, chamber, since, post, status, interests: [n, url], committees: [],
+   groups: [], contact: {email, phone, web}, took: [x, y], good, bad, auto,
+   rebels, spoke: [debates, latest date], fca: [[area, "++"|"+"|"0"|"-"|"--"]], fcaUrl,
+   profile, back, lines: [html]} */
+function memberCard(o){
+  const e = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const ini = String(o.name || "").split(/[\s,]+/).filter(w => /^[A-Za-zÀ-ÿ]/.test(w)).slice(0, 2).map(w => w[0].toUpperCase()).join("");
+  const pills = (list, cls) => {
+    // Subcommittees fold into their committee, and at most four chips show
+    // (the UK card's committees are a line, not a wall).
+    list = (list || []).filter(x => !/:\s*subcommittee/i.test(x));
+    if (!list.length) return "";
+    const shown = list.slice(0, 4);
+    return `<div class="mc-pills">${shown.map(x => `<span class="mc-pill${cls}">${e(x)}</span>`).join("")}${
+      list.length > shown.length ? `<span class="mc-more">+${list.length - shown.length} more</span>` : ""}</div>`;
+  };
+  const chip = /^#[0-9a-fA-F]{6}$/.test(o.colour || "") ? `<span class="mc-chip" style="background:${o.colour}"></span>` : "";
+  const meta = [o.party ? `<span class="mc-party">${chip}${e(o.party)}</span>` : "",
+    o.seat ? `<span>${e(o.seat)}</span>` : "", o.chamber ? `<span>${e(o.chamber)}</span>` : "",
+    o.since ? `<span class="mc-since">${e(o.since)}</span>` : "",
+    o.status ? `<span class="mc-since">${e(o.status)}</span>` : ""].join("");
+  const i = o.interests;
+  const intLine = i && i[0] ? `<div class="mc-line">${i[0]} declared interest${i[0] > 1 ? "s" : ""} on the register${
+    i[1] ? ` &middot; <a href="${e(i[1])}" target="_blank" rel="noopener">Official register &#8599;</a>` : ""}</div>` : "";
+  const c = o.contact || {};
+  const contact = (c.email || c.phone || c.web) ? `<div class="mc-contact"><h3>Contact</h3>${
+    c.email ? `<span class="l">EMAIL</span><a class="v" href="mailto:${e(c.email)}">${e(c.email)}</a>` : ""}${
+    c.phone ? `<span class="l">PHONE</span><span class="v">${e(c.phone)}</span>` : ""}${
+    c.web ? `<span class="l">WEBSITE</span><a class="v" href="${e(c.web)}" target="_blank" rel="noopener">${e(c.web.replace(/^https?:\/\//, ""))}</a>` : ""}</div>` : "";
+  const t = o.took;
+  const sum = [t && t[1] ? `Took part in <b>${t[0]} of ${t[1]}</b> tracked votes` : "",
+    o.good ? `<span class="mc-good">${o.good} good vote${o.good > 1 ? "s" : ""}${o.auto ? "*" : ""}</span>` : "",
+    o.bad ? `<span class="mc-bad">${o.bad} bad vote${o.bad > 1 ? "s" : ""}${o.auto ? "*" : ""}</span>` : "",
+    o.rebels ? `<span class="mc-reb">against their group's majority ${o.rebels} time${o.rebels > 1 ? "s" : ""}</span>` : "",
+    // The UK card's "spoke in N debates" (src/member_cards.py `sp`), to the profile's list.
+    o.spoke && o.spoke[0] ? `Spoke in <b>${o.spoke[0]} debate${o.spoke[0] > 1 ? "s" : ""}</b> on our ground${
+      o.spoke[1] ? `, latest ${e(o.spoke[1])}` : ""}${o.profile ? ` (<a href="${e(o.profile)}">listed on the profile</a>)` : ""}` : ""].filter(Boolean).join(" &middot; ");
+  const cls = {"++": "p", "+": "p", "0": "z", "-": "m", "--": "m"};
+  const sign = v => v.replace("--", "−−").replace(/^-$/, "−");
+  const fca = (o.fca || []).filter(r => cls[r[1]]);
+  const zero = fca.filter(r => r[1] === "0").map(r => r[0]);
+  const stance = fca.length ? `<div class="mc-stance"><span class="k">Where they stand &middot; 5CA</span>${
+    fca.filter(r => r[1] !== "0").map(r => `<span class="mc-5 ${cls[r[1]]}">${sign(r[1])} ${e(r[0])}</span>`).join("")}${
+    zero.length ? `<span class="mc-5 z">0 ${e(zero.join(" · "))}</span>` : ""}${
+    o.fcaUrl ? `<a href="${e(o.fcaUrl)}">Open the 5CA &rarr;</a>` : ""}</div>` : "";
+  const foot = [o.profile ? `<a href="${e(o.profile)}">Full profile &rarr;</a>` : "",
+    o.back ? `<a href="${e(o.back)}">Back to every vote</a>` : ""].filter(Boolean).join("");
+  return `<div class="mc-card">
+    <div class="mc-head">
+      <div class="mc-av"><span>${e(ini)}</span>${o.photo ? `<img src="${e(o.photo)}" alt=""${o.photoTitle ? ` title="${e(o.photoTitle)}"` : ""} onerror="this.remove()">` : ""}</div>
+      <div class="mc-id"><h2>${o.style ? e(o.style) + " " : ""}${e(o.name)}</h2>
+        ${meta ? `<div class="mc-meta">${meta}</div>` : ""}
+        ${o.post ? `<div class="mc-line"><b>${e(o.post)}</b></div>` : ""}
+        ${intLine}${pills(o.committees, "")}${pills(o.groups, " g")}
+        ${(o.lines || []).map(l => `<div class="mc-line">${l}</div>`).join("")}
+        ${o.credit ? `<div class="mc-credit">${o.credit}</div>` : ""}
+      </div>
+      ${contact ? `<div class="mc-right">${contact}</div>` : ""}
+    </div>
+    ${sum ? `<div class="mc-sum">${sum}</div>` : ""}
+    ${stance}
+    ${foot ? `<div class="mc-foot">${foot}</div>` : ""}
+  </div>`;
+}
+/* Good and bad votes for the pages with the Y/N codes and direction/automatic
+   readings (Australia, Ireland, the US: their voteRow's own rule). Returns
+   {took, good, bad, auto}. */
+memberCard.score = function(divs, codeOf){
+  let took = 0, good = 0, bad = 0, auto = false;
+  for (const d of divs){
+    const c = codeOf(d);
+    if (c !== "Y" && c !== "N") continue;
+    took++;
+    if (d.direction){ const v = c === "Y" ? d.direction.yea : d.direction.nay; if (v > 0) good++; else if (v < 0) bad++; }
+    else if (d.automatic){ auto = true; if ((c === "Y") === (d.automatic.ours === "Yea")) good++; else bad++; }
+  }
+  return {took, good, bad, auto};
+};
+/* The 5CA chips from a page's own placements ({area: {column}}), for the pages
+   that place members themselves (Australia, Ireland, the US). */
+memberCard.chips = function(place, areas, nameOf){
+  return (areas || []).filter(a => place && place[String(a)] && place[String(a)].column)
+    .map(a => [nameOf(a), place[String(a)].column]);
+};
+</script>

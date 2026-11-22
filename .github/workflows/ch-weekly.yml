@@ -1,14 +1,8 @@
 name: Switzerland weekly
 on:
-  schedule:
-    # Saturday 09:00 UTC, retry 11:00 UTC (9 October 2026). The Federal
-    # Assembly sits Monday to Friday in three-week sessions (spring, summer,
-    # autumn, winter, plus a Nationalrat special session); Saturday morning
-    # catches the whole sitting week. Clear of every other workflow's cron:
-    # Saturday holds 03:00 and 05:00 (the Austria and Belgium branches),
-    # 06:00, 07:00, 10:00, 14:00, 18:00 and 23:00 only.
-    - cron: "0 9 * * 6"
-    - cron: "0 11 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh ch-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:
@@ -91,6 +85,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -104,7 +101,10 @@ jobs:
       - name: Fetch the raw archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Members, businesses and votes (52nd legislature)
         # jobs/ch-weekly.sh is shared with the Mac Mini runner. Here it does
         # not publish (CH_PUBLISH=false); the two publish steps below run

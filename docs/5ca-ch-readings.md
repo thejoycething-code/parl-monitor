@@ -6,174 +6,18 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ch_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed (14 automatically). 9 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
-
-## Procedural (evidence only once confirmed)
-
-### [ ] `sr-8156` Abstimmung über alle noch offenen Bestimmungen
-
-- 2026-03-16; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = backing the committee majority's wording, matching the National Council, for the remaining provisions of the double-surname marriage law; **Nein** = backing the alternative wording proposed by the Sommaruga minority for the remaining provisions of the double-surname marriage law. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-35734` Art. 30a, Art. 119, Art. 160 Titre, al. 2, 2bis et 3, Art. 160 Titre, al. 2, 2bis et 3, Art. 160b, Art. 270, al. 1-3, Art. 270a, al. 1 à 5, Tit. fin. art. 8a, T
-
-- 2026-03-11; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = backing the committee's proposed wording for the articles of the law allowing double surnames at marriage; **Nein** = backing the Swiss People's Party group's alternative wording for the articles of the law allowing double surnames at marriage. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `sr-8082` Art. 30a
-
-- 2026-03-04; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = backing the committee majority's wording of article 30a of the double-surname marriage law; **Nein** = backing the alternative wording of article 30a put forward by the second committee minority, led by Michel. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `sr-8081` Art. 30a
-
-- 2026-03-04; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = backing the committee majority's wording of article 30a of the double-surname marriage law; **Nein** = backing the alternative wording of article 30a put forward by the first committee minority. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-35377` Proposition de la commission (maintenir)
-
-- 2025-12-16; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = to keep the committee's version of the bill allowing double surnames at marriage, as the National Council had decided earlier; **Nein** = to take the SVP/UDC proposal instead, which matches the Council of States' version of the double-surnames bill. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `sr-7708` Art. 160 (gilt auch für die Bestimmungen in der Klammer)
-
-- 2025-09-23; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill; **Nein** = for the alternative wording of article 160 proposed by committee minority III (Schwander). _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `sr-7707` Art. 160 (gilt auch für die Bestimmungen in der Klammer)
-
-- 2025-09-23; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill; **Nein** = for the alternative wording of article 160 put forward by Michel as an individual proposal. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `sr-7706` Art. 160 (gilt auch für die Bestimmungen in der Klammer)
-
-- 2025-09-23; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = for the committee majority's wording of article 160 in the double-surnames marriage bill; **Nein** = for the alternative wording of article 160 proposed by committee minority I (Rieder). _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33654` Art. 13a Abs. 3
-
-- 2024-12-09; Not scored (amendment reading, 2026-10-12): Early intervention for autism under the disability insurance law; unrelated to CitizenGO's areas (the abortion label looks mistaken).
-- Meaning: **Ja** = for the committee majority's proposal on the text “Bundesgesetz über die Invalidenversicherung IVG (Intensive Frühintervention bei…”; **Nein** = for the committee minority's proposal (gemäss Bundesrat). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33653` Art. 52e (gilt auch für Ziff. II 1. IVG Art. 14septies, Art. 4octies, Übergangsbestimmung Abs. 2-3 Ziff. III Abs. 5bis und 5ter und Entwurf 2)
-
-- 2024-12-09; Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.
-- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (Aeschi Thomas). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33652` Art. 52d Abs. 2bis (gilt auch für Ziff. II 1. IVG Art. 14ter Abs. 3 Bst. bbis, Art. 14sexies Abs. 2bis )
-
-- 2024-12-09; Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.
-- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (streichen). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33651` Art. 52d Abs. 1 (gilt auch für Ziffer II 1. IVG Art. 14sexies Abs. 1)
-
-- 2024-12-09; Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.
-- Meaning: **Ja** = for the committee minority's proposal (I Silberschmidt) on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (II Amaudruz). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33650` Art. 52d Abs. 1 (gilt auch für Ziffer II 1. IVG Art. 14sexies Abs. 1)
-
-- 2024-12-09; Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.
-- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (I Silberschmidt). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33649` Art. 52c (gilt auch für Ziff. II 1. IVG Art. 14quinquies Abs. 2-4, Übergangsbestimmung Abs. 1; Ziff. III Abs. 5)
-
-- 2024-12-09; Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.
-- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (as the Council of States decided). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33382` Ziffer römisch II Abs. 1 bis 3
-
-- 2024-09-25; Not scored (amendment reading, 2026-10-12): Concerns the entry-into-force and transitional paragraphs of the individual taxation bill; a drafting and timing matter with no direct CitizenGO stake.
-- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (gemäss BR). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-33377` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
-
-- 2024-09-25; Not scored (amendment reading, 2026-10-12): Competing minority proposals on the federal income-tax tariff table in article 36 of the individual taxation law; rate detail with no direct CitizenGO stake.
-- Meaning: **Ja** = for the committee minority's proposal (I Ryser) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (II Bertschy). _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32788` Art. 270a Abs. 5
-
-- 2024-06-06; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = to word Article 270a paragraph 5 of the double surnames bill as the committee majority proposed; **Nein** = to word Article 270a paragraph 5 of the double surnames bill as the Tuena committee minority proposed. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32787` Art. 270 Abs. 2 (gilt auch für Art. 270a Abs. 2)
-
-- 2024-06-06; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = to keep Article 270 paragraph 2 of the double surnames bill as the committee majority worded it; **Nein** = to delete Article 270 paragraph 2 from the double surnames bill, as the Addor minority proposed. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32786` Art. 160a (gilt auch für Art. 270, 270a, 271 Abs. 1 und 2 SchlT Art. 13d sowie Art. 13e und n37c PartG)
-
-- 2024-06-06; Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = to word Article 160a of the double surnames bill as the committee majority proposed; **Nein** = to word Article 160a of the double surnames bill as the Brenzikofer committee minority proposed. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32785` Art. 160 Abs. 4 (gilt auch für Art. 8abis Abs. 1 SchlT ZGB, Art. 37b Abs. 3 PartG und Art. 2 Abs. 4 AwG)
-
-- 2024-06-06; Not scored (amendment reading, 2026-10-12): Keeps the committee text rather than deleting a double-surname provision in art. 160; marriage naming rules, no CitizenGO stake.
-- Meaning: **Ja** = to keep Article 160 paragraph 4 of the double surnames bill as the committee majority worded it; **Nein** = to delete Article 160 paragraph 4 from the double surnames bill, as the Tuena minority proposed. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32784` Rückweisungsantrag
-
-- 2024-06-06; Not scored (amendment reading, 2026-10-12): Vote on whether to send the double-surname bill back to committee; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = not to send the bill allowing double surnames at marriage back to committee, so debate on it continues; **Nein** = to send the bill allowing double surnames at marriage back to committee for rework (Addor's proposal). _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32783` Rückweisungsantrag
-
-- 2024-06-06; Not scored (amendment reading, 2026-10-12): Vote on whether to send the double-surname bill back to committee; naming rules have no CitizenGO stake.
-- Meaning: **Ja** = not to send the bill allowing double surnames at marriage back to committee, so debate on it continues; **Nein** = to send the bill allowing double surnames at marriage back to committee, to be reworked as a smaller solution (Addor's proposal). _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32243` Rückweisungsantrag
-
-- 2024-03-14; Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.
-- Meaning: **Ja** = to agree to Thomas Aeschi's motion 3 to send the bill allowing double surnames at marriage back to committee; **Nein** = to reject Thomas Aeschi's motion 3, so the bill allowing double surnames at marriage is not sent back on that basis. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32242` Rückweisungsantrag
-
-- 2024-03-14; Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.
-- Meaning: **Ja** = to agree to Thomas Aeschi's motion 2 to send the bill allowing double surnames at marriage back to committee; **Nein** = to reject Thomas Aeschi's motion 2, so the bill allowing double surnames at marriage is not sent back on that basis. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32241` Rückweisungsantrag
-
-- 2024-03-14; Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.
-- Meaning: **Ja** = to send the bill allowing double surnames at marriage back to committee, as the Addor minority proposed; **Nein** = to reject the Addor motion, so the bill allowing double surnames at marriage is not sent back to committee. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32240` Rückweisungsantrag
-
-- 2024-03-14; Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.
-- Meaning: **Ja** = to back the Addor minority's motion to send the double surnames bill back to committee, in a choice against Thomas Aeschi's motion 4; **Nein** = to back Thomas Aeschi's motion 4 on referring the double surnames bill back, in a choice against the Addor minority's motion. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `nr-32239` Rückweisungsantrag
-
-- 2024-03-14; Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.
-- Meaning: **Ja** = to back the Addor minority's motion to send the double surnames bill back to committee, in a choice against Thomas Aeschi's motion 1; **Nein** = to back Thomas Aeschi's motion 1 on referring the double surnames bill back, in a choice against the Addor minority's motion. _(read by the free session judge)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+Counts: 0 proposed, 0 procedural (evidence only), 35 need reading, 69 confirmed (14 automatically). 46 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Needs reading (no box: write the values first)
 
+- `nr-38765` 2026-09-22 Proposition de la majorité et du CF (Adopter la motion) [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 25.4557: CitizenGO's position on 'Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht' needs a human
+  - Meaning: **Ja** = for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht”; **Nein** = for the committee minority's proposal (to reject). _(by rule, from the vote's wording and the bill)_
+- `nr-36346` 2026-06-11 Proposition de la majorité (adopter la motion) [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 25.4039: CitizenGO's position on 'Kein Familiennachzug bei Stellvertreterehen' needs a human reading. Add a `bill_directions` line or wr
+  - Meaning: **Ja** = for the committee majority's proposal (adopter la motion) on the text “Kein Familiennachzug bei Stellvertreterehen”; **Nein** = for the committee minority's proposal (to reject). _(by rule, from the vote's wording and the bill)_
+- `nr-36318` 2026-06-09 Proposition de la majorité (donner suite à l'initiative) [other]: The kind of vote could not be read from its wording ('Proposition de la majorité (donner suite à l'initiative)'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen”; **Nein** = for the committee minority's proposal (ne pas donner suite à l'initiative). _(by rule, from the vote's wording and the bill)_
+- `nr-35936` 2026-03-20 Proposition de la commission (ne pas donner suite) [amendment]: An amendment, an article or one point ('Proposition de la commission (ne pas donner suite)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee's proposal (ne pas donner suite) on the text “Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan”; **Nein** = for the CN Vontobel's proposal (donner suite). _(by rule, from the vote's wording and the bill)_
 - `nr-34997` 2025-09-24 Art. 35 (gilt auch für Ziff. II 1. IVG Art. 37 Abs. 1bis und Übergangsbestimmung, Ziff. III Abs. 5) [amendment]: An amendment, an article or one point ('Art. 35 (gilt auch für Ziff. II 1. IVG Art. 37 Abs. 1bis und Übergangsbestimmung, Ziff. III Abs. 5)'): which side is ours depends on its text, which the store does not hold. Read i
   - **Read, side unclear:** Detail of survivors' pension reform under the AHV (widows and widowers, benefits for children); a family-policy question, but direction pulls both ways and text not read, so no safe call.
   - Meaning: **Ja** = for the committee majority's proposal on the text “Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (Anpassung…”; **Nein** = for the Federal Council's proposal. _(by rule, from the vote's wording and the bill)_
@@ -186,54 +30,60 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 - `nr-34993` 2025-09-24 Art. 22ter (gilt auch für Art. 33bis Abs. 5, Art. 35ter, Art. 37bis, Art. 40 Abs. 3, Art. 41 Abs. 1, Art. 43 A [amendment]: An amendment, an article or one point ('Art. 22ter (gilt auch für Art. 33bis Abs. 5, Art. 35ter, Art. 37bis, Art. 40 Abs. 3, Art. 41 Abs. 1, Art. 43 Abs. 3, Zif'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Detail of survivors' pension reform under the AHV (widows and widowers, benefits for children); a family-policy question, but direction pulls both ways and text not read, so no safe call.
   - Meaning: **Ja** = for the committee majority's proposal on the text “Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (Anpassung…”; **Nein** = for the committee minority's proposal (Piller Carrard). _(by rule, from the vote's wording and the bill)_
-- `sr-7405` 2025-06-03 Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. [amendment]: An amendment, an article or one point ('Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for a member's proposal (as the National Council decided). _(by rule, from the vote's wording and the bill)_
-- `sr-7404` 2025-06-03 Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3) [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (gem. BR). _(by rule, from the vote's wording and the bill)_
-- `sr-7403` 2025-06-03 Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG) [amendment]: An amendment, an article or one point ('Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)'): which side is ours depends on its text, which the store does not hold. Read i
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (as the National Council decided). _(by rule, from the vote's wording and the bill)_
-- `nr-34361` 2025-05-07 Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3) [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal (streichen) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (to hold to it). _(by rule, from the vote's wording and the bill)_
-- `nr-34360` 2025-05-07 Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bs [amendment]: An amendment, an article or one point ('Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bst. d, Abs.'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (II Pamini). _(by rule, from the vote's wording and the bill)_
-- `nr-34359` 2025-05-07 Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG [amendment]: An amendment, an article or one point ('Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG'): which side is ours depends on its text, which the store does not hold. Read it, then wri
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (I Pamini). _(by rule, from the vote's wording and the bill)_
-- `sr-7282` 2025-03-10 Art. 124 Abs. 1bis DBG [amendment]: An amendment, an article or one point ('Art. 124 Abs. 1bis DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Herzog III). _(by rule, from the vote's wording and the bill)_
-- `sr-7281` 2025-03-10 Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1  [amendment]: An amendment, an article or one point ('Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1 Bst. d (ne'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Concept motion on tax procedure (joint filing and assessment) under the individual taxation bill; effect on married couples unclear and full text not read.
-  - Meaning: **Ja** = for agreeing to 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
-- `sr-7280` 2025-03-10 Art. 36 Abs. 1 DBG [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for a member's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Herzog II). _(by rule, from the vote's wording and the bill)_
-- `sr-7279` 2025-03-10 Art. 36 Abs. 1 DBG [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal (gemäss BR) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for a member's proposal. _(by rule, from the vote's wording and the bill)_
-- `sr-7255` 2025-03-04 Art. 33b Abs. 1 + 2 DBG [amendment]: An amendment, an article or one point ('Art. 33b Abs. 1 + 2 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Herzog I). _(by rule, from the vote's wording and the bill)_
-- `sr-7254` 2025-03-04 Art. 33 Abs. 3bis DBG [amendment]: An amendment, an article or one point ('Art. 33 Abs. 3bis DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Hegglin). _(by rule, from the vote's wording and the bill)_
-- `nr-33381` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (IV Pamini). _(by rule, from the vote's wording and the bill)_
-- `nr-33380` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee minority's proposal (IV Pamini) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (V Aeschi Thomas). _(by rule, from the vote's wording and the bill)_
-- `nr-33379` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (II Bertschy). _(by rule, from the vote's wording and the bill)_
-- `nr-33378` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = for the committee minority's proposal (II Bertschy) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (III Wermuth). _(by rule, from the vote's wording and the bill)_
+- `sr-7179` 2024-12-18 Abstimmung über die pa. Iv. 21.513, 21.514, 21.515, 21.516, 21.522 und 21.527 [other]: The kind of vote could not be read from its wording ('Abstimmung über die pa. Iv. 21.513, 21.514, 21.515, 21.516, 21.522 und 21.527'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (keine Folge geben) on the text “Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden”; **Nein** = for the committee minority's proposal (Folge geben). _(by rule, from the vote's wording and the bill)_
+- `nr-33335` 2024-09-24 Antrag der Mehrheit (Abschreibung) [other]: The kind of vote could not be read from its wording ('Antrag der Mehrheit (Abschreibung)'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (Abschreibung) on the text “Für eine Übernahme der Arztkosten bei Schwangerschaftsabbrüchen vor der dreizehnten Woche”; **Nein** = for the committee minority's proposal (keine Abschreibung). _(by rule, from the vote's wording and the bill)_
+- `sr-6450` 2024-05-27 Art. 8 Ziff. 47quinquies [amendment]: An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Binder). _(by rule, from the vote's wording and the bill)_
+- `nr-32372` 2024-04-16 Art. 8 Ziff. 47quater [amendment]: An amendment, an article or one point ('Art. 8 Ziff. 47quater'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Wettstein). _(by rule, from the vote's wording and the bill)_
+- `nr-32369` 2024-04-16 Art. 8 Ziff. 45bis [amendment]: An amendment, an article or one point ('Art. 8 Ziff. 45bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Mettler). _(by rule, from the vote's wording and the bill)_
+- `sr-6406` 2024-03-13 Abstimmung über Punkt 1 der Motion [other]: The kind of vote could not be read from its wording ('Abstimmung über Punkt 1 der Motion'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (to reject) on the text “Irreguläre Sekundärmigration stoppen und Ursachen bekämpfen”; **Nein** = for the committee minority's proposal (to accept). _(by rule, from the vote's wording and the bill)_
+- `nr-32003` 2024-03-05 (gilt auch für 22.311 Kt. Iv. BS) [other]: The kind of vote could not be read from its wording ('(gilt auch für 22.311 Kt. Iv. BS)'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (Folge geben) on the text “Verbot von Konversionstherapien”; **Nein** = for the committee minority's proposal (keine Folge geben). _(by rule, from the vote's wording and the bill)_
+- `sr-6341` 2024-02-28 Eintreten [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 21.504: CitizenGO's position on 'Bei häuslicher Gewalt die Härtefallpraxis nach Artikel 50 AIG garantieren' needs a human reading. Add a
+  - Meaning: **Ja** = for the committee majority's proposal (Eintreten) on the text “Bei häuslicher Gewalt die Härtefallpraxis nach Artikel 50 AIG garantieren”; **Nein** = for the committee minority's proposal (Nichteintreten). _(by rule, from the vote's wording and the bill)_
+- `nr-31644` 2023-12-19 Eintreten [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 21.504: CitizenGO's position on 'Bei häuslicher Gewalt die Härtefallpraxis nach Artikel 50 AIG garantieren' needs a human reading. Add a
+  - Meaning: **Ja** = for the committee majority's proposal (Eintreten) on the text “Bei häuslicher Gewalt die Härtefallpraxis nach Artikel 50 AIG garantieren”; **Nein** = for the committee minority's proposal (Nichteintreten). _(by rule, from the vote's wording and the bill)_
+- `nr-31475` 2023-12-06 Gilt auch für: 21.514, 21.515, 21.516, 21.522, 21.527 [other]: The kind of vote could not be read from its wording ('Gilt auch für: 21.514, 21.515, 21.516, 21.522, 21.527'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (Der Initiative Folge geben) on the text “Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden”; **Nein** = for the committee minority's proposal (Der Initiative keine Folge geben). _(by rule, from the vote's wording and the bill)_
+- `nr-28996` 2022-06-16 Antrag der Mehrheit (keine Folge geben) [other]: The kind of vote could not be read from its wording ('Antrag der Mehrheit (keine Folge geben)'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (keine Folge geben) on the text “Entschädigung für Opfer von Menschenhandel (Art. 182 StGB)”; **Nein** = for the committee minority's proposal (Folge geben). _(by rule, from the vote's wording and the bill)_
+- `nr-28987` 2022-06-16 Antrag der Mehrheit und des Bundesrates (Anahme der Motion) [other]: The kind of vote could not be read from its wording ('Antrag der Mehrheit und des Bundesrates (Anahme der Motion)'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's and the Federal Council's proposal (Anahme der Motion) on the text “Präventionskampagnen gegen Gewalt”; **Nein** = for the committee minority's proposal (to reject). _(by rule, from the vote's wording and the bill)_
+- `nr-25923` 2020-12-18 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.468: CitizenGO's position on 'Ehe für alle' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+  - Meaning: **Ja** = for adopting the text “Ehe für alle”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-25709` 2020-12-09 Art. 252 Abs. 2 (gilt auch für Gliederungstitel vor Art. 255, Art. 255 Randtitel, Art. 255a, Art. 256 Randtite [amendment]: An amendment, an article or one point ('Art. 252 Abs. 2 (gilt auch für Gliederungstitel vor Art. 255, Art. 255 Randtitel, Art. 255a, Art. 256 Randtitel und Art.'): which side is ours depends on its text, which the store 
+  - Meaning: **Ja** = for the committee majority's proposal (as the Council of States decided) on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (biffer). _(by rule, from the vote's wording and the bill)_
+- `nr-25708` 2020-12-09 Art. 252 Abs. 2 (gilt auch für Art. 255 Randtitel I, Art. 255a, Art. 256 Randtitel und Art. 24 Abs. 3 FMedG) [amendment]: An amendment, an article or one point ('Art. 252 Abs. 2 (gilt auch für Art. 255 Randtitel I, Art. 255a, Art. 256 Randtitel und Art. 24 Abs. 3 FMedG)'): which side is ours depends on its text, which the store does not hol
+  - Meaning: **Ja** = for the committee majority's proposal (as the Council of States decided) on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (I Vogt). _(by rule, from the vote's wording and the bill)_
+- `nr-24487` 2020-06-19 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
+  - Meaning: **Ja** = for adopting the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
+- `nr-24486` 2020-06-19 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
+  - Meaning: **Ja** = for adopting the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
+- `nr-24416` 2020-06-17 Art. 2 [amendment]: An amendment, an article or one point ('Art. 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (to reject) on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (recommandation d'accepter l'iv.pop.). _(by rule, from the vote's wording and the bill)_
+- `nr-24348` 2020-06-11 Vote sur l'ensemble [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.468: CitizenGO's position on 'Ehe für alle' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Ehe für alle”; **Nein** = for the committee minority's proposal. _(by rule, from the vote's wording and the bill)_
+- `nr-24347` 2020-06-11 Art. 252, al. 2 (vaut aussi pour le titre précédent l'art. 255 et pour l'art. 259a [amendment]: An amendment, an article or one point ('Art. 252, al. 2 (vaut aussi pour le titre précédent l'art. 255 et pour l'art. 259a'): which side is ours depends on its text, which the store does not hold. Read it, then write yea
+  - Meaning: **Ja** = for the committee majority's proposal (selon droit en viguer) on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (Flach). _(by rule, from the vote's wording and the bill)_
+- `nr-24346` 2020-06-11 Art. 92 (vaut aussi pour art. 96 et 97, 98, al. 1, art. 102, al. 2, art. 105, ch. 1, art 160, al. 2 et 3, art. [amendment]: An amendment, an article or one point ('Art. 92 (vaut aussi pour art. 96 et 97, 98, al. 1, art. 102, al. 2, art. 105, ch. 1, art 160, al. 2 et 3, art. 163, al. '): which side is ours depends on its text, which the store 
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (selon droit en viguer). _(by rule, from the vote's wording and the bill)_
+- `nr-24345` 2020-06-11 Proposition de la majorité (entrer en matière) [other]: The kind of vote could not be read from its wording ('Proposition de la majorité (entrer en matière)'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (entrer en matière) on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (ne pas entrer en matière). _(by rule, from the vote's wording and the bill)_
+- `nr-23561` 2019-12-12 Vote sur l'ensemble [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
+  - Meaning: **Ja** = for adopting the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
+- `nr-23560` 2019-12-12 Art. 3a. 3. Loi fédérale sur la coopération au développement et l'aide humanitaire internationales: art. 5, al [amendment]: An amendment, an article or one point ('Art. 3a. 3. Loi fédérale sur la coopération au développement et l'aide humanitaire internationales: art. 5, al. 2, let. '): which side is ours depends on its text, which the store 
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (biffer). _(by rule, from the vote's wording and the bill)_
+- `nr-23559` 2019-12-12 Art. 3a. 2. Loi sur l'égalité: art. 14, al. 2, let. e [amendment]: An amendment, an article or one point ('Art. 3a. 2. Loi sur l'égalité: art. 14, al. 2, let. e'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (biffer). _(by rule, from the vote's wording and the bill)_
+- `nr-23558` 2019-12-12 Art. 3a. 1. Loi fédérale sur les étrangers et l'intégration: art. 58, al. 3 [amendment]: An amendment, an article or one point ('Art. 3a. 1. Loi fédérale sur les étrangers et l'intégration: art. 58, al. 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (biffer). _(by rule, from the vote's wording and the bill)_
+- `nr-23557` 2019-12-12 Entrer en matière [other]: The kind of vote could not be read from its wording ('Entrer en matière'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (ne pas entrer en matière) on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (entrer en matière). _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
 
@@ -252,6 +102,31 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): marriage-law tweak with no clear CitizenGO stake; confirmed by Christopher Joyce on 2026-10-12
 - Meaning: **Ja** = passes the bill allowing couples to use double-barrelled surnames when they marry, in the final vote; **Nein** = rejects the bill allowing couples to use double-barrelled surnames when they marry, in the final vote. _(read by the free session judge)_
 
+### [x] `sr-8156` Abstimmung über alle noch offenen Bestimmungen
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = backing the committee majority's wording, matching the National Council, for the remaining provisions of the double-surname marriage law; **Nein** = backing the alternative wording proposed by the Sommaruga minority for the remaining provisions of the double-surname marriage law. _(read by the free session judge)_
+
+### [x] `nr-35734` Art. 30a, Art. 119, Art. 160 Titre, al. 2, 2bis et 3, Art. 160 Titre, al. 2, 2bis et 3, Art. 160b, Art. 270, al. 1-3, Art. 270a, al. 1 à 5, Tit. fin. art. 8a, T
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = backing the committee's proposed wording for the articles of the law allowing double surnames at marriage; **Nein** = backing the Swiss People's Party group's alternative wording for the articles of the law allowing double surnames at marriage. _(read by the free session judge)_
+
+### [x] `sr-8082` Art. 30a
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = backing the committee majority's wording of article 30a of the double-surname marriage law; **Nein** = backing the alternative wording of article 30a put forward by the second committee minority, led by Michel. _(read by the free session judge)_
+
+### [x] `sr-8081` Art. 30a
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = backing the committee majority's wording of article 30a of the double-surname marriage law; **Nein** = backing the alternative wording of article 30a put forward by the first committee minority. _(read by the free session judge)_
+
+### [x] `nr-35377` Proposition de la commission (maintenir)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to keep the committee's version of the bill allowing double surnames at marriage, as the National Council had decided earlier; **Nein** = to take the SVP/UDC proposal instead, which matches the Council of States' version of the double-surnames bill. _(read by the free session judge)_
+
 ### [x] `sr-7917` Abstimmung über die Motion
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): migration: out of 5CA scope; confirmed by Christopher Joyce on 2026-10-12
@@ -266,6 +141,21 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): marriage-law tweak with no clear CitizenGO stake; confirmed by Christopher Joyce on 2026-10-12
 - Meaning: **Ja** = to adopt, in the overall vote, the federal law allowing double surnames at marriage; **Nein** = to reject that federal law in the overall vote. _(read by the free session judge)_
+
+### [x] `sr-7708` Art. 160 (gilt auch für die Bestimmungen in der Klammer)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill; **Nein** = for the alternative wording of article 160 proposed by committee minority III (Schwander). _(read by the free session judge)_
+
+### [x] `sr-7707` Art. 160 (gilt auch für die Bestimmungen in der Klammer)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill; **Nein** = for the alternative wording of article 160 put forward by Michel as an individual proposal. _(read by the free session judge)_
+
+### [x] `sr-7706` Art. 160 (gilt auch für die Bestimmungen in der Klammer)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's wording of article 160 in the double-surnames marriage bill; **Nein** = for the alternative wording of article 160 proposed by committee minority I (Rieder). _(read by the free session judge)_
 
 ### [x] `sr-7705` Abstimmung über das Eintreten
 
@@ -307,10 +197,40 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Ja** = for the committee majority's proposal (as the National Council decided) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (gem. BR). _(by rule, from the vote's wording and the bill)_
 
+### [x] `sr-7405` Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter Satz, 151 Abs. 3 DBG sowie Art. 39 Abs.
+
+- Ja +2 / Nein -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for a member's proposal (as the National Council decided). _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7404` Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (gem. BR). _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7403` Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)
+
+- Ja +2 / Nein -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (as the National Council decided). _(by rule, from the vote's wording and the bill)_
+
 ### [x] `nr-34363` Art. 2
 
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Ja** = for the committee majority's proposal (to accept) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (to reject). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-34361` Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal (streichen) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (to hold to it). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-34360` Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bst. d, Abs. 2 und Art. 151 Abs. 3 DBG sowie Art. 39
+
+- out of play: Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (II Pamini). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-34359` Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG
+
+- out of play: Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (I Pamini). _(by rule, from the vote's wording and the bill)_
 
 ### [x] `sr-7374` Schlussabstimmung
 
@@ -332,6 +252,36 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Ja** = for adopting 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
 
+### [x] `sr-7282` Art. 124 Abs. 1bis DBG
+
+- out of play: Not placeable: the vote cut across the bill's camps (27 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Herzog III). _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7281` Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1 Bst. d (neu), Art. 151 Abs. 3 (neu). StHG: Art. 39
+
+- out of play: Not placeable: the vote cut across the bill's camps (11 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for agreeing to 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7280` Art. 36 Abs. 1 DBG
+
+- out of play: Not placeable: the vote cut across the bill's camps (26 of 43 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for a member's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Herzog II). _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7279` Art. 36 Abs. 1 DBG
+
+- Ja +2 / Nein -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal (gemäss BR) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for a member's proposal. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7255` Art. 33b Abs. 1 + 2 DBG
+
+- out of play: Not placeable: the vote cut across the bill's camps (10 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Herzog I). _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7254` Art. 33 Abs. 3bis DBG
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Hegglin). _(by rule, from the vote's wording and the bill)_
+
 ### [x] `sr-7253` Abstimmung über das Eintreten
 
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -347,10 +297,70 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): taxonomy misfile: area 1 tagged on a disability-insurance bill; confirmed by Christopher Joyce on 2026-10-12
 - Meaning: **Ja** = for adopting the text “Bundesgesetz über die Invalidenversicherung IVG (Intensive Frühintervention bei…”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
 
+### [x] `nr-33654` Art. 13a Abs. 3
+
+- out of play: Not scored (amendment reading, 2026-10-12): Early intervention for autism under the disability insurance law; unrelated to CitizenGO's areas (the abortion label looks mistaken).; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on the text “Bundesgesetz über die Invalidenversicherung IVG (Intensive Frühintervention bei…”; **Nein** = for the committee minority's proposal (gemäss Bundesrat). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33653` Art. 52e (gilt auch für Ziff. II 1. IVG Art. 14septies, Art. 4octies, Übergangsbestimmung Abs. 2-3 Ziff. III Abs. 5bis und 5ter und Entwurf 2)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (Aeschi Thomas). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33652` Art. 52d Abs. 2bis (gilt auch für Ziff. II 1. IVG Art. 14ter Abs. 3 Bst. bbis, Art. 14sexies Abs. 2bis )
+
+- out of play: Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (streichen). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33651` Art. 52d Abs. 1 (gilt auch für Ziffer II 1. IVG Art. 14sexies Abs. 1)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee minority's proposal (I Silberschmidt) on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (II Amaudruz). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33650` Art. 52d Abs. 1 (gilt auch für Ziffer II 1. IVG Art. 14sexies Abs. 1)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (I Silberschmidt). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33649` Art. 52c (gilt auch für Ziff. II 1. IVG Art. 14quinquies Abs. 2-4, Übergangsbestimmung Abs. 1; Ziff. III Abs. 5)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Pharmaceutical price-model provisions in the health-insurance cost-containment package; the abortion tag looks spurious and there is no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on the text “KVG. Änderung (Massnahmen zur Kostendämpfung - Paket 2)”; **Nein** = for the committee minority's proposal (as the Council of States decided). _(by rule, from the vote's wording and the bill)_
+
 ### [x] `nr-33383` Gesamtabstimmung
 
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Ja** = for adopting 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33382` Ziffer römisch II Abs. 1 bis 3
+
+- out of play: Not scored (amendment reading, 2026-10-12): Concerns the entry-into-force and transitional paragraphs of the individual taxation bill; a drafting and timing matter with no direct CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (gemäss BR). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33381` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (IV Pamini). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33380` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (82 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee minority's proposal (IV Pamini) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (V Aeschi Thomas). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33379` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (28 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (II Bertschy). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33378` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (59 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee minority's proposal (II Bertschy) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (III Wermuth). _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33377` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (144 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = for the committee minority's proposal (I Ryser) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (II Bertschy). _(by rule, from the vote's wording and the bill)_
 
 ### [x] `nr-33375` Eintreten
 
@@ -362,6 +372,61 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): marriage-law tweak with no clear CitizenGO stake; confirmed by Christopher Joyce on 2026-10-12
 - Meaning: **Ja** = to pass the bill allowing double surnames at marriage as a whole; **Nein** = to reject the bill allowing double surnames at marriage as a whole. _(read by the free session judge)_
 
+### [x] `nr-32788` Art. 270a Abs. 5
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to word Article 270a paragraph 5 of the double surnames bill as the committee majority proposed; **Nein** = to word Article 270a paragraph 5 of the double surnames bill as the Tuena committee minority proposed. _(read by the free session judge)_
+
+### [x] `nr-32787` Art. 270 Abs. 2 (gilt auch für Art. 270a Abs. 2)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to keep Article 270 paragraph 2 of the double surnames bill as the committee majority worded it; **Nein** = to delete Article 270 paragraph 2 from the double surnames bill, as the Addor minority proposed. _(read by the free session judge)_
+
+### [x] `nr-32786` Art. 160a (gilt auch für Art. 270, 270a, 271 Abs. 1 und 2 SchlT Art. 13d sowie Art. 13e und n37c PartG)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to word Article 160a of the double surnames bill as the committee majority proposed; **Nein** = to word Article 160a of the double surnames bill as the Brenzikofer committee minority proposed. _(read by the free session judge)_
+
+### [x] `nr-32785` Art. 160 Abs. 4 (gilt auch für Art. 8abis Abs. 1 SchlT ZGB, Art. 37b Abs. 3 PartG und Art. 2 Abs. 4 AwG)
+
+- out of play: Not scored (amendment reading, 2026-10-12): Keeps the committee text rather than deleting a double-surname provision in art. 160; marriage naming rules, no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to keep Article 160 paragraph 4 of the double surnames bill as the committee majority worded it; **Nein** = to delete Article 160 paragraph 4 from the double surnames bill, as the Tuena minority proposed. _(read by the free session judge)_
+
+### [x] `nr-32784` Rückweisungsantrag
+
+- out of play: Not scored (amendment reading, 2026-10-12): Vote on whether to send the double-surname bill back to committee; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = not to send the bill allowing double surnames at marriage back to committee, so debate on it continues; **Nein** = to send the bill allowing double surnames at marriage back to committee for rework (Addor's proposal). _(read by the free session judge)_
+
+### [x] `nr-32783` Rückweisungsantrag
+
+- out of play: Not scored (amendment reading, 2026-10-12): Vote on whether to send the double-surname bill back to committee; naming rules have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = not to send the bill allowing double surnames at marriage back to committee, so debate on it continues; **Nein** = to send the bill allowing double surnames at marriage back to committee, to be reworked as a smaller solution (Addor's proposal). _(read by the free session judge)_
+
+### [x] `nr-32243` Rückweisungsantrag
+
+- out of play: Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to agree to Thomas Aeschi's motion 3 to send the bill allowing double surnames at marriage back to committee; **Nein** = to reject Thomas Aeschi's motion 3, so the bill allowing double surnames at marriage is not sent back on that basis. _(read by the free session judge)_
+
+### [x] `nr-32242` Rückweisungsantrag
+
+- out of play: Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to agree to Thomas Aeschi's motion 2 to send the bill allowing double surnames at marriage back to committee; **Nein** = to reject Thomas Aeschi's motion 2, so the bill allowing double surnames at marriage is not sent back on that basis. _(read by the free session judge)_
+
+### [x] `nr-32241` Rückweisungsantrag
+
+- out of play: Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to send the bill allowing double surnames at marriage back to committee, as the Addor minority proposed; **Nein** = to reject the Addor motion, so the bill allowing double surnames at marriage is not sent back to committee. _(read by the free session judge)_
+
+### [x] `nr-32240` Rückweisungsantrag
+
+- out of play: Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to back the Addor minority's motion to send the double surnames bill back to committee, in a choice against Thomas Aeschi's motion 4; **Nein** = to back Thomas Aeschi's motion 4 on referring the double surnames bill back, in a choice against the Addor minority's motion. _(read by the free session judge)_
+
+### [x] `nr-32239` Rückweisungsantrag
+
+- out of play: Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to back the Addor minority's motion to send the double surnames bill back to committee, in a choice against Thomas Aeschi's motion 1; **Nein** = to back Thomas Aeschi's motion 1 on referring the double surnames bill back, in a choice against the Addor minority's motion. _(read by the free session judge)_
+
 ### [x] `nr-32238` Eintreten
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): marriage-law tweak with no clear CitizenGO stake; confirmed by Christopher Joyce on 2026-10-12
@@ -369,15 +434,52 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `nr-38908` 2026-10-01 Point 6
+- `nr-38907` 2026-10-01 Point 5
+- `nr-38906` 2026-10-01 Point 4
+- `nr-38905` 2026-10-01 Point 3
+- `nr-38904` 2026-10-01 Point 2
+- `nr-38901` 2026-10-01 Point 1
+- `sr-8132` 2026-03-10 Abstimmung über die Motion
+- `nr-35019` 2025-09-25 Antrag der Mehrheit (Annahme der Motion)
+- `nr-35018` 2025-09-25 Antrag der Mehrheit (Annahme der Motion)
+- `nr-35016` 2025-09-25 Antrag der Mehrheit (Annahme der Motion)
+- `sr-7488` 2025-06-16 Abstimmung über die Motion
+- `sr-7487` 2025-06-16 Abstimmung über die Motion
 - `nr-34122` 2025-03-17 Eintreten
+- `sr-7305` 2025-03-13 Abstimmung über die Motion
+- `sr-7304` 2025-03-13 Abstimmung über die Motion
 - `sr-7166` 2024-12-18 Abstimmung über die Motion
 - `sr-7165` 2024-12-18 Abstimmung über die Motion
+- `sr-6893` 2024-09-25 Abstimmung über die Motion
 - `sr-6685` 2024-09-10 Abstimmung über das Eintreten
 - `nr-32805` 2024-06-10 Gesamtabstimmung
 - `nr-32804` 2024-06-10 Art. 42 Abs. 2 (gilt auch für Art. 58b Abs. 4)
 - `nr-32803` 2024-06-10 Art. 42 Abs. 1
 - `nr-32802` 2024-06-10 Art. 42 Abs. 1
 - `nr-32801` 2024-06-10 Eintreten
+- `nr-32537` 2024-05-27 Buchstabe c
+- `nr-32536` 2024-05-27 Buchstabe a
+- `nr-27606` 2021-10-01 Schlussabstimmung
+- `nr-27605` 2021-10-01 Schlussabstimmung
+- `nr-26640` 2021-05-05 Art. 2
+- `nr-26635` 2021-05-05 Gesamtabstimmung
+- `nr-26633` 2021-05-05 Art. 18 Abs. 1 Bst. d
+- `nr-26632` 2021-05-05 Art. 10a Abs. 7
+- `nr-26631` 2021-05-05 Art. 10a Abs. 6
+- `nr-26628` 2021-05-05 Art. 10 Abs. 1
+- `nr-26627` 2021-05-05 Art. 8b Sachüberschrift
+- `nr-26626` 2021-05-05 Art. 8 Abs. 5
+- `nr-26625` 2021-05-05 Art. 8 Abs. 3
+- `nr-26624` 2021-05-05 Art. 8 Abs. 3
+- `nr-26623` 2021-05-05 Art. 8 Abs. 2 (gilt auch für Art. 8abis, Art. 8b Abs. 1, 3 und 4, Art. 10a Abs. 1 2. Teilsatz und Art. 61 Abs.
+- `nr-26621` 2021-05-05 Art. 7a (gilt auch für Art. 10a Abs. 5 Bst. c)
+- `nr-26620` 2021-05-05 Eintreten
+- `nr-26087` 2021-03-03 Eintreten
+- `nr-25223` 2020-09-24 Entrer en matière
+- `nr-24491` 2020-06-19 Vote final
+- `nr-23544` 2019-12-10 Vote sur l'ensemble
+- `nr-23541` 2019-12-10 Art. 1
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

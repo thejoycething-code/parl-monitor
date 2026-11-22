@@ -20,6 +20,7 @@ import datetime
 import json
 import re
 import os
+import sqlite3
 from dataclasses import dataclass, field
 
 STANCE_MODEL = "claude-sonnet-5"
@@ -381,9 +382,14 @@ def build_text_map(raw_dir, since_days=None):
                     continue
             try:
                 with gzip.open(path, "rb") as handle:
-                    yield json.loads(handle.read().decode("utf-8"))
+                    payload = json.loads(handle.read().decode("utf-8"))
             except Exception:
                 continue  # a truncated archive file must not stop scoring
+            # Other files share these prefixes: since 2026-10-26 the sitting
+            # calendar and debate trees are hansard_*.json.gz bare lists,
+            # with no contribution text to read.
+            if isinstance(payload, dict):
+                yield payload
 
     for payload in each("pq_*.json.gz"):
         # Two payload shapes share this glob: the search list
@@ -473,7 +479,7 @@ def load_overrides(path):
     """config/stance_overrides.yaml -> {'overrides': [...], 'free_vote_titles': [...]}"""
     import yaml
     if not os.path.exists(path):
-        return {"overrides": [], "caps": [], "free_vote_titles": [],
+        return {"overrides": [], "caps": [], "floors": [], "free_vote_titles": [],
                 "excluded_from_5ca": []}
     with open(path, "r", encoding="utf-8") as handle:
         raw = yaml.safe_load(handle) or {}
@@ -488,11 +494,24 @@ def load_overrides(path):
         overrides.append(rule)
     return {"overrides": overrides,
             "caps": list(raw.get("caps") or []),
+            "floors": list(raw.get("floors") or []),
+            # The champion test (14 November 2026): None leaves it off.
+            "champions": raw.get("champions"),
+            # The party line (14 November 2026): None leaves it off.
+            "party_line": raw.get("party_line"),
             "free_vote_titles": list(raw.get("free_vote_titles") or []),
             "excluded_from_5ca": [int(a) for a in (raw.get("excluded_from_5ca") or [])]}
 
 
-def _rule_matches(rule, title):
+def _rule_matches(rule, title, ref=None):
+    # divisions: (optional) the exact division refs a rule covers. Lords
+    # amendments to a statutory instrument carry the instrument's own title,
+    # and on a fatal or regret motion Aye is the side AGAINST it, so a title
+    # substring alone scored Lords votes to block the NI abortion regulations
+    # as votes for them (found 15 Nov 2026).
+    divs = rule.get("divisions")
+    if divs is not None and (ref is None or ref.rsplit(":", 1)[0] not in set(divs)):
+        return False
     low = (title or "").lower()
     if (rule.get("match") or "").lower() not in low:
         return False
@@ -519,7 +538,7 @@ def apply_overrides(conn, cfg, scored_at):
         direction = "aye" if r["ref"].endswith(":aye") else "no"
         title = (r["line"] or "").split(": ", 1)[-1]
         for rule in cfg["overrides"]:
-            if direction not in rule or not _rule_matches(rule, title):
+            if direction not in rule or not _rule_matches(rule, title, r["ref"]):
                 continue  # a rule may score only one direction
             conn.execute(
                 "UPDATE stance SET stance = ?, why = ?, model = 'override', "
@@ -554,6 +573,105 @@ def whip_note(title, ref, whip_map, free_vote_titles):
     if flag is None:
         return None
     return "whipped" if flag else "free vote"
+
+
+# PARTY LINE (Chris, 14 November 2026: "Maybe a + or - where a party whips the
+# vote but it has to be obvious they do and repeatedly so"; then "Yes + or -
+# when whipped"; and earlier "I wouldn't do party estimates for conscience
+# issues"). A member with NO votes of their own on the area takes + or - from
+# their party, and only where the party has plainly whipped it again and again.
+# Never ++ or --: those need the member's own record. A member's own vote always
+# wins, so a vote for decriminalisation or assisted suicide is still -- by the
+# floors. Members at 0 on a mixed record, or placed on their own words, keep it.
+#
+# The Commons votes API publishes no whip, so "obvious and repeated" is read
+# from the lobbies: in the window, at least PARTY_LINE_MIN_DIVS divisions on the
+# area where at least PARTY_LINE_MIN_VOTERS of the party voted and at least
+# PARTY_LINE_COHESION of them went the same way, every one of those the same
+# way, and the party never split (below the cohesion bar) on more than
+# PARTY_LINE_MAX_SPLIT of its divisions. Conscience-convention titles
+# (free_vote_titles) and divisions flagged free (Lords isWhipped=0) never count,
+# and conscience areas are listed out in config.
+
+PARTY_LINE_MIN_DIVS = 3
+PARTY_LINE_COHESION = 0.95
+PARTY_LINE_MIN_VOTERS = 10
+PARTY_LINE_MAX_SPLIT = 0.1
+PARTY_LINE_SINCE = "2024-07-04"          # this Parliament: a party's line is its current one
+PARTY_MERGE = {"Labour (Co-op)": "Labour"}
+
+
+def _party_norm(party):
+    party = (party or "").strip()
+    return PARTY_MERGE.get(party, party)
+
+
+def party_lines(conn, events_by_member, house="Commons", cfg=None, whip_map=None,
+                free_titles=(), as_at=None):
+    """{party: (+1|-1, note)} for the parties that plainly whip the area.
+
+    events_by_member: {member_id: [event rows]} for the area, every member.
+    cfg: the party_line block of config/stance_overrides.yaml."""
+    cfg = cfg or {}
+    min_divs = int(cfg.get("min_divisions", PARTY_LINE_MIN_DIVS))
+    cohesion = float(cfg.get("cohesion", PARTY_LINE_COHESION))
+    min_voters = int(cfg.get("min_voters", PARTY_LINE_MIN_VOTERS))
+    max_split = float(cfg.get("max_split", PARTY_LINE_MAX_SPLIT))
+    since = str(cfg.get("since", PARTY_LINE_SINCE))
+    prefix = "div:l" if house == "Lords" else "div:c"
+    whip_map = whip_map or {}
+    spans = {}
+    for r in conn.execute("SELECT member_id, party, started, ended FROM member_party"):
+        spans.setdefault(r[0], []).append((r[2], r[3], r[1]))
+    current = {r[0]: r[1] for r in conn.execute("SELECT id, party FROM members")}
+
+    def party_on(mid, date):
+        for started, ended, party in spans.get(mid, ()):
+            if (started or "") <= date <= (ended or "9999"):
+                return _party_norm(party)
+        return _party_norm(current.get(mid))
+
+    tally = {}                                  # (party, division) -> [with, against]
+    for mid, evs in events_by_member.items():
+        for r in evs:
+            if r["kind"] != "vote" or not (r["ref"] or "").startswith(prefix):
+                continue
+            if r["date"] < since or (as_at and r["date"] >= as_at):
+                continue
+            if not r["stance"]:
+                continue
+            if whip_note(r["line"], r["ref"], whip_map, free_titles) == "free vote":
+                continue
+            party = party_on(mid, r["date"])
+            if not party:
+                continue
+            t = tally.setdefault((party, r["ref"].rsplit(":", 1)[0]), [0, 0])
+            t[0 if r["stance"] > 0 else 1] += 1
+
+    per_party = {}
+    for (party, _div), (w, a) in tally.items():
+        if w + a < min_voters:
+            continue
+        p = per_party.setdefault(party, {"with": 0, "against": 0, "split": 0, "n": 0})
+        p["n"] += 1
+        if w >= cohesion * (w + a):
+            p["with"] += 1
+        elif a >= cohesion * (w + a):
+            p["against"] += 1
+        else:
+            p["split"] += 1
+    out = {}
+    for party, p in per_party.items():
+        if p["with"] and p["against"]:
+            continue                            # whipped both ways: no line
+        n_line = p["with"] or p["against"]
+        if n_line < min_divs or p["split"] > max_split * p["n"]:
+            continue
+        sign = 1 if p["with"] else -1
+        out[party] = (sign, "PARTY LINE: no votes of their own here; {0} voted as one {1} us "
+                            "on {2} of its {3} divisions on this issue since {4}".format(
+                                party, "with" if sign > 0 else "against", n_line, p["n"], since))
+    return out
 
 
 # -- 5CA sheet generation -----------------------------------------------------
@@ -762,6 +880,52 @@ def applicable_caps(evidence_rows, caps):
     return hits
 
 
+def applicable_floor(evidence_rows, floors, area=None):
+    """The floor rule a member's evidence triggers -> (floor, note, row) or None.
+
+    A floor is the mirror of a cap, and stricter: one named vote fixes the
+    placement, whatever else is on the record. Rules name exact lobby refs,
+    never title substrings ("New Clause 1" is also in "New Clause 106").
+    A rule with refs_all fires only when the member is in every one of
+    those lobbies: a mixed record pinned to one column. A rule with
+    at_most: true is a ceiling that beats the vote count: it pulls the member
+    down to `floor` but never lifts one already lower (returned 4th).
+    """
+    for rule in floors or []:
+        if rule.get("area") is not None and area is not None and int(rule["area"]) != int(area):
+            continue
+        if rule.get("readings"):
+            # Chris, 15 Nov 2026: an Aye at a reading puts the member at - at
+            # best; one who voted Aye at a reading and No at a LATER reading
+            # switched, a mixed vote: 0 "despite the change of heart". Bases
+            # are division refs without the lobby (div:c2071).
+            bases = set(rule["readings"])
+            hits = sorted((r for r in evidence_rows
+                           if r["ref"].rsplit(":", 1)[0] in bases
+                           and r["ref"].rsplit(":", 1)[1] in ("aye", "no")),
+                          key=lambda r: r["date"])
+            if not hits:
+                continue
+            last = hits[-1]
+            if last["ref"].endswith(":aye"):
+                return int(rule.get("floor", -1)), rule.get("note") or "", last, True
+            if any(r["ref"].endswith(":aye") for r in hits):
+                return 0, rule.get("switch_note") or "", last, False
+            continue
+        refs_all = set(rule.get("refs_all") or [])
+        if refs_all:
+            hits = [r for r in evidence_rows if r["ref"] in refs_all]
+            if {r["ref"] for r in hits} != refs_all:
+                hits = []
+        else:
+            refs = set(rule.get("refs") or [])
+            hits = [r for r in evidence_rows if r["ref"] in refs]
+        if hits:
+            return (int(rule.get("floor", -2)), rule.get("note") or "", max(hits, key=lambda r: r["date"]),
+                    bool(rule.get("at_most")))
+    return None
+
+
 def suggest_confidence(column, decided_kind, decided_whip, n_events,
                        n_directional, conflict, n_minority=0):
     """(tier, reason) for a placement: 'strong' | 'moderate' | 'thin'.
@@ -838,6 +1002,230 @@ def stance_to_column(stance):
     return {2: "++", 1: "+", 0: "0", -1: "-", -2: "--"}[max(-2, min(2, stance or 0))]
 
 
+# MIXED RECORDS (Chris, 28 October 2026 for the EU grid; 13 November 2026 for
+# every sheet: "Yes, everywhere but remember mixed (0) is also a score").
+# A member whose recorded votes on the issue point BOTH ways is never ++ or
+# --: they are + or - in the direction most of their votes took, or 0 when
+# the votes split evenly (Chris, 13 November 2026: "A compilation of votes
+# should determine the score not just the most recent"). The deciding item is
+# the most recent vote on the majority side. ++ and -- mean every vote went
+# that way. Only votes
+# count (a signed reading or an automatic verdict on a recorded vote), never
+# a speech, question or signature, and a floor (config/stance_overrides.yaml)
+# still fixes the placement after this rule.
+MIXED_VOTE_KINDS = ("vote", "automatic")
+
+
+def mixed_record(votes):
+    """(column, decider, n_with, n_against) for a mixed record, else None.
+
+    `votes`: [(value, date, ...)] -- the member's directional and undirected
+    votes on one issue (value None or 0 is ignored). The column follows the
+    majority of votes (0 on a tie); the decider is the most recent vote on the
+    majority side, or the most recent vote overall on a tie (the greatest date
+    string: sheets encode the sitting order after the date where two votes
+    share a day)."""
+    real = [v for v in votes if v[0]]
+    n_with = sum(1 for v in real if v[0] > 0)
+    n_against = sum(1 for v in real if v[0] < 0)
+    if not (n_with and n_against):
+        return None
+    if n_with == n_against:
+        column, side = "0", real
+    else:
+        column = "+" if n_with > n_against else "-"
+        side = [v for v in real if (v[0] > 0) == (column == "+")]
+    decider = max(side, key=lambda v: v[1] or "")
+    return column, decider, n_with, n_against
+
+
+def mixed_note(n_with, n_against, column):
+    how = ("split evenly, so 0" if column == "0" else
+           "most of their votes went that way, so {0}".format(column))
+    return ("MIXED RECORD: {0} vote{1} with us, {2} against; {3} (++ and -- are kept for "
+            "members whose every vote went one way)".format(
+                n_with, "" if n_with == 1 else "s", n_against, how))
+
+
+def shift_note(votes):
+    """SHIFTING flag, or None (Chris, 14 November 2026: "flag if someone is
+    showing signs of changing position but keep the weighting"). `votes`:
+    [(value, date, ...)] directional votes only. Raised when the member's most
+    recent vote went the other way from most of their earlier votes. A flag
+    only: the column still follows the majority."""
+    real = [v for v in votes if v[0]]
+    if len(real) < 2:
+        return None
+    real.sort(key=lambda v: v[1] or "")
+    latest, earlier = real[-1], real[:-1]
+    n_with = sum(1 for v in earlier if v[0] > 0)
+    n_against = len(earlier) - n_with
+    side = 1 if latest[0] > 0 else -1
+    if (side > 0 and n_against > n_with) or (side < 0 and n_with > n_against):
+        return ("SHIFTING? their most recent vote ({0}) went {1} us, after {2} of {3} earlier "
+                "vote{4} {5}; the column still follows the whole record".format(
+                    (latest[1] or "")[:10], "with" if side > 0 else "against",
+                    n_against if side > 0 else n_with, len(earlier),
+                    "" if len(earlier) == 1 else "s", "against" if side > 0 else "with"))
+    return None
+
+
+def _votes_of(items, kinds=MIXED_VOTE_KINDS):
+    """[(value, date)] of the votes among tuples, dicts or sqlite rows."""
+    out = []
+    for s in items or ():
+        if hasattr(s, "keys"):
+            keys = s.keys()
+            value = s["value"] if "value" in keys else s["stance"] if "stance" in keys else None
+            kind, date = (s["kind"] if "kind" in keys else None), (s["date"] if "date" in keys else "")
+        else:
+            value, date, kind = s[0], s[1], (s[3] if len(s) > 3 else "vote")
+        if kind in kinds and value:
+            out.append((value, date))
+    return out
+
+
+def place_mixed(column, best, scored, kinds=MIXED_VOTE_KINDS):
+    """Apply the mixed-record rule to a (column, deciding item) placement over
+    [(value, date, line, kind)] items -> (column, deciding item, note or None).
+    The deciding item of a mixed record is its most recent vote on the
+    majority side; of an even split (0), the act that decided before, so
+    "based on" still names it."""
+    got = mixed_record([s for s in scored if (s[3] if len(s) > 3 else "vote") in kinds])
+    if got is None:
+        return column, best, None
+    col, decider, n_with, n_against = got
+    return col, (best if col == "0" else decider), mixed_note(n_with, n_against, col)
+
+
+# CHAMPIONS (Chris, 14 November 2026: "++ is a champion on an issue, they
+# speak out, they're on committees etc. Let's rework logic to determine
+# this"). Every vote with us is not enough for ++: the member must
+# also lead on the issue, with at least CHAMPION_MIN_ACTS acts of their own
+# on that side (a speech, a written question, an EDM they tabled; signing
+# someone else's EDM is not leading) or office in an APPG that campaigns on
+# that side. Otherwise the placement is +. -- is unchanged (Chris chose
+# "champion rule for ++ only"). On the store of 13 November
+# this took Commons abortion ++ from 76 to about 45 and assisted dying ++ from
+# 273 to about 55. A floor (config/stance_overrides.yaml) still applies after
+# this test, so a decriminalisation voter stays at --.
+CHAMPION_MIN_ACTS = 3
+CHAMPION_ACT_KINDS = ("debate", "pq", "edm")
+# APPG slug -> (area, side the group campaigns for). Groups with no side on
+# one issue (hospice care, humanist, Christians in Parliament) are left out.
+CHAMPION_APPGS = {
+    "pro-life": (1, 1),
+    "dying-well": (2, 1),
+    "choice-at-the-end-of-life": (2, -1),
+}
+
+
+def appg_offices(conn):
+    """member_id -> {(area, side)} from the latest register of APPG officers."""
+    out = {}
+    try:
+        latest = conn.execute("SELECT MAX(edition) FROM appg_officers").fetchone()[0]
+        rows = conn.execute("SELECT slug, member_id FROM appg_officers WHERE edition = ? "
+                            "AND member_id IS NOT NULL", (latest,)).fetchall()
+    except sqlite3.Error:
+        return out
+    for slug, mid in rows:
+        if slug in CHAMPION_APPGS:
+            out.setdefault(mid, set()).add(CHAMPION_APPGS[slug])
+    return out
+
+
+def champion_test(stance, evs, area, offices=(), min_acts=CHAMPION_MIN_ACTS):
+    """(stance, note or None): ++ kept only for a member who leads on the
+    issue (min_acts acts of their own with us, or APPG office on our side);
+    otherwise +. -- is never touched. `evs`: rows with "kind" and "stance"."""
+    # ++ only (Chris, 14 November 2026, "No, champion rule for ++ only"): --
+    # stays for every member whose votes all went against us.
+    if (stance or 0) < 2:
+        return stance, None
+    side = 1
+    acts = sum(1 for r in evs if r["kind"] in CHAMPION_ACT_KINDS and (r["stance"] or 0) * side > 0)
+    if acts >= min_acts or (area, side) in set(offices or ()):
+        return stance, None
+    word = "champion"
+    return side, ("NOT A {0}: every vote went {1} us, but only {2} speech, question or "
+                  "tabled EDM of their own on that side ({3} needed) and no APPG office, "
+                  "so {4}".format(word.upper(), "with" if side > 0 else "against", acts,
+                                  min_acts, "+" if side > 0 else "-"))
+
+
+# THE SAME TEST ON EVERY SHEET (Chris, 14 November 2026: "apply 5ca logic for
+# all countries, apply everywhere"). The other placers hold their evidence as
+# (value, date, line, kind) tuples, or dicts with "value"/"stance" and
+# "kind". A member's OWN acts: a speech, a question, a motion or EDM they
+# tabled, a bill they sponsored (never a vote, an automatic verdict, a
+# signature on someone else's motion, a co-sponsorship or a group's bill).
+OWN_ACT_KINDS = ("debate", "pq", "edm", "speech", "question", "motion", "sponsored", "bill")
+
+
+def champion_note(acts, min_acts=CHAMPION_MIN_ACTS, appg=False):
+    return ("NOT A CHAMPION: ++ needs {0} speeches, questions or motions/bills of their own "
+            "on our side{1}; this member has {2}, so +".format(
+                min_acts, " (or office in an APPG on our side)" if appg else "", acts))
+
+
+# CHAMPIONS_ON: the switch for the country placers (the UK's is the champions:
+# block in config/stance_overrides.yaml). tests/__init__.py turns it off so
+# the older placement tests keep testing what they were written for;
+# ChampionTests and CountryChampionTests turn it on.
+CHAMPIONS_ON = True
+
+
+def champion_cap(column, items, kinds=OWN_ACT_KINDS, min_acts=CHAMPION_MIN_ACTS, office=False):
+    """(column, note or None): ++ stays only with min_acts own acts on our
+    side (or `office`); else +. Any other column is returned unchanged."""
+    if column != "++" or not CHAMPIONS_ON:
+        return column, None
+    acts = 0
+    for s in items or ():
+        if hasattr(s, "keys"):          # a dict or a sqlite3.Row
+            keys = s.keys()
+            value = s["value"] if "value" in keys else s["stance"] if "stance" in keys else None
+            kind = s["kind"] if "kind" in keys else None
+        else:
+            value, kind = s[0], (s[3] if len(s) > 3 else "vote")
+        if kind in kinds and (value or 0) > 0:
+            acts += 1
+    if acts >= min_acts or office:
+        return column, None
+    return "+", champion_note(acts, min_acts)
+
+
+# LEADING OPPONENTS (Chris, 14 November 2026: "Add leading opponent tags
+# without changing columns but most will score -- and be leading committees
+# and speaking against us"). The mirror of a champion: a member at - or --
+# with at least CHAMPION_MIN_ACTS acts of their own against us (or office in
+# an APPG campaigning against us) gets a LEADING OPPONENT note at the head of
+# Comments. The column never changes.
+def opponent_tag(column, items, kinds=OWN_ACT_KINDS, min_acts=CHAMPION_MIN_ACTS, office=False):
+    """The LEADING OPPONENT note, or None. `items` as champion_cap's."""
+    if column not in ("-", "--") or not CHAMPIONS_ON:
+        return None
+    acts = 0
+    for s in items or ():
+        if hasattr(s, "keys"):          # a dict or a sqlite3.Row
+            keys = s.keys()
+            value = s["value"] if "value" in keys else s["stance"] if "stance" in keys else None
+            kind = s["kind"] if "kind" in keys else None
+        else:
+            value, kind = s[0], (s[3] if len(s) > 3 else "vote")
+        if kind in kinds and (value or 0) < 0:
+            acts += 1
+    if acts < min_acts and not office:
+        return None
+    what = []
+    if acts:
+        what.append("{0} of their own speeches, questions or motions against us".format(acts))
+    if office:
+        what.append("office in an APPG campaigning against us")
+    return "LEADING OPPONENT: " + "; ".join(what)
+
+
 WAVER_MAJORITY = 5000
 WAVER_MIN_GOOD_VOTES = 2
 _TARGET_RE = re.compile(r"^(?:Tell|Urge|Ask)\s+(?:Sir\s+|Dame\s+|Dr\s+)?([A-Z][a-z'\-]+(?:\s+[A-Z][A-Za-z'\-]+){0,2}?)(?::|\s+to\b|\s+is\b|\s+knows\b|\s+No\b|\s*[-–—])")
@@ -907,6 +1295,56 @@ def wavering(column, evs, majority, today=None):
     return (flag, "; ".join(why))
 
 
+# ABSENCE FLAG (Chris, 14 November 2026: "An absence should add a flag").
+# Commons sheets: a sitting MP who held their seat on the date of one of the
+# area's ABSENCE_KEY_VOTES most recent directional KEY divisions this Parliament
+# and cast no vote on it gets an ABSENT note. The column never changes.
+ABSENCE_KEY_VOTES = 2
+ABSENCE_SINCE = "2024-07-04"     # the July 2024 general election
+ABSENCE_MIN_TURNOUT = 400         # of 650: a division most of the House turned out for
+
+
+def absence_notes(conn, area_events, members, since=ABSENCE_SINCE, n=ABSENCE_KEY_VOTES,
+                  min_turnout=None):
+    """{member_id: "ABSENT ..."} over the Commons divisions in `area_events`
+    ({member_id: [rows]}: every member's events on the area)."""
+    if min_turnout is None:
+        min_turnout = ABSENCE_MIN_TURNOUT
+    divs, voters = {}, {}
+    for mid, evs in area_events.items():
+        for r in evs:
+            if r["kind"] != "vote" or not (r["ref"] or "").startswith("div:c"):
+                continue
+            base = r["ref"].rsplit(":", 1)[0]
+            voters.setdefault(base, set()).add(mid)
+            if r["stance"] and (r["date"] or "") >= since:
+                line = re.sub(r"^Voted (Aye|No): ", "", r["line"] or "")
+                divs[base] = (r["date"], line)
+    # KEY votes: the big ones, where at least ABSENCE_MIN_TURNOUT members
+    # voted (a late-night amendment with 150 voters says little about one
+    # member's absence).
+    divs = {b: v for b, v in divs.items() if len(voters.get(b, ())) >= min_turnout}
+    key = sorted(divs.items(), key=lambda kv: kv[1][0], reverse=True)[:n]
+    if not key:
+        return {}
+    served = {}
+    try:
+        for mid, started, ended in conn.execute(
+                "SELECT member_id, started, ended FROM member_service"):
+            served.setdefault(mid, []).append((started or "", ended or "9999"))
+    except sqlite3.Error:
+        return {}
+    out = {}
+    for mid in members:
+        missed = [(d, line) for base, (d, line) in key
+                  if mid not in voters.get(base, ())
+                  and any(s <= d <= e for s, e in served.get(mid, ()))]
+        if missed:
+            out[mid] = "ABSENT: cast no vote on {0}".format("; ".join(
+                "{0} ({1})".format(line[:70], d[:10]) for d, line in missed))
+    return out
+
+
 def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                  house="Commons", as_at=None):
     """5CA Plan rows for `area`, strongest evidence first.
@@ -959,11 +1397,24 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
         flag = "current_peer" if house == "Lords" else "current_mp"
         roster = {r["id"]: r for r in conn.execute(
             "SELECT id, name, party, seat FROM members WHERE {0} = 1".format(flag))}
+        all_events = per_member
         per_member = {mid: evs for mid, evs in per_member.items() if mid in roster}
+        absent = absence_notes(conn, all_events, roster) if house == "Commons" else {}
+    else:
+        all_events = per_member
+        absent = {}
+    pl_cfg = (overrides_cfg or {}).get("party_line") if CHAMPIONS_ON else None
+    lines = {}
+    if pl_cfg is not None and area not in [int(a) for a in (pl_cfg.get("exclude_areas") or [])]:
+        lines = party_lines(conn, all_events, house, pl_cfg, whip_map, free_titles, as_at)
 
     out = []
     targets = campaign_targets(conn)
     maj = majorities(conn)
+    # The champion test runs only where the config asks for it (champions:
+    # in config/stance_overrides.yaml), like the caps and floors.
+    champions = (overrides_cfg or {}).get("champions") if CHAMPIONS_ON else None
+    offices = appg_offices(conn) if champions is not None else {}
     for mid, evs in per_member.items():
         # A free vote is the member's own conviction; at equal strength and
         # kind it outranks whipped or unknown-whip evidence.
@@ -978,6 +1429,46 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                 stance = ceiling
                 if note:
                     cap_notes.append(note)
+        # A mixed voting record is + or -, or 0 when evenly split
+        # (stance.place_mixed), before any floor fixes the placement.
+        mixed = mixed_record([(r["stance"], r["date"]) for r in evs if r["kind"] == "vote"])
+        if mixed is not None:
+            stance = {"+": 1, "-": -1, "0": 0}[mixed[0]]
+            best = best if mixed[0] == "0" else next(r for r in evs if r["kind"] == "vote" and r["stance"] == mixed[1][0]
+                        and r["date"] == mixed[1][1])
+            cap_notes = [mixed_note(mixed[2], mixed[3], mixed[0])] + cap_notes
+            shift = shift_note([(r["stance"], r["date"]) for r in evs if r["kind"] == "vote"])
+            if shift:
+                cap_notes = [shift] + cap_notes
+        elif champions is not None:
+            stance, champ_note = champion_test(stance, evs, area, offices.get(mid),
+                                               int(champions.get("min_acts", CHAMPION_MIN_ACTS)))
+            if champ_note:
+                cap_notes = [champ_note] + cap_notes
+        floor = applicable_floor(evs, (overrides_cfg or {}).get("floors"), area)
+        if floor is not None and floor[3] and stance <= floor[0]:
+            floor = None            # an at-most rule never lifts a member already lower
+        if floor is not None:
+            # When the floor changes the placement, the floor vote is what
+            # decided it, so the "based on" and "moved" columns follow it. When
+            # the strongest evidence already sits there, it stays the decider:
+            # switching would report members as moved who have not.
+            if stance != floor[0]:
+                best = floor[2]
+            stance = floor[0]
+            cap_notes = [floor[1]] if floor[1] else []
+        if absent.get(mid):
+            cap_notes = cap_notes + [absent[mid]]
+        if champions is not None:
+            opp = opponent_tag(stance_to_column(stance), evs, CHAMPION_ACT_KINDS,
+                               int(champions.get("min_acts", CHAMPION_MIN_ACTS)),
+                               (area, -1) in (offices.get(mid) or ()))
+            if opp:
+                cap_notes = [opp] + cap_notes
+        line = lines.get(_party_norm(evs[0]["party"]))
+        if line and stance == 0 and not any(r["kind"] == "vote" for r in evs):
+            stance = line[0]
+            cap_notes = [line[1]] + cap_notes
         signs = {(1 if (r["stance"] or 0) > 0 else -1)
                  for r in evs if (r["stance"] or 0) != 0}
         conflict = len(signs) > 1
@@ -1038,18 +1529,21 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
         if mid in per_member:
             continue
         detail = ", ".join(x for x in (m["party"], m["seat"]) if x)
+        line = lines.get(_party_norm(m["party"]))
         out.append({
             "member_id": mid,
             "decision_maker": (m["name"] or "Member {0}".format(mid))
                               + (" ({0})".format(detail) if detail else ""),
             "house": house,
-            "column": "0",
+            "column": stance_to_column(line[0]) if line else "0",
             "conflict": False,
             "wavering": False, "wavering_why": "", "targeted": [],
             "n_events": 0,
             "confidence": None,
             "confidence_why": None,
-            "comments": "No recorded activity on this area (ledger from 2026-02-03)",
+            "comments": " | ".join(([line[1]] if line else []) +
+                                   ([absent[mid]] if absent.get(mid) else []) +
+                                   ["No recorded activity on this area (ledger from 2026-02-03)"]),
             "decided_kind": None, "decided_date": None, "decided_ref": None,
         })
 

@@ -1,9 +1,10 @@
 # Northern Ireland Assembly division verdicts -- the Holyrood pattern
 # (config/holyrood_votes.yaml) applied to the Assembly. signed_off gates
-# the verdict: until Christopher signs, mla-votes.html shows how each MLA
-# voted and says nothing about what it meant. not_ours strikes a division
-# from every tracker; tools/ni_classify.py honours it on re-derivation,
-# tools/make_devolved_votes.py never lists it, tools/devolved_score.py
+# the signed verdict: until Christopher signs, ni-votes.html (the shared
+# template, src/uk_vote_pages.py; mla-votes.html was removed 23 October 2026,
+# Chris, 'Remove the partner vote trackers') shows the automatic verdict,
+# labelled, or none. not_ours strikes a division from every verdict;
+# tools/ni_classify.py honours it on re-derivation, tools/devolved_score.py
 # never scores it.
 #
 # Decided by Christopher on 2026-09-06 after the amendment texts and the

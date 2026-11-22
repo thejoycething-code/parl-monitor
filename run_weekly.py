@@ -65,7 +65,21 @@ def build_board_rows(client, run_date, closed_bill_ids=None, wl=None):
     live_bills = [bills.load_bill(client, bid) for bid in live_specs]
     candidates = [bills.load_bill(client, bid) for bid in candidate_specs]
     session = board.current_session_id(live_bills + candidates)
-    rows = [decorate(board.build_row(b, session, run_date, prior_snapshot=None),
+
+    def lost(b):
+        # A lost second or third reading closes the bill even while the Bills
+        # API's isDefeated lags (27 October 2026); a failed lookup changes nothing.
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("pull_bill_stages", os.path.join(ROOT, "tools", "pull_bill_stages.py"))
+            pbs = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(pbs)
+            first = b.all_sittings()[0] if b.all_sittings() else None
+            return board.lost_reading(pbs.bill_divisions(client, b.short_title), first)
+        except Exception:                                   # noqa: BLE001
+            return None
+
+    rows = [decorate(board.build_row(b, session, run_date, prior_snapshot=None, lost=lost(b)),
                      live_specs[b.bill_id]) for b in live_bills]
     closures = board.discover_closures(candidates, session, run_date,
                                        closed_bill_ids=closed_bill_ids or set())
@@ -1250,6 +1264,29 @@ def devolved_from_store(conn, week_commencing, days=30, hidden=(11,), cap=6):
                 "result": (r["result"] or "?")[:40]})
     out["divisions"].sort(key=lambda v: v["dated"], reverse=True)
     out["divisions"] = out["divisions"][:cap]
+
+    # Secondary legislation (23 October 2026: Chris, "source the data where
+    # we are short"): the SSIs, WSIs and NI Statutory Rules on our ground in
+    # sec_leg (src/secondary_leg_sources/sp.py, sd.py, ni.py, legislation.gov.uk),
+    # those that moved in the last week first, then those still live, each
+    # with its procedure (the instrument's own words) and its status read
+    # from its recorded steps, as Westminster's SIs sit in the edition.
+    out["secleg"] = []
+    try:
+        from src import secondary_leg
+        until = week_commencing
+        week_ago = (datetime.date.fromisoformat(week_commencing)
+                    - datetime.timedelta(days=7)).isoformat()
+        for cc, where in (("sp", "Holyrood"), ("sd", "Senedd"), ("ni", "NI Assembly")):
+            # a year, not secondary_leg.LIVE_DAYS: the devolved
+            # instruments are few (ten in the year to 23 October 2026)
+            for r in secondary_leg.board_rows(conn, cc, week_ago, until, limit=cap, live_days=365):
+                out["secleg"].append({"title": secondary_leg.no_dash(r["title"]), "url": r.get("url"),
+                                      "where": where, "procedure": secondary_leg.no_dash(r.get("procedure")),
+                                      "status": r.get("status"), "moved": bool(r.get("in_window"))})
+    except Exception:                                   # noqa: BLE001 - never costs the edition
+        out["secleg"] = []
+    out["secleg"] = out["secleg"][:cap * 2]
     return out
 
 
@@ -1511,6 +1548,10 @@ def countdown_from_store(conn, edition, wl=None):
     if note:
         edition.source_notes.append(note)
     rows = cd.merge_consultations(rows, gov_rows)
+    # Official statistics on our ground (tools/stats_watch.py, 22 October 2026).
+    edition.stats_released, edition.stats_upcoming, note = cd.stats_from_store(conn, edition.week_commencing)
+    if note:
+        edition.source_notes.append(note)
     from src import sitting_days
     edition.sitting_line, edition.sitting_missing = sitting_days.sitting_line(conn, edition.week_commencing)
 

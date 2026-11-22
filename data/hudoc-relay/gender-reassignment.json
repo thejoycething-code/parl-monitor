@@ -1,33 +1,71 @@
 {
- "fetched_on": "2026-10-18",
+ "fetched_on": "2026-11-22",
  "reply": {
-  "resultcount": 2,
+  "message": null,
+  "resultcount": 5,
   "results": [
    {
     "columns": {
-     "appno": "33037/22",
+     "appno": null,
      "conclusion": null,
-     "docname": "CASE OF T.H. AGAINST THE CZECH REPUBLIC",
-     "doctype": "Resolution - Execution",
-     "itemid": "001-252833",
-     "kpdate": "2026-09-16",
+     "docname": "Judgments of 03.11.2026",
+     "doctype": "PR",
+     "itemid": "003-8680204-12381813",
+     "kpdate": "2026-11-03T00:00:00",
+     "rank": "17.237127",
      "respondent": null
     }
    },
    {
     "columns": {
-     "appno": "40888/17;54006/20;12918/19",
+     "appno": "43901/22",
+     "conclusion": "Remainder inadmissible (Art. 35) Admissibility criteria;(Art. 35-3-a) Manifestly ill-founded;Violation of Article 10 - Freedom of expression - {general} (Article 10-1 - Freedom of expression;Freedom to impart information;Freedom to receive ideas);Pecuniary and non-pecuniary damage - award (Article 41 - Non-pecuniary damage;Pecuniary damage;Just satisfaction)",
+     "docname": "CASE OF H\u00c1TT\u00c9R T\u00c1RSAS\u00c1G AND AMNESTY INTERNATIONAL MAGYARORSZ\u00c1G v. HUNGARY",
+     "doctype": "HEJUD",
+     "itemid": "001-253222",
+     "kpdate": "2026-11-03T00:00:00",
+     "rank": "14.936975",
+     "respondent": "HUN"
+    }
+   },
+   {
+    "columns": {
+     "appno": null,
      "conclusion": null,
-     "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
-     "doctype": "Resolution - Execution",
-     "itemid": "001-252880",
-     "kpdate": "2026-09-16",
+     "docname": "Forthcoming judgments and decisions 03-05.11.2026",
+     "doctype": "PR",
+     "itemid": "003-8676117-12375063",
+     "kpdate": "2026-10-28T00:00:00",
+     "rank": "16.194197",
      "respondent": null
     }
+   },
+   {
+    "columns": {
+     "appno": "33037/22",
+     "conclusion": "Information given by the government concerning measures taken to prevent new violations. Payment of the sums provided for in the judgment",
+     "docname": "CASE OF T.H. AGAINST THE CZECH REPUBLIC",
+     "doctype": "HERES54",
+     "itemid": "001-252833",
+     "kpdate": "2026-09-16T00:00:00",
+     "rank": "19.852982",
+     "respondent": "CZE"
+    }
+   },
+   {
+    "columns": {
+     "appno": "40888/17;54006/20;12918/19",
+     "conclusion": "Respondent State urged to take individual measures",
+     "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
+     "doctype": "HERES54",
+     "itemid": "001-252880",
+     "kpdate": "2026-09-16T00:00:00",
+     "rank": "19.119312",
+     "respondent": "HUN"
+    }
    }
-  ],
-  "via": "rss"
+  ]
  },
- "start": "2026-07-20",
+ "start": "2026-08-24",
  "term": "gender reassignment"
 }

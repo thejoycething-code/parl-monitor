@@ -1,0 +1,135 @@
+{
+ "about": "Probe of the Camara de Diputados' own actas de votacion on www.hcdn.gob.ar by the scheduled Argentina weekly on the Mac Mini (tools/ar_hcdn_actas.py; AR4: never a Claude session). Built blind on 21 October 2026; the first run is the first measurement.",
+ "history": [
+  {
+   "actas_listed": 0,
+   "date": "2026-11-21",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": null,
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 0,
+   "run_at": "2026-11-21T18:45Z",
+   "verdict": "blocked"
+  },
+  {
+   "actas_listed": 0,
+   "date": "2026-11-14",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": null,
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 0,
+   "run_at": "2026-11-14T18:43Z",
+   "verdict": "blocked"
+  },
+  {
+   "actas_listed": 0,
+   "date": "2026-11-07",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 3,
+   "run_at": "2026-11-07T18:32Z",
+   "verdict": "not-found"
+  },
+  {
+   "actas_listed": 0,
+   "date": "2026-10-31",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 4,
+   "run_at": "2026-10-31T18:33Z",
+   "verdict": "not-found"
+  },
+  {
+   "actas_listed": 0,
+   "date": "2026-10-29",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 2,
+   "run_at": "2026-10-29T20:15Z",
+   "verdict": "not-found"
+  },
+  {
+   "actas_listed": 0,
+   "date": "2026-10-24",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 1,
+   "run_at": "2026-10-24T18:21Z",
+   "verdict": "not-found"
+  },
+  {
+   "actas_listed": 0,
+   "date": "2026-10-21",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 1,
+   "run_at": "2026-10-21T01:30Z",
+   "verdict": "not-found"
+  }
+ ],
+ "latest": {
+  "actas_listed": 0,
+  "agenda": {
+   "ahead": 0,
+   "details_read": 0,
+   "meetings": 0,
+   "status": "robots.txt refuses",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/",
+   "with_subject": 0
+  },
+  "candidates": [],
+  "date": "2026-11-21",
+  "divisions_stored": 0,
+  "doc_hosts": {},
+  "documents": [],
+  "formats": {},
+  "gaps": [
+   "committee agenda: robots.txt refuses us; not asked"
+  ],
+  "home_status": null,
+  "host": "www.hcdn.gob.ar",
+  "listing_source": null,
+  "listing_status": null,
+  "listing_url": null,
+  "member_by_member": null,
+  "newest_date": null,
+  "positions_stored": 0,
+  "reader": "built blind on 21 October 2026 from hand-written fixtures; unmeasured until a run stores an acta",
+  "requests": 0,
+  "robots": {
+   "www.hcdn.gob.ar": {
+    "asked": [
+     {
+      "allowed": false,
+      "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
+     }
+    ],
+    "crawl_delay": null,
+    "disallows_for_us": [
+     "unreachable: robots.txt for www.hcdn.gob.ar unreachable (The read operation timed out); host skipped until it answers"
+    ]
+   }
+  },
+  "run_at": "2026-11-21T18:45Z",
+  "verdict": "blocked"
+ }
+}

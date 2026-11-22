@@ -37,7 +37,10 @@ BUDGET_S = drain.DEFAULT_S   # and a clock: 19 Sept 2026, twice cancelled at thi
 THROTTLE_S = 0.65
 
 
-def pull(conn, client, today, log=print, budget_s=BUDGET_S):
+def pull(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=FETCH_CAP):
+    """`year` (the history backfill's --year, 23 October 2026: Chris,
+    "backfill everyone back to 2010"): that year's questions, not this
+    year's; `cap` the detail fetches of the run."""
     budget = drain.Budget(budget_s)
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
@@ -45,8 +48,9 @@ def pull(conn, client, today, log=print, budget_s=BUDGET_S):
     stubs, offset = [], 0
     while True:
         try:
-            reply = client.get_json(LIST.format(today[:4], offset), "eu-pqs",
-                                    "list-{0}".format(offset), archive=False)
+            reply = client.get_json(LIST.format(year or today[:4], offset), "eu-pqs",
+                                    "list-{0}{1}".format("{0}-".format(year) if year else "", offset),
+                                    archive=False)
         except (FetchError, ValueError) as exc:
             log("  [gap] pq listing: {0}".format(exc))
             return 0, 0, 1
@@ -63,9 +67,9 @@ def pull(conn, client, today, log=print, budget_s=BUDGET_S):
         ident = s.get("identifier") or ""
         if not ident or ident in known:
             continue
-        if new >= FETCH_CAP:
+        if new >= cap:
             log("  fetch cap ({0}) reached; the rest drains on later runs "
-                "-- disclosed, not silent".format(FETCH_CAP))
+                "-- disclosed, not silent".format(cap))
             break
         if budget.exhausted():
             log(budget.disclose("question fetches", new))
@@ -97,6 +101,12 @@ def pull(conn, client, today, log=print, budget_s=BUDGET_S):
             (ident, d.get("document_date"), title, asker,
              json.dumps(areas), json.dumps(res.matched_terms or []),
              res.tier, today, today))
+        # Commit per question: this loop is paced (THROTTLE_S and the
+        # backfill's floor) for up to --cap 3000 questions, and committing
+        # only after it held SQLite's write lock for the whole drain, so
+        # every other backfill plan died "database is locked" (ec:votes, 23
+        # October) (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     conn.commit()
     return new, ours, 0
 
@@ -106,7 +116,12 @@ def main():
     conn = db.init_db(db.connect(os.path.join(ROOT, "data",
                                               "parl-monitor.db")))
     today = datetime.date.today().isoformat()
-    new, ours, gaps = pull(conn, client, today)
+    # The history backfill (23 October 2026): --year Y, --cap N, --budget-seconds S.
+    arg = lambda name, cast, default: cast(sys.argv[sys.argv.index(name) + 1]) \
+        if name in sys.argv else default  # noqa: E731
+    new, ours, gaps = pull(conn, client, today, year=arg("--year", int, None),
+                           cap=arg("--cap", int, FETCH_CAP),
+                           budget_s=arg("--budget-seconds", float, BUDGET_S))
     total = conn.execute("SELECT COUNT(*) FROM eu_pqs WHERE areas != '[]'"
                          ).fetchone()[0]
     print("eu-pqs: {0} new question(s) fetched, {1} on our ground "

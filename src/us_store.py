@@ -59,6 +59,36 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # The US Ministers page (29 October 2026, tools/pull_us_ministers.py,
+    # src/us_ministers.py): one row per holder and post. kind 'executive'
+    # (the President and the Vice President, congress-legislators
+    # executive.json, with their term's dates), 'cabinet' (the White House's
+    # Cabinet page: names and titles only, no dates, so changes are
+    # first_seen / gone_seen) and 'leadership' (each chamber's presiding
+    # officer and party leaders, congress-legislators leadership_roles, with
+    # their start dates; person_key is the bioguide). confirmed / nomination
+    # are written only by the Congress.gov nomination hook
+    # (us_ministers.match_confirmations), NULL until a key exists. Only a
+    # complete read of a list marks a holder it no longer lists gone.
+    """CREATE TABLE IF NOT EXISTS us_gov_posts (
+        kind         TEXT NOT NULL,      -- 'executive' | 'cabinet' | 'leadership'
+        person_key   TEXT NOT NULL,      -- bioguide, or 'wh:<folded-name>' for a Cabinet holder
+        title        TEXT NOT NULL,      -- as the source prints it
+        name         TEXT,
+        party        TEXT,               -- 'R', 'D', 'I' (none for the Cabinet page)
+        chamber      TEXT,               -- 'house' / 'senate' (leadership)
+        state        TEXT,
+        position     INTEGER,            -- order on the White House's page
+        started      TEXT,               -- the source's own start date, where it has one
+        ended        TEXT,
+        confirmed    TEXT,               -- Senate confirmation (Congress.gov), Cabinet only
+        nomination   TEXT,               -- its citation, 'PN12-3'
+        nomination_url TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,               -- the day a complete read no longer listed it
+        PRIMARY KEY (kind, person_key, title)
+    )""",
     """CREATE TABLE IF NOT EXISTS us_bills (
         bill_key     TEXT PRIMARY KEY,   -- '119/hr/28'
         congress     INTEGER NOT NULL,
@@ -185,6 +215,40 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT,
         PRIMARY KEY (chamber, source, week_of)
+    )""",
+    # The US Elections page (29 October 2026, tools/us_elections.py,
+    # src/us_elections_page.py): every federal election to come or just held.
+    # kind 'general' (config/us_elections.yaml: the statutory day, the
+    # Congress it elects, the Senate class), 'house-vacancy' (the House
+    # Clerk's vacancies page: the seat, why and when it fell vacant, the
+    # member who left, the special election's day or "Date TBD", the
+    # successor and the oath), 'senate-seat' and 'house-seat'
+    # (congress-legislators: every sitting member, a senator's class and the
+    # year the seat is next elected; replaced whole by each complete read). Winners of a general election
+    # are never stored here: they reach the store only through the members'
+    # own records once the new Congress meets.
+    """CREATE TABLE IF NOT EXISTS us_elections (
+        election_key TEXT PRIMARY KEY,   -- 'general-2026-11-03', 'house-vacancy-119-FL20-2026-04-21', 'senate-seat-OH-3'
+        kind         TEXT NOT NULL,      -- 'general' | 'house-vacancy' | 'senate-seat' | 'house-seat'
+        congress     INTEGER,            -- the Congress elected (general) or vacated (house-vacancy)
+        state        TEXT,               -- postal code
+        district     TEXT,               -- '20', 'AL' for at large
+        senate_class INTEGER,
+        session      INTEGER,            -- the Clerk's session heading
+        status       TEXT NOT NULL,      -- 'scheduled' | 'vacant' | 'called' | 'filled'
+        poll_date    TEXT,               -- ISO; NULL until a special election is dated
+        poll_note    TEXT,               -- the Clerk's own words when undated ('Date TBD')
+        vacancy_date TEXT,
+        reason       TEXT,               -- the Clerk's words: 'Resigned', 'Passed Away'
+        predecessor  TEXT, predecessor_id TEXT,
+        successor    TEXT, successor_id TEXT,
+        sworn_date   TEXT,
+        holder       TEXT, holder_id TEXT, party TEXT, how TEXT,   -- a Senate seat's sitting senator
+        up_in        INTEGER,            -- the year a Senate seat is next elected
+        convenes     TEXT,               -- the day the Congress a general election elects meets
+        rule         TEXT, statute TEXT, note TEXT,
+        source       TEXT, url TEXT,
+        last_seen    TEXT NOT NULL
     )""",
     "CREATE INDEX IF NOT EXISTS us_divisions_bill ON us_divisions (bill_key)",
     "CREATE INDEX IF NOT EXISTS us_schedule_bill ON us_schedule (bill_key)",
@@ -325,6 +389,35 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS us_record_speeches_date ON us_record_speeches (date)",
     "CREATE INDEX IF NOT EXISTS us_record_speeches_member ON us_record_speeches (bioguide)",
     "CREATE INDEX IF NOT EXISTS us_record_bills_bill ON us_record_bills (bill_key)",
+    # Rules received by each House under the Congressional Review Act
+    # (src/us_cra.py, 23 October 2026: Chris, parity for the leaders): one row
+    # per executive communication that transmits a rule, from the Record's
+    # "Executive Communications" granules; keyed on the chamber and its EC
+    # number. Every rule communication, ours or not (the join to a stored rule
+    # is by its title, in src/secondary_leg_sources/us.py).
+    """CREATE TABLE IF NOT EXISTS us_cra_receipts (
+        chamber      TEXT NOT NULL,      -- 'House' / 'Senate'
+        ec_number    TEXT NOT NULL,      -- 'EC-4854'
+        congress     INTEGER,
+        record_date  TEXT,               -- the Record's day that printed it
+        received     TEXT,               -- ISO, the date received as printed (else NULL)
+        title        TEXT,               -- the rule's title as printed
+        agency       TEXT,               -- the letter's sender, as printed
+        committee    TEXT,               -- referred to, as printed
+        text         TEXT,               -- the entry, whole
+        package_id   TEXT,
+        granule_id   TEXT,
+        first_seen   TEXT,
+        PRIMARY KEY (chamber, congress, ec_number)
+    )""",
+    # The Record days whose communications were read (src/us_cra.py).
+    """CREATE TABLE IF NOT EXISTS us_cra_days (
+        package_id   TEXT PRIMARY KEY,
+        date         TEXT,
+        receipts     INTEGER,            -- rule communications found
+        status       TEXT,               -- 'read' / 'gap'
+        read_at      TEXT
+    )""",
     # Every order PDF read, once: an order list is final when published, so
     # this is what makes the grant reader incremental.
     """CREATE TABLE IF NOT EXISTS us_court_orders (
@@ -335,12 +428,73 @@ SCHEMA = (
         grants       INTEGER,            -- plenary certiorari grants found in it
         read_at      TEXT
     )""",
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py,
+    # src/us_constituencies.py). Every seat is keyed on the House Clerk's
+    # statedistrict code ('FL20'; at large 'AK00'), never a name. A district
+    # number is not a place: the ground it covers changes at each
+    # redistricting, so a term or result on an older map is history for the
+    # number, which the pages say.
+    #   us_house_roll    the Clerk's MemberData.xml, replaced whole each read:
+    #                    the sitting member of each seat, or its vacancy and
+    #                    the member who left.
+    #   us_seat_terms    congress-legislators: every House term since 1789
+    #                    (current and historical files), one row per term.
+    #   us_seat_results  the FEC's "Federal Elections" spreadsheets: each
+    #                    general election's House result by candidate (2016
+    #                    to 2022, read once each; later cycles when the FEC
+    #                    publishes them).
+    """CREATE TABLE IF NOT EXISTS us_house_roll (
+        seat         TEXT PRIMARY KEY,   -- 'FL20', 'AK00'
+        bioguide     TEXT,               -- NULL when vacant
+        name         TEXT,
+        party        TEXT,               -- 'R', 'D', 'I'
+        caucus       TEXT,
+        elected_date TEXT,
+        sworn_date   TEXT,
+        vacant       INTEGER,
+        predecessor  TEXT, predecessor_id TEXT, predecessor_party TEXT,
+        vacated      TEXT,               -- the day the predecessor left
+        cause        TEXT,               -- the Clerk's footnote ('Vacancy due to the resignation of ...')
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS us_seat_terms (
+        seat         TEXT NOT NULL,      -- the district number the term was served for
+        bioguide     TEXT NOT NULL,
+        start        TEXT NOT NULL,
+        end          TEXT,
+        name         TEXT,
+        party        TEXT,               -- 'R', 'D', 'I' or congress-legislators' word ('Whig')
+        source       TEXT,               -- 'current' | 'historical'
+        last_seen    TEXT,
+        PRIMARY KEY (seat, bioguide, start)
+    )""",
+    """CREATE TABLE IF NOT EXISTS us_seat_results (
+        seat         TEXT NOT NULL,
+        election     TEXT NOT NULL,      -- '2022'
+        poll_date    TEXT,
+        candidate    TEXT NOT NULL,      -- 'Write-ins' for the FEC's 'Scattered'
+        fec_id       TEXT,
+        party        TEXT,               -- the FEC's label ('R', 'DEM', 'LIB', 'W')
+        votes        INTEGER,            -- general election votes; the party lines combined
+        share        REAL,               -- of the district's total
+        total        INTEGER,
+        runoff_votes INTEGER,            -- a December runoff (Georgia, Louisiana)
+        elected      INTEGER,            -- the FEC's GE winner indicator
+        incumbent    INTEGER,
+        note         TEXT,
+        source       TEXT NOT NULL,      -- 'fec'
+        url          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (seat, election, candidate)
+    )""",
+    "CREATE INDEX IF NOT EXISTS us_seat_terms_bio ON us_seat_terms (bioguide)",
 )
 
 TABLES = ("us_members", "us_bills", "us_cosponsors", "us_divisions", "us_votes",
           "us_schedule", "us_meetings", "us_schedule_weeks",
           "us_fr_documents", "us_court_cases", "us_court_orders",
-          "us_record_days", "us_record_speeches", "us_record_bills")
+          "us_record_days", "us_record_speeches", "us_record_bills",
+          "us_cra_receipts", "us_cra_days")
 
 MEMBER_UPSERT = (
     "INSERT INTO us_members (bioguide, name, party, state, district, chamber, "
@@ -362,6 +516,10 @@ MEMBER_UPSERT = (
 # Added after the first live run (9 October 2026): the judge's score and
 # why-line (tools/us_triage.py). Scored once, ever, as every judge here is.
 ADDED_COLUMNS = (
+    # The day a House floor item comes up (20 October 2026, tools/us_schedule.py):
+    # the Majority Leader's own day heading, verbatim ("MONDAY, SEPTEMBER 14";
+    # "TUESDAY, SEPTEMBER 15 AND THE BALANCE OF THE WEEK"), beside the date it sets.
+    ("us_schedule", "day_note", "TEXT"),
     ("us_bills", "triage_score", "INTEGER"),
     ("us_bills", "why_it_matters", "TEXT"),
     ("us_divisions", "triage_score", "INTEGER"),
@@ -377,12 +535,17 @@ ADDED_COLUMNS = (
     # explained yet). Added with the keyless route, 9 October 2026. Senate
     # votes: 'senate-vote', the purpose in senate.gov's own vote file.
     ("us_divisions", "purpose_source", "TEXT"),
+    # Where a Senate vote came from (30 October 2026): NULL for senate.gov's
+    # own vote file, 'crec' for the Congressional Record (tools/us_senate_record.py),
+    # read while senate.gov refuses us. A 'crec' row is replaced when
+    # senate.gov answers again (us_rollcalls.pull_senate).
+    ("us_divisions", "record_source", "TEXT"),
 )
 
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     for table, column, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if column not in have:

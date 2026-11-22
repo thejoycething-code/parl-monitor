@@ -1,6 +1,6 @@
 # BECERRA YAÑEZ GABRIEL
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** PACTO HISTÓRICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** BOGOTÁ D.C
@@ -16,6 +16,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 19 Aug 2025 | AMPLIACIÓN LICENCIA DE PATERNIDAD | camara/2025/237 | author | abortion, marriage and family |
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
+
+## Committees and groups (3)
+
+- **Committees:** Comisión de Investigación y Acusación (Integrante); Comisión de Paz y Posconflicto (Integrante); Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

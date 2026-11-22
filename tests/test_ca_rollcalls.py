@@ -90,7 +90,7 @@ class FakeClient:
         self.detail_calls = []
 
     def get_text(self, url, feed, slug, archive=True):
-        if "parlSession=" in url:
+        if "parlSession=" in url or url == car.DIVISIONS_CURRENT:
             return self.divisions
         if url.endswith("/xml"):
             self.detail_calls.append(url)
@@ -227,6 +227,10 @@ class CanadaRollCallTests(unittest.TestCase):
              "BillDocumentTypeNameEn": "House Government Bill", "IsGovernmentBill": False}
         self.assertEqual(car.introduced_at(b), "2025-06-20")
         self.assertEqual(car.last_stage_at(b), "2026-10-08")
+        self.assertEqual(car.latest_event_at(b), "2026-10-08")       # never the placeholder
+        self.assertEqual(car.latest_event_at(dict(b, LatestBillEventDateTime="2026-10-09T10:00:00")),
+                         "2026-10-09T10:00:00")
+        self.assertIsNone(car.latest_event_at({"LatestBillEventDateTime": "0001-01-01T00:00:00"}))
         self.assertEqual(car.is_government(b), 1)
         self.assertEqual(car.is_government({"BillDocumentTypeNameEn": "Private Member\u2019s Bill"}), 0)
         self.assertIsNone(car.last_stage_at({"ReceivedRoyalAssentDateTime": "0001-01-01T00:00:00"}))

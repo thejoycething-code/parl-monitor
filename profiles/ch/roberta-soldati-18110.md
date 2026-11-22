@@ -1,6 +1,6 @@
 # Roberta Soldati
 
-Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SVP; latest seen in the member list
 - **Constituency or region:** Tessin
@@ -17,6 +17,10 @@ Group spells, as the source dates them: V (28 September 2026 to now).
 
 Party spells, as the source dates them: SVP (28 September 2026 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: V (first 28 September 2026, last 2 October 2026).
@@ -25,6 +29,7 @@ Party spells, as the source dates them: SVP (28 September 2026 to now).
 
 Recorded positions (2): “Ja” 2.
 By area (every vote): abortion: “Ja” 1; sex-based rights: “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 

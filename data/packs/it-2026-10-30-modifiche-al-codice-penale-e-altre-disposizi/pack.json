@@ -1,13 +1,16 @@
 {
  "cc": "it",
  "date": "2026-10-30",
- "built": "2026-10-10",
- "sample": true,
+ "built": "2026-10-24",
+ "sample": false,
  "subject": "19/C.2562",
  "title": "Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso",
  "ids": [
   "19/C.2562",
-  "agenda:20261001-20-2"
+  "agenda:20261001-20-2",
+  "agenda:20261014-10-2",
+  "agenda:20261019-9-2",
+  "agenda:20261022-5-2"
  ],
  "areas": [
   8
@@ -15,13 +18,30 @@
  "chamber": null,
  "bill_votes": [],
  "decisive": [],
- "topic_votes": [],
+ "topic_votes": [
+  "camera-vs19_704_037",
+  "camera-vs19_288_016"
+ ],
+ "own_votes": [],
  "agenda": [
-  "20261001-20-2"
+  "20261001-20-2",
+  "20261014-10-2",
+  "20261019-9-2",
+  "20261022-5-2"
  ],
  "agenda_state": "collected",
  "confirmed_readings": 0,
- "members": 0,
- "watch": [],
- "speakers": []
+ "members": 413,
+ "watch": [
+  "C:567",
+  "C:375"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "CAMERA",
+  "matched_by": "19/C.2562"
+ }
 }

@@ -36,6 +36,7 @@ import json
 import re
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 POS_YES, POS_NO, POS_ABST = ("aye",), ("no",), ("abstain",)
@@ -149,8 +150,8 @@ def items(conn, since, until, wl):
 
 # --- regional councils (IT3) -------------------------------------------------------
 
-REGIONS = (("lom", "Lombardia"), ("cam", "Campania"), ("mar", "Marche"),
-           ("tn", "Provincia autonoma di Trento"))
+REGIONS = (("lom", "Lombardia"), ("laz", "Lazio"), ("cam", "Campania"), ("tos", "Toscana"),
+           ("mar", "Marche"), ("tn", "Provincia autonoma di Trento"))
 REGION_NAMES = dict(REGIONS)
 REGIONS_DOC = ce.REPO + "docs/italy-regions-scope.md"
 
@@ -261,7 +262,7 @@ def post_render(conn, country, today, text, wl):
 COUNTRY = ce.Country(
     cc="it", name="Italy", chamber="Senato and Camera dei Deputati", language="Italian",
     taxonomies=(("taxonomy-it.yaml", "it"),),
-    items=items, flag=":flag-it:", post_render=post_render,
+    items=courts.with_rulings("it", items), flag=":flag-it:", post_render=post_render,
     week_ahead=agenda.week_ahead_fn("it"), ahead_note=agenda.ahead_note_fn("it"),
     members_note=("Both chambers record every member's position, with the group at the vote; "
                   "nothing is derived"),
@@ -270,8 +271,9 @@ COUNTRY = ce.Country(
               "Bill statuses are the Senate's own terse words ('assegnato (no esame)', 'esame "
               "in comm.'). A bill lapses with the 19th legislature (by October 2027).",
               "Regional councils (IT3): bills and motions of Lombardia (dati.lombardia.it), "
-              "Campania, Marche and the Provincia autonoma di Trento (its open-data XML) are "
-              "read; the other sixteen councils are not, each for a reason in "
+              "Lazio and Toscana (their councils' JSON APIs), Campania, Marche and the "
+              "Provincia autonoma di Trento (its open-data XML) are read; the other fourteen "
+              "councils are not, each for a reason in "
               "docs/italy-regions-scope.md. No council publishes member positions in a form "
               "we read.",
               "The week ahead is the Camera's Assembly calendar only: the Senate's calendar "

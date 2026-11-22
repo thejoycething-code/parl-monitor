@@ -1,6 +1,6 @@
 # Graf Martin, Mag. Dr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9G Wien Nord (W)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: Klub der Freiheitlichen Partei Österreichs (7 November 1994 to 19 December 2002); FPÖ (30 October 2006 to 28 October 2013); FPÖ (9 November 2017 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (331)
+
+DERIVED positions (331, from the group's vote, X5; not recorded per member): “Dafür” 173, “Dagegen” 158.
+By area (every vote): abortion: “Dafür” 4, “Dagegen” 3; assisted dying: “Dafür” 15, “Dagegen” 6; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 42, “Dafür” 34; parental rights and education: “Dafür” 12, “Dagegen” 8; free speech and civil liberties: “Dagegen” 10, “Dafür” 6; religious freedom: “Dafür” 26, “Dagegen” 14; marriage and family: “Dagegen” 65, “Dafür” 58; surrogacy and embryology: “Dafür” 3, “Dagegen” 3; prostitution and trafficking: “Dafür” 6, “Dagegen” 4; organ donation: “Dafür” 4, “Dagegen” 1.
 
 The latest 20:
 
@@ -44,25 +59,45 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+311 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 20 Sep 2023 | [Kein Zwang zum Gendern bei wissenschaftlichen Arbeiten](https://www.parlament.gv.at/gegenstand/XXVII/A/3600) | XXVII/A/3600 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 20 Sep 2023 | [Kein Zwang zum Gendern bei wissenschaftlichen Arbeiten (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3600) | XXVII/A/3600 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 
 ## Questions on our ground (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 22 Oct 2020 | [Maßnahmen, die in Bezug auf Auswirkungen des politischen Islam in Europa und in Österreich getroffen werden - beantwortet durch 3939/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/3947) | XXVII/J/3947 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 22 Oct 2020 | [Maßnahmen, die in Bezug auf Auswirkungen des politischen Islam in Europa und in Österreich getroffen werden - beantwortet durch 3939/AB (FP…](https://www.parlament.gv.at/gegenstand/XXVII/J/3947) | XXVII/J/3947 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (15)
+## Committees and groups (20)
 
 - **Committees:** Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Obmannstellvertreter, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 26 February 2025); Außenpolitischer Ausschuss (Schriftführer, since 26 February 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Schriftführer, since 22 January 2025); Sportausschuss (Mitglied, since 26 February 2025); Sportausschuss (Schriftführer, since 26 February 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Mitglied, since 24 October 2024); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Schriftführer, since 24 October 2024); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Mitglied, since 3 June 2026); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Obmannstellvertreter, since 3 June 2026); Unvereinbarkeitsausschuss (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Obmann, since 22 January 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Australien, Neuseeland, Ozeanien (Mitglied); Parlamentarische Gruppe Österreich-Brasilien, Guyana, Suriname (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied); Parlamentarische Gruppe Österreich-Zentralamerika (Obmann).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 voraussichtlich (von 1 bis 1.150 Euro) für 2024 |  | 1 voraussichtlich (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FC Hellas Kagran | Präsident | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bund | Mitglied der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Wien Donaustadt | Ehrenobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Franz Dinghofer Institut | Präsident | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österr. Ges. d. Freunde Lateinamerikas ÖGFLA | Präsident | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Margaretha Lupac Stiftung | Mitglied im Stiftungskuratorium | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | GM Consulting KG | geschäftsführender Gesellschafter (bis 31.12.2025) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Martin Graf, nicht protokolliertes Einzelunternehmen | Einzelunternehmer (ab 01.01.2026) | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

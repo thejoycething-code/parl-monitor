@@ -42,7 +42,9 @@ sys.path.insert(0, ROOT)
 
 from src import amendtext, db  # noqa: E402
 
-COUNTRIES = ("de", "fr", "nl", "it", "pt", "es")
+COUNTRIES = ("de", "fr", "nl", "it", "pt", "es", "br", "cl")
+
+COUNTRIES += ("pl", "be", "at", "ch", "sk")      # Europe, 19 October 2026 (src/amendtext_<cc>.py)
 
 
 def make_reader(cc, client=None, log=print):
@@ -56,6 +58,21 @@ def make_reader(cc, client=None, log=print):
         # Tweede Kamer's OData), exactly as the collectors do (#144, #147).
         client = robots_guard.guard(raw, "{0}-amendment-text".format(cc), log=log)
     return mod.make_reader(client)
+
+
+# The English-speaking parliaments (19 October 2026): src/amendtext_{ca,ie,au,us}.py.
+COUNTRIES += ("ca", "ie", "au", "us")
+# The Dominican Chamber (20 October 2026, branch gaps-latam): src/amendtext_do.py.
+COUNTRIES += ("do",)
+# Hungary (20 October 2026, branch hu-wapi): src/amendtext_hu.py, the
+# amendment PDFs beside the papers the W-API links.
+COUNTRIES += ("hu",)
+# The European Parliament and Argentina's Senate (21 October 2026, branch
+# amendtext-eu-hr-ar, parity package 13): src/amendtext_eu.py (the EP's open
+# data, the amendment documents' English DOCX), src/amendtext_ar.py (the
+# Senate's Orden del Día, never HCDN). Croatia has none: the Sabor does not
+# vote amendments by roll call (docs/croatia-scope.md).
+COUNTRIES += ("eu", "ar")
 
 
 def report(outcomes, cc, names=None, out=sys.stdout):

@@ -221,11 +221,12 @@ The Magyar Közlöny (Hungary's official gazette) and the Hungarian edition (HU6
 |---|---|---|---|
 | `hu-weekly` | Wednesdays 03:00 (`ops/launchd/net.citizengo.parlmonitor.hu-weekly.plist`) | Wednesdays 03:00, retry 05:00 (`.github/workflows/hu-weekly.yml`) | `MINI_LAST_HU_WEEKLY`, grace 200 minutes |
 
-- **One script, two callers:** `jobs/hu-weekly.sh` runs `tools/hu_gazette.py` (the RSS feed, then each new issue's PDF and its contents page, one request every 2 s), then the edition (`tools/hu_monitor.py --edition --dm`, to Chris alone, once a day), then publishes the raw archive and the store itself (`raw_state.py --push`, `db_state.py --push`). Its `# mini_run: commit editions` line makes the runner commit `editions/` too.
+- **One script, two callers:** `jobs/hu-weekly.sh` runs `tools/hu_gazette.py` (the RSS feed, then each new issue's PDF and its contents page, one request every 2 s), then (since 20 October 2026) `tools/hu_rollcalls.py` (the Országgyűlés's W-API: members, sitting days, votes day by day with every member's position, papers and their events; one request a second; the token `HU_WAPI_TOKEN` from `~/runner/env`, never printed), `tools/amendment_text.py --cc hu` (the amendment PDFs its votes name) and `tools/country_agenda.py hu` (the sitting days), then the edition (`tools/hu_monitor.py --edition --dm`, to Chris alone, once a day), then publishes the raw archive and the store itself (`raw_state.py --push`, `db_state.py --push`). Its `# mini_run: commit editions` line makes the runner commit `editions/` too.
 - **The slot:** Saturday is full; nothing else starts on a Wednesday before 05:30 UTC (the coverage watch) on GitHub, or before the 08:00 day sweep on the Mini. Wednesday morning follows the Monday and Tuesday sittings, which suits phase 1's votes too.
 - **The first run is the backfill:** no stored issue, so the collector reads back to the start of the term (9 May 2026) through the front-page listing; its 30-minute budget stops it cleanly and the next run resumes. It is the scheduled job's own first run, not a dispatch.
 - **Heartbeat name:** the script sets `GITHUB_WORKFLOW` to "Hungary weekly" when it is unset.
 - **Exit codes:** the collector exits 3 when it stored what it could and recorded gaps (an issue whose contents could not be read); the script publishes and exits 0. Any other failure publishes nothing and exits non-zero.
+- **JOB_TIMEOUT 75 minutes** (since 20 October 2026, was 45; the workflow's timeout is 75 too): the W-API step drains the term's backlog over its first runs. A plist change takes effect only once the plist is re-installed on the Mini (`launchctl bootout gui/$(id -u)/net.citizengo.parlmonitor.hu-weekly`, copy, bootstrap).
 - **Install on the Mini** (after the branch is merged to main): `bash ops/install_country_jobs.sh` (it lists `hu-weekly`), or `cp ops/launchd/net.citizengo.parlmonitor.hu-weekly.plist ~/Library/LaunchAgents/` then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.hu-weekly.plist`.
 - **Source:** magyarkozlony.hu answered the laptop on 9 and 10 October 2026 with the honest UA; its robots.txt disallows nothing. Never parlament.hu.
 
@@ -280,7 +281,7 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonito
 ```
 A first test by hand: `RUNNER_REF=main bash ~/runner/parl-monitor/tools/mini_run.sh devolved-watch` (this sends the DM for anything new). One nation, or a longer look back: `DEVOLVED_NATION=ni DEVOLVED_SINCE=2026-09-28 bash ~/runner/parl-monitor/tools/mini_run.sh devolved-watch`.
 
-**Member records** need no install: the Holyrood, Senedd and Assembly weeklies (`jobs/{sp,sd,ni}-weekly.sh`) now rebuild `msp-votes.html`, `ms-votes.html` and `mla-votes.html` after the 5CA sheets, and the runner commits them (`# mini_run: commit partner_site/... docs/...`). Each member's card carries "On our ground": divisions with their lobby and the signed 5CA reading where there is one, questions and motions as one line and a link, speeches, and the 5CA placement per area (`src/devolved_intel.py`). The Monday publish deploys them as before.
+**Member records** need no install: the Holyrood, Senedd and Assembly weeklies (`jobs/{sp,sd,ni}-weekly.sh`) rebuild `sp-votes.html`, `sd-votes.html` and `ni-votes.html` (the shared vote-page template, `src/uk_vote_pages.py`, through `tools/make_country_votes.py --country sp|sd|ni`) after the 5CA sheets, and the runner commits them (`# mini_run: commit partner_site/<cc>-votes.html`). The old `msp-votes.html`, `ms-votes.html` and `mla-votes.html` were removed on 23 October 2026 (Chris, "Remove the partner vote trackers. The old pages should fall away."): not built, not committed, not redirected (they 404). The Monday publish deploys them as before.
 
 ## Weekly country editions (10 October 2026, branch `editions-core`)
 
@@ -414,7 +415,7 @@ Mato Grosso is not read: its report pages and filters only under `/proposicao?`,
 
 **One store writer at a time.** One helper, `tools/github_half.sh`. At the START of the Mini's run (US weekly Friday 10:00 London; Brazil weekly Saturday 09:30 London), before anything is written, the job checks whether the hosts answer; on the Mini they do not, so it dispatches the same workflow with the half's input (US: one run carrying `senate_only` and `states_github` as needed) and waits while it holds the runner's lock, so no other Mini job writes the store. GitHub's run sits in the `parl-monitor-state` concurrency group, is let through `mini-check` as the Mini's own request (`from-mini`), pulls the store, reads the GitHub-only sources (US: Open States for NJ, MA and MI first, then the legislatures on top), publishes the raw archive and the store with `db_state.py --push` (its lineage check refuses to publish over a store it has not seen) and commits the sidecar. The wait succeeds only when that run's `pull` job ran and passed; the Mini then pulls the branch and the store again and does the rest of its week, leaving those sources out (`--exclude-states nj,ma,mi`, `--exclude-sources sc`). If GitHub cannot be reached, the week goes ahead without them and says so in a `[gap]` line.
 
-**Schedule: no new cron.** The halves run inside the weekly slots, while the Mini waits; GitHub's own backup crons (US Friday 10:00 UTC; Brazil Saturday 09:30 and 13:30 UTC) read the sources inline when the Mini has not run. The laptop never dispatches any of this.
+**Schedule: no new cron.** The halves run inside the weekly slots, while the Mini waits. GitHub's own backup crons (US Friday 10:00 UTC; Brazil Saturday 09:30 and 13:30 UTC) were removed on 22 October 2026 (Actions minutes); a hand dispatch of the weekly still reads the sources inline. The laptop never dispatches any of this.
 
 **On the Mini:** nothing to install; `git pull` of the runner clone is enough. `GH_TOKEN` comes from `gh auth token` in `tools/mini_run.sh`, as for the Senate half; nothing to add to `~/runner/env`. The US weekly's wait is about 10 to 15 minutes (store fetch, read, store publish on GitHub), inside its three hours; the Brazil weekly's likewise, inside its hour (the state-assemblies step then has less of its budget).
 
@@ -428,16 +429,47 @@ cd ~/runner/parl-monitor && git pull --ff-only && bash ops/install_country_jobs.
 
 It skips jobs already loaded, so it is safe to rerun. Mexico's plist is only the clock that dispatches its GitHub run; Guatemala is installed only if `congreso.gob.gt` answers the Mini (GT1), otherwise it stays on GitHub. It also runs the approved reachability checks for Uruguay (UY1, parlamento.gub.uy) and Argentina (AR2, votaciones.hcdn.gob.ar). Log: `~/parl-chains/install-countries.log`.
 
+## Chained jobs (13 November 2026)
+
+Chris, "Build all": jobs that ran within an hour of each other now run back to back under one lock, one clone update and one publish. Each member is still its own `jobs/<x>.sh` and stamps its own heartbeat; inside a chain `MINI_CHAIN_DEFER=1` turns its `raw_state.py --push` / `db_state.py --push` into a stamp, and the chain publishes once at its end. A failed member does not stop the others; the chain fails after publishing. The members are listed on the chain's `# mini_run: chain` line.
+
+| Chain | Mini (London) | Members |
+|---|---|---|
+| `evening-chain` | 22:00 Mon-Fri | division-watch (Mon-Thu), vote-briefs-daily, day-sweep, ie-division-watch (Tue-Thu), us-division-watch (last) |
+| `overnight-watch` | 01:35 Tue-Fri, 06:15 Tue-Sat (no Saturday 01:35: hr-weekly holds the lock 01:30 to about 03:35, and the 14 November run gave up after two hours) | au-division-watch (Tue-Fri), us-division-watch |
+
+The members keep their other slots (division-watch 19:00 and Fridays, vote-briefs-daily 06:40, day-sweep 08:00, ie-division-watch 07:50). The US and Australian watches have no plist of their own any more.
+
+Install after the merge:
+
+```
+cd ~/runner/parl-monitor && git pull --ff-only
+mkdir -p ~/runner/cache/retired-plists
+for j in us-division-watch au-division-watch; do
+  launchctl bootout gui/$(id -u)/net.citizengo.parlmonitor.$j
+  mv ~/Library/LaunchAgents/net.citizengo.parlmonitor.$j.plist ~/runner/cache/retired-plists/
+done
+for j in vote-briefs-daily day-sweep division-watch ie-division-watch; do
+  launchctl bootout gui/$(id -u)/net.citizengo.parlmonitor.$j
+  cp ops/launchd/net.citizengo.parlmonitor.$j.plist ~/Library/LaunchAgents/
+  launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.$j.plist
+done
+for j in evening-chain overnight-watch; do
+  cp ops/launchd/net.citizengo.parlmonitor.$j.plist ~/Library/LaunchAgents/
+  launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.$j.plist
+done
+```
+
 ## US, Ireland and Australia division watches (9 October 2026, branch `vote-briefs`)
 
 Christopher: "start the same-day vote briefs" for the US, Ireland and Australia, in parity with the UK Division watch. Three jobs, each `# mini_run: no-store` (no store pulled or published; the raw archive is published), each speaking once per division (a brief in `data/briefs/<cc>-division-<key>.md` is never rewritten or resent), one DM per run to Christopher alone (`src/vote_brief.py` fixes the recipient). Shared code: `src/vote_brief.py`; tools: `tools/{us,ie,au}_division_brief.py`.
 
 | Job | Mini (London, launchd) | GitHub backup (UTC, gated by `mini-check`) | Why (measured 9 October 2026) |
 |---|---|---|---|
-| `us-division-watch` (House) | 22:40 Mon-Fri; 01:40 and 04:40 Tue-Sat | `40 21 * * 1-5`, `40 0,3 * * 2-6` (`US_DIVISION_WATCH`) | the last House vote of a 2026 sitting day fell 21:00-01:00 London on 45 of 72 days, 15:00-16:00 on getaway days, 02:00-04:00 on 5; the Clerk's file is up within the hour |
-| US Senate half | none: senate.gov refuses the Mini | `50 0,3 * * 2-6`, ungated (`senate` job) | the only network that can read senate.gov; about ten minutes a week |
-| `ie-division-watch` | 22:50 Tue-Thu; 07:50 Wed-Fri | `50 21 * * 2-4`, `50 6 * * 3-5` (`IE_DIVISION_WATCH`) | Wednesday deferred divisions 19:00-19:40, late nights to 23:30; the API's lag is unmeasured (no per-division stamp), so an evening and a next-morning slot |
-| `au-division-watch` | 01:20 and 06:20 Tue-Fri | `20 0,5 * * 2-5` (`AU_DIVISION_WATCH`) | OpenAustralia posts a sitting day at 09:05 Canberra the next morning: 22:05-00:05 London by season |
+| `us-division-watch` (House) | in `evening-chain` 22:00 Mon-Fri and `overnight-watch` 01:35 Tue-Fri and 06:15 Tue-Sat (was 22:40; 01:40 and 04:40) | `40 21 * * 1-5`, `40 0,3 * * 2-6` (`US_DIVISION_WATCH`) | the last House vote of a 2026 sitting day fell 21:00-01:00 London on 45 of 72 days, 15:00-16:00 on getaway days, 02:00-04:00 on 5; the Clerk's file is up within the hour |
+| US Senate half | the Mini, from the Congressional Record, after the House half (`jobs/us-division-watch.sh`) | none since 6 November 2026; the `senate` job is a hand dispatch | senate.gov refuses GitHub too since late October |
+| `ie-division-watch` | in `evening-chain` 22:00 Tue-Thu (was 22:50); 07:50 Wed-Fri | `50 21 * * 2-4`, `50 6 * * 3-5` (`IE_DIVISION_WATCH`) | Wednesday deferred divisions 19:00-19:40, late nights to 23:30; the API's lag is unmeasured (no per-division stamp), so an evening and a next-morning slot |
+| `au-division-watch` | in `overnight-watch` 01:35 and 06:15 Tue-Fri (was 01:20 and 06:20) | `20 0,5 * * 2-5` (`AU_DIVISION_WATCH`) | OpenAustralia posts a sitting day at 09:05 Canberra the next morning: 22:05-00:05 London by season |
 
 - **On the Mini, `~/runner/env` needs** `SLACK_BOT_TOKEN` (already there for Division watch). `CONGRESS_API_KEY`, already there for the US weekly, lets the US watch give a same-day House amendment vote its purpose before BILLSTATUS catches up.
 - **Install on the Mini** (after the branch is merged to main, because `mini_run.sh` records the slot only for main):
@@ -562,6 +594,7 @@ The UK day sweep's same-day alert for what is NEW on our ground (bills, motions,
 - **More countries (11 October 2026, branch `gaps-day-sweep`):** Belgium (the Chamber's recent-documents listing, FR then NL: 1-2), Portugal (the latest-initiatives page: 1), Croatia ("Novi akti": 1), Slovakia (the term's prints and interpellations: 2), Argentina (the Diputados register on datos.hcdn.gob.ar, never www.hcdn.gob.ar per AR4, **once a day, no retry**, and the Senate's agenda: 1 + 3), France's new dossiers (the AN's dossier list, newest first, 1 page, with the agenda once a day; questions stay weekly), and through the **Latam alerts' path** Chile (Senate tramitación: 1-2), Peru (SPLEY by presentation date: 3), Ecuador (the plenary's votes, tallies: 2), Bolivia (Diputados bill posts: 1), the Dominican Republic (SIL, newest first: 1-5), Panama (segLegis newest 20: 2), Honduras (press, files, sessions, La Gaceta: about 8) and Uruguay (pedidos de informes, **once a day**, only when the file's Last-Modified moved: 1.09 MB, about 20-30 s). Latam items use `tools/latam_alerts.py`'s rule and are de-duplicated against `data/latam-alerts/<cc>.json` both ways (what the daily run alerts is recorded there, so the weekly alert step does not resend it). Every sweep request is retried at most once. Not swept: Mexico (its hosts refuse UK connections), Colombia (no cheap dated list), El Salvador (subjects filed days late), Hungary. **Runtime:** the whole daily run measured 55 s before and about 2 minutes after from the laptop (Uruguay 22 s, Argentina 26 s and Brazil 13 s the largest); the second slot skips the once-a-day readers. `JOB_TIMEOUT` 1200 is ample. Sample: `docs/day-sweep-samples/day-sweep-2026-10-11-more-countries.md`. First Mini runs: each new country's first pass seeds silently.
 - **Switches:** `DAY_SWEEP=off` in the job's environment briefs the votes only; by hand, `--no-sweep` or `--sweep-only`. A dry run, nothing sent or recorded: `python3 tools/country_vote_briefs.py --daily --sweep-only --no-seed --out /tmp/briefs --raw-dir /tmp/raw`. Samples: `docs/day-sweep-samples/`.
 - **First runs on the Mini:** the first sweep pass per country seeds `data/day-sweep/<cc>.json` silently, so the first DM with new items comes on the second run. Check the log for `[gap]` lines (the Sejm API timed out on the laptop on 10 October; the Mini reads it for the weekly).
+- **Parity package 4 (21 October 2026, branch `day-sweep-more`):** the sweep adds Canada (LEGISinfo's session bill list, the House's written questions asked in the window, `src/agendas/ca.py`), the US (Congress.gov's bills updated in the window, kept when introduced in it, with the weekly's own key, `CONGRESS_API_KEY`; the House floor lists, the Majority Leader's weekly schedule, the Clerk's next sitting and the Record's next Senate meeting), Ireland (the Oireachtas API's bills and questions, the detailed schedule and the Dáil order paper app), Australia (OpenAustralia's Hansard day files, a bill read a first time in its own chamber; HouseLive; once a day) and Hungary (the W-API's newest papers and their records; the token is on the Mini alone). Their editions are the older monitors', so the reader's items are the sweep's own and the editions' bill links (LEGISinfo, congress.gov, oireachtas.ie) keep an item a weekly showed from alerting. The daily vote readers add France (the Assemblée's scrutin list and pages, 30 s apart as its robots.txt asks; dossiers joined through `data/vote-briefs/fr-parents.json`), Hungary (the W-API), Croatia (the current session's agenda; sessions through `data/vote-briefs/hr-parents.json`), Belgium (the newest two plenary records), Argentina (the Senate's actas only, never `www.hcdn.gob.ar` or `datos.hcdn.gob.ar`) and Austria (the window's plenary Tagesordnungen, then the history pages of the items on our ground). Both parents files are written by each weekly's vote-brief step (`save_parents`); Hungary's weekly now has that step (`jobs/hu-weekly.sh`). Portugal stays weekly: its same-day record is a PDF per sitting whose votes carry no key the weekly's open-data record shares, so the two would brief one vote twice. Measured from the laptop on 21 October 2026: see `src/vote_brief_sources.py` and `src/day_sweep_sources.py` for each reader's cost; the whole daily run stays inside `JOB_TIMEOUT` 1200.
 
 ## Germany in the shared country frameworks (16 October 2026, branch `de-ca-gaps`)
 
@@ -570,7 +603,7 @@ The older German stack joins the frameworks built for the new countries, through
 - **Same-day vote briefs:** daily, the Bundestag's recorded votes from abgeordnetenwatch (its newest votes sorted by date and one request per vote dated in the window, 2.5 s apart; 2 requests on a quiet day; on 16 October the vote of that morning was already listed), and after the Sunday weekly from the store (`tools/country_vote_briefs.py --country de --send`). abgeordnetenwatch's robots.txt disallows `/api/v2/`; the daily reader uses the client under the guard for that host only, under Chris's decision of 13 October (docs/robots-runtime.md). Ledger `data/vote-briefs/de.json`, seeded silently on the first pass.
 - **Daily sweep:** DIP's Vorgänge dated in the window (one paged query; 172 in the three days to 16 October, 2 pages), classified on the title with `config/taxonomy-de.yaml`; and the Bundestag's agenda (`src/agendas/de.py`): the plenary "Tagesordnung komplett kommende Woche" PDF and the committees' sittings from the Tagesordnungen RSS with their agenda PDFs, **once a day**. About 5 s from the laptop. Items already in a German edition of the last 21 days (by their DIP link) are not alerted. Ledger `data/day-sweep/de.json`.
 - **Weekly steps after the vote page:** `tools/country_agenda.py de` (the shared agenda table), `tools/member_intel.py de` (every Bundestag committee's and sub-body's members from the Bundestag's own committee pages: 41 bodies, about 80 requests, 1,806 seats on 16 October, 96% matched to a store member; robots.txt asked), `tools/member_profiles.py de` (`profiles/de/`, this term's members: 635 profiles on 16 October), then the vote briefs. Each failure is a `[gap]` line. The job commits `profiles` now.
-- **Nebentätigkeiten:** the Bundestag publishes them only on each member's biography page, not as data; abgeordnetenwatch has them as data (sidejobs, CC0, 4,669 for this Bundestag), but its robots.txt disallows the API and the 13 October decision covers only the votes and profiles already read. The reader is built and **off**: `DE_SIDEJOBS=1` in the job's environment switches it on once Chris agrees.
+- **Nebentätigkeiten:** the Bundestag publishes them only on each member's biography page, not as data; abgeordnetenwatch has them as data (sidejobs, CC0, 4,677 for this Bundestag on 19 October 2026). Built off on 16 October; **on since 19 October 2026** at Chris's decision, under abgeordnetenwatch's written permission (`robots_guard.PERMISSIONS`, #229), 2.5 s apart (#196), five requests a week. `DE_SIDEJOBS=0` in the job's environment switches it off.
 - **Review window:** `de` in `config/edition-review.yaml`, off with the default. Switched on, `tools/de_monitor.py --edition --dm` writes the draft and `reviews/de-review-<date>.md` (a unit per Vorgang, recorded vote and Drucksache) and `jobs/edition-publish.sh` sends it; the Monday Europe session judge's rewrite keeps the draft and the decisions (`tools/de_monitor.rewrite`).
 
 ## Editions session judge (10 October 2026, branch `editions-free-judge`)
@@ -594,6 +627,59 @@ What a Yes and a No actually meant, in plain English, for every watched and tier
 - **A person overrides any line** in `config/vote-meanings-<cc>.yaml` (`meaning_yes`, `meaning_no`, `by`, `"on"`), as the UK does in its stance files; `python3 tools/vote_meanings.py --check` lists problems. The person's line wins everywhere at the next render.
 - **Shown in:** the editions and the Latam monitor (under each watched or tier-1 vote), the same-day vote briefs and their DM, member profiles ("their vote meant"), debate packs (labelled in the pack's language, the line in English) and the 5CA readings guides. Rule lines are computed at render time too, so a vote newer than the last Sunday run still shows one.
 - **By hand:** `python3 tools/vote_meanings.py` (counts by country and what waits for the judge), `--show pl` (each vote's lines).
+
+## Why-lines for the country editions (19 October 2026, branch `country-whylines`)
+
+The short lines the UK home and edition carry, for the fifteen countdown editions, Germany and Canada (src/country_whylines.py, tools/country_whylines.py): a one-sentence why-line on each big date and countdown row, a two-sentence summary on each key question (from the question's answer where the `pq_answers` table holds one), and a one-line "what they argued" on each speech the edition names (the 5CA card's line). In English, BBC-style plain register, from the item's own text, stored in `country_whylines` keyed `<cc>:<kind>:<key>`. **No new job and no new plist**: one step inside `editions-session-judge` (Sundays 16:45), after the scores and the vote meanings, before the rewrite.
+
+- **Its own budget:** `tools/session_judge.sh tools/country_whylines.py ${COUNTRY_WHYLINES_MAX:-200} 20` with `country_whylines.PROMPT`. Offered in the edition's order: big dates, This week, key questions, Further afield, then speeches. A backlog waits, disclosed by `--pending`; an item whose text changes is offered again.
+- **Why 200 a week (20 October 2026, branch `taxonomy-fixes-and-whylines`; it was 60).** Measured on the store published 20 October (sha 75ab9c3204e0): the editions show 155 to 233 items on any Sunday, of which 58 to 77 are new each week (Sundays 27 September to 18 October), and 198 were pending. At 60 the queue grew every week. At 200 one Sunday clears the backlog and a normal week keeps up with room for re-offers (an item whose text changed). Plan use: `session_judge.sh` stops when a round finds nothing pending, so the cap is a ceiling, not a spend: a normal week is three or four sessions of 20 (as at 60), a backlog week at most ten. Beside the other session judges' ceilings (UK 200 items, Europe 200, editions 100, US 150, Ireland 100, Australia 100, provinces 100 and Canada 60, brief narratives 6: about 1,000 items, some 45 sessions, if every queue were full at once), a normal week costs nothing over the old cap and a backlog week at most seven sessions more, each of short one- or two-sentence answers. Lower it in the plist's `EnvironmentVariables` (`COUNTRY_WHYLINES_MAX`) if the plan runs short.
+- **Strict on the way back:** a line is refused (and stays pending) for the wrong number of sentences, too many words, an em dash, markdown, an American spelling, an advocacy word, first person or a CitizenGO mention, or any number of two or more digits the item's own text does not hold. `UNCLEAR` is stored and not offered again.
+- **Shown in:** the countdown rows (in place of the scoring judge's why-line; still nothing on a row it scored 0 or 1, as the UK), a big date's "Why it matters" line, the key questions table, the speech lines of each edition (Germany's Parliamentarians table, Canada's debates); the country home pages (src/country_site.py) read them from the edition and the countdown rows. Absent, everything renders as before.
+- **By hand:** `python3 tools/country_whylines.py --pending`, `--show --cc es`; a laptop dry run is `--queue-out q.md --db <scratch copy>` then `--queue-in q.md --db <scratch copy>`.
+- **Australia (20 October 2026, branch `au-whylines`).** The Australian edition (tools/au_monitor.py on the countdown layout) is in the same queue: its countdown rows (the Federal Register's sitting days and disallowance deadlines, the state agendas) through the shared countdown, and every speech on our ground in `au_speeches` from the last 14 days (keyed `au:speech:<speech_key>`, written from the collector's excerpt, since the speech text is never stored). No key questions: the edition has none (written questions are on aph.gov.au, which refuses us; question time is offered as speeches). Shown under each speech in the edition's Debate section (*Argued:*), in the tracker's debate entries (src/editions/au.py) and on the countdown rows and big dates. Because au_monitor renders the edition, not `edition_judge --rerender`, the job rewrites Australia's latest edition (last seven days, no DM) when `tools/country_whylines.py --wrote au` says an Australian line was written today. **The 200 cap stands.** Measured on the store released 20 October (sha 0de35edac113) with Australia in the queue: 58 to 85 new items a week across all countries (Sundays 13 September to 18 October), Australia's share 0 in a non-sitting week and 21 to 63 in a sitting week (no Australian rows yet: the store holds no Australian agenda run until the first Friday weekly on the new layout). A heavy Australian sitting week on top of the heaviest other week is about 150, inside 200. The present backlog (222 pending on 20 October, 21 of them Australian, nothing written yet) takes two Sundays to clear, speeches last and the oldest ageing out after 14 days.
+
+## Automatic vote verdicts (20 October 2026, branch `country-verdicts`)
+
+Which lobby was with CitizenGO on every country vote on our ground, read from our settled positions (Chris: "Apply scores for me based on our settled positions. No human check needed."; src/vote_verdicts.py, tools/vote_verdicts.py, config/settled_positions.yaml). The rules are a step inside `editions-session-judge` (Sundays 16:45); the judge has run **daily in its own job since 20 October 2026** (`vote-verdicts-judge`, below).
+
+- **The positions** are config/settled_positions.yaml: per issue area, the position lines quoted from the repo (the judges' prompts, the UK's signed verdicts), with provenance; `full` (rules and judge), `partial` (judge only, inside the quoted words) or `none` (migration). Change a position at its source first, quote it there, bump `version`.
+- **First, offline, seconds:** `tools/vote_verdicts.py --rules`, after the 5CA step, stores the rule verdicts (a drafted unflagged reading; a final or reject vote on a bill with a direction on file) for the 21 country5ca countries, Canada, the US, Ireland, Australia and Germany. A signed reading always wins and is never overwritten.
+- **Then the judge** (moved to the daily job below on 20 October 2026; it was a Sunday step with `VOTE_VERDICTS_MAX` 150): `tools/session_judge.sh tools/vote_verdicts.py ${VOTE_VERDICTS_DAILY_MAX:-100} 25` with `vote_verdicts.VERDICT_PROMPT`. The judge gets the vote's wording, its amendment or motion text (amendment_text), its meaning line, the bill direction as context and the positions quoted, and answers YES, NO or UNCLEAR with a confidence, the area applied and a reason. Strict on the way back (a position outside the vote's settled areas is refused). UNCLEAR is stored and not offered again under the same positions version. Backlog on store b6cae1adfaf0: about 3,900 votes, so six months at 150 a week; raise `VOTE_VERDICTS_MAX` in the plist if the plan has room.
+- **Shown, always as "automatic, not signed off":** the country vote pages (verdict, with-us / against-us marks and tallies, party lines), member profiles, the new countries' 5CA (+/-1 only, [AUTOMATIC] rows), and `vote_verdicts.issue_votes(conn, cc, area)` for the staff pages.
+- **The Mac Mini's suggestions everywhere (23 October 2026).** Chris: "Just go for the Mac Mini suggestions for now. I can't score hundreds, even thousands, of votes. We can always amend logic in the future." Every with-us record, vote verdict, 5CA placement and internal report gated on a signed reading now falls back to the automatic verdict (`vote_verdicts.automatic(conn, cc)`, the one shared helper); a signed reading still wins and the automatic one stays labelled ("AUTOMATIC VERDICT, NOT SIGNED OFF", WITH US* / AGAINST US*). Newly queued to the daily judge: Holyrood (`sp`), the Senedd (`sd`), the NI Assembly (`ni`), the Eerste Kamer (`nlek`) and the Swiss cantons (`chc`, roll calls only): 240 votes on store f71c0c8b0384, three days at 100 items a day, no change to the job. Westminster is read from the 5CA stance judge's lobby scores (`vote_verdicts.uk_combined`), not queued. The public partner trackers (MP, MSP, Senedd, Assembly, EU) stayed signed-only until they were removed the same day (below).
+- **The partner vote trackers removed (23 October 2026).** Chris: "Remove the partner vote trackers. The old pages should fall away. Don't send me 5CA canvasses unless requested or built elsewhere." `mp-votes.html`, `msp-votes.html`, `ms-votes.html`, `mla-votes.html` (and their `docs/` copies) and the old `eu-votes.html` are gone with their builders (`tools/make_vote_tracker.py`, `make_msp_votes.py`, `make_devolved_votes.py`, `make_eu_tracker.py`) and templates; their addresses 404 (no redirects, by instruction). Every edition keeps a "How did they vote?" page on the shared template, automatic verdicts as the fallback, labelled: Westminster `uk-votes.html` (Commons and Lords from the ledger, `src/uk_vote_pages.py`), Holyrood `sp-votes.html`, the Senedd `sd-votes.html`, the Assembly `ni-votes.html`, the EU `eu-votes.html` (now built by `tools/make_country_votes.py` from its Spec). 5CA canvases: `tools/country_5ca_post.py` only rewrites canvases that already exist; a new one needs `--create`, by hand, and no job passes it.
+- **By hand:** `python3 tools/vote_verdicts.py` (counts), `--show pl`, `--members pl`, `--parties pl`, `--positions`; a laptop dry run is `--queue-out q.md --db <scratch copy>` then `--queue-in q.md --db <scratch copy>`.
+
+### Faster: daily judge, groups, more rules, batches (20 October 2026, branch `verdicts-faster`)
+
+Chris (20 October 2026): the ~3,900 waiting votes should be judged faster. At 150 a week the backlog took six months.
+
+| Job | When (London) | Budget | `JOB_TIMEOUT` | Heartbeat |
+|---|---|---|---|---|
+| `vote-verdicts-judge` (new, `ops/launchd/net.citizengo.parlmonitor.vote-verdicts-judge.plist`) | **daily 05:05**, after the 04:40 US division watch (Tue-Sat) and before the 05:30 coverage check and the 06:31 edition publish (they queue on the runner lock if it is still going) | `VOTE_VERDICTS_DAILY_MAX` 100 queue items a day, 25 to a session | 5400 | "Vote verdicts judge" |
+| `vote-verdicts-apply` (new, by hand, no plist) | when a batch is ready | the whole file | as given | "Vote verdicts apply" |
+| `ca-stance-backfill` (`ops/launchd/net.citizengo.parlmonitor.ca-stance-backfill.plist`, scheduled 9 November 2026: Chris, "Score everything and sign off. This should be automated.") | **daily 23:05**, after the 22:00 day sweep and the 22:40/22:50 division watches, done before 01:40 | chunks of `CA_SB_CHUNK` (240) on `JUDGE_WORKERS` (12) sessions at once while `tools/collector_budget.sh` allows; sitting members' items first; one reading per area; signed off automatically. Since 13 November 2026 the time Canada leaves goes to the other twenty editions' stance pass (`tools/stance_pass.py`, same chunks, `STANCE_SB=0` turns it off), which had 9,393 items waiting at 100 a week | 5400 | "Canada stance backfill" |
+
+- **The Sunday steps:** `editions-session-judge` keeps `tools/vote_verdicts.py --rules` (offline, seconds); its judge step (`VOTE_VERDICTS_MAX`) is gone, moved to the daily job, so the plan allowance is spent once, not twice. The daily job runs the rules first too.
+- **Daily job** (`jobs/vote-verdicts-judge.sh`, Mini only, no GitHub workflow, no `mini-check` gate): rules, then `tools/session_judge.sh tools/vote_verdicts.py ${VOTE_VERDICTS_DAILY_MAX:-100} 25`, then the store. Claude signed out: a `[gap]`, exit 0, nothing published. 100 items a day is about 700 votes a week, so the measured backlog clears in five or six weeks; lower `VOTE_VERDICTS_DAILY_MAX` in the plist if the plan is tight.
+- **Groups** (`vote_verdicts.group_pending`): votes that are the same decision in substance are one queue item, and the judge's answer applies to every member. Same country, bill, kind of vote, polarity (a Yes that adopts never shares a group with a Yes that rejects), settled areas, and near-identical texts: the same amendment text on the same article, or amendment purposes sharing at least 80% of their content words (90% across articles; author lists ignored). A vote with no text groups only with votes of the SAME full wording on the same bill (the record cannot tell them apart). At most 40 votes a group. Item ids: `cc:<division key>` for one vote, `cc:<leader key>+<others>@<hash>` for a group (the hash names its members).
+- **Order:** each country's current term first (`config/legislative_terms.yaml`: the day each chamber was elected or opened; order only, never a verdict), then newer before older, then watched and tier 1. `--current-term-only` and `--since YYYY-MM-DD` narrow `--queue-out` and `--pending`.
+- **More rules** (`config/bill_directions.yaml`, quoted provenance only): a bill's direction is read from the stance file's confirmed entry, then the config's `bills:` (assisted-dying and euthanasia bills, each quoting its stance file and the signed area 2 position), then the bill's own signed whole-text readings, then the stance file's draft; signed sources that disagree leave no direction. Whole-text votes, motions to reject, withdraw (sides swapped) or restore follow it, in either chamber; a signed direction is followed on a partial area too. A motion filed under a dossier (the Dutch moties) follows only a direction keyed by its own id, never the dossier's. A DRAFTED reading that contradicts a signed decision (the bill's signed direction, or a signed theme in `themes:`: children online against, religious-symbol bans with, smacking bans against) goes to the judge, not into a verdict. `On the motion to commit` is procedural.
+- **Measured** on store b6cae1adfaf0 (laptop scratch copy, 20 October 2026): rule verdicts 43 before, 42 after: 12 new (11 high), 5 Spanish age-verification drafts sent to the judge (children online theme), 8 Dutch moties under the abortion bill 35737 no longer given the bill's direction (one was Van Houwelingen's "abortion only up to 18 weeks" motion, marked "Tegen with us": wrong). Judge queue 3,881 votes before, 3,859 after the rules (23 US motions to commit now procedural), **3,773 queue items after grouping** (58 groups covering 144 votes; about 3,000 of the votes have no amendment or motion text to compare, which is what limits grouping: Slovakia 765, the Netherlands' moties 691). Current term only: 2,769 votes, 2,697 items. France's 400 assisted-dying and other votes: 388 items (each scrutin is a different amendment; identical amendments are already put in one scrutin).
+- **A batch** (score the whole queue elsewhere, apply it on the Mini):
+  1. `python3 tools/vote_verdicts.py --db <store copy> --queue-out batch.md --all` (optionally `--current-term-only`, `--since`, `--cc fr`).
+  2. Score it: fill in each item's four lines in `batch.md`, or write an answers file, one line per item:
+
+     ```
+     # vote-verdict-answers v1
+     <ID> | <WITH_US> | <CONFIDENCE> | <POSITION> | <WHY>
+     ```
+
+     `ID` exactly as on the item's `### item:` line; `WITH_US` YES (the Yes lobby was with CitizenGO), NO, or UNCLEAR; `CONFIDENCE` high or medium (empty with UNCLEAR); `POSITION` the settled area number applied, one of the item's areas (empty with UNCLEAR); `WHY` one sentence, at most 400 characters, British spelling, no em dashes (it may contain `|`). The marker must be the first non-blank line; blank lines and `#` lines are skipped.
+  3. Dry run on the copy: `python3 tools/vote_verdicts.py --db <store copy> --queue-in answers.txt`.
+  4. On the Mini: copy the file under `~/runner/`, then `VERDICTS_FILE=~/runner/answers.txt JOB_TIMEOUT=1800 ~/runner/parl-monitor/tools/mini_run.sh vote-verdicts-apply`. It runs the rules, applies the file strictly (malformed lines, duplicates, areas outside a vote's settled areas, votes no longer pending and groups changed since the export are refused as `[gap]` lines and stay for the daily judge), and publishes the store only when something was applied. A file outside `~/runner/` is refused.
+- **Install on the Mini** (after the merge): `cp ops/launchd/net.citizengo.parlmonitor.vote-verdicts-judge.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.vote-verdicts-judge.plist`. First run by hand: `cd ~ && JOB_TIMEOUT=5400 ~/runner/parl-monitor/tools/mini_run.sh vote-verdicts-judge`.
 
 ## Courts, Bolivian questions, Uruguay's Diario totals and OCR (10 October 2026, branch `parity-phases-b`)
 
@@ -656,6 +742,13 @@ hrv for Croatia; about 650 MB). If launchd's PATH lacks Homebrew's bin,
 `TESSERACT_CMD` in the job's environment. Check without reading anything:
 
     cd ~/runner/parl-monitor && python3 tools/pe_ocr.py --check
+
+**Poppler** (12 November 2026, installed on the Mini: `brew install poppler`,
+26.11.0). The NWT Votes and Proceedings are mixed-raster scans (a background
+image and text-mask layers), which read as noise layer by layer, so
+`src/ocr.rendered_pdf_text` renders each page with `pdftoppm -r 300 -gray`
+first. Without `pdftoppm` (or `PDFTOPPM_CMD`) that second record is simply
+not asked (`src/ingest/prov_nt_vp.py`).
 
 What it does once installed: up to three scan-only Peru vote records a run
 (`pe_vote_files.text_layer = 0`), each page's embedded image through
@@ -732,6 +825,28 @@ Twice (pt-weekly 10 October, nl-weekly 11 October, and a prov-backfill on 9 Octo
 - **Push:** after an upload error the release and origin/main's sidecar are read again. The name holding our own upload ("landed") goes to verification; the name holding a store this copy has held (our kept-aside copy), an unfinished asset, or nothing, is "no other publish seen", and the upload is retried, three attempts over about two minutes (30 s, 90 s), with the same check just before each retry. A finished asset with a digest never seen here, or none, or an unseen sha on origin/main is a genuine race and refuses at once as before ("ANOTHER PUBLISH LANDED ... never seen here"). After the last attempt the keep-aside copy is renamed back ("UPLOAD FAILED, no other publish seen ... RESTORED").
 - `tools/raw_state.py` does not share this path: it uploads with `gh release upload --clobber` and has no keep-aside swap or race check.
 
+## Actions minutes: deploy on the Mini, no GitHub schedules (22 October 2026, branch `actions-minutes`)
+
+Chris, "go ahead with 1-3": the repo goes private, and the free plan allows 2,000 Actions minutes a month against ~5,500 used.
+
+### Deploy tracker on the Mini
+
+- **`jobs/deploy-tracker.sh`**, run as `tools/mini_run.sh deploy-tracker`: the raw archive pull, the tracker, country and vote pages, **the suite as the gate** (`python3 -m pytest -q -n auto -p no:cacheprovider tests`, after the build), the site's Blob inputs, the packs and briefs pages, the member photos, the sidebar wrap, `npx vercel deploy partner_site --prod`, then `raw_state.py --push`. It reads the store and never publishes it; an APFS clone of the pulled store is put back after the build, so a migration applied by `db.init_db` never reaches mini_run's "changed the store but did not publish it" check. mini_run commits `data/` and the UK's and the EU's vote pages (`uk-`, `sp-`, `sd-`, `ni-`, `eu-votes.html`), as the workflow does; the old `mp-votes.html` pages went on 23 October 2026.
+- **No plist.** The Monday publish queues it: `jobs/monday-publish.after.sh` starts a second `mini_run.sh deploy-tracker` in its own session (perl `POSIX::setsid`, so launchd does not reap it with the Monday job's process group), which takes a ticket in the lock queue and runs as soon as the Monday publish lets go. Calling it inline and waiting would deadlock on the Monday job's own lock. Mid-week, by hand on the Mini: `cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh deploy-tracker >> ~/runner/logs/deploy-tracker.log 2>&1 &`.
+- **`.github/workflows/deploy-tracker.yml` is the manual fallback**, running the same script. Its `skip_suite` input (default false) skips the gate when the Mini already ran the suite on that commit and only the deploy failed.
+- **The raw archive on a GitHub runner** (24 October 2026: Chris, "Apply all these fixes"): no GitHub job pulls the whole archive (7.7 GB that day, growing 3-4 GB a week, against the ~14 GB a hosted runner leaves free). Every workflow pulls `--since-days 1 --include member-photos` (today's and yesterday's folders, and the photos every member card embeds), plus `--feeds <prefixes>` where a step globs a feed across every day folder: the UK history (`hansard_`, `pq_`, `edm_`, `division_`, `hansard-division_`) for the Sunday pull, the Monday publish, stance scoring, the backfill and this deploy; Canada's committee evidence; Slovakia's bill documents on a reclassify. Those older folders are unpacked in part, recorded in `data/.raw-partial.json`, and a push never publishes the part over the published whole. The scripts shared with the Mini (`deploy-tracker`, `day-sweep`, `eu-day-sweep`, `member-photos`) take the narrowing from `RAW_PULL_ARGS`, which only the workflow sets: **the Mini still pulls everything** and keeps the archive. The sidecar's per-folder `feeds` index lets a `--feeds` pull skip folders without those feeds; the Mini's next push writes it for the folders published before it. Chosen over reading the history from the store or pulling folders lazily: every reader globs the archive directly, so naming the feeds needed no reader to change. `tests/test_raw_state.py` (WorkflowPullTests) fails any workflow pull without `--since-days`, without the photos, or without the feeds a step it runs reads.
+- **To install, once, on the Mini** (nothing else changes; the runner clone updates itself on the next job):
+  1. `~/runner/env`: add `VERCEL_TOKEN=...` (the Vercel token GitHub holds as the `VERCEL_TOKEN` secret, named "parl-monitor-actions" in Vercel; GitHub secrets cannot be read back, so copy it from Vercel or make a new one). Optionally `VERCEL_ORG_ID=team_rpnwoDBcJ5Wz1K5P8UCTGY2k` and `VERCEL_PROJECT_ID=prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr`; the job falls back to those values, which are not secret. Without the token the job fails at once, saying so.
+  2. `brew install node` (npx runs the Vercel CLI and `@vercel/blob`).
+  3. `~/runner/venv/bin/pip install pytest==8.4.2 pytest-xdist==3.8.0` (the gate).
+
+### No schedules on GitHub
+
+- Every `schedule:` trigger went, keeping `workflow_dispatch` so each can be started by hand, **except the US division watch's Senate cron** (`50 0,3 * * 2-6`): senate.gov answers only GitHub, and nothing on the Mini starts that half. Its job DMs its own failure now. That cron went too on 6 November 2026 (Chris, "Yes"): senate.gov refused GitHub as well from late October, so the job failed every morning; the Mini now briefs Senate votes from the Congressional Record after the House half (`tools/us_division_brief.py --chamber senate --source record`, a day late, senators named from congress-legislators).
+- Mexico and Guatemala are dispatched by their Mini jobs (`from_mini=true`), and the US Senate/states and Santa Catarina halves by `tools/github_half.sh`: the Mini is their clock and waits for them, so GitHub's crons were only backups. The mini-check gates stay: a hand dispatch still runs unless the Mini is writing the store at that moment.
+- The Monday publish's `push:` trigger (the old cloud routine's `claude/monday-publish*` branches) and the Costa Rica probe's `push:` trigger went too.
+- **`alert.yml` ("Failure alert") is gone.** The Mini's own failure DMs (`mini_run.sh` -> `tools/alert_failure.py`) cover every scheduled job; a dispatched GitHub half that fails makes its Mini job fail (Mexico, Guatemala, the US catch-up) or log a `[gap]` line (the US and Brazil halves); the daily health summary lists every failed GitHub run of the last 24 hours; and a hand dispatch is watched by whoever started it.
+
 ## The runner's lock: first in, first out (11 October 2026)
 
 Every job goes through `tools/mini_run.sh`, which lets one job at a time
@@ -775,6 +890,255 @@ Tests: `tests/test_mini_run_lock.py` runs the lock block itself under
 `/bin/bash` with several waiters in a temp folder (arrival order, a dead
 waiter's ticket, the stale lock, the failure line, the re-exec).
 
+## Judges score outside the lock (14 November 2026)
+
+Chris: "restructure the judge to score outside the lock and then take the
+lock briefly to save the results". The judges spent hours of Claude time
+holding the writers' lock, so they queued behind the history backfills and
+often gave up at LOCK_WAIT, while the backfills had to yield to them. Only
+saving the scores touches the store, and that takes seconds.
+
+A job marked `# mini_run: score-outside-lock` now runs in two phases
+(tools/mini_run.sh step 0b, tools/judge_stage.py):
+
+1. **Score**, outside the writers' lock: in its own clone
+   (`~/runner/judge`) under its own lock (`locks/state-judge`, so judges
+   queue behind judges, never behind writers). The published store is pulled
+   there as a copy; queues staged but not yet saved are replayed onto it, so
+   nothing is scored twice; the job scores as before (12 sessions at once
+   where it did), and each scored queue is staged in
+   `~/runner/judge-stage/<job>/`. Nothing is committed or published from the
+   copy. Clock: `JUDGE_SCORE_TIMEOUT` (default the job's `JOB_TIMEOUT`).
+2. **Save**, under the writers' lock like any job, clock
+   `JUDGE_SAVE_TIMEOUT` (2700 s): `judge_stage.py apply` applies each staged
+   queue to the real store with the tool's own `--queue-in`, which refuses
+   any item read, decided or signed meanwhile, and the job then rebuilds its
+   sheets or editions and publishes as before. Nothing staged: nothing to
+   publish, exit 0.
+
+Marked: ca-stance-backfill (the stance pass), vote-verdicts-judge, the
+au, ie, us, prov, europe and uk session judges, and (same day, Chris: "build
+both") the Sunday editions-session-judge: its score phase runs only the rule
+steps and the judges; the 5CA steps, canvases, digest DM and Drive, the
+rewrites, vote pages and Latam alerts all run in the save phase, as before.
+A score phase that finds claude signed out leaves a `gap` mark in the
+staging folder, so the save runs the gap path (vote pages, store). Not
+split: the Monday publish and brief-narratives.
+
+`MINI_JUDGE_SPLIT` aside, a judge started from an up-to-date clone (for
+example `~/runner/judge/tools/mini_run.sh`, from a one-off plist) splits even
+while `~/runner/parl-monitor` is stale behind a long lock holder (#686).
+
+### The deploy's own lane (14 November 2026)
+
+`jobs/deploy-tracker.sh` says `# mini_run: own-lane deploy`: it publishes no
+store, so it runs in `~/runner/lane-deploy` under `locks/state-deploy`
+(tools/mini_run.sh step 0a), neither waiting for the writers nor making them
+wait for its 10 to 50 minutes. It commits its pages with the same
+pull-rebase-push, `-X ours` so that a page a writer committed meanwhile keeps
+the writer's copy; `data/raw.json` keeps its own per-folder merge driver.
+Its first run clones the repo, starts its raw archive as an APFS clone of
+the writers' copy (no extra disk until files differ) and pulls the store's
+shards (about 3.5 GB on disk). `MINI_OWN_LANE=0` puts it back in the
+writers' lane.
+
+- A save that never happens loses nothing: the queues wait in the staging
+  folder for the next save. A queue whose tool fails three times moves to
+  `failed/`; applied ones to `done/<day>/`, pruned after 30 days.
+- The judge clone keeps its own copy of the store (about 2.5 GB on disk) and
+  its own shard cache; its first pull downloads every shard once.
+- Start judges with `launchctl kickstart`, as before (SSH cannot read the
+  keychain). `MINI_JUDGE_SPLIT=0` in the environment runs a job the old way,
+  all under the writers' lock.
+- `JUDGE_SCORE_TIMEOUT` can now be longer than the old clock without holding
+  anyone up, for example 10800 for the stance pass.
+
+Tests: `tests/test_judge_stage.py`.
+
+## Collectors work outside the lock (14 November 2026)
+
+Chris: "Can we start running jobs simultaneously now. Go through existing
+jobs and start doing just that", then "let's focus on the longer term one".
+Every job that writes the store held the writers' lock from its first request
+to its publish, because it wrote into the one store and then published it: two
+at once would each publish their own copy, and the later one would discard
+the earlier one's work. That morning a single Brazil speeches step (2019)
+held the lock from 06:21 to about 10:15 with the edition publish, the vote
+briefs and two weeklies queued behind it.
+
+A job marked `# mini_run: collect-outside-lock` now runs in two phases
+(tools/mini_run.sh step 0c, tools/collect_stage.py, src/store_delta.py), the
+same shape as the judges above:
+
+1. **Collect**, outside the writers' lock, in a lane of its own:
+   `~/runner/lane-collect-N` (`MINI_COLLECT_LANES`, default 2) for scheduled
+   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 4) for
+   `*-backfill` jobs, so a scheduled job never waits behind a four-hour
+   backfill. Each lane is its own clone and lock; the least busy lane is
+   taken. The published store is pulled there as a copy and
+   `collect_stage.py begin` turns on change capture: triggers on every table
+   note each key the job touches. The job then runs exactly as before; its
+   `db_state.py --push` and `raw_state.py --push` see `COLLECT_PHASE=collect`
+   and only stamp the heartbeat. Afterwards `collect_stage.py stage` keeps
+   what it did in `~/runner/collect-stage/<job>/<id>.*`: the store's net
+   change (`.db`, only the rows touched), the raw files it wrote (`.raw/`,
+   APFS clones) and the repo files it wrote (`.files/`, under `data/` and its
+   `# mini_run: commit` folders). Nothing is committed or published from a
+   lane, and `db_state.py --push` refuses to publish a store with capture on.
+2. **Save**, under the writers' lock, clock `COLLECT_SAVE_TIMEOUT` (2700 s):
+   the latest store is pulled and `tools/collect_save.sh` runs in place of
+   the job: it merges every finished stage into that store (one transaction
+   per stage), puts the raw and repo files in place, publishes the raw
+   archive and then the store, and the wrapper commits as for any job.
+   Minutes under the lock, not hours.
+   A save's ticket reads `<job> (save)` and goes ahead of every other
+   waiter (judges' saves too), and a backfill holding the lock yields to it:
+   on its first run ni-weekly's save queued behind ten whole jobs.
+
+How the merge treats a table (src/store_delta.py):
+
+- **Keyed** (a primary key): the job's final row replaces the row with the
+  same key, and a key the job deleted is deleted. Rows it did not touch are
+  not touched, so another writer's rows survive. This is what running the job
+  after that writer would have done.
+- **Vote tables stored as numbers** (src/vote_intern.py) merge as text
+  through the latest store's own view, so new strings are numbered by its
+  dictionary, never the copy's.
+- **No key**: rows the job added are appended; a row it changed or deleted is
+  found by its old values and removed first.
+- **A table the job rebuilt** (dropped and re-created) replaces the latest
+  store's whole. **A new table** is created with its rows. **A table the job
+  dropped is kept**: a merge never deletes records the job did not delete.
+- A column the job added is added; a column the latest store gained
+  meanwhile keeps its values.
+- **Refused** (`Conflict`): a table whose id is the store's own number
+  (an `INTEGER PRIMARY KEY` beside another UNIQUE key) where the latest store
+  gave the same id to another row, or any error in the merge. That stage's
+  store change waits in `conflict/` (its raw and repo files still go in, so a
+  brief it sent is recorded as sent), the rest is published, and the job is
+  queued again the old way (`MINI_COLLECT=0`), under the lock.
+
+Safety:
+
+- A save that never happens loses nothing: the stage waits for the next
+  save. A stage is merged at most once (its id goes in the store's
+  `_delta_applied` table), so a save that merged but did not publish simply
+  runs again on a fresh pull. A stage without its `.json` was never finished
+  and is never applied. Saved stages move to `done/<day>/` (record only),
+  pruned after 14 days.
+- One pace per host across every job (src/http.py `shared_gap`, folder
+  `~/runner/hostpace`): two jobs reading one parliament keep the host's gap
+  between them, as one job would.
+- Disk: each collect run starts its lane's raw archive and shard cache as
+  fresh APFS clones of the writers' copies, its store too (kept only if it is
+  the published one, else pulled: 2.7 GB real), and, once the work is
+  staged, clears all three: an idle lane
+  is only its git clone (about 0.6 GB). The first trial (14 November 2026)
+  kept them between runs and two lanes cost 16 GB. With less than
+  `MINI_COLLECT_MIN_FREE_GB` (default 15) free, a job collects the old way.
+- A backfill in its lane does not yield (it holds no lock anyone waits for);
+  its save is minutes.
+- `MINI_COLLECT=0` in the environment runs a job the old way, all under the
+  writers' lock.
+
+Marked first (14 November 2026): `history-backfill` and `ni-weekly`. Second
+trial that evening: ni-weekly collected in its lane for 30 minutes, its save
+ticket went first, and the save held the writers' lock for 4 minutes. Then
+(Chris, "Yes start building both now") every country weekly and backfill
+that can: the weeklies of at au be bo ca ch cl co de do ec es eu fr hn hr hu
+ie it nl pa pe pl prov pt sd sk sp sv uy, and amendtext- ca- ca-questions-
+co-gaceta- govuk- hu-karzat- latam-courts- pb- prov- questions-term-
+si-steps- sk-docs- sk-positions- uk-fill-backfill. Check with
+
+    grep -h "collect phase\|save:\|clone\|cleared" ~/runner/logs/*.log | tail -60
+    ls ~/runner/collect-stage/*/ ~/runner/collect-stage/*/conflict 2>/dev/null
+
+Not marked (tests/test_collect_marks.py holds it):
+
+- jobs with a GitHub half that publishes the store while the Mini "holds the
+  lock" (ar-, br-, us-, gt-weekly, mx-*: tools/github_half.sh, `gh run`), and
+  any job that pulls the store mid-run;
+- the edition publishers (monday-publish, edition-publish, sunday-pull), the
+  chains and their members (evening-chain, overnight-watch, the division
+  watches, vote-briefs-daily, day-sweep), un-weekday;
+- the judges (step 0b), the deploy (own lane), read-only and no-store jobs;
+- table rebuilders and bulk rewrites (store-compact, votes-intern,
+  retag-backfill).
+
+A lane's store starts as an APFS clone of the last published store, so a
+running lane costs the pages its job changes, not 2.7 GB. Since the second
+round (14 November 2026, Chris: "Build all of this") that copy is
+`~/runner/cache/store-published/`: the writers' clone refreshes it (an APFS
+clone, seconds) after every pull and every publish, when nothing has written
+the store since, and every lane, judge and read-only clone starts from it,
+so none of them depends on the writers' copy being untouched at that moment.
+A clone whose copy no longer matches the published record pulls as before.
+
+**One copy of a backfill.** A `*-backfill` asked for again with the same
+settings (job_key) while a copy is queued or running, in a lane or under the
+writers' lock, steps aside at once (`already queued or running with the same
+settings (pid N)`). A save never steps aside.
+
+**Four backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
+backfill does not wait behind the nightly history drain. Two until 22
+November 2026: on 19 November the nightly history drain (lane 1) and the
+Brazil speeches drain (lane 2) each held a lane for over three hours, and
+us-states-ar-backfill and gt-diario-backfill queued behind them and gave up
+at `LOCK_WAIT` (2 h) with nothing collected. A lane wait now names the lane
+and when its holder took it (`holder: history-backfill (lane backfill-1,
+since 19-20:58Z)`). An idle lane costs only its git clone.
+
+**Waiting for a backfill lane (22 November 2026).** The same night each
+failed job's save phase sent a second DM (`save: nothing staged`). Now also:
+
+- a backfill's collect phase waits up to `MINI_BACKFILL_LANE_WAIT` (default
+  21600 s, six hours) for a lane, since it holds up no one while it waits;
+- a collect waiter moves to another lane of its pool as soon as that lane
+  has no live holder and no live queue (`lane backfill-1 is busy and lane
+  backfill-2 is free: moving there`), instead of waiting out the lane it
+  picked on arrival;
+- a collect phase that failed (exit 1, its own DM already sent) with nothing
+  staged runs no save phase, so one failure is one DM;
+- every failure DM quotes the failure's reason, so a lock failure names the
+  holder and the queue (`waited 7204s; ahead of us when we gave up: none;
+  holder: history-backfill`).
+
+Tests: `tests/test_store_delta.py`, `tests/test_collect_stage.py`,
+`tests/test_host_pace.py`, `tests/test_collect_marks.py`,
+`tests/test_mini_run_snapshot.py`, `tests/test_mini_run_lock.py`.
+
+## Backfill "more to do" is not a failure (14 November 2026)
+
+The history backfill exited 3 (gaps) whenever a period ran out of clock:
+Brazil's speeches, 17 periods left, sent four failure alerts on 14
+November. A period stopped by a clock (the collector's own budget, or the
+history backfill stopping it at `HB_MINUTES`) is now recorded `partial` and
+redone next run, and the run exits 0. Exit 3 still means a collector failed,
+recorded gaps or a host refused us. Test:
+`tests/test_history_backfill.py::test_more_to_do_is_not_a_gap`.
+
+## Disk (14 November 2026)
+
+Free disk fell from 27 GB to 8 GB in an afternoon and nothing said so.
+
+- The 07:30 health DM has a line `Mini disk: N GB free of M GB`, with a
+  warning under 20 GB.
+- Every job starts `tools/disk_check.py --alert` in the background: under
+  `DISK_WARN_GB` (20) free it DMs the free space and the largest folders
+  under `~/runner` plus `~/.cache` and `~/Library/Caches` (du counts an APFS
+  clone in full), at most once in six hours (`DISK_ALERT_EVERY_H`; stamp
+  `~/runner/locks/disk-alerted`). Log: `~/runner/logs/disk-check.log`.
+  `DISK_CHECK=0` turns it off.
+- It deletes nothing. Safe to clear, by hand: an idle lane
+  (`~/runner/lane-*`, recreated on its next run), `~/runner/collect-stage/*/done`,
+  `~/runner/cache/store-kept`, pip and uv caches. Never the writers' clone
+  `~/runner/parl-monitor` or a stage that is not under `done/`.
+- Below 15 GB (`MINI_COLLECT_MIN_FREE_GB`) jobs collect the old way, under
+  the writers' lock.
+
+Test: `tests/test_disk_check.py`.
+
+
 ## Backfills run on the Mini (9 October 2026)
 
 Dispatching a backfill to GitHub cost 2,604 Actions minutes in one week
@@ -797,6 +1161,12 @@ with the end of its output. Nothing caps the clock here, but give
 
     # also: CA_BACKFILL=true, CA_ROLLCALL_SESSIONS, CA_GAZETTE_SINCE (+CA_GAZETTE_FORGET),
     # CA_FEDERAL_BACKFILL="senate|committees|courts", CA_REFRESH_MEMBERS=true, CA_RETAG=true
+
+    # Canada before 2010 from Zenodo record 21502545 (31 October 2026): the
+    # survey downloads 8.7 GB once to ~/runner/cache/zenodo and publishes a
+    # file list and samples under data/raw/ca-zenodo/; no store writes yet.
+    cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh ca-zenodo-backfill \
+      >> ~/runner/logs/ca-zenodo-backfill.log 2>&1 &
 
     # After a taxonomy change: UK, devolved and EU rows (the trust check needs
     # the commit of the PREVIOUS taxonomy), then Canada's.
@@ -823,6 +1193,21 @@ with the end of its output. Nothing caps the clock here, but give
     cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh sk-docs-backfill \
       >> ~/runner/logs/sk-docs-backfill.log 2>&1 &
 
+    # Slovakia, 16 November 2026: the 9th term's speeches December 2024 to
+    # January 2026 from the Hugging Face dataset PiotrSty/nrsr-steno-slovak
+    # (a one-off; downloads 230 MB once into ~/runner/cache/sk-steno/ and
+    # pyarrow into ~/runner/pylib/sk-steno/). Dry run first (SK_STENO_DRY=1),
+    # then the same without it.
+    cd ~ && SK_STENO_DRY=1 nohup ~/runner/parl-monitor/tools/mini_run.sh sk-steno-backfill \
+      >> ~/runner/logs/sk-steno-backfill.log 2>&1 &
+
+    # Slovakia: the 9th term's speeches from Parlament SR's export endpoint
+    # (a one-off, 17 November 2026; SK_EXPORT_FROM/SK_EXPORT_TO for a period,
+    # SK_EXPORT_DRY=1 to count only). A run the budget stops names the day to
+    # resume from (SK_EXPORT_FROM=<that day>).
+    cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh sk-export-backfill \
+      >> ~/runner/logs/sk-export-backfill.log 2>&1 &
+
     # Slovakia, P7: every member's position on the term's 4,606 votes (the
     # weekly reads about 440 a week); vote pages only, as long as JOB_TIMEOUT
     # leaves after the publish; rerun until it says no vote is owed.
@@ -830,6 +1215,13 @@ with the end of its output. Nothing caps the clock here, but give
     # the raw archive (after a taxonomy-sk change; about a minute, no fetching).
     cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh \
       sk-positions-backfill >> ~/runner/logs/sk-positions-backfill.log 2>&1 &
+    # Since 20 October 2026 the vote pages are closed to programs. To fill the
+    # votes still owed from the public mirror (github.com/zltastopa/nrsr-dochadzka,
+    # to 20 October; Chris's call, it declares no licence; about a minute):
+    #   cd ~ && SK_POSITIONS_MIRROR=true JOB_TIMEOUT=3600 nohup \
+    #     ~/runner/parl-monitor/tools/mini_run.sh sk-positions-backfill \
+    #     >> ~/runner/logs/sk-positions-backfill.log 2>&1 &
+    # docs/slovakia-scope.md, "Positions after the vote pages closed".
     # www.nrsr.sk is ~2.7 s a vote in the small hours and ~19 s in the evening
     # (353 votes in 6,818 s from 22:56 London, 13 October). So on 14 October
     # two ONE-OFF launchd jobs were installed on the Mini (not in ops/launchd):
@@ -850,6 +1242,19 @@ with the end of its output. Nothing caps the clock here, but give
     cd ~ && ONE_OFF=nb-56-4 MINUTES=60 JOB_TIMEOUT=4800 \
       nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
       >> ~/runner/logs/prov-backfill.log 2>&1 &
+
+    # New Brunswick Hansard 2009-2016 from the Legislative Library's emailed
+    # PDFs (16 November 2026; see "New Brunswick Hansard from the Library"
+    # below). About 30 minutes for the 412 days; days read cleanly are skipped.
+    cd ~ && ONE_OFF=nb-library MINUTES=60 JOB_TIMEOUT=4800 \
+      nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+      >> ~/runner/logs/prov-backfill.log 2>&1 &
+
+    # Guatemala's Diario de Sesiones from the Congreso's emailed PDFs (19
+    # November 2026; see "Guatemala's Diario de Sesiones" below). A few minutes
+    # for the 43 sessions; sessions read cleanly are skipped.
+    cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh gt-diario-backfill \
+      >> ~/runner/logs/gt-diario-backfill.log 2>&1 &
 
     # The puberty blocker vote audit's backfills (13 October 2026, PR #192),
     # ONE AT A TIME: ONE_OFF= us-118 | au-46 | au-47 | nl-2021 | fr-senat |
@@ -882,6 +1287,55 @@ and Austria's weekly gave up after 7,200 s.
 The scoping probes (`*-probe.yml`, `probe-hosts.yml`) stay on GitHub: they
 exist to ask whether a site answers GitHub's runners, which only a runner
 can answer. They are one-off; delete each once its collector is built.
+
+### New Brunswick Hansard from the Library (16 November 2026)
+
+legnb.ca publishes Hansard from session 58-3 (November 2016) on. The
+Legislative Library emailed everything before that, 17 November 2009 (56-4)
+to 2 November 2016 (58-2), as PDFs: 42 emails numbered #1 to #43 (#30 never
+arrived), 412 sitting days, about 180 MB. Every session's sitting numbers run
+without a break except 57-2 sitting 26 (11 April 2012), asked for again.
+
+The PDFs live on the SSD in `~/runner/nb-library-hansard` (a top-level
+`~/runner` folder symlinked to `/Volumes/M6 Mini SSD/runner`), never in
+`data/raw` (30-day retention) and never in the repo. `ONE_OFF=nb-library`
+runs `tools/nb_library_hansard.py --dir ~/runner/nb-library-hansard`
+(`NB_LIBRARY_DIR` to point elsewhere), then New Brunswick's 5CA sheets. Days
+are keyed as the weekly keys them (`nb-<legislature>-<session>-<date>`), so a
+day is never stored twice; a later email's PDFs are added by copying them in
+and running it again. The reader (`src/ingest/prov_nb_library.py`) keeps
+each turn in the language it was spoken: 15,372 of the 71,375 turns are
+French, stored as `fr` and matched against the French layer. On the full
+set 63,562 of the 63,600 member turns (99.9%) resolve to a member.
+
+### Guatemala's Diario de Sesiones (19 November 2026)
+
+congreso.gob.gt's robots.txt disallows `*.pdf`, and the Diario de Sesiones
+(the plenary's verbatim record) is published only as PDF. The Congreso's
+Unidad de Acceso a la Información Pública answered information request
+727-2026 (Resolución 756-2026, 18 November 2026) with 68 SharePoint links to
+"Diario Final" PDFs, February 2024 to September 2026. The cloud proxy refuses
+SharePoint, so they were downloaded on the Mini on 19 November: 59 PDFs,
+about 67 MB, 43 distinct sessions (a session that passed several decrees was
+sent once per decree, byte for byte the same file). The 9 links to the
+unit's own Documents folder answer with a sign-in page and are not
+downloaded: so_46 and so_48 of November 2025, and so_33, so_42, so_45, so_47
+and ss_04 of 2026; they need fresh share links from the Congreso.
+
+The PDFs live on the SSD in `~/runner/gt-diarios` (a top-level `~/runner`
+folder symlinked to `/Volumes/M6 Mini SSD/runner/gt-diarios`; `links.tsv`
+and `results.tsv` beside them), never in `data/raw` and never in the repo.
+`jobs/gt-diario-backfill.sh` runs `tools/gt_chamber.py --dir
+~/runner/gt-diarios` (`GT_DIARIO_DIR` to point elsewhere) into `gt_speeches`
+and `gt_record_reads` (the shared chamber layer, `src/chamber_store.py`), then
+publishes the store. Its heartbeat is "Guatemala Diario backfill"
+(`ON_DEMAND`). A session is keyed by its file name
+(`gt/diario/so-44-2025-11-11`), so a copy is read once and a later batch is
+added by copying the PDFs in and running the job again. The Diario prints
+each vote's tally only, never the positions (they stay those
+`tools/gt_rollcalls.py` reads), but it prints the text voted on: each vote
+goes to `gt_diario_votes`, linked to `gt_divisions` by order and tallies
+(docs/guatemala-scope.md).
 
 ### New Brunswick 56-4 (13 October 2026, branch `nb-56-4-gaps`)
 
@@ -966,8 +1420,13 @@ clips, new countries"). It reads the store read-only and writes only into
 - **The footage bundle is not installed** (checked over SSH, 11 October 2026: neither
   `/usr/bin/python3` nor `~/runner/venv` imports `faster_whisper`, and there is no
   `ffmpeg`). Step 3 of `tools/macmini_setup.sh` installs it (`pip install --user
-  imageio-ffmpeg yt-dlp faster-whisper`); the UK's `social_cut.py` and `speech_cut.py`
-  need the same. Run it from a session on the Mini, not over SSH by an agent.
+  imageio-ffmpeg yt-dlp faster-whisper==1.2.1 av==18.1.0`); the UK's `social_cut.py` and
+  `speech_cut.py` need the same. Run it from a session on the Mini, not over SSH by an agent.
+- **av is pinned to 18.1.0.** av 19 removed `open(metadata_errors=...)`, which
+  faster-whisper 1.2.1's `decode_audio` still passes, so every `[align]` probe printed
+  "probe failed: open() got an unexpected keyword argument 'metadata_errors'" and nothing
+  was cut (17 November 2026, Immigration and Asylum Bill pack). Don't upgrade av until a
+  faster-whisper release drops that argument; step 3's import check fails on av 19+.
 - **The multilingual Whisper model** (`small`, about 480 MB) is fetched by faster-whisper
   the first time a cut runs (the UK uses the English-only `small.en`). Run the first cut by
   hand so the download is seen.
@@ -1039,3 +1498,324 @@ After the GOV.UK collector began reading every department and each publication's
 - **Cost:** about 3,000 Content API reads for 30 days, four at a time, 15 to 20 minutes. Keep it out of the overnight country-weekly window (about 00:00 to 05:00 UTC).
 - **Heartbeat name:** "GOV.UK backfill" (`tools/coverage.py` ON_DEMAND), never the Sunday pull's.
 - **Rerunning is safe:** upserts; a text already read and unchanged is skipped (`govuk_text_reads`).
+
+## Stall watch: a run that never ends is DMed (20 October 2026, branch `stall-alert`)
+
+`tools/mini_run.sh` DMs only when it reaches a `FAILED at` line. A run that never reaches that line or its `done` line says nothing at all. Examples: a wrapper killed by a reboot, a `git fetch` or store pull hanging on the Mini's Wi-Fi, or a job whose python child outlives the perl alarm and keeps the `tee` pipe open. While that run holds the lock, every later job queues behind it, and for three hours its `MINI_RUN_` marker makes the GitHub backup skip the slot.
+
+- **What it catches** (`tools/stall_check.py`):
+  - any job whose latest run has a start line but no `done` or `FAILED` line once it is past `JOB_TIMEOUT` + 30 minutes. The time counts from the start line. A run that logged "queued for the lock" also gets `LOCK_WAIT`, because it may wait that long and then fails loudly. The lock holder's time counts from when it took the lock.
+  - any job holding `~/runner/locks/state` past `JOB_TIMEOUT` + 30 minutes. The start time is the pid file's mtime. This is caught whatever the logs say.
+- **Timeouts:** `JOB_TIMEOUT` comes from each job's plist in `ops/launchd`, or 3600 if the plist sets none. A job with no plist is a hand-run backfill or one-off, and its `JOB_TIMEOUT` is recorded nowhere, so it gets four hours. The margin is `STALL_MARGIN` (seconds). Each line also says whether the process is still alive (hung) or gone (died without a word).
+- **Where it runs:**
+  - `tools/stall_watch.sh` runs at :20 and :50 every hour from its own plist. It deliberately bypasses `mini_run.sh`, so it never queues for the lock it watches. It reads logs and the lock and writes nothing but `~/runner/stall-watch.json`, which is outside the clone. It DMs Chris once per stalled run, and again every six hours while the stall lasts, through `tools/alert_failure.send`.
+  - The daily health summary lists stalled runs first under "Stalled Mini runs".
+- **Replay:** `python3 tools/stall_check.py --logs <copy of ~/runner/logs> --now 2026-10-18T21:00:00Z` reads the logs as they stood at that time. Over 11 to 20 October it finds no stalls. Every run in that window ended with `done` or `FAILED`, including de-weekly on 18 October, which failed at "update clone" behind the stranded fr-weekly files and DMed.
+- **Install on the Mini** (after the merge, once the runner clone has pulled main): `cp ops/launchd/net.citizengo.parlmonitor.stall-watch.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.stall-watch.plist`. Its output goes to `~/runner/logs/stall-watch.log`, one line per look.
+
+## Member photos for the member cards (22 October 2026, branch `member-photos`)
+
+Chris: "Build the same member cards for every country." The card shows each member's official portrait, as the UK card does, but nothing is hotlinked: `src/member_photos.py` downloads each sitting member's photo once, shrinks it to a 120 px JPEG and keeps it in the raw archive; the deploy packs one file per country.
+
+| Job | Mini (launchd, London time) | GitHub backup (UTC) | Gate |
+|---|---|---|---|
+| `member-photos` | Tuesdays 14:10 (`ops/launchd/net.citizengo.parlmonitor.member-photos.plist`, `JOB_TIMEOUT` 3600) | Tuesdays 13:10 (`.github/workflows/member-photos.yml`) | `MINI_LAST_MEMBER_PHOTOS` |
+
+- **What it runs:** `jobs/member-photos.sh` (one script, two callers): `tools/raw_state.py --pull`, `tools/member_photos.py fetch --budget-seconds` (what `tools/collector_budget.sh` leaves, at most 35 minutes; every country side by side, each on its own hosts' throttle and Crawl-delay), then `tools/raw_state.py --push`. Exit 3 from the fetch (members left for next week, a refusal) is a `[gap]` line and the run is still published.
+- **What it writes:** thumbnails under `data/raw/member-photos/<cc>/` (published as one `raw-member-photos.tar` asset), and the manifests `data/member-photos/<cc>.json`, committed with `data/` by `mini_run.sh`. It reads the store and never writes it (no `db_state.py --push`).
+- **Only what is due:** new sitting members, a source index naming a different portrait, photos older than 180 days, members without a photo last checked over 30 days ago, and any manifest row whose thumbnail is missing locally. A first read of every country took 30 minutes from the laptop on 22 October 2026 (4,634 photos), so the archive fills in one or two Tuesdays (at most 400 a country a run); after that a run takes minutes.
+- **The deploy** (`jobs/deploy-tracker.sh`, "the member photos packed"; on the Mini since 22 October 2026) writes `partner_site/member-photos/<cc>.json` and `partner_site/photo-credits.html` after pulling the raw archive (both gitignored), and prints the deploy's size line.
+- **Held, never asked:** the routes with a `hold` in `src/member_photos.ROUTES`, and the hosts in `HELD_HOSTS` (ourcommons.ca, noscommunes.ca, parl.ca, senato.it, aph.gov.au) on any machine; the hcdn.gob.ar hosts except from the Mini's scheduled run.
+- **Install on the Mini** (after the merge, once the runner clone has pulled main): `cp ops/launchd/net.citizengo.parlmonitor.member-photos.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.member-photos.plist`.
+
+## The history backfill to 2010, by hand, a country and a kind at a time (23 October 2026)
+
+Chris, 23 October 2026: "Can we backfill everyone back to 2010?" ... "I mean votes and everything we record". One framework for every country and kind: `tools/history_backfill.py` (`src/history_backfill.py`, the plans in `src/history_plans.py`), run on the Mini through `jobs/history-backfill.sh`. No plist, no workflow: Claude or Chris starts it, repeatedly, until `--status` says nothing is left.
+
+    cd ~ && HB_COUNTRY=pl HB_KIND=votes JOB_TIMEOUT=15600 nohup \
+      ~/runner/parl-monitor/tools/mini_run.sh history-backfill \
+      >> ~/runner/logs/history-backfill.log 2>&1 &
+
+- **What it runs:** the country's existing collector, one period at a time (a term, a legislature, a session, a year), newest first, with the argument that selects that period (`pl_rollcalls.py --term 8`, `ie_rollcalls.py --dail 32 --seanad 25 --since ...`). The collector's own storage rule stands: only items on our ground where the weekly applies it, every division and the roster where the weekly keeps them.
+- **Resumable:** `history_backfill_progress` (a row per country, kind and period). A period is done only when its collector exited 0 and did not say it stopped early ("time budget ... reached", "next run"); every later run skips it. The last line of a run names the periods left.
+- **Pacing** (`src/http.Pacing`, set for the collector by environment): 2 s between requests to one host at least; 5 s or more for a host that refused us before (the Bundestag, the Italian Senate) or whose terms say so (abgeordnetenwatch, Crawl-delays); never the Canadian House's hosts or aph.gov.au; at most `--host-cap` (6,000) requests to one host in a run; a 429's Retry-After honoured and retried once; the breaker closes a host at its first or second refusal and the run stops there. One subprocess at a time.
+- **What is left, what it costs, what we hold:** `python3 tools/history_backfill.py --status`, `--estimate` (requests, hours at the pace, runs of 240 minutes, days at one a day) and `--inventory` (the store's earliest date and rows per country and kind beside the plan's "source offers from").
+- **Heartbeat name:** "History backfill" (`tools/coverage.py` ON_DEMAND), never a weekly's.
+- **Written questions and answers** (part b): the collectors store the questions on our ground, as the weeklies do, and the country's answer reader (`tools/pq_answers.py`) runs after the periods in the time left, newest first. The Netherlands and Brazil read a year at a time through `src/chamber_store`'s new `--until` (a past period's end; such a run leaves the weekly step's heartbeat alone). `--estimate` lists the countries that need code first (France, Poland, Italy, Portugal, Belgium, Croatia, Hungary, Slovakia, EU, Spain, Switzerland, Peru: each collector hard-codes its current term).
+
+- **Repairs queued in the plan (29 October 2026).** Australia's votes periods are now `<parl>-<chamber>-r2`: the first pass ran with `--no-members` and stored every 42nd-45th division without the votes of members gone before 2019 (4,822 divisions); r2 pulls every office spell and `--refill` re-reads only the short days. Belgium's `legislature-<N>-names` periods pull each legislature's member list (for `be_member_terms`) and run `be_rollcalls.py --reresolve`, which ties the 25,155 stored votes no member matched, offline. Run them as any period: `HB_COUNTRY=au HB_KIND=votes` and `HB_COUNTRY=be HB_KIND=votes`.
+
+- **Belgium drains nightly (30 October 2026, Chris: "build all three as a PR").** Every sitting of the 52nd-55th legislatures was stored by the first runs; what is left is about 12,200 dossier pages on www.lachambre.be (5 s Crawl-delay; 100 a legislature a run, because the Chamber reset our connections after about 520 requests in 46 minutes on 9 October). Before, a period that stopped at that cap ended the whole run with nearly four hours unused, so each run did one legislature and the names periods never came up. Now: the names periods run first; the plan's `drain_cap` (450) lets the run go on to the next legislature after a capped one, and is the most requests to one host the run sends (a cap reached is a stop, not a refusal: exit 0); `be_rollcalls.py` asks nothing a closed legislature cannot change (no re-read of its last sittings, no recent-documents page, its dossier index once stored; `--reindex` reads it again). About 412 requests and 35 minutes a night. The slot: `ops/launchd/net.citizengo.parlmonitor.be-history-drain.plist`, 02:15 London Sunday to Friday, `HB_SKIP_WHEN_DONE=1` (`tools/history_backfill.py --left` exits 4 when nothing is left: no pull, no publish). Install after merge: `cp ~/runner/parl-monitor/ops/launchd/net.citizengo.parlmonitor.be-history-drain.plist ~/Library/LaunchAgents/` then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.be-history-drain.plist`. When the log says "nothing left for be votes", bootout and delete it. **Done 13 November 2026**: the log said "nothing left for be votes" every night, so the plist is removed from ops/launchd and booted out on the Mini; `jobs/history-backfill.sh` stays for on-demand runs.
+
+## EU same-day second pass (25 October 2026)
+
+Chris: "Add a same-day second pass for the EU". `jobs/eu-second-pass.sh` runs Saturdays 17:00 London (`ops/launchd/net.citizengo.parlmonitor.eu-second-pass.plist`, time limit 45 minutes), six hours after the EU weekly. It reads that morning's `logs/eu-weekly.last` and does nothing unless the run was refused or failed a read (RobotsRefused / "host skipped this run", HTTP 429 or 5xx, "fetch failed after", a member-intel gap). Then it re-runs the three EU reads a refusal can empty (amendment texts, Commission answers, member intel), re-renders the MEP profiles and publishes the store; no edition, DM or vote briefs. Why: on 24 October data.europarl.europa.eu answered its robots.txt with 429, so 527 amendment texts went unread, and the declarations API's 500s took the intergroups down (#477). Within a run nothing is retried; this asks once more, hours later. No GitHub workflow; listed in `tools/coverage.py` ON_DEMAND (a quiet Saturday publishes nothing). Install on the Mini after merge: `cp ops/launchd/net.citizengo.parlmonitor.eu-second-pass.plist ~/Library/LaunchAgents/` then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.eu-second-pass.plist`.
+
+## Country biographies, monthly and by hand (9 November 2026, branch `claude/project-thread-2x31tx`)
+
+    ~/runner/parl-monitor/tools/mini_run.sh country-bios
+
+- **What it does:** `jobs/country-bios.sh` runs `tools/fetch_bios.py --countries`: each country edition's members matched to one Wikidata item (`src/country_bios.py`: the member-photo chambers' own matching, Canada's House by riding, and for the other countries the holders of the country's legislative positions by name, only where one item and one member fit), then born, educated at, occupations and the lead of the member's Wikipedia article (English, else the country's own language). Kept in `data/bios-countries.json`, committed by `mini_run.sh` with `data/`; the Biography tab of `/<edition>/politicians/...` shows it at the next deploy.
+- **Narrower runs:** `BIOS_ONLY=pl,fr` (country codes), `BIOS_LIMIT=20` (Wikipedia summaries this run).
+- **Monthly:** the 5th, 15:00 London (`ops/launchd/net.citizengo.parlmonitor.country-bios.plist`, time limit 2 hours). Install on the Mini after merge: `cp ops/launchd/net.citizengo.parlmonitor.country-bios.plist ~/Library/LaunchAgents/` then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.country-bios.plist`. The site shows a run's result at the next deploy (the Monday publish).
+- **No workflow, no heartbeat:** it reads the store and never writes it. A member's entry is only ever replaced, so a country or chamber whose pull fails keeps last run's entries (`[gap] bios` lines say which).
+
+## Vote tables stored as numbers, once by hand (12 November 2026, branch `claude/project-thread-2rdixy`)
+
+Chris's efficiency list, item 5. `src/vote_intern.py` stores a vote table as
+integers pointing into one dictionary of the country's strings
+(`<table>_n` and `<cc>_vote_keys`), and keeps the old name as a VIEW with the
+old columns, so readers are untouched; INSTEAD OF triggers let the writers'
+INSERT / INSERT OR REPLACE / DELETE work as before (an UPDATE fails loudly).
+Italy's `it_votes` first. Measured on the 11 November store: it_votes plus its
+member index 286 MB -> 110 MB, the "it" shard 22 MB compressed; the
+conversion takes about 50 s. A full read of the view is slower (12 s against
+3 s for 3.9 million rows); lookups by vote or member are as fast as before.
+Publish row checks count the number table, not the view.
+
+- **`jobs/votes-intern.sh`, run once by hand, not scheduled:**
+  `tools/votes_intern.py --dry-run`, then `tools/votes_intern.py` (one
+  transaction per table, every row read back through the view and compared by
+  sha256 in key order, then VACUUM), then `db_state.py --push`. Heartbeat
+  "Votes intern" (`tools/coverage.py` ON_DEMAND). Idempotent.
+
+      cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh votes-intern \
+        >> ~/runner/logs/votes-intern.log 2>&1 &
+
+- A store built from scratch is already in the new form (`src/it_store.py`).
+  Shards carry the view and its triggers in the country's shard
+  (`tools/store_shards.py`); the MCP sync copies the view under its old name
+  and leaves the number table and dictionary out (`tools/mcp_sync.py`).
+
+## Efficiency round 3 (12 November 2026, Chris: "Do 1, 2, 4 and 5")
+
+- **Every big vote table stored as numbers** (`src/vote_intern.SPECS`):
+  it, br, pl, fr, be, au, es, ch, gt, us, cl, nl, eu, sp. Measured on a copy
+  of the 11 November store: 1,343 MB to 549 MB, 4 minutes, every row checked.
+  `prov_votes` stays a plain table (its writers UPDATE rows in place) and
+  `sk_votes` already holds integers. Writes go through the view's triggers:
+  about 3 s per 100,000 rows against 0.2 s. On the Mini, run
+  `jobs/votes-intern.sh` once more after this change: it converts every table
+  still in the old form and skips Italy.
+- **Read-only jobs run beside the writers** (`# mini_run: read-only`: health,
+  coverage, mcp-sync). They use their own clone, `~/runner/readonly`
+  (cloned on the first run), and their own lock and queue
+  (`locks/state-readonly`, `locks/queue-readonly`). They pull the published
+  store into that clone, about 3 GB of disk. Coverage commits its
+  `data/coverage-state.json` from there with the usual pull-rebase-push.
+- **The deploy times every step** (`t` in `jobs/deploy-tracker.sh`): each
+  line logs `[time] Ns <step>`, and the slowest ten are listed before the
+  upload and at the end.
+- **The French bulk zips are archived only when their content changed**
+  (`tools/fr_rollcalls.get_zip`, table `fr_bulk_seen`): the digest is over
+  each member's name, CRC and size, so a zip rebuilt nightly with the same
+  files is not archived again.
+
+
+## Backfills yield the lock (12 November 2026)
+
+Chris: "Do that fix now". A hand-run Nova Scotia backfill (MINUTES=240) held the writers' lock from 10:37 to 13:05, and the deploy and the Sunday pull queued behind it gave up after mini_run's two-hour wait.
+
+- **What yields:** any job named `*-backfill`. mini_run exports `MINI_YIELD_QUEUE` (the writers' queue). Every `src/drain.py` Budget then counts as spent once a job that is **not** a backfill waits there. The check runs every 30 s, and each budget check in a collector sees it. Shell loops can ask too: `python3 tools/mini_yield.py` exits 0 when the job should yield, and prov-backfill checks between days and between provinces.
+- **What happens:** the backfill stops as if its clock had run out, so the rest stays owed. It publishes what it read and exits. mini_run then (on any exit, a failed one too) starts it again in a session of its own, with the same environment, so it queues behind the waiting job (step 5c, `yielded to <job>; queued again`). A chain re-queues at most `MINI_YIELD_MAX` (8) times.
+- **To hold the lock** (a night run nobody waits on): `MINI_YIELD=0`.
+- A waiter script that re-runs a backfill itself (e.g. `~/runner/cache/*_waiter.sh`) is no longer needed for this, because the re-queue is automatic.
+
+## The deploy no longer pulls the UK feeds (12 November 2026)
+
+Chris: "Build 4". The first timed deploy (12 November, 42.5 min) showed:
+- the UK `--if-empty` pulls took 1,650 s (judgments 325, councils 226, calls for evidence 218, committees 193, seat results 173, EDMs 138, statements 125, ministers 104, SIs 99);
+- all the page building together took under 3 minutes.
+
+The pulls ran only because the Sunday pull had not stored those tables since 25 October. The deploy never publishes the store, so every deploy fetched them again and threw them away.
+
+- **Deploy:** `uk_pull` in jobs/deploy-tracker.sh skips those 11 pulls and says so. `DEPLOY_UK_PULLS=1` brings them back for one run. A page whose table is empty shows what the store holds.
+- **Filling the tables:** the Sunday pull, and once by hand `jobs/uk-fill-backfill.sh`. That job runs the Sunday pull's later steps (judgments, committees, councils, elections and SIs with `--if-empty`, then APPGs, interests, division rolls, petitions, GOV.UK and the statistics calendars) and publishes. It is a backfill by name, so it yields the lock.
+  `cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh uk-fill-backfill >> ~/runner/logs/uk-fill-backfill.log 2>&1 &`
+- **The hand Sunday pull of 12 November** stopped after 33 minutes because it ran with mini_run's default `JOB_TIMEOUT` of 3600. The plist gives 5400. When running it by hand, set `JOB_TIMEOUT=5400`.
+
+## More of the lanes: smaller saves, one git copy, chains and GitHub halves (14 November 2026)
+
+Chris: "Build all of this".
+
+- **A save exports only the shards it touched.** `tools/collect_stage.py save`
+  writes the tables the merge wrote to `<stage>/.tables`, and
+  `tools/collect_save.sh` hands it to `db_state.py --push` as `SAVE_TABLES`.
+  The save's store was just pulled as the published one, so only the shards
+  holding those tables, and `runs` (the heartbeat, and since this change the
+  merge's ledger `_delta_applied`), are exported; every other shard stands
+  as published. After the export, a table in an untouched shard whose row
+  count differs from the published record means something else wrote the
+  store, and every shard is exported after all (`a shard the save did not
+  touch changed`). Log line: `save: exporting N of 48 shards (...)`.
+- **One git copy.** Every other clone (lanes, judge, read-only, deploy)
+  borrows the writers' clone's git objects (`objects/info/alternates`;
+  mini_run step 2a) and keeps only what it fetched since. An existing clone
+  is converted once on its next run (`git objects now borrowed from the
+  writers' clone (N of its own)`); a new one is cloned with `--reference`.
+  **Never delete or re-clone `~/runner/parl-monitor` alone**: delete the
+  other clones with it (they re-clone on their next run). `MINI_SHARED_GIT=0`
+  turns it off for new runs.
+- **The evening chain and the overnight watch collect in a lane.** Their
+  members' publishes were already deferred to the chain's end; in a lane
+  they go to the save. The overnight watch reads no store: in its lane the
+  store copy is dropped, and its save publishes the raw archive and its
+  briefs, not the store.
+- **Argentina, Brazil and US weeklies collect in a lane, GitHub halves
+  included.** In a lane, `tools/github_half.sh` dispatches the half with
+  `stage_only=true`: GitHub collects on a copy with change capture on
+  (`collect_stage.py begin`, `COLLECT_PHASE=collect`), publishes and commits
+  nothing, and uploads its change as the artifact `half-stage` (kept 3
+  days). The lane downloads it into the job's stage folder, does not pull
+  the store, and carries on; the save merges both changes. Under the lock
+  (`MINI_COLLECT=0`) the half publishes as before.
+
+Tests: `tests/test_store_shards.py` (save exports), `tests/test_collect_stage.py`,
+`tests/test_mini_run_shared_git.py`, `tests/test_collect_marks.py`,
+`tests/test_github_half_stage.py`.
+
+## The runner on the external SSD (14 November 2026)
+
+Chris added a 1 TB SSD ("M6 Mini SSD", APFS, on a Satechi dock; about 1 GB/s
+writes) and chose to move all of `~/runner` to it: the internal disk had 15
+GB free, and APFS clones (lanes, the store copy, raw) only stay free within
+one volume, so the runner's data moves whole.
+
+**The layout (15 November 2026).** `~/runner` is a real folder on the
+internal disk. `~/runner/logs` is a real internal folder; every other entry
+(`parl-monitor`, `judge`, `locks`, `venv`, `env`, `cache`, `collect-stage`,
+the lanes, ...) is a symlink into `/Volumes/M6 Mini SSD/runner`, and the
+SSD's `logs` links back to the internal one. No plist, `~/runner/env` line or
+venv path changes. Two macOS privacy rules decide this shape, both learnt on
+15 November, when the move first made `~/runner` one link to the SSD:
+
+- **launchd opens each job's log itself, before bash starts, and macOS
+  refuses launchd an external volume.** With the logs on the SSD every slot
+  failed at once with `last exit code = 78: EX_CONFIG` ("Unable to open
+  stdout path ... Operation not permitted" in the system log) and wrote no
+  log line of its own. Hence logs stay internal.
+- **bash started by launchd needs Full Disk Access** to read the SSD. Without
+  it, its `ls`/`cat` of the lock queue come back empty (the errors go to
+  /dev/null), so every job waits in silence for its lock until LOCK_WAIT.
+  Granted once, at the Mini: System Settings > Privacy & Security > Full Disk
+  Access, +, Cmd-Shift-G: `/bin/bash`, `/bin/zsh`, `/usr/bin/perl`,
+  `/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14`. A
+  TCC refusal shows in `log show --last 30m --predicate 'subsystem ==
+  "com.apple.TCC"'` as `kTCCServiceSystemPolicyRemovableVolumes`.
+- A new top-level folder made in `~/runner` lands on the internal disk. So
+  `mini_run.sh` makes a new lane (judge, read-only, deploy, collect,
+  backfill) beside the writers' clone's target on the SSD and links it into
+  `~/runner` (15 November: `lane-deploy`, made before this, took 13 GB of
+  the internal disk). The deploy's pulled-store copy sits in its clone's
+  `.git`, beside the store. Anything else new goes on the SSD by hand
+  (`mkdir` there, `ln -s` into `~/runner`).
+- The lanes' disk floor (`MINI_COLLECT_MIN_FREE_GB`) and `tools/disk_check.py`
+  measure the volume of `~/runner/parl-monitor` (the SSD), not of `~/runner`.
+
+**Run the whole sequence as one script on the Mini** (`nohup`, log on the
+internal disk, `resume` in a trap), never step by step from another machine:
+on 14 November the pause took the last lock at 23:28, the Air driving it had
+slept, and every job failed at the lock until 07:33.
+
+The move, in a quiet slot (nothing in a lane), after Full Disk Access:
+
+    cd ~ && git -C ~/runner/parl-monitor fetch -q origin main
+    for f in mini_pause.sh move_runner_to_ssd.sh; do
+      git -C ~/runner/parl-monitor show origin/main:tools/$f > ~/$f; done
+    bash ~/mini_pause.sh pause 14400    # waits for running jobs; holds every lock
+    bash ~/move_runner_to_ssd.sh check
+    bash ~/move_runner_to_ssd.sh go     # copy, verify, keep ~/runner.internal, link
+    bash ~/mini_pause.sh resume
+    # at the Mini, once (launchd refuses this from Claude):
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.ssd-watch.plist
+
+- `tools/mini_pause.sh` holds every lock (writers', judge, read-only,
+  deploy, each lane) as it comes free, with a live `sleep` as the holder,
+  and never stops a running job. Jobs that start meanwhile queue and run on
+  `resume`; one that waits longer than its LOCK_WAIT (2 h) gives up with its
+  usual DM.
+- `move_runner_to_ssd.sh go` copies with `ditto`, leaving out the lanes and
+  the read-only clone (they rebuild on their next run, borrowing the
+  writers' git objects; the judge clone is copied, since two plists run its
+  own `mini_run.sh`), checks entry counts and the store's sha, makes the
+  lane folders on the SSD, renames `~/runner` to `~/runner.internal`
+  (nothing is deleted) and builds the internal `~/runner` of links above.
+  `back` switches to the internal copy again (the split folder is kept as
+  `~/runner.split-<time>`).
+- **The SSD watch** (`tools/ssd_watch.py`, plist `ssd-watch`): every ten
+  minutes, from `~/Library/Application Support/parl-monitor` on the internal
+  disk with its own copy of the DM token, it DMs when `~/runner` is not
+  reachable (dock unplugged, SSD not mounted after a restart: every job then
+  fails before it can say so), again every six hours, and once when it is
+  back. External APFS volumes mount at login: the Mini must log in after a
+  restart, as it already must for the launchd jobs.
+- Delete `~/runner.internal` only after a day of clean runs, with Chris's go.
+
+Tests: `tests/test_ssd_move.py`.
+
+## Secrets from Proton Pass (22 November 2026, branch `chore/mini-secrets-from-pass`)
+
+Chris: "Yes, as proposed". Proton Pass (the CitizenGO vault) is the source of truth for the
+Mini's secrets, as it already is on the laptop (`tools/secrets_from_pass.sh`). The jobs do not
+change: they still read `~/runner/parl-monitor/config/secrets.yaml`, `~/runner/env` and
+`config/google-service-account.json`. `tools/mini_secrets.sh` rebuilds all three from Pass at
+the start of every `tools/mini_run.sh` run, before `~/runner/env` is sourced. It runs only
+while the marker `~/runner/secrets-from-pass` exists.
+
+- **Templates (in the repo, no values):** `config/secrets.yaml.tpl` (shared with the laptop),
+  `config/runner-env.tpl` (the secret lines of `~/runner/env`, `NAME='{{ pass://... }}'`) and
+  `config/google-service-account.json.tpl`. The plain, non-secret lines of `~/runner/env`
+  (HC_* heartbeats, RUNNER_REF, IT_CAMERA_SOURCE, VERCEL_ORG_ID, PASS_PAT_EXPIRES, ...) live in
+  `~/runner/settings`, written in front of the secrets. **Never edit `~/runner/env` by hand
+  again**: change `~/runner/settings`, or the item in Pass, then
+  `tools/mini_secrets.sh --force`. A new secret is a Pass item plus a line in
+  `config/runner-env.tpl` (merged to main).
+- **Unattended login:** a read-only Proton Pass personal access token, scoped to the CitizenGO
+  vault, sits in the Mini's login Keychain (service `parl-monitor-pass-pat`). launchd jobs can
+  read it; SSH logins cannot, so a hand run over SSH says so. A PAT session lasts 2 hours and
+  cannot be locked, so the script logs in again whenever `pass-cli info` fails. The PAT goes
+  through `PROTON_PASS_PERSONAL_ACCESS_TOKEN`, never `--pat`, so `ps` cannot show it. The
+  runner's pass-cli session lives in `~/runner/pass-session` (700). A copy of the PAT is kept
+  in Pass as "Proton Pass PAT – Parl Monitor Mac Mini", and its expiry date is
+  `PASS_PAT_EXPIRES=YYYY-MM-DD` in `~/runner/settings`. The 07:30 health DM warns 14 days
+  ahead.
+- **Pass unreachable** (an outage, an expired or revoked PAT, a missing item): the live files
+  stay as they were (the last good copy), a DM goes out once a day ("Mini: secrets from Proton
+  Pass", with the reason, which never contains a value), and the job carries on. The health DM
+  also warns while the last rebuild has failed or is over a day old. State:
+  `~/runner/secrets-state/` (`last-good`, `last-error`, `alerted`).
+- **Rebuilt at most every 15 minutes** (`MINI_SECRETS_FRESH`), one rebuild at a time
+  (`~/runner/locks/pass`). Writes are atomic, mode 600, through any link to the SSD.
+- **The first rebuild** copies the hand-made files to `~/runner/pre-pass-backup/` (700).
+  Delete that folder after a clean week.
+- **Check without writing:** `tools/mini_secrets.sh --check` renders to a temp folder and
+  compares by meaning (YAML and JSON parsed, the env file as the variables it sets). It prints
+  key names only, and exits 2 when anything differs.
+- **Adding an item from a value already on the Mini**, never printed:
+  `python3 tools/pass_item_from_value.py --title "<What> – Parl Monitor" --env-file ~/runner/env --name NAME`
+  (or `--yaml-file ... --key ...`, or `--file ... --json`; `--dry-run` reports the length
+  only). It needs Chris's own interactive `pass-cli login`, not the read-only PAT.
+- **Rollback:** `rm ~/runner/secrets-from-pass`. The files stay as last rendered.
+
+Setup, once, at the Mini's own screen (the Keychain):
+
+    brew install protonpass/tap/pass-cli
+    pass-cli login                                   # Chris, interactive, to create items
+    read -rs PAT; security add-generic-password -a "$USER" -s parl-monitor-pass-pat -w "$PAT"; unset PAT
+    ~/runner/parl-monitor/tools/mini_secrets.sh --check    # must say "identical" three times
+    touch ~/runner/secrets-from-pass                 # the switch, between runs
+
+What the Mini held on 22 November 2026, mapped by key name only:
+
+- **Pass items to create** from the Mini's own values (`tools/pass_item_from_value.py`,
+  `--env-file ~/runner/env`): "Hungary W-API token – Parl Monitor" (`HU_WAPI_TOKEN`),
+  "Slovakia parlamentsr API key – Parl Monitor" (`SK_PARLAMENTSR_KEY`), "Sync database DSN –
+  Parl Monitor" (`PM_SYNC_DSN`, the live-sync database for `tools/mcp_sync.py`), and
+  "Google service account – Parl Monitor Drive" (`--file config/google-service-account.json --json`).
+- **`~/runner/settings`**, the plain lines: `CLAUDE_MODEL`, `DB_STATE_SHARDS`, `RAW_KEEP_DAYS`,
+  `VERCEL_API_DEPLOY`, plus `PASS_PAT_EXPIRES`.
+- **Not in `~/runner/env`:** `ANTHROPIC_API_KEY` and `SLACK_BOT_TOKEN`. The jobs read both
+  from `config/secrets.yaml` (`src/publish.py`), and an API key in the runner's environment
+  would bill any `claude` call that does not unset it to the API.
+- **`config/secrets.yaml`** gained `congress_api_key` and `openstates_api_key` (the same keys
+  as in `~/runner/env`) so that `--check` can say identical.

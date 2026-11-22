@@ -1,6 +1,6 @@
 # Spalt Thomas
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 8A Vorarlberg Nord (V)
@@ -13,10 +13,24 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (1 November 2022 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (98)
 
 DERIVED positions (98, from the group's vote, X5; not recorded per member): “Dafür” 50, “Dagegen” 48.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 3, “Dagegen” 1; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 18, “Dafür” 8; parental rights and education: “Dagegen” 2; free speech and civil liberties: “Dafür” 3, “Dagegen” 1; religious freedom: “Dafür” 12, “Dagegen” 3; marriage and family: “Dagegen” 20, “Dafür” 18; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 3, “Dagegen” 1; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 18, “Dafür” 8; parental rights and education: “Dagegen” 2; free speech and civil liberties: “Dafür” 3, “Dagegen” 1; religious freedom: “Dafür” 12, “Dagegen” 3; marriage and family: “Dagegen” 20, “Dafür” 18; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -49,15 +63,34 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 13 Dec 2023 | [LGBTIQ-Agenda des Kunsthistorischen Museums - beantwortet durch 16618/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/17125) | XXVII/J/17125 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 30 Mar 2023 | [Daten zum Kinderbetreuungsgeld 2021 Vorarlberg - beantwortet durch 14283/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/14802) | XXVII/J/14802 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 13 Dec 2023 | [LGBTIQ-Agenda des Kunsthistorischen Museums - beantwortet durch 16618/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/17125) | XXVII/J/17125 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 30 Mar 2023 | [Daten zum Kinderbetreuungsgeld 2021 Vorarlberg - beantwortet durch 14283/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/14802) | XXVII/J/14802 | named on the item (Schriftliche Anfrage) | marriage and family |
 
-## Committees and groups (12)
+## Committees and groups (15)
 
 - **Committees:** Ausschuss für Land- und Forstwirtschaft (Ersatzmitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Kulturausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Obmannstellvertreter, since 26 February 2025); Sportausschuss (Ersatzmitglied, since 26 February 2025); Tourismusausschuss (Mitglied, since 26 February 2025); Tourismusausschuss (Schriftführer, since 26 February 2025); Umweltausschuss (Mitglied, since 26 February 2025); Umweltausschuss (Obmannstellvertreter, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Dänemark, Island, Norwegen (Mitglied); Parlamentarische Gruppe Österreich-Liechtenstein (Obmann); Parlamentarische Gruppe Österreich-Schweiz (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 19 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2025 |  | 3 (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Abwasserverband Region Feldkirch | Obmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Feldkirch | Stadtparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gemeindeverband Personennahverkehr Oberes Rheintal | Vorstandsmitglied (bis 06.05.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Vorarlberger Freiheitliche - FPÖ | Mitglied des Landesparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wasserverband Ehbach-Nafla-Mühlbach | Obmann - Stellvertreter | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Amt der Stadt Feldkirch | Stadtrat | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Thomas Spalt | Handelsgewerbe - freier Handelsagent (bis 01.12.2025) | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 15 January 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

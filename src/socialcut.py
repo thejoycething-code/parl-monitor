@@ -744,7 +744,11 @@ def parse_speeches(text):
         if m:
             con = {"at": m.group(1), "words": int(m.group(2).replace(",", "")),
                    "url": (m.group(3) or "").rstrip(")"), "text": "",
-                   "anchored": "· clock" in line}       # Hansard timed it; not placed by interpolation
+                   "anchored": "· clock" in line,       # Hansard timed it; not placed by interpolation
+                   # which of Hansard's clocks: "timecode", "printed", or "" on a pack
+                   # written before 22 Nov 2026 (anchored, source not recorded)
+                   "clock": (re.search(r"· clock \((\w+)\)", line).group(1) if re.search(r"· clock \((\w+)\)", line)
+                             else ("" if "· clock" in line else None))}
             cur["contributions"].append(con)
             continue
         if con is not None and line.strip() and not line.startswith("*"):
@@ -860,6 +864,17 @@ def probe_is_stale(meta_path, lo):
     return abs(file_start - lo) > PROBE_SLACK_S
 
 
+PROBE_LEAD_S = 20.0     # seconds either side of a (shifted) Hansard span that a probe also fetches
+
+
+def measured_offset(state):
+    """The footage clock's offset from Hansard, from a passing clock check in
+    pack.json (the mean of its anchors' offsets), else 0."""
+    rec = state.get("alignment") or {}
+    offs = [a.get("offset_s") for a in rec.get("anchors") or [] if a.get("offset_s") is not None]
+    return sum(offs) / len(offs) if rec.get("ok") and offs else 0.0
+
+
 def locate_passage(pack_dir, state, entry, ff, manifest, whole=None,
                    whisper_model="small.en", log=print):
     """(start, end) of the entry's passage in sitting seconds, or None.
@@ -880,10 +895,16 @@ def locate_passage(pack_dir, state, entry, ff, manifest, whole=None,
         return None
     from src import hlsfetch
     hd = os.path.join(pack_dir, "clips", "hd")
+    # Shift Hansard's spans by the offset the clock check measured, and lead by
+    # PROBE_LEAD_S. 22 Nov 2026, Immigration and Asylum Bill: the check heard this
+    # sitting's timecodes 25-32 s AHEAD of the footage, and Anna Turley's passage was
+    # spoken 23078-23114 s, 31 s before her span's Hansard start; the probe began 5 s
+    # before that start, heard only its second half, and the passage was skipped.
+    shift = measured_offset(state)
     for i, span in enumerate(spans):
         probe = os.path.join(hd, "%s-probe%d.mp4" % (slug(entry["name"]), i))
         words_json = probe.replace(".mp4", ".words.json")
-        lo, hi = max(0.0, span[0] - 5), span[1] + 5
+        lo, hi = max(0.0, span[0] + shift - PROBE_LEAD_S), span[1] + shift + PROBE_LEAD_S
         if os.path.exists(words_json) and probe_is_stale(probe + ".meta.json", lo):
             # A probe is named for the speaker and the span's ordinal, not for the
             # window it holds. On 11 September 2026 the spans moved fifteen minutes

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:au-r7553-20261120@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Senate committee: Environment and Communications Legislation: Online Safety Amendment (Digital Duty of Care) Bill 2026
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Third Reading (House)
+URL:https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-af9c6d83da-20261120@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Date: Report due: Online Safety Amendment (Digital Duty of Care) Bill 2026
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:The Senate Environment and Communications Legislation Committee is due to report on the Online Safety Amendment (Digital Duty of Care) Bill 2026\, which concerns the regulation of online content and speech.
+URL:https://www.openaustralia.org.au/senate/?id=2026-10-15.26.3
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-e072687a61-20261125@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Date: Adjourned debate on motion of the Hon. M. Selwood - That this Council - I. Notes that: Hazaras have continued to experience persecution\, systemic discrimination\, religious oppression\, targeted violence
+CATEGORIES:Gender medicine children\,Freedom of religion
+DESCRIPTION:Motion\, legislative council\; also on the agenda: adjourned debate on motion of the hon. s. l. game
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-f58efae428-20261125@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Date: Correctional Services (Transgender Prisoners - Female Prisons) Amendment Bill (No. 41): adjourned debate on second reading
+CATEGORIES:Sex based rights
+DESCRIPTION:Bill stage\, legislative council
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-91147cf930-20261125@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Date: Foster and Kinship Carer Week Adjourned debate on the motion of the Minister for Child Protection - That this House - acknowledges Foster and Kinship Carer Week\; values the commitment and dedication of foster
+CATEGORIES:Parental rights education
+DESCRIPTION:Motion\, house of assembly
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+END:VCALENDAR

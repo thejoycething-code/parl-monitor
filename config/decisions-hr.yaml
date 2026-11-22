@@ -1,0 +1,198 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the CROATIA monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Croatian campaigner or channel get the Croatian edition, or does it stay a DM to Chris alone?"
+    about: "Sabor Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/croatia-scope.md:13 (\"delivered to Chris alone (Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: inverted-vote-check
+    decision: "On the Sabor votes where a Yes rejects the text (SDP Family Act amendment 11/244; Možemo! under-15 social media bill 11/213), is the question put checked so the readings can be signed?"
+    about: "OBITELJSKOG ZAKONA"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "check the transcript and sign" on the decisions
+      page, 28 October 2026.
+    options:
+      - "check the transcript and sign"
+      - "flip the sides"
+      - "leave"
+    recommended: "check the transcript and sign"
+    reason: "each is one tick to sign and tops the shortlist"
+    source: "config/hr_stance.yaml:189-195, 241-247; docs/5ca-hr-shortlist.md (#1)"
+
+  - id: femicide-inquiry
+    decision: "Is the vote to set up an inquiry into femicides with us, against us, or out of play?"
+    about: "FEMICIDA"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "not placeable" on the decisions page, 28 October
+      2026.
+    options:
+      - "with us"
+      - "against us"
+      - "not placeable"
+    recommended: "not placeable"
+    reason: "no CitizenGO stake is visible in an inquiry vote"
+    source: "config/hr_stance.yaml:226 (hr-11-214240, \"Nothing proposed\")"
+
+  - id: reclassify-run
+    decision: "Is HR_RECLASSIFY=true run once on the Mini after taxonomy-hr v0.2?"
+    about: "reclassif"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "skip it" on the decisions page, 28 October 2026.
+    options:
+      - "run it"
+      - "skip it"
+    recommended: "skip it"
+    reason: "it would only rename the matched term; no area changes"
+    source: "docs/country-parity-handover.md:2172-2181; jobs/hr-weekly.sh:11; PR #227"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Croatian term list as a native speaker, using the review pack of 20 October?"
+    about: "pravobranitelj"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/croatia-scope.md:483-485; docs/taxonomy-review/hr.md:22; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: under-15-social-media
+    decision: "Which side are the under-15 social media bill (11/213) and the DSA act (11/53)?"
+    about: "11/213"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "Against: \"Children online: same as France, against.\""
+    source: "docs/country-decisions-2026-10-12.md:17-19; config/hr_stance.yaml:55-62"
+
+  - id: media-freedom-act
+    decision: "Is the Media Freedom Act 11/228 scored?"
+    about: "11/228"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "No (\"no content powers\"), watching the wider Media Agency ownership powers."
+    source: "docs/country-decisions-2026-10-12.md:201-203"
+
+  - id: scope-calls
+    decision: "What is in scope for Croatia?"
+    about: "WHO declaration"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "HR1 terms; WHO declaration (HR2); Sunday trading area 8 (HR3); ombudsperson reports (HR4); HR5 watchlist approved; Tesseract OCR yes (X7)."
+    source: "docs/country-decisions-2026-10-10.md:39-40, 65-66, 82"
+
+  - id: textbook-term
+    decision: "Is the textbook term widened?"
+    about: "udžbeni"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-16
+    status: decided
+    decided_on: 2026-10-16
+    outcome: "Yes: udžbenic* widened to udžbeni* (taxonomy-hr v0.2)."
+    source: "docs/keyword-taxonomy-hr.md:66; PR #227"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

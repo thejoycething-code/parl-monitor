@@ -1,0 +1,21 @@
+# Prince Edward Island: the Hansard days we can fetch (src/ingest/prov_pe.py).
+#
+# docs.assembly.pe.ca serves a Hansard PDF only by its exact objectId, and the
+# pages that list the objectIds (www.assembly.pe.ca) answer a Radware bot
+# challenge, which we never solve or work around. So the days are listed here,
+# one line per sitting, from links found in the open (search results, the
+# Clerk's own emails). A day not listed is read from its Question Period
+# transcript instead (src/ingest/prov_pe_hansard.py), which carries speeches
+# but no recorded divisions.
+#
+# Add a day: date (YYYY-MM-DD) and the full download link. The loader refuses
+# anything that is not a docs.assembly.pe.ca dms link.
+hansard:
+  - {date: 2022-03-01, url: "https://docs.assembly.pe.ca/download/dms?objectId=de81b47e-cf02-4ce3-9e5f-bd49ffd6e81c&fileName=Hansard-1+March+2022.pdf"}
+  - {date: 2022-04-05, url: "https://docs.assembly.pe.ca/download/dms?objectId=9f1dc245-2681-4010-b476-daaa5b33caa2&fileName=Hansard-5+April+2022.pdf"}
+  - {date: 2024-02-29, url: "https://docs.assembly.pe.ca/download/dms?objectId=56615439-463e-4449-a061-04d7506bd3fa&fileName=Hansard-29+February+2024.pdf"}
+  - {date: 2024-03-08, url: "https://docs.assembly.pe.ca/download/dms?objectId=63b4b17a-3868-46c7-a0dc-42ef4a616da9&fileName=Hansard-8+March+2024.pdf"}
+  - {date: 2024-04-10, url: "https://docs.assembly.pe.ca/download/dms?objectId=301952a5-a81e-4e7c-b6e1-89604d545215&fileName=Hansard-10+April+2024.pdf"}
+  - {date: 2025-04-16, url: "https://docs.assembly.pe.ca/download/dms?objectId=262e5cb1-2c62-4fe4-bbfd-c862917a9099&fileName=Hansard-16+April+2025.pdf"}
+  - {date: 2025-11-18, url: "https://docs.assembly.pe.ca/download/dms?objectId=515a8343-8cf6-4dc6-bea5-956ff5b229cb&fileName=Hansard-18+November+2025.pdf"}
+  - {date: 2026-04-08, url: "https://docs.assembly.pe.ca/download/dms?objectId=dad2ab92-5f6f-4c09-83ec-4dfd277482c4&fileName=Hansard-8+April+2026.pdf"}

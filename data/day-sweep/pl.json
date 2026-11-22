@@ -1,10 +1,17 @@
 {
  "cc": "pl",
- "read": "2026-10-17",
+ "read": "2026-11-21",
  "seeded": "2026-10-12",
  "sent": {
+  "pl|agenda|10/2212|2026-11-04": "2026-10-28",
   "pl|agenda|10/223|2026-10-20": "2026-10-12",
   "pl|agenda|10/31|2026-10-21": "2026-10-13",
-  "pl|agenda|10/611|2026-10-20": "2026-10-12"
+  "pl|agenda|10/611|2026-10-20": "2026-10-12",
+  "pl|agenda|informacja na temat roli kultury, mediow i edukacji kulturalnej w przeciwdzialan|2026-11-05": "2026-10-27",
+  "pl|question|I 10/20480": "2026-10-20",
+  "pl|question|I 10/20691": "2026-10-27",
+  "pl|question|I 10/20860": "2026-11-04",
+  "pl|question|I 10/21036": "2026-11-17",
+  "pl|question|I 10/21174": "2026-11-20"
  }
 }

@@ -44,7 +44,12 @@ RESULTS = ("https://data.europarl.europa.eu/api/v2/meetings/{0}"
 EVENT = ("https://data.europarl.europa.eu/api/v2/events/{0}"
          "?format=application%2Fld%2Bjson")
 MEPS = ("https://data.europarl.europa.eu/api/v2/meps"
-        "?parliamentary-term=10&limit=1000&format=application%2Fld%2Bjson")
+        "?parliamentary-term={0}&limit=1000&format=application%2Fld%2Bjson")
+TERM = 10
+# The term a year's votes belong to, for the history backfill's --year
+# (23 October 2026: Chris, "backfill everyone back to 2010"). The API's
+# meetings start with the 9th term: asked that day, 2012 and 2018 listed none.
+TERM_FROM = {9: 2019, 10: 2024}
 LOOKBACK_DAYS = 60
 
 
@@ -53,9 +58,15 @@ def pid(uri):
     return str(uri).rsplit("/", 1)[-1]
 
 
-def refresh_roster(conn, client, today, log=print):
+def term_of(year):
+    """The parliamentary term sitting in `year`'s later months."""
+    return max([t for t, y in TERM_FROM.items() if y <= year] or [min(TERM_FROM)])
+
+
+def refresh_roster(conn, client, today, log=print, term=TERM):
     try:
-        reply = client.get_json(MEPS, "eu-rollcalls", "meps", archive=False)
+        reply = client.get_json(MEPS.format(term), "eu-rollcalls",
+                                "meps" if term == TERM else "meps-{0}".format(term), archive=False)
     except (FetchError, ValueError) as exc:
         log("  [gap] roster: {0}".format(exc))
         return 0
@@ -84,6 +95,15 @@ def past_sittings(client, today, days=None):
             d = m.get("activity_date")
             if d and start.isoformat() <= d <= today:
                 out.append((m["activity_id"], d))
+    return sorted(out, key=lambda x: x[1])
+
+
+def year_sittings(client, year, today):
+    """[(sitting id, date)] of every plenary meeting in `year`, to today."""
+    reply = client.get_json(MEETINGS.format(year), "eu-rollcalls",
+                            "meetings-{0}".format(year), archive=False)
+    out = [(m["activity_id"], m["activity_date"]) for m in reply.get("data") or []
+           if m.get("activity_date") and m["activity_date"] <= today]
     return sorted(out, key=lambda x: x[1])
 
 
@@ -239,11 +259,23 @@ def heal_labels(conn, labels, label, known_events):
     return n
 
 
-def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
+def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
+         skip=None, only=None, max_events=None, sittings=None):
+    """(votes seen, matched, gaps).
+
+    For the same-day vote brief (22 October 2026, src/vote_brief_sources.EU),
+    which reads into a throwaway store: `skip` holds decision ids already
+    briefed (never fetched again), `only(label, tier, areas)` says whether a
+    matched vote item's decisions are worth fetching at all (the brief sends
+    only watched or tier-1 votes), `max_events` caps the decision fetches of
+    one run (the rest are disclosed and read by the next), and `sittings`
+    passes the window's [(sitting id, date)] already read. The weekly passes
+    none of them and is unchanged."""
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     try:
-        sittings = past_sittings(client, today, days)
+        if sittings is None:
+            sittings = past_sittings(client, today, days)
     except (FetchError, ValueError) as exc:
         conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) "
                      "VALUES (?,?,?)", (today, "eu-rollcalls", str(exc)))
@@ -256,7 +288,9 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
     # event was fetched again and the new field stayed NULL on all 149. A new
     # column needs one pass that ignores the skip.
     known = set() if refetch else {r[0] for r in conn.execute("SELECT vote_id FROM eu_divisions")}
+    known |= set(skip or ())
     seen = matched = gaps = 0
+    fetched = held = 0
     if on_day:
         # One sitting day only: the per-day sweep (src/eudaysweep.py) aims this
         # at the day that has just finished voting instead of re-walking a
@@ -276,6 +310,8 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
                          (today, "eu-rollcalls",
                           "{0}: {1}".format(sid, exc.cause)))
             log("  [gap] {0}: {1}".format(sid, exc.cause))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             gaps += 1
             continue
         for v in (reply or {}).get("data") or []:
@@ -297,6 +333,8 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
                 areas = json.loads(text[2] or "[]")
                 terms, tier, inherited = json.loads(text[3] or "[]"), text[4], text[0]
                 log("  inherited from {0}: {1}".format(text[0], label[:60]))
+            if only is not None and not only(label, tier, areas):
+                continue
             matched += 1
             # EVERY decision event under the matched subject, not just the
             # first: one vote-results item can carry several decisions (a
@@ -314,9 +352,14 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
             annotated = annotate_known(conn, already, splits)
             if annotated:
                 log("  split texts added to {0} stored roll call(s): {1}".format(annotated, label[:50]))
+            conn.commit()
             for full_id in events:
                 if full_id in known:
                     continue
+                if max_events is not None and fetched >= max_events:
+                    held += 1
+                    continue
+                fetched += 1
                 fav = agn = abst = None
                 ev_label = label
                 try:
@@ -332,10 +375,11 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
                     # The decision's own label ("§ 10", "Request for an
                     # urgent decision") names what was actually decided;
                     # the subject label alone hides it.
-                    dl = (e.get("activity_label") or {}).get("en") \
-                        or (e.get("activity_label") or {}).get("mul")
-                    if dl and dl.strip() and dl.strip() != label:
-                        ev_label = "{0} — {1}".format(label, annotate(dl.strip(), splits))
+                    al = e.get("activity_label") or {}
+                    al = al if isinstance(al, dict) else {"en": al}
+                    dl = eulabel._text(al.get("en")) or eulabel._text(al.get("mul"))
+                    if dl and dl != label:
+                        ev_label = "{0} — {1}".format(label, annotate(dl, splits))
                     for pos in ("favor", "against", "abstention"):
                         for voter in e.get("had_voter_" + pos) or []:
                             conn.execute(
@@ -345,6 +389,7 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
                 except (FetchError, ValueError) as exc:
                     log("  [gap] roll call {0}: {1}".format(full_id, exc))
                     gaps += 1
+                conn.commit()
                 if fav is None and agn is None:
                     # A decision event with no tallies at all is plumbing
                     # (source-motion placeholders, section headers), not a
@@ -366,7 +411,11 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
                     (full_id, sid, date, ev_label, fav, agn, abst, outcome,
                      json.dumps(areas), json.dumps(terms),
                      tier, inherited, today, today))
+                conn.commit()
     conn.commit()
+    if held:
+        log("  eu-rollcalls: {0} decision(s) not fetched this run (max_events {1}); the next "
+            "run reads them".format(held, max_events))
     return seen, matched, gaps
 
 
@@ -381,9 +430,25 @@ def main():
     # recover it. A gap needs a wider window, the way the Westminster
     # backfills do.
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else LOOKBACK_DAYS
-    roster = refresh_roster(conn, client, today)
+    # --year Y: every sitting of a past year, with the roster of its term
+    # (the history backfill, 23 October 2026).
+    year = int(sys.argv[sys.argv.index("--year") + 1]) if "--year" in sys.argv else None
+    sittings = None
+    if year:
+        roster = refresh_roster(conn, client, today, term=term_of(year))
+        if term_of(year) != TERM:
+            roster += refresh_roster(conn, client, today)
+        try:
+            sittings = year_sittings(client, year, today)
+        except (FetchError, ValueError) as exc:
+            print("  [gap] eu-rollcalls meetings {0}: {1}".format(year, exc))
+            conn.close()
+            return 3
+        days = len(sittings)
+    else:
+        roster = refresh_roster(conn, client, today)
     seen, matched, gaps = pull(conn, client, today, days=days,
-                               refetch="--refetch" in sys.argv)
+                               refetch="--refetch" in sys.argv, sittings=sittings)
     print("eu-rollcalls: {0} MEPs on the roster; {1} plenary votes in {2} "
           "days, {3} on our ground, {4} gap(s).".format(
               roster, seen, days, matched, gaps))

@@ -1,0 +1,220 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the NETHERLANDS monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Dutch campaigner or channel get the Dutch edition, or does it stay a DM to Chris alone?"
+    about: "Tweede Kamer Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/netherlands-scope.md:29 (\"delivered to Chris alone (Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: embryowet-motions
+    decision: "Are the motions in the Embryowet dossier 36416 (e.g. Bikker and Van Dijk on germline modification, adopted 72-70) scored by Chris's 20 October line against embryo research?"
+    about: "kiembaanmodificatie"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "score them by the 20 October line" on the decisions
+      page, 28 October 2026.
+    options:
+      - "score them by the 20 October line"
+      - "read each motion"
+      - "mark them not placeable"
+    recommended: "score them by the 20 October line"
+    reason: "the line already settles the bill; a motion restricting embryo work makes a Voor vote with us"
+    source: "config/nl_stance.yaml:527, 569, 634, 720; docs/5ca-nl-shortlist.md (#1); docs/positions-2026-10-20.md:8"
+
+  - id: proposed-readings
+    decision: "Does Chris confirm the 5 proposed Dutch readings (all embryo-research motions) in one command?"
+    about: "Motie van het lid Bikker"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-18
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "confirm all 5" on the decisions page, 28 October
+      2026.
+    options:
+      - "confirm all 5"
+      - "read first"
+    recommended: "confirm all 5 once the Embryowet question is answered"
+    reason: "they turn on the same question"
+    source: "docs/5ca-nl-shortlist.md (the --confirm line)"
+
+  - id: disclaimer
+    decision: "Has Chris read the Tweede Kamer open-data disclaimer (NL5) before the weekly runs unattended?"
+    about: "open-data disclaimer"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "read and record" on the decisions page, 28 October
+      2026.
+    options:
+      - "read and record"
+      - "leave"
+    recommended: "read and record"
+    reason: "the portraits review already quotes it (CC-BY-NC 4.0), so it is quick to close"
+    source: "docs/netherlands-scope.md:431-433, 448; docs/country-decisions-2026-10-10.md:95; docs/portraits-logos-licences.md:129"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Dutch term list as a native speaker, using the review pack of 20 October?"
+    about: "mensenhandel"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/taxonomy-review/nl.md:22-28; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: dm-votes-week-ahead
+    decision: "What does the Dutch DM carry?"
+    about: "week ahead"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Votes only (NL3), and since 11 October the week ahead too."
+    source: "docs/country-decisions-2026-10-10.md:94; docs/country-decisions-2026-10-11.md:41-48"
+
+  - id: sex-work
+    decision: "Which side is sex-work licensing (35715)?"
+    about: "35715"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Against us."
+    source: "docs/country-decisions-2026-10-11.md:30"
+
+  - id: islam-motions
+    decision: "Which side are the motions on Islam and the persecution of Christians?"
+    about: "2026Z06865"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "With us (2026Z06865, 2026Z06863)."
+    source: "docs/country-decisions-2026-10-12.md:21-22"
+
+  - id: embryowet-amendment
+    decision: "Which side is the Embryowet amendment 2025Z00250?"
+    about: "2025Z00250"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"against us.\""
+    source: "docs/country-decisions-2026-10-12.md:189-192; PRs #133, #134"
+
+  - id: koop-sru
+    decision: "Is KOOP (Logius) asked for the SRU and consultations feed?"
+    about: "KOOP"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-22
+    outcome: "\"Action 2\": the request was sent; Logius granted it on 22 October (melding KOOP26101236)."
+    source: "docs/netherlands-scope.md:560; docs/robots-runtime.md:131, 139"
+
+  - id: portraits
+    decision: "Are Dutch portraits used internally?"
+    about: "portrait"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Yes for all four\"."
+    source: "docs/portraits-logos-licences.md:179-182"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

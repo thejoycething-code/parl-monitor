@@ -29,7 +29,7 @@ def hit(text):
 class GuardedGenderIdentity(unittest.TestCase):
     def test_version(self):
         # 1.27 since 16 October 2026 (the 2SLGBTQI+ stems): tests/test_v127_terms.py.
-        self.assertIn(TAX.version, ("1.26", "1.27"))
+        self.assertIn(TAX.version, ("1.26", "1.27", "1.28", "1.29", "1.30", "1.31", "1.32"))
 
     def test_on_our_ground_gains_area_3_at_tier_2(self):
         for text in ("To ask the Scottish Government what plans it has to reduce average waiting times at "

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CGO monitor: four directions</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Shared: the switcher and the data widgets every direction reuses, recoloured per direction. */
+* { box-sizing:border-box; }
+html,body { margin:0; }
+body { font:15px/1.5 Roboto, sans-serif; background:#E9ECF1; color:#2B2F33; }
+.switch { position:sticky; top:0; z-index:50; background:#1F2328; color:#fff; display:flex; gap:.4rem; align-items:center; padding:.55rem 1rem; flex-wrap:wrap; }
+.switch b { margin-right:.6rem; font-weight:500; font-size:.9rem; }
+.switch button { font:inherit; font-size:.82rem; border:1px solid #ffffff33; background:none; color:#fff; border-radius:999px; padding:.25rem .8rem; cursor:pointer; }
+.switch button.on { background:#fff; color:#1F2328; }
+.switch .note { margin-left:auto; font-size:.75rem; opacity:.65; }
+.dir { display:none; } .dir.on { display:block; }
+.why { max-width:72rem; margin:1rem auto .5rem; padding:0 1rem; font-size:.88rem; color:#4A5057; }
+.why b { color:#1F2328; }
+.frame { max-width:90rem; margin:0 auto 2rem; border-radius:12px; overflow:hidden; box-shadow:0 10px 40px #0002; }
+.ex { font-size:.62em; font-weight:700; letter-spacing:.04em; border:1px dashed currentColor; opacity:.6; border-radius:3px; padding:0 .3em; vertical-align:.15em; }
+
+/* ======================= 1. BRIEFING (editorial) ======================= */
+.d1 { --ink:#22262B; --mut:#6B6F75; --paper:#FBF8F3; --rule:#E7E0D5; --acc:#B4402A; --blue:#2F5EA8; --ally:#2F7D4F; --opp:#B4402A;
+      background:var(--paper); color:var(--ink); font-family:Inter, sans-serif; display:grid; grid-template-columns:14rem minmax(0,1fr); min-height:52rem; }
+.d1 nav { border-right:1px solid var(--rule); padding:1.4rem 1.1rem; }
+.d1 .mast { font-family:Fraunces, serif; font-weight:700; font-size:1.35rem; line-height:1.1; margin-bottom:.2rem; }
+.d1 .mast small { display:block; font-family:Inter; font-weight:500; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--acc); margin-top:.35rem; }
+.d1 nav ul { list-style:none; padding:0; margin:1.4rem 0 0; }
+.d1 nav li { padding:.32rem 0; font-size:.9rem; color:var(--mut); display:flex; justify-content:space-between; }
+.d1 nav li.on { color:var(--ink); font-weight:600; }
+.d1 nav li span { font-size:.75rem; }
+.d1 nav h6 { font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; color:var(--mut); margin:1.3rem 0 .3rem; font-weight:600; }
+.d1 main { padding:2rem 2.6rem 3rem; }
+.d1 .dateline { font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--acc); font-weight:600; }
+.d1 h1 { font-family:Fraunces, serif; font-size:2.5rem; line-height:1.08; margin:.35rem 0 .6rem; max-width:44rem; font-weight:700; }
+.d1 .stand { font-size:1.05rem; color:var(--mut); max-width:46rem; margin:0 0 1.6rem; }
+.d1 .cols { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:2.4rem; border-top:2px solid var(--ink); padding-top:1.2rem; }
+.d1 h2 { font-family:Fraunces, serif; font-size:1.25rem; margin:0 0 .6rem; }
+.d1 h3 { font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; color:var(--mut); margin:1.6rem 0 .5rem; font-weight:600; border-bottom:1px solid var(--rule); padding-bottom:.35rem; }
+.d1 .story { display:grid; grid-template-columns:2.2rem minmax(0,1fr); gap:.6rem; padding:.75rem 0; border-bottom:1px solid var(--rule); }
+.d1 .story .n { font-family:Fraunces, serif; font-size:1.6rem; color:var(--acc); line-height:1; }
+.d1 .story b { display:block; font-size:1rem; }
+.d1 .story p { margin:.2rem 0 0; font-size:.88rem; color:var(--mut); }
+.d1 .kick { font-size:.68rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--blue); }
+.d1 .vote { border:1px solid var(--rule); background:#fff; border-radius:4px; padding:1rem 1.1rem; margin-top:.4rem; }
+.d1 .res { font-family:Fraunces, serif; font-size:1.9rem; }
+.d1 .res em { font-style:normal; font-size:.8rem; font-family:Inter; color:var(--ally); font-weight:700; margin-left:.4rem; letter-spacing:.06em; }
+.d1 .pb { display:grid; grid-template-columns:7.5rem minmax(0,1fr) 3.4rem; align-items:center; gap:.6rem; font-size:.8rem; margin:.3rem 0; }
+.d1 .pb .bar { display:flex; height:.6rem; background:#EFEAE2; border-radius:2px; overflow:hidden; }
+.d1 .pb i { display:block; } .d1 .aye { background:#9AA3AD; } .d1 .no { background:var(--ink); }
+.d1 .fca { display:flex; height:1.6rem; border-radius:3px; overflow:hidden; margin:.5rem 0 .3rem; font-size:.7rem; color:#fff; font-weight:600; }
+.d1 .fca span { display:flex; align-items:center; justify-content:center; }
+.d1 .legend { display:flex; justify-content:space-between; font-size:.72rem; color:var(--mut); }
+.d1 .side .item { padding:.55rem 0; border-bottom:1px solid var(--rule); font-size:.88rem; }
+.d1 .side .item .t { font-size:.72rem; color:var(--mut); }
+.d1 .person { display:flex; gap:.7rem; align-items:center; padding:.5rem 0; border-bottom:1px solid var(--rule); font-size:.86rem; }
+.d1 .person .av { width:2.1rem; height:2.1rem; border-radius:50%; background:#E7E0D5; display:flex; align-items:center; justify-content:center; font-family:Fraunces; font-weight:700; }
+.d1 .chip { margin-left:auto; font-weight:700; font-size:.8rem; padding:.05rem .45rem; border-radius:3px; }
+.d1 .chip.a { color:var(--ally); background:#E4F1E8; } .d1 .chip.o { color:var(--opp); background:#F6E3DF; }
+.d1 .pet { font-size:.86rem; padding:.45rem 0; border-bottom:1px solid var(--rule); }
+.d1 .pet .bar2 { height:.3rem; background:#EFEAE2; margin-top:.3rem; } .d1 .pet .bar2 i { display:block; height:100%; background:var(--acc); }
+
+/* ======================= 2. COMMAND (dark data) ======================= */
+.d2 { --bg:#0F1420; --panel:#161D2C; --line:#232D42; --tx:#DCE3EE; --mut:#8592A8; --blue:#5B9BFF; --ally:#3FCF8E; --opp:#FF6B6B; --amb:#F5B83D;
+      background:var(--bg); color:var(--tx); font-family:Inter, sans-serif; display:grid; grid-template-columns:4.2rem minmax(0,1fr); min-height:52rem; }
+.d2 .rail { background:#0A0E17; display:flex; flex-direction:column; align-items:center; gap:.9rem; padding:1rem 0; }
+.d2 .rail i { width:2.2rem; height:2.2rem; border-radius:8px; background:#161D2C; display:flex; align-items:center; justify-content:center; font-style:normal; font-size:.62rem; color:var(--mut); }
+.d2 .rail i.on { background:var(--blue); color:#fff; }
+.d2 main { padding:1.2rem 1.5rem 2rem; }
+.d2 .top { display:flex; align-items:center; gap:1rem; margin-bottom:1rem; }
+.d2 .top h1 { font-size:1.15rem; margin:0; font-weight:600; }
+.d2 .top .q { flex:1; max-width:28rem; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:.45rem .7rem; font-size:.82rem; color:var(--mut); }
+.d2 .top .live { font-size:.72rem; color:var(--ally); font-family:'JetBrains Mono'; }
+.d2 .grid { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:.8rem; }
+.d2 .p { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:.9rem 1rem; min-width:0; }
+.d2 .p h3 { margin:0 0 .7rem; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--mut); font-weight:600; display:flex; justify-content:space-between; }
+.d2 .k { grid-column:span 3; } .d2 .k b { display:block; font-size:1.9rem; font-family:'JetBrains Mono'; font-weight:500; }
+.d2 .k span { font-size:.75rem; color:var(--mut); } .d2 .k .d { font-size:.72rem; color:var(--ally); font-family:'JetBrains Mono'; }
+.d2 .s7 { grid-column:span 7; } .d2 .s5 { grid-column:span 5; } .d2 .s4 { grid-column:span 4; } .d2 .s8 { grid-column:span 8; } .d2 .s6 { grid-column:span 6; }
+.d2 .row { display:grid; grid-template-columns:3.2rem minmax(0,1fr) auto; gap:.6rem; align-items:center; font-size:.82rem; padding:.42rem 0; border-top:1px solid var(--line); }
+.d2 .row:first-of-type { border-top:0; }
+.d2 .row .d { font-family:'JetBrains Mono'; font-size:.72rem; color:var(--mut); }
+.d2 .tg { font-size:.62rem; font-weight:700; letter-spacing:.06em; padding:.1rem .4rem; border-radius:4px; }
+.d2 .tg.c { background:#1D3B2E; color:var(--ally); } .d2 .tg.l { background:#3A2025; color:var(--opp); } .d2 .tg.x { background:#2A2440; color:#B79CFF; } .d2 .tg.p { background:#3A3020; color:var(--amb); }
+.d2 .stack { display:flex; height:1.2rem; border-radius:4px; overflow:hidden; margin:.25rem 0; font-size:.62rem; font-family:'JetBrains Mono'; color:#0F1420; font-weight:700; }
+.d2 .stack span { display:flex; align-items:center; justify-content:center; }
+.d2 .pr { display:grid; grid-template-columns:6.5rem minmax(0,1fr); gap:.6rem; align-items:center; font-size:.76rem; }
+.d2 .heat { display:grid; grid-template-columns:9rem repeat(5,minmax(0,1fr)); gap:3px; font-size:.7rem; }
+.d2 .heat div { padding:.3rem .35rem; border-radius:3px; }
+.d2 .heat .h { color:var(--mut); background:none; }
+.d2 .m { display:grid; grid-template-columns:2rem minmax(0,1fr) auto; gap:.6rem; align-items:center; padding:.45rem 0; border-top:1px solid var(--line); font-size:.82rem; }
+.d2 .m .av { width:2rem; height:2rem; border-radius:6px; background:#22304A; display:flex; align-items:center; justify-content:center; font-size:.72rem; font-weight:700; }
+.d2 .m small { display:block; color:var(--mut); font-size:.72rem; }
+.d2 .sc { font-family:'JetBrains Mono'; font-weight:700; }
+.d2 .spark { display:flex; align-items:flex-end; gap:2px; height:2rem; }
+.d2 .spark i { display:block; width:5px; background:var(--blue); border-radius:1px; }
+
+/* ======================= 3. CAMPAIGN (CitizenGO brand) ======================= */
+.d3 { --blue:#4285f4; --ink:#52575C; --bg:#F4F7FC; --red:#DB544F; --green:#55B159; --amber:#FFEBAD;
+      background:var(--bg); color:var(--ink); font-family:Roboto, sans-serif; min-height:52rem; }
+.d3 header { background:var(--blue); color:#fff; padding:1.2rem 2rem 4.2rem; position:relative; }
+.d3 header .bar { display:flex; align-items:center; gap:1.4rem; font-size:.9rem; }
+.d3 header .logo { font-weight:900; font-size:1.15rem; letter-spacing:-.01em; }
+.d3 header .bar a { color:#fff; opacity:.8; } .d3 header .bar a.on { opacity:1; font-weight:700; border-bottom:2px solid #fff; padding-bottom:.15rem; }
+.d3 header h1 { font-size:2rem; margin:1.6rem 0 .3rem; font-weight:900; letter-spacing:-.01em; }
+.d3 header p { margin:0; opacity:.9; max-width:42rem; }
+.d3 .wrap { padding:0 2rem 2.5rem; margin-top:-3rem; position:relative; }
+.d3 .acts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.d3 .act { background:#fff; border-radius:16px; padding:1.1rem 1.2rem; box-shadow:0 6px 20px #4285f41f; border-top:5px solid var(--red); }
+.d3 .act.w { border-top-color:#F2B10C; } .d3 .act.g { border-top-color:var(--green); }
+.d3 .act .lbl { font-size:.72rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:var(--red); }
+.d3 .act.w .lbl { color:#B07F00; } .d3 .act.g .lbl { color:#2E8B3A; }
+.d3 .act b { display:block; font-size:1.05rem; margin:.35rem 0 .3rem; color:#2B2F33; }
+.d3 .act p { margin:0; font-size:.86rem; }
+.d3 .act .cta { display:inline-block; margin-top:.7rem; font-weight:700; font-size:.82rem; color:var(--blue); }
+.d3 .two { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:1rem; margin-top:1rem; }
+.d3 .card { background:#fff; border-radius:16px; padding:1.2rem 1.3rem; }
+.d3 .card h2 { font-size:1.05rem; margin:0 0 .8rem; font-weight:900; color:#2B2F33; display:flex; justify-content:space-between; align-items:baseline; }
+.d3 .card h2 a { font-size:.78rem; font-weight:500; color:var(--blue); }
+.d3 .issues { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem; }
+.d3 .iss { border-radius:12px; padding:.75rem .8rem; color:#fff; min-height:5.4rem; display:flex; flex-direction:column; justify-content:space-between; font-size:.8rem; }
+.d3 .iss b { font-size:.9rem; }
+.d3 .day { display:grid; grid-template-columns:3rem minmax(0,1fr); gap:.8rem; padding:.55rem 0; border-top:1px solid #EEF1F6; font-size:.88rem; }
+.d3 .day .dt { text-align:center; background:#EEF4FF; border-radius:10px; padding:.25rem 0; color:var(--blue); font-weight:900; line-height:1.1; }
+.d3 .day .dt small { display:block; font-weight:500; font-size:.66rem; text-transform:uppercase; }
+.d3 .pill { display:inline-block; font-size:.66rem; font-weight:700; border-radius:999px; padding:.08rem .55rem; margin-right:.3rem; }
+.d3 .face { display:flex; align-items:center; gap:.7rem; padding:.55rem 0; border-top:1px solid #EEF1F6; font-size:.88rem; }
+.d3 .face .av { width:2.6rem; height:2.6rem; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:900; color:#fff; }
+.d3 .face small { display:block; font-size:.76rem; opacity:.8; }
+.d3 .face .st { margin-left:auto; font-weight:900; font-size:.82rem; border-radius:999px; padding:.15rem .6rem; }
+.d3 .meter { display:flex; height:1rem; border-radius:999px; overflow:hidden; margin:.5rem 0; }
+.d3 .meter i { display:block; }
+
+/* ======================= 4. WORKSPACE (minimal) ======================= */
+.d4 { --tx:#1E2125; --mut:#7C828A; --line:#ECEEF1; --bg:#FFFFFF; --blue:#3B6FE0; --ally:#2E9D63; --opp:#D64545;
+      background:var(--bg); color:var(--tx); font-family:Inter, sans-serif; display:grid; grid-template-columns:13.5rem minmax(0,1fr); min-height:52rem; font-size:14px; }
+.d4 aside { background:#F7F8FA; border-right:1px solid var(--line); padding:.9rem .6rem; }
+.d4 .ws { display:flex; align-items:center; gap:.5rem; padding:.3rem .5rem .9rem; font-weight:600; }
+.d4 .ws i { width:1.4rem; height:1.4rem; border-radius:5px; background:var(--blue); display:inline-block; }
+.d4 aside a { display:flex; justify-content:space-between; padding:.3rem .55rem; border-radius:6px; color:var(--tx); font-size:.88rem; text-decoration:none; }
+.d4 aside a.on { background:#E9EEFB; color:var(--blue); font-weight:500; }
+.d4 aside a span { color:var(--mut); font-size:.78rem; }
+.d4 aside h6 { margin:1rem .55rem .25rem; font-size:.68rem; color:var(--mut); font-weight:500; text-transform:uppercase; letter-spacing:.06em; }
+.d4 main { padding:1.2rem 1.8rem 2rem; }
+.d4 .crumbs { font-size:.8rem; color:var(--mut); display:flex; justify-content:space-between; }
+.d4 .crumbs kbd { font-family:inherit; font-size:.72rem; border:1px solid var(--line); border-radius:4px; padding:.05rem .35rem; margin-left:.25rem; background:#fff; }
+.d4 h1 { font-size:1.5rem; margin:.6rem 0 1rem; font-weight:600; letter-spacing:-.01em; }
+.d4 .tabs { display:flex; gap:1.2rem; border-bottom:1px solid var(--line); font-size:.86rem; color:var(--mut); margin-bottom:1rem; }
+.d4 .tabs span { padding-bottom:.55rem; } .d4 .tabs span.on { color:var(--tx); border-bottom:2px solid var(--tx); font-weight:500; }
+.d4 .board { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.7rem; }
+.d4 .colh { font-size:.76rem; color:var(--mut); display:flex; justify-content:space-between; margin-bottom:.4rem; }
+.d4 .tk { border:1px solid var(--line); border-radius:8px; padding:.6rem .65rem; margin-bottom:.5rem; font-size:.82rem; background:#fff; }
+.d4 .tk b { display:block; font-weight:500; margin-bottom:.35rem; line-height:1.3; }
+.d4 .tk .ft { display:flex; justify-content:space-between; align-items:center; color:var(--mut); font-size:.72rem; }
+.d4 .dot { display:inline-block; width:.5rem; height:.5rem; border-radius:50%; margin-right:.3rem; }
+.d4 .lower { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.2rem; margin-top:1.4rem; }
+.d4 .sec h3 { font-size:.86rem; font-weight:600; margin:0 0 .5rem; display:flex; justify-content:space-between; }
+.d4 .sec h3 span { color:var(--mut); font-weight:400; font-size:.78rem; }
+.d4 table { width:100%; border-collapse:collapse; font-size:.82rem; }
+.d4 td { padding:.45rem .3rem; border-top:1px solid var(--line); vertical-align:middle; }
+.d4 td.n { color:var(--mut); width:4.2rem; font-size:.76rem; }
+.d4 .s { font-weight:600; font-size:.78rem; }
+.d4 .s.a { color:var(--ally); } .d4 .s.o { color:var(--opp); }
+.d4 .vb { display:flex; height:.45rem; border-radius:2px; overflow:hidden; width:9rem; }
+
+@media (max-width: 900px) {
+  .frame { border-radius:0; }
+  .d1, .d2, .d4 { grid-template-columns:minmax(0,1fr); }
+  .d1 nav, .d4 aside { display:none; }
+  .d2 .rail { flex-direction:row; justify-content:center; padding:.5rem; }
+  .d1 main { padding:1.3rem 1rem 2rem; } .d1 h1 { font-size:1.8rem; }
+  .d1 .cols, .d3 .two, .d4 .lower { grid-template-columns:minmax(0,1fr); }
+  .d2 .k { grid-column:span 6; } .d2 .s7,.d2 .s5,.d2 .s4,.d2 .s8,.d2 .s6 { grid-column:span 12; }
+  .d3 header { padding:1rem 1rem 4rem; } .d3 header .bar a { display:none; } .d3 .wrap { padding:0 1rem 2rem; }
+  .d3 .acts { grid-template-columns:minmax(0,1fr); } .d3 .issues { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .d4 main { padding:1rem; } .d4 .board { grid-template-columns:minmax(0,1fr); }
+  .d2 .heat { grid-template-columns:6.5rem repeat(5,minmax(0,1fr)); }
+}
+</style></head><body>
+
+<div class="switch" role="tablist">
+  <b>CitizenGO Parliamentary Monitor: four directions</b>
+  <button class="on" data-d="1">1 Briefing</button>
+  <button data-d="2">2 Command</button>
+  <button data-d="3">3 Campaign</button>
+  <button data-d="4">4 Workspace</button>
+  <span class="note">Real data, w/c 19 Oct 2026 · EXAMPLE marks illustrative bits</span>
+</div>
+
+<!-- ============================ 1 ============================ -->
+<section class="dir on" id="d1">
+<p class="why"><b>1. Briefing.</b> Reads like a morning paper: a headline and a numbered rundown first, with the data underneath. Warm paper colours, serif headlines. Best if most people open it to <b>read the week</b> rather than to look something up. The calmest of the four; the least "app".</p>
+<div class="frame"><div class="d1">
+  <nav>
+    <div class="mast">The Monitor<small>CitizenGO edition</small></div>
+    <ul><li class="on">This week</li><li>Calendar</li><li>Bills <span>12</span></li><li>Votes</li><li>People and 5CA</li><li>Petitions <span>15</span></li><li>Questions <span>154</span></li></ul>
+    <h6>Our issues</h6>
+    <ul style="margin-top:0"><li>Assisted dying</li><li>Abortion</li><li>Parental rights</li><li>Gender medicine</li><li>Free speech</li><li>All 13</li></ul>
+    <h6>Abroad</h6>
+    <ul style="margin-top:0"><li>23 parliaments <span>212</span></li><li>EU, UN</li></ul>
+  </nav>
+  <main>
+    <div class="dateline">Monday 19 October 2026 · Week 43</div>
+    <h1>Migration bill back in committee; Lords debate puberty blocker consent on Thursday</h1>
+    <p class="stand">Five things to watch this week, the assisted dying vote in context, and where Parliament stands on each of our issues.</p>
+    <div class="cols">
+      <div>
+        <h2>The week in five</h2>
+        <div class="story"><span class="n">1</span><div><span class="kick">Commons · Tue</span><b>Immigration and Asylum Bill, committee, two sittings</b><p>NC5 would widen deportation powers over Commonwealth and Irish residents; NC6 would open talks on the EU asylum pact.</p></div></div>
+        <div class="story"><span class="n">2</span><div><span class="kick">Lords · Thu</span><b>Short debate: the age to consent to puberty blockers and cross-sex hormones</b><p>Goes to the heart of paediatric transition safeguards.</p></div></div>
+        <div class="story"><span class="n">3</span><div><span class="kick">Commons · Wed</span><b>Child-like Sexual Abuse Dolls (Offences) Bill</b><p>Child protection; the title's wording slips past our taxonomy term, so it is on the watchlist by hand.</p></div></div>
+        <div class="story"><span class="n">4</span><div><span class="kick">Joint Committee · Mon</span><b>Draft Conversion Practices Bill, private meeting</b><p>The pre-legislative committee meets in private at 4pm.</p></div></div>
+        <div class="story"><span class="n">5</span><div><span class="kick">Poland · Belgium</span><b>Abortion bills in Sejm committee; euthanasia extension in Brussels</b><p>Two Sejm abortion bills on Tuesday; Belgium's advance euthanasia directive change on Wednesday.</p></div></div>
+
+        <h3>How the Commons voted · Terminally Ill Adults Bill, Second Reading, 11 Sept</h3>
+        <div class="vote">
+          <div class="res">270 – 286 <em>DEFEATED</em></div>
+          <div class="pb"><span>Labour</span><span class="bar"><i class="aye" style="width:55%"></i><i class="no" style="width:45%"></i></span><span>191–155</span></div>
+          <div class="pb"><span>Conservative</span><span class="bar"><i class="aye" style="width:16%"></i><i class="no" style="width:84%"></i></span><span>17–90</span></div>
+          <div class="pb"><span>Liberal Democrat</span><span class="bar"><i class="aye" style="width:75%"></i><i class="no" style="width:25%"></i></span><span>52–17</span></div>
+          <div class="pb"><span>Reform UK</span><span class="bar"><i class="no" style="width:100%"></i></span><span>0–5</span></div>
+          <div class="pb"><span>Green</span><span class="bar"><i class="aye" style="width:100%"></i></span><span>5–0</span></div>
+          <div class="legend" style="margin-top:.4rem"><span>Grey: aye · Black: no · a free vote</span><span>Find your MP →</span></div>
+        </div>
+      </div>
+      <div class="side">
+        <h3 style="margin-top:0">Where the Commons stands · Assisted dying (5CA)</h3>
+        <div class="fca"><span style="width:44%;background:#2F7D4F">288</span><span style="width:4%;background:#8DBE9E">23</span><span style="width:2%;background:#CFC8BC"></span><span style="width:1%;background:#E3A79B"></span><span style="width:49%;background:#B4402A">324</span></div>
+        <div class="legend"><span>++ strong ally</span><span>−− strong opponent</span></div>
+        <h3>People to watch</h3>
+        <div class="person"><span class="av">DK</span><span>Danny Kruger<br><span class="t" style="font-size:.72rem;color:#6B6F75">Reform UK · East Wiltshire</span></span><span class="chip a">++</span></div>
+        <div class="person"><span class="av">RM</span><span>Rachael Maskell<br><span style="font-size:.72rem;color:#6B6F75">Labour (Co-op) · York Central</span></span><span class="chip a">++</span></div>
+        <div class="person"><span class="av">KL</span><span>Kim Leadbeater<br><span style="font-size:.72rem;color:#6B6F75">Labour · Spen Valley</span></span><span class="chip o">−−</span></div>
+        <h3>Closing soon</h3>
+        <div class="item"><span class="t">Thu 22 Oct · petition</span><br>Public inquiry into dopamine agonists</div>
+        <div class="item"><span class="t">Fri 13 Nov · petition</span><br>Men's mental health in RSE guidance</div>
+        <div class="item"><span class="t">Thu 19 Nov · consultation</span><br>Mobile phone-free schools (NI)</div>
+        <h3>Petitions moving</h3>
+        <div class="pet">Ban children's likeness promoting pornography <b>+3,214</b><div class="bar2"><i style="width:43%"></i></div></div>
+        <div class="pet">Protect the legal right to SEND support <b>+2,481</b><div class="bar2"><i style="width:100%"></i></div></div>
+      </div>
+    </div>
+  </main>
+</div></div>
+</section>
+
+<!-- ============================ 2 ============================ -->
+<section class="dir" id="d2">
+<p class="why"><b>2. Command.</b> A dark control room for people who live in it all day: dense panels, numbers first, the 5CA as a heat map across every issue, party splits on every vote. Best for the <b>policy team working the data</b>. The most powerful, but it suits analysts more than readers.</p>
+<div class="frame"><div class="d2">
+  <div class="rail"><i class="on">HOME</i><i>CAL</i><i>BILLS</i><i>VOTES</i><i>5CA</i><i>PET</i><i>WORLD</i></div>
+  <main>
+    <div class="top"><h1>Week 43 · 19–25 Oct</h1><div class="q">Search bills, MPs, votes, Hansard ... ( / )</div><span class="live">● store 50ff5df7 · 22:59 UTC</span></div>
+    <div class="grid">
+      <div class="p k"><h3>Dated, next 14 days</h3><b>22</b><span>sittings, stages, closes</span></div>
+      <div class="p k"><h3>Deadlines ≤ 21 days</h3><b style="color:#FF6B6B">3</b><span>1 closes Thursday</span></div>
+      <div class="p k"><h3>Tracked items</h3><b>456</b><span>UK 244 · abroad 212</span></div>
+      <div class="p k"><h3>Fastest petition</h3><b>+3,214</b><div class="spark"><i style="height:20%"></i><i style="height:28%"></i><i style="height:35%"></i><i style="height:42%"></i><i style="height:60%"></i><i style="height:100%"></i></div></div>
+
+      <div class="p s7"><h3>This week <span>calendar →</span></h3>
+        <div class="row"><span class="d">MON 19</span><span>Draft Conversion Practices Bill · Joint Committee (private)</span><span class="tg x">COMMITTEE</span></div>
+        <div class="row"><span class="d">TUE 20</span><span>Immigration and Asylum Bill · Committee, 9.25 and 14.00</span><span class="tg c">COMMONS</span></div>
+        <div class="row"><span class="d">TUE 20</span><span>🇵🇱 Two abortion bills · Sejm extraordinary committee</span><span class="tg x">ABROAD</span></div>
+        <div class="row"><span class="d">WED 21</span><span>Child-like Sexual Abuse Dolls (Offences) Bill</span><span class="tg c">COMMONS</span></div>
+        <div class="row"><span class="d">WED 21</span><span>🇧🇪 Euthanasia: advance directives for incapacity</span><span class="tg x">ABROAD</span></div>
+        <div class="row"><span class="d">THU 22</span><span>Short debate: consent age for puberty blockers</span><span class="tg l">LORDS</span></div>
+        <div class="row"><span class="d">THU 22</span><span>Petition closes: inquiry into dopamine agonists</span><span class="tg p">PETITION</span></div>
+      </div>
+      <div class="p s5"><h3>Last division on our ground <span>votes →</span></h3>
+        <div style="font-size:.86rem;margin-bottom:.5rem">Terminally Ill Adults Bill · 2R · 11 Sept · <b style="color:#3FCF8E">defeated 270–286</b></div>
+        <div class="pr"><span>Labour</span><div class="stack"><span style="width:47%;background:#8592A8">191</span><span style="width:38%;background:#3FCF8E">155</span><span style="width:15%;background:#232D42;color:#8592A8">56</span></div></div>
+        <div class="pr"><span>Conservative</span><div class="stack"><span style="width:15%;background:#8592A8">17</span><span style="width:77%;background:#3FCF8E">90</span><span style="width:8%;background:#232D42"></span></div></div>
+        <div class="pr"><span>Lib Dem</span><div class="stack"><span style="width:73%;background:#8592A8">52</span><span style="width:24%;background:#3FCF8E">17</span><span style="width:3%;background:#232D42"></span></div></div>
+        <div class="pr"><span>Reform UK</span><div class="stack"><span style="width:62%;background:#3FCF8E">5</span><span style="width:38%;background:#232D42;color:#8592A8">3</span></div></div>
+        <div style="font-size:.7rem;color:#8592A8;margin-top:.3rem">grey aye · green no (with us) · dark not voting</div>
+      </div>
+
+      <div class="p s8"><h3>5CA · the Commons on every issue <span>people →</span></h3>
+        <div class="heat">
+          <div class="h"></div><div class="h">++</div><div class="h">+</div><div class="h">−</div><div class="h">−−</div><div class="h">net</div>
+          <div class="h">Assisted dying</div><div style="background:#1E7A53">288</div><div style="background:#1F4A3A">23</div><div style="background:#3B2328">3</div><div style="background:#A33A3A">324</div><div class="sc" style="color:#FF6B6B">−16</div>
+          <div class="h">Gender medicine</div><div style="background:#1F5A43">136</div><div style="background:#1C2E2A">4</div><div style="background:#3B2328">3</div><div style="background:#C24242">419</div><div class="sc" style="color:#FF6B6B">−282</div>
+          <div class="h">Parental rights</div><div style="background:#1E6A4B">217</div><div style="background:#1C2E2A">1</div><div style="background:#3B2328">3</div><div style="background:#C24242">414</div><div class="sc" style="color:#FF6B6B">−199</div>
+          <div class="h">Sex-based rights</div><div style="background:#1F5A43">128</div><div style="background:#1C2E2A">6</div><div style="background:#3F2529">13</div><div style="background:#B03F3F">331</div><div class="sc" style="color:#FF6B6B">−210</div>
+          <div class="h">Freedom of religion</div><div style="background:#1F4A3A">64</div><div style="background:#1F4A3A">29</div><div style="background:#3B2328">6</div><div style="background:#3B2328">8</div><div class="sc" style="color:#3FCF8E">+79</div>
+          <div class="h">Free speech</div><div style="background:#1F5A43">150</div><div style="background:#1C2E2A">11</div><div style="background:#3F2529">15</div><div style="background:#C94545">460</div><div class="sc" style="color:#FF6B6B">−314</div>
+        </div>
+      </div>
+      <div class="p s4"><h3>Watched members</h3>
+        <div class="m"><span class="av">DK</span><span>Danny Kruger<small>Reform UK · E. Wiltshire</small></span><span class="sc" style="color:#3FCF8E">++</span></div>
+        <div class="m"><span class="av">TF</span><span>Tim Farron<small>Lib Dem · Westmorland</small></span><span class="sc" style="color:#3FCF8E">++</span></div>
+        <div class="m"><span class="av">RM</span><span>Rachael Maskell<small>Lab (Co-op) · York C.</small></span><span class="sc" style="color:#3FCF8E">++</span></div>
+        <div class="m"><span class="av">KL</span><span>Kim Leadbeater<small>Labour · Spen Valley</small></span><span class="sc" style="color:#FF6B6B">−−</span></div>
+        <div style="font-size:.7rem;color:#8592A8;margin-top:.4rem">assisted dying placement shown</div>
+      </div>
+    </div>
+  </main>
+</div></div>
+</section>
+
+<!-- ============================ 3 ============================ -->
+<section class="dir" id="d3">
+<p class="why"><b>3. Campaign.</b> CitizenGO's own blue and Roboto, rounded cards, and every block ends in an action: what to do, by when. It leads with <b>"act now"</b>, then shows people as faces and issues as colour tiles. Best for campaigners deciding what to launch this week, and it stays on brand.</p>
+<div class="frame"><div class="d3">
+  <header>
+    <div class="bar"><span class="logo">CitizenGO · Monitor</span><a class="on">This week</a><a>Calendar</a><a>Bills</a><a>Votes</a><a>People</a><a>Issues</a><a>Petitions</a><a>World</a></div>
+    <h1>Good morning. Three things need you this week.</h1>
+    <p>Monday 19 October · 22 dated items in the next fortnight · 3 deadlines in the next three weeks</p>
+  </header>
+  <div class="wrap">
+    <div class="acts">
+      <div class="act"><span class="lbl">Act by Thursday</span><b>Lords debate on puberty blocker consent</b><p>Brief friendly peers before Thursday's short debate.</p><span class="cta">Open the debate pack →</span></div>
+      <div class="act w"><span class="lbl">Watch Tuesday</span><b>Immigration and Asylum Bill, committee</b><p>Two new clauses tabled: NC5 deportation powers, NC6 EU asylum pact.</p><span class="cta">See the amendments →</span></div>
+      <div class="act g"><span class="lbl">Momentum</span><b>+3,214 on the child-likeness petition</b><p>Now 43,514: the fastest on our ground, heading for 100,000.</p><span class="cta">Share it →</span></div>
+    </div>
+    <div class="two">
+      <div class="card"><h2>This week in Parliament <a>Full calendar</a></h2>
+        <div class="day"><span class="dt"><small>Mon</small>19</span><span><span class="pill" style="background:#EEE6FB;color:#6A3FC2">Committee</span>Draft Conversion Practices Bill, private meeting</span></div>
+        <div class="day"><span class="dt"><small>Tue</small>20</span><span><span class="pill" style="background:#E6F4EA;color:#2E8B3A">Commons</span>Immigration and Asylum Bill, committee</span></div>
+        <div class="day"><span class="dt"><small>Wed</small>21</span><span><span class="pill" style="background:#E6F4EA;color:#2E8B3A">Commons</span>Child-like Sexual Abuse Dolls (Offences) Bill</span></div>
+        <div class="day"><span class="dt"><small>Thu</small>22</span><span><span class="pill" style="background:#FCE8E6;color:#C0392B">Lords</span>Consent age for puberty blockers and hormones</span></div>
+        <div class="day"><span class="dt"><small>Tue</small>20</span><span><span class="pill" style="background:#EEF4FF;color:#4285f4">🇵🇱 Poland</span>Two abortion bills in Sejm committee</span></div>
+        <h2 style="margin-top:1.2rem">Our issues <a>All 13</a></h2>
+        <div class="issues">
+          <div class="iss" style="background:#4285f4"><b>Assisted dying</b>2R fell 270–286 · 2 bills</div>
+          <div class="iss" style="background:#DB544F"><b>Abortion</b>4 items · Poland, Belgium</div>
+          <div class="iss" style="background:#2E8B57"><b>Parental rights</b>3 bills · 1 consultation</div>
+          <div class="iss" style="background:#7B61C9"><b>Gender medicine</b>Lords debate Thu</div>
+        </div>
+      </div>
+      <div class="card"><h2>Where MPs stand <a>Assisted dying · 5CA</a></h2>
+        <div class="meter"><i style="width:44%;background:#55B159"></i><i style="width:4%;background:#A8D8AA"></i><i style="width:3%;background:#EEE"></i><i style="width:49%;background:#DB544F"></i></div>
+        <div style="display:flex;justify-content:space-between;font-size:.8rem"><span><b style="color:#2E8B3A">311</b> with us</span><span><b style="color:#C0392B">327</b> against</span></div>
+        <div class="face"><span class="av" style="background:#2E8B57">DK</span><span><b>Danny Kruger</b><small>Reform UK · East Wiltshire</small></span><span class="st" style="background:#E6F4EA;color:#2E8B3A">Strong ally</span></div>
+        <div class="face"><span class="av" style="background:#2E8B57">RM</span><span><b>Rachael Maskell</b><small>Labour (Co-op) · York Central</small></span><span class="st" style="background:#E6F4EA;color:#2E8B3A">Strong ally</span></div>
+        <div class="face"><span class="av" style="background:#C0392B">KL</span><span><b>Kim Leadbeater</b><small>Labour · Spen Valley</small></span><span class="st" style="background:#FCE8E6;color:#C0392B">Strong opponent</span></div>
+        <h2 style="margin-top:1.2rem">How they voted <a>Vote tracker</a></h2>
+        <div style="font-size:.88rem">Terminally Ill Adults Bill, Second Reading · <b style="color:#2E8B3A">defeated 270–286</b></div>
+        <div class="meter" style="height:.7rem"><i style="width:48.5%;background:#B8C0CA"></i><i style="width:51.5%;background:#4285f4"></i></div>
+        <div style="font-size:.78rem">Postcode or name: <span style="border:1px solid #DDE2E8;border-radius:999px;padding:.15rem .7rem;color:#8A9097">e.g. SW1A 0AA</span></div>
+      </div>
+    </div>
+  </div>
+</div></div>
+</section>
+
+<!-- ============================ 4 ============================ -->
+<section class="dir" id="d4">
+<p class="why"><b>4. Workspace.</b> A quiet working tool in the style of Linear or Notion: white, thin lines, keyboard shortcuts. Bills sit on a <b>board by stage</b>, so it is clear at a glance where each one is. Best if staff use it daily to <b>manage</b> bills and assign follow-ups (owners, notes) more than to read.</p>
+<div class="frame"><div class="d4">
+  <aside>
+    <div class="ws"><i></i>CGO Monitor</div>
+    <a class="on">Home</a><a>Inbox <span>8</span></a><a>Calendar</a><a>My watch list <span>5</span></a>
+    <h6>Track</h6><a>Bills <span>12</span></a><a>Amendments <span>12</span></a><a>Votes</a><a>Petitions <span>15</span></a><a>Questions <span>154</span></a><a>Consultations <span>4</span></a>
+    <h6>People</h6><a>Members and 5CA</a><a>Find my MP</a>
+    <h6>World</h6><a>23 parliaments <span>212</span></a>
+  </aside>
+  <main>
+    <div class="crumbs"><span>Home · week 43</span><span>Search <kbd>/</kbd> New note <kbd>N</kbd></span></div>
+    <h1>Bills on our ground</h1>
+    <div class="tabs"><span class="on">Board</span><span>List</span><span>Timeline</span><span>Calendar</span></div>
+    <div class="board">
+      <div><div class="colh"><span>Awaiting 2nd reading</span><span>3</span></div>
+        <div class="tk"><b>Hospice Funding Bill</b><div class="ft"><span><span class="dot" style="background:#4285f4"></span>Assisted dying</span><span>27 Nov</span></div></div>
+        <div class="tk"><b>Complications from Abortions (Annual Report) Bill [HL]</b><div class="ft"><span><span class="dot" style="background:#DB544F"></span>Abortion</span><span>TBA</span></div></div>
+        <div class="tk"><b>RSE (Further Education Sector) Bill</b><div class="ft"><span><span class="dot" style="background:#2E8B57"></span>Parental</span><span>4 Dec</span></div></div></div>
+      <div><div class="colh"><span>Fell at 2nd reading</span><span>1</span></div>
+        <div class="tk"><b>Terminally Ill Adults (End of Life) Bill</b><div class="ft"><span><span class="dot" style="background:#4285f4"></span>2R fell 270–286</span><span>11 Sep</span></div></div></div>
+      <div><div class="colh"><span>Committee</span><span>3</span></div>
+        <div class="tk" style="border-color:#3B6FE0"><b>Immigration and Asylum Bill</b><div class="ft"><span><span class="dot" style="background:#8A9097"></span>2 new amendments</span><span style="color:#3B6FE0;font-weight:600">Tue</span></div></div>
+        <div class="tk"><b>Infants, Parents and Carers Bill</b><div class="ft"><span><span class="dot" style="background:#2E8B57"></span>Parental</span><span>Committee</span></div></div>
+        <div class="tk"><b>Child-like Sexual Abuse Dolls (Offences) Bill</b><div class="ft"><span><span class="dot" style="background:#2E8B57"></span>Child protection</span><span style="color:#3B6FE0;font-weight:600">Wed</span></div></div></div>
+      <div><div class="colh"><span>Report and 3R</span><span>1</span></div>
+        <div class="tk"><b>Courts and Tribunals Bill</b><div class="ft"><span><span class="dot" style="background:#2E8B57"></span>Clause 17</span><span>Remaining</span></div></div></div>
+      <div><div class="colh"><span>Act or made</span><span>2</span></div>
+        <div class="tk"><b>CWSA 2026 (Establishment of Schools) Regs</b><div class="ft"><span><span class="dot" style="background:#7B61C9"></span>SI · made</span><span>16 Jul</span></div></div>
+        <div class="tk"><b>Crime and Policing Act 2026</b><div class="ft"><span><span class="dot" style="background:#DB544F"></span>Abortion</span><span>Act</span></div></div></div>
+    </div>
+    <div class="lower">
+      <div class="sec"><h3>Recent divisions <span>Votes →</span></h3>
+        <table>
+          <tr><td class="n">11 Sep</td><td>Terminally Ill Adults Bill · 2R</td><td><div class="vb"><i style="width:48.5%;background:#C7CCD3;display:block"></i><i style="width:51.5%;background:#2E9D63;display:block"></i></div></td><td class="s a">270–286</td></tr>
+          <tr><td class="n">8 Jul</td><td>CWSA Establishment of Schools Regs</td><td><div class="vb"><i style="width:78%;background:#C7CCD3;display:block"></i><i style="width:22%;background:#D64545;display:block"></i></div></td><td class="s">369–102</td></tr>
+        </table>
+      </div>
+      <div class="sec"><h3>Members on assisted dying <span>5CA →</span></h3>
+        <table>
+          <tr><td>Danny Kruger</td><td class="n">Reform UK</td><td class="s a">++ ally</td></tr>
+          <tr><td>Rachael Maskell</td><td class="n">Labour</td><td class="s a">++ ally</td></tr>
+          <tr><td>Tim Farron</td><td class="n">Lib Dem</td><td class="s a">++ ally</td></tr>
+          <tr><td>Kim Leadbeater</td><td class="n">Labour</td><td class="s o">−− opponent</td></tr>
+        </table>
+      </div>
+    </div>
+  </main>
+</div></div>
+</section>
+
+<script>
+document.querySelectorAll('.switch button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.switch button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.dir').forEach(d => d.classList.toggle('on', d.id === 'd' + b.dataset.d));
+  window.scrollTo(0, 0);
+});
+</script>
+</body></html>

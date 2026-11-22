@@ -120,6 +120,9 @@ class Edition:
     sitting_missing: list = field(default_factory=list)
     petitions: list = field(default_factory=list)       # dicts, countdown.petitions_from_store
     gov_publications: list = field(default_factory=list)  # dicts, countdown.publications_from_store
+    # Official statistics (22 October 2026): countdown.stats_from_store.
+    stats_released: list = field(default_factory=list)
+    stats_upcoming: list = field(default_factory=list)
     source_notes: list = field(default_factory=list)    # coverage lines for absent sources
     late_detections: int = 0   # actionable devolved items first seen <21 days from deadline
 
@@ -543,7 +546,7 @@ def render_deadlines(edition):
 
 # Absolute by default so the link works from a Slack canvas and an Asana task
 # as well as from the partner site itself; settings.partner_site_url overrides.
-COMPANION_URL = "https://parl-monitor-partner.vercel.app/questions.html"
+COMPANION_URL = "https://parliamentary-monitor.vercel.app/questions.html"
 
 QUESTIONS_HEADING = "What ministers were asked - and what they said"
 
@@ -1249,7 +1252,7 @@ def render_devolved(edition):
     Deadlines lead, because they are the only part anyone can act on.
     """
     d = edition.devolved or {}
-    if not any(d.get(k) for k in ("consultations", "bills", "divisions")):
+    if not any(d.get(k) for k in ("consultations", "bills", "divisions", "secleg")):
         return None
     # The old subheading asserted non-actionability as a blanket --
     # jurisdiction as a proxy for actionability -- which is the design
@@ -1293,6 +1296,27 @@ def render_devolved(edition):
         for v in d["divisions"]:
             out.append("- {0} - {1} ({2})".format(
                 v["dated"], v["title"], v["result"]))
+        out.append("")
+
+    # 23 October 2026 (Chris, "source the data where we are short"): the
+    # devolved legislatures' instruments on our ground (run_weekly.
+    # devolved_from_store, sec_leg), as Westminster's sit in "Secondary
+    # legislation": procedure in the instrument's own words, status from
+    # its recorded steps.
+    if d.get("secleg"):
+        out.append("**Secondary legislation on our ground**")
+        out.append("")
+        out.append("| Instrument | Where | Procedure | Status |")
+        out.append("|---|---|---|---|")
+        for r in d["secleg"]:
+            name = (r["title"] or "").replace("|", "/")
+            cell = "[{0}]({1})".format(name, r["url"]) if r.get("url") else name
+            status = r.get("status") or "status not yet recorded"
+            if r.get("moved"):
+                status = "**Moved this week.** " + status
+            out.append("| {0} | {1} | {2} | {3} |".format(
+                cell, r["where"], (r.get("procedure") or "none printed").replace("|", "/"),
+                status.replace("|", "/")))
         out.append("")
     return "\n".join(out).rstrip()
 
@@ -1450,7 +1474,9 @@ def render(edition):
     if block:
         parts.append(block)
     for block in (countdown.render_petitions(edition.petitions, week_commencing=edition.week_commencing),
-                  countdown.render_publications(edition.gov_publications)):
+                  countdown.render_publications(edition.gov_publications),
+                  countdown.render_stats(edition.stats_released, edition.stats_upcoming,
+                                         week_commencing=edition.week_commencing)):
         if block:
             parts.append(block)
 

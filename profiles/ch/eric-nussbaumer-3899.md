@@ -1,6 +1,6 @@
 # Eric Nussbaumer
 
-Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SP; latest seen in the member list
 - **Constituency or region:** Basel-Landschaft
@@ -18,21 +18,34 @@ Group spells, as the source dates them: S (3 December 2007 to 26 April 2026).
 
 Party spells, as the source dates them: SP (3 December 2007 to 26 April 2026).
 
+## 5CA placement
+
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-26; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-21; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: S (first 4 December 2023, last 20 March 2026).
+- Recorded at votes in the store: S (first 2 December 2019, last 20 March 2026).
 
-## Votes on our ground (171)
+## Votes on our ground (476)
 
-Recorded positions (171): “Präsident” 83, “Ja” 57, “Nein” 27, “Nicht teilgenommen” 4.
-By area (every vote): abortion: “Präsident” 14, “Nein” 1; assisted dying: “Ja” 2, “Präsident” 2; gender medicine and children: “Nein” 1, “Präsident” 1; conversion practices: “Präsident” 1; sex-based rights: “Präsident” 21, “Ja” 4, “Nein” 1, “Nicht teilgenommen” 1; parental rights and education: “Präsident” 6, “Ja” 2, “Nein” 1; free speech and civil liberties: “Ja” 7, “Präsident” 4, “Nein” 3, “Nicht teilgenommen” 1; religious freedom: “Präsident” 9, “Ja” 3, “Nein” 2; marriage and family: “Präsident” 49, “Ja” 39, “Nein” 20, “Nicht teilgenommen” 1; prostitution and trafficking: “Präsident” 11; organ donation: “Nicht teilgenommen” 1.
+Recorded positions (476): “Ja” 242, “Nein” 118, “Präsident” 92, “Nicht teilgenommen” 13, “Entschuldigt” 8, “Enthaltung” 3.
+By area (every vote): abortion: “Präsident” 16, “Ja” 3, “Entschuldigt” 1, “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Ja” 5, “Präsident” 2; gender medicine and children: “Ja” 10, “Nein” 2; conversion practices: “Ja” 6, “Nein” 1, “Präsident” 1; sex-based rights: “Präsident” 23, “Ja” 22, “Nein” 11, “Nicht teilgenommen” 4, “Entschuldigt” 1; parental rights and education: “Ja” 16, “Präsident” 7, “Entschuldigt” 2, “Enthaltung” 1, “Nein” 1; free speech and civil liberties: “Ja” 16, “Nein” 6, “Präsident” 4, “Nicht teilgenommen” 2, “Entschuldigt” 1; religious freedom: “Präsident” 11, “Ja” 10, “Nein” 8, “Nicht teilgenommen” 1; marriage and family: “Ja” 150, “Nein” 89, “Präsident” 51, “Nicht teilgenommen” 5, “Entschuldigt” 4, “Enthaltung” 1; surrogacy and embryology: “Ja” 2, “Entschuldigt” 1; prostitution and trafficking: “Präsident” 11, “Ja” 8, “Entschuldigt” 2, “Nein” 2; organ donation: “Ja” 13, “Nein” 3, “Nicht teilgenommen” 2, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 360 vote(s): with their party's majority 353, against it 7.
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 4, against us 16 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 20 Mar 2026 | Ja | S (at the vote) | [Vote final; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passes the bill allowing couples to use double-barrelled surnames when they marry, in the final vote (read by the free session judge) | marriage and family, tier 1 |
-| 20 Mar 2026 | Nein | S (at the vote) | [Proposition de la commission (ne pas donner suite); on: Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240321) · bill's areas | free speech and civil liberties |
+| 20 Mar 2026 | Nein | S (at the vote) | [Proposition de la commission (ne pas donner suite); on: Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240321) · bill's areas · **against their party's majority** (derived from the roll call) · their vote meant: for the CN Vontobel's proposal (donner suite) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 18 Mar 2026 | Nein | S (at the vote) | [Adopter la motion; on: Ablehnung des Entwurfes des CA+ der WHO und der Änderung der IGV 2005, welche die Souveränität der Schweiz verletzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243038) · bill's areas | free speech and civil liberties |
 | 17 Mar 2026 | Ja | S (at the vote) | [Proposition de la majorité et du Conseil fédéral (adopter la motion); on: Dem Antisemitismusbericht Rechnung tragen und Massnahmen gegen Ra…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253807) · bill's areas | religious freedom |
 | 12 Mar 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Bekämpfung von Desinformation und Beeinflussungstätigkeiten. Der Bundesrat soll einen Antrag der Schweiz auf Beoba…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244626) · bill's areas | free speech and civil liberties |
@@ -52,7 +65,13 @@ The latest 20:
 | 9 Dec 2025 | Nein | S (at the vote) | [Proposition de la majorité (selon CE = biffer); on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · bill's areas | marriage and family |
 | 8 Dec 2025 | Nein | S (at the vote) | [A231.0247 Protection et droits de l’enfant; on: Voranschlag 2026 mit integriertem Aufgaben- und Finanzplan 2027-2029](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250041) | parental rights and education, tier 2 |
 
-151 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+456 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Mar 2021 | [Menschenrechte und Religionsfreiheit in Algerien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20213260) | 21.3260 | submitted by | religious freedom |
 
 ## Attendance
 

@@ -1,10 +1,11 @@
 """Hungary: what became law, from the Magyar Közlöny (src/hu_store.py,
 tools/hu_gazette.py). Phase 0 (HU6, 10 October 2026).
 
-A "became law" edition. The Országgyűlés's bills and recorded votes are not
-collected: parlament.hu answers us with a CAPTCHA (never solved or worked
-around), and its W-API needs a personal token (HU1), so every edition
-carries a standing line saying so. What the gazette gives is the end of the
+Phase 0 was a "became law" edition: parlament.hu answers us with a CAPTCHA
+(never solved or worked around) and its W-API needs a personal token (HU1).
+SINCE 20 OCTOBER 2026 the token is issued and the W-API is read weekly
+(tools/hu_rollcalls.py): votes, positions, papers and members are the
+House's own record, and the standing line says so (STANDING_WAPI). What the gazette gives is the end of the
 process: each Act, amendment to the Fundamental Law, resolution of the
 Országgyűlés, government resolution and decree, ministerial decree and
 Constitutional Court (AB) decision, as its contents page lists them, a week
@@ -48,6 +49,8 @@ from __future__ import annotations
 
 import json
 
+from src import agenda
+from src import courts
 from src import country_edition as ce
 from src import hu_store
 
@@ -92,6 +95,14 @@ STANDING_KARZAT = (
     "has the official gazette alone: what became law, a week or more after the vote, without "
     "positions.")
 KARZAT_ITEM = "From karzat's open data (github.com/abognar-git/karzat), CC BY 4.0."
+# The W-API (20 October 2026, tools/hu_rollcalls.py): the House's own record,
+# read weekly with the Office's access code (HU1).
+STANDING_WAPI = (
+    "Bills, recorded votes and every member's position come from the Országgyűlés's own record "
+    "through its W-API, read weekly since {0} (the term from 9 May 2026); what became law, from "
+    "the official gazette.{1}")
+KARZAT_LEFT = (" A few older rows the W-API does not carry are still karzat's open data ({0}, "
+               "CC BY 4.0), marked where shown.")
 
 # karzat's words for what was put, and ours. First match wins.
 MOTIONS = (
@@ -132,10 +143,26 @@ def karzat_source(conn):
     return got[0] if got else None
 
 
+def wapi_source(conn):
+    """The W-API's hu_sources row, or None (tools/hu_rollcalls.py has not run)."""
+    got = ce.rows(conn, "SELECT * FROM hu_sources WHERE source = ?", (hu_store.WAPI,))
+    return got[0] if got else None
+
+
 def notice(conn, today, dm):
-    """The standing line, in every edition and DM (quiet weeks included);
-    with karzat's data loaded, it credits karzat (CC BY 4.0)."""
+    """The standing line, in every edition and DM (quiet weeks included):
+    the W-API once it has run; before that, karzat's data credited (CC BY
+    4.0), or the gazette alone."""
+    wapi = wapi_source(conn)
     src = karzat_source(conn)
+    if wapi:
+        if dm:
+            return "_Bills and votes from the parliament's own record (its W-API); laws from the gazette._"
+        left = ce.rows(conn, "SELECT COUNT(*) FROM hu_divisions WHERE source LIKE ?",
+                       (hu_store.KARZAT + "@%",))
+        return "> " + STANDING_WAPI.format(
+            long_date(wapi["loaded_at"]) if wapi["loaded_at"] else "October 2026",
+            KARZAT_LEFT.format(hu_store.KARZAT_URL) if src and left and left[0][0] else "")
     if dm:
         if src:
             return ("_Bills and votes from {0} to {1} from karzat's open data (CC BY 4.0); "
@@ -357,15 +384,16 @@ def post_render(conn, country, today, text, wl):
 
 
 COUNTRY = ce.Country(
-    cc="hu", name="Hungary", chamber="Országgyűlés, through the Magyar Közlöny",
+    cc="hu", name="Hungary", chamber="Országgyűlés (its W-API) and the Magyar Közlöny",
     language="Hungarian",
     taxonomies=(("taxonomy-hu.yaml", "hu"),),
-    items=items, watchlist=watchlist, flag=":flag-hu:",
+    items=courts.with_rulings("hu", items), watchlist=watchlist, flag=":flag-hu:",
     kinds=("law", "gazette", "vote", "new", "question"),
-    members_note="Member positions only for the votes of 9 May to 28 August 2026, from "
-                 "karzat's open data; after that the gazette records what became law, not "
-                 "who voted",
+    members_note="Every member's position on every recorded vote, from the Országgyűlés's own "
+                 "record (its W-API, by name, joined to the members' list), the group as the "
+                 "record gives it at the vote",
     notice=notice, post_render=post_render,
+    week_ahead=agenda.week_ahead_fn("hu"), ahead_note=agenda.ahead_note_fn("hu"),
     coverage=("The Magyar Közlöny is read in full, every issue; each contents entry is "
               "classified by its Hungarian title.",
               "Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, "
@@ -373,9 +401,12 @@ COUNTRY = ce.Country(
               "watched.",
               "The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) "
               "are not read.",
-              "Votes and papers before the token (HU1) come from karzat's open data, a "
-              "one-off backfill of 9 May to 28 August 2026 (tools/hu_karzat_backfill.py); "
-              "a paper's status is as karzat last saw it."),
+              "Members, sitting days, recorded votes with every member's position, and the "
+              "term's papers with their events come from the Országgyűlés's W-API "
+              "(tools/hu_rollcalls.py, weekly, the term from 9 May 2026); the amendment a vote "
+              "names is read from its PDF (tools/amendment_text.py --cc hu).",
+              "karzat's open data (a one-off backfill of 9 May to 28 August 2026) stands only "
+              "where the W-API has not replaced it; such rows are marked."),
 )
 
 

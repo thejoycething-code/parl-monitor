@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bizottsagok>
+                <bizottsag
+                    id="002J"
+                    title="Agrár- és Élelmiszergazdasági Bizottság">
+                    <albizottsagok>
+                            <albizottsag
+                                    id="003E"
+                                    title="Ellenőrző Albizottság"/>
+                    </albizottsagok>
+            </bizottsag>
+            <bizottsag
+                    id="0033"
+                    title="A Spontán Privatizációt és a Közvagyon Elvesztését Feltáró Vizsgálóbizottság">
+                    <albizottsagok/>
+            </bizottsag>
+</bizottsagok>

@@ -32,12 +32,51 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Mexico weekly}"
 if [ "${MX_RECLASSIFY:-}" = "true" ]; then
   python3 tools/mx_rollcalls.py --reclassify
+  python3 tools/mx_chamber.py --reclassify || echo "  [gap] mx-chamber: reclassify failed"
 fi
 rc=0
 # The first run reads every vote of the LXVI (285 to 2 October 2026, about
 # nine pages each at one a second); the budget stops it cleanly and the rest
 # drains on later runs.
 python3 tools/mx_rollcalls.py --budget-seconds 2400 || rc=$?
+# The reservas decided before each vote on reserved articles (20 October 2026,
+# branch gaps-latam, tools/mx_reservas.py): the Gaceta Parlamentaria's Proyecto
+# de Acta of the sitting, tied to the vote by date and tally; robots.txt asked
+# on the runner (the hosts refuse UK addresses: unmeasured until this runs).
+# At most five minutes; exit 3 is gaps recorded; never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/mx_reservas.py --budget-seconds 300 \
+    || echo "  [gap] mx-reservas recorded gaps or failed; the next run retries"
+fi
+# The GitHub half widened (23 October 2026: Chris, 'Try everything here now';
+# tools/mx_gaceta.py, src/agendas/mx.py): one walk of the Gaceta's day issues
+# from tomorrow back ten days for the plenary's orden del día and the
+# committees' convocatorias (country_agenda), the proposiciones con punto de
+# acuerdo on our ground (mx_questions) and the seat changes the actas narrate
+# (mx_seat_events: oaths, leaves, returns); and, every 28 days, each sitting
+# deputy's SITL curricula (mx_profiles; 499 pages at one a second, its own
+# ten-minute budget). Before the length-of-service step, which reads the oaths.
+# About 60 requests a run besides the curricula, then (13 November 2026) the
+# older issues' proposiciones back to the LXVI's start, newest first, on their
+# own 15-minute clock (--backlog-seconds) until none is owed. Exit 3 is gaps
+# recorded; never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/mx_gaceta.py --profiles --budget-seconds 300 --profile-budget-seconds 600 \
+    || echo "  [gap] mx-gaceta recorded gaps or failed; the next run retries"
+fi
+# Plenary speeches (29 October 2026: Chris, "Extend Mexico"; tools/mx_chamber.py):
+# the Crónica Parlamentaria's versiones estenográficas / Diario de los Debates on
+# cronica.diputados.gob.mx, robots.txt asked here on the runner (the host refuses
+# UK addresses). Its indexes are remembered (data/mx-chamber-state.json); each
+# sitting is read once (mx_record_reads), at most eight a run, oldest first;
+# speeches on our ground into mx_speeches. Five minutes at most; exit 3 is gaps
+# recorded; never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  # 15 minutes, not 5 (13 November 2026): the LXVI's older sittings drain too
+  # (tools/mx_chamber.py LXVI_FROM), at about two seconds a sitting.
+  python3 tools/mx_chamber.py --budget-seconds "$(bash tools/collector_budget.sh 900 "$SECONDS")" \
+    || echo "  [gap] mx-chamber recorded gaps or failed; the next run retries"
+fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
 # member has sat, from the SITL legislatures already in the store, no fetch;
 # (the tool skips a read that is not due), before the profiles and vote pages read it.
@@ -57,7 +96,9 @@ fi
 # docs/mexico-regions-scope.md, 12 October 2026): what each readable state
 # lists, stored in mxs_items for the edition's "State congresses" section,
 # plus the decrees four closed congresses adopted, read from their states'
-# official gazettes (SLP, Campeche, Durango, Querétaro; same step and clock).
+# official gazettes (SLP, Campeche, Durango, Querétaro; same step and clock),
+# and, through the Supreme Court's compilation of the gazettes, Puebla and
+# (29 October 2026) the 14 states with no congress reader: adopted acts only.
 # Here, on GitHub, because several state hosts refuse UK addresses as the
 # Chamber's do. Its own clock (15 minutes); exit 3 means it stored what it
 # could and recorded gaps. Any failure is a [gap] line and never costs the
@@ -82,12 +123,25 @@ if [ "$rc" -ne 0 ] && [ "$rc" -ne 3 ]; then
   echo "mx-rollcalls failed (exit $rc)"
   exit "$rc"
 fi
+# Court rulings (tools/country_courts.py, src/court_sources/mx.py; parity
+# package 6, 21 October 2026): the constitutional or supreme court's new
+# decisions into mx_rulings, before the edition, which shows those on our
+# ground. At most five minutes of what the hour leaves
+# (tools/collector_budget.sh); robots.txt asked for every request; exit 3
+# is gaps recorded. Never fatal: a failure is a [gap] line.
+python3 tools/country_courts.py mx --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] mx-courts recorded gaps or failed; the next run retries"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh mx
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment deadlines are this week's
+# countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh mx
 # The edition, from the store just collected (not when the collector failed
 # outright: a half-read week is not worth a DM).
 export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
@@ -118,5 +172,13 @@ fi
 # failure is a [gap] line and never costs the store.
 python3 tools/country_briefs.py --cc mx \
   || echo "  [gap] country-briefs failed for mx; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, from the store as it stands; sends nothing, no social clips. A
+# failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc mx \
+  || echo "  [gap] debate packs failed for mx; last week's packs stand"
 [ "$rc" -eq 3 ] && echo "mx-rollcalls recorded gaps; keeping what it stored"
 exit 0

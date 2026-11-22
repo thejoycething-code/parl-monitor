@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>__TITLE__</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Christopher, 20 October 2026: question tabs over member cards, with a
+   focus issue and a Cards / Table switch (docs/cgo-5ca-matrix-cards.html,
+   option 3). Tabs: Everyone first, then allies, opponents, mixed records,
+   no record. Focus issues in alphabetical order. */
+:root { --blue:#4285f4; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --line:#EEF1F6; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--blue); text-decoration:none; }
+.mxp { max-width:76rem; margin:0 auto; padding:1.2rem 1.5rem 3rem; }
+.ey { font-size:.7rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:var(--blue); }
+.mxp h1 { margin:.2rem 0 .7rem; font:900 2rem Roboto, sans-serif; color:var(--head); }
+.banner { font-size:.8rem; background:#FFF6D6; border:1px solid #F1DE9B; color:#6b5300; border-radius:10px; padding:.5rem .8rem; margin:0 0 1rem; }
+.qtabs { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.5rem; }
+.qtabs button { background:#fff; border:2px solid #E3E8F0; border-radius:12px; padding:.45rem .9rem; font:700 .86rem Roboto, sans-serif; color:#2B2F33; cursor:pointer; text-align:left; }
+.qtabs button em { display:block; font-style:normal; font-size:1.2rem; font-weight:900; color:var(--blue); }
+.qtabs button[data-g="allies"] em { color:#1B7F3B; } .qtabs button[data-g="opp"] em { color:#B80000; } .qtabs button[data-g="none"] em { color:#8A9097; }
+.qtabs button.on { border-color:var(--blue); box-shadow:0 6px 18px #4285f426; }
+.gdesc { margin:0 0 .8rem; font-size:.88rem; }
+.focus { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem; margin-bottom:.8rem; }
+.lbi { font-size:.62rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; margin-right:.3rem; }
+.focus button { border:1px solid #D6E4FD; border-radius:999px; padding:.22rem .7rem; font:700 .76rem Roboto, sans-serif; color:var(--blue); background:#fff; cursor:pointer; }
+.focus button.on { background:#2B2F33; color:#fff; border-color:#2B2F33; }
+/* Each picked issue gets its own colour (option C3, Christopher, 20 October
+   2026): a ring and dot on the selector, a dot on the card's chip and a bar
+   under its square in the strip, so with several picks you can tell which
+   square is which. The colours avoid green, yellow, grey and red, which
+   already mean with us, mixed, no evidence and against. */
+.focus button[aria-pressed="true"] { background:#fff; color:#2B2F33; border:2px solid var(--fc); padding:.17rem .65rem; }
+.focus button[aria-pressed="true"]::before { content:""; display:inline-block; width:.55rem; height:.55rem; border-radius:50%; background:var(--fc); margin-right:.35rem; vertical-align:.02em; }
+.foc { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.35rem; }
+.fz { display:inline-flex; align-items:center; gap:.35rem; background:var(--bg); border-radius:9px; padding:.2rem .5rem .2rem .2rem; font-size:.78rem; font-weight:700; color:var(--head); }
+.fz::after { content:""; width:.55rem; height:.55rem; border-radius:50%; background:var(--fc); margin:0 .1rem 0 .1rem; }
+.fz i { display:inline-grid; place-items:center; min-width:2.2rem; height:1.5rem; border-radius:7px; font-style:normal; font-weight:900; font-size:.74rem; }
+.cbar { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; background:#fff; border-radius:14px; padding:.55rem .7rem; box-shadow:0 1px 3px #2B2F3314; margin-bottom:.9rem; position:relative; }
+.cbar input { flex:1; min-width:14rem; border:1px solid #E3E8F0; border-radius:999px; padding:.45rem .9rem; font:inherit; }
+.pill { border:1px solid #D6E4FD; background:#fff; color:var(--blue); border-radius:999px; padding:.4rem .85rem; font:700 .8rem Roboto, sans-serif; cursor:pointer; }
+.pill.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+.cbar select { border:0; background:#EEF4FF; color:var(--blue); font:700 .8rem Roboto, sans-serif; border-radius:999px; padding:.42rem .8rem; }
+.vt { display:inline-flex; background:#F4F7FC; border-radius:999px; padding:3px; }
+.vt button { border:0; background:none; border-radius:999px; padding:.3rem .8rem; font:700 .8rem Roboto, sans-serif; color:#52575C; cursor:pointer; }
+.vt button.on { background:#fff; color:var(--blue); box-shadow:0 1px 4px #2B2F3326; }
+.shown { font-size:.8rem; margin-left:auto; } .shown b { color:var(--head); }
+.pcnote { font-size:.78rem; color:var(--blue); }
+#partypanel { display:none; position:absolute; top:3rem; left:.7rem; z-index:20; background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; padding:.7rem .9rem; columns:2; column-gap:1.4rem; max-width:34rem; }
+#partypanel.open { display:block; }
+#partypanel label { display:block; white-space:nowrap; font-size:.86rem; padding:.08rem 0; }
+#partypanel .count { opacity:.55; }
+#partypanel .acts { column-span:all; border-top:1px solid #EEF1F6; margin-top:.4rem; padding-top:.4rem; }
+.key { display:flex; flex-wrap:wrap; gap:.3rem .9rem; font-size:.74rem; margin-bottom:.7rem; }
+.key b { display:inline-grid; place-items:center; width:1.15rem; height:1.15rem; border-radius:4px; background:#2B2F33; color:#fff; font-size:.6rem; margin-right:.25rem; }
+.mcs { display:grid; grid-template-columns:repeat(auto-fill, minmax(17.5rem, 1fr)); gap:.6rem; }
+.mc { background:#fff; border-radius:14px; padding:.8rem; box-shadow:0 1px 3px #2B2F3314; display:grid; grid-template-columns:auto 1fr auto; gap:.3rem .6rem; align-items:center; }
+.ph { width:44px; height:44px; border-radius:50%; object-fit:cover; object-position:50% 20%; background:var(--line); }
+.mci b { display:block; color:var(--head); line-height:1.25; } .mci b a { color:var(--head); }
+.mci small { font-size:.74rem; color:#8A9097; }
+/*__PARTY_CSS__*/
+.nt { font-weight:900; font-size:1.1rem; } .nt.pos { color:#1B7F3B; } .nt.neg { color:#B80000; }
+.strip { grid-column:1/-1; display:grid; grid-template-columns:repeat(11, 1fr); gap:3px; margin-top:.3rem; }
+.strip i { height:1.15rem; border-radius:4px; }
+.strip.f { padding-bottom:.45rem; }
+.strip i.fo { position:relative; }
+.strip i.fo::after { content:""; position:absolute; left:0; right:0; bottom:-.45rem; height:.25rem; border-radius:2px; background:var(--fc); }
+.mx th.ang.on { box-shadow:inset 0 -4px 0 var(--fc, var(--blue)); }
+.why2 { grid-column:1/-1; font-size:.78rem; line-height:1.4; margin-top:.3rem; }
+.why2 .g { color:#1B7F3B; font-weight:700; } .why2 .r { color:#B80000; font-weight:700; }
+.more { display:block; margin:1rem auto 0; }
+.tw { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; overflow:auto; max-height:80vh; }
+table.mx { border-collapse:separate; border-spacing:0; width:100%; font-size:.86rem; }
+.mx th { position:sticky; top:0; background:#fff; z-index:2; border-bottom:1px solid #E3E8F0; vertical-align:bottom; cursor:pointer; }
+.mx th.who { text-align:left; padding:.6rem 1rem; font-size:.66rem; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; left:0; z-index:3; }
+.mx th.ang { height:8rem; width:3rem; padding:0 0 .5rem; white-space:nowrap; }
+.mx th.ang span { display:inline-block; transform:rotate(-45deg); transform-origin:left bottom; margin-left:1.6rem; font-weight:700; font-size:.74rem; color:#2B2F33; }
+.mx th.ang.on span { color:var(--blue); }
+.mx td { border-bottom:1px solid var(--line); text-align:center; padding:.3rem .15rem; }
+.mx td.who { text-align:left; padding:.45rem 1rem; min-width:16rem; position:sticky; left:0; background:#fff; }
+.mx td.who a, .mx td.who b { font-weight:700; color:var(--head); display:block; }
+.mx td.who small { font-size:.74rem; color:#8A9097; }
+.sq { display:inline-grid; place-items:center; width:2.2rem; height:1.6rem; border-radius:7px; font-weight:900; font-size:.76rem; }
+.sq.thin { outline:2px dashed #2B2F3366; }
+.na { color:#C3C8CF; }
+.mx td.tot { font-weight:900; min-width:5rem; } .mx td.tot small { display:block; font-weight:500; font-size:.68rem; color:#8A9097; }
+.mx tfoot td { font-size:.74rem; font-weight:700; padding:.4rem .15rem; } .mx tfoot td.lab { text-align:left; padding-left:1rem; color:#8A9097; }
+.legend { font-size:.78rem; margin:.9rem 0 .3rem; }
+.legend i { display:inline-block; width:1rem; height:1rem; border-radius:3px; margin:0 .25rem 0 .7rem; vertical-align:-.1rem; }
+.note { font-size:.78rem; color:#8A9097; max-width:60rem; }
+@media (max-width:760px) { .mxp h1 { font-size:1.45rem; } .mcs { grid-template-columns:1fr; } }
+/*__BRAND_CSS__*/
+</style></head><body>
+<div class="mxp">
+<header class="b-head"><div class="b-ey">Five Column Analysis · __HOUSE_LABEL__ · Matrix</div>
+<h1 class="b-h1">Where __WHO__ stand on every issue</h1></header>
+
+<div class="qtabs" id="qtabs"></div>
+<p class="gdesc" id="gdesc"></p>
+<div class="focus" id="focus"><span class="lbi">Focus issues</span></div>
+
+<div class="cbar">
+  <input type="search" id="q" placeholder="Find a member: name, constituency, party or postcode" autocomplete="off">
+  <button class="pill" id="partybtn" aria-expanded="false">All parties</button>
+  <div id="partypanel"></div>
+  <span class="pcnote" id="pcnote"></span>
+  <select id="sort" aria-label="Sort">
+    <option value="net">Strongest allies first</option>
+    <option value="netasc">Strongest opponents first</option>
+    <option value="evidence">Most evidence</option>
+    <option value="name">Name</option>
+    <option value="party">Party</option>
+  </select>
+  <div class="vt"><button class="on" data-v="cards">▦ Cards</button><button data-v="table">☰ Table</button></div>
+  <span class="shown"><b id="n">0</b> shown</span>
+  <button class="pill" id="clear">Clear</button>
+  <button class="pill" id="export">⇩ Export CSV</button>
+</div>
+
+<div id="out"></div>
+
+<p class="legend"><b>Key:</b><i style="background:#1B7F3B"></i>++ strong ally<i style="background:#DDF1DE;box-shadow:inset 0 0 0 2px #1B7F3B"></i>+ leans our way<i style="background:#FBD85D"></i>0 mixed: evidence both ways<i style="background:#FBE1DF;box-shadow:inset 0 0 0 2px #B80000"></i>&minus; leans against<i style="background:#B80000"></i>&minus;&minus; strong opponent<i style="background:#C9CED6"></i>no evidence</p>
+<p class="note">No evidence (grey) is not the same as mixed (yellow, evidence pointing both ways): it adds nothing to the total. The total adds the placements where evidence exists (++ counts 2, + counts 1, &minus; counts &minus;1, &minus;&minus; counts &minus;2), a summary rather than a verdict, since the issues are not equally important. Allies on everything: with us on six or more issues and against on none. Opponents: against on six or more and with us on none. Mixed records: with us on at least two and against on at least two. Generated __STAMP__.</p>
+</div>
+
+<script>
+const DATA = __DATASET__;
+const PP = "__PROFILE_PREFIX__";  // the member's Politician Profile, by id (src/politicians.py, 23 October 2026)
+const SYM = ["++","+","0","−","−−"];
+const CSVSYM = ["++","+","0","-","--"];
+/* Christopher, 20 October 2026: strong and leaning must differ at a glance,
+   even faded; 0 (evidence both ways, genuinely mixed) is yellow; no evidence
+   is a plain grey. Strong = solid; leaning = pale fill with a coloured border. */
+const CCOL = ["#1B7F3B","#1B7F3B","#E8B400","#B80000","#B80000"];
+const FILL = ["#1B7F3B","#DDF1DE","#FBD85D","#FBE1DF","#B80000"];
+const TXT = ["#fff","#1B7F3B","#5C4600","#B80000","#fff"];
+const NONE = "#C9CED6";
+const sqStyle = v => v === null ? "background:" + NONE :
+  "background:" + FILL[v] + ";color:" + TXT[v] + (v === 1 || v === 3 ? ";box-shadow:inset 0 0 0 2px " + CCOL[v] : "");
+/*__PARTY_JS__*/
+/* The issues in alphabetical order, everywhere on the page (Christopher, 20 Oct 2026). */
+const ORD = DATA.areas.map((a, i) => i).sort((x, y) => DATA.areas[x].localeCompare(DATA.areas[y]));
+const SHORTA = a => a.replace(/ children$/, "").replace(/ education$/, "").replace(/, privacy and civil liberties$/, "")
+  .replace(/, trafficking and sexual exploitation$/, "").replace(/ embryology$/, "").replace(/ family$/, " and family");
+const GROUPS = [
+  ["all", "Everyone", "Every member, sorted as chosen below.", m => true],
+  ["allies", "Allies on everything", "With us on six or more issues, against us on none.", m => m.w >= 6 && m.a === 0],
+  ["opp", "Opponents", "Against us on six or more issues, with us on none.", m => m.a >= 6 && m.w === 0],
+  ["mixed", "Mixed records", "With us on some issues and against on others: the people to work on.", m => m.w >= 2 && m.a >= 2],
+  ["none", "No record", "No placement on any issue yet.", m => m.c.every(v => v === null || v === 2)]];
+const $ = id => document.getElementById(id);
+const q = $("q"), out = $("out"), sortSel = $("sort"), partyBtn = $("partybtn"), panel = $("partypanel"), pcnote = $("pcnote");
+// Focus issues: any number at once (Christopher, 20 October 2026: "I still
+// can't pick more than one issue at a time").
+const focus = new Set();
+// Issue -> colour, given at the pick and kept until it's unpicked, so the
+// other picks don't change colour when one is removed.
+const FOCUS_COLOURS = ["#7E57C2","#D81B60","#EF6C00","#3949AB","#8D6E63","#0097A7","#AD1457","#5D4037","#283593","#6A1B9A","#BF360C","#00695C"];
+const fcol = new Map();
+const fc = i => ' style="--fc:' + fcol.get(i) + '"';
+let group = "all", view = "cards", party = new Set(), pcConstituency = null, sortArea = null, sortDir = -1, limit = 60;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function norm(s){ return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
+const name = m => PP ? '<a href="' + PP + encodeURIComponent(m.i) + '.html">' + esc(m.n) + '</a>' : esc(m.n);
+const net = m => '<span class="nt ' + (m.t > 0 ? "pos" : m.t < 0 ? "neg" : "") + '">' + (m.t > 0 ? "+" : "") + m.t + '</span>';
+
+$("qtabs").innerHTML = GROUPS.map(([k, label, , f]) => '<button data-g="' + k + '" class="' + (k === group ? "on" : "") + '">' + label +
+  '<em>' + DATA.members.filter(f).length + '</em></button>').join("");
+$("focus").innerHTML += '<button data-f="" class="on">None</button>' + ORD.map(i => '<button data-f="' + i + '" aria-pressed="false">' + esc(SHORTA(DATA.areas[i])) + '</button>').join("");
+// Placement as a score for sorting: ++ 2 ... -- -2; nothing recorded sorts last.
+const score = v => v === null ? -9 : 2 - v;
+
+function buildPartyPanel(){
+  const counts = {};
+  DATA.members.forEach(m => counts[m.p] = (counts[m.p]||0)+1);
+  const names = Object.keys(counts).sort((a,b) => a.localeCompare(b));
+  panel.innerHTML = names.map(p => '<label><input type="checkbox" data-p="' + esc(p) + '"' + (party.has(p) ? " checked" : "") + '> ' + esc(p) +
+    ' <span class="count">(' + counts[p] + ')</span></label>').join("") +
+    '<div class="acts"><button class="pill" id="pall">Select all</button> <button class="pill" id="pnone">Clear</button></div>';
+  panel.querySelectorAll("[data-p]").forEach(el => el.onchange = e => {
+    e.target.checked ? party.add(e.target.dataset.p) : party.delete(e.target.dataset.p); syncPartyBtn(); render(); });
+  $("pall").onclick = () => { names.forEach(n => party.add(n)); buildPartyPanel(); panel.classList.add("open"); syncPartyBtn(); render(); };
+  $("pnone").onclick = () => { party.clear(); buildPartyPanel(); panel.classList.add("open"); syncPartyBtn(); render(); };
+}
+function syncPartyBtn(){ const n = party.size;
+  partyBtn.textContent = n === 0 ? "All parties" : (n === 1 ? [...party][0] : n + " parties"); partyBtn.classList.toggle("on", n > 0); }
+
+function filtered(){
+  const term = norm(q.value), gf = GROUPS.find(g => g[0] === group)[3];
+  const rows = DATA.members.filter(m => {
+    if (!gf(m)) return false;
+    if (party.size && !party.has(m.p)) return false;
+    if (pcConstituency) return norm(m.s) === pcConstituency;
+    if (term) return norm(m.n).includes(term) || norm(m.s).includes(term) || norm(m.p).includes(term);
+    return true; });
+  const mode = sortSel.value;
+  // A column heading clicked in the table sorts by that issue; otherwise the
+  // focus issues together (strongest with us across them first).
+  if (sortArea !== null) rows.sort((a, b) => (score(b.c[sortArea]) - score(a.c[sortArea])) * sortDir || b.t - a.t || a.n.localeCompare(b.n));
+  else if (focus.size) rows.sort((a, b) => { const fa = [...focus].reduce((t, i) => t + score(a.c[i]), 0), fb = [...focus].reduce((t, i) => t + score(b.c[i]), 0);
+      return fb - fa || b.t - a.t || a.n.localeCompare(b.n); });
+  else if (mode === "name") rows.sort((a,b) => a.n.localeCompare(b.n));
+  else if (mode === "party") rows.sort((a,b) => a.p.localeCompare(b.p) || a.n.localeCompare(b.n));
+  else if (mode === "evidence") rows.sort((a,b) => b.e - a.e || a.n.localeCompare(b.n));
+  else if (mode === "netasc") rows.sort((a,b) => a.t - b.t || a.n.localeCompare(b.n));
+  else rows.sort((a,b) => b.t - a.t || a.n.localeCompare(b.n));
+  return rows;
+}
+function card(m){
+  const strip = ORD.map(i => { const v = m.c[i];
+    return '<i class="' + (focus.has(i) ? "fo" : "") + '" style="' + sqStyle(v) + (focus.has(i) ? ";--fc:" + fcol.get(i) : "") + '" title="' +
+      esc(DATA.areas[i]) + ': ' + (v === null ? "nothing recorded" : SYM[v]) + '"></i>'; }).join("");
+  const w = ORD.filter(i => m.c[i] === 0 || m.c[i] === 1).map(i => SHORTA(DATA.areas[i]));
+  const a = ORD.filter(i => m.c[i] === 3 || m.c[i] === 4).map(i => SHORTA(DATA.areas[i]));
+  return '<div class="mc"><img class="ph" loading="lazy" alt="" src="https://members-api.parliament.uk/api/Members/' + m.i + '/Thumbnail">' +
+    '<div class="mci"><b>' + name(m) + '</b><small>' + ptag(m.p) + esc(m.s) + '</small></div>' + net(m) +
+    (focus.size ? '<div class="foc">' + ORD.filter(i => focus.has(i)).map(i => '<span class="fz"' + fc(i) + '><i style="' + sqStyle(m.c[i]) + '">' +
+      (m.c[i] === null ? "" : SYM[m.c[i]]) + '</i>' + esc(SHORTA(DATA.areas[i])) + '</span>').join("") + '</div>' : "") +
+    '<div class="strip' + (focus.size ? " f" : "") + '">' + strip + '</div>' +
+    (w.length || a.length ? '<div class="why2">' + (w.length ? '<span class="g">With us:</span> ' + esc(w.join(", ")) : "") +
+      (w.length && a.length ? "<br>" : "") + (a.length ? '<span class="r">Against:</span> ' + esc(a.join(", ")) : "") + '</div>' : "") + '</div>';
+}
+function table(rows){
+  let html = '<div class="tw"><table class="mx"><thead><tr><th class="who" data-sort="name">Member</th>' +
+    ORD.map(i => '<th class="ang' + (sortArea === i || (sortArea === null && focus.has(i)) ? " on" : "") + '" data-area="' + i + '"' + (focus.has(i) ? fc(i) : "") + ' title="' + esc(DATA.areas[i]) +
+      '"><span>' + esc(SHORTA(DATA.areas[i])) + '</span></th>').join("") + '<th data-sort="net">Total</th></tr></thead><tbody>' +
+    rows.map(m => '<tr><td class="who">' + (PP ? name(m) : '<b>' + esc(m.n) + '</b>') + '<small>' + ptag(m.p) + esc(m.s) + '</small></td>' +
+      ORD.map(i => { const v = m.c[i];
+        if (v === null) return '<td title="No evidence"><span class="sq" style="' + sqStyle(null) + '"></span></td>';
+        const t = m.f && m.f[i] != null ? m.f[i] : null;
+        return '<td><span class="sq' + (t === 2 ? " thin" : "") + '" style="' + sqStyle(v) + '"' +
+          (t != null ? ' title="confidence: ' + ["strong","moderate","thin"][t] + '"' : "") + '>' + SYM[v] + '</span></td>'; }).join("") +
+      '<td class="tot">' + net(m) + '<small>' + m.w + ' with · ' + m.a + ' against</small></td></tr>').join("") + '</tbody>';
+  const withUs = ORD.map(i => rows.filter(m => m.c[i] !== null && m.c[i] < 2).length);
+  const against = ORD.map(i => rows.filter(m => m.c[i] !== null && m.c[i] > 2).length);
+  html += '<tfoot><tr><td class="lab">With us, by issue</td>' + withUs.map(n => '<td style="color:#1B7F3B">' + n + '</td>').join("") + '<td></td></tr>' +
+    '<tr><td class="lab">Against us, by issue</td>' + against.map(n => '<td style="color:#B80000">' + n + '</td>').join("") + '<td></td></tr></tfoot></table></div>';
+  return html;
+}
+function render(){
+  const rows = filtered();
+  $("n").textContent = rows.length;
+  $("gdesc").textContent = GROUPS.find(g => g[0] === group)[2];
+  if (!rows.length) { out.innerHTML = '<p class="note">No members match.</p>'; return; }
+  if (view === "table") {
+    out.innerHTML = table(rows);
+    out.querySelectorAll("th[data-area]").forEach(th => th.onclick = () => { const i = +th.dataset.area;
+      if (sortArea === i) sortDir = -sortDir; else { sortArea = i; sortDir = -1; } render(); });
+    out.querySelectorAll("th[data-sort]").forEach(th => th.onclick = () => { sortArea = null; sortSel.value = th.dataset.sort; render(); });
+    return;
+  }
+  out.innerHTML = '<div class="mcs">' + rows.slice(0, limit).map(card).join("") + '</div>' +
+    (rows.length > limit ? '<button class="pill more" id="more">Show ' + Math.min(60, rows.length - limit) + ' more of ' + (rows.length - limit) + '</button>' : "");
+  const more = $("more"); if (more) more.onclick = () => { limit += 60; render(); };
+}
+async function postcode(v){
+  const pc = v.replace(/\s+/g,"").toUpperCase();
+  if (!/^[A-Z]{1,2}\d[A-Z\d]?\d[A-Z]{2}$/.test(pc)) { pcConstituency = null; pcnote.textContent = ""; return; }
+  try { const r = await fetch("https://api.postcodes.io/postcodes/" + encodeURIComponent(pc)); const j = await r.json();
+    const c = j && j.result && j.result.parliamentary_constituency; if (!c) throw 0;
+    pcConstituency = norm(c); pcnote.textContent = c;
+  } catch (e) { pcConstituency = null; pcnote.textContent = "Postcode not found"; }
+}
+$("qtabs").querySelectorAll("button").forEach(b => b.onclick = () => { group = b.dataset.g; limit = 60;
+  $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+$("focus").querySelectorAll("button").forEach(b => b.onclick = () => {
+  if (b.dataset.f === "") { focus.clear(); fcol.clear(); }
+  else { const i = +b.dataset.f; focus.has(i) ? focus.delete(i) : focus.add(i);
+    if (focus.has(i)) fcol.set(i, FOCUS_COLOURS.find(c => ![...fcol.values()].includes(c)) || FOCUS_COLOURS[fcol.size % FOCUS_COLOURS.length]);
+    else fcol.delete(i); }
+  sortArea = null;
+  $("focus").querySelectorAll("button").forEach(x => { const on = x.dataset.f === "" ? !focus.size : focus.has(+x.dataset.f);
+    x.classList.toggle("on", on && x.dataset.f === ""); if (x.dataset.f !== "") { x.setAttribute("aria-pressed", on); x.style.setProperty("--fc", on ? fcol.get(+x.dataset.f) : ""); } });
+  render(); });
+document.querySelectorAll(".vt button").forEach(b => b.onclick = () => { view = b.dataset.v;
+  document.querySelectorAll(".vt button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+q.addEventListener("input", async () => { pcConstituency = null; pcnote.textContent = ""; if (/\d/.test(q.value)) await postcode(q.value); limit = 60; render(); });
+sortSel.addEventListener("change", () => { sortArea = null; render(); });
+partyBtn.addEventListener("click", e => { e.stopPropagation(); const open = panel.classList.toggle("open");
+  partyBtn.setAttribute("aria-expanded", open ? "true" : "false"); });
+document.addEventListener("click", e => { if (!panel.contains(e.target) && e.target !== partyBtn) panel.classList.remove("open"); });
+$("clear").addEventListener("click", () => { party.clear(); q.value = ""; pcConstituency = null; pcnote.textContent = "";
+  sortArea = null; sortSel.value = "net"; focus.clear(); fcol.clear(); group = "all"; limit = 60;
+  $("focus").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x.dataset.f === ""); if (x.dataset.f !== "") x.setAttribute("aria-pressed", false); });
+  $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset.g === "all"));
+  buildPartyPanel(); syncPartyBtn(); render(); });
+$("export").addEventListener("click", () => {
+  const rows = filtered();
+  const head = ["Decision-Maker"].concat(ORD.map(i => DATA.areas[i])).concat(["Total","With us","Against us"]);
+  const body = rows.map(m => ['"' + m.n + " (" + m.p + ", " + m.s + ')"'].concat(ORD.map(i => m.c[i] === null ? "" : CSVSYM[m.c[i]]))
+    .concat([m.t, m.w, m.a]).join(","));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([[head.join(",")].concat(body).join("\n")], {type:"text/csv"}));
+  a.download = "5ca-matrix.csv"; a.click(); });
+buildPartyPanel(); syncPartyBtn(); render();
+</script>
+</body></html>

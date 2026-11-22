@@ -1,6 +1,6 @@
 # Martínez Paitán, Paola Isabel
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** renovacion-popular; latest seen in the member list
 - **Constituency or region:** lima-metropolitana
@@ -13,14 +13,22 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Terms in the source:** 2026-2031, renovacion-popular (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RP (first 5 August 2026, last 6 October 2026).
+- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 10 November 2026, last 10 November 2026); RP (first 17 November 2026, last 17 November 2026).
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (9)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA TIPIFICAR LA TRATA DE PERSONAS CON FINES DE RECLUTAMIENTO PARA CONFLICTOS ARMADOS | 00785-2026-2031-CD | author | prostitution and trafficking |
+| 6 Nov 2026 | PROPOSICIÓN LEGISLATIVA SOBRE LA PROTECCIÓN DE LA SALUD MENTAL Y BIENESTAR DIGITAL DE NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES. | 00780-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
+| 20 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE REGULA LA VIGILANCIA DE LAS ASOCIACIONES DE PADRES DE FAMILIA SOBRE LOS ALIMENTOS DE LOS PROGRAMAS SOCIALES DE… | 00622-2026-2031-CD | author | parental rights and education |
+| 19 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORE… | 00609-2026-2031-CD | author | marriage and family |
 | 6 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y A… | 00522-2026-2031-CD | author | parental rights and education, **watched** |
 | 10 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE AMPLIA EL PLAZO DE LA DETENCIÓN POLICIAL Y DE LA DETENCIÓN PRELIMINAR EN EL DELITO DE TRATA DE PERSONAS. | 00177-2026-2031-CD | author | prostitution and trafficking |
 | 8 Sep 2026 | PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL CONTRA LA INSEGURIDAD CIUDADANA PARA COMBATIR LA EXTORSIÓN, SICARIATO Y TRATA DE PERSONAS | 00161-2026-2031-CD | author | prostitution and trafficking |
@@ -29,9 +37,9 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 16 of 17 recorded vote(s) (1 absent), 2026-08-05 to 2026-10-06.
+- **Plenary votes** (derived): cast a vote in 29 of 31 recorded vote(s) (2 absent), 2026-08-05 to 2026-11-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-11-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

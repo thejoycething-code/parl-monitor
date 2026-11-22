@@ -8,7 +8,33 @@ digest". The schema below is the handoff section 5 model verbatim, with
 
 from __future__ import annotations
 
+import os
 import sqlite3
+
+# Brief follow-through and member posts (22 November 2026, Chris: "Build 1",
+# "Build 2", "Do A and B"). Declared here, the single source; the tools that
+# write them execute these same statements so a test store needs no init_db.
+BRIEF_STAGE_WATCH_SQL = """CREATE TABLE IF NOT EXISTS brief_stage_watch (
+  -- A bill brief's subject as last seen (tools/brief_stage_updates.py): the
+  -- baseline its stage moves and its close are compared with.
+  slug TEXT PRIMARY KEY, bill_id INTEGER, stage TEXT, status TEXT,
+  next_key_date TEXT, first_seen TEXT, updated_at TEXT, last_comment TEXT
+)"""
+BRIEF_EVALUATE_SQL = """CREATE TABLE IF NOT EXISTS brief_evaluate (
+  -- A brief's Evaluate links (tools/brief_evaluate.py): its petition ids and
+  -- the Asana and Doc links, and when the pre-fill ran.
+  slug TEXT PRIMARY KEY, petitions TEXT, asana_project TEXT, evaluate_task TEXT,
+  copy_doc TEXT, closed_at TEXT, filled_at TEXT, commented_at TEXT
+)"""
+MEMBER_POSTS_SQL = """CREATE TABLE IF NOT EXISTS member_posts (
+  -- A member's public social post on our ground (tools/member_posts.py by
+  -- hand, tools/bluesky_posts.py from Bluesky). Never read by the 5CA: posts
+  -- feed src/on_record.py only.
+  url TEXT PRIMARY KEY, member_id INTEGER, platform TEXT NOT NULL,
+  account TEXT, posted TEXT, text TEXT, areas TEXT, matched_terms TEXT,
+  tier INTEGER, stance INTEGER, stance_why TEXT, stance_by TEXT,
+  source TEXT NOT NULL, added_by TEXT, first_seen TEXT NOT NULL
+)"""
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS items (
@@ -213,6 +239,36 @@ CREATE TABLE IF NOT EXISTS amendment_text (
   match_source TEXT,              -- 'amendment text' when anything matched
   matched_at TEXT,
   PRIMARY KEY (cc, division_key)
+) WITHOUT ROWID;
+-- The government's answer to a COUNTRY's parliamentary question
+-- (src/pq_answers.py, src/pq_answers_<cc>.py, 19 October 2026): the country
+-- analogue of the UK's question text and answer (tools/backfill_pq_text.py).
+-- One row per question on our ground read successfully; the question's and
+-- the answer's texts kept whole so a taxonomy change re-matches offline.
+-- areas are what the tier-1 gate (src/amendtext.gated) let the question row
+-- take from the question's own words; answer_areas are the answer's beyond
+-- them, review only (a minister's words are not the asker's ground).
+CREATE TABLE IF NOT EXISTS pq_answers (
+  cc TEXT NOT NULL,
+  question_key TEXT NOT NULL,     -- the country edition's item key for the question
+  status TEXT NOT NULL,           -- answered | unanswered | partial | withdrawn
+  question_text TEXT,             -- the question as tabled, whole
+  answer_text TEXT,               -- the answer, whole (NULL while unanswered)
+  answered TEXT,                  -- ISO date of the (latest) answer
+  due TEXT,                       -- ISO date the answer is due, where the source says
+  ministry TEXT,                  -- the answering ministry or office, as printed
+  answered_by TEXT,               -- the minister who signed, as printed
+  asker TEXT,                     -- as printed
+  asker_id TEXT,                  -- the country member table's id (the reader's member_table)
+  asker_linked INTEGER,           -- 1: asker_id is in the member table; 0: not (yet)
+  url TEXT, refs TEXT, language TEXT,
+  key_line TEXT,                  -- ONE sentence of the answer, verbatim: what the edition shows
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  answer_areas TEXT, answer_terms TEXT,
+  fetched_at TEXT NOT NULL,       -- when the texts were read
+  checked_at TEXT,                -- when the source was last asked
+  reader_version TEXT,
+  PRIMARY KEY (cc, question_key)
 ) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS cv_votes (
   division_id INTEGER NOT NULL,
@@ -658,6 +714,333 @@ CREATE TABLE IF NOT EXISTS dv_post (
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
   PRIMARY KEY (nation, person_id, kind, name, started)
 );
+-- Westminster written questions on our issues still awaiting an answer
+-- (tools/pull_pq_awaiting.py, 24 October 2026): a snapshot of what waits now.
+CREATE TABLE IF NOT EXISTS pq_awaiting (
+  id TEXT PRIMARY KEY,
+  uin TEXT, house TEXT, heading TEXT, question_text TEXT,
+  member_id INTEGER, member TEXT, party TEXT,
+  department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
+  seen TEXT NOT NULL
+);
+-- Westminster select committees' calls for evidence on our issues
+-- (tools/pull_calls_for_evidence.py, 26 October 2026, the Committees API).
+-- A call no longer listed keeps its row; last_seen then trails the run.
+CREATE TABLE IF NOT EXISTS committee_calls (
+  id INTEGER PRIMARY KEY,         -- CommitteeBusiness id
+  title TEXT, business_type TEXT,
+  committees TEXT, house TEXT,    -- '; '-joined
+  opened TEXT, closes TEXT,       -- closes NULL = no end date given
+  scope TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- Elections to come (tools/pull_elections.py, 26 October 2026): Democracy
+-- Club's Every Election API, ballots and organisation groups with a future
+-- poll date. A snapshot: replaced on each run.
+CREATE TABLE IF NOT EXISTS upcoming_elections (
+  election_id TEXT PRIMARY KEY,   -- 'local.reading.caversham-heights.by.2026-11-26'
+  poll_date TEXT NOT NULL,
+  kind TEXT,                      -- 'local' | 'parl' | 'sp' | 'senedd' | 'nia' | 'mayor' | 'pcc' | 'gla' ...
+  level TEXT,                     -- 'ballot' | 'organisation'
+  title TEXT, organisation TEXT, org_slug TEXT, org_type TEXT,
+  division TEXT, division_code TEXT,                -- an ONS ward (gss:) where given
+  seats INTEGER, seats_total INTEGER,
+  by_election INTEGER, cancelled INTEGER, reason TEXT,
+  url TEXT, seen TEXT NOT NULL
+);
+-- Council by-elections from Open Council Data UK (tools/pull_elections.py, 26
+-- October 2026; CC BY-SA 4.0): its archive of results (from and to party) and
+-- its list of vacancies to come (defending party; poll_date NULL until set).
+CREATE TABLE IF NOT EXISTS council_byelections (
+  status TEXT NOT NULL,           -- 'result' | 'upcoming'
+  poll_date TEXT,                 -- ISO; NULL for a vacancy with no date yet
+  council TEXT NOT NULL, ward TEXT NOT NULL,
+  defending TEXT,                 -- the party that held the seat ('From')
+  winner TEXT,                    -- 'To'; NULL until the result
+  result TEXT,                    -- 'gain' | 'hold'; NULL until the result
+  control TEXT,                   -- the council's control, as Open Council Data gives it (upcoming only)
+  url TEXT, seen TEXT NOT NULL
+);
+-- Councils with scheduled elections (Open Council Data UK's elections page,
+-- tools/pull_elections.py, 26 October 2026): seats ending that year, cycle and
+-- its notes (new authorities, paused elections, re-warding). model 'Mayor' is a
+-- single-authority mayor the page names; council '' with model 'Note' is the
+-- page's own note above its table.
+CREATE TABLE IF NOT EXISTS council_elections_due (
+  year INTEGER NOT NULL, council TEXT NOT NULL,
+  model TEXT NOT NULL DEFAULT '', -- 'District', 'Unitary', ... | 'Mayor' | 'Note'
+  cycle TEXT, seats_up INTEGER, total INTEGER, control TEXT, note TEXT,
+  url TEXT, seen TEXT NOT NULL,
+  PRIMARY KEY (year, council, model)
+);
+-- Commons early day motions on our issues over the current session, and who
+-- signed them (tools/pull_edms.py, 26 October 2026): the Oral Questions and
+-- Motions API's list and detail. signatures counts live (unwithdrawn) names.
+CREATE TABLE IF NOT EXISTS edms (
+  id INTEGER PRIMARY KEY,         -- the API's EDM id (edm.parliament.uk/early-day-motion/<id>)
+  uin TEXT, title TEXT, motion_text TEXT,
+  status TEXT,                    -- 'Published' | 'Withdrawn'
+  status_date TEXT, date_tabled TEXT,
+  member_id INTEGER, sponsor TEXT, party TEXT, seat TEXT,
+  signatures INTEGER,
+  prayer_si TEXT,                 -- the negative SI prayed against, NULL if not a prayer
+  amendment_to INTEGER,           -- the motion an amendment amends, NULL for a motion
+  areas TEXT, matched_terms TEXT, -- json lists from src/filter.py
+  tier INTEGER,                   -- src/filter.py: 1 a tier-1 term, 2 tier 2 or the watchlist only
+  url TEXT, session_start TEXT,
+  seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS edm_signatories (
+  edm_id INTEGER NOT NULL,
+  member_id INTEGER NOT NULL,
+  name TEXT, party TEXT, seat TEXT,
+  sponsoring_order INTEGER,       -- 1 = primary sponsor, 2-6 the other sponsors
+  signed TEXT,                    -- CreatedWhen, YYYY-MM-DDTHH:MM:SS
+  withdrawn INTEGER DEFAULT 0, withdrawn_date TEXT,
+  PRIMARY KEY (edm_id, member_id)
+);
+-- UK Government departments, ministerial posts and responsibilities
+-- (tools/pull_ministers.py, 26 October 2026) for the ministers page:
+-- departments and posts from the Members API (one row per post holder;
+-- gone_seen = the first pull that no longer listed them), responsibilities
+-- from GOV.UK's Content API (OGL), and who answered each of our written
+-- questions from the Written Questions API.
+CREATE TABLE IF NOT EXISTS gov_departments (
+  id INTEGER PRIMARY KEY,         -- the Members API's department id
+  name TEXT NOT NULL, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS gov_posts (
+  post_id INTEGER NOT NULL, department_id INTEGER NOT NULL,
+  post TEXT NOT NULL, hansard_name TEXT,
+  member_id INTEGER NOT NULL, member TEXT, party TEXT, house TEXT,
+  started TEXT, ended TEXT, paid INTEGER,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL, gone_seen TEXT,
+  PRIMARY KEY (post_id, department_id, member_id, started)
+);
+CREATE TABLE IF NOT EXISTS gov_responsibilities (
+  department TEXT NOT NULL,       -- GOV.UK's organisation title
+  person TEXT NOT NULL,           -- as GOV.UK names them
+  member_id INTEGER,              -- matched by name to a gov_posts holder, else NULL
+  role TEXT NOT NULL, role_url TEXT NOT NULL,
+  body TEXT,                      -- the role page's responsibilities, plain text
+  started TEXT,
+  seen TEXT NOT NULL,
+  PRIMARY KEY (department, role_url, person)
+);
+CREATE TABLE IF NOT EXISTS pq_answerer (
+  item_id TEXT PRIMARY KEY,       -- items.id, 'pq:<id>'
+  answering_member_id INTEGER, answering_member TEXT,
+  answering_party TEXT, answering_house TEXT,
+  answering_body_id INTEGER, answering_body TEXT,
+  date_answered TEXT,
+  seen TEXT NOT NULL
+);
+-- The Bills section (src/bills_page.py, 26 October 2026). Each Westminster bill
+-- on the bills board as the Bills API holds it (tools/pull_bill_stages.py):
+-- its type, sponsors and current stage, and every stage with its sitting dates
+-- (id is the API's bill-stage id, the stage_id bill_amendments carries).
+CREATE TABLE IF NOT EXISTS uk_bill_details (
+  bill_id INTEGER PRIMARY KEY,
+  short_title TEXT, long_title TEXT, bill_type TEXT,
+  sponsors TEXT,                  -- json [{name, member_id, party, house, organisation}]
+  originating_house TEXT, current_house TEXT,
+  current_stage TEXT, current_stage_id INTEGER,
+  is_act INTEGER, is_defeated INTEGER, withdrawn TEXT,
+  session_ids TEXT, last_update TEXT,
+  seen TEXT NOT NULL
+);
+-- Commons divisions on each board bill (tools/pull_bill_stages.py, 27 October
+-- 2026, the Commons Votes API): the Bills API can leave an amendment voted down
+-- on division as "NoDecision" (Health Bill NC142 and NC143, 8 September 2026),
+-- so the Bills section reads the outcome from the division itself.
+CREATE TABLE IF NOT EXISTS uk_bill_divisions (
+  division_id INTEGER PRIMARY KEY,
+  bill_id INTEGER NOT NULL,
+  date TEXT, title TEXT, ayes INTEGER, noes INTEGER, url TEXT,
+  seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS uk_bill_stages (
+  id INTEGER PRIMARY KEY,         -- the API's bill-stage id
+  bill_id INTEGER NOT NULL,
+  stage_type INTEGER, description TEXT, abbreviation TEXT, house TEXT,
+  sort_order INTEGER, session_id INTEGER,
+  sittings TEXT,                  -- json list of ISO dates
+  seen TEXT NOT NULL
+);
+-- Statutory instruments laid in this Parliament on our issues, or made under an
+-- Act on the bills board (tools/pull_sis.py, from the Statutory Instruments
+-- API). deadline is the end of the objection (or approval/scrutiny) period as
+-- Parliament's own procedure record dates it; NULL when it records none.
+CREATE TABLE IF NOT EXISTS uk_sis (
+  id TEXT PRIMARY KEY,            -- the API's instrument id
+  name TEXT, procedure TEXT, paper TEXT,
+  laid TEXT, made TEXT,
+  acts TEXT,                      -- json list of enabling Act names
+  bill_id INTEGER,                -- the bills-board bill that became the parent Act
+  reason TEXT,                    -- taxonomy | act | both
+  areas TEXT, matched TEXT,
+  deadline TEXT, deadline_kind TEXT,
+  status TEXT, in_force TEXT,
+  text_link TEXT, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- Statements to Parliament on our issues since July 2024 (tools/pull_statements.py,
+-- 26 October 2026): written ministerial statements (Written Statements API) and
+-- oral statements and urgent questions (Hansard API), kept when the taxonomy
+-- matches. id is the items table's own ('wms:<id>', 'oral:<ext id>').
+CREATE TABLE IF NOT EXISTS statements (
+  id TEXT PRIMARY KEY,
+  kind TEXT NOT NULL,             -- 'written' | 'oral' | 'urgent'
+  house TEXT,                     -- Commons | Lords
+  made TEXT NOT NULL,             -- YYYY-MM-DD
+  title TEXT NOT NULL,
+  department TEXT,                -- answering body (written statements)
+  minister TEXT,                  -- member role or name as the source gives it
+  uin TEXT, url TEXT,
+  excerpt TEXT,                   -- the passage that matched, or the opening
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  linked TEXT,                    -- json list of linked statement ids (the other House's copy)
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- UK Supreme Court cases (tools/pull_judgments.py, 26 October 2026): the
+-- Court's own case pages (supremecourt.uk, Open Government Licence), reached
+-- from its hearing list, future judgments and monthly permission-to-appeal
+-- decisions. One row per case the collector has read, on our ground or not
+-- (areas '[]'), so a decided case is not fetched again; the courts page shows
+-- only those with areas. issue is the Court's own "Issue" text, verbatim.
+-- LOOSE-MATCH VERDICTS (27 October 2026, Chris: "Opt for 4 and build this
+-- across the monitoring stack"). The tables below match our issues on a
+-- term in a title or passage, which lets in near misses (a "foster care"
+-- motion about tax, a statement naming "abortion" in a list). The Mini's
+-- session judge (tools/loose_judge.py through tools/session_judge.sh, on the
+-- plan, never the API) scores each matched row once, 0-3, and the pages hide
+-- a 0 by default. A table of its own, not columns on the source tables:
+-- three of them are rewritten with INSERT OR REPLACE on every pull, which
+-- would wipe a score kept beside the row.
+CREATE TABLE IF NOT EXISTS loose_verdicts (
+  item TEXT PRIMARY KEY,          -- '<table>:<key>', e.g. 'edms:66123', 'uksc_cases:UKSC/2025/0194'
+  score INTEGER NOT NULL,         -- 0 = off our issues (hidden by default) .. 3 = campaign trigger
+  why TEXT,                       -- the judge's one sentence
+  judged_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS uksc_cases (
+  case_id TEXT PRIMARY KEY,       -- 'UKSC/2025/0194'
+  title TEXT, status TEXT,        -- the Court's own status: 'Awaiting judgment', 'Judgment given', ...
+  area_of_law TEXT, issue TEXT,
+  date_of_issue TEXT,
+  pta_decision TEXT, pta_date TEXT, pta_reasons TEXT,
+  hearing_start TEXT, hearing_end TEXT,
+  judgment_due TEXT,              -- from the Court's future judgments page
+  judgment_date TEXT, ncn TEXT,   -- '[2026] UKSC 18'
+  appealed TEXT,                  -- the judgment appealed, as the Court cites it
+  restrictions INTEGER DEFAULT 0, -- 1 when the page says reporting restrictions apply
+  url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  first_seen TEXT NOT NULL, seen TEXT NOT NULL
+);
+-- Westminster committee scrutiny on our issues (tools/pull_committees.py,
+-- 26 October 2026): committee business of this Parliament (inquiries,
+-- non-inquiry sessions, legislative scrutiny) from the Committees API, its
+-- public evidence sessions and witnesses, and its publications. Every business
+-- the API lists is a row (scope NULL until its detail is read, kept 1 when the
+-- taxonomy matches its title and terms of reference); sessions, witnesses and
+-- publications are kept for kept business only.
+CREATE TABLE IF NOT EXISTS committee_business (
+  id INTEGER PRIMARY KEY,         -- CommitteeBusiness id (committees.parliament.uk/work/<id>/)
+  title TEXT NOT NULL, type TEXT,
+  committee_id INTEGER, committee TEXT, house TEXT,   -- Commons | Lords | Joint
+  open_date TEXT, close_date TEXT,                     -- close_date NULL = still open
+  scope TEXT,                     -- terms of reference as plain text, the source's own
+  evidence_periods TEXT,          -- json [{start, end, type, open}] written submission periods
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  kept INTEGER NOT NULL DEFAULT 0,
+  detail_read TEXT,               -- date the scope was read; NULL = title only so far
+  fetched TEXT,                   -- date sessions and publications were last read
+  url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS committee_sessions (
+  activity_id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  event_id INTEGER, start TEXT, end TEXT, location TEXT,
+  activity_type TEXT,             -- 'Oral evidence' | 'Debate' ...
+  event_type TEXT,
+  transcript_url TEXT             -- the oral evidence transcript, once published
+);
+CREATE INDEX IF NOT EXISTS committee_sessions_business ON committee_sessions (business_id);
+CREATE TABLE IF NOT EXISTS committee_witnesses (
+  activity_id INTEGER NOT NULL,
+  position INTEGER NOT NULL,
+  name TEXT NOT NULL,
+  organisations TEXT,             -- json [{name, role}]
+  member_id INTEGER,              -- MNIS id when the witness is an MP or peer
+  member_house TEXT,              -- Commons | Lords
+  PRIMARY KEY (activity_id, position)
+);
+CREATE TABLE IF NOT EXISTS committee_publications (
+  id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  type TEXT, description TEXT, published TEXT,
+  response_to INTEGER, responding_department TEXT,
+  url TEXT
+);
+CREATE INDEX IF NOT EXISTS committee_publications_business ON committee_publications (business_id);
+-- Westminster general election results by seat (tools/pull_seat_results.py,
+-- 25 October 2026): Parliament's results site for 2010 onwards (with its
+-- notional results on new boundaries), and each current seat's Wikipedia
+-- article for earlier elections. One row per candidate. seat is the name as
+-- the source gives it; current is the 2024 seat (ONS code) it is history for.
+CREATE TABLE IF NOT EXISTS seat_results (
+  current TEXT NOT NULL,          -- 2024 seat code, e.g. E14001105
+  election TEXT NOT NULL,         -- '2024', 'Oct 1974', '2019 notional'
+  poll_date TEXT,
+  seat TEXT,                      -- the seat's name at that election
+  candidate TEXT NOT NULL,
+  party TEXT,
+  votes INTEGER, share REAL, change REAL,
+  position INTEGER,
+  elected INTEGER,                -- 1 for each winner (two-member boroughs elected two)
+  electorate INTEGER, turnout INTEGER, majority INTEGER,
+  source TEXT NOT NULL,           -- 'parliament' | 'wikipedia'
+  url TEXT,
+  PRIMARY KEY (current, election, position)   -- two "Greg Smith"s stood in Mid Bucks in 2024
+);
+-- Each seat's Wikipedia infobox facts (tools/pull_seat_results.py, 25 October
+-- 2026): when it was created, from which seats, its type, county and towns.
+CREATE TABLE IF NOT EXISTS seat_info (
+  current TEXT PRIMARY KEY,       -- 2024 seat code
+  created TEXT, abolished TEXT, type TEXT, previous TEXT, county TEXT, towns TEXT, members TEXT,
+  url TEXT
+);
+-- Councils (tools/pull_councils.py, 25 October 2026): Open Council Data UK's
+-- compositions and councillors (public domain CSVs), ONS ward lookups, and each
+-- council's latest election results from Wikipedia (CC BY-SA, URL per row).
+CREATE TABLE IF NOT EXISTS council (
+  code TEXT PRIMARY KEY,          -- ONS code: E06/E07/E08/E09 district or unitary, E10 county, S12, W06, N09
+  name TEXT NOT NULL, year INTEGER, total INTEGER,
+  seats TEXT,                     -- JSON {con, lab, ld, green, ukip, ref, pc, snp, other}
+  control TEXT,                   -- as Open Council Data gives it: 'LAB', 'NOC', 'SNP plurality'
+  next_election TEXT, last_election TEXT, wiki_url TEXT
+);
+CREATE TABLE IF NOT EXISTS council_history (
+  code TEXT NOT NULL, name TEXT, year INTEGER NOT NULL, total INTEGER, seats TEXT, control TEXT,
+  PRIMARY KEY (code, year)
+);
+CREATE TABLE IF NOT EXISTS councillors (
+  council_code TEXT NOT NULL, ward TEXT, ward_code TEXT,   -- ward_code: an ONS ward or county division
+  name TEXT NOT NULL, party TEXT, next_election TEXT
+);
+CREATE TABLE IF NOT EXISTS council_wards (
+  ward_code TEXT PRIMARY KEY, ward TEXT, lad_code TEXT, pcon_code TEXT, ctyua_code TEXT,
+  ced_code TEXT, ced TEXT          -- the county division holding the ward, in two-tier England
+);
+CREATE TABLE IF NOT EXISTS local_results (
+  council_code TEXT NOT NULL, election TEXT NOT NULL, ward TEXT NOT NULL, position INTEGER NOT NULL,
+  candidate TEXT, party TEXT, votes INTEGER, share REAL, elected INTEGER, url TEXT,
+  PRIMARY KEY (council_code, election, ward, position)
+);
 CREATE TABLE IF NOT EXISTS ni_committees (
   committee_id TEXT PRIMARY KEY,  -- OrganisationId from organisations.asmx
   name TEXT NOT NULL,
@@ -975,12 +1358,40 @@ CREATE TABLE IF NOT EXISTS eu_ecis (
   supporters INTEGER, prev_supporters INTEGER,
   support_link TEXT,
   areas TEXT, matched_terms TEXT, tier INTEGER,
-  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  -- The register's details record (20 October 2026, tools/eu_eci.py), for
+  -- an ONGOING initiative on our ground: when collection opened and its
+  -- deadline, ISO dates. NULL when not read.
+  collection_start TEXT, deadline TEXT
 );
 CREATE TABLE IF NOT EXISTS eu_cmte_meetings (
   uid TEXT PRIMARY KEY,           -- eMeeting event uid
   committee TEXT, reference TEXT, -- 'LIBE', 'LIBE(2026)0902_1'
   date TEXT, title TEXT, venue TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- The committees' agenda points (20 October 2026, src/eu_cmte_agenda.py):
+-- eMeeting's OJ/oj route, one row per point of a meeting.
+CREATE TABLE IF NOT EXISTS eu_cmte_agenda (
+  meeting_ref TEXT NOT NULL,      -- 'LIBE(2026)1019_1', 'CJ03(2026)1019_1'
+  item_key TEXT NOT NULL,         -- eMeeting's item uid
+  item_no TEXT, committee TEXT, joint_organs TEXT,
+  date TEXT, time TEXT, title TEXT,
+  procedure_ref TEXT,             -- OEIL '2026/0191(NLE)'
+  procedure_type TEXT, rapporteurs TEXT, vote INTEGER, deadlines TEXT,
+  heading TEXT, kind TEXT,        -- 'item' | 'procedural'
+  areas TEXT, matched_terms TEXT, tier INTEGER, watched INTEGER,
+  url TEXT, dropped INTEGER NOT NULL DEFAULT 0,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  PRIMARY KEY (meeting_ref, item_key)
+);
+-- The EP's delegated-act (DEA) and RPS procedures already read by
+-- src/secondary_leg_sources/eu.py (20 October 2026): their title and
+-- classification, so each is fetched from the API once, not every week.
+CREATE TABLE IF NOT EXISTS eu_dea_seen (
+  process_id TEXT PRIMARY KEY,    -- '2026-2680'
+  label TEXT, process_type TEXT, title TEXT, referral TEXT, lead TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
 CREATE TABLE IF NOT EXISTS eu_cmte_docs (
@@ -1190,6 +1601,42 @@ CREATE TABLE IF NOT EXISTS vote_meanings (
   quality TEXT,
   made_on TEXT,
   PRIMARY KEY (cc, division_key)
+);
+CREATE TABLE IF NOT EXISTS vote_verdicts (
+  -- AUTOMATIC "with us" verdicts for the countries' recorded votes on our
+  -- ground (src/vote_verdicts.py, tools/vote_verdicts.py; 20 October 2026):
+  -- which lobby was with CitizenGO, read from config/settled_positions.yaml
+  -- by rules or by the free session judge (no API spend). Never signed off:
+  -- a signed reading in config/<cc>_stance.yaml always wins.
+  cc TEXT NOT NULL,
+  division_key TEXT NOT NULL,
+  with_us_side TEXT,                -- 'yes' | 'no'; NULL = judged unclear
+  basis TEXT NOT NULL,              -- 'rules' | 'judge'
+  confidence TEXT,                  -- 'high' | 'medium'
+  position_area INTEGER,
+  reason TEXT,
+  rule TEXT,
+  positions_version TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'automatic',
+  made_on TEXT,
+  inputs_hash TEXT,                 -- judge rows: a fingerprint of what the judge read
+  PRIMARY KEY (cc, division_key)
+);
+CREATE TABLE IF NOT EXISTS country_whylines (
+  -- The short lines the country editions and their staff home pages carry
+  -- (src/country_whylines.py, tools/country_whylines.py; 19 October 2026):
+  -- a countdown row's why-line, a key question's two-sentence summary, a
+  -- speech's "what they argued" (the 5CA card), written in English by the
+  -- free session judge (Claude Code on the Mac Mini, no API spend). Keyed
+  -- '<cc>:<kind>:<key>'; line '' when the judge answered UNCLEAR. An item
+  -- without a row renders as before.
+  item TEXT PRIMARY KEY,
+  cc TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  line TEXT NOT NULL,
+  source_sha TEXT,
+  model TEXT NOT NULL,
+  written_at TEXT
 );
 CREATE TABLE IF NOT EXISTS pull_log (
   -- Which long backfills have been completed, so a one-off deep pull is not
@@ -1520,6 +1967,63 @@ CREATE TABLE IF NOT EXISTS de_votes (
   position TEXT NOT NULL,         -- 'yes' | 'no' | 'abstain' | 'no_show'
   PRIMARY KEY (vote_id, person_id)
 ) WITHOUT ROWID;
+-- The Constituencies page and its Wahlkreis pages (29 October 2026,
+-- tools/pull_de_seat_results.py, src/de_seat_results.py,
+-- src/de_constituencies.py): the Bundeswahlleiterin's results by Wahlkreis
+-- for every Bundestag election since 1949, each on the Wahlkreise of its day.
+-- Written only by tools/pull_de_seat_results.py; an election's rows are
+-- replaced whole when it is re-read. Names, parties and votes only.
+CREATE TABLE IF NOT EXISTS de_seat_areas (
+  year INTEGER NOT NULL,          -- 1949 ... 2025
+  wkr INTEGER NOT NULL,           -- the Wahlkreis number of that election
+  name TEXT,                      -- its name that election, as the file prints it
+  land TEXT,                      -- 'SH', 'NW' ...
+  eligible INTEGER, voters INTEGER,
+  valid_erst INTEGER, valid_zweit INTEGER,   -- 1949: one vote, valid_zweit NULL
+  turnout REAL,
+  winner_party TEXT,              -- the party (or independent) with the most first votes
+  margin INTEGER, margin_pct REAL,           -- first votes over the runner-up
+  -- 1 the first-vote winner took the seat; 0 not (2025 on: no
+  -- Zweitstimmendeckung, the 2023 reform); before 2025 always 1.
+  covered INTEGER,
+  elected TEXT,                   -- 2025: the member elected (gewaehlte_02.xml); NULL otherwise
+  last_seen TEXT,
+  PRIMARY KEY (year, wkr)
+);
+CREATE TABLE IF NOT EXISTS de_seat_results (
+  year INTEGER NOT NULL,
+  wkr INTEGER NOT NULL,
+  party TEXT NOT NULL,            -- the group as that election's file names it ('GRÜNE', 'PDS' ...)
+  independent INTEGER,            -- 1 an Einzelbewerber or Wählergruppe (2017 on)
+  erst INTEGER, erst_pct REAL,    -- first votes (the Wahlkreis's candidate)
+  zweit INTEGER, zweit_pct REAL,  -- second votes (the Land list)
+  -- 2025 only: the 2021 result recalculated by the Bundeswahlleiterin onto
+  -- the 2025 Wahlkreise (the file's VorpAnzahl), for the change since.
+  erst_prev INTEGER, erst_prev_pct REAL,
+  zweit_prev INTEGER, zweit_prev_pct REAL,
+  position INTEGER,               -- rank by first votes
+  last_seen TEXT,
+  PRIMARY KEY (year, wkr, party)
+);
+CREATE TABLE IF NOT EXISTS de_seat_list (
+  year INTEGER NOT NULL,          -- 2025
+  wkr INTEGER NOT NULL,           -- the Wahlkreis the list member also stood in
+  name TEXT NOT NULL,
+  party TEXT,                     -- the list's party, in full
+  land TEXT,
+  place INTEGER,                  -- the list place
+  last_seen TEXT,
+  PRIMARY KEY (year, wkr, name)
+);
+CREATE TABLE IF NOT EXISTS de_seat_events (
+  year INTEGER PRIMARY KEY,
+  read_at TEXT,                   -- when the election's file was last read
+  source TEXT,                    -- the file read
+  wahlkreise INTEGER,             -- Wahlkreise read (299 since 2002)
+  seated INTEGER,                 -- of them, the first-vote winner seated (276 in 2025)
+  first_seen TEXT,
+  last_seen TEXT                  -- re-stamped every run the step completes
+);
 CREATE TABLE IF NOT EXISTS eu_meps (
   person_id TEXT PRIMARY KEY,     -- 'person/197529' -> '197529'
   name TEXT,
@@ -1589,6 +2093,23 @@ CREATE TABLE IF NOT EXISTS eu_dossiers (
   prev_stage TEXT, moved_date TEXT, -- movement detection, edition's board
   areas TEXT, why TEXT,           -- from config/eu_watchlist.yaml
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- The watched dossiers' dated history (21 October 2026, UK-parity package
+-- 14): every activity the EP Open Data procedure record lists (consists_of:
+-- referral, draft report and opinions tabled, committee votes, trilogues,
+-- plenary debate, vote and decision) and every plenary slot it was booked
+-- into (was_scheduled_in, foreseen = 1). tools/eu_dossiers.py already fetched
+-- this record weekly for the stage alone and threw the rest away; the bill
+-- timelines (src/country_votes.eu_events) now show it.
+CREATE TABLE IF NOT EXISTS eu_dossier_events (
+  process_id TEXT NOT NULL,       -- eu_dossiers.process_id ('2022-0155')
+  activity_id TEXT NOT NULL,      -- 'LIBE-PR-746811-DEPOT-2023-04-19'
+  date TEXT,                      -- activity_date (ISO)
+  activity_type TEXT,             -- terminal code: REFERRAL, PLENARY_VOTE ...
+  stage TEXT,                     -- occured_at_stage's code (RDG1...) or NULL
+  foreseen INTEGER NOT NULL DEFAULT 0,  -- 1: a booked plenary slot (was_scheduled_in)
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  PRIMARY KEY (process_id, activity_id)
 );
 -- Per-member verdicts for the Senedd and the Assembly, mirroring
 -- sp_scored: the config is the authority, this is its applied product.
@@ -1681,7 +2202,80 @@ CREATE TABLE IF NOT EXISTS gov_doc_runs (
   note TEXT,                      -- the gaps, or the source's own note
   PRIMARY KEY (cc, source, run_date)
 );
+-- Secondary legislation on our ground, every country edition but the UK
+-- (whose SIs are items rows with their steps in extra): one shared design,
+-- src/secondary_leg.py, one adapter per country
+-- (src/secondary_leg_sources/<cc>.py), 19 October 2026. A step of a
+-- DEADLINE_STEPS kind (comment_closes, scrutiny_deadline) is a DEADLINE row
+-- in the country countdown (secondary_leg.deadline_rows).
+CREATE TABLE IF NOT EXISTS sec_leg (
+  cc TEXT NOT NULL,
+  inst_id TEXT NOT NULL,          -- '<source>:<the source's own id>'
+  title TEXT NOT NULL,            -- verbatim, native language
+  kind TEXT,                      -- the source's own word: 'Legislative instrument', 'SOR', 'Proposed Rule'
+  body TEXT,                      -- the department, agency or maker, as printed
+  url TEXT,
+  procedure TEXT,                 -- the scrutiny route in words; NULL where none exists
+  stage TEXT,                     -- the latest step (secondary_leg.STAGE_ORDER)
+  stage_date TEXT,
+  deadline TEXT,                  -- the soonest deadline step still ahead
+  deadline_kind TEXT,             -- comment_closes / scrutiny_deadline
+  status TEXT,                    -- a line read from the steps only
+  areas TEXT,                     -- JSON list (the underlying collector's classification)
+  matched_terms TEXT,
+  tier INTEGER,
+  watch_keys TEXT,
+  refs TEXT,                      -- JSON: the ids it was built from (gov_docs, gazette, docket)
+  source TEXT,
+  first_seen TEXT NOT NULL,
+  last_seen TEXT NOT NULL,
+  PRIMARY KEY (cc, inst_id)
+);
+CREATE TABLE IF NOT EXISTS sec_leg_steps (
+  cc TEXT NOT NULL,
+  inst_id TEXT NOT NULL,
+  step TEXT NOT NULL,             -- secondary_leg.STEPS
+  date TEXT NOT NULL,             -- ISO; '' when no source printed one
+  house TEXT NOT NULL DEFAULT '', -- 'House', 'Senate', ... ; '' for none
+  detail TEXT,                    -- the source's own words
+  url TEXT,
+  source TEXT,
+  first_seen TEXT,
+  PRIMARY KEY (cc, inst_id, step, date, house)
+);
+CREATE INDEX IF NOT EXISTS sec_leg_steps_date ON sec_leg_steps (cc, step, date);
+CREATE TABLE IF NOT EXISTS sec_leg_runs (
+  cc TEXT NOT NULL,
+  source TEXT NOT NULL,
+  run_date TEXT NOT NULL,
+  ok INTEGER NOT NULL,
+  listed INTEGER,
+  kept INTEGER,
+  note TEXT,
+  PRIMARY KEY (cc, source, run_date)
+);
 """
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL)) + ";\n"
+
+
+# NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
+# request a client refused to send because this run's request cap was spent,
+# or because the host had already refused us and was closed (src/http.py
+# HostClosed: "<host> not asked: ..."; a job-wide close: "closed earlier in
+# this job"), is a deferral: the refusals that closed the host are recorded
+# as gaps themselves and the [breaker] line says it once. Recorded one by
+# one they buried real outages: 5,187 of November's 21,805 gap rows, 652 in
+# one day from Hungary's history backfill alone.
+_DEFERRED = __import__("re").compile(
+    r"not asked: (request cap \d+ reached for this run|refused \d+ request\(s\) in a row"
+    r"|closed earlier in this job|never requested by)"
+    r"|closed earlier in this job \(")
+
+
+def deferred(detail):
+    """True when `detail` is a request never sent (see _DEFERRED)."""
+    return bool(_DEFERRED.search(str(detail or "")))
+
 
 def record_gap(conn, feed, detail, edition=None):
     """Persist one gap AND print it. Returns the row's detail.
@@ -1698,6 +2292,9 @@ def record_gap(conn, feed, detail, edition=None):
     recoverable either.
     """
     import datetime as _dt
+    if deferred(detail):
+        print("  [deferred] {0}: {1}".format(feed, detail))
+        return detail
     conn.execute(
         "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?, ?, ?)",
         (edition or _dt.date.today().isoformat(), feed, str(detail)))
@@ -1712,13 +2309,14 @@ def record_gaps(conn, feed, details, edition=None):
     The NI tools gather gaps as they go and report at the end, so they need
     the plural form; nothing else changes about how they read.
     """
-    for detail in details or []:
+    details = [d for d in details or [] if not deferred(d)]
+    for detail in details:
         conn.execute(
             "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?, ?, ?)",
             (edition or __import__("datetime").date.today().isoformat(),
              feed, str(detail)))
     conn.commit()
-    return len(details or [])
+    return len(details)
 
 
 # Tables the schema is expected to create; used by init verification and tests.
@@ -1748,6 +2346,7 @@ TABLES = (
     "cv_votes",
     "clause_text",
     "amendment_text",
+    "pq_answers",
     "mp_alignment",
     "mp_defiance",
     "mp_events",
@@ -1781,6 +2380,7 @@ TABLES = (
     "dg_consultations",
     "eu_consultations",
     "eu_dossiers",
+    "eu_dossier_events",
     "eu_agenda",
     "eu_texts",
     "eu_meps",
@@ -1791,12 +2391,27 @@ TABLES = (
     # they were groundwork, and the "every table written is declared" test in
     # tests/test_db.py caught that they were therefore never declared at all.
     "ca_members",
+    "ca_gov_posts",          # 28 October 2026, tools/pull_ca_ministers.py
+    "ca_gov_pm_roles",
+    "ca_shadow_posts",
     "ca_divisions",
     "ca_votes",
     "ca_bills",
     "ca_sittings",
+    "ca_house_calendar",     # 29 October 2026, tools/pull_ca_house_calendar.py
     "ca_speeches",
     "ca_speaker_roles",
+    "ca_openparl_politicians",
+    "ca_openparl_committees",
+    "ca_openparl_meetings",
+    "ca_openparl_qbackfill",
+    "ca_openparl_qsessions",
+    "ca_openparl_meeting_studies",
+    "ca_house_business",
+    "ca_house_business_read",
+    "ca_parlinfo_ids",
+    "ca_elections",                   # the Elections page (28 October 2026, tools/ca_elections.py)
+    "ca_election_results",
     "ca_petitions",
     "ca_senators",
     "ca_gazette_issues",
@@ -1808,6 +2423,7 @@ TABLES = (
     # United States Congress (tools/us_rollcalls.py), created by
     # src/us_store.ensure_schema -- declared from day one.
     "us_members",
+    "us_gov_posts",          # 29 October 2026, tools/pull_us_ministers.py
     "us_bills",
     "us_cosponsors",
     "us_divisions",
@@ -1824,9 +2440,32 @@ TABLES = (
     "au_instruments",
     "au_sitting_days",
     "au_parliaments",
+    # The Constituencies page (tools/pull_au_seat_results.py, 29 October 2026), same module.
+    "au_seat_results",
+    "au_seat_events",
+    # The House's business from HouseLive (tools/au_schedule.py, 20 October 2026).
+    "au_house_business",
+    # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.
+    "au_ministries",
+    "au_gov_posts",
+    # Ministers of the EU and the European editions (tools/pull_intl_ministers.py,
+    # 29 October 2026), created by src/intl_ministers.ensure_schema.
+    "gov_posts_intl",
+    "gov_posts_intl_reads",
+    # Committees: the Handbook's and the Hansard's (tools/au_committees.py, 29 October 2026), same module.
+    "au_committees",
+    "au_committee_members",
+    "au_committee_events",
+    "au_committee_days",
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",
+    # The Elections page (tools/pull_au_elections.py, 29 October 2026), same module.
+    "au_elections",
+    "au_election_results",
+    # Petitions from the Hansard (tools/au_petitions.py, 29 October 2026), same module.
+    "au_petition_days",
+    "au_petition_responses",
     # Australia's states and territories (tools/au_states.py, 13 October
     # 2026): bills with their stage, Acts, NSW divisions and members, created
     # by src/au_states_store.ensure_schema.
@@ -1838,10 +2477,12 @@ TABLES = (
     "aus_members",
     "aus_hansard_days",
     "aus_reads",
+    "aus_nt_records",
     # The week ahead (tools/us_schedule.py, 9 October 2026).
     "us_schedule",
     "us_meetings",
     "us_schedule_weeks",
+    "us_elections",           # the Elections page (29 October 2026, tools/us_elections.py)
     # The US executive and the Supreme Court (9 October 2026):
     # tools/us_federal_register.py and tools/us_courts.py, same module.
     "us_fr_documents",
@@ -1852,6 +2493,14 @@ TABLES = (
     "us_record_days",
     "us_record_speeches",
     "us_record_bills",
+    # Rules received under the Congressional Review Act (src/us_cra.py, 23
+    # October 2026: Chris, parity for the leaders), same module.
+    "us_cra_receipts",
+    "us_cra_days",
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py), same module.
+    "us_house_roll",
+    "us_seat_terms",
+    "us_seat_results",
     # The fifty state legislatures (tools/us_states.py, 9 October 2026),
     # created by src/us_states_store.ensure_schema.
     "uss_sessions",
@@ -1875,12 +2524,19 @@ TABLES = (
     "ie_bill_debates",
     "ie_divisions",
     "ie_votes",
+    "ie_gov_posts",           # the Ministers page (29 October 2026, tools/pull_ie_ministers.py)
+    "ie_spokespeople",
     # Ireland phase 2 (tools/ie_questions.py, ie_debates.py, ie_schedule.py).
     "ie_questions",
     "ie_speeches",
+    "ie_testimony",
     "ie_windows",
+    "ie_elections",           # the Elections page (29 October 2026, tools/ie_elections.py)
     "ie_schedule",
     "ie_schedule_days",
+    "ie_seat_holders",        # the Constituencies page (29 October 2026, tools/pull_ie_seat_history.py)
+    "ie_seat_results",
+    "ie_seat_articles",
     # Austria's Parliament (tools/at_rollcalls.py), created by
     # src/at_store.ensure_schema -- declared from day one.
     "at_members",
@@ -1898,7 +2554,9 @@ TABLES = (
     "govuk_docs",
     "govuk_text_reads",     # texts read for a match (18 October 2026)
     "uk_civic_runs",
+    "stats_releases",       # official statistics calendar (tools/stats_watch.py, 22 October 2026)
     "atl_reads",
+    "atl_votes",            # Land votes by Klub, phase 2 (28 October 2026)
     # The Netherlands' Tweede Kamer (tools/nl_rollcalls.py), created by
     # src/nl_store.ensure_schema -- declared from day one.
     "nl_fracties",
@@ -1929,6 +2587,18 @@ TABLES = (
     "hu_divisions",
     "hu_votes",
     "hu_sources",
+    # The W-API (20 October 2026, tools/hu_rollcalls.py): a paper's events
+    # and the term's sitting days.
+    "hu_paper_events",
+    "hu_sittings",
+    # Every mandate of every term and the dated groups, from each member's
+    # kepviselo record (20 October 2026, the earlier-terms fill).
+    "hu_mandates",
+    "hu_group_spells",
+    # The committees, their seats (into mi_groups) and their meeting
+    # invitations (21 October 2026, UK-parity package 7, the W-API's bizottsag).
+    "hu_committees",
+    "hu_committee_meetings",
     # Italy's Parliament (tools/it_rollcalls.py), created by
     # src/it_store.ensure_schema -- declared from day one.
     "it_members",
@@ -1941,6 +2611,10 @@ TABLES = (
     "it_senate_amendments",
     "it_senate_amendment_votes",
     "it_senate_amend_acts",
+    # The Constituencies page (tools/pull_it_seat_results.py, 29 October 2026), src/it_store.py.
+    "it_seat_results",
+    "it_seat_lists",
+    "it_seat_events",
     # Swiss Federal Assembly (tools/ch_rollcalls.py), created by
     # src/ch_store.ensure_schema -- declared from day one.
     "ch_members",
@@ -1953,9 +2627,14 @@ TABLES = (
     "ch_canton_divisions",
     # 13 October 2026: members' votes in Basel-Stadt and Thurgau (written permissions).
     "ch_canton_votes",
+    # 29 October 2026: the committees' press releases (tools/ch_committee_releases.py).
+    "ch_committee_releases",
+    "ch_committee_decisions",
     # Belgium's federal Chamber (tools/be_rollcalls.py), created by
     # src/be_store.ensure_schema -- declared from day one.
     "be_members",
+    "be_member_terms",
+    "be_senators",
     "be_dossiers",
     "be_sittings",
     "be_divisions",
@@ -1977,6 +2656,7 @@ TABLES = (
     # The Senat (FR5, 10 October 2026; tools/fr_senat.py).
     "fr_senat_dossiers",
     "fr_senat_dump",
+    "fr_bulk_seen",               # the AN bulk zips last archived (12 November 2026)
     # Portugal's Assembleia da Republica (tools/pt_rollcalls.py), created by
     # src/pt_store.ensure_schema -- declared from day one.
     "pt_members",
@@ -1988,6 +2668,29 @@ TABLES = (
     # X8 constitutional courts (tools/<cc>_courts.py; src/courts.py), created
     # by each country's store module -- declared from day one.
     "pt_rulings",
+    "pl_rulings",                 # tools/country_courts.py (parity package 6)
+    "mx_rulings",                 # tools/country_courts.py (parity package 6)
+    "ar_rulings",                 # tools/country_courts.py (parity package 6)
+    "br_rulings",                 # tools/country_courts.py (parity package 6)
+    # The Elections page (tools/pull_br_elections.py, 29 October 2026), src/br_store.py.
+    "br_elections",
+    "br_election_totals",
+    "br_election_results",
+    "ie_rulings",                 # tools/country_courts.py (parity package 6)
+    "ch_rulings",                 # tools/country_courts.py (parity package 6)
+    # The Constituencies page (tools/pull_ch_seat_results.py, 29 October 2026), src/ch_store.py.
+    "ch_seat_parties",
+    "ch_seat_results",
+    "ch_seat_events",
+    "hr_rulings",                 # tools/country_courts.py (parity package 6)
+    "sk_rulings",                 # tools/country_courts.py (parity package 6)
+    "hu_rulings",                 # tools/country_courts.py (parity package 6)
+    "be_rulings",                 # tools/country_courts.py (parity package 6)
+    "it_rulings",                 # tools/country_courts.py (parity package 6)
+    "at_rulings",                 # tools/country_courts.py (parity package 6)
+    "nl_rulings",                 # tools/country_courts.py (parity package 6)
+    "es_rulings",                 # tools/country_courts.py (parity package 6)
+    "fr_rulings",                 # tools/country_courts.py (parity package 6)
     # Slovakia's Národná rada (tools/sk_rollcalls.py), created by
     # src/sk_store.ensure_schema -- declared from day one.
     "sk_members",
@@ -1995,6 +2698,7 @@ TABLES = (
     "sk_divisions",
     "sk_votes",
     "sk_interpellations",
+    "sk_slovlex",                 # tools/sk_slovlex.py (Slov-Lex, parity package 17)
     # Croatia's Sabor (tools/hr_rollcalls.py), created by
     # src/hr_store.ensure_schema -- declared from day one.
     "hr_members",
@@ -2028,6 +2732,8 @@ TABLES = (
     "br_divisions",
     "br_votes",
     "br_orientations",
+    # The Ministers of State (tools/pull_br_ministers.py, 29 October 2026), same module.
+    "br_gov_posts",
     # Brazil's state assemblies (tools/br_states.py, 13 October 2026): the
     # bills, votes and members the readable Assembleias publish, created by
     # src/brs_store.ensure_schema.
@@ -2043,6 +2749,7 @@ TABLES = (
     "cl_bills",
     "cl_divisions",
     "cl_votes",
+    "cl_resolutions",            # 23 October 2026: the Cámara's proyectos de resolución
     # Dominican Republic Congress (tools/do_rollcalls.py), created by
     # src/do_store.ensure_schema -- declared from day one.
     "do_members",
@@ -2050,6 +2757,7 @@ TABLES = (
     "do_sessions",
     "do_divisions",
     "do_votes",
+    "do_senate_actas",           # 19 November 2026: Senate actas read (tools/do_senate_actas.py)
     # El Salvador's Asamblea Legislativa (tools/sv_rollcalls.py), created by
     # src/sv_store.ensure_schema -- declared from day one.
     "sv_members",
@@ -2069,6 +2777,10 @@ TABLES = (
     "pe_rulings",
     "pe_vote_ocr",
     "pe_regional_norms",
+    "pe_questions",                 # tools/pe_questions.py (20 October 2026)
+    # The Latam edition's ministers, Peru and Uruguay (tools/pull_latam_ministers.py,
+    # 29 October 2026), created by src/latam_ministers.ensure_schema.
+    "latam_gov_posts",
     # Ecuador's Asamblea Nacional (tools/ec_rollcalls.py), created by
     # src/ec_store.ensure_schema -- declared from day one.
     "ec_members",
@@ -2089,6 +2801,15 @@ TABLES = (
     "mx_iniciativas",
     "mx_divisions",
     "mx_votes",
+    "mx_reservas",                  # tools/mx_reservas.py (20 October 2026; GitHub-side)
+    # tools/mx_gaceta.py (23 October 2026; GitHub-side): the actas' seat
+    # changes, the SITL curricula, and (chamber_store, kind 'proposicion')
+    # the proposiciones con punto de acuerdo.
+    "mx_seat_events",
+    "mx_profiles",
+    "mx_questions",
+    "mx_speeches",                  # tools/mx_chamber.py (29 October 2026; GitHub-side)
+    "mx_record_reads",
     # Mexico's 32 state congresses (tools/mxs_collect.py, 12 October 2026),
     # created by src/mxs_store.ensure_schema -- declared from day one.
     "mxs_items",
@@ -2099,6 +2820,8 @@ TABLES = (
     "ar_bills",
     "ar_divisions",
     "ar_votes",
+    "ar_reads",                     # Orden del Día links, finished Senate years (21 October 2026)
+    "ar_news",                      # Parlamentario.com headlines (tools/ar_news.py, 19 November 2026)
     # Argentina's provincial layer (tools/ar_regions.py, 13 October 2026):
     # the 24 jurisdictions' laws (SAIJ) and four legislatures' bills,
     # created by src/ar_regions_store.ensure_schema.
@@ -2113,6 +2836,8 @@ TABLES = (
     "co_divisions",
     "co_votes",
     "co_rulings",
+    "co_gacetas",
+    "co_registers",
     # Bolivia's Asamblea Legislativa Plurinacional (tools/bo_rollcalls.py),
     # created by src/bo_store.ensure_schema -- declared from day one.
     "bo_members",
@@ -2127,6 +2852,10 @@ TABLES = (
     "pa_bill_stages",
     "pa_agenda",
     "pa_agenda_items",
+    "pa_tallies",                   # tools/pa_tallies.py (20 October 2026)
+    # The Latam edition's results by electoral area (tools/pull_latam_seat_results.py,
+    # 29 October 2026), created by src/latam_constituencies.ensure_schema.
+    "latam_seat_results",
     # Honduras's Congreso Nacional (tools/hn_rollcalls.py), created by
     # src/hn_store.ensure_schema -- declared from day one.
     "hn_members",
@@ -2143,6 +2872,10 @@ TABLES = (
     "uy_laws",
     "uy_diario_reads",
     "uy_diario_votes",
+    "uy_decrees",
+    # The Latam edition's election results (tools/pull_latam_elections.py,
+    # 29 October 2026), created by src/latam_elections.ensure_schema.
+    "latam_election_results",
     # The Latam monitor's light checks (tools/ve_news.py, tools/nic_gaceta.py),
     # created by src/latam_store.ensure_schema -- declared from day one.
     "ve_news",
@@ -2164,9 +2897,17 @@ TABLES = (
     "fr_speeches",
     "fr_questions",
     "fr_record_reads",
+    # The Constituencies page (tools/pull_fr_seat_results.py, 29 October 2026), src/fr_store.py.
+    "fr_seat_results",
+    "fr_seat_totals",
+    "fr_seat_events",
     "br_questions",
     "br_speeches",
     "br_record_reads",
+    # The Constituencies page (tools/pull_br_seat_results.py, 29 October 2026), src/br_store.py.
+    "br_seat_results",
+    "br_seat_parties",
+    "br_seat_events",
     "pt_questions",
     "pt_record_reads",
     "be_speeches",
@@ -2176,6 +2917,33 @@ TABLES = (
     "hr_record_reads",
     "sk_speeches",
     "sk_record_reads",
+    # Written questions, for the government's answers (19 October 2026,
+    # src/pq_answers.py): Belgium's and Croatia's added to their chamber
+    # collectors, and Canada's Order Paper questions (tools/ca_chamber.py).
+    "be_questions",
+    "hr_questions",
+    "ca_questions",
+    "ca_record_reads",
+    # Parity packages 10 and 11 (21 October 2026, branch speeches-questions):
+    # Italy, Argentina and Hungary join; Portugal gains speeches.
+    "it_speeches",
+    "it_questions",
+    "it_record_reads",
+    # The Dominican Republic's Cámara de Diputados speeches (13 November 2026,
+    # tools/do_chamber.py).
+    "do_speeches",
+    "do_record_reads",
+    # Guatemala's plenary speeches from the Diario de Sesiones (19 November
+    # 2026, tools/gt_chamber.py).
+    "gt_speeches",
+    "gt_record_reads",
+    "gt_diario_votes",       # the votes the Diario prints, with their texts (tools/gt_chamber.py)
+    "ar_speeches",
+    "ar_questions",
+    "ar_record_reads",
+    "hu_speeches",
+    "hu_record_reads",
+    "pt_speeches",
     # The new countries' week ahead (tools/country_agenda.py), one table for
     # every country keyed (cc, item_id), created by src/agenda.ensure_schema
     # -- declared from day one.
@@ -2192,6 +2960,30 @@ TABLES = (
     "gov_docs",
     "gov_doc_runs",
     "gov_doc_text_reads",
+    # Secondary legislation for every country edition but the UK
+    # (tools/country_secondary_leg.py, src/secondary_leg.py, 19 October 2026).
+    "sec_leg",
+    "sec_leg_steps",
+    "sec_leg_runs",
+    # The history backfill's progress, a row per country, kind and period
+    # (tools/history_backfill.py, 23 October 2026: Chris, "backfill everyone
+    # back to 2010"), created by src/history_backfill.ensure_schema.
+    "history_backfill_progress",
+    # Earlier sessions' UK bills on our ground (tools/uk_bills_history.py,
+    # the history backfill), apart from the live board.
+    "uk_bills_history",
+    # Northern Ireland plenary speeches on our ground and the sittings read
+    # (tools/ni_speeches.py, the history backfill).
+    "ni_speeches",
+    "ni_speech_reads",
+    # Spain's written questions and debate interventions of earlier
+    # legislatures, and what was read (tools/es_history.py, the history backfill).
+    "es_hist_questions",
+    "es_hist_interventions",
+    "es_hist_reads",
+    # UK select committee reports and Government responses of past years
+    # (tools/uk_committees_history.py, the history backfill).
+    "uk_committee_pubs_history",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",
@@ -2206,8 +2998,11 @@ TABLES = (
     "prov_scores",
     "edition_scores",
     "vote_meanings",
+    "vote_verdicts",
+    "country_whylines",
     "ca_judgments",
     "ca_leave",
+    "ca_seat_results",          # the Constituencies page (tools/pull_ca_seat_results.py)
     "de_members",
     # The Bundestag's own register, a different id space from
     # abgeordnetenwatch's de_members above; the two join by name, never id.
@@ -2222,7 +3017,15 @@ TABLES = (
     "de_committee_reports",
     "de_affiliations",
     "de_canvas",
+    # The Constituencies page (tools/pull_de_seat_results.py, 29 October 2026).
+    "de_seat_areas",
+    "de_seat_results",
+    "de_seat_list",
+    "de_seat_events",
     "brief_log",
+    "brief_stage_watch",
+    "brief_evaluate",
+    "member_posts",
     "publish_log",
     "stance",
     "pull_log",
@@ -2230,6 +3033,10 @@ TABLES = (
     "de_judgments",
     "de_petitions",
     "de_petition_snapshots",
+    # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
+    # tools/de_petition_decisions.py), created by src/de_petition_decisions.ensure_schema.
+    "de_petition_lists",
+    "de_petition_decisions",
     "de_speeches",
     "de_protocols",
     "de_authorship",
@@ -2237,6 +3044,8 @@ TABLES = (
     "eu_judgments",
     "eu_pqs",
     "eu_cmte_meetings",
+    "eu_cmte_agenda",
+    "eu_dea_seen",
     "eu_cmte_docs",
     "eu_speeches",
     "api_spend",
@@ -2256,10 +3065,47 @@ TABLES = (
     "sp_scored",
     "dv_contact",
     "dv_post",
+    "pq_awaiting",
+    "committee_calls",
+    "upcoming_elections",
+    "council_byelections",
+    "council_elections_due",
+    "gov_departments",
+    "gov_posts",
+    "gov_responsibilities",
+    "pq_answerer",
+    "uk_bill_details",
+    "uk_bill_stages",
+    "uk_bill_divisions",
+    "uk_sis",
+    "statements",
+    "uksc_cases",
+    "loose_verdicts",
+    "committee_business",
+    "committee_sessions",
+    "committee_witnesses",
+    "committee_publications",
+    "seat_results",
+    "seat_info",
+    "council",
+    "council_history",
+    "councillors",
+    "council_wards",
+    "local_results",
     "ni_committees",
     "ni_sittings",
     "ni_votes",
+    "edms",
+    "edm_signatories",
 )
+
+# The vote tables stored as numbers (src/vote_intern.py, 12 November 2026):
+# each is a view under its old name (declared above) over <table>_n, with
+# one dictionary of strings per country, <cc>_vote_keys.
+from src import vote_intern as _vote_intern  # noqa: E402
+
+TABLES = TABLES + tuple(n for spec in _vote_intern.SPECS.values()
+                        for n in (spec.store, spec.keys))
 
 
 # Every eu_ table the triage judge scores (mirrors tools/eu_triage.SOURCES).
@@ -2267,9 +3113,102 @@ EU_TRIAGED = ("eu_consultations", "eu_agenda", "eu_texts", "eu_divisions", "eu_p
               "eu_cmte_docs", "eu_judgments", "eu_ecis", "eu_speeches")
 
 
+# --- the write lock (24 October 2026: Chris, "fix the Ecuador lock issue now") ----------
+#
+# SQLite has ONE writer. A connection that has run an INSERT/UPDATE/DELETE
+# holds the write lock until it commits, and the parallel history backfill
+# (src/backfill_pool.py) runs several collectors on one store: on 23 October
+# a collector writing inside a paced fetch loop and committing only after it
+# (tools/eu_pqs.py, up to 3,000 requests) held the lock past everyone's
+# 10-minute busy wait, and ec:votes died "database is locked" twice. The
+# collectors now commit per item (src/write_hold_scan.py guards them); two
+# nets sit under that:
+#   * COMMIT_BEFORE_FETCH_ENV (set by src/history_backfill.pacing_env for every
+#     backfill collector): connections from connect() are remembered, and
+#     src/http.HttpClient calls release_write_lock() before every request,
+#     committing any of them (this thread's) left inside a transaction. A
+#     request is never sent with the write lock held.
+#   * write_retry(): a short write retried with backoff on "database is
+#     locked" instead of failing the plan.
+COMMIT_BEFORE_FETCH_ENV = "PM_COMMIT_BEFORE_FETCH"
+_LIVE = None                        # weakref.WeakSet of tracked connections, once enabled
+
+
+class _TrackedConnection(sqlite3.Connection):
+    """A plain sqlite3 connection that can be weakly referenced (the base
+    class cannot), remembering the thread that opened it."""
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        import threading
+        self._owner = threading.get_ident()
+
+
+def _tracking():
+    return (os.environ.get(COMMIT_BEFORE_FETCH_ENV) or "").strip() not in ("", "0")
+
+
+def release_write_lock():
+    """Commit every tracked connection of this thread that is inside a
+    transaction. Returns how many were committed. Nothing unless
+    COMMIT_BEFORE_FETCH_ENV is set."""
+    if _LIVE is None:
+        return 0
+    import threading
+    me, n = threading.get_ident(), 0
+    for conn in list(_LIVE):
+        if getattr(conn, "_owner", None) != me:
+            continue
+        try:
+            if conn.in_transaction:
+                conn.commit()
+                n += 1
+        except sqlite3.Error:       # closed, or the commit itself is refused: leave it
+            continue
+    return n
+
+
+def is_locked(exc):
+    """True for SQLite's "database is locked" / "database table is locked"."""
+    return isinstance(exc, sqlite3.OperationalError) and "locked" in str(exc).lower()
+
+
+def write_retry(conn, fn, attempts=5, base_s=1.0, sleep=None, log=None):
+    """Run fn() (a short write) and commit; on "database is locked" roll back,
+    wait (base_s, 2x, 4x ...) and try again, up to `attempts` times. The last
+    failure is raised. Returns fn()'s value."""
+    import time as _time
+    sleep = sleep or _time.sleep
+    for attempt in range(1, max(1, attempts) + 1):
+        try:
+            out = fn()
+            conn.commit()
+            return out
+        except sqlite3.OperationalError as exc:
+            if not is_locked(exc) or attempt >= attempts:
+                raise
+            try:
+                conn.rollback()
+            except sqlite3.Error:
+                pass
+            wait = base_s * (2 ** (attempt - 1))
+            if log:
+                log("  [store] database is locked; retry {0}/{1} in {2:.0f}s".format(
+                    attempt, attempts - 1, wait))
+            sleep(wait)
+
+
 def connect(path):
     """Open a connection with dict-like rows and foreign keys enabled."""
-    conn = sqlite3.connect(path)
+    global _LIVE
+    if _tracking():
+        import weakref
+        conn = sqlite3.connect(path, factory=_TrackedConnection)
+        if _LIVE is None:
+            _LIVE = weakref.WeakSet()
+        _LIVE.add(conn)
+    else:
+        conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
     # Backfills may run concurrently (e.g. Hansard alongside PQ/EDM); both
@@ -2279,7 +3218,14 @@ def connect(path):
     # twice. The real fix is batched commits in the bulk writers (done), but
     # the timeout is also raised so a future long writer degrades a
     # concurrent job to slow instead of dead.
-    conn.execute("PRAGMA busy_timeout = 120000")
+    # PM_SQLITE_BUSY_MS (23 October 2026: Chris, "expedite ... running
+    # concurrently on the Mini"): the parallel history backfill runs several
+    # collectors on one store at once and waits longer (src/backfill_pool.py).
+    try:
+        busy = int(os.environ.get("PM_SQLITE_BUSY_MS") or 120000)
+    except ValueError:
+        busy = 120000
+    conn.execute("PRAGMA busy_timeout = {0}".format(max(busy, 1000)))
     return conn
 
 
@@ -2309,8 +3255,34 @@ def _migrate_gaps(conn):
     return max(removed, 0)
 
 
+# A STEP heartbeat (source_runs, tools/coverage.py) says the weekly's step
+# ran. A history backfill runs the same collectors for past periods
+# (tools/history_backfill.py sets PM_BACKFILL=1 for them, 23 October 2026:
+# Chris, "backfill everyone back to 2010"), and its run must not stamp the
+# weekly's heartbeat: a backfill would mask a dead weekly. Every step
+# heartbeat goes through here.
+BACKFILL_ENV = "PM_BACKFILL"
+
+
+def backfill_run():
+    """True inside a history backfill run (PM_BACKFILL=1)."""
+    return os.environ.get(BACKFILL_ENV) == "1"
+
+
+def step_heartbeat(conn, source, last_run, note):
+    """Stamp `source`'s step heartbeat in source_runs, unless this is a
+    history backfill run. True when stamped."""
+    if backfill_run():
+        return False
+    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
+                 "VALUES (?,?,?,?)", (source, last_run, os.environ.get("GITHUB_RUN_ID"), note))
+    return True
+
+
 def init_db(conn):
     """Create all tables if absent, and apply column migrations. Idempotent."""
+    from src import vote_intern   # eu_votes and sp_votes are stored as numbers
+    vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)
     _migrate_gaps(conn)
     # amendment_text gained reader_version on 16 October 2026, the day it was made.
@@ -2440,6 +3412,11 @@ def init_db(conn):
         conn.execute("ALTER TABLE eu_divisions ADD COLUMN outcome TEXT")
     if ed_cols and "inherited_from" not in ed_cols:
         conn.execute("ALTER TABLE eu_divisions ADD COLUMN inherited_from TEXT")
+    # The ECI's collection dates (20 October 2026, tools/eu_eci.py details).
+    eci_cols = {r[1] for r in conn.execute("PRAGMA table_info(eu_ecis)")}
+    for column in ("collection_start", "deadline"):
+        if eci_cols and column not in eci_cols:
+            conn.execute("ALTER TABLE eu_ecis ADD COLUMN {0} TEXT".format(column))
     # Germany: the store already holds 68 Bundestag votes from the day the
     # tables carried no areas at all.
     dd_cols = {r[1] for r in conn.execute("PRAGMA table_info(de_divisions)")}
@@ -2471,6 +3448,11 @@ def init_db(conn):
         # 1 = sitting MP per the Commons roster pull; peers and former
         # members stay NULL. Full-roster 5CA sheets select on this flag.
         conn.execute("ALTER TABLE members ADD COLUMN current_mp INTEGER")
+    # vote_verdicts gained inputs_hash on 20 October 2026, after the laptop
+    # batch's verdicts were stored (src/vote_verdicts.py: OFFERED AGAIN).
+    vv_cols = {r[1] for r in conn.execute("PRAGMA table_info(vote_verdicts)")}
+    if vv_cols and "inputs_hash" not in vv_cols:
+        conn.execute("ALTER TABLE vote_verdicts ADD COLUMN inputs_hash TEXT")
     conn.commit()
     # Canada's tables live in their own module (src/ca_store.py), with
     # their own column migrations; they are created here so every store
@@ -2503,6 +3485,8 @@ def init_db(conn):
     it_store.ensure_schema(conn)
     from src import ch_store
     ch_store.ensure_schema(conn)
+    from src import de_petition_decisions
+    de_petition_decisions.ensure_schema(conn)
     from src import be_store
     be_store.ensure_schema(conn)
     from src import be_regions_store
@@ -2533,6 +3517,8 @@ def init_db(conn):
     sv_store.ensure_schema(conn)
     from src import pe_store
     pe_store.ensure_schema(conn)
+    from src import latam_ministers
+    latam_ministers.ensure_schema(conn)
     from src import ec_store
     ec_store.ensure_schema(conn)
     from src import gt_store
@@ -2551,18 +3537,62 @@ def init_db(conn):
     bo_store.ensure_schema(conn)
     from src import pa_store
     pa_store.ensure_schema(conn)
+    from src import latam_constituencies
+    latam_constituencies.ensure_schema(conn)
     from src import hn_store
     hn_store.ensure_schema(conn)
     from src import uy_store
     uy_store.ensure_schema(conn)
+    from src import latam_elections
+    latam_elections.ensure_schema(conn)
     from src import latam_store
     latam_store.ensure_schema(conn)
     from src import chamber_store
     chamber_store.ensure_schema(conn)
+    # Ministers of the EU and the European editions (29 October 2026), one shared table.
+    from src import intl_ministers
+    intl_ministers.ensure_schema(conn)
+    # ca_questions (chamber_store's) carries ca_store's provenance column
+    # (22 October 2026): added now that the table exists.
+    ca_store.add_columns(conn)
     from src import agenda
     agenda.ensure_schema(conn)
     from src import petitions
     petitions.ensure_schema(conn)
     from src import uk_civic_store
     uk_civic_store.ensure_schema(conn)
+    from src import history_backfill
+    history_backfill.ensure_schema(conn)
+    # Earlier sessions' UK bills on our ground (tools/uk_bills_history.py).
+    conn.executescript("""CREATE TABLE IF NOT EXISTS uk_bills_history (
+  bill_id INTEGER PRIMARY KEY, session_id INTEGER, introduced_session_id INTEGER,
+  title TEXT, former_title TEXT, originating_house TEXT, current_house TEXT, stage TEXT,
+  is_act INTEGER, is_defeated INTEGER, withdrawn TEXT, last_update TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT, first_seen TEXT, last_seen TEXT);""")
+    # Northern Ireland plenary speeches on our ground (tools/ni_speeches.py,
+    # 23 October 2026), and each sitting read, so a rerun reads the rest.
+    conn.executescript("""CREATE TABLE IF NOT EXISTS ni_speeches (
+  speech_key TEXT PRIMARY KEY,    -- 'nis<the Speaker component id>'
+  dated TEXT, person_id TEXT, speaker TEXT, heading TEXT,
+  areas TEXT, matched_terms TEXT, excerpt TEXT, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS ni_speech_reads (
+  dated TEXT PRIMARY KEY, speeches INTEGER, ours INTEGER, read_on TEXT);""")
+    # Spain's written questions and debate interventions of earlier
+    # legislatures, on our ground (tools/es_history.py, 23 October 2026).
+    conn.executescript("""CREATE TABLE IF NOT EXISTS es_hist_questions (
+  question_key TEXT PRIMARY KEY,  -- '<legislature>/<expediente>': 'X/184/000001'
+  legislature TEXT, expediente TEXT, date TEXT, title TEXT, asker TEXT, status TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS es_hist_interventions (
+  intervention_key TEXT PRIMARY KEY,  -- '<legislature>/<YYYYMMDD>/<doc>'
+  legislature TEXT, date TEXT, speaker TEXT, role TEXT, sitting TEXT, initiative TEXT,
+  initiative_title TEXT, diario TEXT, url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS uk_committee_pubs_history (
+  publication_id INTEGER PRIMARY KEY, published TEXT, type TEXT, committee TEXT, house TEXT,
+  description TEXT, business TEXT, responding_department TEXT, response_to INTEGER, url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS es_hist_reads (
+  kind TEXT NOT NULL, read_key TEXT NOT NULL, items INTEGER, ours INTEGER, read_on TEXT,
+  PRIMARY KEY (kind, read_key));""")
     return conn

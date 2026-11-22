@@ -12,16 +12,17 @@ members separated out rather than presented as persuadable). Decisive columns
 expand to full member lists; the bulk of the 0 column does not, since 600
 rows of "no evidence" is noise.
 
-Two audiences, same content, different banner (Christopher, 2026-08-05
-decided the 5CA is fine for allies): docs/5ca-tracker.html for the team, and
-partner_site/5ca.html behind the partner passphrase. Neither carries owner
-names -- the rows have none.
+Two copies, same content: docs/5ca-tracker.html for the team, and
+partner_site/5ca.html, the staff site's page in the shared sidebar (rebuilt in
+the new design on 19 October 2026: templates/fca_page.html, mockup
+docs/cgo-tools-mockups.html). Neither carries owner names -- the rows have none.
 """
 
 from __future__ import annotations
 
 import datetime
 import html
+import json
 import os
 import re
 import sys
@@ -44,120 +45,117 @@ BANNER_INTERNAL = (
     "parliamentarians, derived from the evidence ledger. Suggestions for a "
     "campaigner to confirm, not published positions.")
 
-BANNER_PARTNER = (
-    "<strong>Coalition partner edition.</strong> Prepared by CitizenGO UK from "
-    "Parliament's open data: every placement below is derived from a member's own "
-    "votes, speeches, motions and questions. The gradient reflects CitizenGO's "
-    "campaign assessment, not the member's stated position, and is a working "
-    "draft rather than a published claim. Please do not circulate beyond your "
-    "organisation.")
+TEMPLATE = os.path.join(ROOT, "templates", "fca_page.html")
 
-PAGE = """<!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>5CA tracker (internal)</title>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-body {{ font: 15px/1.55 Roboto, sans-serif; color:#52575C; max-width:70rem;
-       margin:0 auto; padding:1rem 1.5rem 3rem; }}
-h1 {{ color:#52575C; font-size:1.4rem; border-bottom:4px solid #4285f4; padding-bottom:.4rem; }}
-.internal {{ background:#FFEBAD; border-left:4px solid #DB544F; padding:.6rem 1rem;
-            font-size:.88em; border-radius:0 4px 4px 0; }}
-.stats {{ display:flex; gap:.8rem; flex-wrap:wrap; margin:1.1rem 0 1.6rem; }}
-.stat {{ border:1px solid #EEEEEE; border-radius:6px; padding:.55rem 1rem; text-align:center; }}
-.stat b {{ display:block; font-size:1.35em; color:#4285f4; }}
-.stat span {{ font-size:.78em; }}
-.area {{ border:1px solid #EEEEEE; border-radius:8px; padding:1rem 1.2rem; margin:1rem 0; }}
-.area h2 {{ color:#4285f4; font-size:1.05rem; margin:0 0 .1rem; }}
-.evidence {{ font-size:.82em; opacity:.8; margin:0 0 .7rem; }}
-.bar {{ display:flex; height:1.5rem; border-radius:4px; overflow:hidden; margin:.5rem 0 .3rem; }}
-.seg {{ font-size:.7em; color:#FFF; display:flex; align-items:center;
-       justify-content:center; font-weight:700; }}
-.seg.pp {{ background:#55B159; }} .seg.p {{ background:#9ccf9e; color:#2f4030; }}
-.seg.z {{ background:#EEEEEE; color:#52575C; }}
-.seg.m {{ background:#e9a09d; color:#4a2523; }} .seg.mm {{ background:#DB544F; }}
-.legend {{ font-size:.76em; display:flex; gap:.9rem; flex-wrap:wrap; margin:.2rem 0 .6rem; }}
-.legend i {{ width:.7em; height:.7em; border-radius:2px; display:inline-block; margin-right:.25em; }}
-.delta {{ font-size:.8em; margin:.4rem 0; }}
-.delta b {{ color:#4285f4; }}
-.up {{ color:#55B159; font-weight:700; }} .down {{ color:#DB544F; font-weight:700; }}
-details {{ border-left:3px solid #EEEEEE; padding-left:.8rem; margin:.5rem 0; }}
-summary {{ cursor:pointer; font-size:.86em; font-weight:700; color:#4285f4; }}
-ul {{ padding-left:1.1rem; margin:.35rem 0; font-size:.84em; }}
-li {{ margin:.16rem 0; }}
-.aside {{ font-size:.8em; opacity:.8; margin:.35rem 0; }}
-.foot {{ font-size:.8em; opacity:.7; border-top:1px solid #EEEEEE;
-        margin-top:2rem; padding-top:.8rem; }}
-</style></head><body>
-<h1>5CA tracker <span style="font-weight:400;font-size:.68em">week commencing {week}</span></h1>
-<p class="internal">{banner}</p>
+# The staff site's lede (Christopher, 19 October 2026: the site is CitizenGO's
+# own staff site; the partner layer comes later).
+BANNER_STAFF = (
+    "Every placement is derived from a member's own <b>votes, speeches, motions and "
+    "questions</b> in the public record. The gradient is CitizenGO's campaign "
+    "assessment, not the member's stated position, and is a <b>working draft</b>. "
+    "Please do not circulate.")
 
-<div class="stats">
-<div class="stat"><b>{events:,}</b><span>ledger events</span></div>
-<div class="stat"><b>{members:,}</b><span>parliamentarians</span></div>
-<div class="stat"><b>{scored:,}</b><span>scored evidence refs</span></div>
-<div class="stat"><b>{areas}</b><span>campaign areas</span></div>
-<div class="stat"><b>{earliest} to {latest}</b><span>evidence window</span></div>
-</div>
-
-<p class="legend">
-<span><i style="background:#55B159"></i>++ strong ally</span>
-<span><i style="background:#9ccf9e"></i>+ leans our way</span>
-<span><i style="background:#EEEEEE"></i>0 no position</span>
-<span><i style="background:#e9a09d"></i>- leans against</span>
-<span><i style="background:#DB544F"></i>-- strong opponent</span>
-</p>
-
-{areas_html}
-
-<p class="foot">Generated {stamp} from the parliamentary monitor's evidence ledger.
-Placements use the strongest evidence per member (a recorded vote outranks a speech,
-a speech a motion, a motion a question; free votes outrank whipped ones), with
-CitizenGO's editorial rules in config/stance_overrides.yaml applied on top.
-Full 649-row sheets per area: <code>data/5ca/</code> in the monitor repo.</p>
-</body></html>
-"""
+FOOT = ("Generated {stamp} from the parliamentary monitor's evidence ledger. Placements use the "
+        "strongest evidence per member (a recorded vote outranks a speech, a speech a motion, a "
+        "motion a question; free votes outrank whipped ones), with CitizenGO's editorial rules in "
+        "config/stance_overrides.yaml applied on top. Full 649-row sheets per area: "
+        "<code>data/5ca/</code> in the monitor repo.")
 
 
-def party_of(name):
-    m = re.search(r"\(([^,]+),", name)
-    return m.group(1) if m else ""
+def split_member(name):
+    """'Danny Kruger (Reform UK, East Wiltshire)' -> (name, party, seat)."""
+    m = re.match(r"^(.*?)\s*\(([^,]+),\s*(.*)\)\s*$", name or "")
+    return (m.group(1), m.group(2), m.group(3)) if m else (name, "", "")
 
 
-def bar(counts, total):
-    segs = []
-    for key, cls in (("++", "pp"), ("+", "p"), ("0", "z"), ("-", "m"), ("--", "mm")):
-        n = counts.get(key, 0)
-        if not n:
-            continue
-        pct = 100.0 * n / total
-        label = str(n) if pct >= 6 else ""
-        segs.append('<div class="seg {0}" style="width:{1:.2f}%" title="{2}: {3}">{4}</div>'
-                    .format(cls, pct, COLUMN_LABEL[key], n, label))
-    return '<div class="bar">' + "".join(segs) + "</div>"
+def member(r):
+    nm, party, seat = split_member(r["decision_maker"])
+    return [str(r.get("member_id") or ""), nm, party, seat, r.get("confidence") or ""]
 
 
-def delta_line(counts, prior):
+def delta_text(counts, prior):
+    """Plain-text change since last week (escaped into the page by the template's caller)."""
     if not prior:
-        return '<p class="delta">First edition on the tracker: this week is the baseline.</p>'
+        return "First edition on the tracker: this week is the baseline."
     bits = []
     for key in ("++", "+", "0", "-", "--"):
         change = counts.get(key, 0) - prior.get(key, 0)
         if change:
             cls = "up" if (change > 0) == (key in ("++", "+")) else "down"
-            bits.append('{0} <span class="{1}">{2:+d}</span>'.format(key, cls, change))
-    if not bits:
-        return '<p class="delta">No change since last week.</p>'
-    return '<p class="delta"><b>Since last week:</b> ' + " · ".join(bits) + "</p>"
+            bits.append('{0} <span class="{1}">{2:+d}</span>'.format(
+                html.escape(key.replace("--", "\u2212\u2212") if key == "--" else key), cls, change))
+    return ("<b>Since last week:</b> " + " · ".join(bits)) if bits else "No change since last week."
 
 
-def member_list(rows, limit=None):
-    shown = rows[:limit] if limit else rows
-    items = "".join("<li>{0}</li>".format(html.escape(r["decision_maker"])) for r in shown)
-    if limit and len(rows) > limit:
-        items += "<li><em>and {0} more</em></li>".format(len(rows) - limit)
-    return "<ul>" + (items or "<li><em>none</em></li>") + "</ul>"
+def render(data, banner, week, stats, stamp, shell=True):
+    with open(TEMPLATE, encoding="utf-8") as handle:
+        page = handle.read()
+    if shell:
+        from src import home_page
+        shell_open, shell_close = home_page.shell("/5ca.html", built=stamp)
+        css = home_page.sidebar_css()
+    else:
+        shell_open = shell_close = css = ""
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    from src import brand, parties
+    return (brand.inject(parties.inject(page)).replace("/*__SHELL_CSS__*/", css).replace("<!--__SHELL_OPEN__-->", shell_open)
+                .replace("<!--__SHELL_CLOSE__-->", shell_close).replace("__WEEK__", html.escape(week))
+                .replace("__BANNER__", banner).replace("__STATS__", stats)
+                .replace("__FOOT__", FOOT.format(stamp=html.escape(stamp)))
+                .replace("__DATA__", payload))
+
+
+# Christopher, 20 October 2026: key groups to filter the 5CA by, Everyone
+# first and the Cabinet as the default, "to show people the key players
+# making decisions for the UK". The Cabinet and Shadow Cabinet list in order
+# of rank; every other list goes by surname (the Members API's list-as name).
+RANK = ("Prime Minister", "Deputy Prime Minister", "Chancellor of the Exchequer", "Secretary of State for Foreign",
+        "Secretary of State for the Home Department", "Secretary of State for Defence", "Lord Chancellor",
+        "Secretary of State for Health", "Secretary of State for Education", "Secretary of State for Energy",
+        "Secretary of State for Work and Pensions", "Secretary of State for Business", "Secretary of State for Science",
+        "Secretary of State for Environment", "Secretary of State for Transport", "Secretary of State for Digital, Culture",
+        "Secretary of State for Culture", "Secretary of State for Housing", "Secretary of State for Northern Ireland",
+        "Secretary of State for Scotland", "Secretary of State for Wales", "Chief Secretary to the Treasury",
+        "Leader of the House", "Chancellor of the Duchy", "Parliamentary Secretary to the Treasury", "Attorney General",
+        "Minister without Portfolio")
+SHADOW_RANK = ("Leader of the Opposition",) + tuple("Shadow " + r for r in RANK) + ("Opposition Chief Whip",)
+CABINET_POST = "|".join(RANK)
+MARGINAL = 5000
+
+
+def post_rank(post, ranks):
+    return next((i for i, r in enumerate(ranks) if post.startswith(r)), len(ranks))
+
+
+def key_groups(conn):
+    """{"groups": {key: [member ids in display order]}, "posts": {id: post},
+    "sort": {id: surname-first name}} from the store's current posts and seats."""
+    now = "(ended IS NULL OR ended = '')"
+    posts = {}
+    for mid, kind, name in conn.execute("SELECT member_id, kind, name FROM member_post WHERE {0} AND kind IN "
+                                        "('government', 'opposition') ORDER BY started".format(now)):
+        posts.setdefault(mid, (kind, name))
+    sort = {mid: (la or name) for mid, name, la in conn.execute("SELECT id, name, list_as FROM members WHERE current_mp = 1")}
+    surname = lambda mid: (sort.get(mid) or "").lower()
+    cabinet = [m for m, (k, p) in posts.items() if k == "government" and post_rank(p, RANK) < len(RANK)]
+    shadow = [m for m, (k, p) in posts.items() if k == "opposition" and post_rank(p, SHADOW_RANK) < len(SHADOW_RANK)]
+    ministers = [m for m, (k, p) in posts.items() if k == "government"]
+    marginal = [mid for (mid,) in conn.execute("SELECT member_id FROM member_seat WHERE majority IS NOT NULL AND majority < ?", (MARGINAL,))]
+    groups = {
+        "cabinet": sorted(cabinet, key=lambda m: (post_rank(posts[m][1], RANK), surname(m))),
+        "shadow": sorted(shadow, key=lambda m: (post_rank(posts[m][1], SHADOW_RANK), surname(m))),
+        "ministers": sorted(ministers, key=surname),
+        "marginal": sorted(marginal, key=surname),
+    }
+    keep = {m for g in groups.values() for m in g}
+    return {"groups": {k: [str(m) for m in v] for k, v in groups.items()},
+            "posts": {str(m): p for m, (k, p) in posts.items() if m in keep},
+            "sort": {str(m): v for m, v in sort.items() if v}}
+
+
+def party_of(name):
+    m = re.search(r"\(([^,]+),", name)
+    return m.group(1) if m else ""
 
 
 def main():
@@ -171,68 +169,51 @@ def main():
     ledger = intel.ledger_stats(conn)
     scored = conn.execute("SELECT COUNT(*) FROM stance").fetchone()[0]
 
-    blocks = []
-    tracked = 0
+    areas = []
     for area in sorted(names):
         if area in excluded:
             continue
         rows = stance.suggest_rows(conn, area, full_roster=True, overrides_cfg=cfg)
         if not rows:
             continue
-        tracked += 1
-        counts = {}
-        by_col = {}
+        counts, by_col, conf = {}, {}, {}
         for r in rows:
             counts[r["column"]] = counts.get(r["column"], 0) + 1
             by_col.setdefault(r["column"], []).append(r)
-        with_evidence = sum(1 for r in rows if r["n_events"])
+            if r["column"] != "0" and r.get("confidence"):
+                conf[r["confidence"]] = conf.get(r["confidence"], 0) + 1
         prior = stance.previous_snapshot(conn, area, week)
         stance.record_snapshot(conn, area, week, counts)
-
         zeros = by_col.get("0", [])
         non_voting = [r for r in zeros
                       if any(a in party_of(r["decision_maker"]) for a in ABSTENTIONIST)]
         devolved = [r for r in zeros if r not in non_voting
                     and party_of(r["decision_maker"]) in DEVOLVED]
         targets = [r for r in zeros if r not in non_voting and r not in devolved]
-        conflicts = [r for r in rows if r["conflict"]]
+        areas.append({
+            "key": area, "name": names[area], "slug": re.sub(r"[^a-z0-9]+", "-", names[area].lower()).strip("-"),
+            "total": len(rows), "with_evidence": sum(1 for r in rows if r["n_events"]),
+            "conflicts": sum(1 for r in rows if r["conflict"]), "counts": counts,
+            "delta": delta_text(counts, prior), "confidence": conf,
+            "columns": {k: [member(r) for r in by_col.get(k, [])] for k in ("++", "+", "-", "--")} |
+                       {"0": [member(r) for r in zeros]},
+            "targets": [member(r) for r in targets], "set_aside": len(non_voting) + len(devolved)})
 
-        block = ['<div class="area"><h2>{0}</h2>'.format(html.escape(names[area])),
-                 '<p class="evidence">{0} of {1} sitting MPs carry evidence on this area'
-                 '{2}</p>'.format(with_evidence, len(rows),
-                                  "; {0} with conflicting evidence".format(len(conflicts))
-                                  if conflicts else ""),
-                 bar(counts, len(rows)), delta_line(counts, prior)]
-        for key in ("++", "+", "-", "--"):
-            group = by_col.get(key, [])
-            if group:
-                block.append("<details><summary>{0} {1} ({2})</summary>{3}</details>".format(
-                    key, COLUMN_LABEL[key], len(group), member_list(group, limit=60)))
-        block.append("<details><summary>Target list: no position on record ({0})</summary>"
-                     "{1}</details>".format(len(targets), member_list(targets, limit=60)))
-        if non_voting or devolved:
-            block.append('<p class="aside">Set aside as not persuadable: {0} abstentionist '
-                         'or non-voting, {1} devolved-seat members who commonly abstain on '
-                         'England-and-Wales bills.</p>'.format(len(non_voting), len(devolved)))
-        block.append("</div>")
-        blocks.append("\n".join(block))
-
-    def render(banner):
-        return PAGE.format(
-            week=week, banner=banner, events=ledger["events"],
-            members=ledger["members"], scored=scored, areas=tracked,
-            earliest=ledger["earliest"], latest=ledger["latest"],
-            areas_html="\n".join(blocks), stamp=datetime.date.today().isoformat())
-
+    stats = "".join("<span><b>{0}</b> {1}</span>".format(html.escape(str(v)), html.escape(k)) for v, k in (
+        ("{0:,}".format(ledger["events"]), "ledger events"), ("{0:,}".format(ledger["members"]), "parliamentarians"),
+        ("{0:,}".format(scored), "scored evidence refs"), (len(areas), "campaign areas"),
+        ("{0} to {1}".format(ledger["earliest"], ledger["latest"]), "evidence window")))
+    stamp = datetime.date.today().isoformat()
+    data = {"week": week, "areas": areas, **key_groups(conn)}
     written = []
-    for path, banner in ((os.path.join(ROOT, "docs", "5ca-tracker.html"), BANNER_INTERNAL),
-                         (os.path.join(ROOT, "partner_site", "5ca.html"), BANNER_PARTNER)):
+    for path, banner, shell in ((os.path.join(ROOT, "docs", "5ca-tracker.html"), BANNER_INTERNAL, False),
+                                (os.path.join(ROOT, "partner_site", "5ca.html"), BANNER_STAFF, True)):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as handle:
-            handle.write(render(banner))
+            handle.write(render(data, banner, week, stats, stamp, shell))
         written.append(path)
     conn.close()
-    print("{0} areas -> {1}".format(tracked, ", ".join(written)))
+    print("{0} areas -> {1}".format(len(areas), ", ".join(written)))
 
 
 if __name__ == "__main__":

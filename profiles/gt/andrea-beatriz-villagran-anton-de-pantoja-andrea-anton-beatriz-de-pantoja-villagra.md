@@ -1,20 +1,21 @@
 # Andrea Beatríz Villagrán Antón De Pantoja
 
-Guatemala, Congreso de la República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Guatemala members](index.md).
+Guatemala, Congreso de la República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Guatemala members](index.md).
 
 - **Party:** INDEPENDIENTE; as listed, not party at the vote, X6
 - **Constituency or region:** Distrito Central
 - **Source id:** `andrea anton beatriz de pantoja villagran`
 
-## Votes on our ground (39)
+## Votes on our ground (40)
 
-Recorded positions (39): “A FAVOR” 32, “AUSENTE” 6, “CONTRA” 1.
-By area (every vote): religious freedom: “AUSENTE” 6; marriage and family: “A FAVOR” 11, “CONTRA” 1; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
+Recorded positions (40): “A FAVOR” 33, “AUSENTE” 6, “CONTRA” 1.
+By area (every vote): religious freedom: “AUSENTE” 6; marriage and family: “A FAVOR” 12, “CONTRA” 1; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 25 Aug 2026 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN EN TERCER DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6518 | marriage and family |
 | 24 Feb 2026 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN DE REVISIÓN (6337) | marriage and family |
 | 24 Feb 2026 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE LA REDACCIÓN FINAL DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6337 | marriage and family |
 | 24 Feb 2026 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6337 | marriage and family |
@@ -34,9 +35,8 @@ The latest 20:
 | 12 Aug 2025 | AUSENTE | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607 · **watched** | religious freedom, tier 2 |
 | 12 Aug 2025 | AUSENTE | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
-| 27 Feb 2024 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE LA REDACCIÓN FINAL CON EL FONDO DE REVISIÓN INCORPORADO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 4712 | organ donation |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

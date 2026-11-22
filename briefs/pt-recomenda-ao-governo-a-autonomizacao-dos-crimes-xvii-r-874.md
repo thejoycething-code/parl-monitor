@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Resolução da AR (Publicação DR) (last recorded event: 2026-07-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Resolução da AR (Publicação DR) (last recorded event: 2026-07-03). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 71 with us, 158 against, 482 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna (XVII/R/874)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
-- Stage: Resolução da AR (Publicação DR) (2026-07-21)
+- Stage: Resolução da AR (Publicação DR) (2026-07-03)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+- 5CA summary: 71 with us, 158 against, 482 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assembleia da República (deputados).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 553; allies (++): 0; firm opponents (--): 158, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,13 +91,13 @@ All members of the Assembleia da República (deputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Assembleia da República: PSD 90, CH 60, PS 58, IL 9, L 6, PCP 3, CDS-PP 3, PAN 1, BE 1, JPP 1.
+1. **Vote arithmetic:** 71 with us, 158 against, 482 undecided or with no record (Assembleia da República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-07-21: Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna, stage 'Resolução da AR (Publicação DR)'.
+2026-07-03: the Assembleia da República voted on 'Votação Deliberação:' (?).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Assembleia da República): ++ x0  + x71  0 x482  - x0  -- x158. Targets (Y): 553. The sheet is beside this file: pt-recomenda-ao-governo-a-autonomizacao-dos-crimes-xvii-r-874-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -161,11 +162,12 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the PT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XVII/R/874`, https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356618, areas 7 (free speech and civil liberties).
-- Store takeaway: Projeto de Resolução 874/XVII; by PSD; latest phase on 21 July 2026
-- Key dates: introduced 2026-04-22; last recorded event 2026-07-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Projeto de Resolução 874/XVII; by PSD
+- Key dates: introduced 2026-04-22; last recorded event 2026-07-03; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XVII/R/874`. Add a `bill_directions` line (direction with/against, why) to config/pt_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/874 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: ar free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 7 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (2), newest last:
   - 2026-06-12 ar 'Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo...'  Aprovado
   - 2026-07-03 ar 'Votação Deliberação:'  Aprovado
@@ -177,3 +179,6 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

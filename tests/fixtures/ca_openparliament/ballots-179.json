@@ -1,0 +1,6 @@
+{"objects": [
+  {"vote_url": "/votes/45-1/179/", "politician_url": "/politicians/ana-ames/", "politician_membership_url": "/politicians/memberships/6001/", "ballot": "No"},
+  {"vote_url": "/votes/45-1/179/", "politician_url": "/politicians/cy-cole/", "politician_membership_url": "/politicians/memberships/7001/", "ballot": "Yes"},
+  {"vote_url": "/votes/45-1/179/", "politician_url": "/politicians/dee-dunn/", "politician_membership_url": "/politicians/memberships/6002/", "ballot": "Paired"},
+  {"vote_url": "/votes/45-1/179/", "politician_url": "/politicians/eve-ellis/", "politician_membership_url": "/politicians/memberships/6003/", "ballot": "Didn't vote"}],
+ "pagination": {"offset": 0, "limit": 500, "next_url": null, "previous_url": null}}

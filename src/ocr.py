@@ -40,6 +40,39 @@ PATH (or at TESSERACT_CMD) AND its language data includes `lang`. Every
 entry point returns None when it is not, and the callers print one
 "[skip] OCR: tesseract not installed" line and carry on. Nothing fails.
 
+FIRST RUN ON THE MINI (20 October 2026, branch gaps-europe). Tesseract 5.5.3
+with hrv and slk is installed on the Mini, and the Sabor's and the Národná
+rada's scanned answers still came back "OCR read nothing", for three
+reasons now fixed here:
+  * pypdf's `page.images` needs Pillow, which the runner venv does not have
+    (and the rule is no new dependencies): it raised ImportError, the page
+    was skipped, and every page was empty. page_images now falls back to the
+    image XObjects' own streams (`get_data()`): a DCTDecode image is a JPEG
+    as it stands, pypdf wraps a CCITTFaxDecode image in a TIFF header itself,
+    and an 8-bit grey or RGB Flate image is written as a PGM/PPM, all of
+    which Tesseract (Leptonica) reads. The Sabor's scans are mixed raster:
+    a JPEG background (stamps) and CCITT G4 text layers, read one by one.
+  * Tesseract writes bytes that are not UTF-8 on stderr: with text=True the
+    decode raised UnicodeDecodeError, which no caller caught. Output is now
+    read as bytes and decoded leniently.
+  * Leptonica will not open a file under /tmp by that name on macOS ("failed
+    to open locally"): temporary images are written under the REAL temp
+    directory (/private/tmp, or launchd's TMPDIR).
+Measured on the Mini: the Sabor's answer 2040411 (three pages) gives the
+ministry's letter ("MINISTARSTVO PRAVOSUĐA, UPRAVE I DIGITALNE
+TRANSFORMACIJE ... KLASA: 701-01/26-01/374").
+
+THE NÁRODNÁ RADA'S SCANS ARE JBIG2. Its answers (Download.aspx, e.g. DocID
+597618) are mixed raster too, but the text layers are JBIG2Decode images,
+which pypdf decodes only through the `jbig2dec` command (pypdf raises
+DependencyError "jbig2dec binary is not available"); only the JPEG
+background (stamps, letterhead) is left, and OCR of that is not the answer.
+jbig2dec is NOT installed on the Mini (20 October 2026): a document like
+that is Unreadable with that reason (jbig2_blocked), never a background
+read passed off as the text. `brew install jbig2dec` on the Mini switches
+it on with no code change (the Homebrew directory is put on PATH here, as
+launchd's PATH may lack it).
+
 ACCURACY, honestly. A 300 dpi office scan of a typed table usually reads
 well; names with accents and column alignment are where it slips. OCR text
 is therefore stored as evidence beside the scan, never parsed into member
@@ -50,6 +83,7 @@ sheets (that is a later step, one per country, not built here).
 from __future__ import annotations
 
 import io
+import re
 import os
 import shutil
 import subprocess
@@ -115,9 +149,78 @@ def why_not(lang="spa", run=subprocess.run):
     return None
 
 
-def page_images(pdf_bytes, max_pages=MAX_PAGES):
-    """[(page number, [(name, image bytes)])] for a PDF's embedded images."""
+def ensure_path():
+    """Put the directory of the tesseract found (Homebrew's) on PATH, so the
+    helpers pypdf calls by name (jbig2dec) are found under launchd too."""
+    cmd = command()
+    if cmd:
+        d = os.path.dirname(cmd)
+        parts = os.environ.get("PATH", "").split(os.pathsep)
+        if d not in parts:
+            os.environ["PATH"] = os.pathsep.join([d] + [p for p in parts if p])
+
+
+def jbig2_blocked(pdf_bytes, max_pages=MAX_PAGES):
+    """True when the PDF's images include JBIG2 and no jbig2dec is on PATH."""
+    ensure_path()
+    if shutil.which("jbig2dec"):
+        return False
     import pypdf
+    try:
+        reader = pypdf.PdfReader(io.BytesIO(pdf_bytes))
+        for page in reader.pages[:max_pages]:
+            xo = page["/Resources"].get("/XObject")
+            for _k, ref in (xo.get_object().items() if xo is not None else []):
+                f = ref.get_object().get("/Filter")
+                if "/JBIG2Decode" in (f if isinstance(f, list) else [f]):
+                    return True
+    except Exception:           # noqa: BLE001
+        return False
+    return False
+
+
+def _raw_images(page):
+    """[(name, bytes)] of a page's image XObjects from their own streams, with
+    no Pillow: JPEG (DCTDecode) as is, TIFF (pypdf wraps CCITTFaxDecode),
+    8-bit grey or RGB pixels as PGM/PPM. Anything else is skipped."""
+    out = []
+    try:
+        xo = page["/Resources"].get("/XObject")
+        items = list(xo.get_object().items()) if xo is not None else []
+    except Exception:           # noqa: BLE001 - no resources
+        return out
+    for key, ref in items:
+        try:
+            obj = ref.get_object()
+            if obj.get("/Subtype") != "/Image":
+                continue
+            data = obj.get_data()
+        except Exception:       # noqa: BLE001 - a filter pypdf cannot undo (JBIG2, JPX)
+            continue
+        name = str(key).strip("/") or "img"
+        if data[:2] == b"\xff\xd8":
+            out.append((name + ".jpg", data))
+        elif data[:4] in (b"II*\x00", b"MM\x00*"):
+            out.append((name + ".tif", data))
+        elif data[:8] == b"\x89PNG\r\n\x1a\n":
+            out.append((name + ".png", data))
+        else:
+            w, h = int(obj.get("/Width") or 0), int(obj.get("/Height") or 0)
+            cs = str(obj.get("/ColorSpace") or "")
+            bpc = int(obj.get("/BitsPerComponent") or 0)
+            chans = 1 if cs == "/DeviceGray" else 3 if cs == "/DeviceRGB" else 0
+            if w and h and bpc == 8 and chans and len(data) == w * h * chans:
+                head = "{0}\n{1} {2}\n255\n".format("P5" if chans == 1 else "P6", w, h).encode()
+                out.append((name + (".pgm" if chans == 1 else ".ppm"), head + data))
+    return out
+
+
+def page_images(pdf_bytes, max_pages=MAX_PAGES):
+    """[(page number, [(name, image bytes)])] for a PDF's embedded images:
+    pypdf's own extraction where Pillow is installed, else the raw streams
+    (_raw_images; the Mini's venv has no Pillow, 20 October 2026)."""
+    import pypdf
+    ensure_path()
     reader = pypdf.PdfReader(io.BytesIO(pdf_bytes))
     out = []
     for n, page in enumerate(reader.pages[:max_pages], 1):
@@ -125,8 +228,10 @@ def page_images(pdf_bytes, max_pages=MAX_PAGES):
         try:
             for img in page.images:
                 imgs.append((img.name, img.data))
-        except Exception:       # an unreadable image stream: that page is skipped
-            imgs = []
+        except ImportError:     # no Pillow: the streams themselves
+            imgs = _raw_images(page)
+        except Exception:       # an unreadable image stream: the raw route, else the page is skipped
+            imgs = _raw_images(page)
         out.append((n, imgs))
     return out
 
@@ -137,17 +242,67 @@ def image_text(data, name="page.png", lang="spa", psm=6, run=subprocess.run):
     if not cmd:
         return None
     suffix = os.path.splitext(name or "")[1] or ".png"
-    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False) as fh:
+    # Leptonica refuses a path under /tmp on macOS ("failed to open locally"):
+    # the real directory (/private/tmp) is used.
+    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False,
+                                     dir=os.path.realpath(tempfile.gettempdir())) as fh:
         fh.write(data)
         path = fh.name
     try:
         got = run([cmd, path, "stdout", "-l", lang, "--psm", str(psm)],
-                  capture_output=True, text=True, timeout=PAGE_TIMEOUT_S)
-        return got.stdout or ""
-    except (OSError, subprocess.SubprocessError):
+                  capture_output=True, timeout=PAGE_TIMEOUT_S)
+        out = got.stdout or b""
+        # bytes (Tesseract's stderr is not always UTF-8); a test's stand-in may return text
+        return out.decode("utf-8", "replace") if isinstance(out, bytes) else out
+    except (OSError, subprocess.SubprocessError, ValueError):
         return ""
     finally:
         os.unlink(path)
+
+
+def render_command():
+    """Poppler's pdftoppm, or None (12 November 2026: installed on the Mini by
+    Homebrew for the NWT Votes and Proceedings)."""
+    explicit = os.environ.get("PDFTOPPM_CMD")
+    if explicit:
+        return explicit if os.path.exists(explicit) else None
+    found = shutil.which("pdftoppm")
+    if found:
+        return found
+    for guess in ("/opt/homebrew/bin/pdftoppm", "/usr/local/bin/pdftoppm"):
+        if os.path.exists(guess):
+            return guess
+    return None
+
+
+def rendered_pdf_text(pdf_bytes, lang="eng", dpi=300, run=subprocess.run, max_pages=MAX_PAGES):
+    """[(page, text)] for a scan whose page is a MIXED RASTER (a background
+    image and text-mask layers, the NWT Votes and Proceedings): page_images
+    reads the layers one by one and gets noise, so the whole page is
+    rendered first (pdftoppm -r 300 -gray) and read with --psm 6. None when
+    Tesseract, its language or pdftoppm is missing."""
+    render = render_command()
+    if not render or not available(lang, run):
+        return None
+    work = tempfile.mkdtemp(dir=os.path.realpath(tempfile.gettempdir()))
+    try:
+        src = os.path.join(work, "in.pdf")
+        with open(src, "wb") as fh:
+            fh.write(pdf_bytes)
+        try:
+            run([render, "-r", str(dpi), "-gray", "-l", str(max_pages), src, os.path.join(work, "p")],
+                capture_output=True, timeout=PAGE_TIMEOUT_S * 4)
+        except (OSError, subprocess.SubprocessError):
+            return []
+        pages = sorted((f for f in os.listdir(work) if f.startswith("p") and f.endswith(".pgm")),
+                       key=lambda f: int(re.sub(r"\D", "", f) or 0))
+        out = []
+        for n, name in enumerate(pages, 1):
+            with open(os.path.join(work, name), "rb") as fh:
+                out.append((n, image_text(fh.read(), name, lang, run=run) or ""))
+        return out
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
 
 
 def pdf_text(pdf_bytes, lang="spa", run=subprocess.run, max_pages=MAX_PAGES):

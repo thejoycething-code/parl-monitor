@@ -1,6 +1,6 @@
 # Ortega Smith-Molina, Francisco Javier
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Mixto; latest seen in the member list
 - **Constituency or region:** Madrid
@@ -16,14 +16,30 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario VOX (23 May 2019 to 17 August 2023); Grupo Parlamentario Mixto (17 July 2026 to 6 October 2026).
 
+## 5CA placement
+
+- abortion (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GVOX (first 19 September 2023, last 14 July 2026); GMx (first 23 July 2026, last 30 September 2026).
 
-## Votes on our ground (87)
+## Votes on our ground (91)
 
-Recorded positions (87): “Sí” 45, “No” 26, “No vota” 11, “Abstención” 5.
-By area (every vote): abortion: “No” 2, “Sí” 2; assisted dying: “No” 2; conversion practices: “No vota” 9, “No” 1; sex-based rights: “No” 12, “Sí” 12, “No vota” 10, “Abstención” 1; parental rights and education: “Sí” 15, “No” 2, “No vota” 1; free speech and civil liberties: “No” 7, “Sí” 6, “No vota” 2; religious freedom: “Sí” 2; marriage and family: “Sí” 6, “No” 3, “Abstención” 2; prostitution and trafficking: “Sí” 3, “No” 2, “Abstención” 1; organ donation: “Abstención” 1, “Sí” 1.
+Recorded positions (91): “Sí” 47, “No” 29, “No vota” 11, “Abstención” 4.
+By area (every vote): abortion: “No” 2, “Sí” 2; assisted dying: “No” 2; conversion practices: “No vota” 9, “No” 1; sex-based rights: “Sí” 13, “No” 12, “No vota” 10; parental rights and education: “Sí” 15, “No” 2, “No vota” 1; free speech and civil liberties: “No” 8, “Sí” 6, “No vota” 1; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 6, “No” 4, “Abstención” 2, “No vota” 2; surrogacy and embryology: “No” 1; prostitution and trafficking: “Sí” 4, “No” 2, “Abstención” 1; organ donation: “Abstención” 1, “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 74 vote(s): with their party's majority 74, against it 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 17, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,23 +56,23 @@ The latest 20:
 | 25 Jun 2026 | No vota | GVOX (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 26. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, free speech and civil liberties, tier 1 |
 | 25 Jun 2026 | No vota | GVOX (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 28. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
 | 25 Jun 2026 | No vota | GVOX (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 29. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
-| 25 Jun 2026 | No vota | GVOX (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 31. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, free speech and civil liberties, tier 1 |
+| 25 Jun 2026 | No vota | GVOX (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 31. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
 | 25 Jun 2026 | No vota | GVOX (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Resto de las enmiendas. Proposición de Ley Orgánica por la que se m…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
-| 25 Jun 2026 | No vota | GVOX (at the vote) | [Votación del dictamen. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, pa…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
-| 25 Jun 2026 | No vota | GVOX (at the vote) | [Votación de conjunto. Votación de conjunto de la Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de novie…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
-| 18 Jun 2026 | No | GVOX (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre medidas para combatir los discursos de odio en el deporte español. Se vota…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/06/2026) · their vote meant: to reject the Socialist motion on measures against hate speech in Spanish sport (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 11 Jun 2026 | No | GVOX (at the vote) | [Proposición de Ley del Parlamento de Cataluña, de modificación de algunas disposiciones normativas procesales con relación al derecho de mo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/06/2026) · their vote meant: to refuse to take the Catalan Parliament's bill on the right to die with dignity into consideration, so it goes no further (read by the free session judge) | assisted dying, tier 1 |
-| 11 Jun 2026 | Abstención | GVOX (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Mixto (Sra. Belarra Urteaga) Enmienda 1. Proposición de Ley de modificación del Real Decre…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/06/2026) · bill's areas | sex-based rights, tier 1 |
-| 30 Apr 2026 | Sí | GVOX (at the vote) | [Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de reforma del artículo 43 de la Constitución Española, present…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/04/2026) · **watched** · their vote meant: to send 15/102/000001 (the Government's bill to write abortion into the Constitution) back to the government (an amendment to the whole) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 22 Apr 2026 | No | GVOX (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · their vote meant: rejects the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
+| 25 Jun 2026 | No vota | GVOX (at the vote) | [Votación del dictamen. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, pa…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, marriage and family, tier 1 |
+| 25 Jun 2026 | No vota | GVOX (at the vote) | [Votación de conjunto. Votación de conjunto de la Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de novie…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, marriage and family, tier 1 |
+| 18 Jun 2026 | No | GVOX (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre medidas para combatir los discursos de odio en el deporte español. Se vota…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/06/2026) · **with us** (confirmed reading) · their vote meant: to reject the Socialist motion on measures against hate speech in Spanish sport (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 11 Jun 2026 | No | GVOX (at the vote) | [Proposición de Ley del Parlamento de Cataluña, de modificación de algunas disposiciones normativas procesales con relación al derecho de mo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/06/2026) · **with us** (confirmed reading) · their vote meant: to refuse to take the Catalan Parliament's bill on the right to die with dignity into consideration, so it goes no further (read by the free session judge) | assisted dying, tier 1 |
+| 30 Apr 2026 | Sí | GVOX (at the vote) | [Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de reforma del artículo 43 de la Constitución Española, present…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/04/2026) · **watched** · **with us** (confirmed reading) · their vote meant: to send 15/102/000001 (the Government's bill to write abortion into the Constitution) back to the government (an amendment to the whole) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Apr 2026 | Sí | GVOX (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la…” as a whole (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 22 Apr 2026 | No | GVOX (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · **against us** (confirmed reading) · their vote meant: rejects the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
 - **Plenary votes** (derived): cast a vote in 865 of 899 recorded vote(s) (34 absent), 2025-10-07 to 2026-09-30.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

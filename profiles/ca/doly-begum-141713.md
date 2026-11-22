@@ -1,0 +1,64 @@
+# Doly Begum
+
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
+
+- **Party:** Liberal; latest seen in the member list
+- **Constituency (province):** Scarborough Southwest (Ontario)
+- **Status:** sitting, on the source's current list
+- **Source id:** `141713`
+
+## Length of service
+
+- **Serving since:** 13 April 2026 (House of Commons; term 45; Liberal; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Liberal (13 April 2026 to now).
+
+## 5CA placement
+
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Liberal (first 4 June 2026, last 7 October 2026).
+
+## Votes on our ground (9)
+
+Recorded positions (9): “Yea” 5, “Nay” 4.
+By area (every vote): assisted dying: “Nay” 1; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 3, “Nay” 2; free speech and civil liberties: “Yea” 2, “Nay” 1; religious freedom: “Yea” 2, “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 9 vote(s): with their party's majority 9, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 7 Oct 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 Jun 2026 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-9 (hate propaganda, hate crime and access to religious or cultural places): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
+| 17 Jun 2026 | Nay | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/167) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
+| 15 Jun 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places); o…](https://www.ourcommons.ca/Members/en/votes/45/1/161) · **watched** · their vote meant: to limit, by time allocation, the time left for debate on Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
+| 11 Jun 2026 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gen…](https://www.ourcommons.ca/Members/en/votes/45/1/153) | sex-based rights, parental rights and education, tier 2 |
+| 8 Jun 2026 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection,…](https://www.ourcommons.ca/Members/en/votes/45/1/137) | sex-based rights, parental rights and education, tier 2 |
+| 8 Jun 2026 | Nay | Liberal (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/Members/en/votes/45/1/136) | sex-based rights, parental rights and education, tier 2 |
+| 8 Jun 2026 | Nay | Liberal (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/Members/en/votes/45/1/135) | sex-based rights, parental rights and education, tier 2 |
+| 4 Jun 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-base…](https://www.ourcommons.ca/Members/en/votes/45/1/134) | sex-based rights, parental rights and education, tier 2 |
+
+## Committees and groups (1)
+
+- **Committees:** Standing Committee on Justice and Human Rights (Member, present at meeting 40 (22 October 2026); derived from the evidence).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Standing Committee on Justice and Human Rights (JUST)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-05 to 2026-11-05.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

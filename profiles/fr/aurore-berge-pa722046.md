@@ -1,6 +1,6 @@
 # Aurore Bergé
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -14,16 +14,56 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 20 August 2023); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to 23 January 2025).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 23 January 2025).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 20 July 2023); EPR (first 9 October 2024, last 23 January 2025).
 
-## Bills and items on our ground they authored or introduced (2)
+## Votes on our ground (154)
+
+Recorded positions (154): “contre” 87, “pour” 66, “abstention” 1.
+By area (every vote): abortion: “pour” 14, “contre” 7, “abstention” 1; assisted dying: “contre” 1, “pour” 1; sex-based rights: “pour” 7, “contre” 4; parental rights and education: “pour” 3; free speech and civil liberties: “pour” 7, “contre” 2; religious freedom: “contre” 5, “pour” 5; surrogacy and embryology: “contre” 68, “pour” 29.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 152 vote(s): with their party's majority 143, against it 9.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Jun 2023 | pour | RE (at the vote) | [l’ensemble de la proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne (texte de la commission…](https://www.assemblee-nationale.fr/dyn/16/scrutins/2075) · their vote meant: to pass the text “Instaurer une majorité numérique et à lutter contre la haine en ligne” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 16 Jan 2023 | contre | RE (at the vote) | [l'amendement n° 13 de Mme Rousseau après l'article premier de la proposition de loi créant une aide universelle d'urgence pour les victimes…](https://www.assemblee-nationale.fr/dyn/16/scrutins/835) | sex-based rights, tier 2 |
+| 16 Jan 2023 | pour | RE (at the vote) | [l'amendement n° 66 (rect.) du Gouvernement et les amendements identiques suivants à l'article premier de la proposition de loi créant une a…](https://www.assemblee-nationale.fr/dyn/16/scrutins/834) | sex-based rights, tier 2 |
+| 16 Jan 2023 | contre | RE (at the vote) | [le sous-amendement n° 78 de M. Cinieri à l'amendement n° 66 (rect.) du Gouvernement et aux amendements identiques suivants à l'article prem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/833) | sex-based rights, tier 2 |
+| 24 Nov 2022 | pour | RE (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · their vote meant: to pass the text “Protéger et garantir le droit fondamental à l’interruption volontaire de grossesse et à…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | contre | RE (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitut…](https://www.assemblee-nationale.fr/dyn/16/scrutins/626) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 24 Nov 2022 | contre | RE (at the vote) | [l'amendement n° 48 de M. Marleix avant l'article unique de la proposition de loi constitutionnelle visant à protéger et à garantir le droit…](https://www.assemblee-nationale.fr/dyn/16/scrutins/625) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Feb 2022 | contre | LAREM (at the vote) | [la motion de rejet préalable, déposée par Mme Emmanuelle Ménard, de la proposition de loi visant à renforcer le droit à l'avortement (lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4413) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4405) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | contre | LAREM (at the vote) | [l'amendement n° 5 de Mme Faucillon et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforcer le droi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4404) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | pour | LAREM (at the vote) | [l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4403) · their vote meant: to adopt article 1er of the text “l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Feb 2022 | pour | LAREM (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (nouvelle lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4402) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à renforcer le…”) on the text “l'article premier de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 18 Jan 2022 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à encourager l'usage du contrôle parental sur certains équipements et services vendus en France…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4328) | parental rights and education, tier 2 |
+| 18 Jan 2022 | pour | LAREM (at the vote) | [l'amendement n° 10 (rect.) de Mme Ressiguier à l'article 3 de la proposition de loi visant à encourager l'usage du contrôle parental sur ce…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4327) | parental rights and education, tier 2 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avortement](https://www.assemblee-nationale.fr/dyn/15/scrutins/4204) · their vote meant: to pass the text “l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'avorteme…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4203) · their vote meant: to adopt article 2 of the text “l'article 2 de la proposition de loi visant à renforcer le droit à l'avortement (deuxième…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | contre | LAREM (at the vote) | [l'amendement de suppression n° 4 de M. Bazin et les amendements identiques suivants à l'article 2 de la proposition de loi visant à renforc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4202) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4201) · their vote meant: to adopt article 1er of the text “l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2021 | pour | LAREM (at the vote) | [l'amendement n° 438 de Mme Battistel à l'article 1er bis de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4200) · their vote meant: to adopt amendment 438 to the text “l'amendement n° 438 de Mme Battistel à l'article 1er bis de la proposition de loi visant…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+
+134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 4 Apr 2025 | [Renforcer la lutte contre les violences faites aux femmes et aux enfants](https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_lutte_contre_violences_faites_femmes_enfants) | DLR5L17N51017 | first author (initiator of the dossier) | sex-based rights |
 | 22 Oct 2024 | [Appréhender la diversité des violences faites aux femmes](https://www.assemblee-nationale.fr/dyn/17/dossiers/apprehender_diversite_violences_faites_aux_femmes) | DLR5L17N50691 | first author (initiator of the dossier) | sex-based rights |
+| 19 Jan 2023 | [Créer une peine complémentaire d'inéligibilité en cas de condamnation pour violences conjugales ou intrafamiliales](https://www.assemblee-nationale.fr/dyn/16/dossiers/peine_violences_conjugales) | DLR5L16N46981 | first author (initiator of the dossier) | sex-based rights |
+| 9 Nov 2022 | [Garantir le droit à l’interruption volontaire de grossesse](https://www.assemblee-nationale.fr/dyn/16/dossiers/garantir_droit_interruption_volontaire_grossesse) | DLR5L16N46448 | first author (initiator of the dossier) | abortion |
+| 30 Jun 2022 | [Garantir le droit à l’interruption de grossesse](https://www.assemblee-nationale.fr/dyn/16/dossiers/garantir_droit_interruption_grossesse) | DLR5L16N45915 | first author (initiator of the dossier) | abortion |
 
 ## Attendance
 

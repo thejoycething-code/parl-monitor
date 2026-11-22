@@ -1,6 +1,6 @@
 # Ledenko, Ivica
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** Most; as listed, not party at the vote, X6
 - **Constituency or region:** IX. izborna jedinica
@@ -10,11 +10,15 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 ## Length of service
 
 - **Terms in the source:** saziv 11, Most (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+- **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 2 October 2024 to 19 June 2026 (the Sabor's transcripts, seen in debate 110 time(s))
+- MOST: 21 June 2024 to 19 June 2026 (the Sabor's transcripts, seen in debate 124 time(s))
 
 ## Votes on our ground (6)
 

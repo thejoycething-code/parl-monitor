@@ -1,6 +1,6 @@
 # Verstrynge Revuelta, Lilith
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Mixto; latest seen in the member list
 - **Constituency or region:** Barcelona
@@ -16,6 +16,11 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Mixto (5 December 2023 to 26 January 2024).
 
+## 5CA placement
+
+- free speech and civil liberties (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GSUMAR (first 19 September 2023, last 28 November 2023); GMx (first 12 December 2023, last 16 January 2024).
@@ -24,13 +29,14 @@ Group spells, as the source dates them: Grupo Parlamentario Mixto (5 December 20
 
 Recorded positions (3): “No” 2, “Sí” 1.
 By area (every vote): free speech and civil liberties: “Sí” 1; marriage and family: “No” 1; prostitution and trafficking: “No” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 10 Jan 2024 | No | GMx (at the vote) | [Real Decreto-ley 7/2023, de 19 de diciembre, por el que se adoptan medidas urgentes, para completar la transposición de la Directiva (UE) 2…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/01/2024) | marriage and family, tier 2 |
-| 19 Dec 2023 | Sí | GMx (at the vote) | [Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2023) · their vote meant: to take into consideration the Sumar bill reforming the Criminal Code to protect freedom of expression, so that it proceeds to detailed examination (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 19 Dec 2023 | Sí | GMx (at the vote) | [Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/12/2023) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to take into consideration the Sumar bill reforming the Criminal Code to protect freedom of expression, so that it proceeds to detailed examination (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2023 | No | GMx (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Pe…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2023) | prostitution and trafficking, tier 2 |
 
 ## Notes

@@ -19,8 +19,9 @@ expected; the readers are built for the normal rhythm.
        "pauta para emendas" (HTML inside the JSON), and the committee
        meetings (colegiado/reunioes) with each meeting's pauta.
   mg   ALMG's open-data API (dadosabertos.almg.gov.br/api/v2/, allowed at our
-       request; paging and sorting stay disallowed, so a search that holds
-       more than one page is split by date, never paged): committee meetings
+       request; since 10 November 2026 ALMG also allows paging and asked us to
+       page, so a search over the window is read page by page with p=, never
+       resized or re-sorted): committee meetings
        (comissoes/reunioes/pesquisa: an audiência's purpose, or the booked
        meeting) and plenary meetings (plenario/reunioes/pesquisa, then each
        meeting's detalhes with its Ordem do Dia).
@@ -100,7 +101,7 @@ for _h in SAPL_HOSTS.values():
     THROTTLES[_h] = 60.0
 
 PR_PDF_CAP = 8           # PDFs read per run in Paraná
-MG_MAX_SPLITS = 12       # searches per kind (a busy window is split by date)
+MG_MAX_PAGES = 12         # pages per search (20 meetings a page)
 
 _SPACE = re.compile(r"\s+")
 
@@ -348,15 +349,20 @@ def read_sp(client, ctx):
 
 # --- Minas Gerais: ALMG's open-data API ------------------------------------------------
 
-_MG_FORBIDDEN = re.compile(r"[?&](?:p|tp|ord|ordenacao)=")
+# ALMG lifted the robots.txt lines for p=, tp=, ord= and ordenacao= on 10
+# November 2026 (protocolo 126599) and asked us to page rather than split or
+# walk one by one, one request at a time at least 1.5 s apart. p= is sent;
+# the page size and sort order stay at the API's defaults, which the parsers
+# were built on.
+_MG_FORBIDDEN = re.compile(r"[?&](?:tp|ord|ordenacao)=")
 
 
 def mg_url(path, **params):
-    """An ALMG API URL, never with a paging or sorting parameter (robots.txt
-    disallows them)."""
-    url = MG_API + path + "?" + "&".join("{0}={1}".format(k, v) for k, v in params.items())
+    """An ALMG API URL, paged with p= but never resized or re-sorted."""
+    url = MG_API + path + "?" + "&".join("{0}={1}".format(k, v) for k, v in params.items()
+                                         if v is not None)
     if _MG_FORBIDDEN.search(url):
-        raise ValueError("ALMG API: paging/sorting parameters are disallowed: " + url)
+        raise ValueError("ALMG API: page size and sort parameters are not used: " + url)
     return url
 
 
@@ -364,35 +370,28 @@ def _ymd(day):
     return day.replace("-", "")
 
 
-def _halves(d1, d2):
-    a, b = datetime.date.fromisoformat(d1), datetime.date.fromisoformat(d2)
-    mid = a + datetime.timedelta(days=(b - a).days // 2)
-    return (d1, mid.isoformat()), ((mid + datetime.timedelta(days=1)).isoformat(), d2)
-
-
 def mg_search(client, path, key, ctx, slug):
-    """Every record of a date-filtered pesquisa over the window, splitting
-    a range that holds more than one page (paging is disallowed). Returns
-    (records, complete)."""
-    pending, records, complete, asked = [(ctx.today, ctx.until)], [], True, 0
-    while pending:
-        d1, d2 = pending.pop(0)
-        if asked >= MG_MAX_SPLITS or ctx.out_of_time():
+    """Every record of a date-filtered pesquisa over the window, read page by
+    page (the first page has no p=). Returns (records, complete)."""
+    records, page, pages = [], 1, 1
+    while page <= pages:
+        if page > MG_MAX_PAGES or ctx.out_of_time():
             return records, False
-        asked += 1
-        data = client.get_json(mg_url(path, formato="json", ini=_ymd(d1), fim=_ymd(d2)), FEED,
-                               "{0}-{1}".format(slug, _ymd(d1)))
+        data = client.get_json(mg_url(path, formato="json", ini=_ymd(ctx.today),
+                                      fim=_ymd(ctx.until), p=page if page > 1 else None),
+                               FEED, "{0}-{1}".format(slug, _ymd(ctx.today))
+                               + ("-p{0}".format(page) if page > 1 else ""))
         res = (data or {}).get(key) or {}
         rows = next((v for v in res.values() if isinstance(v, list)), [])
-        total = int(res.get("numeroOcorrencias") or 0)
-        size = int(res.get("tamanhoPagina") or 20)
-        if total > size and d1 != d2:
-            pending[:0] = list(_halves(d1, d2))
-            continue
-        if total > size:
-            complete = False
         records += rows
-    return records, complete
+        if page == 1:
+            total = int(res.get("numeroOcorrencias") or 0)
+            size = int(res.get("tamanhoPagina") or 20) or 20
+            pages = int(res.get("totalPaginas") or 0) or -(-total // size) or 1
+        if not rows:
+            break
+        page += 1
+    return records, True
 
 
 def mg_committee_items(meet):
@@ -457,8 +456,8 @@ def read_mg(client, ctx):
     meets, complete = mg_search(client, "comissoes/reunioes/pesquisa", "resultadoPesquisa", ctx,
                                 "mg-comissoes")
     if not complete:
-        gaps.append("mg: committee meetings: a day holds more than one page, or the split "
-                    "budget ran out (paging is disallowed by robots.txt)")
+        gaps.append("mg: committee meetings: more than {0} pages, or the run ran out of "
+                    "time".format(MG_MAX_PAGES))
     for meet in meets:
         if meet.get("reuniaoDesconvocada") == "S" or not ctx.in_window((meet.get("data") or "")[:10]):
             continue

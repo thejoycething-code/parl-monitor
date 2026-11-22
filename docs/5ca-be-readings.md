@@ -6,20 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc be --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/be_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 0 procedural (evidence only), 1 need reading, 2 confirmed (2 automatically).
-
-## Proposed readings
-
-### [ ] `56/143/5` Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof (nieuw op
-
-- **When / result:** 2026-10-08; Kamer; adopted; Ja / Oui 134, Nee / Non 0, Abstain 1
-- **On:** Wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof.
-- **Lobbies:** Ja / Oui: N-VA 22, VB 18, PS 14, MR 14, PVDA-PTB 14, Les Engagés 13, Vooruit 12, Ecolo-Groen 9, cd&v 9, Anders. 7, DéFI 1, INDEP 1. Abstain: PS 1
-- Meaning: **Ja / Oui** = to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole; **Nee / Non** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Ja / Oui -2 (Voted Ja / Oui on 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)): for passing it, against CitizenGO's position.); Nee / Non +2 (Voted Nee / Non on 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)): against passing it, with CitizenGO's position.)
-- **Reasoning:** Area 2 (assisted dying). Bill direction on file for 56/1338 (a draft): passing it is AGAINST us -- Bereavement leave around 'planned euthanasia' (and palliative leave). Adopted 8 October 2026, 134-0-1 (division 56/143/5): it treats euthanasia as a scheduled event in employment law. This vote is a vote on the whole text or the motion itself, so Ja / Oui is against us.
-- **Flag for you:** On the bill's direction: Adopted 134-0-1: a near-unanimous vote tells few members apart.
-- **Auto-check:** left for a person: direction not settled (56/1338 is flagged: Adopted 134-0-1: a near-unanimous vote tells few members apart.); 1 more
+Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 3 confirmed (2 automatically).
 
 ## Needs reading (no box: write the values first)
 
@@ -28,6 +15,11 @@ Counts: 1 proposed, 0 procedural (evidence only), 1 need reading, 2 confirmed (2
   - Meaning: **Ja / Oui** = to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)); **Nee / Non** = against adopting it. _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
+
+### [x] `56/143/5` Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof (nieuw op
+
+- Ja / Oui -1 / Nee / Non +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja / Oui** = to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole; **Nee / Non** = against passing it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `56/131/27` Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwillige zwangerschapsafb
 
@@ -57,7 +49,7 @@ Counts: 1 proposed, 0 procedural (evidence only), 1 need reading, 2 confirmed (2
 - `56/1080` with: Civil Code: recognition (erkenning) of a stillborn child. (draft)
 - `56/368` against: Recognised institutions allowed to supply emergency contraception. (draft)
 - `56/183` against: Euthanasia law of 28 May 2002: extends the advance euthanasia declaration (wilsverklaring) to people who have lost capacity, i.e. dementia. (draft)
-- `56/1338` against: Bereavement leave around 'planned euthanasia' (and palliative leave). Adopted 8 October 2026, 134-0-1 (division 56/143/5): it treats euthanasia as a scheduled event in employment law. (draft)
+- `56/1338` against: Bereavement leave around 'planned euthanasia' (and palliative leave). Adopted 8 October 2026, 134-0-1 (division 56/143/5): it treats euthanasia as a scheduled event in employment law. (confirmed)
 - `56/335` with: Resolution for a cautious approach to the medical transition of children with gender dysphoria and an independent KCE review of gender clinics. A text CitizenGO would SUPPORT. (draft)
 - `56/63` against: Revision of article 150 of the Constitution so that all expressions inciting hatred are prosecuted alike (press offences go to the assize court today, which in practice means no prosecution except for (draft)
 - `56/1071` with: Resolution rejecting the EU 'Chat Control' (CSAM) regulation. (draft)

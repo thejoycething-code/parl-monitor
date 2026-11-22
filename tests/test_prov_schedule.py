@@ -37,7 +37,7 @@ from src.prov_fetch import Context, overlaps, session_order  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
 WORKFLOW = os.path.join(ROOT, ".github", "workflows", "prov-weekly.yml")
-BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns")
+BUILT = ("ab", "sk", "bc", "mb", "on", "nb", "nl", "qc", "ns", "yt", "nt", "nu", "pe")
 
 
 def fx(name):
@@ -254,6 +254,17 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual([a[0] for a in mod.asked], ["31-2"])
         self.assertEqual(gaps, [])
 
+    def test_a_session_just_closed_is_still_read_before_the_current_one(self):
+        """New Brunswick, 21 October 2026: 61-3 is current, 61-2's last
+        Journal not yet listed (STILL_READ)."""
+        mod = _Mod([{"code": "31-2", "start": "2025-01-01", "end": "2026-10-20"},
+                    {"code": "31-3", "start": "2026-10-21", "end": None}])
+        mod.CURRENT_SESSION, mod.STILL_READ = "31-3", ("31-2", "31-3")
+        self.runner.module_for = lambda prov: mod
+        _stats, gaps = self.runner.run(_conn(), None, "ab", log=lambda *a: None)
+        self.assertEqual([a[0] for a in mod.asked], ["31-2", "31-3"])
+        self.assertEqual(gaps, [])
+
     def test_all_sessions_reads_every_listed_session_touching_the_window_oldest_first(self):
         mod = _Mod(ab.parse_sessions(fx("ab_vp_session_menu.html")))
         self.runner.module_for = lambda prov: mod
@@ -350,20 +361,21 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(doc["name"], "Provinces weekly")
         cov = _load("coverage")
         self.assertIn("Provinces weekly", cov.PIPELINES)
-        with open(os.path.join(ROOT, ".github", "workflows", "alert.yml"), encoding="utf-8") as fh:
-            alert = fh.read()
-        self.assertIn('"Provinces weekly"', alert)
+        # Watched by the Mac Mini's runner since 22 October 2026 (alert.yml is gone).
+        with open(os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.prov-weekly.plist"), encoding="utf-8") as fh:
+            self.assertIn("<string>prov-weekly</string>", fh.read())
 
     def test_one_writer_at_a_time(self):
         doc, _ = spec()
         self.assertEqual(doc["concurrency"]["group"], "parl-monitor-state")
         self.assertIs(doc["concurrency"]["cancel-in-progress"], False)
 
-    def test_a_weekly_schedule_with_a_gated_retry_slot(self):
+    def test_no_github_schedule_and_the_gate_stays(self):
+        """The Mini's Wednesday plist is the clock since 22 October 2026
+        (Actions minutes); the retry gate stays for a hand dispatch."""
         _doc, on_ = spec()
-        crons = [c["cron"] for c in on_["schedule"]]
-        self.assertEqual(len(crons), 2)
-        self.assertEqual({c.split()[-1] for c in crons}, {"3"}, "both slots on the same day, for the gate")
+        self.assertNotIn("schedule", on_)
+        self.assertIn("workflow_dispatch", on_)
         t = text()
         self.assertIn("needs: gate", t)
         self.assertIn("prov-weekly.yml/runs", t)

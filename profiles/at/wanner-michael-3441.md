@@ -1,6 +1,6 @@
 # Wanner Michael
 
-Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 5 Salzburg (Salzburg)
@@ -14,12 +14,21 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (21 March 2018 to 7 July 2020); SPÖ (14 June 2023 to now).
 
-## Votes on our ground (20)
+## 5CA placement
 
-DERIVED positions (20, from the group's vote, X5; not recorded per member): “Dagegen” 11, “Dafür” 9.
-By area (every vote): assisted dying: “Dafür” 1; sex-based rights: “Dagegen” 3, “Dafür” 1; free speech and civil liberties: “Dafür” 1; religious freedom: “Dagegen” 3; marriage and family: “Dafür” 5, “Dagegen” 5; surrogacy and embryology: “Dafür” 1.
+- free speech and civil liberties (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- sex-based rights (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
-Every vote:
+## Votes on our ground (21)
+
+DERIVED positions (21, from the group's vote, X5; not recorded per member): “Dagegen” 12, “Dafür” 9.
+By area (every vote): assisted dying: “Dafür” 1; sex-based rights: “Dagegen” 3, “Dafür” 1; free speech and civil liberties: “Dafür” 1; religious freedom: “Dagegen” 3; marriage and family: “Dagegen” 6, “Dafür” 5; surrogacy and embryology: “Dafür” 1.
+
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -30,7 +39,7 @@ Every vote:
 | 3 Jun 2026 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag der Bundesräte Günter Pröller, Kolleginnen und Kollegen betreffend Verpflichtende Altersfestsetzung be…](https://www.parlament.gv.at/dokument/BR/BRSITZ/991/A_-_12_28_30_00969110.html#38.1) | marriage and family, tier 2 |
 | 10 Apr 2026 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Verpflichtende Frauenquoten auch für Vorstände von börsennotierten Unternehmen (OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/989/A_-_11_32_42_00939340.html#34.2) | sex-based rights, tier 2 |
 | 18 Dec 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Kopftuchverbot für Lehrerinnen und Schulpersonal (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/985/A_-_19_32_54_00892028.html#142.2) · their vote meant: to oppose the motion on a headscarf ban for female teachers and other school staff (read by the free session judge) | religious freedom, tier 1 |
-| 23 Oct 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/dokument/BR/BRSITZ/982/fnameorig_1768518.html#59.1) | marriage and family, tier 2 |
+| 23 Oct 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/dokument/BR/BRSITZ/982/fnameorig_1768518.html#59.1) | marriage and family, tier 2 |
 | 23 Oct 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag der Bundesräte Simone Jagl, Kolleginnen und Kollegen betreffend Wiederaufnahme der ukrainischen Kriegs…](https://www.parlament.gv.at/dokument/BR/BRSITZ/982/fnameorig_1768518.html#54.2) | marriage and family, tier 2 |
 | 23 Oct 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [innen von Familienbeihilfe und Kinderbetreuungsgeld (775/UEA-BR/2025); on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Ände…](https://www.parlament.gv.at/dokument/BR/BRSITZ/982/fnameorig_1768518.html#54.1) | marriage and family, tier 2 |
 | 23 Oct 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Ausweitung der Ausnahmetatbestände für ukrainische Bezieher:innen von Familienbeihilfe und Kinderbetreuungsgeld (OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/982/fnameorig_1768518.html#59.2) | marriage and family, tier 2 |
@@ -38,11 +47,13 @@ Every vote:
 | 17 Jul 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Umwandlung von Eingetragener Partnerschaft in Ehe ermöglichen! (OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#128) | marriage and family, tier 2 |
 | 17 Jul 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Stärkung des Staatsschutzes im Kampf gegen den islamistischen Terrorismus (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#51) | religious freedom, tier 2 |
 | 17 Jul 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Kopftuchverbot an Österreichs Schulen (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#28) · their vote meant: to oppose the motion on a headscarf ban in Austrian schools (read by the free session judge) | religious freedom, tier 1 |
-| 8 May 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (OF, SPÖ, ÖVP)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
-| 13 Mar 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (GRÜNE, NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
-| 20 Dec 2023 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023](https://www.parlament.gv.at/dokument/BR/BRSITZ/961/fnameorig_1637775.html#TEXTOBJ_314345) · their vote meant: to raise no objection to the text “Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023”, letting the law proceed (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 20 Dec 2023 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Den Digital Services Act in der Praxis zum Leben erwecken](https://www.parlament.gv.at/dokument/BR/BRSITZ/961/fnameorig_1637775.html#TEXTOBJ_314189) | free speech and civil liberties, tier 1 |
+| 8 May 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (ÖVP, SPÖ, OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
+| 13 Mar 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
+| 20 Dec 2023 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023 (ÖVP, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/961/fnameorig_1637775.html#TEXTOBJ_314345) · their vote meant: to raise no objection to XXVII/A/3754 (Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023: Parentage law adjusted so a mother's female partner…), letting the law proceed (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 20 Dec 2023 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Den Digital Services Act in der Praxis zum Leben erwecken (SPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/961/fnameorig_1637775.html#TEXTOBJ_314189) | free speech and civil liberties, tier 1 |
 | 7 Dec 2023 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Meldegesetz, Personenstandsgesetz u.a., Änderung](https://www.parlament.gv.at/dokument/BR/BRSITZ/960/fnameorig_1636507.html#TEXTOBJ_311435) · their vote meant: for objecting to it, sending it back to the Nationalrat (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -50,11 +61,28 @@ Every vote:
 |---|---|---|---|---|
 | 1 Jun 2026 | [Organtransplantationsgesetz](https://www.parlament.gv.at/gegenstand/BR/I-BR/11818) | BR/I-BR/11818 | named on the item (Ausschussbericht - BR) | organ donation |
 
-## Committees and groups (15)
+## Committees and groups (17)
 
 - **Committees:** **Gesundheitsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the health committee); Ausschuss für auswärtige Angelegenheiten des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für innere Angelegenheiten des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Land-, Forst- und Wasserwirtschaft des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Mitglied, since 17 July 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Schriftführer, since 7 October 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Ersatzmitglied, since 26 June 2025); Kinderrechteausschuss des Bundesrates (Ersatzmitglied, since 17 June 2025); Landesverteidigungsausschuss des Bundesrates (Mitglied, since 26 June 2025); Landesverteidigungsausschuss des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Ersatzmitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Polen (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2023 |  | 2 (von 1.151 bis 4.000 Euro) | 2023-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Amateur Turn- und Sportverein Salzburg | Präsident | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ | Mitglied im Bezirksvorstand Salzburg Stadt | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ | Mitglied Salzburger Landesparteipräsidium (kooptier) (ab 23.10.2023) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | GSWB Gemeinnützige Salzburger Wohnbaugesellschaft Ignaz-Harrer-Straße.84 FN 54499x | Mitglied des Aufsichtsrates (bis 05.07.2023) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Salzburg | Magistratsbeamter (01.07.2023 - 31.08.2024) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 12 March 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

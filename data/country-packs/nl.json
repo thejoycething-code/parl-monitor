@@ -1,0 +1,23 @@
+{
+ "2026Z20077": {
+  "built": "2026-11-12",
+  "date": "2026-11-18",
+  "first_built": "2026-11-05",
+  "folder": "nl-2026-11-18-antwoorden-op-vragen-commissie-over-de-kabin",
+  "reason": "big"
+ },
+ "2026Z22145": {
+  "built": "2026-10-22",
+  "date": "2026-10-28",
+  "first_built": "2026-10-20",
+  "folder": "nl-2026-10-28-kabinetsreactie-advies-gezondheidsraad-trans",
+  "reason": "big"
+ },
+ "2026Z22215": {
+  "built": "2026-10-22",
+  "date": "2026-10-27",
+  "first_built": "2026-10-20",
+  "folder": "nl-2026-10-27-moties-ingediend-bij-het-tweeminutendebat-ma",
+  "reason": "plenary_unread"
+ }
+}

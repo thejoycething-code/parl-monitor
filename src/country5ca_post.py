@@ -36,6 +36,13 @@ longer publishable with a "no confirmed reading places anyone now" note.
 Nothing changed, or nothing confirmed (the state on 11 October 2026): no
 Slack call and no message at all.
 
+NO NEW CANVAS UNLESS ASKED (23 October 2026: Chris, "Don't send me 5CA
+canvases unless requested or built elsewhere"). A run only REWRITES canvases
+that already exist (an id in the state file: built earlier or elsewhere); a
+sheet with no canvas yet is listed as held and nothing is created, unless the
+run was asked to create (`create=True`, tools/country_5ca_post.py --create,
+by hand). No scheduled job passes it. A held sheet sends no DM either.
+
 Read-only on the store and the stance files; writes only the state file.
 """
 
@@ -97,23 +104,33 @@ def save_state(state, path=None):
         h.write("\n")
 
 
-def fingerprint(listed):
+def fingerprint(listed, rows=None):
     """What a canvas was rendered from: the CONFIRMED readings among the
     sheet's votes (their values and who signed them). A draft changing does
-    not move it; a confirmation, a withdrawal or a re-signed value does."""
+    not move it; a confirmation, a withdrawal or a re-signed value does.
+    Since 23 October 2026 (Chris, 'Just go for the Mac Mini suggestions')
+    the placements AUTOMATIC verdicts decide count too, so a canvas follows
+    the Mac Mini judge; a sheet with none keeps its old fingerprint."""
+    auto = sorted([str(r.get("person_id")), r.get("column")] for r in rows or []
+                  if "[AUTOMATIC]" in (r.get("decision_maker") or ""))
     got = []
     for e in sorted(listed, key=lambda e: str(e.get("key"))):
         if r5.status(e) != "confirmed" or e.get("status") != "confirmed":
             continue
         got.append([str(e.get("key")), e.get("yea"), e.get("nay"), e.get("placeable"),
                     e.get("confirmed_by"), str(e.get("confirmed_on") or "")])
-    raw = json.dumps([FP_VERSION, got], sort_keys=True, default=str)
+    raw = json.dumps([FP_VERSION, got] + ([auto] if auto else []), sort_keys=True, default=str)
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
 
 
 def has_confirmed(entries):
     return any(e.get("status") == "confirmed" and r5.status(e) == "confirmed"
                for e in entries.values())
+
+
+def automatic_rows(rows):
+    """The rows an AUTOMATIC verdict placed (23 October 2026)."""
+    return [r for r in rows or [] if "[AUTOMATIC]" in (r.get("decision_maker") or "")]
 
 
 # --- the render ----------------------------------------------------------------------
@@ -167,6 +184,7 @@ def render(cc, sheet, today=None):
     former = [r for r in kept if not r["sitting"] and r["column"] != "0"]
     mixed = [r for r in kept if r.get("conflict")]
     derived = [r for r in kept if "[DERIVED]" in r["decision_maker"]]
+    auto = automatic_rows(kept)
     confirmed = [e for e in sheet["listed"] if e.get("status") == "confirmed"
                  and r5.status(e) == "confirmed"]
     country, ch, an = c5.SPECS[cc].name, chamber_name(cc, chamber), area_name(area)
@@ -176,7 +194,14 @@ def render(cc, sheet, today=None):
         "Placed ONLY from readings a named person has confirmed ({0} confirmed, {1} still "
         "unsigned for this area). A member is placed by a recorded vote whose meaning was "
         "signed off; an unsigned vote places nobody. The Target column is left to a "
-        "campaigner.".format(sheet["signed"], sheet["unsigned"]), "",
+        "campaigner.".format(sheet["signed"], sheet["unsigned"]), ""]
+    if auto:
+        # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'.
+        lines += ["AUTOMATIC VERDICT, NOT SIGNED OFF: {0} member(s) marked [AUTOMATIC] are placed "
+                  "by the Mac Mini's automatic verdicts on unsigned votes (our settled positions, "
+                  "src/vote_verdicts.py), at + or - only; a signed reading always wins.".format(
+                      len(auto)), ""]
+    lines += [
         "*The confirmed readings*", ""]
     for e in confirmed:
         lines.append("- {0} {1} (signed by {2} on {3})".format(
@@ -212,17 +237,19 @@ def render(cc, sheet, today=None):
                      "(X5): this parliament records the group, and the placement is an "
                      "inference that weighs less than a recorded vote.")
     lines += ["- Whipped votes measure the group line, not conviction.",
-              "- " + r5.readings_line(sheet["signed"], sheet["unsigned"], an)]
+              "- " + r5.readings_line(sheet["signed"], sheet["unsigned"], an,
+                                      automatic=sheet.get("automatic") or len(auto))]
     if sheet["unsigned"]:
         lines.append("- What to sign next: docs/5ca-{0}-shortlist.md.".format(cc))
     lines += ["", "---", "",
               "*Rendered {0} from the confirmed readings in config/{1}_stance.yaml. Shared with "
               "Chris alone; nothing was posted to a channel or anywhere public.*".format(today, cc)]
     summary = ("*5CA: {0}, {1}: {2}*. {3} confirmed reading(s): {4} strong allies, {5} lean "
-               "our way, {6} lean against, {7} strong opponents, {8} with no placement.{9}").format(
+               "our way, {6} lean against, {7} strong opponents, {8} with no placement.{9}{10}").format(
         country, ch, an, len(confirmed), len(by["++"]), len(by["+"]), len(by["-"]),
         len(by["--"]), len(by["0"]),
-        " {0} placed from the group vote (DERIVED).".format(len(derived)) if derived else "")
+        " {0} placed from the group vote (DERIVED).".format(len(derived)) if derived else "",
+        " {0} placed by an AUTOMATIC verdict, not signed off.".format(len(auto)) if auto else "")
     return title_for(cc, chamber, area), "\n".join(lines) + "\n", summary
 
 
@@ -251,9 +278,12 @@ def plan(ccs, stores, default_db, config_dir=None, state=None, refresh=False, ar
             continue
         entries = c5.load(cc, config_dir)[0]
         posted = [k for k in state if k.startswith(cc + "|")]
-        if not has_confirmed(entries) and not posted:
-            continue                       # nothing confirmed: nothing to say
         path = stores.get(cc, default_db)
+        # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. With
+        # nothing confirmed, a store on hand may still place members by the
+        # automatic verdicts (src/country5ca.publishable_sheets reads them).
+        if not has_confirmed(entries) and not posted and not (path and os.path.exists(path)):
+            continue                       # nothing confirmed and no store: nothing to say
         conn = c5.connect_ro(path) if path and os.path.exists(path) else None
         try:
             if conn is None and has_confirmed(entries):
@@ -261,7 +291,14 @@ def plan(ccs, stores, default_db, config_dir=None, state=None, refresh=False, ar
                 log("  [gap] {0}: confirmed readings but no store at {1}; nothing posted".format(
                     cc, path))
                 continue
-            for sh in c5.publishable_sheets(conn, cc, config_dir, today, entries):
+            automatic = None
+            if conn is not None:
+                try:
+                    from src import vote_verdicts as vv
+                    automatic = vv.automatic(conn, cc, config_dir)
+                except Exception:           # noqa: BLE001 - publishable_sheets reads its own
+                    automatic = None
+            for sh in c5.publishable_sheets(conn, cc, config_dir, today, entries, automatic):
                 if area is not None and sh["area"] != area:
                     continue
                 if chamber is not None and sh["chamber"] != chamber:
@@ -276,7 +313,11 @@ def plan(ccs, stores, default_db, config_dir=None, state=None, refresh=False, ar
                                          summary=summary, fingerprint=None,
                                          canvas_id=prior["canvas_id"]))
                     continue
-                fp = fingerprint(sh["listed"])
+                fp = fingerprint(sh["listed"], sh["rows"])
+                if automatic_rows(sh["rows"]) and automatic:
+                    sh["automatic"] = r5.automatic_count(
+                        [str(e["key"]) for e in sh["listed"]],
+                        {str(e["key"]): e for e in sh["listed"]}, automatic)
                 if refresh and prior.get(fp_field) == fp and not prior.get("withdrawn"):
                     continue
                 title, body, summary = render(cc, sh, today)
@@ -293,17 +334,33 @@ def plan(ccs, stores, default_db, config_dir=None, state=None, refresh=False, ar
     return todo, gaps
 
 
+def held_back(todo, to, create):
+    """(todo, held): a NEW canvas is made only when asked (`create`, 23
+    October 2026: Chris, "Don't send me 5CA canvases unless requested or built
+    elsewhere"); a DM-only run makes no canvas, so nothing is held from it."""
+    if create or to == "dm":
+        return list(todo), []
+    return ([t for t in todo if t["action"] != "create"],
+            [t for t in todo if t["action"] == "create"])
+
+
 def run(ccs, stores, default_db, config_dir=None, state_path=None, to="canvas", refresh=False,
         dry_run=False, area=None, chamber=None, today=None, secrets=None, transport=None,
-        announce=True, log=print):
+        announce=True, log=print, create=False):
     """Plan, then post to Chris alone (or print, with dry_run). Returns
-    (done, gaps): done is the list of items acted on, with their results."""
+    (done, gaps): done is the list of items acted on, with their results.
+    Without `create`, only canvases that already exist are rewritten: a sheet
+    with no canvas yet is held back and logged (held_back)."""
     if to not in TARGETS:
         raise ValueError("to must be one of {0}".format(", ".join(TARGETS)))
     today = today or datetime.date.today().isoformat()
     state = load_state(state_path)
     todo, gaps = plan(ccs, stores, default_db, config_dir, state, refresh, area, chamber,
                       today, log, "dm_fingerprint" if to == "dm" else "fingerprint")
+    todo, held = held_back(todo, to, create)
+    for t in held:
+        log("  held: {0}: no canvas yet, and none is created without --create "
+            "(23 October 2026: Chris, 'Don't send me 5CA canvases unless requested')".format(t["title"]))
     if not todo:
         log("5CA posts: nothing to post ({0}).".format(
             "no confirmed reading changed" if state else "no confirmed reading places anyone"))

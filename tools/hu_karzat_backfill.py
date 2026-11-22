@@ -75,7 +75,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, filter as filt, hu_store  # noqa: E402
+from src import db, hu_store  # noqa: E402
 
 REPO = "abognar-git/karzat"
 API = "https://api.github.com/repos/" + REPO
@@ -84,11 +84,8 @@ FILES = ("votes_index.json", "votes_positions.json", "iromany_records.json", "mp
 FEED = "hu-karzat"
 TERM_START = "2026-05-09"        # the 43rd Országgyűlés's inaugural sitting
 THROTTLE_S = 1.0
-TAXONOMY = os.path.join(ROOT, "config", "taxonomy-hu.yaml")
-INTERPELLATION_ANSWER = "interpellációs választ"   # "... az interpellációs választ elfogadta"
-
-_NO_WATCH = filt.Watchlist(entities=[], bill_titles=[], act_shorts=[])
-
+TAXONOMY = hu_store.TAXONOMY
+INTERPELLATION_ANSWER = hu_store.INTERPELLATION_ANSWER
 
 # --- fetching -------------------------------------------------------------------
 
@@ -118,52 +115,14 @@ def read_dir(path):
 
 # --- classifying ------------------------------------------------------------------
 
-def load_taxonomy(path=TAXONOMY):
-    return filt.load_taxonomy(path, country="hu")
-
-
-def is_amendment(title):
-    return bool(hu_store.AMENDMENT.search(hu_store.norm(title)))
-
-
-def classify_title(tax, title):
-    """(areas, terms, tier) from a Hungarian title alone."""
-    res = filt.filter_item(tax, _NO_WATCH, title or "")
-    return sorted(set(res.issue_areas or [])), list(res.matched_terms or []), res.tier
-
-
-def classify_paper(tax, wl, key, title):
-    """(areas, terms, tier, rule, watched): the title, HU4, the watchlist by key."""
-    areas, terms, tier = classify_title(tax, title)
-    rule = "HU4" if is_amendment(title) else None
-    entry = wl.get(key)
-    watched = entry is not None
-    if watched:
-        areas = sorted(set(areas) | {int(a) for a in (entry.get("areas") or [])})
-        tier = tier or 2
-    return areas, terms, tier, rule, watched
-
-
-def classify_division(tax, wl, paper_key, title, motion_kind, outcome):
-    """A vote takes its paper's classification; HU4 for an amendment to the
-    Fundamental Law, HU5 for a vote on an interpellation answer."""
-    areas, terms, tier, rule, watched = classify_paper(tax, wl, paper_key, title)
-    if rule is None and (motion_kind == "I" or INTERPELLATION_ANSWER in (outcome or "")):
-        rule = "HU5"
-    return areas, terms, tier, rule, watched
-
-
-# --- parsing --------------------------------------------------------------------
-
-def paper_of(motion, by_izon):
-    """The paper key a motion names: 'T/324' as it is, '324/14' by izon."""
-    m = hu_store.MOTION.match(hu_store.norm(motion))
-    if not m:
-        return None
-    letter, izon, _ = m.groups()
-    if letter:
-        return "{0}/{1}".format(letter, izon)
-    return by_izon.get(izon)
+# The classifiers and the motion join are shared with the W-API collector
+# (tools/hu_rollcalls.py) since 20 October 2026: src/hu_store.py.
+load_taxonomy = hu_store.load_taxonomy
+is_amendment = hu_store.is_amendment
+classify_title = hu_store.classify_title
+classify_paper = hu_store.classify_paper
+classify_division = hu_store.classify_division
+paper_of = hu_store.paper_of
 
 
 def gazette_issue(promulgation):

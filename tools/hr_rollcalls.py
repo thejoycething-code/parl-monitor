@@ -71,6 +71,13 @@ SITE = "https://www.sabor.hr"
 CURRENT_SAZIV = 11
 # The Sabor's own node id for each saziv, as its search form prints them.
 SAZIV_NODE = {11: 144982, 10: 117053}
+# The 6th to 9th for the history backfill (23 October 2026: Chris, "backfill
+# everyone back to 2010"), read that day from the saziv selector of the
+# agenda page (pregled-dnevnih-redova): 9th 170 (14.10.2016-22.7.2020), 8th
+# 168 (28.12.2015-14.10.2016), 7th 166 (22.12.2011-28.12.2015), 6th 164
+# (11.1.2008-22.12.2011). Whether their agenda items carry vote records as
+# the 10th's and 11th's do, the first run says.
+SAZIV_NODE.update({9: 170, 8: 168, 7: 166, 6: 164})
 AGENDA = (SITE + "/hr/sjednice/pregled-dnevnih-redova?field_saziv_target_id={0}"
           "&field_plenarna_sjednica_target_id={1}")
 AGENDA_INDEX = SITE + "/hr/sjednice/pregled-dnevnih-redova?field_saziv_target_id={0}"
@@ -267,6 +274,8 @@ def pull_members(conn, client, today, saziv=CURRENT_SAZIV, log=print):
         except FetchError as exc:
             _gap(conn, today, "members page {0}: {1}".format(page, exc))
             log("  [gap] members page {0}: {1}".format(page, str(exc)[:70]))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             return len(seen), gaps + 1
         rows, declared = parse_members(text)
         total = declared if declared is not None else total
@@ -337,6 +346,7 @@ def pull_agendas(conn, client, today, saziv=CURRENT_SAZIV, tax=None, all_session
         except FetchError as exc:
             _gap(conn, today, "agenda {0}: {1}".format(label, exc))
             log("  [gap] agenda {0}: {1}".format(label, str(exc)[:70]))
+            conn.commit()
             gaps += 1
             continue
         items, declared = parse_agenda(page)
@@ -405,6 +415,7 @@ def pull_votes(conn, client, today, saziv=CURRENT_SAZIV, sessions_read=(), log=p
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "vote {0}: {1}".format(tid, exc))
             log("  [gap] vote {0}: {1}".format(tid, str(exc)[:70]))
+            conn.commit()
             gaps += 1
             continue
         v = parse_vote(record)
@@ -418,8 +429,7 @@ def pull_votes(conn, client, today, saziv=CURRENT_SAZIV, sessions_read=(), log=p
                 gaps += 1
             store_vote(conn, tid, v, saziv, today)
             stored += 1
-        if (stored + none) % 50 == 0:
-            conn.commit()
+        conn.commit()
     conn.commit()
     return stored, none, gaps
 
@@ -443,15 +453,18 @@ def pull_outcomes(conn, client, today, log=print, budget=None, everything=False)
         except FetchError as exc:
             _gap(conn, today, "outcome {0}: {1}".format(key, exc))
             log("  [gap] outcome {0}: {1}".format(key, str(exc)[:70]))
+            conn.commit()
             gaps += 1
             continue
         sentence, reject = parse_outcome(page)
         if sentence is None:
             _gap(conn, today, "outcome {0}: no status sentence on the item page".format(key))
+            conn.commit()
             gaps += 1
             continue
         conn.execute("UPDATE hr_divisions SET outcome=?, yes_means_reject=? WHERE division_key=?",
                      (sentence, reject, key))
+        conn.commit()
         read += 1
     conn.commit()
     return read, gaps

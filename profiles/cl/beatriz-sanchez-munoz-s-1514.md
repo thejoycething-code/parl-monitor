@@ -1,6 +1,6 @@
 # Beatriz Sánchez Muñoz
 
-Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** Frente Amplio; latest seen in the member list
 - **Constituency or region:** 9 (Región del Maule)
@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -19,6 +19,22 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 7 Oct 2026 | Modifica diversos cuerpos legales, con el objeto de asegurar la investigación oportuna de la violencia de género y otorgar protección a las… | 18717-07 | author | sex-based rights |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación (Integrante); Comisión de la Mujer y Equidad de Género (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: EMBAJADORA |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 4 April 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1773545).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

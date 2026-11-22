@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:be-row-64744f8eb3-20261116@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Date: Rapport d'activités de la Commission nationale pour les droits de l'enfant pour l'année
+CATEGORIES:Parental rights education
+DESCRIPTION:Committee business
+URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc49.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-b425e8aacc-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Contrat de gestion 2026-2030 de la Caisse publique wallonne d'allocations familiales (FAMIWAL)
+CATEGORIES:Sex based rights\,Marriage family
+DESCRIPTION:Committee business\; also on the agenda: rapport d'activités de la caisse publique wallonne d'allocations familiales pour l'année\; rapport d'évaluation du contrat de gestion 2020-2025 de la caisse publique wallonne\; rapport d'évaluation thématique du groupe d'experts sur la lutte contre la violence à
+URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc53.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-cc64b386af-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Ontwerp van decreet tot wijziging van het decreet van 12 juli 2013 betreffende de integrale jeugdhulp\, van het decreet van 15 februari 2019 betreffende het jeugddelinquentierecht en van artikel 47 van het decreet van 17
+CATEGORIES:Marriage family
+DESCRIPTION:Bill stage
+URL:https://docs.vlaamsparlement.be/files/pfile?id=2388004
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-c82ac919fa-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Proposition de décret relatif aux cultes modifiant le Code de la démocratie locale et de la décentralisation et abrogeant des dispositions diverses\, déposée par M. Collignon\, Mme Dejardin\, M. Devin\, Mme De Rodder\,
+CATEGORIES:Freedom of religion
+DESCRIPTION:Bill stage
+URL:https://nautilus.parlement-wallon.be/Archives/2026_2027/ODJC/odjc51.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-c9526cda84-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Question orale d'Aline Godfrin à Ahmed Laaouej\, ministre du Gouvernement de la Région de Bruxelles-Capitale chargé de l'Action sociale et des Solidarités\, des Pouvoirs locaux
+CATEGORIES:Sex based rights
+DESCRIPTION:Questions\; also on the agenda: question orale d'emel köse à ahmed laaouej\, ministre du gouvernement de la région de\; question orale jointe de kristela bytyçi concernant les suites données à l'avis du
+URL:https://weblex.irisnet.be/display_pdf.php?info=convoc_fr&key=35593
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-dea25b24f7-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Vraag om uitleg van Jeremie Vaneeckhout aan Caroline Gennez\, Vlaams minister van Welzijn en Armoedebestrijding\, Cultuur en Gelijke Kansen
+CATEGORIES:Marriage family
+DESCRIPTION:Committee business\; also on the agenda: vraag om uitleg van suzy wouters aan caroline gennez
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2089784
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-a2022174ef-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Vraag van Nahima Lanjri (cd&v) over "De extra week geboorteverlof" (56020513C)
+CATEGORIES:Sex based rights\,Marriage family
+DESCRIPTION:Commissie voor sociale zaken\, werk en pensioenen\; also on the agenda: vraag van sarah schlitz over "het interfederaal lgbtqi+-actieplan en de studie over het\; vraag van sophie thémont over "werkgelegenheidssteun voor vrouwen die het slachtoffer
+URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=2&date=2026-11-18
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-303cbf1875-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Vraag van Funda Oru (Vooruit) over "Het contactverbod bij partnergeweld" (56020797C)
+CATEGORIES:Sex based rights\,Freedom of religion
+DESCRIPTION:Commissie voor justitie\; also on the agenda: vraag van sam van rooy (vb) over "de geldstromen naar niet-erkende moskeeën" (56020858c)
+URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=2&date=2026-11-18
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-87948a297d-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Vraag van Frieda Gijbels (N-VA) over "De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie" (56019937C)
+CATEGORIES:Abortion\,Assisted dying
+DESCRIPTION:Commissie voor gezondheid en gelijke kansen\; also on the agenda: vraag van irina de knop over "het voorontwerp van wet inzake euthanasie bij verworven\; vraag van carmen ramlot (les engagés) over "palliatieve zorg voor kinderen" (56020697c)\; vraag van katleen bury over "het risico op hersenvliestumor bij bepaalde anticonceptiva" and 1 more on our issues
+URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-11-18
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-b3411c70b0-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Vraag van Dieter Keuten (VB) over "De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad" (56018760C)
+CATEGORIES:Abortion\,Free speech\, privacy and civil liberties\,Freedom of religion\,Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Commissie voor buitenlandse betrekkingen\; also on the agenda: vraag van michel de maegd over "de door rusland opgezette mensenhandel vanuit sommige\; samengevoegde vragen:\; vraag van meyrem almaci over "de amerikaanse voorbehoedsmiddelenstock in geel"
+URL:https://www.lachambre.be/emeeting/?organ=comm_K010&status=final&number=1&date=2026-11-18
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-557adcb9bf-20261119@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Date: Wetsvoorstel (Nahima Lanjri\, Franky Demon) tot flexibilisering van het pleegouder- en adoptieverlof\, nr. 1894/1.
+CATEGORIES:Freedom of religion\,Marriage family
+DESCRIPTION:Plenary\; also on the agenda: wetsvoorstel tot wijziging van diverse bepalingen voor wat betreft het opheffen van de
+URL:https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-11-19
+END:VEVENT
+END:VCALENDAR

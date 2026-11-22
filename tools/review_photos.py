@@ -14,7 +14,7 @@ The review page runs under a content policy that blocks outside images, so
 each portrait is shrunk (sips, 160 px) and stored as a data: URI on the
 card's item, with the page it came from. Probed live 9 October 2026:
 
-  Commons   ourcommons.ca/members/en/<id>        img.ce-mip-mp-picture
+  Commons   ourcommons.ca/Members/en/<id>        img.ce-mip-mp-picture
   Senate    sencanada.ca SenatorBioAjax/GetBio   sen_pho_<name>_bio.jpg
   Ontario   ola.org/en/members/all/<slug>        member/profile-photo/...
   Alberta   assembly.ab.ca .../mla-photos/ph-mla<mid>.jpg
@@ -86,7 +86,7 @@ class Finder:
     def url_for(self, pid):
         kind, _, key = pid.partition(":")
         if kind == "commons":
-            page = "https://www.ourcommons.ca/members/en/{0}".format(key)
+            page = "https://www.ourcommons.ca/Members/en/{0}".format(key)
             m = re.search(r'class="ce-mip-mp-picture[^"]*"\s+src="([^"]+)"', self.text(page, "commons-" + key))
             return (urljoin(page, _html.unescape(m.group(1))), page) if m else (None, page)
         if kind == "senate":

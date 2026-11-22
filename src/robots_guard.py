@@ -12,11 +12,17 @@ run, with the provinces' reader and rules (src/prov_fetch.Context):
     star_rules (every '*' group, literal paths);
   * a robots.txt answering 4xx means no rules; a 5xx or no answer at all
     means "unreachable", read as Disallow: / for the whole host (RFC 9309
-    2.3.1; #142). The read is patient (src/prov_fetch.read_robots, 12
+    2.3.1; #142). Since 22 October 2026 a 429 is "back off": Disallow: /
+    for this run, no retry, no cached copy. A 401 or 403 stays "no rules"
+    (RFC 9309); a host that then refuses three real requests in a row (the
+    House of Commons' hosts, 21 October) is closed by src/http's breaker. The read is patient (src/prov_fetch.read_robots, 12
     October 2026): 45 s per attempt, timeouts and dropped connections
     retried (3 attempts), a 5xx retried once, at most 150 s per host and
     never past a budget passed in, and a copy read in the last 24 hours
-    (data/robots-cache/) stands in for an unreachable host;
+    (data/robots-cache/) stands in for an unreachable host. A host whose
+    robots.txt has been unreachable for 30 days or more is read as
+    unavailable, no rules (RFC 9309 2.3.1.4; 13 November 2026, Chris: the
+    first failing day is kept in data/robots-unreachable.json);
   * a Crawl-delay larger than the client's throttle raises THAT host's
     interval (HttpClient.set_host_throttle never lowers one already set, so a
     collector's own per-host delay stands).
@@ -55,6 +61,15 @@ robots.txt read, by every GuardedClient (with or without the DOCUMENTED_APIS
 exemption) and by probe_refusal; every other URL on the same host is still
 asked. A permission is never inferred: only a prefix listed here skips the
 check.
+
+OWNER SCOPES (21 October 2026). The other way round: OWNER_SCOPES records a
+host whose owner has told us in writing which of its paths programs may read
+(www.nrsr.sk: /opendata/ only, the Kancelária NR SR, 21 October 2026). Any
+other URL on that host is refused before it is requested, robots.txt
+unasked, by every GuardedClient (GuardedClient.check, allowed and
+scope_refusal), on every redirect hop and by probe_refusal; no documented
+API and no written permission overrides it. The refusal is a RobotsRefused,
+so collectors record it as a gap as they do any other.
 """
 
 from __future__ import annotations
@@ -106,6 +121,12 @@ DOCUMENTED_APIS = (
     # Ireland
     "https://api.oireachtas.ie/",
     "https://data.oireachtas.ie/",
+    # Canada: openparliament.ca's documented JSON API, the House fallback
+    # (Chris, 22 October 2026: "Treat it as a documented API"). Its
+    # robots.txt reads "Disallow: /" for every agent; its API page invites
+    # programs (version header, contact in the User-Agent, a rate limit),
+    # and Chris chose this listing over asking for written permission.
+    "https://api.openparliament.ca/",
     # United States
     "https://api.congress.gov/",
     "https://api.govinfo.gov/",
@@ -130,15 +151,44 @@ DOCUMENTED_APIS = (
     # the Walloon Parliament's documented Open Data (JSON/CSV, /opendata/)
     "https://ws.vlpar.be/e/opendata/",
     "https://www.parlement-wallonie.be/opendata/",
+    # Hungary: the Országgyűlés's W-API (20 October 2026, tools/hu_rollcalls.py,
+    # src/hu_wapi.py). A documented, keyed machine API: the Office of the
+    # National Assembly (Országgyűlés Hivatala) registered this project,
+    # exempted the Mac Mini's IP from the CAPTCHA in front of www.parlament.hu
+    # on 14 October 2026 and issued the access code on 20 October 2026
+    # (docs/robots-runtime.md, "Hungary's W-API"). Only the API's path: the
+    # papers' PDFs and pages on the same host still ask robots.txt.
+    "https://www.parlament.hu/cgi-bin/web-api-pub/",
     # Wikidata, GitHub (our own repository, and since 12 October 2026 the
     # Italian Senate's AkomaNtosoBulkData repository read by
     # tools/it_senato_amendments.py: the git trees API and raw files;
     # github.com's robots.txt sends programs to the API, and both hosts
     # answer 404 for robots.txt), our own partner site
     "https://query.wikidata.org/sparql",
+    # Wikimedia Commons' MediaWiki Action API, for the licence, author and
+    # thumbnail of a member's photo (22 October 2026: Chris, 'Build all 4':
+    # "read the licence from Commons API extmetadata"; src/member_photos.py,
+    # Canada's House of Commons). The API is documented for programs
+    # (mediawiki.org API:Main_page, API:Etiquette: maxlag, a User-Agent with a
+    # contact, requests in series); commons.wikimedia.org/robots.txt disallows
+    # /w/ to crawlers of rendered pages. Only api.php: the file pages and the
+    # images (upload/thumb.wikimedia.org) still ask robots.txt.
+    "https://commons.wikimedia.org/w/api.php",
+    # The Dutch Wikipedia's Action API, for the Belgian Senate's roster (28
+    # October 2026: Chris, "Store senators, cards and portraits";
+    # tools/be_senators.py): www.senate.be puts every request behind a
+    # Cloudflare challenge. The same documented API and etiquette as Commons
+    # above; nl.wikipedia.org/robots.txt disallows /w/ to crawlers of rendered
+    # pages. Only api.php.
+    "https://nl.wikipedia.org/w/api.php",
+    # The English Wikipedia's Action API, for riding results before 2004 (28
+    # October 2026: Chris approved Wikipedia for them; tools/pull_ca_wiki_history.py).
+    # The same documented API and etiquette; only api.php.
+    "https://en.wikipedia.org/w/api.php",
     "https://api.github.com/",
     "https://raw.githubusercontent.com/",
-    "https://parl-monitor-partner.vercel.app/",
+    "https://parliamentary-monitor.vercel.app/",
+    "https://parl-monitor-partner.vercel.app/",          # the old address, now a redirect (19 October 2026)
 )
 
 
@@ -228,12 +278,157 @@ PERMISSIONS = (
         "ALMG Centro de Atendimento ao Cidadão (protocolo 126599)",
         "2026-10-14",
         "At our written request ALMG changed dadosabertos.almg.gov.br/robots.txt to allow "
-        "/documentacao/, /api/ajuda/ and /api/v2/; it still disallows /api/v2/*?*p=, "
-        "/api/v2/*?*ord=, /api/v2/*?*tp= and /api/v2/*?*ordenacao= (paging and sorting). "
-        "Our question whether paging is acceptable is unanswered, so we do not page.",
+        "/documentacao/, /api/ajuda/ and /api/v2/. On 10 November 2026 it also lifted the "
+        "Disallow lines for paging and sorting (p=, tp=, ord=, ordenacao=) and asked us to "
+        "page, one request at a time at least 1.5 s apart.",
         "docs/robots-runtime.md#written-permissions",
         asks_robots=True),
+    # Logius (KOOP), 22 October 2026 (Chris, 'Action 2'), melding KOOP26101236:
+    # repository.overheid.nl and www.internetconsultatie.nl answer
+    # `User-agent: * Disallow: /`; KOOP wrote that the SRU API is public and
+    # may be queried in bulk, and that open consultations are in the RSS
+    # feed. Only the SRU endpoint (with its query string) and the one feed
+    # are listed: the repository's /frbr/ files and every internetconsultatie
+    # page are still asked, and refused.
+    Permission(
+        ("https://repository.overheid.nl/sru?", "https://www.internetconsultatie.nl/rss/feed"),
+        "Logius (KOOP), Ministry of the Interior and Kingdom Relations "
+        "(meldingen.publicatie@logius.nl, melding KOOP26101236)",
+        "2026-10-22",
+        "\"De SRU API is openbaar beschikbaar en bevragen in bulk is toegestaan. Er is geen "
+        "registratie, een User-Agent meegeven wordt gewaardeerd. Een gangbare frequentie is "
+        "100 verzoeken/minuut, maar deze limieten kunnen veranderen; daarom de vraag om af te "
+        "houden bij het ontvangen van een 429-respons.\" \"Consultaties die via Internet "
+        "Consultatie worden gepubliceerd zijn niet via SRU opvraagbaar. Via "
+        "https://www.internetconsultatie.nl/rss/feed zijn deze wel in een RSS feed "
+        "opvraagbaar.\" (User-Agent appreciated; about 100 requests a minute is typical; "
+        "back off on a 429.)",
+        "docs/robots-runtime.md#written-permissions"),
+    # Austria, RIS (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies).
+    # RIS-IT Support (Bundeskanzleramt) answered our request of 16 October:
+    # the OGD RIS API (JSON) and OGD RIS SERVICE (XML) are public, no
+    # registration, and robots.txt was revised so our application may read
+    # them. Narrow prefixes: the API controllers we read, the SOAP service,
+    # and the documents host's /Dokumente/ (fetched only through a ContentUrl
+    # a reply returned). Every condition is enforced in src/ris_ogd.RisClient,
+    # whatever this guard says: the window, the 2 s gap, one connection, the
+    # Mini only, the cap. www.ris.bka.gv.at (the website) is not covered.
+    Permission(
+        tuple("https://data.bka.gv.at/ris/api/v2.6/" + c for c in
+              ("Bundesrecht", "History", "Judikatur", "Landesrecht"))
+        + ("https://data.bka.gv.at/ris/ogd/v2.6/ogdrisservice.asmx",
+           "https://ogd.ris.bka.gv.at/Dokumente/"),
+        "Austria RIS: RIS-IT Support, Bundeskanzleramt (ris.it@bka.gv.at)",
+        "2026-10-23",
+        "\"Höchstens 0,5 Requests pro Sekunde (d.h. eine Pause von mindestens zwei Sekunden "
+        "zwischen den Abfragen); keine parallelen Verbindungen; Durchführung der Abfragen nur "
+        "außerhalb der Bürozeiten (d.h. zwischen 20:00 und 05:00 Uhr; Sommerzeit: UTC+2, "
+        "Winterzeit: UTC+1) oder an Wochenenden bzw. österreichischen Feiertagen\". No bulk "
+        "downloads; the History query for changes; documents only via the ContentUrl addresses "
+        "the API returns (ogd.ris.bka.gv.at/Dokumente/...). \"Unsere robots.txt wurde überarbeitet, "
+        "sodass ein Zugriff durch Ihre Anwendung nun möglich sein sollte.\" On 23 October 2026 "
+        "(Chris approved) we sent RIS-IT Support our address (31.51.160.254, the Mac Mini) and "
+        "User-Agent and confirmed all of these rules, for a weekly read of the "
+        "Bundesgesetzblatt and the Begutachtungsentwürfe with attribution (CC BY 4.0). "
+        "Enforced in src/ris_ogd.py.",
+        "docs/robots-runtime.md#written-permissions"),
+    # Slovakia, Parlament SR's speeches API (16 November 2026). Kristián Zgibor,
+    # founder of parlamentsr.sk (Civis Actum), answered our request of 15
+    # November with a key for his app's speeches function on base44.app. The
+    # one endpoint only; the 200-a-week cap is enforced in tools/sk_parlamentsr.py.
+    # On 16 November he added a read-only export function for the whole
+    # archive (date filters, updated_since, no weekly limit), read by
+    # tools/sk_parlamentsr_export.py.
+    Permission(
+        ("https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesApi",
+         "https://parlamentny-monitor-d6d7f53f.base44.app/functions/speechesExport"),
+        "Slovakia Parlament SR: Kristián Zgibor, founder of parlamentsr.sk (Civis Actum)",
+        "2026-11-16",
+        "\"Regarding your request, you are welcome to reuse the speech transcripts through the "
+        "following API, with a limit of 200 records per week\" (key sent by email, kept in "
+        "~/runner/env as SK_PARLAMENTSR_KEY). We confirmed the limit and the credit "
+        "\"Parlament SR, Civis Actum\" on every speech the same day (Chris approved). "
+        "Export (16 November 2026): \"I have now implemented a separate read-only export API "
+        "specifically designed for accessing the full historical archive, rather than relying "
+        "on the original API with its 200-record weekly limit\"; he suggested a one-off "
+        "9th-term export then updated_since syncs. Thanked and confirmed 17 November 2026.",
+        "docs/robots-runtime.md#written-permissions"),
 )
+
+
+# OWNER SCOPES (21 October 2026). The reverse of a written permission: a host
+# whose owner has said in writing which part of it programs may read. Every
+# other URL on the host is refused before any request, whatever robots.txt
+# says (www.nrsr.sk's robots.txt of 21 October names AI crawlers only, so it
+# would let us through), by every GuardedClient, on every redirect hop and in
+# probe_refusal. Nothing overrides a scope: not DOCUMENTED_APIS, not a
+# PERMISSION. Found on the Mini's Slovak weekly of 21 October 2026, which,
+# a day after the Kancelária NR SR put its site behind a BunkerWeb bot check
+# and on the day its ICT director allowed programs the open data only,
+# asked for 792 vote pages under /web/ and got the bot check's page back
+# each time ("page carried no positions").
+class Scope:
+    """The paths of a host its owner lets programs read; nothing else."""
+
+    __slots__ = ("hosts", "paths", "granted_by", "date", "condition", "docs")
+
+    def __init__(self, hosts, paths, granted_by, date, condition, docs):
+        self.hosts = tuple(h.lower() for h in hosts)
+        self.paths = tuple(paths)
+        self.granted_by = granted_by
+        self.date = date
+        self.condition = condition
+        self.docs = docs
+
+    def governs(self, url):
+        return (urlsplit(url).hostname or "").lower() in self.hosts
+
+    def admits(self, url):
+        return any((urlsplit(url).path or "/").startswith(p) for p in self.paths)
+
+    def __repr__(self):
+        return "Scope({0}, {1})".format(self.hosts[0], self.date)
+
+
+OWNER_SCOPES = (
+    # Slovakia: since 20 October 2026 www.nrsr.sk answers programs with a
+    # BunkerWeb bot check. On 21 October 2026 Radim Fajkus, the Kancelária
+    # NR SR's ICT director, wrote that automated access would be permitted to
+    # the /opendata/ section only. Any scheme (the site sends some https URLs
+    # to plain http). tv.nrsr.sk is another host and not covered.
+    Scope(
+        ("www.nrsr.sk", "nrsr.sk"),
+        ("/opendata/",),
+        "Kancelária Národnej rady SR: Radim Fajkus, ICT director (Radim.Fajkus@nrsr.sk)",
+        "2026-10-21",
+        "Automated access is permitted to the /opendata/ section only. (Paraphrased.)",
+        "docs/robots-runtime.md#owner-scopes"),
+    # Chile: the Cámara de Diputadas y Diputados (23 October 2026: RIS-IT
+    # Support / Cámara Unidad de Informática replies). ofciudad@congreso.cl,
+    # for the Unidad de Informática, answered our request for resolution
+    # texts: the website is not for automated use; use the Open Data web
+    # services instead (opendata.camara.cl, a different host, untouched by
+    # this scope). So www.camara.cl is never asked, by any path.
+    Scope(
+        ("www.camara.cl", "camara.cl"),
+        (),
+        "Cámara de Diputadas y Diputados de Chile: Unidad de Informática (ofciudad@congreso.cl)",
+        "2026-10-23",
+        "The website is not for automated use; use Open Data "
+        "(opendata.camara.cl/camaradiputados/WServices/) instead. (Paraphrased.)",
+        "docs/robots-runtime.md#owner-scopes"),
+)
+
+
+def scope_refusal(url, scopes=None):
+    """None when no owner scope governs `url`'s host or the scope admits it;
+    else why it is refused. Never fetched, never asked of robots.txt."""
+    for sc in (OWNER_SCOPES if scopes is None else scopes):
+        if sc.governs(url) and not sc.admits(url):
+            what = "{0} only".format(" and ".join(sc.paths)) if sc.paths else "nothing"
+            return ("{0} lets programs read {1} ({2}, {3}); {4} not fetched".format(
+                sc.hosts[0], what, sc.granted_by.split(":")[0], sc.date, url))
+    return None
 
 
 def permission_for(url, permissions=None):
@@ -273,6 +468,20 @@ class RobotsGuard(Context):
             # here the collector's own throttle stands.
             client.throttle = keep
 
+    def refusal(self, url):
+        why = scope_refusal(url, getattr(self, "scopes", None))
+        if why:
+            return why, False
+        return super().refusal(url)
+
+    def redirect_refusal(self, url, origin):
+        # An owner scope refuses a hop even under a documented API or a
+        # written permission (redirect_exempt).
+        why = scope_refusal(url, getattr(self, "scopes", None))
+        if why:
+            return "{0} (redirected from {1})".format(why, origin), False
+        return super().redirect_refusal(url, origin)
+
     def gap(self, detail):
         # The caller records the gap (it owns the store and the feed); the
         # unreachable reason comes back through refusal().
@@ -305,9 +514,13 @@ class GuardedClient:
     else (throttles, user_agent, raw_dir) passes through to the client."""
 
     def __init__(self, client, feed, log=print, exempt=(), budget=None, permissions=None,
-                 **robots_kwargs):
+                 scopes=None, **robots_kwargs):
         self._client = client
         self.robots = RobotsGuard(client, feed, log=log, budget=budget, **robots_kwargs)
+        # Owner scopes (OWNER_SCOPES unless a test passes its own): asked
+        # before anything else, on the first URL and on every redirect hop.
+        self.scopes = OWNER_SCOPES if scopes is None else tuple(scopes)
+        self.robots.scopes = self.scopes
         # URL prefixes fetched with no robots.txt read (documented APIs).
         self.exempt = tuple(exempt or ())
         # Written permissions (PERMISSIONS unless a test passes its own).
@@ -335,7 +548,16 @@ class GuardedClient:
     def __getattr__(self, name):
         return getattr(self._client, name)
 
+    def scope_refusal(self, url):
+        """Why an owner scope refuses `url`, or None. A collector can ask
+        once before a loop over one kind of page, rather than record a
+        refusal per page."""
+        return scope_refusal(url, self.scopes)
+
     def check(self, url, feed=None, slug=""):
+        why = self.scope_refusal(url)
+        if why:
+            raise RobotsRefused(url, feed or self.robots.feed, slug, why, False)
         if self.exempt and is_documented_api(url, self.exempt):
             return
         if self._permitted(url):
@@ -343,9 +565,14 @@ class GuardedClient:
         refused = self.robots.refusal(url)
         if refused:
             reason, host_skipped = refused
+            note = getattr(self._client, "note_skipped", None)
+            if host_skipped and callable(note):
+                note(url)       # counted in src/http's one line for a closed host
             raise RobotsRefused(url, feed or self.robots.feed, slug, reason, host_skipped)
 
     def allowed(self, url):
+        if self.scope_refusal(url):
+            return False
         if self.exempt and is_documented_api(url, self.exempt):
             return True
         if permission_for(url, self.permissions) is not None:
@@ -403,6 +630,9 @@ def probe_refusal(url, feed="robots-probe"):
     ve_news_crawl.py), which have no HttpClient to wrap: None when robots.txt
     allows `url`, else the reason. robots.txt is read once per host per run,
     through an HttpClient (same UA), with the same rules as guard()."""
+    why = scope_refusal(url)
+    if why:
+        return why
     if is_documented_api(url) or permission_for(url) is not None:
         return None
     if feed not in _PROBE_GUARDS:

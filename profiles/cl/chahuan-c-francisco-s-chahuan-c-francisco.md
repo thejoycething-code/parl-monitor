@@ -1,24 +1,25 @@
 # Chahuán C., Francisco
 
-Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `S-?chahuan c., francisco`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Votes on our ground (2)
 
 Recorded positions (2): “Si” 2.
 By area (every vote): parental rights and education: “Si” 1; surrogacy and embryology: “Si” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 29 Jan 2025 | Si | not known (as listed, not at the vote) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… · their vote meant: voted to pass at first stage the bill amending the fertility regulation law to promote information and education about infertility (read by the free session judge) | parental rights and education, surrogacy and embryology, tier 1 |
+| 29 Jan 2025 | Si | not known (as listed, not at the vote) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to pass at first stage the bill amending the fertility regulation law to promote information and education about infertility (read by the free session judge) | parental rights and education, surrogacy and embryology, tier 1 |
 | 29 Jan 2025 | Si | not known (as listed, not at the vote) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… | surrogacy and embryology, tier 2 |
 
 ## Notes

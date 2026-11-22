@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades religiosas. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Depositado (last recorded event: 2026-10-05). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades religiosas. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Enviado a Comisión (last recorded event: 2026-10-05). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades religiosas. (06417-2024-2028-CD)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputados
-- Stage: Depositado (2026-10-05)
+- Stage: Enviado a Comisión (2026-10-05)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: PRM 169, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: PRM 170, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,13 +90,13 @@ All members of the Cámara de Diputados (diputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Cámara de Diputados: PRM 169, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
+1. **Vote arithmetic:** seats in the Cámara de Diputados: PRM 170, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-05: Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades..., stage 'Depositado'.
+2026-10-05: Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades..., stage 'Enviado a Comisión'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -175,3 +175,5 @@ Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-11 tools/country_briefs.py refreshed by the builder
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-11-01 tools/country_briefs.py refreshed by the builder

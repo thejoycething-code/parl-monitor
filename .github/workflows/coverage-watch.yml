@@ -14,8 +14,9 @@ name: Coverage watch
 # is a watcher that can corrupt the thing it watches, and it would take
 # a slot in the parl-monitor-state group away from a run doing real work.
 on:
-  schedule:
-    - cron: "30 5 * * *"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh coverage); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:
@@ -42,6 +43,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -55,8 +59,9 @@ jobs:
         id: check
         # Exits non-zero when a pipeline has stopped, a feed has gone
         # quiet, or a pipeline ran green over data it did not refresh.
-        # The Failure alert workflow watches this one, so that becomes a
-        # DM rather than a line in a log nobody opens.
+        # On the Mac Mini a non-zero exit is a failure DM (mini_run.sh), not
+        # a line in a log nobody opens; a hand dispatch here is watched by
+        # whoever started it (alert.yml went on 22 October 2026).
         # jobs/coverage.sh is shared with the Mac Mini runner.
         run: bash jobs/coverage.sh | tee /tmp/coverage.log
       - name: Report

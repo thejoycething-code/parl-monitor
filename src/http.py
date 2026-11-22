@@ -20,10 +20,54 @@ stdlib only (urllib), so it runs without third-party packages. The clock,
 sleeper, jitter source and URL opener are all injectable, which is what makes
 the retry/backoff/throttle behaviour deterministically testable (Checkpoint 1
 requires demonstrating retry under a simulated timeout).
+
+A HOST THAT REFUSES US IS CLOSED FOR THE RUN (22 October 2026). The House of
+Commons' hosts (www.ourcommons.ca, www.noscommunes.ca, www.parl.ca) began
+answering 403 to everything from our address on 21 October, and the next
+day's ca-weekly still sent them some 230 requests: one per petition number
+(184 "[gap] e-N" lines), every committee's report list, the written
+questions, the agenda, each member's roles, the associations, the REGS
+meetings. Each refusal was a gap of its own, and each request may have
+prolonged the block. The Italian Senate's endpoint had done the same the day
+before and was given a gate of its own (tools/it_rollcalls.SenatoGate, #329);
+this is that gate for every host and every country, in the one place every
+request passes:
+
+  * HttpClient counts REFUSALS in a row per host: a request that ends (after
+    its retries) in HTTP 401, 403 or 429. At REFUSALS_TO_CLOSE (3) the host
+    is CLOSED for the rest of the run: every later request to it raises
+    HostClosed (a FetchError, host_skipped=True, attempts 0) without being
+    sent. Any answer from the host (a 2xx, a 404, a 5xx, a timeout) resets
+    the count: only refusals in a row close a host, so a single forbidden
+    document among good ones never does.
+  * A firewall's "Request Rejected" page (REJECTION_PAGE) is a refusal too,
+    though it comes with HTTP 200: www.lachambre.be's firewall answered 46
+    pages in a row with one on 3 November 2026 and none was counted. It is
+    counted as a 403, raised as a FetchError and never archived.
+  * A robots.txt read is a request like any other: its 403 counts as one
+    refusal (src/prov_fetch.read_robots still reads a 401/403 robots.txt as
+    "no rules", RFC 9309, and a 429 as "back off this run"), so a host that
+    refuses its robots.txt and two pages is closed. A host whose robots.txt
+    answers 403 while its pages or API answer (business.senedd.wales's
+    ModernGov service) is never closed: each answer resets the count.
+  * When the process ends, ONE line per closed host:
+    "[gap] host www.ourcommons.ca closed for this run: refused 3 request(s)
+    in a row (HTTP 403); 181 request(s) not sent". The collectors' own
+    per-request gap lines stop with it (HostClosed carries host_skipped, so
+    a loop over one host's pages can stop asking).
+  * ACROSS A JOB'S STEPS. A run is one process; a Mini job is a dozen
+    collectors in a row. tools/mini_run.sh points PM_HOST_BREAKER at a file
+    of its own for each job, emptied when the job starts: the refusals in a
+    row are counted across the job's steps, and a host closed by one step is
+    closed for the steps after it, so it is not re-asked three times by
+    each. Unset (GitHub, the laptop, the tests), the breaker is per process.
+A refused redirect hop (RobotsRefused) is our own refusal, not the host's,
+and neither counts nor resets.
 """
 
 from __future__ import annotations
 
+import contextlib
 import gzip
 import http.client
 import json
@@ -31,6 +75,7 @@ import os
 import re
 import socket
 import ssl
+import sys
 import threading
 import time
 import urllib.error
@@ -43,7 +88,9 @@ from urllib.parse import urlsplit
 # own published file and verifies against a root already trusted, so a
 # chain still has to reach a root: nothing here is a trust anchor of its
 # own. El Salvador's Asamblea serves its leaf alone (11 October 2026), so
-# every request failed CERTIFICATE_VERIFY_FAILED.
+# every request failed CERTIFICATE_VERIFY_FAILED. The Azores assembly's agenda.alra.pt does the
+# same with DigiCert's Global G2 TLS RSA SHA256 2020 CA1 (21 October 2026;
+# the file is DigiCert's own, cacerts.digicert.com, valid to 2031).
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 
@@ -196,6 +243,18 @@ def _maybe_gunzip(raw, headers):
         return raw
 
 
+def _release_store_writes():
+    """Commit any store connection of this thread still inside a write
+    transaction before a request goes out, when the history backfill asks for
+    it (src/db.COMMIT_BEFORE_FETCH_ENV; 24 October 2026: Chris, "fix the
+    Ecuador lock issue now"). A collector's paced request must never be sent
+    while it holds SQLite's one write lock: the other plans on the store wait
+    on it and die "database is locked"."""
+    db = sys.modules.get("src.db")
+    if db is not None and getattr(db, "_LIVE", None) is not None:
+        db.release_write_lock()
+
+
 class FetchError(Exception):
     """Raised when a request still fails after all retries are exhausted.
 
@@ -231,6 +290,394 @@ class RobotsRefused(FetchError):
 
     def __str__(self):
         return self.reason
+
+
+class HostClosed(FetchError):
+    """A request to a host that refused us earlier in this run; never sent
+    (22 October 2026, module docstring). host_skipped=True, as a
+    RobotsRefused for an unreachable host is, so a collector looping over
+    one host's pages can stop asking it."""
+
+    host_skipped = True
+    host_closed = True
+
+    def __init__(self, url, feed, slug, host, reason):
+        super().__init__(url, feed, slug, 0, reason)
+        self.host = host
+        self.reason = reason
+
+    def __str__(self):
+        return "{0} not asked: {1}".format(self.host, self.reason)
+
+
+# The circuit breaker (module docstring): refusals in a row that close a
+# host, the statuses that are refusals, and the environment variable naming
+# a job's shared file of closed hosts.
+REFUSALS_TO_CLOSE = 3
+REFUSAL_STATUS = frozenset({401, 403, 429})
+BREAKER_ENV = "PM_HOST_BREAKER"
+
+# BREAKER SCOPES (13 November 2026). A keyed API that shares its host with
+# public pages gets a breaker of its own, so a refused key closes the API and
+# nothing else. Hungary's W-API answers HTTP 401 to our access code since 4
+# November while the rest of www.parlament.hu (papers' PDFs, member pages)
+# answers the Mac Mini normally; the 11 November run closed the whole host
+# after three W-API refusals and lost the 29 amendment PDFs with it. A URL
+# under a listed prefix counts and is closed under '<host><prefix>'; every
+# other URL on the host keeps the host's own breaker.
+BREAKER_SCOPES = {
+    "www.parlament.hu": ("/cgi-bin/web-api-pub/",),
+}
+
+
+def breaker_key(url):
+    """The breaker a URL counts under: its host, or '<host><prefix>' when the
+    path is under one of the host's BREAKER_SCOPES."""
+    parts = urlsplit(url)
+    host = parts.netloc
+    for prefix in BREAKER_SCOPES.get(host.lower(), ()):
+        if parts.path.startswith(prefix):
+            return host + prefix
+    return host
+
+
+# PACING FOR THE HISTORY BACKFILL (23 October 2026: Chris, "backfill everyone
+# back to 2010"). tools/history_backfill.py runs the existing collectors as
+# subprocesses, years at a time, and every request they send passes here, so
+# the backfill's pace is set in ONE place from the environment, without
+# touching a collector. Unset (every weekly, every test), nothing changes.
+#
+#   PM_PACE_FLOOR=2.0              every host at least this many seconds apart
+#   PM_PACE_HOSTS=h=5,.d=6         a larger floor for named hosts (a host that
+#                                  refused us before; a permission's terms)
+#   PM_BLOCKED_HOSTS=h,.d          never sent: refused here as HostClosed
+#                                  (.ourcommons.ca, .parl.ca, www.aph.gov.au ...)
+#                                  A name starting with '.' is a domain and
+#                                  every host under it; else that host only.
+#   PM_HOST_CAP=N                  at most N requests to one host in the job;
+#   PM_HOST_COUNTS=<file>          counted across the job's steps in this file
+#   PM_REFUSALS_TO_CLOSE=N         the breaker's count (default 3) for this run
+#
+# The floor is kept with its own clock per host, beside (never instead of)
+# the client's throttle and a robots.txt Crawl-delay: the larger wins. A 429
+# under pacing is retried ONCE, after Retry-After or PACE_429_WAIT_S,
+# whichever is longer; a second refusal is a FetchError the breaker counts.
+PACE_FLOOR_ENV = "PM_PACE_FLOOR"
+PACE_HOSTS_ENV = "PM_PACE_HOSTS"
+BLOCKED_HOSTS_ENV = "PM_BLOCKED_HOSTS"
+HOST_CAP_ENV = "PM_HOST_CAP"
+HOST_COUNTS_ENV = "PM_HOST_COUNTS"
+REFUSALS_ENV = "PM_REFUSALS_TO_CLOSE"
+PACE_429_WAIT_S = 30.0
+
+
+def _host_matches(host, names):
+    """True when `host` is one of `names`. A name starting with a dot
+    ('.parl.ca') is a suffix: the domain and every host under it; any other
+    name is that host exactly (aph.gov.au is refused, handbookapi.aph.gov.au,
+    a documented API, is not)."""
+    host = (host or "").lower().split(":")[0]
+    for n in names:
+        if n.startswith("."):
+            if host == n[1:] or host.endswith(n):
+                return True
+        elif host == n:
+            return True
+    return False
+
+
+@contextlib.contextmanager
+def _file_lock(path):
+    """An exclusive lock beside a job's shared file, for the read-modify-write
+    of its counts (23 October 2026: Chris, 'expedite ... running
+    concurrently on the Mini': several backfill plans of one job now update
+    PM_HOST_COUNTS and PM_HOST_BREAKER at once). Never fails a request: no
+    fcntl, or an unopenable lock file, means no lock."""
+    fh = None
+    try:
+        import fcntl
+        fh = open(path + ".lock", "a")
+        fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+    except (ImportError, OSError):
+        if fh is not None:
+            fh.close()
+        fh = None
+    try:
+        yield
+    finally:
+        if fh is not None:
+            try:
+                import fcntl
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+            finally:
+                fh.close()
+
+
+
+class Pacing:
+    """The backfill's pace, read from the environment (see above)."""
+
+    def __init__(self, env=None):
+        env = os.environ if env is None else env
+        self.floor = float(env.get(PACE_FLOOR_ENV) or 0.0)
+        self.hosts = {}
+        for part in (env.get(PACE_HOSTS_ENV) or "").split(","):
+            if "=" in part:
+                h, v = part.split("=", 1)
+                self.hosts[h.strip().lower()] = float(v)
+        self.blocked = tuple(h.strip().lower() for h in (env.get(BLOCKED_HOSTS_ENV) or "")
+                             .split(",") if h.strip())
+        self.cap = int(env.get(HOST_CAP_ENV) or 0)
+        self.counts_file = env.get(HOST_COUNTS_ENV) or None
+        self.refusals = int(env.get(REFUSALS_ENV) or 0)
+        self.counts = {}
+        self.last = {}
+
+    @property
+    def active(self):
+        return bool(self.floor or self.hosts or self.blocked or self.cap)
+
+    def interval(self, host):
+        named = [v for n, v in self.hosts.items() if _host_matches(host, (n,))]
+        return max([self.floor] + named)
+
+    def refusal(self, host):
+        """Why a request to `host` is not sent, or None."""
+        if self.blocked and _host_matches(host, self.blocked):
+            return "never requested by the history backfill (blocked host)"
+        if self.cap and self.count(host) >= self.cap:
+            return "request cap {0} reached for this run".format(self.cap)
+        return None
+
+    def count(self, host):
+        if self.counts_file:
+            try:
+                with open(self.counts_file) as fh:
+                    return int(json.load(fh).get(host, 0))
+            except (OSError, ValueError):
+                return 0
+        return self.counts.get(host, 0)
+
+    def add(self, host):
+        self.counts[host] = self.counts.get(host, 0) + 1
+        if not self.counts_file:
+            return
+        with _file_lock(self.counts_file):
+            try:
+                with open(self.counts_file) as fh:
+                    data = json.load(fh)
+            except (OSError, ValueError):
+                data = {}
+            data[host] = int(data.get(host, 0)) + 1
+            tmp = "{0}.{1}.tmp".format(self.counts_file, os.getpid())
+            with open(tmp, "w") as fh:
+                json.dump(data, fh)
+            os.replace(tmp, self.counts_file)
+
+
+# A web application firewall's refusal page, answered with HTTP 200 (3
+# November 2026: www.lachambre.be's F5 firewall answered 46 dossier pages in
+# a row with it, 10:12-10:16 UTC, and the breaker never counted one because
+# the status was 200). Its fixed wording, on a small page only, so a real
+# document quoting the phrase is never mistaken for one.
+REJECTION_PAGE = re.compile(
+    rb"<title>\s*Request Rejected\s*</title>|The requested URL was rejected\. "
+    rb"Please consult with your administrator\.", re.I)
+REJECTION_PAGE_MAX_BYTES = 4096
+
+
+def rejection_page(body):
+    """True when `body` is a firewall's 'Request Rejected' page."""
+    if not isinstance(body, (bytes, bytearray)) or len(body) > REJECTION_PAGE_MAX_BYTES:
+        return False
+    return bool(REJECTION_PAGE.search(body))
+
+
+def refusal_status(exc):
+    """The HTTP status of a refusal (401, 403, 429) a FetchError or an
+    HTTPError carries, else None."""
+    cause = getattr(exc, "cause", exc)
+    code = getattr(cause, "code", None)
+    if not isinstance(code, int):
+        hit = re.search(r"HTTP(?: Error)? (\d{3})\b", str(cause))
+        code = int(hit.group(1)) if hit else None
+    return code if code in REFUSAL_STATUS else None
+
+
+def _read_shared(path):
+    """A job's shared breaker file: {host: {"reason": ..., "at": ...}} for a
+    closed host, {host: {"in_a_row": n}} for refusals counted so far. {}
+    when missing or unreadable."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            got = json.load(fh)
+    except (OSError, ValueError):
+        return {}
+    return got if isinstance(got, dict) else {}
+
+
+def _shared_closed(path):
+    """{host: reason} for the hosts closed earlier in the job."""
+    return {h: str(v.get("reason")) for h, v in _read_shared(path).items()
+            if isinstance(v, dict) and v.get("reason")}
+
+
+def _shared_count(path, host):
+    """Refusals in a row of `host` counted by earlier steps of the job."""
+    v = _read_shared(path).get(host)
+    try:
+        return int(v.get("in_a_row") or 0) if isinstance(v, dict) and not v.get("reason") else 0
+    except (TypeError, ValueError):
+        return 0
+
+
+def _write_shared(path, host, entry):
+    """Set `host`'s entry in a job's shared breaker file (a closed host is
+    never reopened). Never fails a request."""
+    try:
+        with _file_lock(path):
+            got = _read_shared(path)
+            if isinstance(got.get(host), dict) and got[host].get("reason"):
+                return
+            got[host] = entry
+            tmp = "{0}.{1}.tmp".format(path, os.getpid())
+            with open(tmp, "w", encoding="utf-8") as fh:
+                json.dump(got, fh, indent=1, sort_keys=True)
+            os.replace(tmp, path)
+    except OSError:
+        pass
+
+
+def _share_closed(path, host, reason):
+    _write_shared(path, host, {"reason": reason,
+                               "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+
+
+class ClosedHosts:
+    """For a collector's loop: HostClosed refusals counted per host and given
+    back as ONE gap each, instead of a gap per page never asked for.
+
+        closed = ClosedHosts()
+        ...
+        except FetchError as exc:
+            if closed.take(exc):
+                continue                  # or break: the host is closed
+            gaps.append(...)
+        gaps += closed.gaps()
+    """
+
+    def __init__(self):
+        self.hosts = {}             # host -> [reason, requests not sent]
+
+    def take(self, exc):
+        """True (and counted) when `exc` says the whole host is skipped this
+        run: a HostClosed, or a RobotsRefused for a host whose robots.txt
+        could not be read (host_skipped). Else False: an ordinary gap."""
+        if getattr(exc, "host_closed", False):
+            host = exc.host
+        elif isinstance(exc, RobotsRefused) and exc.host_skipped:
+            host = urlsplit(exc.url or "").netloc
+        else:
+            return False
+        held = self.hosts.setdefault(host, [getattr(exc, "reason", str(exc)), 0])
+        held[1] += 1
+        return True
+
+    def gaps(self, what="page(s)"):
+        return ["{0} not asked for {1} {2} this run: {3}".format(host, n, what, reason)
+                for host, (reason, n) in sorted(self.hosts.items())]
+
+
+# A DOOR THAT REFUSES ONE RUNNER IS ASKED AGAIN, TWICE (24 October 2026:
+# Chris, "add the retry"). senate.gov refuses some networks and answers
+# others; GitHub's runners are usually among the answered, but on 24 October
+# at 05:06Z one runner was refused the Senate's session menu and the whole
+# US division watch failed on a single request: a 403 is a caller's fault to
+# the retry ladder above, so it was asked once. retry_refused asks such a
+# "door" (the one request a run cannot do without) at most REFUSAL_ATTEMPTS
+# times in all, waiting REFUSAL_RETRY_WAITS between (or the server's
+# Retry-After, capped at RETRY_AFTER_CAP_S, when it asks for longer), and only
+# when the failure is a network error, a 5xx, or a refusal (403, 408, 429).
+# Each attempt is ONE request (the client's own ladder is held at no retries
+# meanwhile), so a door is never asked more than three times a run. A request
+# never sent (robots.txt says no, the host is closed) is not retried; a 404 or
+# 400 is not either. When every attempt fails the last FetchError is raised,
+# counting them all, so the caller's gap and failure alert stand as before.
+REFUSAL_ATTEMPTS = 3
+REFUSAL_RETRY_WAITS = (20.0, 60.0)
+RETRY_REFUSED_STATUS = frozenset({403, 408, 429})
+
+
+def _retryable_failure(exc):
+    """True when a FetchError is worth one more try later: a network error,
+    a 5xx, or a refusal (RETRY_REFUSED_STATUS). Never a request that was not
+    sent (RobotsRefused, HostClosed: attempts 0)."""
+    if isinstance(exc, (RobotsRefused, HostClosed)) or getattr(exc, "host_skipped", False):
+        return False
+    if not getattr(exc, "attempts", 0):
+        return False
+    cause = getattr(exc, "cause", None)
+    if isinstance(cause, urllib.error.HTTPError):
+        return cause.code in RETRY_REFUSED_STATUS or cause.code >= 500
+    if isinstance(cause, (urllib.error.URLError, socket.timeout, TimeoutError, OSError,
+                          http.client.IncompleteRead)):
+        hit = re.search(r"HTTP (\d{3})\b", str(cause))      # curl's fallback reports a status
+        if hit:
+            code = int(hit.group(1))
+            return code in RETRY_REFUSED_STATUS or code >= 500
+        return True
+    return False
+
+
+@contextlib.contextmanager
+def _single_attempts(client):
+    """Hold the HttpClient under `client` (a GuardedClient or the client
+    itself) at max_retries=0 for the block, so each call is one request."""
+    inner = client
+    while not isinstance(inner, HttpClient) and getattr(inner, "_client", None) is not None:
+        inner = inner._client
+    if not isinstance(inner, HttpClient):
+        yield
+        return
+    held = inner.max_retries
+    inner.max_retries = 0
+    try:
+        yield
+    finally:
+        inner.max_retries = held
+
+
+def retry_refused(client, call, what, waits=REFUSAL_RETRY_WAITS, sleep=None, log=print):
+    """call() (which fetches through `client`), at most len(waits) + 1 times
+    (block comment above). Returns what call() returns; raises the last
+    FetchError, its attempts counting every try, when all fail."""
+    sleep = sleep or time.sleep
+    total = len(waits) + 1
+    for attempt in range(1, total + 1):
+        try:
+            with _single_attempts(client):
+                return call()
+        except FetchError as exc:
+            if not _retryable_failure(exc):
+                raise
+            if attempt >= total:
+                raise FetchError(exc.url, exc.feed, exc.slug, attempt, exc.cause)
+            wait = waits[attempt - 1]
+            cause = exc.cause
+            if isinstance(cause, urllib.error.HTTPError):
+                wait = max(wait, _retry_after_seconds(cause.headers))
+            log("  [retry] {0}: attempt {1} of {2} failed ({3}); asking again in {4:.0f}s".format(
+                what, attempt, total, str(cause)[:60], wait))
+            sleep(wait)
+
+
+class _Breaker:
+    """One host's refusals in a row, and whether it is closed."""
+
+    def __init__(self):
+        self.in_a_row = 0
+        self.closed = None          # the reason, once closed
+        self.skipped = 0            # requests not sent since
 
 
 class _RedirectBlocked(Exception):
@@ -332,6 +779,60 @@ def slugify(value, max_length=80):
     return value or "response"
 
 
+# ONE PACE PER HOST ACROSS JOBS (14 November 2026). Collectors now run side
+# by side on the Mac Mini (tools/mini_run.sh step 0c), and each process's
+# throttle knows only its own requests: a history backfill and the weekly of
+# the same parliament would each keep their own gap and together ask the host
+# twice as often. tools/mini_run.sh exports PM_HOST_PACE_DIR; every request
+# then also waits out the host's gap since ANY job's last request to it, kept
+# in <dir>/<host> (wall-clock seconds) under an flock. Unset (tests, GitHub,
+# a laptop): nothing changes. Never fails a request: no fcntl or an
+# unwritable folder means no shared wait.
+HOST_PACE_ENV = "PM_HOST_PACE_DIR"
+
+
+def shared_gap(host, gap, sleep=time.sleep, wall=time.time, env=None):
+    """Wait until `gap` seconds have passed since any job's last request to
+    `host`, then record this one. True when it waited."""
+    folder = (os.environ if env is None else env).get(HOST_PACE_ENV)
+    if not folder or not host or gap <= 0:
+        return False
+    try:
+        import fcntl
+    except ImportError:                                      # pragma: no cover
+        return False
+    name = re.sub(r"[^A-Za-z0-9._-]", "_", host.lower())[:200]
+    path = os.path.join(folder, name)
+    waited = False
+    try:
+        os.makedirs(folder, exist_ok=True)
+        with open(path + ".lock", "a") as fh:
+            fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+            try:
+                try:
+                    with open(path) as last_fh:
+                        last = float(last_fh.read().strip() or 0)
+                except (OSError, ValueError):
+                    last = 0.0
+                # Capped, not skipped, past the gap: the stamp is written to
+                # the millisecond, so read straight after a write the wait can
+                # be a hair over `gap`, and `0 < wait <= gap` then sent two
+                # requests back to back (tests/test_host_pace.py failed 2 in 15
+                # on the Mini, 22 November 2026). A stamp far in the future (a
+                # clock step) still costs at most one gap.
+                wait = min(last + gap - wall(), gap)
+                if wait > 0:
+                    sleep(wait)
+                    waited = True
+                with open(path, "w") as out:
+                    out.write("{0:.3f}".format(wall()))
+            finally:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+    except OSError:
+        return waited
+    return waited
+
+
 class _HostState:
     """Per-host throttle lock + concurrency semaphore."""
 
@@ -380,7 +881,13 @@ class HttpClient:
         #   * www.gov.wales (2026-08-22): CloudFront blocks every non-browser
         #     UA (our honest UA and bare curl both 403) and it is the only
         #     source for Welsh Government consultations.
-        # Data on both is public with no login; requests stay throttled at
+        #   * www.senado.es (2026-10-28): Akamai answers 403 to our honest UA
+        #     and bare curl on every URL, from the laptop and GitHub's runners
+        #     alike (docs/spain-scope.md), and the open-data office has not
+        #     replied since 9 October. Chris chose "a per-host user-agent
+        #     exception" on the 28 October decisions page (decisions-es.yaml
+        #     senado-access). It is the only source for senators' votes.
+        # Data on all three is public with no login; requests stay throttled at
         # the normal per-host rate.
         _browser_ua = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
                        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127 "
@@ -388,6 +895,7 @@ class HttpClient:
         self.host_user_agents = {
             "business.senedd.wales": _browser_ua,
             "www.gov.wales": _browser_ua,
+            "www.senado.es": _browser_ua,
         }
         self.archive_date = archive_date  # e.g. "2026-08-01"; None -> today at write time
         self.default_timeout = default_timeout
@@ -430,6 +938,19 @@ class HttpClient:
         # raw archive holds the same bytes either way.
         self.accept_gzip = bool(accept_gzip)
         self.gzip_hosts = set()
+
+        # The circuit breaker (22 October 2026, module docstring): per host,
+        # refusals in a row; closed hosts are not asked again this run.
+        self.refusals_to_close = REFUSALS_TO_CLOSE
+        # The history backfill's pace (Pacing above); inert unless its
+        # environment is set.
+        self.pacing = Pacing()
+        if self.pacing.refusals:
+            self.refusals_to_close = self.pacing.refusals
+        self._breakers = {}
+        self._breaker_lock = threading.Lock()
+        self._breaker_file = os.environ.get(BREAKER_ENV) or None
+        self._breaker_told = False
 
     # -- public API ---------------------------------------------------------
 
@@ -478,7 +999,7 @@ class HttpClient:
         return raw.decode("utf-8", errors="replace")
 
     def get_bytes(self, url, feed, slug, timeout=None, first_bytes=None, archive=True,
-                  headers=None):
+                  headers=None, last_bytes=None):
         """Fetch and archive a response, returning the raw bytes.
 
         first_bytes issues a Range request. docs.un.org honours it (206 with
@@ -489,6 +1010,14 @@ class HttpClient:
         is not provenance, and writing it under the document's slug would
         overwrite a real copy with a stub. archive=False for large documents
         whose URL is the provenance (a 2010 Canada Gazette issue is 1-2 MB).
+
+        last_bytes (13 November 2026) asks for the file's LAST n bytes
+        ("bytes=-n"), throttled and not archived like first_bytes. A PDF keeps
+        its page tree and cross-reference table at the end, so the first
+        256 KB plus the last 512 KB of a Gaceta del Congreso issue is enough
+        for pypdf to read page 1 (tools/co_gaceta.py), whatever the file's
+        size (0.3 to 130 MB). A server that ignores Range sends the whole
+        file with a 200, which is still a correct answer.
         """
         if headers:
             # A KEYED request (9 October 2026: Congress.gov's X-Api-Key). The
@@ -497,15 +1026,18 @@ class HttpClient:
             # because the archive is published and the URL is the provenance.
             return self._request_with_retries(
                 url, feed, slug, timeout or self.default_timeout, extra_headers=headers)
-        if first_bytes:
+        if first_bytes or last_bytes:
             # Throttled like every other request (13 October 2026, additive):
             # a ranged check on legnb.ca must wait out its 10 s Crawl-delay too.
+            spec = ("bytes=0-{0}".format(int(first_bytes) - 1) if first_bytes
+                    else "bytes=-{0}".format(int(last_bytes)))
             state = self._host_state(urlsplit(url).netloc)
             with state.semaphore:
-                self._throttle(state)
+                self._breaker_check(url, feed, slug)
+                self._throttle(state, urlsplit(url).netloc)
                 return self._request_with_retries(
                     url, feed, slug, timeout or self.default_timeout,
-                    extra_headers={"Range": "bytes=0-{0}".format(int(first_bytes) - 1)})
+                    extra_headers={"Range": spec})
         return self._fetch(url, feed, slug, timeout, archive=archive)
 
     def post_json(self, url, body, feed, slug, headers=None, timeout=None):
@@ -528,15 +1060,22 @@ class HttpClient:
             headers={"User-Agent": self._ua_for(url),
                      "Content-Type": "application/json",
                      "Accept": "application/json", **(headers or {})})
-        with state.semaphore:
-            self._throttle(state)
+        def send():
             try:
-                response = self._opener.open(request, timeout=timeout)
-                raw = response.read()
+                return self._opener.open(request, timeout=timeout).read()
             except _RedirectBlocked as exc:
                 raise RobotsRefused(url, feed, slug, exc.reason, exc.host_skipped)
-            except urllib.error.HTTPError as exc:
+            # A read that times out or a dropped connection is a failed
+            # request like an HTTP error (15 November 2026: one slow reply
+            # from parlament.hu's votes service stopped Hungary's whole step).
+            except (urllib.error.HTTPError, urllib.error.URLError, socket.timeout,
+                    TimeoutError, OSError, http.client.IncompleteRead) as exc:
                 raise FetchError(url, feed, slug, 1, exc)
+
+        with state.semaphore:
+            self._breaker_check(url, feed, slug)
+            self._throttle(state, urlsplit(url).netloc)
+            raw = self._guarded(url, feed, slug, send)
         self._archive(raw, feed, slug)
         return json.loads(raw.decode("utf-8"))
 
@@ -567,16 +1106,19 @@ class HttpClient:
             headers={"User-Agent": self._ua_for(url),
                      "Content-Type": "application/x-www-form-urlencoded",
                      "Accept": "text/html;q=0.9, */*;q=0.8"})
-        with state.semaphore:
-            self._throttle(state)
+        def send():
             try:
-                response = self._opener.open(request, timeout=timeout)
-                raw = response.read()
+                return self._opener.open(request, timeout=timeout).read()
             except _RedirectBlocked as exc:
                 raise RobotsRefused(url, feed, slug, exc.reason, exc.host_skipped)
             except (urllib.error.HTTPError, urllib.error.URLError, socket.timeout,
                     TimeoutError, OSError, http.client.IncompleteRead) as exc:
                 raise FetchError(url, feed, slug, 1, exc)
+
+        with state.semaphore:
+            self._breaker_check(url, feed, slug)
+            self._throttle(state, urlsplit(url).netloc)
+            raw = self._guarded(url, feed, slug, send)
         if archive:
             self._archive(raw, feed, slug)
         return raw.decode(encoding or "utf-8", errors="replace")
@@ -627,6 +1169,153 @@ class HttpClient:
             if refused:
                 raise _RedirectBlocked(*refused)
 
+    # -- the circuit breaker (22 October 2026) ---------------------------------
+
+    def _breaker(self, host):
+        lock = self.__dict__.get("_breaker_lock")
+        if lock is None:        # a client built without __init__ (a test double)
+            self._breaker_lock = lock = threading.Lock()
+            self._breakers = {}
+            self._breaker_file = os.environ.get(BREAKER_ENV) or None
+        with lock:
+            b = self._breakers.get(host)
+            if b is None:
+                b = self._breakers[host] = _Breaker()
+                if self.__dict__.get("_breaker_file"):
+                    # refusals counted by the job's earlier steps carry on
+                    b.in_a_row = _shared_count(self._breaker_file, host)
+            return b
+
+    def host_closed(self, host):
+        """Why `host` is closed for this run, or None. A host closed by an
+        earlier step of the same job (PM_HOST_BREAKER) counts."""
+        b = self._breaker(host)
+        if b.closed is None and self.__dict__.get("_breaker_file"):
+            inherited = _shared_closed(self._breaker_file).get(host)
+            if inherited:
+                b.closed = "closed earlier in this job ({0})".format(inherited)
+        return b.closed
+
+    def close_host(self, host, reason):
+        """Close `host` for the rest of the run (and the job, when
+        PM_HOST_BREAKER names a file). Said once, then summed up at exit."""
+        b = self._breaker(host)
+        if b.closed:
+            return
+        b.closed = reason
+        print("  [breaker] {0}: {1}; not asked again this run".format(host, reason))
+        if self.__dict__.get("_breaker_file"):
+            _share_closed(self._breaker_file, host, reason)
+        self._tell_at_exit()
+
+    def note_skipped(self, url):
+        """Count a request to a closed host that a wrapper refused before it
+        reached this client (src/robots_guard: a host whose robots.txt
+        refused us), so the run's one line counts it too."""
+        host = breaker_key(url)
+        if self.host_closed(host):
+            self._breaker(host).skipped += 1
+
+    def _breaker_check(self, url, feed, slug):
+        host = breaker_key(url)
+        why = self.host_closed(host)
+        if why:
+            self._breaker(host).skipped += 1
+            self._tell_at_exit()
+            raise HostClosed(url, feed, slug, host, why)
+
+    def _breaker_count(self, url, exc):
+        """Count one request's outcome: a refusal adds to the host's run of
+        refusals and closes it at refusals_to_close; anything else resets."""
+        host = breaker_key(url)
+        b = self._breaker(host)
+        status = refusal_status(exc) if exc is not None else None
+        shared = self.__dict__.get("_breaker_file")
+        if status is None:
+            if b.in_a_row and shared:
+                _write_shared(shared, host, {"in_a_row": 0})
+            b.in_a_row = 0
+            return
+        # In a Mini job the count is the job's, not the step's: three
+        # refusals across three steps close the host as three in one would.
+        b.in_a_row = max(b.in_a_row, _shared_count(shared, host) if shared else 0) + 1
+        if shared:
+            _write_shared(shared, host, {"in_a_row": b.in_a_row})
+        limit = self.__dict__.get("refusals_to_close", REFUSALS_TO_CLOSE)
+        if limit and b.in_a_row >= limit and not b.closed:
+            self.close_host(host, "refused {0} request(s) in a row (HTTP {1})".format(
+                b.in_a_row, status))
+
+    def breaker_lines(self):
+        """One '[gap]' line per host closed in this run, with the requests
+        not sent to it. [] when no host was closed or skipped."""
+        out = []
+        for host, b in sorted((self.__dict__.get("_breakers") or {}).items()):
+            if b.closed:
+                out.append("  [gap] host {0} closed for this run: {1}; {2} request(s) not "
+                           "sent".format(host, b.closed, b.skipped))
+        return out
+
+    def _tell_at_exit(self):
+        if self.__dict__.get("_breaker_told"):
+            return
+        self._breaker_told = True
+        import atexit
+
+        def tell(client=self):
+            for line in client.breaker_lines():
+                print(line, flush=True)
+
+        # A strong reference on purpose: a collector's client is usually a
+        # local of main(), gone before the interpreter exits.
+        atexit.register(tell)
+
+    def _guarded(self, url, feed, slug, request):
+        """Run `request()` (one request with its retries) through the
+        breaker: refused before it is sent when the host is closed; its
+        outcome counted. A refused redirect hop is ours, not the host's."""
+        _release_store_writes()
+        self._breaker_check(url, feed, slug)
+        self._pace(url, feed, slug)
+        try:
+            out = request()
+        except RobotsRefused:
+            raise
+        except FetchError as exc:
+            self._breaker_count(url, exc)
+            raise
+        if rejection_page(out):
+            # A firewall's refusal sent as a 200 (module docstring, 3 Nov):
+            # counted as a 403 and never archived as the page asked for.
+            exc = FetchError(url, feed, slug, 1, "HTTP 403: the host's firewall answered "
+                             "its 'Request Rejected' page")
+            self._breaker_count(url, exc)
+            raise exc
+        self._breaker_count(url, None)
+        return out
+
+    def _pace(self, url, feed, slug):
+        """The history backfill's gate (Pacing): a blocked host or a spent
+        request cap is refused before sending (HostClosed, so a collector's
+        loop stops asking); else the host's floor is waited out and the
+        request counted. Nothing when no pacing is set."""
+        pacing = self.__dict__.get("pacing")
+        if pacing is None or not pacing.active:
+            return
+        host = urlsplit(url).netloc
+        why = pacing.refusal(host)
+        if why:
+            self._breaker(host).skipped += 1
+            raise HostClosed(url, feed, slug, host, why)
+        gap = pacing.interval(host)
+        if gap:
+            last = pacing.last.get(host)
+            now = self._clock()
+            if last is not None and now - last < gap:
+                self._sleep(gap - (now - last))
+            pacing.last[host] = self._clock()
+        pacing.add(host)
+
     # -- internals ----------------------------------------------------------
 
     def _host_state(self, host):
@@ -649,8 +1338,11 @@ class HttpClient:
         # Per-host concurrency cap (handoff section 3). Sequential Phase 1
         # callers never contend; the cap is enforced here for when they don't.
         with state.semaphore:
-            self._throttle(state)
             try:
+                # A closed host is refused before the throttle: a request
+                # never sent does not wait out a Crawl-delay either.
+                self._breaker_check(url, feed, slug)
+                self._throttle(state, urlsplit(url).netloc)
                 raw = self._request_with_retries(url, feed, slug, timeout, extra_headers)
             except RobotsRefused:
                 # A refused redirect hop: never served from the archive.
@@ -700,20 +1392,30 @@ class HttpClient:
         state = self._host_state(host)
         return max(self.throttle, state.min_interval or 0.0)
 
-    def _throttle(self, state):
+    def _throttle(self, state, host=None):
         """Ensure at least `throttle` seconds (or the host's own floor) since
-        this host's last request."""
+        this host's last request -- this process's, and since 14 November
+        2026 any job's on the Mini (shared_gap)."""
+        _release_store_writes()      # before the wait, not only before the send
         with state.lock:
             now = self._clock()
+            gap = max(self.throttle, state.min_interval or 0.0)
             if state.last_request_at is not None:
                 elapsed = now - state.last_request_at
-                wait = max(self.throttle, state.min_interval or 0.0) - elapsed
+                wait = gap - elapsed
                 if wait > 0:
                     self._sleep(wait)
+                    now = self._clock()
+            if host:
+                if shared_gap(host, gap, sleep=self._sleep):
                     now = self._clock()
             state.last_request_at = now
 
     def _request_with_retries(self, url, feed, slug, timeout, extra_headers=None):
+        return self._guarded(url, feed, slug, lambda: self._retry_ladder(
+            url, feed, slug, timeout, extra_headers))
+
+    def _retry_ladder(self, url, feed, slug, timeout, extra_headers=None):
         attempts = 0
         last_error = None
         # 1 initial attempt + up to max_retries further attempts.
@@ -731,6 +1433,12 @@ class HttpClient:
                     # (Retry-After in seconds, capped), never less than the
                     # backoff (16 October 2026, abgeordnetenwatch's condition).
                     wait_at_least = _retry_after_seconds(exc.headers)
+                    pacing = self.__dict__.get("pacing")
+                    if pacing is not None and pacing.active:
+                        # The history backfill: once, after a long wait.
+                        if attempts >= 2:
+                            raise FetchError(url, feed, slug, attempts, exc)
+                        wait_at_least = max(wait_at_least, PACE_429_WAIT_S)
                 self.last_headers = dict(exc.headers.items()) if exc.headers else {}
                 if exc.code not in _RETRYABLE_STATUS:
                     raise FetchError(url, feed, slug, attempts, exc)
@@ -864,6 +1572,22 @@ class HttpClient:
         directory = os.path.join(self.raw_dir, date)
         os.makedirs(directory, exist_ok=True)
         path = os.path.join(directory, "{feed}_{slug}.json.gz".format(feed=feed, slug=slugify(slug)))
-        with gzip.open(path, "wb") as handle:
+        # Same content, same bytes (13 November 2026): gzip.open stamped the
+        # write time into every header, so re-reading a page already archived
+        # that day changed the file though nothing in it had, and
+        # tools/raw_state.py then re-sent the whole day folder (about 185 MB)
+        # instead of an add-on part: 39 of 51 pushes, 14 GB in two days. Now
+        # the header carries no time or name, and a reply identical to the
+        # archived one leaves the file untouched.
+        if os.path.exists(path):
+            try:
+                with gzip.open(path, "rb") as handle:
+                    if handle.read() == raw:
+                        return path
+            except (OSError, EOFError):
+                pass                            # a damaged copy: write it again
+        tmp = path + ".tmp"
+        with open(tmp, "wb") as out, gzip.GzipFile(filename="", mode="wb", fileobj=out, mtime=0) as handle:
             handle.write(raw)
+        os.replace(tmp, path)
         return path

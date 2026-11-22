@@ -33,15 +33,15 @@ Life
 
 ### 🔒 Background / Context
 
-What: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković. Who: [CAMPAIGNER: who brought it]. The decision lies with the Hrvatski sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković. Who: [CAMPAIGNER: who brought it]. The decision lies with the Hrvatski sabor. Where it stands: not yet debated (last recorded event: 2026-10-31). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković (11/214)
 - Who: [CAMPAIGNER: who brought it]; Hrvatski sabor
-- Stage: ? (2026-10-17)
+- Stage: not yet debated (2026-10-31)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 117, SDP 48, NZ 32, Možemo! 14, Most 14, Socijaldemokrati 11, DP 7, SDSS 6, Hrvatski suverenisti 5, Domovinski pokret 5, HSLS 4, IDS 4, Centar 3, DOMINO 3, HSS 3, HDS 3, NPS 2, GLAS 2, Drito 2, HNS 2, Fokus 2, HSU 1, stranka Nezavisni 1, DO i SIP 1, HPN 1, Blok 1, NL 1, Reformisti 1, SsIP 1, RF 1, HRB 1, OIP 1, PH 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,13 +90,13 @@ All members of the Hrvatski sabor (zastupnici).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
+1. **Vote arithmetic:** seats in the Sabor: HDZ 117, SDP 48, NZ 32, Možemo! 14, Most 14, Socijaldemokrati 11, DP 7, SDSS 6, Hrvatski suverenisti 5, Domovinski pokret 5, HSLS 4, IDS 4, Centar 3, DOMINO 3, HSS 3, HDS 3, NPS 2, GLAS 2, Drito 2, HNS 2, Fokus 2, HSU 1, stranka Nezavisni 1, DO i SIP 1, HPN 1, Blok 1, NL 1, Reformisti 1, SsIP 1, RF 1, HRB 1, OIP 1, PH 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-17: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagat..., stage '?'.
+2026-10-31: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagat..., stage 'not yet debated'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -127,7 +127,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### 🔒 Which sources do you want to include? Please provide the titles plus URLs:
 
-- PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i D... [Hrvatski sabor]: https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-medicinski-pomognutoj-oplodnji-prvo?t=161363&tid=214623
+- PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i D... [Hrvatski sabor]: https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-medicinski-pomognutoj-oplodnji-prvo?t=162747&tid=214852
 - [CAMPAIGNER: a news report, in the list's language]
 - [CAMPAIGNER: the study or report behind the strongest argument]
 
@@ -160,10 +160,10 @@ Left blank at build time (rulebook cell 35).
 ## Builder tab
 
 - Tier: B (open parliamentary data, the HR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
-- Subject: WATCHED `11/214`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-medicinski-pomognutoj-oplodnji-prvo?t=161363&tid=214623, areas 10 (surrogacy and embryology).
+- Subject: WATCHED `11/214`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-medicinski-pomognutoj-oplodnji-prvo?t=162747&tid=214852, areas 10 (surrogacy and embryology).
 - Watchlist note: Amendment to the Medically Assisted Reproduction Act (Zakon o medicinski pomognutoj oplodnji), Mrak-Taritas and Oreskovic.
-- Store takeaway: On the agenda of session 12, not yet debated; on 5 sessions' agendas of this Sabor so far.
-- Key dates: introduced 2026-10-17; last recorded event 2026-10-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Put on the agenda of session 13
+- Key dates: introduced 2026-10-31; last recorded event 2026-10-31; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `11/214`. Add a `bill_directions` line (direction with/against, why) to config/hr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hr --confirm-direction 11/214 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -174,3 +174,8 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-07 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

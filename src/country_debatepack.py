@@ -9,7 +9,11 @@ briefs, campaign targets: only once 5CA exists for a country". The 5CA layer
 is merged (src/country5ca.py), so this generalises the Westminster and
 German packs (src/debatepack.py, src/de_debatepack.py) to every new country
 with a store, for a debate that is COMING UP or has just happened. A manual
-command, like the UK and German ones: no scheduled job.
+command, like the UK and German ones; since 21 October 2026 each country's
+weekly also makes one for every big debate of the coming fortnight through
+src/country_packs_auto.py (tools/country_debate_packs.py), which adds an
+English staff summary beside it. Canada, the US, Ireland, Australia, the EU
+and Germany joined on that day (OWN below).
 
 WHAT A PACK HOLDS (data/packs/<cc>-<date>-<slug>/):
 
@@ -83,7 +87,16 @@ PROFILES = os.path.join(ROOT, "profiles")
 
 EDITIONS = ("es", "it", "fr", "nl", "be", "at", "ch", "pl", "pt", "hr", "sk", "hu", "br", "ar", "mx")
 LATAM = ("co", "cl", "pe", "ec", "bo", "uy", "gt", "pa", "hn", "sv", "do")
-COUNTRIES = EDITIONS + LATAM
+# The editions their own monitors render (Canada, the US, Ireland, Australia,
+# the EU) and Germany (21 October 2026, parity package 3): their items come
+# through the reader adapters in src/editions/ (country_edition.gather) and
+# their agenda through the shared country_agenda table, as the fifteen's do.
+# Their member-level votes live in their own tables and 5CA tools, which no
+# country5ca Spec reads, so their packs carry the item, the agenda slot and
+# the recorded votes as the edition states them (OWN_VOTES below), and point
+# to the 5CA sheets and profiles for each member's record.
+OWN = ("ca", "us", "ie", "au", "eu", "de")
+COUNTRIES = EDITIONS + LATAM + OWN
 HIDDEN_AREAS = (11,)             # migration: matched but never shown, as everywhere
 DECISIVE = ("final", "reject", "inverted")
 LOOKBACK_DAYS = 365
@@ -214,7 +227,10 @@ def from_item(it):
                      it.get("areas"), it.get("tier"), it.get("watched"),
                      it.get("watch_key") or (it["key"] if it.get("watched") else None),
                      it.get("refs") or [], it.get("url"), it.get("group"),
-                     it.get("group_title"), it.get("kind"))
+                     it.get("group_title"), it.get("kind"),
+                     extra={"takeaway": clean(it.get("takeaway")) or None,
+                            "status": clean(it.get("status")) or None,
+                            "lines": [clean(x) for x in (it.get("lines") or []) if clean(x)][:2]})
 
 
 def from_agenda(cc, p):
@@ -320,11 +336,22 @@ def subject_title(cands):
     for kind in TITLE_ORDER:
         for c in cands:
             if c.get("kind") == kind and c["title"]:
-                return c["title"]
+                return agenda_title(c) if kind == "agenda" else c["title"]
     for c in cands:
         if c.get("group_title"):
             return c["group_title"]
     return cands[0]["title"] if cands else ""
+
+
+def agenda_title(c):
+    """An agenda point's title, with its detail when the title is only a
+    heading ("Regeling van de werkzaamheden:", Belgium's order of business,
+    whose detail names the bill: 21 October 2026)."""
+    title = c["title"]
+    detail = clean(((c.get("extra") or {}).get("agenda") or {}).get("detail"))
+    if title.endswith(":") and detail:
+        return "{0} {1}".format(title, clip(detail, 200))
+    return title
 
 
 def find_subjects(conn, cc, date, find=None, item=None, since=None, config_dir=None):
@@ -536,15 +563,27 @@ def placements(conn, cc, areas, config_dir=None, today=None):
     entries = c5.load(cc, config_dir)[0]
     confirmed = [e for e in entries.values() if r5.status(e) == "confirmed"
                  and set(e.get("areas") or []) & set(areas)]
-    if not confirmed:
+    # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. With no
+    # confirmed reading, the automatic verdicts still place (at + or - only,
+    # marked [AUTOMATIC]); the count returned stays the CONFIRMED one.
+    automatic = {}
+    try:
+        from src import vote_verdicts as vv
+        automatic = vv.automatic(conn, cc, config_dir)
+    except Exception:                                   # noqa: BLE001 - the pack stands without
+        automatic = {}
+    if not confirmed and not automatic:
         return {}, 0
     out = {}
-    for sheet in c5.publishable_sheets(conn, cc, config_dir, today, entries):
+    for sheet in c5.publishable_sheets(conn, cc, config_dir, today, entries, automatic):
         if sheet["area"] not in areas or not sheet["rows"]:
             continue
         for row in sheet["rows"]:
             if row.get("column") and row["column"] != "0":
-                derived = " [DERIVED]" if "[DERIVED]" in (row.get("decision_maker") or "") else ""
+                dm = row.get("decision_maker") or ""
+                derived = " [DERIVED]" if "[DERIVED]" in dm else ""
+                if "[AUTOMATIC]" in dm:
+                    derived += " [AUTOMATIC, not signed off]"
                 out.setdefault(str(row["person_id"]), []).append(
                     "{0}: {1}{2}".format(sheet["area"], row["column"], derived))
     return out, len(confirmed)
@@ -659,6 +698,9 @@ def assemble(conn, cc, date, subject, chamber=None, speakers=(), config_dir=None
             slot.append(c["extra"]["agenda"])
     slot.sort(key=lambda p: (str(p.get("date") or ""), str(p.get("time") or "")))
     pack["agenda"] = slot
+    # A country with no country5ca Spec: the recorded votes on the subject as
+    # its edition states them (title, result and tally in the takeaway).
+    pack["own_votes"] = [] if cc in c5.SPECS else own_votes(subject)
     # Members.
     recs, positions = ({}, {})
     if cc in c5.SPECS:
@@ -689,8 +731,23 @@ def assemble(conn, cc, date, subject, chamber=None, speakers=(), config_dir=None
     return pack
 
 
+def own_votes(subject):
+    """The subject's recorded votes from the edition's own items, newest
+    first, one per key: {key, date, title, takeaway, url}."""
+    seen, out = set(), []
+    for c in subject["cands"]:
+        if c.get("kind") != "vote" or c["key"] in seen:
+            continue
+        seen.add(c["key"])
+        out.append({"key": c["key"], "date": c["date"], "title": c["title"],
+                    "takeaway": (c.get("extra") or {}).get("takeaway"),
+                    "lines": (c.get("extra") or {}).get("lines") or [], "url": c.get("url")})
+    out.sort(key=lambda v: (v["date"] or "", v["key"]), reverse=True)
+    return out
+
+
 # Countries whose committee attendance is collected (src/attendance.py FETCHERS).
-ATTENDANCE_COUNTRIES = ("br", "fr", "cl", "nl", "co")
+ATTENDANCE_COUNTRIES = ("br", "fr", "cl", "nl", "co", "ca")
 # Countries whose packs show the plenary roll beside the speakers and the
 # members to watch (Portugal, whose votes are by group). Chile and Colombia
 # have a plenary roll too; their packs are left as they were.
@@ -827,6 +884,21 @@ def render_pack(pack, sample=False, folder=None):
     out.append("")
 
     if not pack["member_votes"]:
+        if cc in OWN:
+            out += ["## " + T("section_bill_votes"), ""]
+            for v in pack.get("own_votes") or []:
+                line = "- {0}: *{1}*".format(v["date"] or "?", clip(v["title"], 160))
+                if v.get("takeaway") and clean(v["takeaway"]) != clean(v["title"]):
+                    line += ". {0}".format(clip(v["takeaway"], 240))
+                for extra in v.get("lines") or []:
+                    line += "; {0}".format(clip(extra, 200))
+                if v.get("url"):
+                    line += " {0}".format(v["url"])
+                out.append(line)
+            if not pack.get("own_votes"):
+                out.append(T("bill_votes_none"))
+            out += ["", T("own_member_votes", cc=cc), ""]
+            return "\n".join(out).rstrip() + "\n"
         out += [T("no_member_votes"), ""]
         return "\n".join(out).rstrip() + "\n"
 
@@ -878,6 +950,12 @@ def render_pack(pack, sample=False, folder=None):
     if not pack["confirmed"]:
         out += [T("place_awaiting"), ""]
     out += [T("place_note", cc=cc, n=pack["confirmed"]), ""]
+    if pack.get("placements") and any("[AUTOMATIC" in p for ps in pack["placements"].values()
+                                      for p in ps):
+        # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'.
+        out += ["AUTOMATIC VERDICT, NOT SIGNED OFF: placements marked [AUTOMATIC] come from the "
+                "Mac Mini's automatic verdicts on our settled positions (src/vote_verdicts.py), at "
+                "+ or - only; a signed reading always wins.", ""]
 
     # Likely speakers.
     out += ["## " + T("section_speakers"), ""]
@@ -1126,6 +1204,10 @@ def write_pack(pack, folder=None, sample=False, root=None):
                 "hr": "Croatian", "sk": "Slovak", "hu": "Hungarian"}.get(pack["lang"], pack["lang"])
     placement = ("{0} confirmed reading(s) on this topic; columns come from those only.".format(
         pack["confirmed"]) if pack["confirmed"] else
+        # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'.
+        "none confirmed on this topic; members are placed only by AUTOMATIC verdicts from our "
+        "settled positions, not signed off, at + or - only, marked [AUTOMATIC] (sign-off in "
+        "config/{0}_stance.yaml).".format(pack["cc"]) if pack.get("placements") else
         "none confirmed on this topic, so nobody is placed (awaiting sign-off in "
         "config/{0}_stance.yaml).".format(pack["cc"]))
     files = {
@@ -1153,6 +1235,7 @@ def write_pack(pack, folder=None, sample=False, root=None):
              "bill_votes": [d["key"] for d in pack["bill_votes"]],
              "decisive": [d["key"] for d in pack["decisive"]],
              "topic_votes": [d["key"] for d in pack["topic_votes"]],
+             "own_votes": [v["key"] for v in pack.get("own_votes") or []],
              "agenda": [p.get("item_id") or p.get("title") for p in pack["agenda"]],
              "agenda_state": pack["agenda_state"], "confirmed_readings": pack["confirmed"],
              "members": len(pack["members"]), "watch": [r["member_id"] for r in pack["watch"]],

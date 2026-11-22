@@ -1,18 +1,19 @@
 # Juan Fuenzalida Cobo
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `D-1031`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (75)
+## Votes on our ground (78)
 
-Recorded positions (75): “En Contra” 56, “Afirmativo” 10, “No Vota” 9.
-By area (every vote): gender medicine and children: “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 5, “No Vota” 5, “En Contra” 2; parental rights and education: “En Contra” 53, “Afirmativo” 2, “No Vota” 1; free speech and civil liberties: “No Vota” 1; marriage and family: “No Vota” 3, “En Contra” 1; prostitution and trafficking: “Afirmativo” 3.
+Recorded positions (78): “En Contra” 57, “Afirmativo” 10, “No Vota” 10, “Abstención” 1.
+By area (every vote): gender medicine and children: “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 5, “No Vota” 5, “En Contra” 2; parental rights and education: “En Contra” 53, “Afirmativo” 2, “No Vota” 1; free speech and civil liberties: “Abstención” 1, “No Vota” 1; religious freedom: “En Contra” 1, “No Vota” 1; marriage and family: “No Vota” 3, “En Contra” 1; prostitution and trafficking: “Afirmativo” 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,7 +40,7 @@ The latest 20:
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

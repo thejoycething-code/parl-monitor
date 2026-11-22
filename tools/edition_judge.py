@@ -16,10 +16,14 @@ claude.ai account, scores on the plan allowance. No API key, no spend.
 ONE TOOL FOR EVERY EDITION, keyed by country code, not sixteen copies.
 --queue-out writes the pending items of all of them to one file in
 src/session_queue.py's format, in priority order across countries: watched
-items first, then tier 1, then tier 2, newest first within each. An item is
+items first, then tier 1, then tier 2, newest first within each (a forward
+row, an agenda point or deadline still ahead, nearest first), and since 21
+October 2026 taken in turn by country inside each band, so one country's
+backlog cannot spend the week's cap (fair, below). An item is
 pending when it is on our ground in its edition's current window (the latest
 edition's window and anything since, for a weekly or fortnightly edition;
-the last 31 days for Latam), not muted or filtered by the noise rules (the
+the last 31 days for Latam, plus its countdown's rows ahead,
+src/latam_countdown.py), not muted or filtered by the noise rules (the
 edition would not show it), and not scored. A vote group (one bill's
 amendments and its final vote) is offered once. Each item carries its frame:
 the country and chamber, the kind, the title in the source's language
@@ -33,7 +37,8 @@ model 'claude-code-session' (src/edition_judge.py). Neither flag needs
 ANTHROPIC_API_KEY or spends anything.
 
 --rerender rewrites, in place, the latest edition (of the last cadence) of
-each country with an item scored (or a vote meaning written) today, and the
+each country with an item scored (or a vote meaning or a why-line written)
+today, and the
 Latam edition when it is under a week old. With --dm, ONE short DM to Chris alone, and only when the
 scores changed what leads an edition already sent ("Leading:"); otherwise
 nothing is sent. jobs/editions-session-judge.sh runs the three steps weekly.
@@ -101,6 +106,18 @@ def edition_since(country, today, directory=None):
     return (t - datetime.timedelta(days=days)).isoformat()
 
 
+def monitor_since(country, today, directory=None):
+    """The start (exclusive) of an own-monitor edition's window (Canada's
+    tools/ca_monitor.py reads the seven days before its date): the latest
+    edition's within one cadence of today, so the edition just sent and the
+    days since are both read; else one cadence before today."""
+    days = country.cadence_days
+    t = datetime.date.fromisoformat(today)
+    eds = [d for d in ce.editions(country.cc, directory) if d <= today]
+    base = eds[-1] if eds and (t - datetime.date.fromisoformat(eds[-1])).days <= days else today
+    return (datetime.date.fromisoformat(base) - datetime.timedelta(days=days)).isoformat()
+
+
 def _frame(cc):
     if cc in ej.EDITION_CCS + ej.FORWARD_CCS:
         c = ce.adapter(cc)
@@ -112,12 +129,17 @@ def _frame(cc):
 def country_items(conn, cc, today, config_dir=None, directory=None):
     """The items an edition would show for cc, annotated with any scores."""
     if cc in ej.FORWARD_CCS:
-        # Only the countdown's forward rows (src/country_countdown.forward_items):
-        # the edition's other items are scored in their own tables.
+        # The countdown's forward rows (src/country_countdown.forward_items);
+        # the edition's other items are scored in their own tables, except
+        # what the adapter's judge_items adds (Canada, 22 October 2026).
         country = ce.adapter(cc)
         wl = ce.watchlist_of(country, config_dir)
         got = [it for it in country_countdown.forward_items(conn, country, today, wl)
                if not it.get("standing")]
+        if country.judge_items:
+            # 22 October 2026: Canada's divisions, bills, debates and written
+            # questions (src/editions/ca.judge_items), in the edition's window.
+            got += country.judge_items(conn, monitor_since(country, today, directory), today, wl)
         kept, _ = ce.noise_for(country).split(got, config_dir)
         items = ej.annotate(conn, kept)
         return [it for it in items if not (it.get("judge") == 0 and not it["watched"])]
@@ -144,17 +166,61 @@ def country_items(conn, cc, today, config_dir=None, directory=None):
         return [it for it in items if not (it.get("judge") == 0 and not it["watched"])]
     since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=LATAM_DAYS)).isoformat()
     # ledger=None: the alert ledger's moves are watched items, scored as they come.
-    return latam.country_items(conn, cc, since, today, None, config_dir)
+    got = latam.country_items(conn, cc, since, today, None, config_dir)
+    # 21 October 2026: the Latam countdown's forward rows (src/latam_countdown.py:
+    # Honduras's scheduled sessions, consultation and petition closing dates),
+    # so a row the judge scores 3 can be a big date. One the judge read under
+    # another kind (a consultation scored as a petition) carries that score.
+    if cc in latam.COLLECTED:
+        from src import latam_countdown
+        got += latam_countdown.scored_items(conn, cc, today, config_dir)[0]
+    return got
 
 
-def priority(it):
-    return (not it["watched"], TIER_RANK.get(it["tier"], 2), latam._neg(it["date"]),
-            ej.item_id(it))
+def band(it):
+    """The judge's bands: watched, then tier 1, then the rest."""
+    return (not it["watched"], TIER_RANK.get(it["tier"], 2))
+
+
+def when_key(it, today):
+    """Within a band: a forward row (an agenda point, a deadline, dated today
+    or later) nearest first, since it is the row that leaves the countdown
+    soonest; then what has happened, newest first."""
+    d = it.get("date") or ""
+    if it.get("kind") == "agenda" and d >= today:
+        return (0, d)
+    return (1, latam._neg(d))
+
+
+def priority(it, today=None):
+    today = today or "9999-12-31"
+    return band(it) + when_key(it, today) + (ej.item_id(it),)
+
+
+def fair(items, today):
+    """The queue in the judge's order, taken in turn by country inside each
+    band (21 October 2026). The weekly cap (SESSION_JUDGE_MAX, 100) was spent
+    in country order of size: on 18 October the Netherlands' 69 pending
+    agenda points and Switzerland's cantonal rows took most of it, and Spain,
+    Italy, France, Germany, Canada, Ireland and the US had forward rows that
+    were never read, so they could show no big date (a row the judge has not
+    read is never one, src/country_countdown.mark_big). Now each country's
+    best unread item comes before any country's second: band first (watched,
+    tier 1, the rest), then the round, then the row's own order."""
+    ordered = sorted(items, key=lambda it: priority(it, today))
+    turn, keyed = {}, []
+    for i, it in enumerate(ordered):
+        k = (it["cc"],) + band(it)
+        n = turn.get(k, 0)
+        turn[k] = n + 1
+        keyed.append((band(it), n, i, it))
+    return [x[3] for x in sorted(keyed, key=lambda x: x[:3])]
 
 
 def pending(conn, today, config_dir=None, directory=None, ccs=None):
-    """Unscored items across every edition, in the judge's order; a vote
-    group once (its first item), an id once."""
+    """Unscored items across every edition, in the judge's order (fair:
+    every country's best item before any country's second, inside each
+    band); a vote group once (its first item), an id once."""
     out, seen, groups = [], set(), set()
     for cc in ccs or (ej.EDITION_CCS + ej.FORWARD_CCS + ej.LATAM_CCS):
         conn.row_factory = sqlite3.Row
@@ -162,9 +228,8 @@ def pending(conn, today, config_dir=None, directory=None, ccs=None):
             if it.get("judge") is not None:
                 continue
             out.append(it)
-    out.sort(key=priority)
     kept = []
-    for it in out:
+    for it in fair(out, today):
         iid = ej.item_id(it)
         g = (it["cc"], it.get("group")) if it.get("group") else None
         if iid in seen or (g and g in groups):
@@ -301,8 +366,11 @@ def rerender(conn, today, ccs=None, directory=None, config_dir=None, log=print):
     if ccs is None:
         # Additive, 11 October 2026: a country whose vote meanings the session
         # judge wrote today is rewritten too (src/vote_meanings.py).
-        from src import vote_meanings
-        ccs = scored_on(conn, today) | vote_meanings.judged_on(conn, today)
+        from src import country_whylines, vote_meanings
+        # And (19 October 2026) one whose why-lines it wrote today
+        # (src/country_whylines.py).
+        ccs = scored_on(conn, today) | vote_meanings.judged_on(conn, today) | \
+            country_whylines.written_on(conn, today)
     else:
         ccs = set(ccs)
     changed = []
@@ -404,10 +472,17 @@ def main(argv=None):
                    help="rewrite this week's editions of the countries scored today")
     ap.add_argument("--dm", action="store_true",
                     help="with --rerender: one DM to Chris when the lead of an edition changed")
+    q.add_argument("--scored-today", metavar="CC",
+                   help="exit 0 when the session judge scored an item of CC on --date, else 1 "
+                        "(the Sunday job rewrites Canada's own edition on it)")
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))
     conn.row_factory = sqlite3.Row
     today = args.date
+    if args.scored_today:
+        hit = args.scored_today in scored_on(conn, today)
+        conn.close()
+        return 0 if hit else 1
     if args.queue_out:
         queue_out(conn, args.queue_out, today, args.limit)
         return 0

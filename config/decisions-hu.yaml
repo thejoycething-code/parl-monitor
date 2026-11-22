@@ -1,0 +1,267 @@
+# DRAFT for Chris's review, 23 October 2026 — nothing here is confirmed
+#
+# Decisions the HUNGARY monitor is waiting on, and the ones Chris has
+# already made.
+#
+# Drafted by Claude from the record for Chris to confirm, correct or strike,
+# entry by entry. Same machinery as config/decisions-ca.yaml (src/decisions.py),
+# and the same keys, plus the draft keys below. Nothing is decided here that
+# the record does not show Chris deciding: a decided entry quotes his words
+# and date where the record has them, and says so where it has none. No
+# decide-by dates are set, because the record sets none.
+#
+#   draft: true    the whole file is a draft: the country home labels its
+#                  Decisions card as a draft, and an edition's Decisions
+#                  block leaves draft entries out (src/decisions.py)
+#   options        the choices, for an open entry
+#   recommended    Claude's recommended option
+#   reason         one line on why
+#   source         where the question (or Chris's answer) is in the record
+#
+# When Chris answers: set status/decided_on/outcome per entry; once every
+# entry is settled, replace this header with a dated sign-off line and remove
+# `draft: true`. The review checklist is docs/decisions-review-2026-10-23.md.
+draft: true
+drafted: 2026-10-23
+decisions:
+
+  # ======================================================================
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
+  # ======================================================================
+
+  - id: edition-readers
+    decision: "Does a Hungarian campaigner or channel get the Hungarian edition, or does it stay a DM to Chris alone?"
+    about: "Országgyűlés Monitor"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
+    options:
+      - "stay a DM to Chris alone"
+      - "add a named campaigner"
+      - "post to a channel"
+    recommended: "stay a DM to Chris alone"
+    reason: "the same default Chris set for Canada on 22 October (\"keep editions DM only\"); nothing in the record asks for more"
+    source: "docs/hungary-scope.md:12 (\"delivered to Christopher alone (Slack DM)\"); Chris, 22 October 2026, for Canada: \"keep editions DM only\" (config/decisions-ca.yaml, edition-readers)"
+
+  - id: rainbow-symbol-ban
+    decision: "Is passing T/294 (the ban on symbols referring to sexual and gender orientations) with us, as Claude drafted, so its votes can be scored?"
+    about: "T/294"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "with us" on the decisions page, 28 October 2026.
+    options:
+      - "with us"
+      - "against us"
+      - "out of play"
+    recommended: "with us"
+    reason: "it is the only Hungarian bill line still `status: draft`; Chris has signed the others"
+    source: "config/hu_stance.yaml:48-53"
+
+  - id: amendments-reread
+    decision: "Are the Hungarian amendment votes on T/122 and T/123 re-read now that the W-API serves the amendment PDFs?"
+    about: "módosító"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "re-read through src/amendtext_hu.py" on the
+      decisions page, 28 October 2026.
+    options:
+      - "re-read through src/amendtext_hu.py"
+      - "leave them unscored"
+    recommended: "re-read them"
+    reason: "the old blocker (the bot check) went when the access code arrived on 20 October"
+    source: "docs/country-parity-handover.md:205-207; config/hu_stance.yaml:181-335"
+
+  - id: interpellation-replies
+    decision: "Which side is ours on the votes accepting ministers' replies to interpellations on sex education and parents' rights (1 June) and same-sex marriage (8 June)?"
+    about: "interpelláció"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "read each and write yea/nay" on the decisions page,
+      28 October 2026.
+    options:
+      - "read each and write yea/nay"
+      - "mark them not placeable"
+    recommended: "read each"
+    reason: "HU5 counts interpellation votes, and both are on our ground"
+    source: "config/hu_stance.yaml:83, 98"
+
+  - id: watchlist-review
+    decision: "Is the Hungarian watchlist (T/51, T/324, T/123, T/122, T/294, T/573, T/48, H/179) accepted as seeded (Hungary was not in the 10 October approvals)?"
+    about: "T/573"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-10
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept as seeded" on the decisions page, 28 October
+      2026.
+    options:
+      - "accept as seeded"
+      - "amend it"
+      - "a Hungarian campaigner reviews it"
+    recommended: "accept as seeded"
+    reason: "every entry is a bill Chris has already given a side or that is on our ground"
+    source: "docs/country-decisions-2026-10-10.md:82; config/watchlist-hu.yaml:1-2"
+
+  - id: referendum-permission
+    decision: "Does Chris send the drafted email asking the Nemzeti Választási Iroda to let us read referendum initiatives on valasztas.hu (robots.txt Disallow: /)?"
+    about: "népszavazás"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-21
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send the draft" on the decisions page, 28 October
+      2026.
+    options:
+      - "send the draft"
+      - "leave the gap"
+    recommended: "send the draft"
+    reason: "it is written, and the W-API precedent worked"
+    source: "docs/hungary-scope.md:707, 712 (\"draft below, not sent\")"
+
+  - id: token-env-export
+    decision: "Is the lasting fix for the W-API access code not being exported applied on the Mini (`export` in ~/runner/env, or `set -a` in tools/mini_run.sh)?"
+    about: "W-API"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-21
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "export it in ~/runner/env" on the decisions page,
+      28 October 2026.
+    options:
+      - "export it in ~/runner/env"
+      - "set -a in mini_run.sh"
+      - "keep the hu-weekly workaround"
+    recommended: "export it in ~/runner/env"
+    reason: "smallest change, and it touches no shared script"
+    source: "docs/hungary-scope.md:730"
+
+  - id: taxonomy-native-read
+    decision: "Who reads the Hungarian term list as a native speaker, using the review pack of 20 October?"
+    about: "gyermekvédelm"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
+    options:
+      - "send the review pack to the country's campaign lead"
+      - "Chris reads it himself"
+      - "leave it approved as drafted (X4) without a native read"
+    recommended: "send the review pack to the country's campaign lead"
+    reason: "the pack is already written; X4 approved the list without a native read and only a native reader catches wrong-side terms"
+    source: "docs/hungary-scope.md:425-426; docs/taxonomy-review/hu.md:22; docs/taxonomy-review/index.md:3 (note: 13 October \"no outreach to country teams\", docs/country-parity-handover.md:253, so sending is Chris's call)"
+
+  # ======================================================================
+  # DECIDED BY CHRIS (from the record)
+  # ======================================================================
+
+  - id: sovereignty-office
+    decision: "Which side is abolishing the Sovereignty Protection Office (T/123)?"
+    about: "T/123"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-12
+    status: decided
+    decided_on: 2026-10-12
+    outcome: "\"Hungary, abolishing the Sovereignty Protection Office (T/123): with.\""
+    source: "docs/country-decisions-2026-10-12.md:27; config/hu_stance.yaml:56-63"
+
+  - id: hate-ads-law
+    decision: "Which side is T/122?"
+    about: "T/122"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Against us."
+    source: "docs/country-decisions-2026-10-11.md:27; config/hu_stance.yaml:37-45; PR #122"
+
+  - id: wapi-access
+    decision: "Does CitizenGO register for the Parliament's W-API?"
+    about: "Parliament API"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "Yes (HU1, HU2, 10 October): requested 9 October; the Mini's address exempted 14 October; access code issued 20 October and held on the Mini."
+    source: "docs/hungary-scope.md:676; docs/country-parity-handover.md:1196; PR #282"
+
+  - id: karzat-and-rules
+    decision: "Which Hungarian sources and rules are used?"
+    about: "karzat"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-09
+    status: decided
+    decided_on: 2026-10-10
+    outcome: "karzat CC BY data with attribution (HU7); terms (HU3); constitutional amendments always triaged (HU4); interpellation votes count (HU5)."
+    source: "docs/country-decisions-2026-10-10.md:77-78, 103-105"
+
+  - id: earlier-terms
+    decision: "Are earlier-term mandates filled?"
+    about: "earlier term"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-20
+    status: decided
+    decided_on: 2026-10-20
+    outcome: "\"Build the kepviselo earlier-terms mandate fill\"."
+    source: "docs/hungary-scope.md:687; PR #288"
+
+  - id: 5ca-canvases
+    decision: "Are new 5CA canvases (sheets) sent to Chris for this edition?"
+    about: "5CA canvas"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-23
+    status: decided
+    decided_on: 2026-10-23
+    outcome: "No new canvas unless asked: \"Don't send me 5CA canvasses unless requested or built elsewhere.\" (Chris, 23 October 2026). A new canvas needs --create, run by hand."
+    source: "PR #391 (commit a07d9e261)"
+
+  - id: stance-signer
+    decision: "Who signs this edition's 5CA readings?"
+    about: "signed reading"
+    owner: Christopher
+    decide_by: null
+    opened: 2026-10-11
+    status: decided
+    decided_on: 2026-10-11
+    outcome: "Chris, as for every country: \"Me for all, for now.\" Country reviewers amend."
+    source: "docs/country-decisions-2026-10-11.md:9; config/stance_signers.yaml"

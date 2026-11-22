@@ -1,0 +1,107 @@
+{
+ "https://N": {
+  "first": "2026-11-17",
+  "last": "2026-11-17",
+  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
+ "https://bip.sejmik.kielce.pl": {
+  "first": "2026-11-15",
+  "last": "2026-11-22",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://bip.warmia.mazury.pl": {
+  "first": "2026-11-15",
+  "last": "2026-11-22",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ "https://brasilparticipativo.presidencia.gov.br": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1082)>"
+ },
+ "https://dadosabertos.almg.gov.br": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://data.niassembly.gov.uk": {
+  "first": "2026-11-15",
+  "last": "2026-11-22",
+  "reason": "502"
+ },
+ "https://dziennik.lodzkie.eu": {
+  "first": "2026-11-15",
+  "last": "2026-11-22",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ "https://dzienniki.luw.pl": {
+  "first": "2026-11-15",
+  "last": "2026-11-22",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ "https://edziennik.malopolska.uw.gov.pl": {
+  "first": "2026-11-15",
+  "last": "2026-11-22",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ "https://legislacion.congresoedomex.gob.mx": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://sapl.al.ma.leg.br": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://sapl.al.to.leg.br": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ "https://service.salzburg.gv.at": {
+  "first": "2026-11-14",
+  "last": "2026-11-21",
+  "reason": "503"
+ },
+ "https://sistemas.asamblea.gob.pa": {
+  "first": "2026-10-12",
+  "last": "2026-11-21",
+  "reason": "500"
+ },
+ "https://sjconsulta.csjn.gov.ar": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "503"
+ },
+ "https://votaciones.hcdn.gob.ar": {
+  "first": "2026-11-14",
+  "last": "2026-11-21",
+  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
+ },
+ "https://www.almg.gov.br": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://www.consiglio.regione.lazio.it": {
+  "first": "2026-11-14",
+  "last": "2026-11-21",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ "https://www.cortsvalencianes.es": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://www.hcdn.gob.ar": {
+  "first": "2026-11-14",
+  "last": "2026-11-21",
+  "reason": "The read operation timed out"
+ },
+ "https://www.juventudeinfancia.gob.es": {
+  "first": "2026-11-21",
+  "last": "2026-11-21",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
+ }
+}

@@ -101,7 +101,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, us_store  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
 FEED = "us-rollcalls"
@@ -368,6 +368,8 @@ def pull_rolls(conn, client, today, congress=None, tax=None, wl=None,
                 # year rather than skip: the next run resumes from this roll.
                 _gap(conn, today, "{0} roll {1}: {2}".format(year, roll, exc))
                 log("  [gap] {0} roll {1}: {2}".format(year, roll, str(exc)[:70]))
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                conn.commit()
                 gaps += 1
                 break
             d = parse_roll(raw)
@@ -553,8 +555,20 @@ def resolve_senators(d, lis_map):
     return [p["lis_id"] for p in unknown]
 
 
+def drop_record_copy(conn, key):
+    """Remove a vote stored from a fallback (the Congressional Record, 'crec';
+    watch.vote, 'watchvote'), and its positions, before senate.gov's own file
+    is stored in its place: store_division's upsert keeps an old row's
+    question and description."""
+    if conn.execute("SELECT 1 FROM us_divisions WHERE division_key=? "
+                    "AND record_source IS NOT NULL",
+                    (key,)).fetchone():
+        conn.execute("DELETE FROM us_votes WHERE division_key=?", (key,))
+        conn.execute("DELETE FROM us_divisions WHERE division_key=?", (key,))
+
+
 def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
-                log=print, limit=None, budget=None):
+                log=print, limit=None, budget=None, sleep=None):
     """Every Senate vote of the Congress not yet stored. Returns (stored, ours, gaps)."""
     # The Congress sitting on the RUN date, not at import: see us_store.congress_on.
     congress = congress if congress is not None else us_store.congress_on(today)
@@ -566,19 +580,26 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
     for session, year in enumerate(congress_years(congress), start=1):
         if year > this_year:
             continue
+        # The menu is the Senate step's door: asked up to three times, 20 s
+        # then 60 s apart, when refused (24 October 2026: Chris, "add the retry").
         try:
-            numbers = parse_senate_menu(client.get_bytes(
+            numbers = parse_senate_menu(retry_refused(client, lambda: client.get_bytes(
                 SENATE_MENU.format(congress, session), FEED,
-                "senate-menu-{0}-{1}".format(congress, session), archive=False))
+                "senate-menu-{0}-{1}".format(congress, session), archive=False),
+                "Senate menu {0}-{1}".format(congress, session), sleep=sleep, log=log))
         except FetchError as exc:
             _gap(conn, today, "senate menu {0}-{1}: {2}".format(congress, session, exc))
+            conn.commit()
             log("  [gap] Senate menu {0}-{1}: {2} (senate.gov refuses some networks; "
                 "it answers CI)".format(congress, session, str(exc)[:60]))
             gaps += 1
             continue
+        # A vote read from a fallback (tools/us_senate_record.py: the
+        # Congressional Record, 'crec', or watch.vote, 'watchvote') is not
+        # held: senate.gov's own file replaces it.
         have = {r for (r,) in conn.execute(
-            "SELECT roll FROM us_divisions WHERE chamber='senate' AND congress=? AND session=?",
-            (congress, session))}
+            "SELECT roll FROM us_divisions WHERE chamber='senate' AND congress=? AND session=? "
+            "AND record_source IS NULL", (congress, session))}
         for n in sorted(n for n in numbers if n not in have):
             if limit is not None and stored >= limit:
                 log("  fetch cap ({0}) reached; the rest lands on the next run "
@@ -597,6 +618,7 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 why = "not a vote file"
             if d is None:
                 _gap(conn, today, "senate {0}-{1} vote {2}: {3}".format(congress, session, n, why))
+                conn.commit()
                 gaps += 1
                 continue
             if not d["legis_num"]:
@@ -606,6 +628,7 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 _gap(conn, today, "senate {0}-{1} vote {2}: no Bioguide for {3}".format(
                     congress, session, n, ", ".join(unknown)))
                 gaps += 1
+            drop_record_copy(conn, division_key(d))
             _key, areas = store_division(conn, d, tax, wl, today)
             conn.commit()
             stored += 1
@@ -680,7 +703,25 @@ def fill_amendments(conn, client, today, key, tax=None, wl=None, log=print, budg
             record = (_cg(client, CG_AMENDMENT.format(congress, atype.lower(), anum),
                           "cg-amendment-{0}-{1}".format(atype, anum), key).get("amendment") or {}
                       if atype and anum else {})
-        except (FetchError, ValueError, AttributeError) as exc:
+        except FetchError as exc:
+            if getattr(exc.cause, "code", None) == 404 and "/house-vote/" in str(exc.url):
+                # Congress.gov holds no such House vote: its house-vote
+                # records do not reach back to the older Congresses (the
+                # 111th answers 404, the 118th 200; probed 18 November 2026).
+                # Asking again never helps, and a gap here failed the whole
+                # congress-111 backfill period and held up every Senate year
+                # behind it. Checked, no text: the vote keeps its bill's areas.
+                conn.execute("UPDATE us_divisions SET amendment_checked=? WHERE division_key=?",
+                             (today, dkey))
+                conn.commit()
+                log("  {0} amendment: not in Congress.gov (404); left to its bill".format(dkey))
+                continue
+            # Not marked checked: asked again next run.
+            _gap(conn, today, "{0} amendment: {1}".format(dkey, str(exc)[:120]))
+            log("  [gap] {0} amendment: {1}".format(dkey, str(exc)[:70]))
+            gaps += 1
+            continue
+        except (ValueError, AttributeError) as exc:
             # Not marked checked: asked again next run.
             _gap(conn, today, "{0} amendment: {1}".format(dkey, str(exc)[:120]))
             log("  [gap] {0} amendment: {1}".format(dkey, str(exc)[:70]))

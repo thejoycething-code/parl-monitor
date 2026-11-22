@@ -8,9 +8,13 @@
 #     nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #     >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
-#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns (required)
+#     PROVINCES       space-separated: ab sk bc mb on nb nl qc ns yt nt nu pe (required)
 #     SINCE           votes backfill from this date (default 2010-01-01)
 #     SPEECHES_SINCE  Hansard SPEECHES from this date instead of votes
+#     REFRESH=1       PROVINCES mode only (11 November 2026): re-read days
+#                     already read cleanly (--refresh), for a reader fix that
+#                     finds what an earlier read missed (Nunavut's recorded
+#                     votes, PR #602). Narrow it with SINCE or SPEECHES_SINCE.
 #     MINUTES         one clock shared by the provinces (default 280; no cap
 #                     here, but give mini_run.sh a JOB_TIMEOUT above it)
 #     ONE_OFF         a named one-off instead of PROVINCES (13 October 2026):
@@ -35,9 +39,55 @@
 #                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #                         >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
+#                       on-untrusted  Ontario's untrusted divisions re-read (10
+#                                November 2026): every sitting day since 2025
+#                                with a division whose positions failed the
+#                                tally check (positions_ok=0, not "totals
+#                                only", which no re-read can fix) is collected
+#                                again with --refresh, one day at a time, as
+#                                on-closure does; then Ontario's 5CA sheets.
+#                                For the days read before the division-header
+#                                fix of 8 November 2026 (#570).
+#                       cd ~ && ONE_OFF=on-untrusted MINUTES=45 JOB_TIMEOUT=3600 \
+#                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
+#                       untrusted  every untrusted division in PROVINCES re-read
+#                                (10 November 2026, after PR #592's reviewed
+#                                facts and reader fixes): each sitting day with a
+#                                division whose positions failed the tally check
+#                                (not "totals only") is collected again with
+#                                --refresh, as on-untrusted does for Ontario;
+#                                then the provinces' 5CA sheets.
+#                       cd ~ && ONE_OFF=untrusted PROVINCES="qc yt sk ns nl ab" MINUTES=120 \
+#                         JOB_TIMEOUT=8400 nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
+#                       on-v128  taxonomy v1.28: the Ontario Hansard day of 9 March
+#                                2020 re-read, so the GO Transit speech's tags are
+#                                re-derived; then Ontario's 5CA sheets.
+#                       cd ~ && ONE_OFF=on-v128 MINUTES=20 JOB_TIMEOUT=2400 \
+#                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
+#                       nb-library  New Brunswick Hansard 2009-2016 from the
+#                                Legislative Library's emailed PDFs (16 November
+#                                2026), read from NB_LIBRARY_DIR (default
+#                                ~/runner/nb-library-hansard, on the SSD; never
+#                                data/raw, which keeps 30 days). Days read cleanly
+#                                are skipped, so drop new PDFs in and run again.
+#                                Then New Brunswick's 5CA sheets.
+#                       cd ~ && ONE_OFF=nb-library MINUTES=60 JOB_TIMEOUT=4800 \
+#                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
 # A day or session read badly stays owed and is read again by the next run.
 # Runs under the Mini's lock, so it queues behind (and holds up) the
 # scheduled jobs: start long ones when the calendar is quiet.
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weekly's: a backfill must not make a dead
@@ -45,8 +95,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|on-closure) ;;
-  *) echo "ONE_OFF must be nb-56-4 or on-closure, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted or on-v128, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -57,6 +107,17 @@ fi
 python3 tools/raw_state.py --pull || exit 1
 
 rc=0
+# A reader that stored what it could and recorded gaps exits 3 (12 November
+# 2026, Chris: "Fix 2"): the gaps stay in the gaps table and in this log, and
+# the run still publishes, but it is not a failure. Until then every such
+# run exited 1 after a good publish, sent a failure DM and counted as failed
+# on the health DM (18 of 63 failed Mini runs, 5-12 November). Any other
+# non-zero exit is still a failure.
+gaps=0
+step() {
+  "$@"
+  case $? in 0) ;; 3) gaps=1 ;; *) rc=1 ;; esac
+}
 if [ "${ONE_OFF:-}" = "nb-56-4" ]; then
   # New Brunswick 56-4 (docs/mac-mini.md, "New Brunswick 56-4"). Sittings
   # already read cleanly are skipped; the roster comes from
@@ -64,72 +125,127 @@ if [ "${ONE_OFF:-}" = "nb-56-4" ]; then
   # is checked against the store (all 11 must be there).
   [ "$MINUTES" -ge 30 ] || { echo "ONE_OFF=nb-56-4 needs MINUTES of at least 30"; exit 2; }
   echo "one-off nb-56-4: ${MINUTES} minutes of clock"
-  python3 tools/prov_collect.py --prov nb --session 56-4 --since 2009-11-17 --until 2010-04-16 \
-    --budget-seconds $(( MINUTES * 60 - 900 )) || rc=1
-  python3 tools/prov_speeches.py --prov nb --session 61-2 --since 2026-05-28 --until 2026-05-28 \
-    --budget-seconds 300 || rc=1
-  python3 tools/prov_collect.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
-    --no-bills --budget-seconds 300 || rc=1
-  python3 tools/prov_speeches.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
-    --budget-seconds 300 || rc=1
-  python3 tools/prov_speeches.py --prov mb --session 43-1 --since 2024-05-10 --until 2024-05-10 \
-    --budget-seconds 300 || rc=1
+  step python3 tools/prov_collect.py --prov nb --session 56-4 --since 2009-11-17 --until 2010-04-16 \
+    --budget-seconds $(( MINUTES * 60 - 900 ))
+  step python3 tools/prov_speeches.py --prov nb --session 61-2 --since 2026-05-28 --until 2026-05-28 \
+    --budget-seconds 300
+  step python3 tools/prov_collect.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
+    --no-bills --budget-seconds 300
+  step python3 tools/prov_speeches.py --prov nl --session 50-1 --since 2022-10-03 --until 2022-10-03 \
+    --budget-seconds 300
+  step python3 tools/prov_speeches.py --prov mb --session 43-1 --since 2024-05-10 --until 2024-05-10 \
+    --budget-seconds 300
   set -- nb nl mb
-elif [ "${ONE_OFF:-}" = "on-closure" ]; then
-  # The days come from the store BEFORE the re-read, when a closure's question
-  # still carries its "Motion for closure on" line. A day not reached within
-  # the clock stays as it was; running this again reads every day again.
-  DAYS=$(python3 - <<'PY'
+elif [ "${ONE_OFF:-}" = "nb-library" ]; then
+  # New Brunswick 2009-2016 from the Library's PDFs (tools/nb_library_hansard.py).
+  NB_LIBRARY_DIR="${NB_LIBRARY_DIR:-$HOME/runner/nb-library-hansard}"
+  [ -d "$NB_LIBRARY_DIR" ] || { echo "no folder of Library PDFs at $NB_LIBRARY_DIR"; exit 2; }
+  [ "$MINUTES" -ge 20 ] || { echo "ONE_OFF=nb-library needs MINUTES of at least 20"; exit 2; }
+  echo "one-off nb-library: $(ls "$NB_LIBRARY_DIR"/*.pdf 2>/dev/null | wc -l | tr -d ' ') PDF(s) in $NB_LIBRARY_DIR, ${MINUTES} minutes of clock"
+  step python3 tools/nb_library_hansard.py --dir "$NB_LIBRARY_DIR" --budget-seconds $(( MINUTES * 60 - 600 ))
+  set -- nb
+elif [ "${ONE_OFF:-}" = "on-v128" ]; then
+  # Taxonomy v1.28 (19 October 2026): "forced conversion*" is vetoed by
+  # parking, so Catherine Fife's GO Transit speech of 9 March 2020 leaves
+  # freedom of religion. Re-reading the day re-tags its speeches; then
+  # Ontario's 5CA sheets.
+  echo "one-off on-v128: Ontario Hansard of 9 March 2020 re-read"
+  step python3 tools/prov_speeches.py --prov on --session 42-1 --since 2020-03-09 --until 2020-03-09 \
+    --refresh --budget-seconds 600
+  set -- on
+elif [ "${ONE_OFF:-}" = "on-closure" ] || [ "${ONE_OFF:-}" = "on-untrusted" ] || [ "${ONE_OFF:-}" = "untrusted" ]; then
+  if [ "${ONE_OFF}" = "untrusted" ]; then
+    [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=untrusted needs PROVINCES"; exit 2; }
+  else
+    PROVINCES=on
+  fi
+  # The days come from the store BEFORE the re-read: on-closure, while a
+  # closure's question still carries its "Motion for closure on" line;
+  # on-untrusted, while the division is still positions_ok=0. A day not
+  # reached within the clock stays as it was; running this again reads every
+  # day still listed.
+  DAYS=$(ONE_OFF="$ONE_OFF" PROVINCES="$PROVINCES" python3 - <<'PY'
+import os
 import sqlite3
 db = sqlite3.connect("data/parl-monitor.db")
-for s, d in db.execute("select distinct legislature || '-' || session, date from prov_divisions "
-                       "where prov = 'on' and kind = 'recorded' and question like '%Motion for closure on%' "
-                       "order by date"):
-    print(s, d)
+provs = os.environ.get("PROVINCES", "on").split()
+if os.environ["ONE_OFF"] == "on-closure":
+    where = "kind = 'recorded' and question like '%Motion for closure on%'"
+else:
+    # A "totals only" division (a dilatory motion: no names printed
+    # anywhere) is untrusted by design; re-reading it changes nothing.
+    # An asterisked division (one member's vote unknown, trusted for the
+    # printed names) is still owed: a re-read may settle the missing name.
+    where = ("((positions_ok = 0 and coalesce(tally_note, '') not like 'totals only%') "
+             "or (positions_ok = 1 and tally_note like '*%'))")
+    if os.environ["ONE_OFF"] == "on-untrusted":
+        where += " and date >= '2025-01-01'"
+marks = ",".join("?" * len(provs))
+for p, s, d in db.execute("select distinct prov, legislature || '-' || session, date from prov_divisions "
+                          "where prov in (" + marks + ") and " + where + " order by prov, date", provs):
+    print(p, s, d)
 PY
-) || { echo "could not list the closure days"; exit 1; }
+) || { echo "could not list the ${ONE_OFF} days"; exit 1; }
   n=$(printf "%s\n" "$DAYS" | grep -c .)
-  echo "one-off on-closure: $n day(s), ${MINUTES} minutes of clock"
-  [ "$n" -gt 0 ] || { echo "no closure days in the store"; exit 1; }
+  echo "one-off ${ONE_OFF}: $n day(s), ${MINUTES} minutes of clock"
+  [ "$n" -gt 0 ] || { echo "no ${ONE_OFF} days in the store"; exit 1; }
   done_n=0
-  while read -r sess day; do
+  while read -r prov sess day; do
     [ -n "$day" ] || continue
     if [ "$SECONDS" -ge $(( MINUTES * 60 - 600 )) ]; then
-      echo "clock spent: $done_n of $n day(s) re-read; run again for the rest"; rc=1; break
+      echo "clock spent: $done_n of $n day(s) re-read; run again for the rest"; gaps=1; break
     fi
-    python3 tools/prov_collect.py --prov on --session "$sess" --since "$day" --until "$day" \
-      --refresh --no-bills --budget-seconds 300 || rc=1
+    if python3 tools/mini_yield.py; then
+      echo "yielded the lock: $done_n of $n day(s) re-read; the rest on the next run"; gaps=1; break
+    fi
+    # Quebec's and Nova Scotia's rosters (1,083 member pages; profiles at a
+    # 10-second crawl-delay) spend the whole 300 seconds before the day is
+    # reached (10 November 2026: 21 days, records_read=0). Their members are
+    # in the store already, so a re-read skips them.
+    case "$prov" in qc|ns) roster_flag=--no-roster ;; *) roster_flag= ;; esac
+    step python3 tools/prov_collect.py --prov "$prov" --session "$sess" --since "$day" --until "$day" \
+      --refresh --no-bills $roster_flag --budget-seconds 300
     done_n=$(( done_n + 1 ))
   done <<< "$DAYS"
-  echo "on-closure: $done_n of $n day(s) re-read"
-  set -- on
+  echo "${ONE_OFF}: $done_n of $n day(s) re-read"
+  set -- $PROVINCES
 else
 set -- $PROVINCES
 PER=$(( MINUTES * 60 / $# ))
+case "${REFRESH:-}" in "") refresh_flag= ;; 1) refresh_flag=--refresh; echo "REFRESH=1: days read before are read again" ;;
+  *) echo "REFRESH must be 1 or unset, not '${REFRESH}'"; exit 2 ;; esac
 if [ -n "${SPEECHES_SINCE:-}" ]; then
   [[ "$SPEECHES_SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SPEECHES_SINCE must be YYYY-MM-DD"; exit 2; }
   echo "speeches backfill: $# province(s) from $SPEECHES_SINCE, ${PER}s of clock each"
   for p in "$@"; do
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc)"; rc=1; continue ;; esac
-    python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" --budget-seconds "$PER" || rc=1
+    if python3 tools/mini_yield.py; then echo "yielded the lock before $p; the rest on the next run"; gaps=1; break; fi
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu|pe) ;; *) echo "$p has no Hansard reader (ab sk bc mb on nb nl qc ns yt nt nu pe)"; rc=1; continue ;; esac
+    step python3 tools/prov_speeches.py --prov "$p" --all-sessions --since "$SPEECHES_SINCE" $refresh_flag --budget-seconds "$PER"
   done
 else
   SINCE="${SINCE:-2010-01-01}"
   [[ "$SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "SINCE must be YYYY-MM-DD"; exit 2; }
   echo "backfill: $# province(s) from $SINCE, ${PER}s of clock each"
   for p in "$@"; do
-    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns)"; rc=1; continue ;; esac
-    python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" --budget-seconds "$PER" || rc=1
+    if python3 tools/mini_yield.py; then echo "yielded the lock before $p; the rest on the next run"; gaps=1; break; fi
+    case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|nt|nu|pe) ;; *) echo "$p is not a built province (ab sk bc mb on nb nl qc ns yt nt nu pe)"; rc=1; continue ;; esac
+    step python3 tools/prov_collect.py --prov "$p" --all-sessions --since "$SINCE" $refresh_flag --budget-seconds "$PER"
   done
 fi
 fi
 # The 5CA sheets of the backfilled provinces, as the workflow does.
+# Not the Northwest Territories or Nunavut (13 November 2026): consensus
+# legislatures have no 5CA (evidence lists only), and prov_5ca.py exits 1 for
+# them, which failed every backfill that read nt or nu after a good publish.
 for p in "$@"; do
-  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns) ;; *) continue ;; esac
+  case "$p" in ab|sk|bc|mb|on|nb|nl|qc|ns|yt|pe) ;; *) continue ;; esac
   python3 tools/prov_5ca.py --prov "$p" --all || rc=1
 done
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
+if [ "$gaps" -eq 1 ]; then
+  echo "  [gap] gaps were recorded (gaps table, lines above); a day read badly stays owed for the next run. Not a failure."
+fi
 exit $rc

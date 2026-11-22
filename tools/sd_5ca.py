@@ -33,6 +33,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, intel, stance
+from src import readings5ca as r5
 
 STANCE_PATH = os.path.join(ROOT, "config", "sd_stance.yaml")
 HEADER = ["Decision-Maker", "++", "+", "0", "-", "--", "Target (Y/N)",
@@ -107,16 +108,46 @@ def vote_stance(entry, result):
     return None, None
 
 
+# AUTOMATIC VERDICTS (23 October 2026: Chris, 'Just go for the Mac Mini
+# suggestions'): "I can't score hundreds, even thousands, of votes. We can
+# always amend logic in the future." A recorded vote on a division with NO
+# signed placing entry (none, or `draft: true`) takes the Mac Mini judge's
+# automatic verdict (src/vote_verdicts.py, via src/readings5ca), scored +1 / -1
+# only, weighted under every signed act, every line saying AUTOMATIC and a row
+# it decides marked [AUTOMATIC]. A confirmed entry, including a values-less NOT
+# PLACEABLE one, always wins: it still places nobody.
+def _unsigned_status(entry):
+    if not entry:
+        return "none"
+    return "draft" if entry.get("draft") else "confirmed"
+
+
+def auto_stance(entry, verdict, lobby):
+    """(+/-1, why) for one lobby ('yea' | 'nay') from an automatic verdict,
+    or (None, None) when a signed entry decides the division or none exists."""
+    return r5.automatic_value(entry, verdict, lobby, _unsigned_status)
+
+
+SD_KIND_WEIGHT = {"vote": 5, r5.AUTO_KIND: r5.AUTO_WEIGHT}
+
+
 def place(scored):
+    """[(stance, date, line, kind)]: most directional, then a signed vote over
+    an automatic one, then recency; a conflict is flagged, never averaged."""
     real = [s for s in scored if s[0] is not None]
     if not real:
         return "0", False, None
-    best = max(real, key=lambda s: (abs(s[0] or 0), s[1] or ""))
+    best = max(real, key=lambda s: (abs(s[0] or 0),
+                                    SD_KIND_WEIGHT.get(s[3] if len(s) > 3 else "vote", 0),
+                                    s[1] or ""))
     signs = {(1 if s[0] > 0 else -1) for s in real if s[0]}
-    return stance.stance_to_column(best[0]), len(signs) > 1, best
+    # A mixed voting record is + or -, or 0 when evenly split (stance.place_mixed).
+    column, best, _note = stance.place_mixed(stance.stance_to_column(best[0]), best, real)
+    return column, len(signs) > 1, best
 
 
-def build_rows(conn, area, entries):
+def build_rows(conn, area, entries, automatic=None):
+    automatic = automatic or {}
     members = {}
     for r in conn.execute(
             "SELECT person_id, name, party, post FROM sd_members WHERE "
@@ -150,10 +181,15 @@ def build_rows(conn, area, entries):
         label = "{0} VOTE {1}: {2}".format(
             v["dated"] or "?", (v["vote"] or "?").upper(),
             (v["title"] or "")[:56])
+        kind = "vote"
+        if s is None:
+            s, why = auto_stance(entry, automatic.get(str(v["key"])),
+                                 {"For": "yea", "Against": "nay"}.get(v["vote"]))
+            kind = r5.AUTO_KIND
         if s is not None:
-            rec["scored"].append((s, v["dated"] or "", label))
+            rec["scored"].append((s, v["dated"] or "", label, kind))
             rec["lines"].append("{0} [{1:+d}: {2}]".format(
-                label, s, " ".join((why or "").split())[:110]))
+                label, s, " ".join((why or "").split())[:110 if kind == "vote" else 240]))
         elif v["vote"] in ("Abstain", "DidNotVote"):
             rec["lines"].append(label + " [absence/abstention -- not placed]")
         elif entry and entry.get("draft"):
@@ -196,9 +232,17 @@ def build_rows(conn, area, entries):
         rec = per[key]
         column, conflict, decided = place(rec["scored"])
         comments = list(reversed(sorted(rec["lines"])))
+        # ++ is a champion (Chris, 14 November 2026; stance.champion_cap).
+        column, champ = stance.champion_cap(column, rec["scored"])
+        champ = champ or stance.opponent_tag(column, rec["scored"])
         if conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both "
                                "sides -- read the acts, not the column")
+        if champ:
+            comments.insert(0, champ)
+        shift = stance.shift_note(stance._votes_of(rec["scored"]))
+        if shift:
+            comments.insert(0, shift)
         if decided:
             based = stance.based_on("vote", decided[1] or today)
             confidence = "strong (recorded vote, human-confirmed meaning line)"
@@ -217,6 +261,7 @@ def build_rows(conn, area, entries):
             "n_events": len(rec["lines"]),
             "based_on": based, "confidence": confidence,
             "comments": comments})
+        r5.mark_automatic(rows[-1], decided, today)
     order = {c: i for i, c in enumerate(stance.COLUMNS)}
     rows.sort(key=lambda r: (order[r["column"]], -r["n_events"],
                              r["decision_maker"]))
@@ -244,7 +289,8 @@ def main():
     names = intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
     entries = load_stance()
     drafts = sum(1 for e in entries.values() if e.get("draft"))
-    rows, former, unknown = build_rows(conn, area, entries)
+    automatic = r5.automatic_verdicts(conn, "sd")   # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'
+    rows, former, unknown = build_rows(conn, area, entries, automatic)
 
     label = names.get(area, "area-{0}".format(area))
     slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
@@ -275,6 +321,9 @@ def main():
           .format(label, len(rows), with_evidence, placed, path))
     print("  " + "  ".join("{0} x{1}".format(c, tally[c])
                            for c in stance.COLUMNS))
+    print("  {0} automatic verdict(s) from our settled positions (src/vote_verdicts.py) "
+          "place at + or - only, never ++ or --; {1} row(s) [AUTOMATIC].".format(
+              len(automatic), sum(1 for r in rows if r.get("automatic"))))
     if former:
         print("  {0} voter(s) are former Members, excluded by design (the "
               "sheet rates sitting Members only)".format(len(former)))

@@ -16,6 +16,18 @@ edition leads with what happened in the week and says so plainly when
 Congress did not sit -- the first edition fell in the election recess, with
 no House vote since 16 September -- rather than padding the top with old news.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout). render_edition is now src/monitor_countdown.assemble over
+render_classic: the sitting-days line (the shared agenda, plus the House's
+weekly floor list from us_schedule_weeks), big dates, This week and Further
+afield (country_agenda from src/agendas/us.py: committee meetings and the
+Senate's next sitting; the floor list's bills as "Week of" rows and Federal
+Register comment periods as GOVT rows, src/editions/us.py), then Reference
+(the bills board, Top lines, Dates that matter, the recorded votes, the
+bills, floor debate, executive actions, the Supreme Court, the states,
+Coverage). "Coming up" is dropped: the tables replace it. A rewrite from a
+store with an older agenda run keeps the edition on disk.
+
 NO VERDICTS. A vote carries its result, its tally and its party split, and
 never "a win" or "a defeat". The direction of a division is a signed human
 judgement here as everywhere in this repo (the Lords inversion): a question's
@@ -61,6 +73,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, us_states_store, us_store  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
@@ -396,7 +409,14 @@ def coming_up(conn, today):
     last_ours = len(scheduled_rows(conn, "s.chamber='house' AND s.kind='floor' AND "
                                          "s.status='listed' AND s.week_of=?",
                                    (last_list[0],))) if last_list else 0
-    return {"first": lo, "last": hi, "weeks": weeks, "floor": floor,
+    try:
+        clerk = conn.execute("SELECT note FROM us_schedule_weeks WHERE chamber='house' AND source='clerk' "
+                             "AND week_of >= ? ORDER BY last_seen DESC, week_of LIMIT 1",
+                             (weeks[0],)).fetchone()
+    except sqlite3.Error:
+        clerk = None
+    return {"clerk": clerk[0] if clerk else None,
+            "first": lo, "last": hi, "weeks": weeks, "floor": floor,
             "house_cmte": week_status(conn, "house", "committees", weeks),
             "senate_floor": week_status(conn, "senate", "floor", weeks),
             "senate_cmte": week_status(conn, "senate", "committees", weeks),
@@ -423,11 +443,24 @@ def sitting_note(note):
         return oneline(note)
 
 
+def floor_when(r):
+    """'Monday 14 September' when the Majority Leader's schedule dates the item
+    ('from Tuesday 15 September, with the balance of the week' when it says
+    so), else 'week of 14 September' (tools/us_schedule.py, 20 October 2026)."""
+    keys = r.keys() if hasattr(r, "keys") else []
+    if r["date"]:
+        note = (r["day_note"] if "day_note" in keys else None) or ""
+        if "BALANCE OF THE WEEK" in note.upper():
+            return "from {0}, with the balance of the week".format(long_date(r["date"]))
+        return long_date(r["date"])
+    return "week of {0}".format(long_date(r["week_of"], weekday=False))
+
+
 def floor_line(r, names):
     label = bill_label(r["bill_key"])
-    return "- {0} [{1}]({2}) {3}: week of {4}, {5}. *Areas: {6}.*{7}".format(
+    return "- {0} [{1}]({2}) {3}: {4}, {5}. *Areas: {6}.*{7}".format(
         score_mark(r["triage_score"]), label, bill_url(r["bill_key"]),
-        clip(r["bill_title"] or r["text"], 90), long_date(r["week_of"], weekday=False),
+        clip(r["bill_title"] or r["text"], 90), floor_when(r),
         CATEGORY_LABEL.get(r["category"], r["category"] or "listed"), _sched_areas(r, names),
         " [Text]({0})".format(r["doc_url"]) if r["doc_url"] else "")
 
@@ -456,8 +489,10 @@ def render_coming_up(conn, today, names):
     out = ["{0}: {1} to {2}".format(head, long_date(c["first"], weekday=False),
                                     long_date(c["last"], weekday=False)), "",
            "*What is scheduled on our ground. The House floor list is the Majority Leader's "
-           "for the week and never says which day a bill comes up; committee meetings carry "
+           "for the week; his weekly schedule gives the day where it names one (often only "
+           "Monday, then \"Tuesday and the balance of the week\"). Committee meetings carry "
            "their date. A meeting can be postponed or cancelled after this was read.*", ""]
+    clerk = c.get("clerk")
     # House floor
     if _house_out(c):
         last = c["last_list"]
@@ -466,7 +501,8 @@ def render_coming_up(conn, today, names):
                                     " Its last list, for the week of {0}, held {1} item(s), "
                                     "{2} on our ground.".format(
                                         long_date(last[0], weekday=False), last[1] or 0,
-                                        c["last_ours"]) if last else ""))
+                                        c["last_ours"]) if last else "") +
+                   (" The Clerk records its next sitting: {0}.".format(sitting_note(clerk)) if clerk else ""))
     else:
         listed = [w for w in c["weeks"] if c["floor"].get(w, ("",))[0] == "listed"]
         counts = "; ".join("week of {0}: {1} item(s)".format(long_date(w, weekday=False),
@@ -908,10 +944,29 @@ def states_week(conn, since, today):
                  (since, since))
     out = []
     for r in rows:
+        # Off our ground once narrowed (a v1.32 guard, a migration-only
+        # match): the store keeps the bill, the edition does not print it.
+        if not visible(r["areas"]):
+            continue
         ev = state_event(r, since, today)
         if ev:
             out.append((r, ev))
     return out
+
+
+def state_salience(items):
+    """Sort key for a state's place in the section (Chris, 28 October 2026:
+    "by salience", live fights first). A state ranks by its strongest bill:
+    one the judge did not discard (unscored counts as kept), then the
+    furthest step it took (signed, vetoed, passed, introduced), then the
+    judge's score, then tier 1; then by how many kept bills moved."""
+    def weight(r, ev):
+        score = r["triage_score"]
+        step = 2 if ev[0] == 3 else ev[0]   # either chamber's passage is one step
+        return (score != 0, -step, score if score is not None else 1, r["tier"] == 1)
+    kept = sum(r["triage_score"] != 0 for r, _ in items)
+    best = max(weight(r, ev) for r, ev in items)
+    return tuple(-int(x) for x in best) + (-kept,)
 
 
 def other_sources(conn, since, today):
@@ -947,7 +1002,9 @@ def states_section(conn, since, today, names):
                    for s, n in sorted(others.items()))))
     out = ["## The states", "",
            "*The fifty state legislatures, through Open States: bills on our ground that were "
-           "signed, vetoed, passed a chamber or were introduced this week, by state. Matched on "
+           "signed, vetoed, passed a chamber or were introduced this week, by state, the live "
+           "fights first: a state ranks by its strongest bill (the furthest step, then the "
+           "judge's score). Matched on "
            "the title, the state's subject terms and its abstract, where the state gives them "
            "(many give neither).{0}*".format(via), ""]
     if not read and not others:
@@ -962,7 +1019,8 @@ def states_section(conn, since, today, names):
     out.append("**{0} signed into law, {1} passed a chamber, {2} introduced**, in {3} "
                "state(s).".format(signed, passed, new, len(by_state)))
     out.append("")
-    for st in sorted(by_state, key=lambda s: us_states_store.STATES.get(s, s)):
+    for st in sorted(by_state, key=lambda s: state_salience(by_state[s]) + (
+            us_states_store.STATES.get(s, s),)):
         out += ["### {0}".format(us_states_store.STATES.get(st, st.upper())), ""]
         # Furthest step first; then the judge's score, then tier 1 before
         # tier 2 (a 'kinship care' match is tier 2 and usually noise).
@@ -1003,7 +1061,9 @@ def states_tops(conn, since, today):
         len(laws), ", ".join(sorted({r["state"].upper() for r, _ in laws})))]
 
 
-def render_edition(conn, today):
+def render_classic(conn, today):
+    """The edition as it was before the countdown layout (19 October 2026);
+    render_edition re-assembles it."""
     conn.row_factory = sqlite3.Row
     names = area_names()
     _FLOOR_COUNTS.clear()
@@ -1142,6 +1202,7 @@ def render_edition(conn, today):
     # Coverage
     n = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731
     out += ["", "## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "us"),
             "- **Collected:** {0} bills and resolutions ({1} on our ground), {2} House and "
             "{3} Senate roll calls, every member's position on each, every cosponsorship. "
             "Last pull: {4}.".format(
@@ -1206,6 +1267,129 @@ def render_edition(conn, today):
     return "\n".join(out)
 
 
+REFERENCE_ORDER = ("Top lines", "Dates that matter", "Recorded votes", "Bills that moved", "New bills",
+                   "Live beyond committee", "Most-backed", "Enacted", "Floor debate", "Executive actions",
+                   "Supreme Court", "The states")
+DROPPED = ("Coming up",)
+
+
+def house_floor_line(conn, today):
+    """The House's floor list for the weeks of This week, from us_schedule_weeks:
+    the list is by week, so this says whether one was posted, not which day."""
+    from src import country_countdown as ccd
+    first, we = ccd.windows(today)[0], ccd.windows(today)[1]
+    weeks, d = [], first - datetime.timedelta(days=first.weekday())
+    while d <= we:
+        weeks.append(d.isoformat())
+        d += datetime.timedelta(days=7)
+    try:
+        got = week_status(conn, "house", "floor", weeks)
+    except sqlite3.Error:
+        return None
+    bits = []
+    for w in weeks:
+        if w not in got:
+            continue
+        status, items, _note = got[w]
+        label = long_date(w, weekday=False)
+        if status == "listed":
+            bits.append("floor list for the week of {0} ({1} item(s))".format(label, items or 0))
+        elif status == "none":
+            bits.append("no floor list for the week of {0} (not sitting)".format(label))
+    return "House floor: " + "; ".join(bits) if bits else None
+
+
+_SENATE_NOTE = re.compile(r"^(\d{4}-\d{2}-\d{2}):\s*(.+)$")
+
+
+def senate_floor_line(conn, today, line=None):
+    """The Senate's part of the sitting-days line (21 October 2026, UK-parity
+    package 7), when the shared agenda gave none: the shared line names a
+    chamber only from its plenary points, and the Senate's floor schedule
+    names one session at a time (its next convening, us_schedule_weeks source
+    'floor'). So this says what that schedule last said: the session this
+    week, or that none ahead is announced and when it last met. Read only
+    from what tools/us_schedule.py stored; nothing guessed."""
+    from src import country_countdown as ccd
+    if line and "Senate" in line:
+        return None
+    ws, we = (d.isoformat() for d in ccd.windows(today)[:2])
+    try:
+        rows = conn.execute("SELECT note FROM us_schedule_weeks WHERE chamber='senate' AND "
+                            "source='floor' AND status='listed' ORDER BY week_of").fetchall()
+    except sqlite3.Error:
+        return None
+    dates = sorted({m.group(1): m.group(2) for m in (_SENATE_NOTE.match(r[0] or "") for r in rows)
+                    if m}.items())
+    if not dates:
+        return None
+    week = [(d, t) for d, t in dates if ws <= d <= we]
+    if week:
+        return "Senate floor: {0}".format("; ".join(
+            "{0}: {1}".format(long_date(d, weekday=True), t) for d, t in week))
+    ahead = [d for d, _t in dates if d > we]
+    if ahead:
+        return "Senate floor: next session {0}".format(long_date(ahead[0], weekday=True))
+    last, text = dates[-1]
+    return "Senate floor: no further session announced (last on the floor schedule {0}: {1})".format(
+        long_date(last, weekday=True), text)
+
+
+def senate_missing(conn, today):
+    try:
+        c = coming_up(conn, today)
+    except sqlite3.Error:
+        return []
+    if c and _senate_refused(c):
+        return ["the Senate (senate.gov refused the machine that read the schedule; its GitHub half "
+                "fills it)"]
+    return []
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import us as us_edition
+    cdn = mc.build(conn, us_edition.COUNTRY, today, extra_missing=senate_missing(conn, today))
+    conn.row_factory = sqlite3.Row
+    line = house_floor_line(conn, today)
+    senate = senate_floor_line(conn, today, cdn["line"])
+    cdn["extra_sitting"] = [x for x in (line, senate) if x]
+    return cdn
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT above)."""
+    from src import monitor_countdown as mc
+    from src.agendas import us as us_agenda
+    from src.editions import us as us_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    notes = mc.notes(conn, us_edition.COUNTRY, today, cdn, us_agenda.SOURCE)
+    classic = render_classic(conn, today)
+    return mc.assemble(classic, cdn, today, us_edition.COUNTRY, reference_order=REFERENCE_ORDER,
+                       dropped=DROPPED, note_lines=notes, extra_sitting=cdn["extra_sitting"],
+                       extra=secondary_leg_blocks(conn, today))
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    parity for the leaders): the rules on our ground in sec_leg
+    (src/secondary_leg_sources/us.py: Federal Register proposed and final
+    rules, Congressional Review Act resolutions) that moved in the edition's
+    week, then those still live (a comment period running, or a step in the
+    last secondary_leg.LIVE_DAYS), each with its procedure and its status read
+    from its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si. Its deadlines stay rows of the tables. Nothing on
+    our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    try:
+        return (ccd.secondary_leg_block(conn, ["us"], since, today),)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
+
+
 def dm_summary(conn, today, path=None):
     """The week in one Slack message, to Christopher alone."""
     conn.row_factory = sqlite3.Row
@@ -1227,9 +1411,16 @@ def dm_summary(conn, today, path=None):
                      "Senate {1}.".format(last_vote(conn, "house") or "?",
                                           last_vote(conn, "senate") or "?"))
     lines.append("{0} bill(s) moved, {1} new.".format(len(moved), len(new)))
-    ahead = coming_up_dm(conn, today)
+    ahead = coming_up_dm(conn, today)       # the schedule's own line (recess, the House out)
     if ahead:
         lines.append(ahead)
+    try:                                    # the countdown's lines (19 October 2026)
+        from src import monitor_countdown as mc
+        cdn = countdown(conn, today)
+        lines += mc.dm_lines(cdn, today, cdn["extra_sitting"])
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
+    conn.row_factory = sqlite3.Row
     lines += [t.replace("**", "*") for t in floor_tops(conn, since, today)]
     lines += [t.replace("**", "*") for t in executive_court_tops(conn, since, today)]
     sweek = states_week(conn, since, today)
@@ -1282,9 +1473,9 @@ def main():
         print(text)
         return 0
     if args.edition:
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(text + "\n")
-        print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
+        from src import monitor_countdown as mc
+        if mc.write_guarded(conn, "us", path, text):
+            print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
                                                      text.count("\n") + 1))
     if args.dm:
         from src import publish

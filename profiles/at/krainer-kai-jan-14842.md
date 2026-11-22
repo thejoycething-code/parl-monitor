@@ -1,6 +1,6 @@
 # Krainer Kai Jan
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9 Wien (W)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (20 December 2002 to 28 October 2013); SPÖ (17 December 2013 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (395)
+
+DERIVED positions (395, from the group's vote, X5; not recorded per member): “Dafür” 253, “Dagegen” 142.
+By area (every vote): abortion: “Dafür” 11, “Dagegen” 5; assisted dying: “Dafür” 20, “Dagegen” 3; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 50, “Dagegen” 32; parental rights and education: “Dagegen” 12, “Dafür” 10; free speech and civil liberties: “Dafür” 12, “Dagegen” 5; religious freedom: “Dafür” 34, “Dagegen” 18; marriage and family: “Dafür” 90, “Dagegen” 60; surrogacy and embryology: “Dafür” 7, “Dagegen” 3; prostitution and trafficking: “Dafür” 9, “Dagegen” 2; organ donation: “Dafür” 5.
 
 The latest 20:
 
@@ -44,30 +59,43 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+375 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 23 Sep 2020 | [dringend notwendige Reparatur des unsozialen ÖVP-Familienbonus](https://www.parlament.gv.at/gegenstand/XXVII/A/881) | XXVII/A/881 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 22 Jan 2020 | [kein unsozialer Familienbonus, jedes Kind muss gleich viel wert sein](https://www.parlament.gv.at/gegenstand/XXVII/A/226) | XXVII/A/226 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 23 Sep 2020 | [dringend notwendige Reparatur des unsozialen ÖVP-Familienbonus (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/881) | XXVII/A/881 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 22 Jan 2020 | [kein unsozialer Familienbonus, jedes Kind muss gleich viel wert sein (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/226) | XXVII/A/226 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 
-## Questions on our ground (4)
+## Questions on our ground (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 3 May 2021 | [das neue Familienbild der ÖVP im Steuerrecht - beantwortet durch 6465/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/6482) | XXVII/J/6482 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 8 Oct 2020 | [Wieso verteidigen Sie diesen ungerechten ÖVP-Familienbonus? - beantwortet durch 3705/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/3727) | XXVII/J/3727 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 7 Oct 2020 | [Wieso verteidigen Sie diesen ungerechten ÖVP-Familienbonus? - beantwortet durch 3684/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/3658) | XXVII/J/3658 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 7 Oct 2020 | [Wieso verteidigen Sie diesen ungerechten ÖVP-Familienbonus? - beantwortet durch 3732/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/3657) | XXVII/J/3657 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 3 May 2021 | [das neue Familienbild der ÖVP im Steuerrecht - beantwortet durch 6465/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/6482) | XXVII/J/6482 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 8 Oct 2020 | [Wieso verteidigen Sie diesen ungerechten ÖVP-Familienbonus? - beantwortet durch 3705/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/3727) | XXVII/J/3727 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 7 Oct 2020 | [Wieso verteidigen Sie diesen ungerechten ÖVP-Familienbonus? - beantwortet durch 3684/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/3658) | XXVII/J/3658 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 7 Oct 2020 | [Wieso verteidigen Sie diesen ungerechten ÖVP-Familienbonus? - beantwortet durch 3732/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/3657) | XXVII/J/3657 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 30 Aug 2018 | [Inserate zum Familienbonus auf Steuerzahlerkosten - beantwortet durch 1561/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/1572) | XXVI/J/1572 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 17 May 2018 | [geprüfte Modelle zur Indexierung der Familienbeihilfe - beantwortet durch 910/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVI/J/931) | XXVI/J/931 | named on the item (Schriftliche Anfrage) | marriage and family |
 
-## Committees and groups (18)
+## Committees and groups (20)
 
 - **Committees:** Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 6 March 2025); Budgetausschuss (Mitglied, since 24 October 2024); Budgetausschuss (Obmannstellvertreter, since 24 October 2024); Finanzausschuss (Mitglied, since 26 February 2025); Finanzausschuss (Obmannstellvertreter, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 24 February 2025); Hauptausschuss (Schriftführer, since 19 March 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Obmann, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss in ESM-Angelegenheiten (Mitglied, since 24 October 2024); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 21 January 2026); Unterausschuss des Budgetausschusses: Budgetvollzug (Obmannstellvertreter, since 26 January 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-USA, Kanada (Obmann); Parlamentarische Gruppe Österreich-Vereinigtes Königreich Großbritannien, Nordirland (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 19 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ-Wien/Landstraße | Vorsitzender | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 22 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

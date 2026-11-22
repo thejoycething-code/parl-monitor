@@ -32,8 +32,10 @@
 # of that size would take some 140 weeks at 60 a week, so raise DE_STANCE_MAX
 # or run it in extra hand-started sessions (docs/mac-mini.md).
 #
-# Then this week's German and EU editions are rewritten in place with the
-# scores (no DM: the weeklies spoke), then the raw archive and the store.
+# Then the EU votes the judge scored 3 that nothing has briefed get their
+# vote brief (one DM to Chris), this week's German and EU editions are
+# rewritten in place with the scores (no DM: the weeklies spoke), then the
+# raw archive and the store.
 #
 # MINI ONLY, NO GITHUB WORKFLOW: the CLI and the subscription live here. Its
 # heartbeat is its own ("Europe session judge", tools/coverage.py ON_DEMAND),
@@ -41,6 +43,12 @@
 # signed in, a [gap] line: nothing is scored and nothing is published.
 #
 # mini_run: commit editions reviews
+#
+# mini_run: score-outside-lock
+# (14 November 2026, tools/judge_stage.py): on the Mini the scoring runs in
+# the judge's own clone against a copy of the store, outside the writers'
+# lock; then, under the lock, JUDGE_PHASE=save applies the staged queues and
+# the rest of this script runs as before. Unset (GitHub, by hand): one pass.
 set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Europe session judge}"
@@ -55,30 +63,52 @@ offered() { sed -n 's/.*; \([0-9][0-9]*\) offered, cap.*/\1/p' "$1" | tail -1; }
 LOG=$(mktemp "${TMPDIR:-/tmp}/europe-judge.XXXXXX")
 trap 'rm -f "$LOG"' EXIT
 
-[ "$DE_MAX" -gt "$MAX" ] && DE_MAX=$MAX
-bash tools/session_judge.sh tools/de_triage.py "$DE_MAX" 25 > "$LOG" 2>&1
-jrc=$?
-cat "$LOG"
-if [ "$jrc" -eq 3 ]; then
-  exit 0                      # a gap, already logged: nothing scored, nothing to publish
-fi
-[ "$jrc" -eq 0 ] || rc=1
-n=$(offered "$LOG"); left=$((MAX - ${n:-0}))
-
-if [ "$left" -gt 0 ]; then
-  want=$EU_MAX; [ "$left" -lt "$want" ] && want=$left
-  bash tools/session_judge.sh tools/eu_triage.py "$want" 25 > "$LOG" 2>&1 || rc=1
-  cat "$LOG"
-  n=$(offered "$LOG"); left=$((left - ${n:-0}))
-fi
-
-if [ "$left" -gt 0 ]; then
-  want=$STANCE_MAX; [ "$left" -lt "$want" ] && want=$left
-  SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')" \
-    bash tools/session_judge.sh tools/de_stance.py "$want" 20 || rc=1
+if [ "${JUDGE_PHASE:-}" = save ]; then
+  python3 tools/judge_stage.py apply
+  jrc=$?
+  [ "$jrc" -eq 4 ] && exit 0  # nothing scored since the last save: nothing to publish
+  [ "$jrc" -eq 0 ] || rc=1
 else
-  echo "German stances: the scores used the week's $MAX session items; the stances wait a week"
+  [ "$DE_MAX" -gt "$MAX" ] && DE_MAX=$MAX
+  bash tools/session_judge.sh tools/de_triage.py "$DE_MAX" 25 > "$LOG" 2>&1
+  jrc=$?
+  cat "$LOG"
+  if [ "$jrc" -eq 3 ]; then
+    exit 0                      # a gap, already logged: nothing scored, nothing to publish
+  fi
+  [ "$jrc" -eq 0 ] || rc=1
+  n=$(offered "$LOG"); left=$((MAX - ${n:-0}))
+
+  if [ "$left" -gt 0 ]; then
+    want=$EU_MAX; [ "$left" -lt "$want" ] && want=$left
+    bash tools/session_judge.sh tools/eu_triage.py "$want" 25 > "$LOG" 2>&1 || rc=1
+    cat "$LOG"
+    n=$(offered "$LOG"); left=$((left - ${n:-0}))
+  fi
+
+  if [ "$left" -gt 0 ]; then
+    want=$STANCE_MAX; [ "$left" -lt "$want" ] && want=$left
+    SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')" \
+      bash tools/session_judge.sh tools/de_stance.py "$want" 20 || rc=1
+  else
+    echo "German stances: the scores used the week's $MAX session items; the stances wait a week"
+  fi
+
+  [ "${JUDGE_PHASE:-}" = score ] && exit $rc  # a copy: the save phase applies what was staged
 fi
+
+# EU votes briefed after the review (22 October 2026, branch eu-briefs-judged;
+# Chris: "Yes, brief them after the weekly judge"): the roll calls the EU
+# judge scored 3 that the same-day rule (tier 1 or watched) left out, from the
+# store as the passes above left it, read-only: this job stays its only
+# writer. The last 28 days, at most 6 briefs a run (newest first; the rest
+# next Monday), never a vote already briefed (data/vote-briefs/eu.json, the
+# daily job's and the EU weekly's ledger), each marked "Briefed after the
+# weekly review; vote held <date>". One DM to Chris alone
+# (src/country_vote_brief.run_judged). Offline, seconds. A failure is a [gap].
+export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
+python3 tools/country_vote_briefs.py --country eu --after-review --send \
+  || echo "  [gap] post-review vote briefs failed for eu; next Monday retries"
 
 # This week's editions, rewritten with the scores. Each edition's date fixes
 # its window, so it is the same edition, ordered and annotated by the judge.

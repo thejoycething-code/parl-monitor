@@ -62,7 +62,19 @@ placement, the sheet and the checkbox format. Four parts:
    least one confirmed reading that places someone; otherwise no sheet, and
    a stale one is removed, so an unconfirmed stance never reaches a
    published 5CA. Unconfirmed votes appear on a sheet's rows only as
-   "awaiting sign-off -- not placed", with no direction. Party-group
+   "awaiting sign-off -- not placed", with no direction. AUTOMATIC
+   VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher: "Apply
+   scores for me based on our settled positions. No human check needed."):
+   an unsigned reading whose vote has an automatic verdict from
+   config/settled_positions.yaml scores +/-1 (never +/-2), weighs 3 (less
+   than any signed reading), and its rows are labelled [AUTOMATIC]. Since 21
+   October 2026 (branch `parity-verdicts`) a vote with an automatic verdict
+   but NO stance entry (the drafter writes entries for watched and tier-1
+   votes only; the verdicts cover every vote on our ground) is listed too,
+   as an `automatic_only` entry made from the store row (`with_automatic`),
+   so its verdict reaches the sheet; such an entry is never written to the
+   stance file, the guide, the shortlist or the digest.
+   Party-group
    countries (AT, PT, NL show of hands) use the stores' own X5 derivations
    (`<cc>_store.derived_member_positions`): each derived row is labelled
    DERIVED, weighs less than a recorded vote (4 against 5), and its
@@ -85,6 +97,7 @@ import os
 import re
 import sqlite3
 
+from src import core_votes as cv
 from src import readings5ca as r5
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -93,7 +106,7 @@ DOCS = os.path.join(ROOT, "docs")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
 SIGNERS_PATH = os.path.join(CONFIG, "stance_signers.yaml")
 ALWAYS_SIGNS = ("Christopher", "Chris")       # Chris signs for every country
-WEIGHTS = {"vote": 5, "derived": 4}
+WEIGHTS = {"vote": 5, "derived": 4, "automatic": 3}
 DRAFTED_BY = "tools/country_5ca.py (rules, no AI)"
 
 
@@ -501,7 +514,8 @@ SPECS = {
         ("igen",), ("nem",), ("tartozkodott",),
         refs=lambda r: [r["paper_key"]] if r["paper_key"] else [], extra_watched=_hu_watched,
         labels=("Igen", "Nem"), watchlist=_edition_watchlist("hu"), chambers={"ogy": "Országgyűlés"},
-        note="karzat records only (9 May to 28 August 2026) until the W-API token arrives."),
+        note="The Országgyűlés's own record through its W-API (since 20 October 2026); karzat's "
+             "open data only where the W-API has not replaced a row."),
     "at": Spec(
         "at", "Austria",
         "SELECT d.division_key AS key, d.body AS chamber, d.date, d.question, i.title AS subject, "
@@ -566,13 +580,18 @@ SPECS = {
         refs=lambda r: [r["key"]], labels=("Sí", "No"), watchlist=_latam_watchlist("ec")),
     "do": Spec(
         "do", "Dominican Republic",
-        "SELECT division_key AS key, 'cd' AS chamber, date, COALESCE(motion, title) AS question, "
+        # 'sen/...' rows (19 November 2026): Senate votes whose voters are
+        # proven from the acta (tools/do_senate_actas.py); 'NOT_YES' (no or
+        # abstention, the acta cannot say which) is neither side.
+        "SELECT division_key AS key, CASE WHEN division_key LIKE 'sen/%' THEN 'sen' ELSE 'cd' END AS chamber, "
+        "date, COALESCE(motion, title) AS question, "
         "title AS subject, areas, tier, bill_refs, NULL AS result, yes, no, abstain FROM do_divisions",
         "SELECT v.member_key AS member_id, COALESCE(m.name, v.name) AS name, v.party, v.position "
         "FROM do_votes v LEFT JOIN do_members m USING (member_key) WHERE v.division_key=?",
-        "SELECT member_key AS member_id, name, party, 'cd' AS chamber, 1 AS sitting FROM do_members",
+        "SELECT member_key AS member_id, name, party, "
+        "CASE WHEN member_key LIKE 'sen/%' THEN 'sen' ELSE 'cd' END AS chamber, 1 AS sitting FROM do_members",
         ("SI",), ("NO",), (), refs=lambda r: _json_list(r["bill_refs"]), labels=("Sí", "No"),
-        watchlist=_latam_watchlist("do"), chambers={"cd": "Cámara de Diputados"}),
+        watchlist=_latam_watchlist("do"), chambers={"cd": "Cámara de Diputados", "sen": "Senado"}),
     "sv": Spec(
         "sv", "El Salvador",
         "SELECT v.division_key AS key, 'al' AS chamber, v.date, "
@@ -586,6 +605,20 @@ SPECS = {
         ("SI",), ("NO",), ("ABST",),
         refs=lambda r: [x for x in (r["expediente"], r["item_key"]) if x], labels=("Sí", "No"),
         watchlist=_latam_watchlist("sv")),
+    # Colombia (30 October 2026): the Senate's recorded votes, 2017-2024, from
+    # the store's co_divisions and co_votes (tools/co_rollcalls.py). The
+    # Cámara publishes no named votes in the store yet. Positions are 'yes'
+    # and 'no' as stored.
+    "co": Spec(
+        "co", "Colombia",
+        "SELECT division_key AS key, chamber, date, question, COALESCE(bill_title, question) AS subject, "
+        "areas, tier, bill_key, NULL AS result, yes, no, NULL AS abstain FROM co_divisions",
+        "SELECT v.member_key AS member_id, COALESCE(m.name, v.member_key) AS name, m.party, v.position "
+        "FROM co_votes v LEFT JOIN co_members m USING (member_key) WHERE v.division_key=?",
+        "SELECT member_key AS member_id, name, party, chamber, 1 AS sitting FROM co_members",
+        ("yes", "Sí", "SI"), ("no",), (),
+        refs=lambda r: [r["bill_key"]] if r["bill_key"] else [], labels=("Sí", "No"),
+        watchlist=_latam_watchlist("co"), chambers={"senado": "Senado", "camara": "Cámara"}),
     "gt": Spec(
         "gt", "Guatemala",
         "SELECT division_key AS key, 'congreso' AS chamber, date, title AS question, title AS subject, "
@@ -702,14 +735,31 @@ def norm_entry(e):
     return e
 
 
+_LOAD_MEMO = {}         # path -> (the file's bytes, its parsed YAML)
+
+
 def load(cc, config_dir=None):
-    """(divisions, bill_directions, meta), each {key: entry}, drafts included."""
+    """(divisions, bill_directions, meta), each {key: entry}, drafts included.
+
+    Parsed once per content (20 October 2026): a big stance file is several
+    MB of YAML and took up to 3.7 s to parse, and one edition render asks for
+    it more than once (vote_meanings, the countdown), as does every test that
+    renders one. The file is still read on every call and parsed again
+    whenever its bytes differ, so a sign-off written a moment ago is seen;
+    each caller gets its own deep copy, so a writer that edits its entries
+    in place cannot change what the next caller reads."""
+    import copy
     import yaml
     path = stance_path(cc, config_dir)
     if not os.path.exists(path):
         return {}, {}, {}
-    with open(path, encoding="utf-8") as h:
-        cfg = yaml.safe_load(h) or {}
+    with open(path, "rb") as h:
+        body = h.read()
+    memo = _LOAD_MEMO.get(path)
+    if memo is None or memo[0] != body:
+        memo = (body, yaml.safe_load(body.decode("utf-8")) or {})
+        _LOAD_MEMO[path] = memo
+    cfg = copy.deepcopy(memo[1])
     divs = {str(e["key"]): norm_entry(e) for e in (cfg.get("divisions") or []) if e.get("key")}
     bills = {str(e["key"]): norm_entry(e) for e in (cfg.get("bill_directions") or []) if e.get("key")}
     return divs, bills, {k: v for k, v in cfg.items() if k not in ("divisions", "bill_directions")}
@@ -1668,9 +1718,39 @@ def _is_confirmed(e):
     return r5.status(e) == "confirmed"
 
 
-def build_rows(conn, cc, chamber, area, entries, today=None):
+AUTO_VALUE = 1       # an automatic verdict places at + or -, never ++ or --
+
+
+def automatic_verdicts(conn, cc, config_dir=None):
+    """{division key: verdict} of the AUTOMATIC verdicts (src/vote_verdicts.py,
+    20 October 2026) for a country's unsigned readings; {} without the table."""
+    try:
+        from src import vote_verdicts as vv
+        return {k: v for k, v in vv.combined(conn, cc, config_dir).items() if v["automatic"]}
+    except Exception:
+        return {}
+
+
+def _core_hit(r, cc, area, key, e, s, label, date=None):
+    """Note a member's vote that Chris's disqualifying-vote rules cover
+    (src/core_votes.py): their own vote, in the lobby scored against us."""
+    if s is not None and s != 0:
+        rule = cv.match(cv.load(), cc, area, key=key, entry=e)
+        if rule and (s < 0 or cv.wants_both_sides(rule)):
+            cv.hit(r.setdefault("core", {}), rule, label, date=date, against=s < 0)
+
+
+def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
     """(rows, divisions listed, the latest decisive division) for one chamber
-    and area: src/readings5ca.py's placement over CONFIRMED readings only."""
+    and area: src/readings5ca.py's placement over CONFIRMED readings, and
+    (20 October 2026) over the AUTOMATIC verdicts of the unsigned ones
+    (`automatic`, {division key: verdict} from src/vote_verdicts.py;
+    Christopher: "Apply scores for me based on our settled positions. No
+    human check needed."). An automatic verdict scores AUTO_VALUE (+/-1),
+    never +/-2, so it can place a member at + or - but never at ++ or --,
+    weighs less than any signed reading (WEIGHTS), is never a decisive vote
+    for the absence cap, and is labelled AUTOMATIC on every line and row."""
+    automatic = automatic or {}
     spec = SPECS[cc]
     today = today or datetime.date.today().isoformat()
     listed = [e for e in entries.values()
@@ -1713,16 +1793,39 @@ def build_rows(conn, cc, chamber, area, entries, today=None):
                 continue
             r["voted"] = True
             s, why = r5.value(e, side)
+            av = automatic.get(key) if s is None and r5.status(e) in ("draft", "unread") else None
+            if av is not None:
+                ours = "yea" if av["side"] == "yes" else "nay"
+                s = AUTO_VALUE if side == ours else -AUTO_VALUE
+                why = "AUTOMATIC verdict ({0}), not signed off: {1}".format(av["basis"], av.get("reason") or "")
+                kind = "automatic"
+                r["auto"] = True
+                r["scored"].append((s, e.get("dated") or "", label, kind))
+                r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 160)))
+                if not p["derived"]:
+                    _core_hit(r, cc, area, key, e, s, label, date=e.get("dated"))
+                continue
             if s is not None:
                 kind = "derived" if p["derived"] else "vote"
                 r["derived"] = r["derived"] or p["derived"]
                 r["scored"].append((s, e.get("dated") or "", label, kind))
+                if not p["derived"]:
+                    _core_hit(r, cc, area, key, e, s, label, date=e.get("dated"))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 120)))
             else:
                 st = r5.status(e)
                 r["lines"].append("{0} [{1}]".format(
                     label, "awaiting sign-off -- not placed" if st in ("draft", "unread")
                     else r5.not_placed(e)))
+    # THE STANCE PASS (23 October 2026: Chris, "Do whatever else is possible
+    # for parity"; src/stance_pass.py): the free judge's AUTOMATIC readings of
+    # a member's own speeches and questions on this area, for the members of
+    # this chamber's roster. They place by Canada's rule (stance_pass.
+    # finish_row): only where no signed reading does, labelled [SPEECH READING].
+    from src import stance_pass as sp
+    for pid, got in sp.member_reads(conn, cc, area).items():
+        if pid in roster:
+            rec(pid).setdefault("read", []).extend(got)
     decisive = [e for e in listed if _is_confirmed(e)
                 and max(e.get("yea") or 0, e.get("nay") or 0) >= 2]
     latest = decisive[-1] if decisive else None
@@ -1739,9 +1842,21 @@ def build_rows(conn, cc, chamber, area, entries, today=None):
                 cap = ("CAPPED at +: recorded as '{0}' on the latest confirmed decisive vote "
                        "({1}, {2}). ++ means 'will vote with us'.".format(
                            got["position"], latest.get("dated"), r5.clip(latest.get("title"), 60)))
-        row = r5.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name") or r["name"],
-                            m.get("party") or r["party"], None, sitting, cap_note=cap, today=today)
-        best = r5.place(r["scored"], WEIGHTS)[2]
+        row = sp.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name") or r["name"],
+                            m.get("party") or r["party"], None, sitting, cap_note=cap, today=today,
+                            read=r.get("read"))
+        # Chris's disqualifying votes (src/core_votes.py, 27 October 2026):
+        # a vote to decriminalise abortion fixes --, one for assisted suicide
+        # caps at +, whatever else the member's record holds.
+        column, note = cv.apply(row["column"], r.get("core"))
+        if note:
+            row["column"], row["capped"] = column, True
+            row["comments"].insert(0, note)
+        best = None if row["speech_reading"] else r5.place(r["scored"], WEIGHTS)[2]
+        if best is not None and best[3] == "automatic":
+            row["based_on"] = "AUTOMATIC verdict from our settled positions, {0}".format(best[1][:10])
+            row["confidence"] = "weak (automatic verdict, not signed off)"
+            row["decision_maker"] += " [AUTOMATIC]"
         if best is not None and best[3] == "derived":
             row["based_on"] = "DERIVED from the group vote (X5), {0}".format(best[1][:10])
             row["confidence"] = "derived (group vote, confirmed reading; not the member's own record)"
@@ -1768,28 +1883,80 @@ def sheet_pairs(cc, entries):
     return sorted(pairs, key=lambda p: (str(p[0]), p[1]))
 
 
-def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None):
+def with_automatic(conn, cc, entries, automatic):
+    """`entries` plus an `automatic_only` entry (status needs_reading, so
+    unsigned) for each division with an automatic verdict and no entry, made
+    from the store row. Used by the sheet gate only (21 October 2026)."""
+    missing = [k for k in automatic if k not in entries]
+    if not missing or conn is None:
+        return entries
+    out = dict(entries)
+    want = set(missing)
+    for r in divisions(conn, cc):
+        if r["key"] not in want:
+            continue
+        areas = areas_of(r.get("areas"))
+        if not areas:
+            continue
+        out[r["key"]] = {"key": r["key"], "status": "needs_reading", "automatic_only": True,
+                         "title": r5.clip(r.get("question"), 240) or "(no wording stored)",
+                         "on": r5.clip(r.get("subject"), 200)
+                         if r.get("subject") and r.get("subject") != r.get("question") else None,
+                         "dated": r.get("date") or None, "chamber": r.get("chamber"),
+                         "areas": areas}
+    return out
+
+
+def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None, automatic=None):
     """THE GATE, shared by the CSV sheets and the web pages (tools/make_country_5ca_web.py):
     yield one dict per chamber and area that has at least one CONFIRMED reading
-    placing someone, and None-valued `rows` for the rest so a caller can remove a
-    stale output. Keys: chamber, area, rows, listed, signed, unsigned, placed."""
+    (or, since 20 October 2026, an AUTOMATIC verdict from our settled
+    positions, src/vote_verdicts.py) placing someone, and None-valued `rows`
+    for the rest so a caller can remove a stale output. Keys: chamber, area,
+    rows, listed, signed, unsigned, placed."""
     if entries is None:
         entries = load(cc, config_dir)[0]
-    for chamber, area in sheet_pairs(cc, entries):
+    if automatic is None:
+        automatic = automatic_verdicts(conn, cc, config_dir) if conn is not None else {}
+    entries = with_automatic(conn, cc, entries, automatic)
+    # The stance pass's readings (23 October 2026, src/stance_pass.py) can
+    # place a member on an area no vote reading reaches: such an area gets a
+    # sheet in each of the country's chambers, kept only if someone is placed.
+    read_areas = stance_pass_areas(conn, cc)
+    pairs = sheet_pairs(cc, entries)
+    chambers = sorted({c for c, _a in pairs}) or sorted({str(m.get("chamber") or "") for m in (
+        _rows(conn, SPECS[cc].roster_sql) if read_areas and conn is not None else [])})
+    excluded = r5.excluded_areas(ROOT) if read_areas else set()
+    pairs = sorted(set(pairs) | {(c, a) for c in chambers for a in read_areas if a not in excluded},
+                   key=lambda p: (str(p[0]), p[1]))
+    for chamber, area in pairs:
         listed_here = [e for e in entries.values()
                        if area in (e.get("areas") or []) and str(e.get("chamber") or "") == chamber]
-        if not any(_is_confirmed(e) for e in listed_here):
+        if not any(_is_confirmed(e) or str(e["key"]) in automatic for e in listed_here) \
+                and area not in read_areas:
             # No confirmed reading here: nothing can place anyone, so the store
             # is not even read (a country awaiting sign-off needs no store).
             yield {"chamber": chamber, "area": area, "rows": None, "listed": listed_here,
                    "signed": 0, "unsigned": 0, "placed": 0}
             continue
-        rows, listed, _latest = build_rows(conn, cc, chamber, area, entries, today)
+        rows, listed, _latest = build_rows(conn, cc, chamber, area, entries, today, automatic)
         placed = [r for r in rows if r["column"] != "0"]
         s, u = r5.area_counts([{"division_key": str(e["key"])} for e in listed],
                               {str(e["key"]): e for e in listed})
         yield {"chamber": chamber, "area": area, "rows": rows if placed else None,
                "listed": listed, "signed": s, "unsigned": u, "placed": len(placed)}
+
+
+def stance_pass_areas(conn, cc):
+    """The areas with at least one stance-pass reading for this country
+    (src/stance_pass.py); empty without a store or a reading."""
+    if conn is None:
+        return set()
+    try:
+        from src import stance_pass as sp
+        return sp.areas_read(conn, cc)
+    except Exception:                                   # noqa: BLE001 - an older store
+        return set()
 
 
 def run_sheets(conn, cc, config_dir=None, out_dir=None, today=None, log=print):
@@ -1811,6 +1978,12 @@ def run_sheets(conn, cc, config_dir=None, out_dir=None, today=None, log=print):
         footer = r5.readings_line(sh["signed"], sh["unsigned"], AREA_LABELS.get(area, str(area)))
         if cc in PARTY_GROUP:
             footer += " Rows marked [DERIVED] carry the group's vote, not the member's own (X5)."
+        if any("[AUTOMATIC]" in r["decision_maker"] for r in rows):
+            footer += (" Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled "
+                       "positions (config/settled_positions.yaml), not signed off: at + or - only.")
+        if any(r.get("speech_reading") for r in rows):
+            from src import stance_pass as sp
+            footer += " " + sp.READ_NOTE
         tally = r5.write_sheet(path, rows, footer)
         written.append(path)
         log("  {0} {1} {2}: {3} placed; {4} confirmed / {5} unconfirmed -> {6}  ({7})".format(

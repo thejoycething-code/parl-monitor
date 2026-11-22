@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Parliamentary Monitor - w/c 2026-11-09</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* CitizenGO brand: Roboto; principal palette #4285f4 / #FFFFFF / #EEEEEE / #52575C;
+   secondary palette (#DB544F, #55B159, #FFEBAD) reserved for UX elements (tags). */
+body { font: 16px/1.6 Roboto, -apple-system, "Segoe UI", sans-serif; color: #52575C;
+       background: #FFFFFF; max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 2rem; }
+.masthead { display: flex; align-items: center; gap: .6rem; padding: 1.1rem 0;
+             border-bottom: 4px solid #4285f4; margin-bottom: 1.2rem; }
+.masthead .logo { height: 2.6rem; width: auto; }
+.masthead .product { font-size: 1.05rem; font-weight: 500; color: #52575C; }
+h1 { font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4rem; }
+h2 { font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }
+h3 { font-weight: 500; color: #52575C; }
+.banner { background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.banner p { margin: .35rem 0; }
+.key { font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }
+.tag { display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
+        padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }
+.tag.act { background: #DB544F; color: #FFFFFF; }
+.tag.watch { background: #FFEBAD; color: #52575C; }
+.tag.note { background: #EEEEEE; color: #52575C; }
+.kind { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .05em;
+        border-radius: 3px; padding: .14em .5em; white-space: nowrap; }
+.kind.consult { background: #4285f4; color: #FFFFFF; }
+.kind.evidence { background: #FFFFFF; color: #4285f4; border: 1px solid #4285f4; }
+.due { display: inline-block; font-weight: 700; font-size: .85em; padding: .2em .65em;
+       border-radius: 4px; white-space: nowrap; }
+.due.far { background: #EEEEEE; color: #52575C; }
+.due.mid { background: #FFEBAD; color: #52575C; }
+.due.soon { background: #DB544F; color: #FFFFFF; }
+.kindchip { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .04em;
+            border-radius: 999px; padding: .1em .6em; background: #4285f4; color: #FFFFFF;
+            white-space: nowrap; vertical-align: .09em; }
+.proc { display: inline-block; font-size: .78em; font-weight: 700; color: #4285f4;
+        border: 1px solid #4285f4; border-radius: 3px; padding: .08em .45em;
+        white-space: nowrap; cursor: help; border-bottom-style: dotted; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #EEEEEE; padding: .5rem .65rem; text-align: left;
+          vertical-align: top; }
+th { background: #4285f4; color: #FFFFFF; font-weight: 500; }
+tr:nth-child(even) { background: #EEEEEE44; }
+a { color: #4285f4; }
+hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
+nav { margin: .8rem 0 1.6rem; font-size: .9em; }
+ul { padding-left: 1.3rem; }
+li { margin: .45rem 0; }
+</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="cur" aria-current="page">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/" class=""><span class="nic">◉</span>Home</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
+    <h6>Tools</h6><a href="/politicians.html" class=""><span class="nic">✓</span>Politician Profiles</a><a href="/constituencies.html" class=""><span class="nic">⌂</span>Constituencies &amp; Councils</a><a href="/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><h6>Parliament &amp; Government</h6><a href="/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/edms.html" class=""><span class="nic">✍</span>Early day motions</a><a href="/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
+  </div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + p.speakers + ' speakers &middot; pack ready</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt"><a class="b1" href="/debate-packs/today.html">Follow it live</a><a class="b2" href="/debate-packs.html#coming">Prep sheet</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/(index\.html|home\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page">
+<div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
+<h1>Parliamentary Monitor</h1>
+<h3>Edition 13 · Monday 9 November 2026 · Westminster, Holyrood, the Senedd and Northern Ireland</h3>
+<blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
+<p><em>Sitting this week:</em> Commons in recess until Mon 9 Nov · Lords sitting · Holyrood sitting · Senedd sitting (Plenary Tue 10 and Wed 11 Nov) · NI Assembly sitting</p>
+<h2>Big dates</h2>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Tuesday 10 November</strong> · LORDS · Parental rights and education · Marriage and family</p><p><strong><a href="https://whatson.parliament.uk/event/cal56913">Courts and Tribunals Bill – committee stage (day one) - part one</a></strong>, Lord Lemos.</p><p><em>Context:</em> the last Commons vote on this issue was <a href="https://votes.parliament.uk/Votes/Commons/Division/2338">Children's Wellbeing and Schools Bill: motion to insist on Amendment 38J and disagree with Lords Amendments 38V to 38X</a>, carried 260 to 161 on 22 April.</p></blockquote>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Tuesday 10 November</strong> · LORDS · Parental rights and education · Marriage and family</p><p><strong><a href="https://whatson.parliament.uk/event/cal56915">Courts and Tribunals Bill – committee stage (day one) - part two</a></strong>, Lord Lemos.</p><p><em>Context:</em> the last Commons vote on this issue was <a href="https://votes.parliament.uk/Votes/Commons/Division/2338">Children's Wellbeing and Schools Bill: motion to insist on Amendment 38J and disagree with Lords Amendments 38V to 38X</a>, carried 260 to 161 on 22 April.</p></blockquote>
+<blockquote class="banner"><p><strong>BIG DATE</strong> · <strong>Thursday 12 November</strong> · JOINT COMMITTEE · Conversion practices</p><p><strong><a href="https://whatson.parliament.uk/event/cal28720">Draft Conversion Practices Bill (Joint Committee)</a></strong>, oral evidence.</p><p><em>Context:</em> Oral evidence on the draft Conversion Practices Bill shapes how therapy, parental and religious freedoms are treated, so this is the moment to brief committee members before they report.</p></blockquote>
+<h2>This week · Mon 9 to Sun 15 November</h2>
+<div class="tablewrap"><table>
+<tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
+<tr><td>Tue 10 Nov</td><td>NI ASSEMBLY</td><td>Marriage and Civil Partnership Bill - Informal and Formal Clause by Clause Consideration, Committee for Finance</td><td>Marriage and family</td></tr>
+<tr><td><strong>Tue 10 Nov · BIG DATE</strong></td><td>LORDS</td><td><strong><a href="https://whatson.parliament.uk/event/cal56913">Courts and Tribunals Bill – committee stage (day one) - part one</a></strong>, Lord Lemos. <em>Lords committee stage is the moment to challenge Clause 17, which removes the presumption that both parents' involvement serves the child. Peers need briefing before 10 November.</em></td><td>Parental rights and education · Marriage and family</td></tr>
+<tr><td><strong>Tue 10 Nov · BIG DATE</strong></td><td>LORDS</td><td><strong><a href="https://whatson.parliament.uk/event/cal56915">Courts and Tribunals Bill – committee stage (day one) - part two</a></strong>, Lord Lemos. <em>The second sitting of committee day one may reach Clause 17 and the parental presumption. Monitor both parts and be ready to brief peers on amendments.</em></td><td>Parental rights and education · Marriage and family</td></tr>
+<tr><td>Tue 10 Nov</td><td>HOLYROOD</td><td><a href="https://www.parliament.scot/chamber-and-committees/whats-on-and-watch-live/whats-on?dateFrom=2026-11-10">General Questions</a>, questions</td><td>Assisted dying</td></tr>
+<tr><td>Wed 11 Nov</td><td>NI ASSEMBLY</td><td>Oral Briefing: Police Ombudsman for Northern Ireland - Abuse of Position for Sexual Purposes by PSNI in relation to Ending Violence Against Women and Girls, Committee for The Executive Office</td><td>Sex-based rights</td></tr>
+<tr><td>Wed 11 Nov</td><td>NI ASSEMBLY</td><td>Marriage and Civil Partnership Bill - Consideration of Committee Report, Committee for Finance</td><td>Marriage and family</td></tr>
+<tr><td>Wed 11 Nov</td><td>NI ASSEMBLY</td><td>Oral Briefing: PSNI - Abuse of Position for Sexual Purposes by PSNI in relation to Ending Violence Against Women and Girls, Committee for The Executive Office</td><td>Sex-based rights</td></tr>
+<tr><td>Wed 11 Nov</td><td>HOLYROOD</td><td><a href="https://www.parliament.scot/chamber-and-committees/whats-on-and-watch-live/whats-on?dateFrom=2026-11-11">Portfolio Questions: Social Justice and Housing; Economy, Tourism and Transport</a>, questions</td><td>Sex-based rights</td></tr>
+<tr><td>Thu 12 Nov</td><td>HOLYROOD</td><td><a href="https://www.parliament.scot/chamber-and-committees/whats-on-and-watch-live/whats-on?dateFrom=2026-11-12">General Questions</a>, questions</td><td>Assisted dying</td></tr>
+<tr><td><strong>Thu 12 Nov · BIG DATE</strong></td><td>JOINT COMMITTEE</td><td><strong><a href="https://whatson.parliament.uk/event/cal28720">Draft Conversion Practices Bill (Joint Committee)</a></strong>, oral evidence. <em>Oral evidence on the draft Conversion Practices Bill shapes how therapy, parental and religious freedoms are treated, so this is the moment to brief committee members before they report.</em></td><td>Conversion practices</td></tr>
+<tr><td>Thu 12 Nov</td><td>NI ASSEMBLY</td><td>Conversion Practices (Criminalisation) Bill: Oral evidence from the Northern Ireland Human Rights Commission, Committee for Communities</td><td>Conversion practices</td></tr>
+<tr><td>Thu 12 Nov</td><td>NI ASSEMBLY</td><td>Conversion Practices (Criminalisation) Bill: Oral evidence from PSNI and Public Prosecution Service, Committee for Communities</td><td>Conversion practices</td></tr>
+<tr><td>All week</td><td>LORDS</td><td><a href="https://bills.parliament.uk/bills/4083">Courts and Tribunals Bill</a> and <a href="https://bills.parliament.uk/bills/4124">Health Bill</a>, both in committee</td><td>Parental rights and education · Marriage and family · Gender medicine (children) · Sex-based rights</td></tr>
+<tr><td>All week</td><td>NI ASSEMBLY</td><td>Conversion Practices (Criminalisation) Bill, Committee for Communities</td><td>Conversion practices</td></tr>
+<tr><td>All week</td><td>NI ASSEMBLY</td><td>Marriage and Civil Partnership Bill, Committee for Finance</td><td>Marriage and family</td></tr>
+</table></div>
+<h2>Further afield · Mon 16 November to 10 January</h2>
+<div class="tablewrap"><table>
+<tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
+<tr><td>Mon 16 Nov</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal56993">Courts and Tribunals Bill - committee stage (day 2)</a>, Lord Lemos. <em>Lords committee stage can amend Clause 17, which repeals the presumption that both parents' involvement serves the child, so peers need lobbying on parental rights now.</em></td><td>Parental rights and education · Marriage and family</td></tr>
+<tr><td>Tue 17 Nov</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal56810">Health Bill - committee stage (day 5)</a>, Baroness Merron, then Wed 25 Nov. <em>Day 5 of Lords committee on the Health Bill. Puberty blocker and single-sex clauses remain open to amendment, so this sitting belongs in the weekly edition.</em></td><td>Gender medicine (children) · Sex-based rights</td></tr>
+<tr><td>Wed 18 Nov</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal56911">The deportation of Shabir Ahmed and the use of visa penalties and withdrawal of foreign aid</a>, oral questions, Lord Cameron of Lochiel. <em>A Lords oral question on deportation and leverage over countries that refuse returns. Ministers must answer on record about enforcement, which makes it worth a place in the edition.</em></td><td>Migration</td></tr>
+<tr><td>Thu 19 Nov</td><td>NI GOVT</td><td><a href="https://consultations.nidirect.gov.uk/de/measures-to-support-mobile-free-schools/">Public Consultation on Measures to Support Mobile Phone-Free Schools in Northern Ireland</a>, consultation closes</td><td>Parental rights and education</td></tr>
+<tr><td>Fri 20 Nov</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal57001">Complications from Abortions (Annual Report) Bill - second reading</a>, Lord Moylan. <em>A Lords private member's bill on abortion complication reporting gets its second reading, an unlikely law but a platform for transparency arguments that belongs in the weekly edition.</em></td><td>Abortion</td></tr>
+<tr><td>Mon 23 Nov</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal56811">Health Bill - committee stage (day 6) - part one</a>, Baroness Merron. <em>Day 6 of Lords committee on the Health Bill. Youth gender medicine and single-sex amendments could be reached, so peers need briefing before this sitting.</em></td><td>Gender medicine (children) · Sex-based rights</td></tr>
+<tr><td>Mon 23 Nov</td><td>LORDS</td><td><a href="https://whatson.parliament.uk/event/cal57123">Health Bill - committee stage (day 6) - part two</a>, Baroness Merron. <em>Commons rejected the puberty blocker and single-sex facilities amendments, but Lords committee stage lets peers table them again, so this is a live lobbying window on both.</em></td><td>Gender medicine (children) · Sex-based rights</td></tr>
+<tr><td>Fri 27 Nov</td><td>COMMONS</td><td><a href="https://whatson.parliament.uk/event/cal55903">Hospice Funding Bill: Second Reading</a>, Mr Paul Foster. <em>Hospice funding debate touches end-of-life care capacity, relevant background to assisted dying discussions but not directly on the issue.</em></td><td>Assisted dying</td></tr>
+<tr><td>Fri 4 Dec</td><td>COMMONS</td><td><a href="https://whatson.parliament.uk/event/cal55905">Relationships and Sex Education (Further Education Sector) Bill: Second Reading</a>, Alistair Strathern. <em>Extending RSE regulation into further education could shape how sexual and gender content is taught to 16-18 year olds, raising same parental oversight concerns as schools.</em></td><td>Parental rights and education</td></tr>
+</table></div>
+<h2>Key questions</h2>
+<p class="key">The most important questions on our issues answered since the last edition, several from one member on one day as one row.</p>
+<div class="tablewrap"><table>
+<tr><th>Answered</th><th>Where</th><th>Question</th><th>What the answer said / why it matters</th></tr>
+<tr><td>Fri 23 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35209">35209</a>, Imogen Walker: Internet: Children</td><td>Government cites Ofcom's July report to defend age assurance as working. This is the official line to test on privacy and speech grounds, and to use where child protection is our aim.</td></tr>
+<tr><td>Fri 23 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/30513">30513</a>, David Simmonds: Anti-Muslim Hostility</td><td>The Attorney General dodges whether prosecutors hold guidance beyond the anti-Muslim hostility definition. That leaves open how it could shape prosecutions and speech, which is worth tracking for free speech.</td></tr>
+<tr><td>Fri 23 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35131">35131</a>, Jess Asato: Offences against Children: Artificial Intelligence</td><td>The Government points to Ofcom and the Online Safety Act rather than new criminal law. Child protection from sexualised chatbots is a live online safety front, and the scope of regulation is widening.</td></tr>
+<tr><td>Fri 23 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-10-16/35760">35760</a>, Charlie Maynard: Knives: Sales</td><td>Knife sale rules for cutlery touch none of our campaign areas. Age verification here concerns weapons, not online speech or child safety online, so nothing for the edition.</td></tr>
+<tr><td>Fri 23 Oct</td><td>COMMONS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35133">35133</a>, Jess Asato: Internet: Safety</td><td>Regulations extending the Online Safety Act to chatbots are coming by affirmative procedure, with no date given. That vote is a chance to press for child safety without speech overreach.</td></tr>
+<tr><td>Thu 22 Oct</td><td>LORDS</td><td><a href="https://questions-statements.parliament.uk/written-questions/detail/2026-10-14/HL4106">HL4105–HL4107</a>, Baroness Maclean of Redditch: Gender Dysphoria: Health Services; Gender Dysphoria: Surgery</td><td>NHS England will publish detransitioner pathway information in the coming months, with a hormone policy decision due spring 2027. A consultation window is approaching and we should prepare a response.</td></tr>
+</table></div>
+<h2>Petitions</h2>
+<p class="key">Petitions on our issues past 10,000 signatures (the Government responds) or 100,000 (considered for a debate).</p>
+<div class="tablewrap"><table>
+<tr><th>Petition</th><th>Signatures</th><th>Where it stands</th><th>Issue</th></tr>
+<tr><td><a href="https://petition.parliament.uk/petitions/757233">Do not ban social media for under 16s</a></td><td>217,682</td><td>debated in Westminster Hall, Mon 2 Nov</td><td>Parental rights and education</td></tr>
+<tr><td><a href="https://petition.parliament.uk/petitions/781598">Ban children &amp; their likeness being used to promote pornography or adult-content</a></td><td>44,443</td><td>over 10,000: the Government responds</td><td>Free speech and online safety</td></tr>
+<tr><td><a href="https://petition.parliament.uk/petitions/770527">Disapprove the draft Equality Act 2010 guidance laid on 21 May 2026</a></td><td>27,718</td><td>Government responded 18 Aug</td><td>Sex-based rights</td></tr>
+<tr><td><a href="https://petition.parliament.uk/petitions/766454">Fully fund Specialist Palliative Care provided by hospices</a></td><td>10,066</td><td>over 10,000: the Government responds</td><td>Assisted dying</td></tr>
+</table></div>
+<h2>Official statistics</h2>
+<p class="key">Releases on our issues from the UK, Scottish and Northern Ireland statistics calendars.</p>
+<p><strong>Out last week</strong></p>
+<ul>
+<li>Tue 3 Nov · <a href="https://www.nrscotland.gov.uk/statistics-and-data/upcoming-publications/">Probable Suicides, 2025</a> (National Records of Scotland) · Assisted dying</li>
+<li>Tue 3 Nov · <a href="https://www.gov.uk/government/statistics/announcements/suicide-prevention-profile-november-2026-update">Suicide prevention profile: November 2026 update</a> (OHID) · Assisted dying</li>
+</ul>
+<p><strong>Coming up</strong></p>
+<ul>
+<li>Wed 2 Dec · <a href="https://www.gov.uk/government/statistics/announcements/northern-ireland-abortion-statistics-202526">Northern Ireland abortion statistics 2025/26</a> (NISRA, DoH (NI), provisional date) · Abortion</li>
+<li>Thu 3 Dec · <a href="https://www.gov.uk/government/statistics/announcements/abortion-statistics-for-england-and-wales-2024">Abortion statistics for England and Wales: 2024</a> (DHSC) · Abortion</li>
+<li>Wed 18 Nov · <a href="https://www.gov.uk/government/statistics/announcements/fostering-in-england-1-april-2025-to-31-march-2026">Fostering in England 1 April 2025 to 31 March 2026</a> (Ofsted) · Marriage and family · Parental rights and education</li>
+<li>Thu 19 Nov · <a href="https://www.gov.uk/government/statistics/announcements/children-looked-after-in-england-including-adoptions-year-ending-31-march-2026">Children looked after in England including adoptions, year ending 31 March 2026</a> (DfE) · Marriage and family · Parental rights and education</li>
+<li>Tue 24 Nov · <a href="https://www.publichealthscotland.scot/publications/forthcoming-publications/">Births in Scotland</a> (Public Health Scotland) · Marriage and family</li>
+<li>Thu 3 Dec · <a href="https://www.gov.uk/government/statistics/announcements/children-in-need-in-england-2025-to-2026">Children in need in England: 2025 to 2026</a> (DfE, provisional date) · Marriage and family · Parental rights and education</li>
+<li>Thu 3 Dec · <a href="https://www.gov.uk/government/statistics/announcements/marriages-and-civil-partnerships-in-england-and-wales-2024-and-2025">Marriages and civil partnerships in England and Wales: 2024 and 2025</a> (ONS, provisional date) · Marriage and family</li>
+<li>Tue 8 Dec · <a href="https://www.nrscotland.gov.uk/statistics-and-data/upcoming-publications/">Quarterly births, deaths and other vital events, Q3 2026</a> (National Records of Scotland) · Marriage and family</li>
+<li>Thu 10 Dec · <a href="https://www.gov.uk/government/statistics/announcements/household-overcrowding-birth-outcomes-and-infant-mortality-england-2011-to-2022">Household overcrowding, birth outcomes and infant mortality, England: 2011 to 2022</a> (ONS, provisional date) · Marriage and family</li>
+<li>Thu 17 Dec · <a href="https://www.gov.uk/government/statistics/announcements/family-court-statistics-quarterly-january-to-march-2026--2">Family court statistics quarterly: July to September 2026</a> (MOJ, provisional date) · Marriage and family</li>
+<li>Thu 17 Dec · <a href="https://www.gov.uk/government/statistics/announcements/stability-measures-for-children-looked-after-in-england-2026">Stability measures for children looked after in England: 2026</a> (DfE, provisional date) · Marriage and family · Parental rights and education</li>
+<li>Thu 19 Nov · <a href="https://www.gov.uk/government/statistics/announcements/finalised-suicide-statistics-in-northern-ireland-2025">Finalised Suicide Statistics in Northern Ireland, 2025</a> (NISRA) · Assisted dying</li>
+<li>Thu 19 Nov · <a href="https://www.gov.uk/government/statistics/announcements/modern-slavery-nrm-and-dtn-statistics-july-to-september-2026">Modern Slavery: NRM and DtN statistics, year to September 2026</a> (Home Office, provisional date) · Prostitution, trafficking and sexual exploitation</li>
+<li>Tue 24 Nov · <a href="https://www.publichealthscotland.scot/publications/forthcoming-publications/">IVF Waiting Times</a> (Public Health Scotland) · Surrogacy and embryology</li>
+</ul>
+<h2>Reference</h2>
+<h3>Bills we track, all legislatures</h3>
+<div class="tablewrap"><table>
+<tr><th>Bill</th><th>Where</th><th>Stage</th><th>Next</th><th>Issue</th><th>Why we track it</th><th>Movement</th></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4124">Health Bill</a></td><td>Westminster</td><td>Lords, Committee stage</td><td>Mon 9 Nov</td><td>Gender medicine (children), Sex-based rights</td><td>NC142 (puberty blockers) and NC143 (single-sex facilities) were defeated on division at Commons report on 8 Sep 2026 (108-357 and 106-302); Lords committee day 1 is Wed 28 Oct 2026, where amendments on both can be tabled again</td><td>▲ moved</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4083">Courts and Tribunals Bill</a></td><td>Westminster</td><td>Lords, Committee stage</td><td>Tue 10 Nov</td><td>Parental rights and education, Marriage and family</td><td>Clause 17 repeals the Children Act presumption that both parents' involvement furthers the child's welfare; family and parental rights</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4144">Complications from Abortions (Annual Report) Bill [HL]</a></td><td>Westminster</td><td>Lords, 2nd reading</td><td>Fri 20 Nov</td><td>Abortion</td><td>Would require annual reporting of abortion complications; transparency we back</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4178">Hospice Funding Bill</a></td><td>Westminster</td><td>Commons, 2nd reading</td><td>Fri 27 Nov</td><td>Assisted dying</td><td>Palliative care funding; the positive alternative to assisted suicide</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4171">Relationships and Sex Education (Further Education Sector) Bill</a></td><td>Westminster</td><td>Commons, 2nd reading</td><td>Fri 4 Dec</td><td>Parental rights and education</td><td>Extends RSE rules into further education; parental rights watch</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4176">Child-like Sexual Abuse Dolls (Offences) Bill</a></td><td>Westminster</td><td>Commons, Report stage</td><td>Fri 5 Feb</td><td>Parental rights and education</td><td>Criminalises child-like sex dolls; child protection, and the taxonomy phrase 'child sexual abuse' misses the title's 'Child-like Sexual Abuse'</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4254">Immigration and Asylum Bill</a></td><td>Westminster</td><td>Commons, Report stage</td><td>none set</td><td>Migration</td><td>Government migration bill in committee; watch amendments touching family life, religious conversion claims and free speech</td><td>▲ moved</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4277">Registration of Stillbirths (England and Wales) Bill</a></td><td>Westminster</td><td>Commons, 1st reading</td><td>none set</td><td>Abortion</td><td>Legal recognition for babies stillborn before 24 weeks; recognition of the unborn, adjacent to our abortion work</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4156">Infants, Parents and Carers Bill</a></td><td>Westminster</td><td>Commons, Report stage</td><td>none set</td><td>Parental rights and education</td><td>Duties owed to infants and their parents; parental rights watch</td><td>no change</td></tr>
+<tr><td><a href="https://bills.parliament.uk/bills/4157">Terminally Ill Adults (End of Life) Bill</a></td><td>Westminster</td><td>Commons, 2nd reading</td><td>Defeated at second reading, 270 to 286 (11 Sep 2026)</td><td>Assisted dying</td><td>The assisted suicide bill; our core opposition priority this session</td><td>closing</td></tr>
+<tr><td>Assisted Dying for Terminally Ill Adults (Scotland) Bill</td><td>Holyrood</td><td>Stage 3, 17 Mar 2026</td><td>none set</td><td>Assisted dying</td><td></td><td>-</td></tr>
+<tr><td>Children (Withdrawal from Religious Education and Amendment of UNCRC Compatibility Duty) (Scotland) Bill</td><td>Holyrood</td><td>Stage 3, 17 Feb 2026</td><td>none set</td><td>Parental rights and education</td><td></td><td>-</td></tr>
+<tr><td>Prostitution (Offences and Support) (Scotland) Bill</td><td>Holyrood</td><td>Stage 1, 3 Feb 2026</td><td>none set</td><td>Prostitution, trafficking and sexual exploitation</td><td></td><td>-</td></tr>
+<tr><td>Conversion Practices (Criminalisation) Bill</td><td>NI Assembly</td><td>Committee</td><td>Thu 12 Nov</td><td>Conversion practices</td><td>Committee for Communities</td><td>-</td></tr>
+<tr><td>Marriage and Civil Partnership Bill</td><td>NI Assembly</td><td>Committee</td><td>Tue 10 Nov</td><td>Marriage and family</td><td>Committee for Finance</td><td>-</td></tr>
+</table></div>
+<p class="key">Movement: NEW = first appearance on the board; ▲ moved = stage or next date changed since last edition; no change = as last edition; closing = final entry, the bill leaves the board next week.</p>
+<h3>Recorded votes</h3>
+<p class="key">Divisions on our issues last week (Mon 2 to Sun 8 November), at Westminster and in the devolved legislatures, one line per debate. Results and tallies are the record; which way a vote went for us is a human call.</p>
+<ul>
+<li>Mon 2 Nov · <strong>NI Assembly</strong> · <a href="https://data.niassembly.gov.uk/plenary.asmx/GetDivisionResult?documentId=500516">Relationships and Sexuality Education</a>, result and tally not in the store</li>
+</ul>
+<h3>Secondary legislation</h3>
+<div class="tablewrap"><table>
+<tr><th>Instrument</th><th>Procedure</th><th>Status</th></tr>
+<tr><td><a href="https://statutoryinstruments.parliament.uk/instrument/G6pPGK1m">Children's Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026</a> Under the Children's Wellbeing and Schools Act 2026. The Act's first implementing regulations; further commencement regulations expected on the September order paper. <a href="https://votes.parliament.uk/Votes/Commons/Division/2402">Commons vote 369 to 102</a> · <a href="https://www.legislation.gov.uk/ukdsi/2026/9780348283426">full text</a></td><td><span class="proc" title="Laid as a draft: it cannot become law until both Houses have voted to approve it.">Draft affirmative</span></td><td>Approved by both Houses; made 2026-07-16</td></tr>
+</table></div>
+<h3>Parliamentarians on our issues</h3>
+<p class="key">Debates and motions from any member of either House touching our campaign areas this week. Written questions have their own section above; division votes are counted on member profiles rather than listed here.</p>
+<p><strong>Who spoke, and which way</strong></p>
+<p class="key">Every member who spoke in a debate on our ground, with the direction the stance pass read from their own words -- not their party's whip. "Not yet scored" means the pass has not reached that speech.</p>
+<p><strong>Social Media: Ban for Under-16s</strong> · Commons · Mon 2 Nov · <a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/">Hansard</a> · 10 speakers on our ground</p>
+<div class="tablewrap"><table>
+<tr><th>Member</th><th>Direction</th><th>What they argued</th></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-D5930D37-2037-41CF-8719-91DB8FD38F6F">Anna Sabine</a> (Liberal Democrat, Frome and East Somerset) (x2)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-4218F2C4-4A65-4A60-9681-5FD8BD773206">Cat Eccles</a> (Labour, Stourbridge)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-06D03C87-974E-41D8-B887-AA179C3F234B">Dr Scott Arthur</a> (Labour, Edinburgh South West)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-F003B22E-017B-4ADD-961C-8B5802DD50DD">Fred Thomas</a> (Labour, Plymouth Moor View)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-CFF1072D-9E03-491F-AF97-7A8B1A129649">Ian Murray</a> (Labour, Edinburgh South) (x3)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-20E9E65C-39FD-4280-9907-0244981B7D5A">James Wild</a> (Conservative, North West Norfolk)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-53905A2E-8234-4D8D-838D-065F4EB64CE3">Josh Dean</a> (Labour, Hertford and Stortford)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-766664C8-70FC-4A35-BCFD-62A37CB3C6BE">Ms Julie Minns</a> (Labour, Carlisle)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-D8571568-3C9F-4F25-B444-0CA5E1D878C7">Perran Moon</a> (Independent, Camborne and Redruth)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Commons/2026-11-02/debates/CBE0092E-4F0B-4B55-A2D4-BBE6980198AE/#contribution-38A1BC24-8B35-4304-A035-9D97AC4948E6">Tony Vaughan</a> (Labour, Folkestone and Hythe) (x2)</td><td>Not yet scored</td><td></td></tr>
+</table></div>
+<p><strong>Representation of the People Bill</strong> · Lords · Mon 2 Nov · <a href="https://hansard.parliament.uk/Lords/2026-11-02/debates/4447A8C8-772D-4F1A-8CB8-9AEEB07BF95E/">Hansard</a> · 3 speakers on our ground</p>
+<div class="tablewrap"><table>
+<tr><th>Member</th><th>Direction</th><th>What they argued</th></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-11-02/debates/4447A8C8-772D-4F1A-8CB8-9AEEB07BF95E/#contribution-E7954EA5-F30A-4814-AAF0-D6EFD130C9B3">Baroness Taylor of Stevenage</a> (Labour, Life peer)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-11-02/debates/4447A8C8-772D-4F1A-8CB8-9AEEB07BF95E/#contribution-6D057207-DACD-4CB1-A000-65ECE6D8EDBC">Lord Rennard</a> (Liberal Democrat, Life peer)</td><td>Not yet scored</td><td></td></tr>
+<tr><td><a href="https://hansard.parliament.uk/Lords/2026-11-02/debates/4447A8C8-772D-4F1A-8CB8-9AEEB07BF95E/#contribution-717703B5-2651-4AF6-91D9-1BAB4941769C">Lord Young of Acton</a> (Conservative, Life peer)</td><td>Not yet scored</td><td></td></tr>
+</table></div>
+<h3>Coverage notes</h3>
+<ul>
+<li>sitting-days: NI plenaries: robots.txt for data.niassembly.gov.uk unreachable (502); host skipped until it answers</li>
+</ul>
+<p class="key">Compiled from Parliament's open data feeds and the devolved legislatures' and governments' published business via the CitizenGO issue taxonomy v1.32 with human review.</p>
+</div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body></html>

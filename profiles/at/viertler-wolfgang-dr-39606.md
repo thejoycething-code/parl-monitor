@@ -1,6 +1,6 @@
 # Viertler Wolfgang, Dr.
 
-Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 5 Salzburg (Salzburg)
@@ -12,6 +12,11 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: FPÖ (25 March 2026 to now).
+
+## 5CA placement
+
+- prostitution and trafficking (Bundesrat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Votes on our ground (6)
 
@@ -34,6 +39,18 @@ Every vote:
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Ersatzmitglied, since 29 September 2026)** (on our ground: the family committee); **Gesundheitsausschuss des Bundesrates (Mitglied, since 7 April 2026)** (on our ground: the health committee); **Justizausschuss des Bundesrates (Mitglied, since 7 April 2026)** (on our ground: the justice committee); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Ersatzmitglied, since 7 April 2026); Ausschuss für auswärtige Angelegenheiten des Bundesrates (Mitglied, since 7 April 2026); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Mitglied, since 29 September 2026); Ausschuss für Land-, Forst- und Wasserwirtschaft des Bundesrates (Ersatzmitglied, since 29 September 2026); Ausschuss für Sportangelegenheiten des Bundesrates (Ersatzmitglied, since 7 April 2026); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 29 September 2026); Ausschuss für Verfassung und Föderalismus des Bundesrates (Mitglied, since 7 April 2026); Ausschuss für Verfassung und Föderalismus des Bundesrates (Schriftführer, since 8 April 2026); Finanzausschuss des Bundesrates (Ersatzmitglied, since 29 September 2026); Landesverteidigungsausschuss des Bundesrates (Ersatzmitglied, since 29 September 2026); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Mitglied, since 10 April 2026); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 7 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Land Salzburg Gesundheits-Holding GmbH, Sebastian-Stief-Gasse 2, 5020 Salzburg, FN 649409p | stv. Vorsitzender des Aufsichtsrats | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | on.project.Projektmanagementgesellschaft m.b.H., Stampferau 5 5730 Mittersill, FN 218050 m | Geschäftsführer | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Privatstiftung Sparkasse Mittersill, Stadtplatz 4, 5730 Mittersill, 234952v | Mitglied des Vorstands (bis 15.04.2026) | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 9 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

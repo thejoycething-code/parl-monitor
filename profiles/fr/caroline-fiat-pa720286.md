@@ -1,0 +1,67 @@
+# Caroline Fiat
+
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** not given by the source
+- **Status:** not on the source's current list
+- **Source id:** `PA720286`
+
+## Length of service
+
+- **Last period ended:** 9 June 2024
+- **Periods:** 21 June 2017 to 9 June 2024 (Assemblée nationale; legislature 15, 16)
+- **What the source covers:** every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: FI (first 4 July 2017, last 22 February 2022); LFI-NUPES (first 11 July 2022, last 7 June 2024).
+
+## Votes on our ground (235)
+
+Recorded positions (235): “pour” 104, “contre” 99, “abstention” 21, “nonVotant” 11.
+By area (every vote): abortion: “pour” 11, “nonVotant” 4, “contre” 2; assisted dying: “contre” 64, “pour” 25, “abstention” 4, “nonVotant” 1; conversion practices: “pour” 1; sex-based rights: “nonVotant” 6, “pour” 4; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 15, “abstention” 11, “contre” 10; surrogacy and embryology: “pour” 47, “contre” 21, “abstention” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 146 vote(s): with their party's majority 141, against it 5.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 7 Jun 2024 | pour | LFI-NUPES (at the vote) | [l'amendement n° 518 de Mme Iborra et l'amendement identique suivant à l'article 7 du projet de loi relatif à l'accompagnement des malades e…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4105) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 3204 de M. Bentz à l'article 7 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4104) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 1016 de M. Odoul à l'article 7 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4103) | assisted dying, tier 2 |
+| 7 Jun 2024 | pour | LFI-NUPES (at the vote) | [l'amendement n° 1864 de M. Pilato à l'article 7 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4102) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 845 de Mme Rilhac et les amendements identiques suivants à l'article 7 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4101) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 2134 de Mme Rousseau à l'article 7 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4100) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 255 de M. Hetzel à l'article 7 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4099) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement de suppression n° 93 de M. Bazin et les amendements identiques suivants à l'article 7 du projet de loi relatif à l'accompagnem…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4098) | assisted dying, tier 2 |
+| 7 Jun 2024 | pour | LFI-NUPES (at the vote) | [l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture).; on: Accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4097) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 2300 de Mme Hamelet à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lec…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4096) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 913 de M. de Courson à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4095) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 2213 de M. Delautrette à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4089) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 2212 de M. Delautrette et l'amendement identique suivant à l'article 6 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4088) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 825 de M. Juvin à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4087) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 252 de M. Hetzel à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectur…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4086) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 156 de M. Hetzel et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4085) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 75 de M. Bazin et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4084) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 1246 de Mme Petel à l'article 6 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lectu…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4082) | assisted dying, tier 2 |
+| 6 Jun 2024 | contre | LFI-NUPES (at the vote) | [l'amendement n° 65 de M. Bazin et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4081) | assisted dying, tier 2 |
+| 6 Jun 2024 | pour | LFI-NUPES (at the vote) | [le sous-amendement n° 3517 de M. Clouet à l'amendement n° 1723 de Mme Bannier à l'article 6 du projet de loi relatif à l'accompagnement des…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4079) | assisted dying, tier 2 |
+
+215 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Feb 2018 | [Euthanasie et suicide assisté, pour une fin de vie digne](https://www.assemblee-nationale.fr/dyn/15/dossiers/euthanasie_suicide_assiste) | DLR5L15N36228 | first author (initiator of the dossier) | assisted dying |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

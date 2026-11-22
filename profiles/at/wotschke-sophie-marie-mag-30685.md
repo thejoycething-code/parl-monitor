@@ -1,6 +1,6 @@
 # Wotschke Sophie Marie, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -12,6 +12,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: NEOS (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -49,17 +60,34 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
+| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
 | 2 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026](https://www.parlament.gv.at/gegenstand/XXVIII/I/567) | XXVIII/I/567 | named on the item (Ausschussbericht) | assisted dying, **watched** |
-| 30 Jun 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/51) | XXVIII/AAA/51 | named on the item (Abänderungsantrag im Ausschuss) | assisted dying, **watched** |
-| 20 May 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/68) | XXVIII/AA/68 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 30 Jun 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/51) | XXVIII/AAA/51 | named on the item (Abänderungsantrag im Ausschuss) | assisted dying, **watched** |
+| 20 May 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/68) | XXVIII/AA/68 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
 
-## Committees and groups (18)
+## Committees and groups (21)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Ersatzmitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Ersatzmitglied, since 26 February 2025)** (on our ground: the human rights committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Arbeit und Soziales (Ersatzmitglied, since 26 February 2025); Ausschuss für Bauten und Wohnen (Mitglied, since 9 September 2026); Ausschuss für Bauten und Wohnen (Schriftführerin, since 26 February 2025); Ausschuss für innere Angelegenheiten (Mitglied, since 14 March 2025); Ausschuss für Konsumentenschutz (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Ersatzmitglied, since 14 March 2025); Umweltausschuss (Ersatzmitglied, since 14 March 2025); Umweltausschuss (Mitglied, since 26 February 2025); Unvereinbarkeitsausschuss (Ersatzmitglied, since 14 March 2025); Verfassungsausschuss (Ersatzmitglied, since 14 March 2025); Verfassungsausschuss (Mitglied, since 10 November 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Griechenland, Zypern, Malta (Mitglied); Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Zentralamerika (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 14 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2024 |  | 2 (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Junge liberale NEOS - JUNOS | Bundesvorsitzende (bis 16.10.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS | Mitglied des Bundesvorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS Niederösterreich | Mitglied des Landesteams (ab 09.11.2024) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | home4students Österreichische Studentenförderungsstiftung | Mitglied des Kuratoriums | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Bezirksgericht Mödling | Gerichtspraktikantin (bis 31.03.2025) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 29 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

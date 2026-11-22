@@ -1,6 +1,6 @@
 # Litzke Manuel, BSc (WU)
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 8B Vorarlberg Süd (V)
@@ -12,6 +12,10 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
 
 ## Votes on our ground (56)
 
@@ -51,11 +55,28 @@ The latest 20:
 |---|---|---|---|---|
 | 23 Sep 2026 | [Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/1021) | XXVIII/A/1021 | named on the item (Selbständiger Antrag) | sex-based rights, **watched** |
 
-## Committees and groups (9)
+## Committees and groups (12)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 24 September 2026); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Finanzausschuss (Mitglied, since 26 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Mitglied, since 24 September 2026); Sportausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Griechenland, Zypern, Malta (Mitglied); Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Liechtenstein (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2024 |  | 2 (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bludenz | Stadtparteiobmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Ring Freiheitlicher Jugend (RFJ) Vorarlberg | Obmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Vorarlberger Freiheitliche - FPÖ | Mitglied des Landesparteivorstandes (ab 12.09.2025) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadt Bludenz | Stadtvertreter (ab 12.04.2025) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | T-Systems Austria GesmbH | Praktikant im Controlling (bis 31.01.2025) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 29 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

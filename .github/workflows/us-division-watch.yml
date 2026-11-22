@@ -14,16 +14,26 @@ name: US division watch
 # minutes after the gavel; the crawler, not the Clerk, is the limit). So
 # three slots: 22:40 London Mon-Fri, 01:40 and 04:40 London Tue-Sat.
 #
-# THE SENATE HALF RUNS HERE ONLY. senate.gov refuses the Mac Mini's network
+# THE SENATE CRON IS GONE (6 November 2026: Chris, "Yes"). senate.gov has
+# refused GitHub's runners too since late October (403, then a bot
+# challenge), so the Senate job failed every morning from 27 October. The
+# Mini now briefs Senate votes from the Congressional Record after the House
+# half (jobs/us-division-watch.sh, tools/us_division_brief.py --source
+# record). The `senate` job stays for a hand dispatch, should senate.gov
+# answer GitHub again. What follows is the history.
+#
+# The Senate half ran here only. senate.gov refuses the Mac Mini's network
 # (403, 9 October 2026) and answers GitHub's runners, so the `senate` job is
 # not gated: it is the only reader. Two slots after the Senate's evening
 # votes (the vote files of the fixtures were modified 50 minutes to hours
 # after the vote): 00:50 and 03:50 UTC Tue-Sat, about ten minutes a week.
+#
+# ONLY THE SENATE CRON IS LEFT (22 October 2026: Chris, "go ahead with 1-3" --
+# repo going private, Actions minutes). The Mac Mini runs the House half at
+# its three slots (tools/mini_run.sh us-division-watch), so the House backup
+# crons went; the Senate half has no other reader and no other clock, and
+# with the Failure alert workflow gone it DMs its own failure (last step).
 on:
-  schedule:
-    - cron: "40 21 * * 1-5"        # House: 22:40 London (BST), the Mini first
-    - cron: "40 0,3 * * 2-6"       # House: 01:40 and 04:40 London (BST), the Mini first
-    - cron: "50 0,3 * * 2-6"       # Senate: GitHub only
   workflow_dispatch:
     inputs:
       since:
@@ -151,3 +161,13 @@ jobs:
             sleep $(( attempt * 10 + RANDOM % 10 ))
           done
           echo "push failed six times"; exit 1
+      - name: DM the failure
+        # Its own alert (22 October 2026): alert.yml, the workflow_run watcher,
+        # is gone, and this half runs only here, so nothing on the Mini would
+        # notice it failing. The step already holds the Slack token above.
+        if: failure()
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_DM_USER_ID: U05LJP0BT61
+          FAILED_WORKFLOW: US division watch (Senate)
+        run: python3 tools/alert_failure.py

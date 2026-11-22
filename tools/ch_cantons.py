@@ -39,6 +39,16 @@ single-page app with an undocumented backend, small cantons not probed yet).
       and reports). The search of messages and acts is disallowed by
       robots.txt and is not read.
 
+RECORDED VOTES FROM OPENPARLDATA.CH (23 October 2026: Chris, 'source the
+data where we are short'). The cantons with no vote source of their own here
+(Zürich, Lucerne, Uri, Schwyz, Glarus, Fribourg, Ticino, Valais, Jura and
+the rest of OPD_VOTE_CANTONS) get their recorded votes, totals as published
+with the business they were on, from OpenParlData.ch's /votings (CC BY 4.0,
+approved by Chris on 16 October 2026 for the cantons it covers except
+Aargau): one list request a run, as the last step (fetch_opd_votes). Rows
+are keyed '<canton>/v/opd-<id>', counts_from 'OpenParlData.ch', and carry no
+act_key: they are classified on the business's own title.
+
 ALTERNATIVE ROUTES (13 October 2026, branch access-routes; Chris: "Email all
 and explore external ways too"). The open-data portals of Basel-Stadt,
 Basel-Landschaft, St. Gallen and Thurgau (robots.txt: Disallow /api/) and
@@ -207,6 +217,11 @@ CANTONS = {
 ORDER = ("zh", "be", "sg", "bl", "bs", "tg", "ag", "vd", "ti", "ge")
 LANGUAGE = {"zh": "de", "be": "de", "ge": "fr", "vd": "fr", "ti": "it", "sg": "de", "bl": "de",
             "bs": "de", "tg": "de", "ag": "de"}
+# The OpenParlData vote cantons (23 October 2026): their own language.
+for _c, _l in (("lu", "de"), ("ur", "de"), ("sz", "de"), ("ow", "de"), ("nw", "de"), ("gl", "de"),
+               ("zg", "de"), ("fr", "fr"), ("so", "de"), ("sh", "de"), ("ar", "de"), ("ai", "de"),
+               ("gr", "de"), ("vs", "fr"), ("ne", "fr"), ("ju", "fr")):
+    LANGUAGE.setdefault(_c, _l)
 # Cantons with no submission date in the source (see STATUS AND DATES).
 UNDATED = ("ge", "vd", "ti", "bs")
 
@@ -322,6 +337,42 @@ AG_SINCE = "2025-01-01"      # the Grosser Rat's legislature began in January 20
 BS_ODS = "https://data.bs.ch/api/explore/v2.1/catalog/datasets/"
 POLITE_HOSTS = ("data.bs.ch", "data.tg.ch", "data.bl.ch", "grosserrat.bs.ch")
 POLITE_S = 3.0              # seconds between two requests to one of these hosts
+
+# --- OpenParlData.ch: recorded votes of the cantons with no vote source here ------
+# 23 October 2026 (Chris, 'source the data where we are short'). OpenParlData.ch
+# (api.openparldata.ch, CC BY 4.0, robots.txt allows us; approved by Chris on
+# 16 October 2026 for the cantons it covers except Aargau, and already read
+# for their agendas by src/regional_agendas/ch.py) republishes the cantonal
+# parliaments' recorded votes: each voting's title, date, the business
+# (affair) it was on, its published totals (yes, no, abstention, absent) and
+# what a yes and a no meant, with a link to the canton's own document. One
+# list request a run, the votings since the newest stored (a quarter on the
+# first read), the cantons below only: Bern, Basel-Landschaft, Basel-Stadt,
+# St. Gallen and Thurgau keep their own sources (votes with members'
+# positions), and Aargau stays refused (its own robots.txt). Measured on 23
+# October 2026: since 20 August, votings for Lucerne 128, Valais 95, Ticino
+# 89, Fribourg 61, Zürich 41, Jura 23, Uri 16, Glarus 13 and Schwyz 13. The
+# member positions (/votings/<id>/votes) are not read: totals as published,
+# classified on the business's title in the canton's language.
+OPD_API = "https://api.openparldata.ch/v1/"
+OPD_VOTINGS = (OPD_API + "votings/?body_key={keys}&date_from={since}&sort_by=-date&limit={limit}"
+               "&offset={offset}")
+OPD_PAGE = 1000
+OPD_MAX_PAGES = 3
+OPD_FIRST_DAYS = 92
+OPD_COUNTS = "OpenParlData.ch"          # ch_canton_divisions.counts_from of these rows
+OPD_VOTE_CANTONS = {
+    "zh": ("Kantonsrat Zürich", "de"), "lu": ("Kantonsrat Luzern", "de"),
+    "ur": ("Landrat Uri", "de"), "sz": ("Kantonsrat Schwyz", "de"),
+    "ow": ("Kantonsrat Obwalden", "de"), "nw": ("Landrat Nidwalden", "de"),
+    "gl": ("Landrat Glarus", "de"), "zg": ("Kantonsrat Zug", "de"),
+    "fr": ("Grand Conseil fribourgeois", "fr"), "so": ("Kantonsrat Solothurn", "de"),
+    "sh": ("Kantonsrat Schaffhausen", "de"), "ar": ("Kantonsrat Appenzell Ausserrhoden", "de"),
+    "ai": ("Grosser Rat Appenzell Innerrhoden", "de"), "gr": ("Grosser Rat Graubünden", "de"),
+    "ti": ("Gran Consiglio ticinese", "it"), "vd": ("Grand Conseil vaudois", "fr"),
+    "vs": ("Grand Conseil du Valais", "fr"), "ne": ("Grand Conseil neuchâtelois", "fr"),
+    "ge": ("Grand Conseil de Genève", "fr"), "ju": ("Parlement jurassien", "fr"),
+}
 BS_SETS = {"geschaefte": "100311", "dokumente": "100313", "vorgaenge": "100314",
            "abstimmungen": "100186"}
 # Dataset links go straight to the page (15 October 2026): data.bs.ch and
@@ -2218,6 +2269,79 @@ def fetch_aargau(client, conn=None, today=None, log=print, budget=None):
     return parse_ag(client.get_json(AG_INDEX, FEED, "ag-ags-index", timeout=120)), 0
 
 
+def _lang_text(value, lang):
+    """One language's text from OpenParlData's {lang: text} field (or a plain
+    string): the canton's language first, then German, French, Italian."""
+    if isinstance(value, str):
+        return value
+    value = value or {}
+    for k in (lang, "de", "fr", "it", "rm"):
+        if value.get(k):
+            return " ".join(str(value[k]).split())
+    return None
+
+
+def parse_opd_votings(data, cantons=OPD_VOTE_CANTONS):
+    """ch_canton_divisions rows from one OpenParlData /votings page: the
+    cantons in `cantons` only, totals as published."""
+    out = []
+    for r in (data or {}).get("data") or []:
+        canton = (r.get("body_key") or "").lower()
+        if canton not in cantons or not r.get("id") or not r.get("date"):
+            continue
+        lang = cantons[canton][1]
+        voting = _lang_text(r.get("title"), lang)
+        affair = _lang_text(r.get("affair_title"), lang)
+        subject = (affair if affair and voting == affair else
+                   ": ".join(x for x in (affair, voting) if x)) or "Abstimmung"
+        meaning = [x for x in (("Ja: " + _lang_text(r.get("meaning_of_yes"), lang))
+                                if _lang_text(r.get("meaning_of_yes"), lang) else None,
+                               ("Nein: " + _lang_text(r.get("meaning_of_no"), lang))
+                                if _lang_text(r.get("meaning_of_no"), lang) else None) if x]
+        # The published outcome when it is a word ('Non', 'no'; OpenParlData
+        # passes Lucerne's '+' and Ticino's tally strings through, which the
+        # totals already say), then what a yes and a no meant.
+        words = [x for x in (_lang_text(r.get("decision"), lang), r.get("results_string"))
+                 if x and re.search(r"[A-Za-zÀ-ÿ]{2}", x) and not re.search(r"\d", x)]
+        result = "; ".join(words[:1] + meaning) or None
+        out.append({"key": "{0}/v/opd-{1}".format(canton, r["id"]), "canton": canton,
+                    "act_key": None, "act_title": affair or voting,
+                    "date": r["date"][:10], "subject": subject[:600], "result": result,
+                    "yes": r.get("results_yes"), "no": r.get("results_no"),
+                    "abstain": r.get("results_abstention"),
+                    "url": _lang_text(r.get("url_external"), lang) or r.get("url_api"),
+                    "source_url": r.get("url_api"), "counts_from": OPD_COUNTS})
+    return out
+
+
+def opd_since(conn, today):
+    got = conn.execute("SELECT MAX(date) FROM ch_canton_divisions WHERE counts_from=?",
+                       (OPD_COUNTS,)).fetchone() if conn is not None else None
+    if got and got[0]:
+        return got[0][:10]
+    return (datetime.date.fromisoformat(today) - datetime.timedelta(days=OPD_FIRST_DAYS)).isoformat()
+
+
+def fetch_opd_votes(client, conn, today, log=print):
+    """The OpenParlData votings of OPD_VOTE_CANTONS since the newest stored."""
+    since = opd_since(conn, today)
+    keys = ",".join(c.upper() for c in OPD_VOTE_CANTONS)
+    votes = []
+    for page in range(OPD_MAX_PAGES):
+        data = client.get_json(OPD_VOTINGS.format(keys=keys, since=since, limit=OPD_PAGE,
+                                                  offset=page * OPD_PAGE),
+                               FEED, "opd-votings-{0}-p{1}".format(since, page), timeout=120)
+        rows = parse_opd_votings(data)
+        votes += [v for v in rows if v["date"] >= since]
+        # The list is newest first and, measured on 23 October 2026, does not
+        # apply date_from (nor body_key): stop at the first page reaching back
+        # past `since`.
+        dates = [str(r.get("date") or "")[:10] for r in (data or {}).get("data") or []]
+        if not ((data or {}).get("meta") or {}).get("has_more") or (dates and min(dates) < since):
+            break
+    return since, votes
+
+
 FETCH = {"zh": fetch_zuerich, "be": fetch_bern, "ge": fetch_geneva, "vd": fetch_vaud,
          "ti": fetch_ticino, "sg": fetch_stgallen, "bl": fetch_baselland, "bs": fetch_baselstadt,
          "tg": fetch_thurgau, "ag": fetch_aargau}
@@ -2259,6 +2383,8 @@ def main(argv=None):
     ap.add_argument("--reclassify", action="store_true")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--today", default=None, help=argparse.SUPPRESS)   # tests: a fixed day
+    ap.add_argument("--opd-votes", action="store_true",
+                    help="with --canton, also read the OpenParlData.ch votes step")
     ap.add_argument("--dry-run", action="store_true",
                     help="read each canton once, print what was parsed, store nothing")
     args = ap.parse_args(argv)
@@ -2332,9 +2458,33 @@ def main(argv=None):
                   CANTONS[canton], n, ours, new, moved,
                   "; {0} vote(s){1}".format(len(votes), ", {0} member vote(s)".format(npos)
                                             if npos else "") if votes else ""))
+    if not args.canton or args.opd_votes:
+        gaps += store_opd_votes(client, conn, today, tax)
     summary(conn)
     conn.close()
     return 3 if gaps else 0
+
+
+def store_opd_votes(client, conn, today, tax, log=print):
+    """The OpenParlData votes step: 0, or 1 on a gap (last run's rows stand)."""
+    try:
+        since, votes = fetch_opd_votes(client, conn, today, log=log)
+    except (FetchError, ValueError, KeyError) as e:
+        _gap(conn, today, "OpenParlData.ch votes: not read ({0})".format(str(e)[:200]), log=log)
+        return 1
+    for v in votes:
+        store_vote(conn, v, today, tax=tax)
+    conn.commit()
+    per = {}
+    for v in votes:
+        per[v["canton"]] = per.get(v["canton"], 0) + 1
+    ours = sum(1 for v in votes if conn.execute(
+        "SELECT areas FROM ch_canton_divisions WHERE vote_key=?", (v["key"],)).fetchone()[0]
+        not in ("[]", "[11]"))
+    log("ch-cantons: OpenParlData.ch votes since {0}: {1} ({2}); {3} on our ground".format(
+        since, len(votes), ", ".join("{0} {1}".format(c, n) for c, n in sorted(per.items()))
+        or "none", ours))
+    return 0
 
 
 if __name__ == "__main__":

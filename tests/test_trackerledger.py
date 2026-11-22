@@ -198,6 +198,94 @@ class SignedStanceTests(unittest.TestCase):
         self.assertTrue(any("corrected div:c2052:aye" in x for x in notes))
         self.assertEqual(tl.apply_signed_stances(conn, self.CFG, log=notes.append), 0)   # idempotent
 
+    def test_an_unscored_signed_division_holds_both_lobbies_at_zero(self):
+        # Chris, 28 October 2026, on the school phone votes: "we are interested but
+        # we won't score the vote". The old +2/-2 rows are overwritten with 0.
+        cfg = {"issues": [{"id": "x", "area": 6}],
+               "divisions": [{"id": 2275, "issue": "x", "signed_off": True, "our_side": tl.UNSCORED,
+                              "meaning_aye": "a", "meaning_no": "b"}]}
+        conn = store()
+        conn.execute("CREATE TABLE IF NOT EXISTS stance (ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, model TEXT, scored_at TEXT)")
+        conn.execute("INSERT INTO stance VALUES ('div:c2275:aye', 2, 'old', ?, '2026-09-11')", (tl.SIGNED_MODEL,))
+        conn.commit()
+        tl.apply_signed_stances(conn, cfg, log=lambda *_: None)
+        rows = {r[0]: (r[1], r[2]) for r in conn.execute("SELECT ref, stance, why FROM stance")}
+        self.assertEqual(rows["div:c2275:aye"][0], 0)
+        self.assertEqual(rows["div:c2275:no"][0], 0)
+        self.assertIn("not scored", rows["div:c2275:aye"][1])
+
+
+class NotAreasTests(unittest.TestCase):
+    """Chris, 22 November 2026: the children's social media votes come OFF the
+    parental-rights topic (area 6) entirely: "an online safety vote, not parental
+    rights", and CitizenGO UK has no agreed online safety position. Not flipped, not
+    scored 0, not moved to another topic: on no area, so the parental-rights sheet
+    rests on the remaining parental-rights, RSHE and schools evidence. Before this
+    the Aye on 15 and 22 April 2026 (Government side) placed some 240 Labour MPs at +
+    and the Conservatives at - on the 16 November parental-rights sheet."""
+
+    SOCIAL_MEDIA = {2270, 2271, 2320, 2338}    # LA37 VPNs, LA38 x3 (9 Mar, 15 Apr, 22 Apr 2026)
+    SCHOOL_PHONES = {1950, 2275, 2323}         # unscored, and still on area 6
+
+    def _vote(self, conn, mid, ref, areas, stance, date="2026-04-22"):
+        from src import intel
+        intel.record_event(conn, mid, date, "vote", ref, "Voted: Children's Wellbeing and Schools Bill", areas=areas)
+        conn.execute("INSERT OR REPLACE INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', ?, '2026-11-22')",
+                     (ref, stance, tl.SIGNED_MODEL))
+        conn.commit()
+
+    def test_the_social_media_votes_are_off_area_6_in_the_tracker(self):
+        off = tl.not_areas(tl.load_config())
+        for d in self.SOCIAL_MEDIA:
+            self.assertEqual(off.get("div:c%d" % d), {6}, "division %d" % d)
+        for d in self.SCHOOL_PHONES:
+            self.assertNotIn("div:c%d" % d, off)
+
+    def test_the_parental_rights_sheet_no_longer_rests_on_them(self):
+        from src import stance
+        conn = store()
+        stance.ensure_table(conn)
+        conn.execute("INSERT INTO members (id, name, party, seat, house) VALUES (1, 'A', 'Labour', 'S1', 'Commons')")
+        conn.execute("INSERT INTO members (id, name, party, seat, house) VALUES (2, 'B', 'Conservative', 'S2', 'Commons')")
+        # A: a Government-side Aye on 22 April, and nothing else on parental rights.
+        self._vote(conn, 1, "div:c2338:aye", [6], 2)
+        # B: a No on 15 April, and a vote against an RSE regulation (with us).
+        self._vote(conn, 2, "div:c2320:no", [6], -2, date="2026-04-15")
+        self._vote(conn, 2, "div:c1583:no", [6], 2, date="2023-06-28")
+        tl.apply_not_areas(conn, tl.load_config(), log=lambda *_: None)
+        rows = {r["member_id"]: r for r in stance.suggest_rows(conn, 6)}
+        self.assertNotIn(1, rows)                                   # no parental-rights evidence left
+        self.assertEqual(rows[2]["decided_ref"], "div:c1583:no")     # placed on the RSE vote alone
+        self.assertNotIn("div:c2320", rows[2]["comments"])
+        # The vote stays on the record, on no area, with its sign-off.
+        got = conn.execute("SELECT areas FROM mp_events WHERE ref = 'div:c2338:aye'").fetchone()[0]
+        self.assertIsNone(got)
+        self.assertEqual(conn.execute("SELECT stance FROM stance WHERE ref = 'div:c2338:aye'").fetchone()[0], 2)
+
+    def test_only_the_named_area_comes_off_and_a_rerun_changes_nothing(self):
+        cfg = {"issues": [{"id": "x", "area": 6}],
+               "divisions": [{"id": 2338, "issue": "x", "not_areas": [6]}, {"id": 2275, "issue": "x"}]}
+        conn = store()
+        stance_rows = [("div:c2338:aye", [6, 7]), ("div:c2338:no", [6]), ("div:c2338:absent", [6]),
+                       ("div:c23380:aye", [6]), ("div:c2275:aye", [6])]
+        from src import intel
+        for i, (ref, areas) in enumerate(stance_rows):
+            intel.record_event(conn, i + 1, "2026-04-22", "vote", ref, "x", areas=areas)
+        self.assertEqual(tl.apply_not_areas(conn, cfg, log=lambda *_: None), 3)
+        got = {r[0]: r[1] for r in conn.execute("SELECT ref, areas FROM mp_events")}
+        self.assertEqual(got["div:c2338:aye"], "[7]")
+        self.assertIsNone(got["div:c2338:no"])
+        self.assertIsNone(got["div:c2338:absent"])
+        self.assertEqual(got["div:c23380:aye"], "[6]")              # another division, untouched
+        self.assertEqual(got["div:c2275:aye"], "[6]")
+        self.assertEqual(tl.apply_not_areas(conn, cfg, log=lambda *_: None), 0)
+
+    def test_a_division_off_its_issue_area_is_ledgered_without_it(self):
+        cfg = {"issues": [{"id": "x", "area": 6}],
+               "divisions": [{"id": 2338, "issue": "x", "not_areas": [6]}, {"id": 2275, "issue": "x"}]}
+        got = {d: a for d, _h, a, _i in tl.missing_divisions(store(), cfg)}
+        self.assertEqual(got, {2338: [], 2275: [6]})
+
 
 class StoreTests(unittest.TestCase):
     """Against the real store, when it is here: no signed-off tracker division may be
@@ -208,9 +296,7 @@ class StoreTests(unittest.TestCase):
         path = os.path.join(ROOT, "data", "parl-monitor.db")
         if not os.path.exists(path):
             self.skipTest("no store")
-        sys.path.insert(0, os.path.join(ROOT, "tools"))
-        import make_vote_tracker
-        cfg = make_vote_tracker.load_config()
+        cfg = tl.load_config()
         signed = {int(d["id"]) for d in cfg.get("divisions") or [] if d.get("id") and d.get("signed_off")}
         conn = sqlite3.connect("file:%s?mode=ro" % path, uri=True)
         try:

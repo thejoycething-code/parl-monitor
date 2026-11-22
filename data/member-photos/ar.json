@@ -1,0 +1,2546 @@
+{
+ "members": {
+  "dip/HCDN1512": {
+   "name": "MASSOT, NICOLAS",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "6ceef053c049dbad.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Nicol%C3%A1s_Massot.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Massot.jpg",
+   "fetched": "2026-10-27",
+   "bytes": 4445,
+   "sitting": true,
+   "credit": "Cámara de Diputados de Argentina, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de Argentina",
+   "source_file": "Nicolás Massot.jpg",
+   "wikidata": "Q21856190"
+  },
+  "dip/HCDN2896": {
+   "name": "TOLOSA PAZ, VICTORIA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "c24616687346abe5.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Victoria_Tolosa_Paz.jpg/250px-Victoria_Tolosa_Paz.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Victoria_Tolosa_Paz.jpg",
+   "fetched": "2026-10-27",
+   "bytes": 4090,
+   "sitting": true,
+   "credit": "Florencia Trincheri, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Florencia Trincheri",
+   "source_file": "Victoria Tolosa Paz.jpg",
+   "wikidata": "Q107209202"
+  },
+  "dip/HCDN3029": {
+   "name": "ALMIRON, LISANDRO",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "03a9db233691c0ed.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Lisandro_Almir%C3%B3n.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Lisandro_Almir%C3%B3n.png",
+   "fetched": "2026-10-27",
+   "bytes": 4254,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Lisandro Almirón.png",
+   "wikidata": "Q125396636"
+  },
+  "dip/HCDN3033": {
+   "name": "STRADA, JULIA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "6542b3488bbf0992.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Julia_Strada_Diputada_Nacional_2023.png/250px-Julia_Strada_Diputada_Nacional_2023.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Julia_Strada_Diputada_Nacional_2023.png",
+   "fetched": "2026-10-27",
+   "bytes": 8723,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina",
+   "source_file": "Julia Strada Diputada Nacional 2023.png",
+   "wikidata": "Q124457466"
+  },
+  "dip/HCDN3037": {
+   "name": "VASQUEZ, PATRICIA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "45103b415813e2bf.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Patricia_V%C3%A1zquez_Diputada_Nacional_2023.png/250px-Patricia_V%C3%A1zquez_Diputada_Nacional_2023.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Patricia_V%C3%A1zquez_Diputada_Nacional_2023.png",
+   "fetched": "2026-10-27",
+   "bytes": 8425,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina",
+   "source_file": "Patricia Vázquez Diputada Nacional 2023.png",
+   "wikidata": "Q124464496"
+  },
+  "dip/HCDN3042": {
+   "name": "BORNORONI, GABRIEL",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "b1723539aac45c88.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gabriel_Bornoroni.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Bornoroni.png",
+   "fetched": "2026-10-27",
+   "bytes": 4780,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina",
+   "source_file": "Gabriel Bornoroni.png",
+   "wikidata": "Q125385980"
+  },
+  "dip/HCDN3044": {
+   "name": "CAMPERO, MARIANO",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "5dcaa30563377a84.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Diputado_Nacional_Mariano_Campero_2023.png/250px-Diputado_Nacional_Mariano_Campero_2023.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Diputado_Nacional_Mariano_Campero_2023.png",
+   "fetched": "2026-10-27",
+   "bytes": 8597,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina, CC0, via Wikimedia Commons",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Cámara de Diputados de la Nación Argentina",
+   "source_file": "Diputado Nacional Mariano Campero 2023.png",
+   "wikidata": "Q125761085"
+  },
+  "dip/HCDN3051": {
+   "name": "PICAT, LUIS ALBINO",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "9def42131c180261.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Luis_Albino_Picat.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Luis_Albino_Picat.png",
+   "fetched": "2026-10-27",
+   "bytes": 4374,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Luis Albino Picat.png",
+   "wikidata": "Q108791277"
+  },
+  "dip/HCDN3052": {
+   "name": "AVILA, FERNANDA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "34b525ec564dd1ce.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Fernanda_Avila.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Fernanda_Avila.png",
+   "fetched": "2026-10-27",
+   "bytes": 4827,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Fernanda Avila.png",
+   "wikidata": "Q124540015"
+  },
+  "dip/HCDN3054": {
+   "name": "SELVA, SABRINA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "6084d3bc6d57b7c6.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sabrina_Selva_Diputada_Nacional_2023.png/250px-Sabrina_Selva_Diputada_Nacional_2023.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sabrina_Selva_Diputada_Nacional_2023.png",
+   "fetched": "2026-10-27",
+   "bytes": 8854,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina",
+   "source_file": "Sabrina Selva Diputada Nacional 2023.png",
+   "wikidata": "Q124457261"
+  },
+  "dip/HCDN3061": {
+   "name": "PAGANO, MARCELA MARINA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "ba4525bb4ddc8d50.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Marcela_Pagano_HCDN.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Marcela_Pagano_HCDN.png",
+   "fetched": "2026-10-27",
+   "bytes": 4709,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Marcela Pagano HCDN.png",
+   "wikidata": "Q123169195"
+  },
+  "dip/HCDN3069": {
+   "name": "PONCE, MARIA CELESTE",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "77f6a111f35b1d34.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mar%C3%ADa_Celeste_Ponce.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Celeste_Ponce.png",
+   "fetched": "2026-10-27",
+   "bytes": 3982,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "María Celeste Ponce.png",
+   "wikidata": "Q124351733"
+  },
+  "dip/HCDN3074": {
+   "name": "GIULIANO, DIEGO A.",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "1f14e96d3fea037c.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ministro_Diego_Giuliano.jpg/250px-Ministro_Diego_Giuliano.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ministro_Diego_Giuliano.jpg",
+   "fetched": "2026-10-27",
+   "bytes": 4623,
+   "sitting": true,
+   "credit": "argentina.gob.ar, CC BY 4.0, via Wikimedia Commons",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "argentina.gob.ar",
+   "source_file": "Ministro Diego Giuliano.jpg",
+   "wikidata": "Q115358814"
+  },
+  "dip/HCDN3076": {
+   "name": "NOBLEGA, SEBASTIAN",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "d33e4059748d298a.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Sebasti%C3%A1n_N%C3%B3blega.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A1n_N%C3%B3blega.png",
+   "fetched": "2026-10-27",
+   "bytes": 4641,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Sebastián Nóblega.png",
+   "wikidata": "Q124547363"
+  },
+  "dip/HCDN3077": {
+   "name": "ZULLI, CHRISTIAN ALEJANDRO",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "bd8eda7022d9c896.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Cristian_Alejandro_Zulli.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Cristian_Alejandro_Zulli.png",
+   "fetched": "2026-10-27",
+   "bytes": 3953,
+   "sitting": true,
+   "credit": "HCDN, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "HCDN",
+   "source_file": "Cristian Alejandro Zulli.png",
+   "wikidata": "Q125415041"
+  },
+  "dip/HCDN3078": {
+   "name": "POTENZA, LUCIANA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "a71922cb3c49a1ec.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Luciana_Potenza_Diputada_Nacional.png/250px-Luciana_Potenza_Diputada_Nacional.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Luciana_Potenza_Diputada_Nacional.png",
+   "fetched": "2026-10-27",
+   "bytes": 8065,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina",
+   "source_file": "Luciana Potenza Diputada Nacional.png",
+   "wikidata": "Q124438131"
+  },
+  "dip/HCDN3084": {
+   "name": "LEMOINE, LILIA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "d7f6b2dcd329e64d.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/LemoinePaP_%28cropped%29.jpg/250px-LemoinePaP_%28cropped%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:LemoinePaP_(cropped).jpg",
+   "fetched": "2026-10-27",
+   "bytes": 4471,
+   "sitting": true,
+   "credit": "Sitio web oficial del gobierno argentino ( enlace ), CC BY 4.0, via Wikimedia Commons",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Sitio web oficial del gobierno argentino ( enlace )",
+   "source_file": "LemoinePaP (cropped).jpg",
+   "wikidata": "Q123162003"
+  },
+  "dip/HCDN3086": {
+   "name": "YEZA, MARTIN",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "9f93d6c4022d8426.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mart%C3%ADn_Yeza_HCDN.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mart%C3%ADn_Yeza_HCDN.png",
+   "fetched": "2026-10-27",
+   "bytes": 4712,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Martín Yeza HCDN.png",
+   "wikidata": "Q123175723"
+  },
+  "dip/HCDN3094": {
+   "name": "AVILA, JORGE ANTONIO",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "1dcf34f8e5343721.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Jorge_Antonio_Avila.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Jorge_Antonio_Avila.png",
+   "fetched": "2026-10-27",
+   "bytes": 4897,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Jorge Antonio Avila.png",
+   "wikidata": "Q124571320"
+  },
+  "dip/HCDN3105": {
+   "name": "PAULI, SANTIAGO",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "f808d52f22a3a4f3.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Santiago_Pauli.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Santiago_Pauli.png",
+   "fetched": "2026-10-27",
+   "bytes": 4245,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Santiago Pauli.png",
+   "wikidata": "Q125761184"
+  },
+  "dip/HCDN3106": {
+   "name": "GARCIA, CARLOS",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "903266031e11dcc1.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Carlos_Garc%C3%ADa.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Carlos_Garc%C3%ADa.png",
+   "fetched": "2026-10-27",
+   "bytes": 4296,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Carlos García.png",
+   "wikidata": "Q125838765"
+  },
+  "dip/HCDN3109": {
+   "name": "TORRES, ALEJANDRA",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "844365f218b7ef28.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Alejandra_Torres.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Alejandra_Torres.png",
+   "fetched": "2026-10-27",
+   "bytes": 4444,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Alejandra Torres.png",
+   "wikidata": "Q126283601"
+  },
+  "dip/HCDN3111": {
+   "name": "BENEDIT, BELTRAN",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "2add05129ee7aa93.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Beltr%C3%A1n_Benedit.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Beltr%C3%A1n_Benedit.png",
+   "fetched": "2026-10-27",
+   "bytes": 4378,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina., Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina.",
+   "source_file": "Beltrán Benedit.png",
+   "wikidata": "Q125427686"
+  },
+  "dip/HCDN3142": {
+   "name": "TOURNIER, JOSE FEDERICO",
+   "route": "camara-de-diputados-wikimedia-commons",
+   "file": "d18a93f9c3c176d3.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jos%C3%A9_Tournier.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Tournier.png",
+   "fetched": "2026-10-27",
+   "bytes": 3774,
+   "sitting": true,
+   "credit": "Cámara de Diputados de la Nación Argentina, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Cámara de Diputados de la Nación Argentina",
+   "source_file": "José Tournier.png",
+   "wikidata": "Q131142175"
+  },
+  "sen/285": {
+   "name": "CAPITANICH, JORGE MILTON",
+   "route": "senado-de-la-nacion",
+   "file": "d9bedaa5d55a17fd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/285.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/285",
+   "fetched": "2026-10-22",
+   "bytes": 4968,
+   "sitting": true
+  },
+  "sen/294": {
+   "name": "MAYANS, JOSÉ MIGUEL ÁNGEL",
+   "route": "senado-de-la-nacion",
+   "file": "64e29a4336aeb45b.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/294.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/294",
+   "fetched": "2026-10-22",
+   "bytes": 5479,
+   "sitting": true
+  },
+  "sen/366": {
+   "name": "KIRCHNER, ALICIA MARGARITA ANTONIA",
+   "route": "senado-de-la-nacion",
+   "file": "b60d44a1e00e04ff.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/366.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/366",
+   "fetched": "2026-10-22",
+   "bytes": 5806,
+   "sitting": true
+  },
+  "sen/398": {
+   "name": "CORPACCI, LUCÍA BENIGNA",
+   "route": "senado-de-la-nacion",
+   "file": "9e58ffb475b58b2b.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/398.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/398",
+   "fetched": "2026-10-22",
+   "bytes": 5489,
+   "sitting": true
+  },
+  "sen/400": {
+   "name": "JUEZ, LUIS ALFREDO",
+   "route": "senado-de-la-nacion",
+   "file": "9f0126dc539d9949.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/400.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/400",
+   "fetched": "2026-10-22",
+   "bytes": 5542,
+   "sitting": true
+  },
+  "sen/450": {
+   "name": "ZAMORA, GERARDO",
+   "route": "senado-de-la-nacion",
+   "file": "65f3c4ccc10adcbd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/450.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/450",
+   "fetched": "2026-10-22",
+   "bytes": 5276,
+   "sitting": true
+  },
+  "sen/461": {
+   "name": "ESPÍNOLA, CARLOS MAURICIO",
+   "route": "senado-de-la-nacion",
+   "file": "0bb86890ea28fd87.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/461.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/461",
+   "fetched": "2026-10-22",
+   "bytes": 5412,
+   "sitting": true
+  },
+  "sen/468": {
+   "name": "FERNÁNDEZ SAGASTI, ANABEL",
+   "route": "senado-de-la-nacion",
+   "file": "19b88b7a4ffc2d34.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/468.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/468",
+   "fetched": "2026-10-22",
+   "bytes": 5609,
+   "sitting": true
+  },
+  "sen/477": {
+   "name": "GONZÁLEZ, MARÍA TERESA MARGARITA",
+   "route": "senado-de-la-nacion",
+   "file": "108db8fa45049247.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/477.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/477",
+   "fetched": "2026-10-22",
+   "bytes": 5842,
+   "sitting": true
+  },
+  "sen/498": {
+   "name": "RECALDE, MARIANO",
+   "route": "senado-de-la-nacion",
+   "file": "845ad26e48af02c8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/498.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/498",
+   "fetched": "2026-10-22",
+   "bytes": 4982,
+   "sitting": true
+  },
+  "sen/510": {
+   "name": "NEDER, JOSÉ EMILIO",
+   "route": "senado-de-la-nacion",
+   "file": "fd716a401cdc4ecd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/510.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/510",
+   "fetched": "2026-10-22",
+   "bytes": 5131,
+   "sitting": true
+  },
+  "sen/517": {
+   "name": "DI TULLIO, JULIANA",
+   "route": "senado-de-la-nacion",
+   "file": "684db06e23c502cf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/517.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/517",
+   "fetched": "2026-10-22",
+   "bytes": 5411,
+   "sitting": true
+  },
+  "sen/519": {
+   "name": "ANDRADA, GUILLERMO EDUARDO",
+   "route": "senado-de-la-nacion",
+   "file": "8aa6f5e78612afcf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/519.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/519",
+   "fetched": "2026-10-22",
+   "bytes": 4824,
+   "sitting": true
+  },
+  "sen/520": {
+   "name": "FAMA, FLAVIO SERGIO",
+   "route": "senado-de-la-nacion",
+   "file": "3338fea9a08d00b2.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/520.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/520",
+   "fetched": "2026-10-22",
+   "bytes": 5025,
+   "sitting": true
+  },
+  "sen/522": {
+   "name": "ALVAREZ RIVERO, CARMEN",
+   "route": "senado-de-la-nacion",
+   "file": "6cc9fbfb318aebbf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/522.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/522",
+   "fetched": "2026-10-22",
+   "bytes": 5273,
+   "sitting": true
+  },
+  "sen/523": {
+   "name": "VIGO, ALEJANDRA MARÍA",
+   "route": "senado-de-la-nacion",
+   "file": "5c383cb674ea2844.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/523.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/523",
+   "fetched": "2026-10-22",
+   "bytes": 5725,
+   "sitting": true
+  },
+  "sen/524": {
+   "name": "VISCHI, EDUARDO ALEJANDRO",
+   "route": "senado-de-la-nacion",
+   "file": "23e3bbae4afac6df.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/524.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/524",
+   "fetched": "2026-10-22",
+   "bytes": 5000,
+   "sitting": true
+  },
+  "sen/525": {
+   "name": "VALENZUELA, MERCEDES GABRIELA",
+   "route": "senado-de-la-nacion",
+   "file": "b03d130b3cea01b7.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/525.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/525",
+   "fetched": "2026-10-22",
+   "bytes": 5764,
+   "sitting": true
+  },
+  "sen/528": {
+   "name": "TERENZI, EDITH ELIZABETH",
+   "route": "senado-de-la-nacion",
+   "file": "47f6b71e3e5c93bf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/528.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/528",
+   "fetched": "2026-10-22",
+   "bytes": 5078,
+   "sitting": true
+  },
+  "sen/529": {
+   "name": "LINARES, CARLOS ALBERTO",
+   "route": "senado-de-la-nacion",
+   "file": "6dbee66152669916.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/529.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/529",
+   "fetched": "2026-10-22",
+   "bytes": 5239,
+   "sitting": true
+  },
+  "sen/530": {
+   "name": "KRONEBERGER, DANIEL RICARDO",
+   "route": "senado-de-la-nacion",
+   "file": "0184b26c249f8ef3.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/530.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/530",
+   "fetched": "2026-10-22",
+   "bytes": 5126,
+   "sitting": true
+  },
+  "sen/531": {
+   "name": "HUALA, MARÍA VICTORIA",
+   "route": "senado-de-la-nacion",
+   "file": "bb84792eb13b12b8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/531.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/531",
+   "fetched": "2026-10-22",
+   "bytes": 5471,
+   "sitting": true
+  },
+  "sen/532": {
+   "name": "BENSUSÁN, DANIEL PABLO",
+   "route": "senado-de-la-nacion",
+   "file": "745fc2c19b073b59.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/532.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/532",
+   "fetched": "2026-10-22",
+   "bytes": 5356,
+   "sitting": true
+  },
+  "sen/534": {
+   "name": "JURI, MARIANA",
+   "route": "senado-de-la-nacion",
+   "file": "8755b59ac9fc1f0d.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/534.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/534",
+   "fetched": "2026-10-22",
+   "bytes": 5740,
+   "sitting": true
+  },
+  "sen/536": {
+   "name": "LOSADA, CAROLINA",
+   "route": "senado-de-la-nacion",
+   "file": "7185fcb4f4ef0fbd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/536.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/536",
+   "fetched": "2026-10-22",
+   "bytes": 5059,
+   "sitting": true
+  },
+  "sen/538": {
+   "name": "LEWANDOWSKI, MARCELO NÉSTOR",
+   "route": "senado-de-la-nacion",
+   "file": "d48cb86501b5e1a4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/538.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/538",
+   "fetched": "2026-10-22",
+   "bytes": 5697,
+   "sitting": true
+  },
+  "sen/540": {
+   "name": "MENDOZA, SANDRA MARIELA",
+   "route": "senado-de-la-nacion",
+   "file": "340d6419581f3e12.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/540.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/540",
+   "fetched": "2026-10-22",
+   "bytes": 5978,
+   "sitting": true
+  },
+  "sen/541": {
+   "name": "AVILA, BEATRIZ LUISA",
+   "route": "senado-de-la-nacion",
+   "file": "7ee3eaf9a556fde8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/541.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/541",
+   "fetched": "2026-10-22",
+   "bytes": 5454,
+   "sitting": true
+  },
+  "sen/545": {
+   "name": "DE PEDRO, EDUARDO ENRIQUE",
+   "route": "senado-de-la-nacion",
+   "file": "fa8bd7d638b73240.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/545.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/545",
+   "fetched": "2026-10-22",
+   "bytes": 5375,
+   "sitting": true
+  },
+  "sen/546": {
+   "name": "ABAD, MAXIMILIANO",
+   "route": "senado-de-la-nacion",
+   "file": "58dc44382ac9f3fc.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/546.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/546",
+   "fetched": "2026-10-22",
+   "bytes": 5323,
+   "sitting": true
+  },
+  "sen/551": {
+   "name": "PAOLTRONI, FRANCISCO MANUEL",
+   "route": "senado-de-la-nacion",
+   "file": "9861b5dcbb06bca3.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/551.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/551",
+   "fetched": "2026-10-22",
+   "bytes": 5308,
+   "sitting": true
+  },
+  "sen/552": {
+   "name": "ATAUCHE, EZEQUIEL",
+   "route": "senado-de-la-nacion",
+   "file": "e08df353747dad38.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/552.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/552",
+   "fetched": "2026-10-22",
+   "bytes": 5193,
+   "sitting": true
+  },
+  "sen/553": {
+   "name": "BEDIA, VILMA FACUNDA",
+   "route": "senado-de-la-nacion",
+   "file": "84a89275aa84386f.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/553.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/553",
+   "fetched": "2026-10-22",
+   "bytes": 5558,
+   "sitting": true
+  },
+  "sen/554": {
+   "name": "MOISES, MARÍA CAROLINA",
+   "route": "senado-de-la-nacion",
+   "file": "978c4006f287bbd1.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/554.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/554",
+   "fetched": "2026-10-22",
+   "bytes": 5709,
+   "sitting": true
+  },
+  "sen/555": {
+   "name": "LÓPEZ, MARÍA FLORENCIA",
+   "route": "senado-de-la-nacion",
+   "file": "93ae80b3cff0ceb7.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/555.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/555",
+   "fetched": "2026-10-22",
+   "bytes": 6029,
+   "sitting": true
+  },
+  "sen/556": {
+   "name": "REJAL, JESÚS FERNANDO",
+   "route": "senado-de-la-nacion",
+   "file": "658e155edfc9f0a4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/556.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/556",
+   "fetched": "2026-10-22",
+   "bytes": 5647,
+   "sitting": true
+  },
+  "sen/558": {
+   "name": "ARCE, CARLOS OMAR",
+   "route": "senado-de-la-nacion",
+   "file": "75e4f97e9d8210c4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/558.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/558",
+   "fetched": "2026-10-22",
+   "bytes": 5051,
+   "sitting": true
+  },
+  "sen/559": {
+   "name": "ROJAS DECUT, SONIA ELIZABETH",
+   "route": "senado-de-la-nacion",
+   "file": "32207ca519bef751.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/559.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/559",
+   "fetched": "2026-10-22",
+   "bytes": 5599,
+   "sitting": true
+  },
+  "sen/560": {
+   "name": "GOERLING LARA, ENRIQUE MARTÍN",
+   "route": "senado-de-la-nacion",
+   "file": "d4a1e748799106d8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/560.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/560",
+   "fetched": "2026-10-22",
+   "bytes": 5414,
+   "sitting": true
+  },
+  "sen/561": {
+   "name": "UÑAC, SERGIO MAURICIO",
+   "route": "senado-de-la-nacion",
+   "file": "e4ea60c7c09e6d3d.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/561.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/561",
+   "fetched": "2026-10-22",
+   "bytes": 5440,
+   "sitting": true
+  },
+  "sen/562": {
+   "name": "GIMÉNEZ NAVARRO, MARÍA CELESTE",
+   "route": "senado-de-la-nacion",
+   "file": "d6c3d1ec553a64a8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/562.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/562",
+   "fetched": "2026-10-22",
+   "bytes": 5343,
+   "sitting": true
+  },
+  "sen/563": {
+   "name": "OLIVERA LUCERO, BRUNO ANTONIO",
+   "route": "senado-de-la-nacion",
+   "file": "a9db168e187de30b.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/563.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/563",
+   "fetched": "2026-10-22",
+   "bytes": 5020,
+   "sitting": true
+  },
+  "sen/564": {
+   "name": "ABDALA, BARTOLOMÉ ESTEBAN",
+   "route": "senado-de-la-nacion",
+   "file": "0e935eeaf608224e.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/564.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/564",
+   "fetched": "2026-10-22",
+   "bytes": 5112,
+   "sitting": true
+  },
+  "sen/565": {
+   "name": "ARRASCAETA, IVANNA MARCELA",
+   "route": "senado-de-la-nacion",
+   "file": "d7200be69bf84530.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/565.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/565",
+   "fetched": "2026-10-22",
+   "bytes": 5711,
+   "sitting": true
+  },
+  "sen/566": {
+   "name": "SALINO, FERNANDO ALDO",
+   "route": "senado-de-la-nacion",
+   "file": "a477ebfac29b88ad.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/566.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/566",
+   "fetched": "2026-10-22",
+   "bytes": 5170,
+   "sitting": true
+  },
+  "sen/567": {
+   "name": "CARAMBIA, JOSÉ MARÍA",
+   "route": "senado-de-la-nacion",
+   "file": "911c04bcabc59055.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/567.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/567",
+   "fetched": "2026-10-22",
+   "bytes": 5290,
+   "sitting": true
+  },
+  "sen/568": {
+   "name": "GADANO, NATALIA ELENA",
+   "route": "senado-de-la-nacion",
+   "file": "6ad19e57ce6e662f.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/568.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/568",
+   "fetched": "2026-10-22",
+   "bytes": 6181,
+   "sitting": true
+  },
+  "sen/570": {
+   "name": "CRISTINA, ANDREA MARCELA",
+   "route": "senado-de-la-nacion",
+   "file": "4e1ad5b2fc9da078.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/570.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/570",
+   "fetched": "2026-10-22",
+   "bytes": 5557,
+   "sitting": true
+  },
+  "sen/571": {
+   "name": "SUÁREZ, RODOLFO ALEJANDRO",
+   "route": "senado-de-la-nacion",
+   "file": "13f2468ecfcb26e6.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/571.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/571",
+   "fetched": "2026-10-22",
+   "bytes": 5230,
+   "sitting": true
+  },
+  "sen/573": {
+   "name": "GALARETTO, EDUARDO HORACIO",
+   "route": "senado-de-la-nacion",
+   "file": "9150191077c74dc5.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/573.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/573",
+   "fetched": "2026-10-22",
+   "bytes": 5507,
+   "sitting": true
+  },
+  "sen/574": {
+   "name": "LÓPEZ, CÁNDIDA CRISTINA",
+   "route": "senado-de-la-nacion",
+   "file": "058e8e1d9f679ea7.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/574.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/574",
+   "fetched": "2026-10-22",
+   "bytes": 5676,
+   "sitting": true
+  },
+  "sen/576": {
+   "name": "MANZUR, JUAN LUIS",
+   "route": "senado-de-la-nacion",
+   "file": "33e944ff524de54f.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/576.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/576",
+   "fetched": "2026-10-22",
+   "bytes": 5201,
+   "sitting": true
+  },
+  "sen/578": {
+   "name": "GODOY, JUAN CRUZ",
+   "route": "senado-de-la-nacion",
+   "file": "54da9441819d06c1.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/578.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/578",
+   "fetched": "2026-10-22",
+   "bytes": 5492,
+   "sitting": true
+  },
+  "sen/579": {
+   "name": "SCHNEIDER, SILVANA LORENA",
+   "route": "senado-de-la-nacion",
+   "file": "c7815768f435ab1c.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/579.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/579",
+   "fetched": "2026-10-22",
+   "bytes": 5046,
+   "sitting": true
+  },
+  "sen/580": {
+   "name": "BULLRICH, PATRICIA",
+   "route": "senado-de-la-nacion",
+   "file": "c75d5f6a3f8328e1.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/580.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/580",
+   "fetched": "2026-10-22",
+   "bytes": 5477,
+   "sitting": true
+  },
+  "sen/581": {
+   "name": "MONTEVERDE, AGUSTÍN ANÍBAL",
+   "route": "senado-de-la-nacion",
+   "file": "8fd8a90976000fec.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/581.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/581",
+   "fetched": "2026-10-22",
+   "bytes": 5008,
+   "sitting": true
+  },
+  "sen/582": {
+   "name": "BENEGAS LYNCH, JOAQUÍN ALBERTO",
+   "route": "senado-de-la-nacion",
+   "file": "b6e6638662ab53de.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/582.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/582",
+   "fetched": "2026-10-22",
+   "bytes": 5267,
+   "sitting": true
+  },
+  "sen/583": {
+   "name": "ALMEIDA, ROMINA MARÍA",
+   "route": "senado-de-la-nacion",
+   "file": "85b59ffa57cdc61d.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/583.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/583",
+   "fetched": "2026-10-22",
+   "bytes": 5121,
+   "sitting": true
+  },
+  "sen/584": {
+   "name": "BAHL, ADÁN HUMBERTO",
+   "route": "senado-de-la-nacion",
+   "file": "24d8ac46fb33d253.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/584.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/584",
+   "fetched": "2026-10-22",
+   "bytes": 5064,
+   "sitting": true
+  },
+  "sen/585": {
+   "name": "MÁRQUEZ, NADIA JUDITH",
+   "route": "senado-de-la-nacion",
+   "file": "2800107be5663f38.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/585.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/585",
+   "fetched": "2026-10-22",
+   "bytes": 5053,
+   "sitting": true
+  },
+  "sen/586": {
+   "name": "CERVI, MARIO PABLO",
+   "route": "senado-de-la-nacion",
+   "file": "fc12c8ef96f479a4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/586.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/586",
+   "fetched": "2026-10-22",
+   "bytes": 5366,
+   "sitting": true
+  },
+  "sen/587": {
+   "name": "CORROZA, JULIETA",
+   "route": "senado-de-la-nacion",
+   "file": "6b7bcb8bb7058714.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/587.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/587",
+   "fetched": "2026-10-22",
+   "bytes": 5457,
+   "sitting": true
+  },
+  "sen/588": {
+   "name": "SORIA, MARTIN IGNACIO",
+   "route": "senado-de-la-nacion",
+   "file": "69e4bbeb1532a7ef.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/588.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/588",
+   "fetched": "2026-10-22",
+   "bytes": 5084,
+   "sitting": true
+  },
+  "sen/589": {
+   "name": "MARKS, ANA INÉS",
+   "route": "senado-de-la-nacion",
+   "file": "dbe1d9ea940fdc54.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/589.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/589",
+   "fetched": "2026-10-22",
+   "bytes": 5250,
+   "sitting": true
+  },
+  "sen/590": {
+   "name": "FULLONE, ENZO PAOLO",
+   "route": "senado-de-la-nacion",
+   "file": "a243cc2515286655.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/590.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/590",
+   "fetched": "2026-10-22",
+   "bytes": 5187,
+   "sitting": true
+  },
+  "sen/591": {
+   "name": "OROZCO, MARÍA EMILIA",
+   "route": "senado-de-la-nacion",
+   "file": "010f70e8c851c87e.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/591.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/591",
+   "fetched": "2026-10-22",
+   "bytes": 5202,
+   "sitting": true
+  },
+  "sen/592": {
+   "name": "GUZMÁN CORAITA, GONZALO",
+   "route": "senado-de-la-nacion",
+   "file": "67a8bdc3eab558bd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/592.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/592",
+   "fetched": "2026-10-22",
+   "bytes": 5292,
+   "sitting": true
+  },
+  "sen/593": {
+   "name": "ROYON, FLAVIA GABRIELA",
+   "route": "senado-de-la-nacion",
+   "file": "3545fd4ef7a08ea0.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/593.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/593",
+   "fetched": "2026-10-22",
+   "bytes": 5656,
+   "sitting": true
+  },
+  "sen/594": {
+   "name": "MORENO, ELIA ESTHER DEL CARMEN",
+   "route": "senado-de-la-nacion",
+   "file": "5a460849d2e02bae.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/594.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/594",
+   "fetched": "2026-10-22",
+   "bytes": 5334,
+   "sitting": true
+  },
+  "sen/595": {
+   "name": "COTO, AGUSTÍN PEDRO",
+   "route": "senado-de-la-nacion",
+   "file": "4ba9d0e02f33aeb9.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/595.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/595",
+   "fetched": "2026-10-22",
+   "bytes": 5261,
+   "sitting": true
+  },
+  "sen/596": {
+   "name": "MONTE DE OCA, MARÍA BELÉN",
+   "route": "senado-de-la-nacion",
+   "file": "55ef4ecaff53c70e.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/596.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/596",
+   "fetched": "2026-10-22",
+   "bytes": 5421,
+   "sitting": true
+  },
+  "sen/597": {
+   "name": "LÓPEZ, CLAUDIA CECILIA",
+   "route": "senado-de-la-nacion",
+   "file": "681155d5a08bb5a0.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/597.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/597",
+   "fetched": "2026-11-03",
+   "bytes": 5354,
+   "sitting": true
+  }
+ },
+ "missing": {
+  "dip/HCDN0022": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0633": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0646": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0732": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0788": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0841": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0885": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0912": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN0972": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1043": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1240": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1272": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1290": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1383": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1385": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1404": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1435": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1447": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1454": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1455": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1456": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1463": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1466": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1489": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1500": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1514": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1524": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1548": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1555": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN1577": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2278": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2340": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2354": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2373": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2379": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2392": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2408": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2421": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2429": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2431": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2754": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2765": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2768": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2775": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2780": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2784": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2787": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2789": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2799": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2803": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2804": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2810": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2817": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2821": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2822": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2825": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2831": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2851": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2900": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2902": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2904": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2905": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2910": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2916": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2924": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2928": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2938": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2944": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2955": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2976": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN2983": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3007": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3012": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3020": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3024": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3028": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3030": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3031": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3032": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3034": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3035": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3036": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3038": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3039": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3040": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3041": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3043": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3045": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3046": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3047": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3048": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3049": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3050": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3053": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3055": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3056": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3057": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3058": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3059": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3062": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3064": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3065": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3068": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3070": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3071": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3072": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3073": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3075": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3079": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3080": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3081": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3082": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3083": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3085": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3087": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3088": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3089": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3090": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3091": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3092": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3093": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3095": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3097": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3098": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3099": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3100": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3101": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3102": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3103": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3107": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3108": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3110": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3139": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3140": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3148": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3157": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3158": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3159": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3160": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3161": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3162": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3163": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3164": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3165": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3166": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3167": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3168": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3169": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3170": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3171": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3172": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3173": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3174": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3175": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3176": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3177": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3178": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3179": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3180": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3181": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3182": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3183": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3184": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3185": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3186": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3187": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3188": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3189": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3190": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3191": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3192": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3193": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3194": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3195": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3196": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3197": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3198": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3199": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3200": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3201": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3202": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3203": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3204": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3205": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3206": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3207": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3208": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3209": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3210": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3211": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3212": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3213": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3214": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3215": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3216": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3217": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3218": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3219": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3220": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3221": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3222": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3223": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3224": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3225": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3226": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3227": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3228": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3229": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3230": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3231": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3232": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3233": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3235": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3236": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3237": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3238": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3239": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3240": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3241": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3243": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3244": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3245": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3246": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3247": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3248": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3249": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3250": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3251": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3252": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3253": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3254": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3268": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "dip/HCDN3271": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputados-wikimedia-commons": "2026-10-27"
+   }
+  }
+ },
+ "country": "ar",
+ "routes": [
+  {
+   "route": "senado-de-la-nacion",
+   "chamber": "Senado de la Nación",
+   "legislature": "2025-2027",
+   "licence_class": "unclear_used",
+   "licence": "no terms found",
+   "terms_url": "https://www.senado.gob.ar/",
+   "credit": "Honorable Senado de la Nación (official portrait)",
+   "fetched": true,
+   "hold": null
+  },
+  {
+   "route": "camara-de-diputados",
+   "chamber": "Cámara de Diputados",
+   "legislature": "2025-2027",
+   "licence_class": "attribution",
+   "licence": "public domain, source to be cited (HCDN site notice)",
+   "terms_url": "https://www.hcdn.gob.ar/diputados/",
+   "credit": "Fuente: Honorable Camara de Diputados de la Nacion",
+   "fetched": false,
+   "hold": "no sitting deputies in the store yet, and the hcdn.gob.ar hosts are the Mini's scheduled monitor's only (AR4)"
+  },
+  {
+   "route": "camara-de-diputados-wikimedia-commons",
+   "chamber": "Cámara de Diputados (Wikimedia Commons)",
+   "legislature": "2025-2027",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
+  }
+ ]
+}

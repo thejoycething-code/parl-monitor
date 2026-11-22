@@ -19,7 +19,7 @@ Lobbies are favour-against-abstention by each MEP's current group.
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/make_eu_5ca.py --sign-from-doc`. It deletes those entries' `draft: true` lines in `config/eu_divisions.yaml` and sets `signed_off: true` with a dated note. To change a side or a meaning, edit `config/eu_divisions.yaml` first and leave the box empty. Nothing unticked places anyone.
 
-**Where it stands:** 12 signed and placing, 0 signed evidence-only, 192 drafted and unsigned, 202 with no direction yet.
+**Where it stands:** 13 signed and placing, 0 signed evidence-only, 285 drafted and unsigned, 108 with no direction yet.
 
 | Report | Sitting | Proposed side | No direction | Evidence only | Signed |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Lobbies are favour-against-abstention by each MEP's current group.
 | Global health resilience | 2026-09-17 | 1 | 0 | 0 | 0 |
 | Social media and young people | 2026-09-17 | 1 | 1 | 1 | 2 |
 | EU-China recommendation | 2026-10-07 | 0 | 31 | 15 | 0 |
-| Islamist entryism / Muslim Brotherhood | 2026-10-08 | 0 | 94 | 8 | 0 |
+| Islamist entryism / Muslim Brotherhood | 2026-10-08 | 0 | 0 | 101 | 1 |
 
 ## Care society report (2026-05-21)
 
@@ -2381,667 +2381,12 @@ Lobbies are favour-against-abstention by each MEP's current group.
 
 ## Islamist entryism / Muslim Brotherhood (2026-10-08)
 
-### [ ] `MTG-PL-2026-10-08-DEC-197939` § 1 – Am 88
-
-- **Result:** REJECTED 173-394-18
-- **A favour vote means:** For amendment 88 (amending § 1). Its words are not in the store.
-- **Lobbies:** EPP 1-150-0, S&D 87-2-8, PfE 0-68-0, ECR 0-72-0, Renew 2-65-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 3-11-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197941` § 1 – Am 31/1
-
-- **Result:** ADOPTED 352-218-9
-- **A favour vote means:** For amendment 31/1 (amending § 1). Its words are not in the store.
-- **Lobbies:** EPP 148-3-0, S&D 92-0-0, PfE 0-68-0, ECR 6-63-3, Renew 67-0-1, Greens 1-42-0, Left 1-34-2, ESN 25-1-0, NI 12-7-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197942` § 1 – Am 31/2
-
-- **Result:** ADOPTED 366-178-32
-- **A favour vote means:** For amendment 31/2 (amending § 1). Its words are not in the store.
-- **Lobbies:** EPP 114-12-20, S&D 93-0-1, PfE 27-39-2, ECR 10-58-4, Renew 67-0-1, Greens 6-37-0, Left 37-0-0, ESN 0-25-1, NI 12-7-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197943` § 1 – Am 31/3
-
-- **Result:** ADOPTED 348-169-41
-- **A favour vote means:** For amendment 31/3 (amending § 1). Its words are not in the store.
-- **Lobbies:** EPP 109-5-29, S&D 91-0-0, PfE 24-40-0, ECR 6-59-6, Renew 65-1-1, Greens 6-34-0, Left 36-0-0, ESN 1-21-4, NI 10-9-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197944` Après le § 1 – Am 58
-
-- **Result:** REJECTED 194-374-7
-- **A favour vote means:** For amendment 58 (inserting After § 1). Its words are not in the store.
-- **Lobbies:** EPP 12-134-2, S&D 0-94-0, PfE 68-0-0, ECR 71-0-1, Renew 0-64-2, Greens 0-44-0, Left 1-34-0, ESN 26-0-0, NI 16-4-2
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197945` Après le § 1 – Am 59
-
-- **Result:** REJECTED 199-363-5
-- **A favour vote means:** For amendment 59 (inserting After § 1). Its words are not in the store.
-- **Lobbies:** EPP 22-121-1, S&D 0-94-0, PfE 67-0-0, ECR 72-0-0, Renew 0-67-0, Greens 0-43-0, Left 0-35-0, ESN 24-0-1, NI 14-3-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197946` Après le § 1 – Am 60
-
-- **Result:** REJECTED 189-359-23
-- **A favour vote means:** For amendment 60 (inserting After § 1). Its words are not in the store.
-- **Lobbies:** EPP 12-115-17, S&D 0-92-0, PfE 68-0-0, ECR 71-0-1, Renew 0-65-2, Greens 0-44-0, Left 0-37-0, ESN 25-0-0, NI 13-6-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197947` Après le § 1 – Am 61
-
-- **Result:** REJECTED 201-351-15
-- **A favour vote means:** For amendment 61 (inserting After § 1). Its words are not in the store.
-- **Lobbies:** EPP 25-108-10, S&D 0-95-0, PfE 67-0-0, ECR 69-1-2, Renew 0-64-2, Greens 0-42-0, Left 0-36-0, ESN 25-1-0, NI 15-4-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197948` Après le § 1 – Am 89
-
-- **Result:** REJECTED 191-376-11
-- **A favour vote means:** For amendment 89 (inserting After § 1). Its words are not in the store.
-- **Lobbies:** EPP 5-143-0, S&D 91-5-0, PfE 0-67-0, ECR 1-69-1, Renew 4-61-2, Greens 43-0-1, Left 37-0-0, ESN 0-24-2, NI 10-7-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197949` § 2 – Am 127
-
-- **Result:** REJECTED 194-382-3
-- **A favour vote means:** For amendment 127 (amending § 2). Its words are not in the store.
-- **Lobbies:** EPP 5-143-0, S&D 91-1-1, PfE 0-68-0, ECR 0-72-0, Renew 4-64-0, Greens 44-0-0, Left 37-0-0, ESN 0-25-1, NI 13-9-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197950` Après le § 2 – Am 1
-
-- **Result:** REJECTED 187-389-5
-- **A favour vote means:** For amendment 1 (inserting After § 2). Its words are not in the store.
-- **Lobbies:** EPP 5-144-0, S&D 0-94-0, PfE 68-0-0, ECR 69-1-2, Renew 0-68-0, Greens 3-41-0, Left 0-37-0, ESN 25-1-0, NI 17-3-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197951` § 3 – Am 128
-
-- **Result:** REJECTED 186-381-12
-- **A favour vote means:** For amendment 128 (amending § 3). Its words are not in the store.
-- **Lobbies:** EPP 4-143-2, S&D 91-3-1, PfE 3-65-0, ECR 1-69-1, Renew 2-65-0, Greens 44-0-0, Left 36-1-0, ESN 0-23-2, NI 5-12-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197952` § 3 – Am 91
-
-- **Result:** REJECTED 177-395-9
-- **A favour vote means:** For amendment 91 (amending § 3). Its words are not in the store.
-- **Lobbies:** EPP 1-145-2, S&D 92-3-1, PfE 0-68-0, ECR 0-71-0, Renew 2-66-0, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 2-16-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197957` Après le § 3 – Am 110
-
-- **Result:** REJECTED 188-388-6
-- **A favour vote means:** For amendment 110 (inserting After § 3). Its words are not in the store.
-- **Lobbies:** EPP 3-148-0, S&D 89-5-1, PfE 0-68-0, ECR 2-70-0, Renew 5-62-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 10-9-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197958` Après le § 4 – Am 92
-
-- **Result:** REJECTED 175-394-13
-- **A favour vote means:** For amendment 92 (inserting After § 4). Its words are not in the store.
-- **Lobbies:** EPP 1-148-0, S&D 86-4-6, PfE 0-67-0, ECR 0-73-0, Renew 3-65-0, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 5-11-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197959` Après le § 4 – Am 93
-
-- **Result:** REJECTED 178-382-15
-- **A favour vote means:** For amendment 93 (inserting After § 4). Its words are not in the store.
-- **Lobbies:** EPP 1-146-0, S&D 93-1-1, PfE 0-68-0, ECR 0-71-0, Renew 5-61-0, Greens 43-0-1, Left 35-0-1, ESN 0-25-0, NI 1-10-12
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197961` § 5 – Am 130
-
-- **Result:** REJECTED 173-399-7
-- **A favour vote means:** For amendment 130 (amending § 5). Its words are not in the store.
-- **Lobbies:** EPP 1-147-2, S&D 91-2-1, PfE 0-68-0, ECR 0-72-0, Renew 3-65-0, Greens 44-0-0, Left 33-0-1, ESN 0-26-0, NI 1-19-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197962` § 5 – Am 94
-
-- **Result:** REJECTED 171-409-3
-- **A favour vote means:** For amendment 94 (amending § 5). Its words are not in the store.
-- **Lobbies:** EPP 1-148-0, S&D 85-10-0, PfE 0-68-0, ECR 0-73-0, Renew 1-66-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-18-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197963` § 5
-
-- **Result:** ADOPTED 393-179-10
-- **A favour vote means:** For keeping § 5 as drafted (a separate vote on that paragraph or recital).
-- **Text:** Adopted § 5 (adopted-text numbering assumed equal to the motion (unchecked)): 5. Expresses its deep concern at the strategies of influence, structuring, institutional legitimisation and reconstitution implemented by networks linked to or inspired by the Muslim Brotherhood in several Member States;
-- **Lobbies:** EPP 148-1-0, S&D 2-93-0, PfE 66-1-1, ECR 72-0-1, Renew 67-1-0, Greens 0-43-1, Left 1-35-0, ESN 26-0-0, NI 11-5-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197964` § 6 – Am 10
-
-- **Result:** REJECTED 184-384-11
-- **A favour vote means:** For amendment 10 (amending § 6). Its words are not in the store.
-- **Lobbies:** EPP 11-136-2, S&D 0-94-1, PfE 66-0-0, ECR 70-1-1, Renew 3-63-1, Greens 0-43-1, Left 0-37-0, ESN 24-1-1, NI 10-9-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197967` § 6/2: ce terme
-
-- **Result:** REJECTED 262-309-11
-- **A favour vote means:** For keeping the word(s) the previous part's split separated out (the label does not repeat them).
-- **Lobbies:** EPP 147-3-0, S&D 4-90-0, PfE 1-67-0, ECR 1-71-1, Renew 66-1-1, Greens 0-42-1, Left 34-3-0, ESN 1-24-1, NI 8-8-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197968` Après le § 6 – Am 2
-
-- **Result:** REJECTED 161-395-26
-- **A favour vote means:** For amendment 2 (inserting After § 6). Its words are not in the store.
-- **Lobbies:** EPP 7-143-0, S&D 0-95-0, PfE 64-2-2, ECR 44-7-22, Renew 4-64-0, Greens 0-44-0, Left 0-35-0, ESN 26-0-0, NI 16-5-2
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197969` Après le § 6 – Am 11
-
-- **Result:** ADOPTED 334-226-13
-- **A favour vote means:** For amendment 11 (inserting After § 6). Its words are not in the store.
-- **Lobbies:** EPP 142-3-3, S&D 3-87-5, PfE 66-0-0, ECR 69-0-1, Renew 11-55-1, Greens 1-43-0, Left 0-35-0, ESN 25-0-0, NI 17-3-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197970` Après le § 6 – Am 95
-
-- **Result:** REJECTED 188-392-5
-- **A favour vote means:** For amendment 95 (inserting After § 6). Its words are not in the store.
-- **Lobbies:** EPP 2-149-0, S&D 93-2-1, PfE 1-67-0, ECR 0-73-0, Renew 5-63-0, Greens 41-1-1, Left 36-1-0, ESN 1-25-0, NI 9-11-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197971` § 7 – Am 96
-
-- **Result:** REJECTED 173-402-4
-- **A favour vote means:** For amendment 96 (amending § 7). Its words are not in the store.
-- **Lobbies:** EPP 1-147-0, S&D 88-8-0, PfE 0-68-0, ECR 0-73-0, Renew 3-65-0, Greens 41-0-1, Left 37-0-0, ESN 0-25-0, NI 3-16-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197975` Après le § 7 – Am 3
-
-- **Result:** REJECTED 191-381-3
-- **A favour vote means:** For amendment 3 (inserting After § 7). Its words are not in the store.
-- **Lobbies:** EPP 6-140-2, S&D 0-92-0, PfE 68-0-0, ECR 71-1-0, Renew 2-64-0, Greens 0-44-0, Left 0-36-0, ESN 26-0-0, NI 18-4-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197976` Après le § 7 – Am 18
-
-- **Result:** ADOPTED 416-131-20
-- **A favour vote means:** For amendment 18 (inserting After § 7). Its words are not in the store.
-- **Lobbies:** EPP 150-0-0, S&D 3-90-0, PfE 68-0-0, ECR 73-0-0, Renew 67-0-0, Greens 4-38-2, Left 8-0-17, ESN 25-0-0, NI 18-3-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197977` § 8 – Am 97
-
-- **Result:** REJECTED 177-390-13
-- **A favour vote means:** For amendment 97 (amending § 8). Its words are not in the store.
-- **Lobbies:** EPP 1-148-2, S&D 93-2-1, PfE 0-67-0, ECR 1-70-0, Renew 1-67-0, Greens 41-1-1, Left 37-0-0, ESN 0-24-0, NI 3-11-9
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197978` § 9 – Am 112
-
-- **Result:** ADOPTED 320-193-64
-- **A favour vote means:** For amendment 112 (amending § 9). Its words are not in the store.
-- **Lobbies:** EPP 143-1-5, S&D 0-95-0, PfE 65-2-0, ECR 71-1-0, Renew 5-9-53, Greens 1-43-0, Left 0-36-0, ESN 24-1-0, NI 11-5-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197979` Après le § 9 – Am 39
-
-- **Result:** REJECTED 241-272-68
-- **A favour vote means:** For amendment 39 (inserting After § 9). Its words are not in the store.
-- **Lobbies:** EPP 148-1-0, S&D 4-91-0, PfE 0-66-0, ECR 8-65-0, Renew 66-2-0, Greens 1-0-43, Left 9-7-21, ESN 0-25-1, NI 5-15-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197980` Après le § 9 – Am 62
-
-- **Result:** REJECTED 257-268-52
-- **A favour vote means:** For amendment 62 (inserting After § 9). Its words are not in the store.
-- **Lobbies:** EPP 79-22-43, S&D 1-94-0, PfE 68-0-0, ECR 72-1-0, Renew 0-67-1, Greens 0-43-0, Left 0-37-0, ESN 25-1-0, NI 12-3-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197982` Après le § 9 – Am 132/1
-
-- **Result:** REJECTED 245-327-7
-- **A favour vote means:** For amendment 132/1 (inserting After § 9). Its words are not in the store.
-- **Lobbies:** EPP 1-149-0, S&D 91-3-1, PfE 0-68-0, ECR 0-72-0, Renew 65-1-0, Greens 44-0-0, Left 36-0-0, ESN 0-25-0, NI 8-9-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197983` Après le § 9 – Am 132/2
-
-- **Result:** REJECTED 245-323-11
-- **A favour vote means:** For amendment 132/2 (inserting After § 9). Its words are not in the store.
-- **Lobbies:** EPP 1-148-1, S&D 94-1-0, PfE 1-67-0, ECR 0-73-0, Renew 65-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 5-8-10
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197984` Après le § 9 – Am 111
-
-- **Result:** REJECTED 241-329-8
-- **A favour vote means:** For amendment 111 (inserting After § 9). Its words are not in the store.
-- **Lobbies:** EPP 1-148-0, S&D 94-1-0, PfE 0-67-0, ECR 0-73-0, Renew 58-5-2, Greens 44-0-0, Left 36-0-0, ESN 0-26-0, NI 8-9-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197985` Après le § 10 – Am 98
-
-- **Result:** REJECTED 164-400-21
-- **A favour vote means:** For amendment 98 (inserting After § 10). Its words are not in the store.
-- **Lobbies:** EPP 0-151-0, S&D 81-2-13, PfE 0-68-0, ECR 0-73-0, Renew 0-66-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 3-14-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197986` Après le § 10 – Am 99
-
-- **Result:** REJECTED 166-399-16
-- **A favour vote means:** For amendment 99 (inserting After § 10). Its words are not in the store.
-- **Lobbies:** EPP 0-149-0, S&D 82-2-11, PfE 0-67-0, ECR 0-73-0, Renew 0-68-0, Greens 43-0-1, Left 37-0-0, ESN 0-25-0, NI 4-15-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197987` Après le § 10 – Am 100
-
-- **Result:** REJECTED 185-389-6
-- **A favour vote means:** For amendment 100 (inserting After § 10). Its words are not in the store.
-- **Lobbies:** EPP 1-149-0, S&D 92-1-0, PfE 0-68-0, ECR 0-73-0, Renew 1-67-0, Greens 42-0-1, Left 36-0-0, ESN 0-25-1, NI 13-6-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197988` § 11 – Am 101
-
-- **Result:** REJECTED 180-392-13
-- **A favour vote means:** For amendment 101 (amending § 11). Its words are not in the store.
-- **Lobbies:** EPP 1-150-0, S&D 93-2-1, PfE 0-68-0, ECR 0-73-0, Renew 2-64-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-9-10
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197989` Après le § 12 – Am 133
-
-- **Result:** REJECTED 215-350-18
-- **A favour vote means:** For amendment 133 (inserting After § 12). Its words are not in the store.
-- **Lobbies:** EPP 1-150-0, S&D 95-1-0, PfE 0-68-0, ECR 0-72-0, Renew 32-25-9, Greens 44-0-0, Left 37-0-0, ESN 0-25-1, NI 6-9-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197990` § 13 – Am 4
-
-- **Result:** REJECTED 188-389-2
-- **A favour vote means:** For amendment 4 (amending § 13). Its words are not in the store.
-- **Lobbies:** EPP 12-139-0, S&D 0-95-0, PfE 68-0-0, ECR 68-2-2, Renew 1-66-0, Greens 0-44-0, Left 0-35-0, ESN 26-0-0, NI 13-8-0
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197992` Après le § 13 – Am 20
-
-- **Result:** ADOPTED 403-161-16
-- **A favour vote means:** For amendment 20 (inserting After § 13). Its words are not in the store.
-- **Lobbies:** EPP 147-1-2, S&D 3-90-0, PfE 68-0-0, ECR 73-0-0, Renew 65-3-0, Greens 1-32-10, Left 1-32-3, ESN 26-0-0, NI 19-3-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197993` Après le § 13 – Am 64
-
-- **Result:** REJECTED 221-349-7
-- **A favour vote means:** For amendment 64 (inserting After § 13). Its words are not in the store.
-- **Lobbies:** EPP 43-101-5, S&D 0-94-0, PfE 68-0-0, ECR 71-1-0, Renew 1-64-0, Greens 0-44-0, Left 1-36-0, ESN 26-0-0, NI 11-9-2
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197994` Après le § 13 – Am 65
-
-- **Result:** REJECTED 226-343-5
-- **A favour vote means:** For amendment 65 (inserting After § 13). Its words are not in the store.
-- **Lobbies:** EPP 41-102-1, S&D 0-95-1, PfE 68-0-0, ECR 71-1-0, Renew 4-60-2, Greens 0-44-0, Left 0-37-0, ESN 26-0-0, NI 16-4-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197995` § 14 – Am 5
-
-- **Result:** REJECTED 185-389-7
-- **A favour vote means:** For amendment 5 (amending § 14). Its words are not in the store.
-- **Lobbies:** EPP 9-141-0, S&D 0-95-0, PfE 68-0-0, ECR 72-1-0, Renew 0-68-0, Greens 0-43-0, Left 0-37-0, ESN 26-0-0, NI 10-4-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197996` Après le § 14 – Am 103
-
-- **Result:** REJECTED 185-386-9
-- **A favour vote means:** For amendment 103 (inserting After § 14). Its words are not in the store.
-- **Lobbies:** EPP 2-149-0, S&D 90-2-2, PfE 1-67-0, ECR 0-70-0, Renew 5-62-1, Greens 43-0-1, Left 36-0-0, ESN 0-26-0, NI 8-10-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197997` § 15 – Am 104
-
-- **Result:** REJECTED 183-386-13
-- **A favour vote means:** For amendment 104 (amending § 15). Its words are not in the store.
-- **Lobbies:** EPP 4-147-0, S&D 91-1-1, PfE 0-68-0, ECR 0-73-0, Renew 4-63-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-8-10
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197998` Après le § 16 – Am 105
-
-- **Result:** REJECTED 176-392-9
-- **A favour vote means:** For amendment 105 (inserting After § 16). Its words are not in the store.
-- **Lobbies:** EPP 1-148-1, S&D 91-3-0, PfE 0-67-0, ECR 0-73-0, Renew 4-62-0, Greens 41-0-1, Left 37-0-0, ESN 0-25-0, NI 2-14-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-197999` Après le § 16 – Am 69
-
-- **Result:** REJECTED 90-463-20
-- **A favour vote means:** For amendment 69 (inserting After § 16). Its words are not in the store.
-- **Lobbies:** EPP 0-147-0, S&D 2-77-14, PfE 0-67-0, ECR 0-72-0, Renew 0-65-0, Greens 42-1-0, Left 37-0-0, ESN 0-25-1, NI 9-9-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198000` § 19 – Am 135
-
-- **Result:** REJECTED 186-391-4
-- **A favour vote means:** For amendment 135 (amending § 19). Its words are not in the store.
-- **Lobbies:** EPP 1-149-0, S&D 94-1-0, PfE 0-68-0, ECR 0-72-0, Renew 2-66-0, Greens 43-0-0, Left 35-0-1, ESN 0-26-0, NI 11-9-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198001` Après le § 19 – Am 106
-
-- **Result:** REJECTED 181-388-9
-- **A favour vote means:** For amendment 106 (inserting After § 19). Its words are not in the store.
-- **Lobbies:** EPP 1-148-0, S&D 91-1-0, PfE 0-68-0, ECR 1-72-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 5-10-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198002` Après le § 19 – Am 134
-
-- **Result:** REJECTED 175-387-12
-- **A favour vote means:** For amendment 134 (inserting After § 19). Its words are not in the store.
-- **Lobbies:** EPP 2-144-1, S&D 92-2-0, PfE 0-67-0, ECR 0-73-0, Renew 0-63-2, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 2-13-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198006` Après le § 20 – Am 107
-
-- **Result:** REJECTED 181-377-21
-- **A favour vote means:** For amendment 107 (inserting After § 20). Its words are not in the store.
-- **Lobbies:** EPP 1-150-0, S&D 91-1-1, PfE 0-68-0, ECR 0-69-3, Renew 4-62-1, Greens 41-0-1, Left 37-0-0, ESN 0-15-11, NI 7-12-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198007` § 21 – Am 109
-
-- **Result:** REJECTED 162-405-11
-- **A favour vote means:** For amendment 109 (amending § 21). Its words are not in the store.
-- **Lobbies:** EPP 1-150-0, S&D 76-7-8, PfE 0-67-0, ECR 0-73-0, Renew 3-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 3-18-2
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198008` Après le § 21 – Am 66
-
-- **Result:** REJECTED 178-385-15
-- **A favour vote means:** For amendment 66 (inserting After § 21). Its words are not in the store.
-- **Lobbies:** EPP 10-136-4, S&D 1-93-0, PfE 67-1-0, ECR 66-1-5, Renew 0-66-0, Greens 0-42-0, Left 0-37-0, ESN 24-2-0, NI 10-7-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198009` Après le § 21 – Am 70
-
-- **Result:** REJECTED 56-488-26
-- **A favour vote means:** For amendment 70 (inserting After § 21). Its words are not in the store.
-- **Lobbies:** EPP 0-148-0, S&D 7-85-1, PfE 1-61-5, ECR 1-72-0, Renew 0-65-0, Greens 2-39-0, Left 37-0-0, ESN 2-10-14, NI 6-8-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198010` Après le § 21 – Am 71
-
-- **Result:** REJECTED 55-492-25
-- **A favour vote means:** For amendment 71 (inserting After § 21). Its words are not in the store.
-- **Lobbies:** EPP 0-150-0, S&D 7-83-1, PfE 0-61-7, ECR 0-71-0, Renew 0-68-0, Greens 3-38-0, Left 36-0-0, ESN 2-13-11, NI 7-8-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198012` Après le § 21 – Am 108
-
-- **Result:** REJECTED 174-377-24
-- **A favour vote means:** For amendment 108 (inserting After § 21). Its words are not in the store.
-- **Lobbies:** EPP 1-148-0, S&D 87-4-1, PfE 0-61-5, ECR 1-71-1, Renew 1-66-0, Greens 42-0-1, Left 37-0-0, ESN 0-14-11, NI 5-13-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198013` § 22 – Am 136
-
-- **Result:** REJECTED 178-396-5
-- **A favour vote means:** For amendment 136 (amending § 22). Its words are not in the store.
-- **Lobbies:** EPP 1-149-0, S&D 90-3-0, PfE 0-68-0, ECR 0-73-0, Renew 4-63-1, Greens 43-0-0, Left 36-0-1, ESN 0-26-0, NI 4-14-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198014` Après le § 22 – Am 6
-
-- **Result:** REJECTED 155-391-29
-- **A favour vote means:** For amendment 6 (inserting After § 22). Its words are not in the store.
-- **Lobbies:** EPP 0-150-0, S&D 0-92-0, PfE 63-0-5, ECR 49-0-23, Renew 0-67-0, Greens 0-42-0, Left 0-36-0, ESN 26-0-0, NI 17-4-1
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198016` Après le § 24 – Am 7
-
-- **Result:** REJECTED 162-388-23
-- **A favour vote means:** For amendment 7 (inserting After § 24). Its words are not in the store.
-- **Lobbies:** EPP 2-145-0, S&D 0-92-0, PfE 62-0-5, ECR 54-1-18, Renew 1-66-0, Greens 0-42-0, Left 0-37-0, ESN 26-0-0, NI 17-5-0
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198017` Après le § 24 – Am 67
-
-- **Result:** REJECTED 168-377-16
-- **A favour vote means:** For amendment 67 (inserting After § 24). Its words are not in the store.
-- **Lobbies:** EPP 6-131-1, S&D 0-92-1, PfE 67-0-0, ECR 71-1-1, Renew 0-65-0, Greens 0-43-0, Left 0-36-0, ESN 14-0-11, NI 10-9-2
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198018` Visa 3 – Am 113
-
-- **Result:** ADOPTED 394-157-25
-- **A favour vote means:** For amendment 113 (amending Citation 3). Its words are not in the store.
-- **Lobbies:** EPP 143-3-0, S&D 93-0-0, PfE 0-67-0, ECR 1-53-19, Renew 67-1-0, Greens 43-0-0, Left 37-0-0, ESN 0-25-1, NI 10-8-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198019` Après le visa 3 – Am 115
-
-- **Result:** ADOPTED 392-171-11
-- **A favour vote means:** For amendment 115 (inserting After citation 3). Its words are not in the store.
-- **Lobbies:** EPP 145-2-1, S&D 92-0-0, PfE 0-67-0, ECR 1-69-2, Renew 67-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-25-1, NI 8-8-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198020` Après le visa 3 – Am 114
-
-- **Result:** REJECTED 238-322-12
-- **A favour vote means:** For amendment 114 (inserting After citation 3). Its words are not in the store.
-- **Lobbies:** EPP 2-144-0, S&D 88-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-0-1, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 2-10-11
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198021` Après le visa 3 – Am 116
-
-- **Result:** REJECTED 247-322-6
-- **A favour vote means:** For amendment 116 (inserting After citation 3). Its words are not in the store.
-- **Lobbies:** EPP 2-145-0, S&D 91-2-0, PfE 0-67-0, ECR 0-72-0, Renew 68-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 7-10-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198022` Après le considérant A – Am 117
-
-- **Result:** REJECTED 260-283-31
-- **A favour vote means:** For amendment 117 (inserting After recital A). Its words are not in the store.
-- **Lobbies:** EPP 6-139-0, S&D 91-2-0, PfE 0-67-0, ECR 4-45-23, Renew 67-0-1, Greens 43-0-0, Left 37-0-0, ESN 0-24-2, NI 12-6-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198023` Après le considérant A – Am 118
-
-- **Result:** REJECTED 254-302-12
-- **A favour vote means:** For amendment 118 (inserting After recital A). Its words are not in the store.
-- **Lobbies:** EPP 6-134-2, S&D 88-2-0, PfE 0-67-0, ECR 4-68-1, Renew 68-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-25-1, NI 9-6-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198024` Après le considérant B – Am 119
-
-- **Result:** REJECTED 246-320-8
-- **A favour vote means:** For amendment 119 (inserting After recital B). Its words are not in the store.
-- **Lobbies:** EPP 1-145-0, S&D 91-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-25-1, NI 8-8-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198025` Après le considérant B – Am 120
-
-- **Result:** REJECTED 242-320-10
-- **A favour vote means:** For amendment 120 (inserting After recital B). Its words are not in the store.
-- **Lobbies:** EPP 5-141-1, S&D 89-2-0, PfE 0-67-0, ECR 0-73-0, Renew 63-0-2, Greens 43-0-0, Left 37-0-0, ESN 0-26-0, NI 5-11-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198026` Après le considérant B – Am 122
-
-- **Result:** REJECTED 244-323-7
-- **A favour vote means:** For amendment 122 (inserting After recital B). Its words are not in the store.
-- **Lobbies:** EPP 3-144-0, S&D 90-2-0, PfE 0-67-0, ECR 0-73-0, Renew 64-0-2, Greens 43-0-0, Left 37-0-0, ESN 0-26-0, NI 7-11-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198027` Après le considérant B – Am 123
-
-- **Result:** REJECTED 243-318-10
-- **A favour vote means:** For amendment 123 (inserting After recital B). Its words are not in the store.
-- **Lobbies:** EPP 2-144-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 65-0-3, Greens 43-0-0, Left 36-0-0, ESN 0-25-0, NI 8-8-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198028` Considérant C – Am 22
-
-- **Result:** ADOPTED 297-258-12
-- **A favour vote means:** For amendment 22 (amending recital C). Its words are not in the store.
-- **Lobbies:** EPP 140-2-2, S&D 5-87-0, PfE 0-67-0, ECR 0-72-1, Renew 65-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-24-1, NI 8-6-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198030` Après le considérant D – Am 81
-
-- **Result:** REJECTED 165-392-12
-- **A favour vote means:** For amendment 81 (inserting After recital D). Its words are not in the store.
-- **Lobbies:** EPP 1-145-0, S&D 80-3-7, PfE 0-67-0, ECR 0-71-0, Renew 2-66-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 3-15-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198031` Considérant E – Am 82
-
-- **Result:** REJECTED 90-469-10
-- **A favour vote means:** For amendment 82 (amending recital E). Its words are not in the store.
-- **Lobbies:** EPP 1-141-1, S&D 2-90-0, PfE 0-67-0, ECR 0-72-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 4-10-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198032` Considérant E – Am 52
-
-- **Result:** ADOPTED 295-243-30
-- **A favour vote means:** For amendment 52 (amending recital E). Its words are not in the store.
-- **Lobbies:** EPP 127-1-18, S&D 1-89-0, PfE 65-2-0, ECR 68-2-3, Renew 1-67-0, Greens 1-41-0, Left 0-37-0, ESN 21-1-3, NI 11-3-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198034` Après le considérant E – Am 53
-
-- **Result:** REJECTED 185-370-10
-- **A favour vote means:** For amendment 53 (inserting After recital E). Its words are not in the store.
-- **Lobbies:** EPP 10-127-3, S&D 0-91-0, PfE 66-0-0, ECR 69-2-2, Renew 1-66-0, Greens 0-43-0, Left 0-37-0, ESN 25-0-0, NI 14-4-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198035` Considérant F – Am 83
-
-- **Result:** REJECTED 173-387-9
-- **A favour vote means:** For amendment 83 (amending recital F). Its words are not in the store.
-- **Lobbies:** EPP 0-145-0, S&D 87-3-1, PfE 0-67-0, ECR 0-73-0, Renew 3-64-0, Greens 41-0-1, Left 36-0-0, ESN 0-25-0, NI 6-10-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198036` Après le considérant G – Am 9
-
-- **Result:** ADOPTED 329-181-59
-- **A favour vote means:** For amendment 9 (inserting After recital G). Its words are not in the store.
-- **Lobbies:** EPP 141-2-3, S&D 1-88-0, PfE 67-0-0, ECR 72-0-0, Renew 6-11-51, Greens 2-40-1, Left 0-36-1, ESN 26-0-0, NI 14-4-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198037` Considérant H
-
-- **Result:** ADOPTED 385-169-11
-- **A favour vote means:** For keeping Considérant H as drafted (a separate vote on that paragraph or recital).
-- **Text:** Adopted recital H (adopted-text numbering assumed equal to the motion (unchecked)): H. whereas the Muslim Brotherhood constitutes the archetype of these transnational Islamist networks; whereas its method relies more on relays, associated structures, slogans, alliances and bodies of evidence than on visible formal membership; whereas this movement carries a political project based on the primacy of religious norms over common law, which is incompatible with democratic principles, the rule of law and equality between citizens;
-- **Lobbies:** EPP 146-1-0, S&D 2-89-0, PfE 66-0-0, ECR 72-0-0, Renew 61-3-2, Greens 0-42-1, Left 0-30-1, ESN 26-0-0, NI 12-4-7
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198038` Considérant J – Am 85
-
-- **Result:** REJECTED 172-398-5
-- **A favour vote means:** For amendment 85 (amending recital J). Its words are not in the store.
-- **Lobbies:** EPP 0-147-0, S&D 86-5-1, PfE 0-67-0, ECR 0-73-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 3-16-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198039` Après le considérant J – Am 54
-
-- **Result:** REJECTED 184-373-11
-- **A favour vote means:** For amendment 54 (inserting After recital J). Its words are not in the store.
-- **Lobbies:** EPP 9-132-0, S&D 1-90-0, PfE 67-0-0, ECR 69-1-3, Renew 0-64-3, Greens 0-43-0, Left 0-37-0, ESN 26-0-0, NI 12-6-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198040` Considérant K – Am 86
-
-- **Result:** REJECTED 178-388-3
-- **A favour vote means:** For amendment 86 (amending recital K). Its words are not in the store.
-- **Lobbies:** EPP 0-145-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 5-62-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 5-14-2
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198041` Considérant K – Am 124
-
-- **Result:** REJECTED 180-379-11
-- **A favour vote means:** For amendment 124 (amending recital K). Its words are not in the store.
-- **Lobbies:** EPP 1-146-0, S&D 88-2-0, PfE 0-67-0, ECR 1-72-0, Renew 7-58-2, Greens 43-0-0, Left 37-0-0, ESN 0-25-0, NI 3-9-9
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198042` Considérant K
-
-- **Result:** ADOPTED 393-168-6
-- **A favour vote means:** For keeping Considérant K as drafted (a separate vote on that paragraph or recital).
-- **Text:** Adopted recital K (adopted-text numbering assumed equal to the motion (unchecked)): K. whereas the search for institutional respectability constitutes a central lever for these networks; whereas an invitation to a European institution, participation in a consultation, a mention in a report, a partnership with an agency or access to an EU programme may constitute a form of political label;
-- **Lobbies:** EPP 142-3-0, S&D 3-87-0, PfE 65-0-0, ECR 73-0-0, Renew 68-0-0, Greens 2-40-1, Left 0-35-1, ESN 26-0-0, NI 14-3-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198043` Considérant L – Am 87
-
-- **Result:** REJECTED 178-385-8
-- **A favour vote means:** For amendment 87 (amending recital L). Its words are not in the store.
-- **Lobbies:** EPP 1-145-0, S&D 88-2-1, PfE 0-67-0, ECR 2-71-0, Renew 6-62-0, Greens 42-0-1, Left 35-0-0, ESN 0-26-0, NI 4-12-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198044` Après le considérant L – Am 27
-
-- **Result:** ADOPTED 385-174-11
-- **A favour vote means:** For amendment 27 (inserting After recital L). Its words are not in the store.
-- **Lobbies:** EPP 143-3-0, S&D 2-88-0, PfE 67-0-0, ECR 70-1-1, Renew 66-0-1, Greens 0-42-1, Left 0-37-0, ESN 26-0-0, NI 11-3-8
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198045` Après le considérant M – Am 55
-
-- **Result:** ADOPTED 273-256-32
-- **A favour vote means:** For amendment 55 (inserting After recital M). Its words are not in the store.
-- **Lobbies:** EPP 94-16-29, S&D 1-90-0, PfE 67-0-0, ECR 72-0-0, Renew 0-68-0, Greens 0-43-0, Left 0-36-0, ESN 24-0-0, NI 15-3-3
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198046` Après le considérant M – Am 56
-
-- **Result:** REJECTED 191-362-6
-- **A favour vote means:** For amendment 56 (inserting After recital M). Its words are not in the store.
-- **Lobbies:** EPP 13-127-0, S&D 1-89-0, PfE 66-0-0, ECR 72-1-0, Renew 0-65-2, Greens 0-42-0, Left 0-35-0, ESN 26-0-0, NI 13-3-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198047` Après le considérant M – Am 68
-
-- **Result:** ADOPTED 318-247-5
-- **A favour vote means:** For amendment 68 (inserting After recital M). Its words are not in the store.
-- **Lobbies:** EPP 144-1-0, S&D 0-91-0, PfE 66-1-0, ECR 73-0-0, Renew 0-68-0, Greens 0-42-0, Left 0-36-1, ESN 26-0-0, NI 9-8-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198048` Après le considérant N – Am 125
-
-- **Result:** REJECTED 238-314-19
-- **A favour vote means:** For amendment 125 (inserting After recital N). Its words are not in the store.
-- **Lobbies:** EPP 2-143-1, S&D 87-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-1-0, Greens 43-0-0, Left 36-1-0, ESN 1-11-14, NI 2-16-4
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198049` Après le considérant N – Am 126
-
-- **Result:** REJECTED 243-320-8
-- **A favour vote means:** For amendment 126 (inserting After recital N). Its words are not in the store.
-- **Lobbies:** EPP 1-144-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 66-2-0, Greens 42-0-1, Left 37-0-0, ESN 0-24-2, NI 8-9-5
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198050` Après le considérant S – Am 28
-
-- **Result:** ADOPTED 428-86-46
-- **A favour vote means:** For amendment 28 (inserting After recital S). Its words are not in the store.
-- **Lobbies:** EPP 145-2-0, S&D 3-83-2, PfE 67-0-0, ECR 69-0-1, Renew 66-0-0, Greens 37-0-5, Left 3-0-32, ESN 25-0-0, NI 13-1-6
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198051` Proposition de résolution (ensemble du texte)
+### [x] `MTG-PL-2026-10-08-DEC-198051` Proposition de résolution (ensemble du texte)
 
 - **Result:** ADOPTED 381-167-15
 - **A favour vote means:** For adopting the text as a whole.
 - **Lobbies:** EPP 143-1-0, S&D 2-84-1, PfE 67-0-0, ECR 72-0-0, Renew 62-3-2, Greens 1-40-1, Left 1-35-0, ESN 25-0-1, NI 8-4-10
-- **Proposed:** no direction -- A resolution against Islamist entryism and the Muslim Brotherhood: an EU list of 'hate preachers' (§ 16), legal and funding consequences for promoting Islamist ideologies (§ 17), a 'methodology to identify signs of Islamist entryism' including 'the production of activist reports' (§ 6), denial of access and Transparency Register removal for FEMYSO and similar bodies (§ 12), support for national face-covering bans (§ 8). As amended (Am 31), § 1 also condemns 'religious ... entryism' as spearheading efforts to roll back 'sexual health and reproductive rights, LGBTIQ+ rights': language that can be turned on any faith-based group. Free speech and freedom of religion (areas 7 and 8) pull both way
-- **Flag for you:** Your call, and it sets the direction for its 101 other roll calls. EPP 143-1, Patriots 67-0, ECR 72-0, ESN 25-0, Renew 62-3 for; S&D 2-84, Greens 1-40, The Left 1-35 against.
-
-### [ ] `MTG-PL-2026-10-08-DEC-198173` § 3 – Am 32/1
-
-- **Result:** REJECTED 204-357-19
-- **A favour vote means:** For amendment 32/1 (amending § 3). Its words are not in the store.
-- **Lobbies:** EPP 1-148-2, S&D 94-1-1, PfE 0-68-0, ECR 5-66-1, Renew 67-0-1, Greens 9-34-0, Left 24-8-1, ESN 0-24-2, NI 4-8-11
-- **Proposed:** no direction -- Every roll call in this family follows the direction you give the whole text (198051), which is undrafted. The amendment's words are not in the store.
+- **Signed side:** favor
 
 ### [ ] `MTG-PL-2026-10-08-DEC-197692` item not named in the label
 
@@ -3078,12 +2423,188 @@ Lobbies are favour-against-abstention by each MEP's current group.
 - **Lobbies:** no name lists (electronic vote)
 - **Proposed:** evidence only, never places -- An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody.
 
+### [ ] `MTG-PL-2026-10-08-DEC-197939` § 1 – Am 88
+
+- **Result:** REJECTED 173-394-18
+- **A favour vote means:** For amendment 88 (amending § 1). Its words are not in the store.
+- **Lobbies:** EPP 1-150-0, S&D 87-2-8, PfE 0-68-0, ECR 0-72-0, Renew 2-65-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 3-11-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197941` § 1 – Am 31/1
+
+- **Result:** ADOPTED 352-218-9
+- **A favour vote means:** For amendment 31/1 (amending § 1). Its words are not in the store.
+- **Lobbies:** EPP 148-3-0, S&D 92-0-0, PfE 0-68-0, ECR 6-63-3, Renew 67-0-1, Greens 1-42-0, Left 1-34-2, ESN 25-1-0, NI 12-7-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197942` § 1 – Am 31/2
+
+- **Result:** ADOPTED 366-178-32
+- **A favour vote means:** For amendment 31/2 (amending § 1). Its words are not in the store.
+- **Lobbies:** EPP 114-12-20, S&D 93-0-1, PfE 27-39-2, ECR 10-58-4, Renew 67-0-1, Greens 6-37-0, Left 37-0-0, ESN 0-25-1, NI 12-7-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197943` § 1 – Am 31/3
+
+- **Result:** ADOPTED 348-169-41
+- **A favour vote means:** For amendment 31/3 (amending § 1). Its words are not in the store.
+- **Lobbies:** EPP 109-5-29, S&D 91-0-0, PfE 24-40-0, ECR 6-59-6, Renew 65-1-1, Greens 6-34-0, Left 36-0-0, ESN 1-21-4, NI 10-9-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197944` Après le § 1 – Am 58
+
+- **Result:** REJECTED 194-374-7
+- **A favour vote means:** For amendment 58 (inserting After § 1). Its words are not in the store.
+- **Lobbies:** EPP 12-134-2, S&D 0-94-0, PfE 68-0-0, ECR 71-0-1, Renew 0-64-2, Greens 0-44-0, Left 1-34-0, ESN 26-0-0, NI 16-4-2
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197945` Après le § 1 – Am 59
+
+- **Result:** REJECTED 199-363-5
+- **A favour vote means:** For amendment 59 (inserting After § 1). Its words are not in the store.
+- **Lobbies:** EPP 22-121-1, S&D 0-94-0, PfE 67-0-0, ECR 72-0-0, Renew 0-67-0, Greens 0-43-0, Left 0-35-0, ESN 24-0-1, NI 14-3-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197946` Après le § 1 – Am 60
+
+- **Result:** REJECTED 189-359-23
+- **A favour vote means:** For amendment 60 (inserting After § 1). Its words are not in the store.
+- **Lobbies:** EPP 12-115-17, S&D 0-92-0, PfE 68-0-0, ECR 71-0-1, Renew 0-65-2, Greens 0-44-0, Left 0-37-0, ESN 25-0-0, NI 13-6-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197947` Après le § 1 – Am 61
+
+- **Result:** REJECTED 201-351-15
+- **A favour vote means:** For amendment 61 (inserting After § 1). Its words are not in the store.
+- **Lobbies:** EPP 25-108-10, S&D 0-95-0, PfE 67-0-0, ECR 69-1-2, Renew 0-64-2, Greens 0-42-0, Left 0-36-0, ESN 25-1-0, NI 15-4-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197948` Après le § 1 – Am 89
+
+- **Result:** REJECTED 191-376-11
+- **A favour vote means:** For amendment 89 (inserting After § 1). Its words are not in the store.
+- **Lobbies:** EPP 5-143-0, S&D 91-5-0, PfE 0-67-0, ECR 1-69-1, Renew 4-61-2, Greens 43-0-1, Left 37-0-0, ESN 0-24-2, NI 10-7-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197949` § 2 – Am 127
+
+- **Result:** REJECTED 194-382-3
+- **A favour vote means:** For amendment 127 (amending § 2). Its words are not in the store.
+- **Lobbies:** EPP 5-143-0, S&D 91-1-1, PfE 0-68-0, ECR 0-72-0, Renew 4-64-0, Greens 44-0-0, Left 37-0-0, ESN 0-25-1, NI 13-9-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197950` Après le § 2 – Am 1
+
+- **Result:** REJECTED 187-389-5
+- **A favour vote means:** For amendment 1 (inserting After § 2). Its words are not in the store.
+- **Lobbies:** EPP 5-144-0, S&D 0-94-0, PfE 68-0-0, ECR 69-1-2, Renew 0-68-0, Greens 3-41-0, Left 0-37-0, ESN 25-1-0, NI 17-3-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197951` § 3 – Am 128
+
+- **Result:** REJECTED 186-381-12
+- **A favour vote means:** For amendment 128 (amending § 3). Its words are not in the store.
+- **Lobbies:** EPP 4-143-2, S&D 91-3-1, PfE 3-65-0, ECR 1-69-1, Renew 2-65-0, Greens 44-0-0, Left 36-1-0, ESN 0-23-2, NI 5-12-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197952` § 3 – Am 91
+
+- **Result:** REJECTED 177-395-9
+- **A favour vote means:** For amendment 91 (amending § 3). Its words are not in the store.
+- **Lobbies:** EPP 1-145-2, S&D 92-3-1, PfE 0-68-0, ECR 0-71-0, Renew 2-66-0, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 2-16-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
 ### [ ] `MTG-PL-2026-10-08-DEC-197956` Après le § 3 – Am 33
 
 - **Result:** ADOPTED 501-29-49
 - **A favour vote means:** For amendment 33 (inserting After § 3). Its words are not in the store.
 - **Lobbies:** EPP 149-0-0, S&D 84-0-10, PfE 58-0-10, ECR 63-3-6, Renew 67-0-0, Greens 44-0-0, Left 7-13-17, ESN 19-5-1, NI 10-8-5
 - **Proposed:** evidence only, never places -- Near-unanimous (501-29): the losing side is under a tenth of the votes cast, so it tells almost no MEP apart (the meaning-line queue's consensus floor).
+
+### [ ] `MTG-PL-2026-10-08-DEC-197957` Après le § 3 – Am 110
+
+- **Result:** REJECTED 188-388-6
+- **A favour vote means:** For amendment 110 (inserting After § 3). Its words are not in the store.
+- **Lobbies:** EPP 3-148-0, S&D 89-5-1, PfE 0-68-0, ECR 2-70-0, Renew 5-62-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 10-9-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197958` Après le § 4 – Am 92
+
+- **Result:** REJECTED 175-394-13
+- **A favour vote means:** For amendment 92 (inserting After § 4). Its words are not in the store.
+- **Lobbies:** EPP 1-148-0, S&D 86-4-6, PfE 0-67-0, ECR 0-73-0, Renew 3-65-0, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 5-11-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197959` Après le § 4 – Am 93
+
+- **Result:** REJECTED 178-382-15
+- **A favour vote means:** For amendment 93 (inserting After § 4). Its words are not in the store.
+- **Lobbies:** EPP 1-146-0, S&D 93-1-1, PfE 0-68-0, ECR 0-71-0, Renew 5-61-0, Greens 43-0-1, Left 35-0-1, ESN 0-25-0, NI 1-10-12
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197961` § 5 – Am 130
+
+- **Result:** REJECTED 173-399-7
+- **A favour vote means:** For amendment 130 (amending § 5). Its words are not in the store.
+- **Lobbies:** EPP 1-147-2, S&D 91-2-1, PfE 0-68-0, ECR 0-72-0, Renew 3-65-0, Greens 44-0-0, Left 33-0-1, ESN 0-26-0, NI 1-19-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197962` § 5 – Am 94
+
+- **Result:** REJECTED 171-409-3
+- **A favour vote means:** For amendment 94 (amending § 5). Its words are not in the store.
+- **Lobbies:** EPP 1-148-0, S&D 85-10-0, PfE 0-68-0, ECR 0-73-0, Renew 1-66-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-18-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197963` § 5
+
+- **Result:** ADOPTED 393-179-10
+- **A favour vote means:** For keeping § 5 as drafted (a separate vote on that paragraph or recital).
+- **Text:** Adopted § 5 (adopted-text numbering assumed equal to the motion (unchecked)): 5. Expresses its deep concern at the strategies of influence, structuring, institutional legitimisation and reconstitution implemented by networks linked to or inspired by the Muslim Brotherhood in several Member States;
+- **Lobbies:** EPP 148-1-0, S&D 2-93-0, PfE 66-1-1, ECR 72-0-1, Renew 67-1-0, Greens 0-43-1, Left 1-35-0, ESN 26-0-0, NI 11-5-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197964` § 6 – Am 10
+
+- **Result:** REJECTED 184-384-11
+- **A favour vote means:** For amendment 10 (amending § 6). Its words are not in the store.
+- **Lobbies:** EPP 11-136-2, S&D 0-94-1, PfE 66-0-0, ECR 70-1-1, Renew 3-63-1, Greens 0-43-1, Left 0-37-0, ESN 24-1-1, NI 10-9-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197967` § 6/2: ce terme
+
+- **Result:** REJECTED 262-309-11
+- **A favour vote means:** For keeping the word(s) the previous part's split separated out (the label does not repeat them).
+- **Lobbies:** EPP 147-3-0, S&D 4-90-0, PfE 1-67-0, ECR 1-71-1, Renew 66-1-1, Greens 0-42-1, Left 34-3-0, ESN 1-24-1, NI 8-8-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197968` Après le § 6 – Am 2
+
+- **Result:** REJECTED 161-395-26
+- **A favour vote means:** For amendment 2 (inserting After § 6). Its words are not in the store.
+- **Lobbies:** EPP 7-143-0, S&D 0-95-0, PfE 64-2-2, ECR 44-7-22, Renew 4-64-0, Greens 0-44-0, Left 0-35-0, ESN 26-0-0, NI 16-5-2
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197969` Après le § 6 – Am 11
+
+- **Result:** ADOPTED 334-226-13
+- **A favour vote means:** For amendment 11 (inserting After § 6). Its words are not in the store.
+- **Lobbies:** EPP 142-3-3, S&D 3-87-5, PfE 66-0-0, ECR 69-0-1, Renew 11-55-1, Greens 1-43-0, Left 0-35-0, ESN 25-0-0, NI 17-3-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197970` Après le § 6 – Am 95
+
+- **Result:** REJECTED 188-392-5
+- **A favour vote means:** For amendment 95 (inserting After § 6). Its words are not in the store.
+- **Lobbies:** EPP 2-149-0, S&D 93-2-1, PfE 1-67-0, ECR 0-73-0, Renew 5-63-0, Greens 41-1-1, Left 36-1-0, ESN 1-25-0, NI 9-11-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197971` § 7 – Am 96
+
+- **Result:** REJECTED 173-402-4
+- **A favour vote means:** For amendment 96 (amending § 7). Its words are not in the store.
+- **Lobbies:** EPP 1-147-0, S&D 88-8-0, PfE 0-68-0, ECR 0-73-0, Renew 3-65-0, Greens 41-0-1, Left 37-0-0, ESN 0-25-0, NI 3-16-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
 
 ### [ ] `MTG-PL-2026-10-08-DEC-197974` item not named in the label
 
@@ -3092,11 +2613,489 @@ Lobbies are favour-against-abstention by each MEP's current group.
 - **Lobbies:** no name lists (electronic vote)
 - **Proposed:** evidence only, never places -- An electronic vote with no name lists: no MEP's position was recorded, so it can place nobody.
 
+### [ ] `MTG-PL-2026-10-08-DEC-197975` Après le § 7 – Am 3
+
+- **Result:** REJECTED 191-381-3
+- **A favour vote means:** For amendment 3 (inserting After § 7). Its words are not in the store.
+- **Lobbies:** EPP 6-140-2, S&D 0-92-0, PfE 68-0-0, ECR 71-1-0, Renew 2-64-0, Greens 0-44-0, Left 0-36-0, ESN 26-0-0, NI 18-4-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197976` Après le § 7 – Am 18
+
+- **Result:** ADOPTED 416-131-20
+- **A favour vote means:** For amendment 18 (inserting After § 7). Its words are not in the store.
+- **Lobbies:** EPP 150-0-0, S&D 3-90-0, PfE 68-0-0, ECR 73-0-0, Renew 67-0-0, Greens 4-38-2, Left 8-0-17, ESN 25-0-0, NI 18-3-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197977` § 8 – Am 97
+
+- **Result:** REJECTED 177-390-13
+- **A favour vote means:** For amendment 97 (amending § 8). Its words are not in the store.
+- **Lobbies:** EPP 1-148-2, S&D 93-2-1, PfE 0-67-0, ECR 1-70-0, Renew 1-67-0, Greens 41-1-1, Left 37-0-0, ESN 0-24-0, NI 3-11-9
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197978` § 9 – Am 112
+
+- **Result:** ADOPTED 320-193-64
+- **A favour vote means:** For amendment 112 (amending § 9). Its words are not in the store.
+- **Lobbies:** EPP 143-1-5, S&D 0-95-0, PfE 65-2-0, ECR 71-1-0, Renew 5-9-53, Greens 1-43-0, Left 0-36-0, ESN 24-1-0, NI 11-5-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197979` Après le § 9 – Am 39
+
+- **Result:** REJECTED 241-272-68
+- **A favour vote means:** For amendment 39 (inserting After § 9). Its words are not in the store.
+- **Lobbies:** EPP 148-1-0, S&D 4-91-0, PfE 0-66-0, ECR 8-65-0, Renew 66-2-0, Greens 1-0-43, Left 9-7-21, ESN 0-25-1, NI 5-15-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197980` Après le § 9 – Am 62
+
+- **Result:** REJECTED 257-268-52
+- **A favour vote means:** For amendment 62 (inserting After § 9). Its words are not in the store.
+- **Lobbies:** EPP 79-22-43, S&D 1-94-0, PfE 68-0-0, ECR 72-1-0, Renew 0-67-1, Greens 0-43-0, Left 0-37-0, ESN 25-1-0, NI 12-3-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197982` Après le § 9 – Am 132/1
+
+- **Result:** REJECTED 245-327-7
+- **A favour vote means:** For amendment 132/1 (inserting After § 9). Its words are not in the store.
+- **Lobbies:** EPP 1-149-0, S&D 91-3-1, PfE 0-68-0, ECR 0-72-0, Renew 65-1-0, Greens 44-0-0, Left 36-0-0, ESN 0-25-0, NI 8-9-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197983` Après le § 9 – Am 132/2
+
+- **Result:** REJECTED 245-323-11
+- **A favour vote means:** For amendment 132/2 (inserting After § 9). Its words are not in the store.
+- **Lobbies:** EPP 1-148-1, S&D 94-1-0, PfE 1-67-0, ECR 0-73-0, Renew 65-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 5-8-10
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197984` Après le § 9 – Am 111
+
+- **Result:** REJECTED 241-329-8
+- **A favour vote means:** For amendment 111 (inserting After § 9). Its words are not in the store.
+- **Lobbies:** EPP 1-148-0, S&D 94-1-0, PfE 0-67-0, ECR 0-73-0, Renew 58-5-2, Greens 44-0-0, Left 36-0-0, ESN 0-26-0, NI 8-9-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197985` Après le § 10 – Am 98
+
+- **Result:** REJECTED 164-400-21
+- **A favour vote means:** For amendment 98 (inserting After § 10). Its words are not in the store.
+- **Lobbies:** EPP 0-151-0, S&D 81-2-13, PfE 0-68-0, ECR 0-73-0, Renew 0-66-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 3-14-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197986` Après le § 10 – Am 99
+
+- **Result:** REJECTED 166-399-16
+- **A favour vote means:** For amendment 99 (inserting After § 10). Its words are not in the store.
+- **Lobbies:** EPP 0-149-0, S&D 82-2-11, PfE 0-67-0, ECR 0-73-0, Renew 0-68-0, Greens 43-0-1, Left 37-0-0, ESN 0-25-0, NI 4-15-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197987` Après le § 10 – Am 100
+
+- **Result:** REJECTED 185-389-6
+- **A favour vote means:** For amendment 100 (inserting After § 10). Its words are not in the store.
+- **Lobbies:** EPP 1-149-0, S&D 92-1-0, PfE 0-68-0, ECR 0-73-0, Renew 1-67-0, Greens 42-0-1, Left 36-0-0, ESN 0-25-1, NI 13-6-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197988` § 11 – Am 101
+
+- **Result:** REJECTED 180-392-13
+- **A favour vote means:** For amendment 101 (amending § 11). Its words are not in the store.
+- **Lobbies:** EPP 1-150-0, S&D 93-2-1, PfE 0-68-0, ECR 0-73-0, Renew 2-64-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-9-10
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197989` Après le § 12 – Am 133
+
+- **Result:** REJECTED 215-350-18
+- **A favour vote means:** For amendment 133 (inserting After § 12). Its words are not in the store.
+- **Lobbies:** EPP 1-150-0, S&D 95-1-0, PfE 0-68-0, ECR 0-72-0, Renew 32-25-9, Greens 44-0-0, Left 37-0-0, ESN 0-25-1, NI 6-9-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197990` § 13 – Am 4
+
+- **Result:** REJECTED 188-389-2
+- **A favour vote means:** For amendment 4 (amending § 13). Its words are not in the store.
+- **Lobbies:** EPP 12-139-0, S&D 0-95-0, PfE 68-0-0, ECR 68-2-2, Renew 1-66-0, Greens 0-44-0, Left 0-35-0, ESN 26-0-0, NI 13-8-0
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197992` Après le § 13 – Am 20
+
+- **Result:** ADOPTED 403-161-16
+- **A favour vote means:** For amendment 20 (inserting After § 13). Its words are not in the store.
+- **Lobbies:** EPP 147-1-2, S&D 3-90-0, PfE 68-0-0, ECR 73-0-0, Renew 65-3-0, Greens 1-32-10, Left 1-32-3, ESN 26-0-0, NI 19-3-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197993` Après le § 13 – Am 64
+
+- **Result:** REJECTED 221-349-7
+- **A favour vote means:** For amendment 64 (inserting After § 13). Its words are not in the store.
+- **Lobbies:** EPP 43-101-5, S&D 0-94-0, PfE 68-0-0, ECR 71-1-0, Renew 1-64-0, Greens 0-44-0, Left 1-36-0, ESN 26-0-0, NI 11-9-2
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197994` Après le § 13 – Am 65
+
+- **Result:** REJECTED 226-343-5
+- **A favour vote means:** For amendment 65 (inserting After § 13). Its words are not in the store.
+- **Lobbies:** EPP 41-102-1, S&D 0-95-1, PfE 68-0-0, ECR 71-1-0, Renew 4-60-2, Greens 0-44-0, Left 0-37-0, ESN 26-0-0, NI 16-4-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197995` § 14 – Am 5
+
+- **Result:** REJECTED 185-389-7
+- **A favour vote means:** For amendment 5 (amending § 14). Its words are not in the store.
+- **Lobbies:** EPP 9-141-0, S&D 0-95-0, PfE 68-0-0, ECR 72-1-0, Renew 0-68-0, Greens 0-43-0, Left 0-37-0, ESN 26-0-0, NI 10-4-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197996` Après le § 14 – Am 103
+
+- **Result:** REJECTED 185-386-9
+- **A favour vote means:** For amendment 103 (inserting After § 14). Its words are not in the store.
+- **Lobbies:** EPP 2-149-0, S&D 90-2-2, PfE 1-67-0, ECR 0-70-0, Renew 5-62-1, Greens 43-0-1, Left 36-0-0, ESN 0-26-0, NI 8-10-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197997` § 15 – Am 104
+
+- **Result:** REJECTED 183-386-13
+- **A favour vote means:** For amendment 104 (amending § 15). Its words are not in the store.
+- **Lobbies:** EPP 4-147-0, S&D 91-1-1, PfE 0-68-0, ECR 0-73-0, Renew 4-63-1, Greens 43-0-1, Left 37-0-0, ESN 0-26-0, NI 4-8-10
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197998` Après le § 16 – Am 105
+
+- **Result:** REJECTED 176-392-9
+- **A favour vote means:** For amendment 105 (inserting After § 16). Its words are not in the store.
+- **Lobbies:** EPP 1-148-1, S&D 91-3-0, PfE 0-67-0, ECR 0-73-0, Renew 4-62-0, Greens 41-0-1, Left 37-0-0, ESN 0-25-0, NI 2-14-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-197999` Après le § 16 – Am 69
+
+- **Result:** REJECTED 90-463-20
+- **A favour vote means:** For amendment 69 (inserting After § 16). Its words are not in the store.
+- **Lobbies:** EPP 0-147-0, S&D 2-77-14, PfE 0-67-0, ECR 0-72-0, Renew 0-65-0, Greens 42-1-0, Left 37-0-0, ESN 0-25-1, NI 9-9-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198000` § 19 – Am 135
+
+- **Result:** REJECTED 186-391-4
+- **A favour vote means:** For amendment 135 (amending § 19). Its words are not in the store.
+- **Lobbies:** EPP 1-149-0, S&D 94-1-0, PfE 0-68-0, ECR 0-72-0, Renew 2-66-0, Greens 43-0-0, Left 35-0-1, ESN 0-26-0, NI 11-9-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198001` Après le § 19 – Am 106
+
+- **Result:** REJECTED 181-388-9
+- **A favour vote means:** For amendment 106 (inserting After § 19). Its words are not in the store.
+- **Lobbies:** EPP 1-148-0, S&D 91-1-0, PfE 0-68-0, ECR 1-72-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 5-10-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198002` Après le § 19 – Am 134
+
+- **Result:** REJECTED 175-387-12
+- **A favour vote means:** For amendment 134 (inserting After § 19). Its words are not in the store.
+- **Lobbies:** EPP 2-144-1, S&D 92-2-0, PfE 0-67-0, ECR 0-73-0, Renew 0-63-2, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 2-13-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198006` Après le § 20 – Am 107
+
+- **Result:** REJECTED 181-377-21
+- **A favour vote means:** For amendment 107 (inserting After § 20). Its words are not in the store.
+- **Lobbies:** EPP 1-150-0, S&D 91-1-1, PfE 0-68-0, ECR 0-69-3, Renew 4-62-1, Greens 41-0-1, Left 37-0-0, ESN 0-15-11, NI 7-12-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198007` § 21 – Am 109
+
+- **Result:** REJECTED 162-405-11
+- **A favour vote means:** For amendment 109 (amending § 21). Its words are not in the store.
+- **Lobbies:** EPP 1-150-0, S&D 76-7-8, PfE 0-67-0, ECR 0-73-0, Renew 3-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 3-18-2
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198008` Après le § 21 – Am 66
+
+- **Result:** REJECTED 178-385-15
+- **A favour vote means:** For amendment 66 (inserting After § 21). Its words are not in the store.
+- **Lobbies:** EPP 10-136-4, S&D 1-93-0, PfE 67-1-0, ECR 66-1-5, Renew 0-66-0, Greens 0-42-0, Left 0-37-0, ESN 24-2-0, NI 10-7-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198009` Après le § 21 – Am 70
+
+- **Result:** REJECTED 56-488-26
+- **A favour vote means:** For amendment 70 (inserting After § 21). Its words are not in the store.
+- **Lobbies:** EPP 0-148-0, S&D 7-85-1, PfE 1-61-5, ECR 1-72-0, Renew 0-65-0, Greens 2-39-0, Left 37-0-0, ESN 2-10-14, NI 6-8-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198010` Après le § 21 – Am 71
+
+- **Result:** REJECTED 55-492-25
+- **A favour vote means:** For amendment 71 (inserting After § 21). Its words are not in the store.
+- **Lobbies:** EPP 0-150-0, S&D 7-83-1, PfE 0-61-7, ECR 0-71-0, Renew 0-68-0, Greens 3-38-0, Left 36-0-0, ESN 2-13-11, NI 7-8-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
 ### [ ] `MTG-PL-2026-10-08-DEC-198011` Après le § 21 – Am 72
 
 - **Result:** REJECTED 47-503-24
 - **A favour vote means:** For amendment 72 (inserting After § 21). Its words are not in the store.
 - **Lobbies:** EPP 0-149-0, S&D 1-92-0, PfE 0-62-5, ECR 0-73-0, Renew 0-68-0, Greens 3-38-0, Left 36-0-0, ESN 2-13-11, NI 5-8-8
 - **Proposed:** evidence only, never places -- Near-unanimous (47-503): the losing side is under a tenth of the votes cast, so it tells almost no MEP apart (the meaning-line queue's consensus floor).
+
+### [ ] `MTG-PL-2026-10-08-DEC-198012` Après le § 21 – Am 108
+
+- **Result:** REJECTED 174-377-24
+- **A favour vote means:** For amendment 108 (inserting After § 21). Its words are not in the store.
+- **Lobbies:** EPP 1-148-0, S&D 87-4-1, PfE 0-61-5, ECR 1-71-1, Renew 1-66-0, Greens 42-0-1, Left 37-0-0, ESN 0-14-11, NI 5-13-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198013` § 22 – Am 136
+
+- **Result:** REJECTED 178-396-5
+- **A favour vote means:** For amendment 136 (amending § 22). Its words are not in the store.
+- **Lobbies:** EPP 1-149-0, S&D 90-3-0, PfE 0-68-0, ECR 0-73-0, Renew 4-63-1, Greens 43-0-0, Left 36-0-1, ESN 0-26-0, NI 4-14-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198014` Après le § 22 – Am 6
+
+- **Result:** REJECTED 155-391-29
+- **A favour vote means:** For amendment 6 (inserting After § 22). Its words are not in the store.
+- **Lobbies:** EPP 0-150-0, S&D 0-92-0, PfE 63-0-5, ECR 49-0-23, Renew 0-67-0, Greens 0-42-0, Left 0-36-0, ESN 26-0-0, NI 17-4-1
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198016` Après le § 24 – Am 7
+
+- **Result:** REJECTED 162-388-23
+- **A favour vote means:** For amendment 7 (inserting After § 24). Its words are not in the store.
+- **Lobbies:** EPP 2-145-0, S&D 0-92-0, PfE 62-0-5, ECR 54-1-18, Renew 1-66-0, Greens 0-42-0, Left 0-37-0, ESN 26-0-0, NI 17-5-0
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198017` Après le § 24 – Am 67
+
+- **Result:** REJECTED 168-377-16
+- **A favour vote means:** For amendment 67 (inserting After § 24). Its words are not in the store.
+- **Lobbies:** EPP 6-131-1, S&D 0-92-1, PfE 67-0-0, ECR 71-1-1, Renew 0-65-0, Greens 0-43-0, Left 0-36-0, ESN 14-0-11, NI 10-9-2
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198018` Visa 3 – Am 113
+
+- **Result:** ADOPTED 394-157-25
+- **A favour vote means:** For amendment 113 (amending Citation 3). Its words are not in the store.
+- **Lobbies:** EPP 143-3-0, S&D 93-0-0, PfE 0-67-0, ECR 1-53-19, Renew 67-1-0, Greens 43-0-0, Left 37-0-0, ESN 0-25-1, NI 10-8-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198019` Après le visa 3 – Am 115
+
+- **Result:** ADOPTED 392-171-11
+- **A favour vote means:** For amendment 115 (inserting After citation 3). Its words are not in the store.
+- **Lobbies:** EPP 145-2-1, S&D 92-0-0, PfE 0-67-0, ECR 1-69-2, Renew 67-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-25-1, NI 8-8-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198020` Après le visa 3 – Am 114
+
+- **Result:** REJECTED 238-322-12
+- **A favour vote means:** For amendment 114 (inserting After citation 3). Its words are not in the store.
+- **Lobbies:** EPP 2-144-0, S&D 88-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-0-1, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 2-10-11
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198021` Après le visa 3 – Am 116
+
+- **Result:** REJECTED 247-322-6
+- **A favour vote means:** For amendment 116 (inserting After citation 3). Its words are not in the store.
+- **Lobbies:** EPP 2-145-0, S&D 91-2-0, PfE 0-67-0, ECR 0-72-0, Renew 68-0-0, Greens 43-0-0, Left 36-0-0, ESN 0-26-0, NI 7-10-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198022` Après le considérant A – Am 117
+
+- **Result:** REJECTED 260-283-31
+- **A favour vote means:** For amendment 117 (inserting After recital A). Its words are not in the store.
+- **Lobbies:** EPP 6-139-0, S&D 91-2-0, PfE 0-67-0, ECR 4-45-23, Renew 67-0-1, Greens 43-0-0, Left 37-0-0, ESN 0-24-2, NI 12-6-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198023` Après le considérant A – Am 118
+
+- **Result:** REJECTED 254-302-12
+- **A favour vote means:** For amendment 118 (inserting After recital A). Its words are not in the store.
+- **Lobbies:** EPP 6-134-2, S&D 88-2-0, PfE 0-67-0, ECR 4-68-1, Renew 68-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-25-1, NI 9-6-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198024` Après le considérant B – Am 119
+
+- **Result:** REJECTED 246-320-8
+- **A favour vote means:** For amendment 119 (inserting After recital B). Its words are not in the store.
+- **Lobbies:** EPP 1-145-0, S&D 91-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-25-1, NI 8-8-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198025` Après le considérant B – Am 120
+
+- **Result:** REJECTED 242-320-10
+- **A favour vote means:** For amendment 120 (inserting After recital B). Its words are not in the store.
+- **Lobbies:** EPP 5-141-1, S&D 89-2-0, PfE 0-67-0, ECR 0-73-0, Renew 63-0-2, Greens 43-0-0, Left 37-0-0, ESN 0-26-0, NI 5-11-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198026` Après le considérant B – Am 122
+
+- **Result:** REJECTED 244-323-7
+- **A favour vote means:** For amendment 122 (inserting After recital B). Its words are not in the store.
+- **Lobbies:** EPP 3-144-0, S&D 90-2-0, PfE 0-67-0, ECR 0-73-0, Renew 64-0-2, Greens 43-0-0, Left 37-0-0, ESN 0-26-0, NI 7-11-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198027` Après le considérant B – Am 123
+
+- **Result:** REJECTED 243-318-10
+- **A favour vote means:** For amendment 123 (inserting After recital B). Its words are not in the store.
+- **Lobbies:** EPP 2-144-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 65-0-3, Greens 43-0-0, Left 36-0-0, ESN 0-25-0, NI 8-8-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198028` Considérant C – Am 22
+
+- **Result:** ADOPTED 297-258-12
+- **A favour vote means:** For amendment 22 (amending recital C). Its words are not in the store.
+- **Lobbies:** EPP 140-2-2, S&D 5-87-0, PfE 0-67-0, ECR 0-72-1, Renew 65-0-0, Greens 42-0-0, Left 37-0-0, ESN 0-24-1, NI 8-6-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198030` Après le considérant D – Am 81
+
+- **Result:** REJECTED 165-392-12
+- **A favour vote means:** For amendment 81 (inserting After recital D). Its words are not in the store.
+- **Lobbies:** EPP 1-145-0, S&D 80-3-7, PfE 0-67-0, ECR 0-71-0, Renew 2-66-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 3-15-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198031` Considérant E – Am 82
+
+- **Result:** REJECTED 90-469-10
+- **A favour vote means:** For amendment 82 (amending recital E). Its words are not in the store.
+- **Lobbies:** EPP 1-141-1, S&D 2-90-0, PfE 0-67-0, ECR 0-72-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-25-0, NI 4-10-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198032` Considérant E – Am 52
+
+- **Result:** ADOPTED 295-243-30
+- **A favour vote means:** For amendment 52 (amending recital E). Its words are not in the store.
+- **Lobbies:** EPP 127-1-18, S&D 1-89-0, PfE 65-2-0, ECR 68-2-3, Renew 1-67-0, Greens 1-41-0, Left 0-37-0, ESN 21-1-3, NI 11-3-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198034` Après le considérant E – Am 53
+
+- **Result:** REJECTED 185-370-10
+- **A favour vote means:** For amendment 53 (inserting After recital E). Its words are not in the store.
+- **Lobbies:** EPP 10-127-3, S&D 0-91-0, PfE 66-0-0, ECR 69-2-2, Renew 1-66-0, Greens 0-43-0, Left 0-37-0, ESN 25-0-0, NI 14-4-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198035` Considérant F – Am 83
+
+- **Result:** REJECTED 173-387-9
+- **A favour vote means:** For amendment 83 (amending recital F). Its words are not in the store.
+- **Lobbies:** EPP 0-145-0, S&D 87-3-1, PfE 0-67-0, ECR 0-73-0, Renew 3-64-0, Greens 41-0-1, Left 36-0-0, ESN 0-25-0, NI 6-10-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198036` Après le considérant G – Am 9
+
+- **Result:** ADOPTED 329-181-59
+- **A favour vote means:** For amendment 9 (inserting After recital G). Its words are not in the store.
+- **Lobbies:** EPP 141-2-3, S&D 1-88-0, PfE 67-0-0, ECR 72-0-0, Renew 6-11-51, Greens 2-40-1, Left 0-36-1, ESN 26-0-0, NI 14-4-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198037` Considérant H
+
+- **Result:** ADOPTED 385-169-11
+- **A favour vote means:** For keeping Considérant H as drafted (a separate vote on that paragraph or recital).
+- **Text:** Adopted recital H (adopted-text numbering assumed equal to the motion (unchecked)): H. whereas the Muslim Brotherhood constitutes the archetype of these transnational Islamist networks; whereas its method relies more on relays, associated structures, slogans, alliances and bodies of evidence than on visible formal membership; whereas this movement carries a political project based on the primacy of religious norms over common law, which is incompatible with democratic principles, the rule of law and equality between citizens;
+- **Lobbies:** EPP 146-1-0, S&D 2-89-0, PfE 66-0-0, ECR 72-0-0, Renew 61-3-2, Greens 0-42-1, Left 0-30-1, ESN 26-0-0, NI 12-4-7
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198038` Considérant J – Am 85
+
+- **Result:** REJECTED 172-398-5
+- **A favour vote means:** For amendment 85 (amending recital J). Its words are not in the store.
+- **Lobbies:** EPP 0-147-0, S&D 86-5-1, PfE 0-67-0, ECR 0-73-0, Renew 4-64-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 3-16-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198039` Après le considérant J – Am 54
+
+- **Result:** REJECTED 184-373-11
+- **A favour vote means:** For amendment 54 (inserting After recital J). Its words are not in the store.
+- **Lobbies:** EPP 9-132-0, S&D 1-90-0, PfE 67-0-0, ECR 69-1-3, Renew 0-64-3, Greens 0-43-0, Left 0-37-0, ESN 26-0-0, NI 12-6-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198040` Considérant K – Am 86
+
+- **Result:** REJECTED 178-388-3
+- **A favour vote means:** For amendment 86 (amending recital K). Its words are not in the store.
+- **Lobbies:** EPP 0-145-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 5-62-0, Greens 42-0-1, Left 37-0-0, ESN 0-26-0, NI 5-14-2
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198041` Considérant K – Am 124
+
+- **Result:** REJECTED 180-379-11
+- **A favour vote means:** For amendment 124 (amending recital K). Its words are not in the store.
+- **Lobbies:** EPP 1-146-0, S&D 88-2-0, PfE 0-67-0, ECR 1-72-0, Renew 7-58-2, Greens 43-0-0, Left 37-0-0, ESN 0-25-0, NI 3-9-9
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198042` Considérant K
+
+- **Result:** ADOPTED 393-168-6
+- **A favour vote means:** For keeping Considérant K as drafted (a separate vote on that paragraph or recital).
+- **Text:** Adopted recital K (adopted-text numbering assumed equal to the motion (unchecked)): K. whereas the search for institutional respectability constitutes a central lever for these networks; whereas an invitation to a European institution, participation in a consultation, a mention in a report, a partnership with an agency or access to an EU programme may constitute a form of political label;
+- **Lobbies:** EPP 142-3-0, S&D 3-87-0, PfE 65-0-0, ECR 73-0-0, Renew 68-0-0, Greens 2-40-1, Left 0-35-1, ESN 26-0-0, NI 14-3-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198043` Considérant L – Am 87
+
+- **Result:** REJECTED 178-385-8
+- **A favour vote means:** For amendment 87 (amending recital L). Its words are not in the store.
+- **Lobbies:** EPP 1-145-0, S&D 88-2-1, PfE 0-67-0, ECR 2-71-0, Renew 6-62-0, Greens 42-0-1, Left 35-0-0, ESN 0-26-0, NI 4-12-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198044` Après le considérant L – Am 27
+
+- **Result:** ADOPTED 385-174-11
+- **A favour vote means:** For amendment 27 (inserting After recital L). Its words are not in the store.
+- **Lobbies:** EPP 143-3-0, S&D 2-88-0, PfE 67-0-0, ECR 70-1-1, Renew 66-0-1, Greens 0-42-1, Left 0-37-0, ESN 26-0-0, NI 11-3-8
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198045` Après le considérant M – Am 55
+
+- **Result:** ADOPTED 273-256-32
+- **A favour vote means:** For amendment 55 (inserting After recital M). Its words are not in the store.
+- **Lobbies:** EPP 94-16-29, S&D 1-90-0, PfE 67-0-0, ECR 72-0-0, Renew 0-68-0, Greens 0-43-0, Left 0-36-0, ESN 24-0-0, NI 15-3-3
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198046` Après le considérant M – Am 56
+
+- **Result:** REJECTED 191-362-6
+- **A favour vote means:** For amendment 56 (inserting After recital M). Its words are not in the store.
+- **Lobbies:** EPP 13-127-0, S&D 1-89-0, PfE 66-0-0, ECR 72-1-0, Renew 0-65-2, Greens 0-42-0, Left 0-35-0, ESN 26-0-0, NI 13-3-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198047` Après le considérant M – Am 68
+
+- **Result:** ADOPTED 318-247-5
+- **A favour vote means:** For amendment 68 (inserting After recital M). Its words are not in the store.
+- **Lobbies:** EPP 144-1-0, S&D 0-91-0, PfE 66-1-0, ECR 73-0-0, Renew 0-68-0, Greens 0-42-0, Left 0-36-1, ESN 26-0-0, NI 9-8-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198048` Après le considérant N – Am 125
+
+- **Result:** REJECTED 238-314-19
+- **A favour vote means:** For amendment 125 (inserting After recital N). Its words are not in the store.
+- **Lobbies:** EPP 2-143-1, S&D 87-2-0, PfE 0-67-0, ECR 0-73-0, Renew 67-1-0, Greens 43-0-0, Left 36-1-0, ESN 1-11-14, NI 2-16-4
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198049` Après le considérant N – Am 126
+
+- **Result:** REJECTED 243-320-8
+- **A favour vote means:** For amendment 126 (inserting After recital N). Its words are not in the store.
+- **Lobbies:** EPP 1-144-0, S&D 89-2-0, PfE 0-67-0, ECR 0-72-0, Renew 66-2-0, Greens 42-0-1, Left 37-0-0, ESN 0-24-2, NI 8-9-5
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198050` Après le considérant S – Am 28
+
+- **Result:** ADOPTED 428-86-46
+- **A favour vote means:** For amendment 28 (inserting After recital S). Its words are not in the store.
+- **Lobbies:** EPP 145-2-0, S&D 3-83-2, PfE 67-0-0, ECR 69-0-1, Renew 66-0-0, Greens 37-0-5, Left 3-0-32, ESN 25-0-0, NI 13-1-6
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
+
+### [ ] `MTG-PL-2026-10-08-DEC-198173` § 3 – Am 32/1
+
+- **Result:** REJECTED 204-357-19
+- **A favour vote means:** For amendment 32/1 (amending § 3). Its words are not in the store.
+- **Lobbies:** EPP 1-148-2, S&D 94-1-1, PfE 0-68-0, ECR 5-66-1, Renew 67-0-1, Greens 9-34-0, Left 24-8-1, ESN 0-24-2, NI 4-8-11
+- **Proposed:** evidence only, never places -- Chris, 28 October 2026 (decisions page): only the whole-text vote (198051) on this resolution is scored.
 
 406 divisions.

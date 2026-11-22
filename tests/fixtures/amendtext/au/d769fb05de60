@@ -1,0 +1,56 @@
+<debates><major-heading id="uk.org.publicwhip/lords/2026-09-17.45.1" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A17%2F9%2F2026;rec=0;resCount=Default">
+BILLS </major-heading>
+ <minor-heading id="uk.org.publicwhip/lords/2026-09-17.61.1" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A17%2F9%2F2026;rec=0;resCount=Default">
+Universities Accord (Opening the Doors of Opportunity) Bill 2026; Second Reading </minor-heading>
+ <bills>
+  <bill id="r7501" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7501">Universities Accord (Opening the Doors of Opportunity) Bill 2026</bill>
+ </bills>
+ <speech approximate_duration="360" approximate_wordcount="35" id="uk.org.publicwhip/lords/2026-09-17.61.2" speakerid="uk.org.publicwhip/lord/100944" speakername="Sue Lines" talktype="speech" time="13:17" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A17%2F9%2F2026;rec=0;resCount=Default">
+<p>We have a deferred vote on Senator Faruqi's second reading amendment. We'll deal with that now. The question is that the second reading amendment moved by Senator Faruqi on sheet No. 4109 be agreed to.</p><p /> </speech>
+ <division divdate="2026-09-17" divnumber="8" id="uk.org.publicwhip/lords/2026-09-17.62.1" nospeaker="true" time="13:22" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A17%2F9%2F2026;rec=0;resCount=Default">
+  <bills>
+   <bill id="r7501" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7501">Universities Accord (Opening the Doors of Opportunity) Bill 2026</bill>
+  </bills>
+  <divisioncount ayes="13" noes="23" tellerayes="0" tellernoes="0" />
+  <memberlist vote="aye">
+   <member id="uk.org.publicwhip/lord/100931" vote="aye">Penny Allman-Payne</member>
+   <member id="uk.org.publicwhip/lord/100974" vote="aye">Vanessa Bleyer</member>
+   <member id="uk.org.publicwhip/lord/100883" vote="aye">Mehreen Faruqi</member>
+   <member id="uk.org.publicwhip/lord/100256" vote="aye">Sarah Hanson-Young</member>
+   <member id="uk.org.publicwhip/lord/100952" vote="aye">Steph Hodgins-May</member>
+   <member id="uk.org.publicwhip/lord/100910" vote="aye">Jacqui Lambie</member>
+   <member id="uk.org.publicwhip/lord/100847" vote="aye">Nick McKim</member>
+   <member id="uk.org.publicwhip/lord/100958" vote="aye">Fatima Payman</member>
+   <member id="uk.org.publicwhip/lord/100937" vote="aye">Barbara Pocock</member>
+   <member id="uk.org.publicwhip/lord/100938" vote="aye">David Pocock</member>
+   <member id="uk.org.publicwhip/lord/100939" vote="aye">David Shoebridge</member>
+   <member id="uk.org.publicwhip/lord/100874" vote="aye">Jordon Steele-John</member>
+   <member id="uk.org.publicwhip/lord/100884" vote="aye">Larissa Waters</member>
+  </memberlist>
+  <memberlist vote="no">
+   <member id="uk.org.publicwhip/lord/100961" vote="no">Michelle Ananda-Rajah</member>
+   <member id="uk.org.publicwhip/lord/100903" vote="no">Tim Ayres</member>
+   <member id="uk.org.publicwhip/lord/100026" vote="no">Carol Louise Brown</member>
+   <member id="uk.org.publicwhip/lord/100853" vote="no">Anthony Chisholm</member>
+   <member id="uk.org.publicwhip/lord/100900" vote="no">Raff Ciccone</member>
+   <member id="uk.org.publicwhip/lord/100951" vote="no">Lisa Darmanin</member>
+   <member id="uk.org.publicwhip/lord/100960" vote="no">Josh Dolega</member>
+   <member id="uk.org.publicwhip/lord/100963" vote="no">Richard Dowling</member>
+   <member id="uk.org.publicwhip/lord/100950" vote="no">Varun Ghosh</member>
+   <member id="uk.org.publicwhip/lord/100908" vote="no">Nita Green</member>
+   <member id="uk.org.publicwhip/lord/100947" vote="no">Maria Kovacic</member>
+   <member id="uk.org.publicwhip/lord/100944" vote="no">Sue Lines</member>
+   <member id="uk.org.publicwhip/lord/100845" vote="no">Jenny McAllister</member>
+   <member id="uk.org.publicwhip/lord/100861" vote="no">Malarndirri McCarthy</member>
+   <member id="uk.org.publicwhip/lord/100312" vote="no">Deborah O'Neill</member>
+   <member id="uk.org.publicwhip/lord/100913" vote="no">Matt O'Sullivan</member>
+   <member id="uk.org.publicwhip/lord/100178" vote="no">Helen Beatrice Polley</member>
+   <member id="uk.org.publicwhip/lord/100917" vote="no">Tony Sheldon</member>
+   <member id="uk.org.publicwhip/lord/100918" vote="no">Marielle Smith</member>
+   <member id="uk.org.publicwhip/lord/100213" vote="no">Glenn Sterle</member>
+   <member id="uk.org.publicwhip/lord/100940" vote="no">Jana Stewart</member>
+   <member id="uk.org.publicwhip/lord/100965" vote="no">Charlotte Walker</member>
+   <member id="uk.org.publicwhip/lord/100966" vote="no">Ellie Whiteaker</member>
+  </memberlist>
+ </division>
+ </debates>

@@ -31,7 +31,7 @@ def area_labels():
 def country_timelines(conn, today):
     from src import country_votes as cv
     out = []
-    for cc in cv.COUNTRIES:
+    for cc in cv.TIMELINE_COUNTRIES:      # the older editions too (21 October 2026)
         try:
             out.append((cc, cv.mp.country_name(cc), cv.timelines(conn, cc, today)))
         except Exception:                                   # noqa: BLE001
@@ -46,16 +46,20 @@ def main(argv=None):
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--out", default=os.path.join(ROOT, "partner_site"))
     ap.add_argument("--date", default=datetime.date.today().isoformat())
-    ap.add_argument("--countries", action="store_true", help="recompute other parliaments' timelines")
+    ap.add_argument("--countries", action="store_true", help="recompute other parliaments' timelines (the sidecar)")
+    ap.add_argument("--with-countries", action="store_true", help="include other parliaments' bills (not the UK edition)")
     ap.add_argument("--no-snapshot", action="store_true", help="do not write data/tracker/items-<date>.json")
     args = ap.parse_args(argv)
     today = datetime.date.fromisoformat(args.date)
     conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
     conn.row_factory = sqlite3.Row
+    # The UK edition is Westminster and the devolved legislatures only
+    # (Christopher, 19 October 2026); --countries refreshes the sidecar and
+    # --with-countries puts other parliaments' bills back in.
+    countries = ()
     if args.countries:
-        countries = country_timelines(conn, args.date)
-        tracker_app.write_country_sidecar(countries, args.date)
-    else:
+        tracker_app.write_country_sidecar(country_timelines(conn, args.date), args.date)
+    if args.with_countries:
         countries = tracker_app.load_country_sidecar()
     snap_dir = tempfile.mkdtemp() if args.no_snapshot else tracker_app.SNAP_DIR
     if args.no_snapshot:                # still compare with the real history

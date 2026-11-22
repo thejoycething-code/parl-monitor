@@ -93,7 +93,7 @@ SCHEMA = (
         areas        TEXT,               -- JSON: own + every linked bill's
         matched_terms TEXT,
         tier         INTEGER,
-        positions_fetched INTEGER,       -- 1 once every position is stored
+        positions_fetched INTEGER,       -- 1 once every position is stored; 2 a symbolic committee vote (no roll call); 3 a hole in the source (no positions on 3 days)
         first_seen   TEXT,
         last_seen    TEXT
     )""",
@@ -115,7 +115,38 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS br_votes_member ON br_votes (member_key)",
 )
 
-TABLES = ("br_members", "br_bills", "br_divisions", "br_votes", "br_orientations")
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py br.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("br")
+
+TABLES = ("br_members", "br_bills", "br_divisions", "br_votes", "br_orientations", "br_rulings")
+
+# The Ministers of State (29 October 2026, the Brazil "Ministers and
+# departments" page; tools/pull_br_ministers.py, src/br_ministers.py,
+# src/country_ministers_page.py), from the Planalto's list: one row per post
+# and holder, in the page's order. The page gives no dates, so first_seen and
+# gone_seen (the day a trusted read no longer listed the holder) date the
+# changes, as the UK's gov_posts. member_key joins br_members only where one
+# member's name fits (src/br_ministers.match), else NULL.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS br_gov_posts (
+        title        TEXT NOT NULL,      -- as printed: 'Ministra de Estado da Casa Civil da Presidência da República'
+        name         TEXT NOT NULL,      -- the holder's full civil name, as printed
+        portfolio    TEXT,               -- 'Casa Civil da Presidência da República'
+        grp          TEXT,               -- 'presidency' / 'status' (AGU, CGU) / 'ministry'
+        gender       TEXT,               -- 'f' / 'm', from Ministra / Ministro
+        position     INTEGER,            -- the Planalto's order
+        member_key   TEXT,               -- br_members, where unambiguous
+        page_updated TEXT,               -- the page's own "Atualizado em", ISO
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (title, name)
+    )""",
+)
+TABLES = TABLES + ("br_gov_posts",)
 
 MEMBER_UPSERT = (
     "INSERT INTO br_members (member_key, chamber, source_id, name, party, uf, in_office, "
@@ -137,10 +168,61 @@ ADDED_COLUMNS = (
     ("br_bills", "renamed_on", "TEXT"),
 )
 
+# The Elections page (29 October 2026, tools/pull_br_elections.py,
+# src/br_elections.py, src/country_elections_page.py): the general
+# elections of 2018, 2022 and 2026 from the TSE's open-data results files,
+# aggregated to what the page draws; no candidate's personal data. A year's
+# rows are replaced whole by a complete read, never in part.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS br_elections (
+        year         INTEGER NOT NULL,
+        round        INTEGER NOT NULL,   -- NR_TURNO: 1, 2
+        poll_date    TEXT,               -- DT_ELEICAO, ISO
+        election_code TEXT,              -- CD_ELEICAO: '6259' (2026, state offices)
+        generated    TEXT,               -- DT_GERACAO of the files read
+        results_read TEXT,               -- when we last read them
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (year, round)
+    )""",
+    """CREATE TABLE IF NOT EXISTS br_election_totals (
+        year         INTEGER NOT NULL,
+        round        INTEGER NOT NULL,
+        office       TEXT NOT NULL,      -- 'president', 'governor', 'senator', 'federal_deputy'
+        uf           TEXT NOT NULL,      -- two letters, 'ZZ' abroad (the President), 'BR' the sum
+        electorate   INTEGER,            -- QT_APTOS
+        turnout      INTEGER,            -- QT_COMPARECIMENTO
+        abstentions  INTEGER,
+        valid        INTEGER,            -- QT_TOTAL_VOTOS_VALIDOS
+        blank        INTEGER,
+        null_votes   INTEGER,            -- QT_TOTAL_VOTOS_NULOS
+        last_seen    TEXT,
+        PRIMARY KEY (year, round, office, uf)
+    )""",
+    """CREATE TABLE IF NOT EXISTS br_election_results (
+        year         INTEGER NOT NULL,
+        round        INTEGER NOT NULL,
+        office       TEXT NOT NULL,
+        uf           TEXT NOT NULL,      -- as br_election_totals.uf
+        party        TEXT NOT NULL,      -- the TSE's sigla: 'PT', 'UNIÃO'
+        candidate    TEXT NOT NULL,      -- the ballot name (President, governors); '' for a party's row
+        number       TEXT,               -- the ballot number (= the party's for the President and governors)
+        votes        INTEGER,            -- valid votes; the Chamber's: nominal plus list (legenda)
+        seats        INTEGER,            -- seats won (the candidate's 1 or 0)
+        party_name   TEXT,
+        federation   TEXT,               -- SG_FEDERACAO, where the party ran in one
+        elected      INTEGER,            -- candidates: 1 elected, 2 to the second round, 0 not; NULL a state's share of the President's
+        status       TEXT,               -- DS_SIT_TOT_TURNO, as printed
+        last_seen    TEXT,
+        PRIMARY KEY (year, round, office, uf, party, candidate)
+    )""",
+)
+TABLES = TABLES + ("br_elections", "br_election_totals", "br_election_results")
+
 
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
+    from src import vote_intern   # the votes table is stored as numbers (src/vote_intern.py)
+    vote_intern.run_schema(conn, SCHEMA)
     for table, col, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if col not in have:
@@ -198,3 +280,53 @@ def add_watch_areas(res, bill_key, path=None):
 
 def dumps(values):
     return json.dumps(values or [], ensure_ascii=False)
+
+
+# The Constituencies page and its state pages (29 October 2026,
+# tools/pull_br_seat_results.py, src/br_seat_results.py,
+# src/br_constituencies.py): the TSE's results summed per state (UF), the
+# state being the federal deputies' constituency. Written only by
+# tools/pull_br_seat_results.py; a year's rows are replaced whole when it is
+# re-read. Only the ballot name, party, votes and outcome are kept.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS br_seat_results (
+        year         INTEGER NOT NULL,   -- 2026, 2022, 2018
+        round        INTEGER NOT NULL,   -- NR_TURNO: 1, or 2 for a second round
+        uf           TEXT NOT NULL,      -- the state ('ZZ': the President's votes abroad)
+        office       TEXT NOT NULL,      -- 'president' / 'governor' / 'senator' / 'federal_deputy'
+        sq           TEXT NOT NULL,      -- the TSE's SQ_CANDIDATO
+        name         TEXT,               -- the name on the ballot (NM_URNA_CANDIDATO)
+        party        TEXT,               -- SG_PARTIDO, as printed that year
+        federation   TEXT,               -- SG_FEDERACAO ('' when none)
+        votes        INTEGER,            -- valid nominal votes, every municipality and zone summed
+        share        REAL,               -- per cent of the race's valid nominal votes in the state
+        elected      INTEGER,            -- 1 elected, 2 into the second round, 0 not
+        status       TEXT,               -- DS_SIT_TOT_TURNO: 'ELEITO POR QP', 'ELEITO POR MÉDIA' ...
+        position     INTEGER,            -- rank by votes in the race
+        last_seen    TEXT,
+        PRIMARY KEY (year, round, uf, office, sq)
+    )""",
+    """CREATE TABLE IF NOT EXISTS br_seat_parties (
+        year         INTEGER NOT NULL,
+        uf           TEXT NOT NULL,
+        office       TEXT NOT NULL,      -- 'federal_deputy'
+        party        TEXT NOT NULL,
+        federation   TEXT,
+        nominal      INTEGER,            -- votes for the party's candidates
+        list_votes   INTEGER,            -- votes for the party (legenda), converted votes included
+        votes        INTEGER,            -- nominal + list
+        share        REAL,               -- per cent of the state's valid votes for federal deputy
+        seats        INTEGER,            -- federal deputies elected
+        last_seen    TEXT,
+        PRIMARY KEY (year, uf, office, party)
+    )""",
+    """CREATE TABLE IF NOT EXISTS br_seat_events (
+        year         INTEGER PRIMARY KEY,
+        read_at      TEXT,               -- when the year's files were last read
+        generated    TEXT,               -- the TSE's DT_GERACAO of consulta_cand
+        deputies     INTEGER,            -- federal deputies elected, as read (513)
+        first_seen   TEXT,
+        last_seen    TEXT                -- re-stamped every run the step completes
+    )""",
+)
+TABLES = TABLES + ("br_seat_results", "br_seat_parties", "br_seat_events")

@@ -1,25 +1,8 @@
 name: Monday publish
 on:
-  schedule:
-    # Target: 04:00 Europe/London every Monday (Christopher, 2026-08-17; was
-    # 06:30). UTC duplicate + guard, as Sunday.
-    - cron: "0 3 * * 1"
-    - cron: "0 4 * * 1"
-    # Retry slots: the publish is idempotent per week (publish_log), so these
-    # cost nothing when the primary ran and save the morning when it did not.
-    - cron: "30 5 * * 1"
-    - cron: "0 7 * * 1"
-  # THE CLOCK, off the laptop (8 October 2026; Christopher: "Start the move
-  # off the laptop now"). GitHub creates this repo's scheduled runs 7-8 hours
-  # late (5 Oct: the 03:00 UTC slot ran at 10:03), and the cloud routine
-  # "Parl monitor: Monday publish dispatch" cannot dispatch (its GitHub app
-  # has no Actions write: 403, 28 Sept). But a PUSH it makes starts a
-  # workflow at once (probe run 37731046806, 8 Oct). So at 04:00 London the
-  # routine pushes an empty commit to claude/monday-publish-<date>, this
-  # runs on main (never the trigger branch) as a real publish, and the
-  # trigger branch is deleted at the end. Idempotent per week as ever.
-  push:
-    branches: ["claude/monday-publish**"]
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh monday-publish); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       dry_run:
@@ -29,6 +12,11 @@ on:
 
 permissions:
   contents: write
+
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+env:
+  TRACKER_COUNTRIES: all
 
 concurrency:
   group: parl-monitor-state
@@ -89,7 +77,11 @@ jobs:
       # anywhere. These workflows act on repo STATE, so the tip is always
       # the right thing to act on.
         with:
-          ref: ${{ github.event_name == 'push' && 'main' || github.ref_name }}
+          ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
+        if: env.SKIP != '1'
       - uses: actions/setup-python@v7
         if: env.SKIP != '1'
         with:
@@ -118,7 +110,14 @@ jobs:
         if: env.SKIP != '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        # The UK history its readers glob across day folders: the tracker
+        # ledger and the UK vote pages read the Commons and Lords division
+        # payloads, the edition's render reads Hansard and the written
+        # questions, backfill_pq_links the questions.
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos --feeds hansard_,pq_,edm_,division_,hansard-division_
       - name: Link written questions
         if: env.SKIP != '1'
         # Offline: reads the archived payloads in data/raw, no API calls, one
@@ -157,7 +156,7 @@ jobs:
           if [ -z "$VERCEL_TOKEN" ]; then
             echo "VERCEL_TOKEN secret not set - partner site deploy skipped (deploy in-session instead)"
           else
-            npx --yes vercel@latest deploy partner_site --prod --yes --token "$VERCEL_TOKEN"
+            npx --yes vercel@65.8.0 deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN"
           fi
       - name: Judge evaluation
         # The eval loop was in NO workflow until 2026-09-25: the sample was
@@ -250,7 +249,7 @@ jobs:
         run: python3 tools/db_state.py --push
       - name: Commit state
         # PAIRED WITH THE PUBLISH ABOVE, and it must stay that way. That
-        # includes the duplicate guard: tests/test_vote_tracker_display.py
+        # includes the duplicate guard: tests/test_workflow_guards.py
         # asserts the two conditions are IDENTICAL in both directions, and it
         # caught this change when only the publish had it.
         #
@@ -276,12 +275,10 @@ jobs:
           # every mid-week Deploy tracker run, which ships the committed
           # tree, put the 17 August front page back in front of partners.
           # .gitignore keeps .vercel/ and .env.local out.
-          # docs/mp-votes.html too (7 October 2026): tools/make_vote_tracker.py
-          # writes the public and the partner page together, and since Monday
-          # began committing all of partner_site/ (2 October) the public copy
-          # was left stale in git -- the two builds the suite holds
-          # byte-identical diverged at the 5 October publish.
-          git add config/debate_watch.yaml data/ editions/ reviews/ docs/judge-eval.md docs/mp-votes.html partner_site/
+          # docs/mp-votes.html is no longer built or committed (23 October 2026:
+          # Chris, 'Remove the partner vote trackers'): the UK's vote pages are
+          # partner_site/uk-votes.html and the devolved chambers' (src/uk_vote_pages.py).
+          git add config/debate_watch.yaml data/ editions/ reviews/ docs/judge-eval.md partner_site/ briefs/
           git diff --cached --quiet || git commit -m "Monday publish: $(date -u +%Y-%m-%dT%H:%M)Z"
           # The sidecar MUST land: the store was already published above,
           # so a failed push leaves the release ahead of the repo -- the
@@ -307,23 +304,3 @@ jobs:
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
             echo "the sidecar commit never reached origin"; exit 1
           fi
-      - name: Delete the trigger branch (push runs only)
-        # The routine's empty commit is not state: the branch only exists to
-        # start this run. Deleted whatever the run's outcome.
-        if: always() && github.event_name == 'push' && env.SKIP != '1'
-        run: git push origin --delete "${{ github.ref_name }}" || echo "trigger branch already gone"
-
-  # The cloud routine's trigger branch is not state; the publish job deletes it
-  # at its end. When the gate skips a push run (the Mini published), that job
-  # never runs, so the branch is deleted here instead.
-  tidy-trigger:
-    needs: mini-check
-    if: github.event_name == 'push' && needs.mini-check.outputs.run != 'true'
-    runs-on: ubuntu-latest
-    timeout-minutes: 2
-    steps:
-      - env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: >-
-          gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/${{ github.ref_name }}"
-          || echo "trigger branch already gone"

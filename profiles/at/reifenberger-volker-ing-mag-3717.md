@@ -1,6 +1,6 @@
 # Reifenberger Volker, Ing. Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 5B Flachgau/Tennengau (S)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (13 June 2018 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (236)
+
+DERIVED positions (236, from the group's vote, X5; not recorded per member): “Dafür” 121, “Dagegen” 115.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 2; assisted dying: “Dafür” 12, “Dagegen” 6; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 4; sex-based rights: “Dagegen” 42, “Dafür” 25; parental rights and education: “Dafür” 8, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 18, “Dagegen” 10; marriage and family: “Dagegen” 39, “Dafür” 38; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 4, “Dagegen” 3; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -43,24 +58,49 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 25 Apr 2025 | [Folgeanfrage Umsetzung der Patientenverfügungs-Gesetz-Novelle 2018 - beantwortet durch 1095/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/1285) | XXVIII/J/1285 | named on the item (Schriftliche Anfrage) | assisted dying |
-| 21 Sep 2022 | [Umsetzung der Patientenverfügungs-Gesetz-Novelle 2018 - beantwortet durch 11975/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/12386) | XXVII/J/12386 | named on the item (Schriftliche Anfrage) | assisted dying |
-| 12 Nov 2020 | [Gefahr islamistischen Terrors und der Umgang des BMKÖS mit dem politischen Islam - beantwortet durch 4133/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/4105) | XXVII/J/4105 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 12 Nov 2020 | [Gefahr islamistischen Terrors und der Umgang der österreichischen Regierung mit dem politischen Islam - beantwortet durch 4119/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/4090) | XXVII/J/4090 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 12 Nov 2020 | [Gefahr islamistischen Terrors und der Umgang des BMLV mit dem politischen Islam - beantwortet durch 4128/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/4089) | XXVII/J/4089 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 9 Jul 2020 | [die Umsetzung der Patientenverfügungs-Gesetz-Novelle 2018 - beantwortet durch 2745/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/2767) | XXVII/J/2767 | named on the item (Schriftliche Anfrage) | assisted dying |
+| 21 Sep 2022 | [Umsetzung der Patientenverfügungs-Gesetz-Novelle 2018 - beantwortet durch 11975/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/12386) | XXVII/J/12386 | named on the item (Schriftliche Anfrage) | assisted dying |
+| 12 Nov 2020 | [Gefahr islamistischen Terrors und der Umgang des BMKÖS mit dem politischen Islam - beantwortet durch 4133/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/4105) | XXVII/J/4105 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 12 Nov 2020 | [Gefahr islamistischen Terrors und der Umgang der österreichischen Regierung mit dem politischen Islam - beantwortet durch 4119/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/4090) | XXVII/J/4090 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 12 Nov 2020 | [Gefahr islamistischen Terrors und der Umgang des BMLV mit dem politischen Islam - beantwortet durch 4128/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/4089) | XXVII/J/4089 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 9 Jul 2020 | [die Umsetzung der Patientenverfügungs-Gesetz-Novelle 2018 - beantwortet durch 2745/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/2767) | XXVII/J/2767 | named on the item (Schriftliche Anfrage) | assisted dying |
 
-## Committees and groups (12)
+## Committees and groups (16)
 
 - **Committees:** **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Außenpolitischer Ausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Landesverteidigungsausschuss (Mitglied, since 26 February 2025); Landesverteidigungsausschuss (Obmann, since 26 February 2025); Ständiger Unterausschuss des Ausschusses für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss des Landesverteidigungsausschusses (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Obmannstellvertreter, since 26 February 2025); Unvereinbarkeitsausschuss (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Schriftführer, since 22 January 2025); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-Deutschland (Mitglied); Parlamentarische Gruppe Österreich-Russland, Belarus (Mitglied); Parlamentarische Gruppe Österreich-Ungarn (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (15)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 voraussichtlich (über 12.000 Euro) für 2024 |  | 5 voraussichtlich (über 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 voraussichtlich (über 12.000 Euro) für 2025 |  | 5 voraussichtlich (über 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Ortsgruppe Aigen/Parsch/Alt-Neustadt | stv. Ortsgruppenobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Salzburg | Mitglied des Landesparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Salzburg-Stadt | Bezirksparteiobmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Franz Dinghofer Institut für Forschung und Lehre zur nationalen sowie internationalen Politik | Mitglied des Vorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Kulturverein Juvavum | Schatzmeister | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Kuratorium für die Umfassende Landesverteidigung | Mitglied des Präsidiums | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Offiziersgesellschaft Salzburg | 2. Vizepräsident | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichischer Milizverband Salzburg | Kassier (bis 18.11.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichischer Milizverband Salzburg | Kassierstellvertreter (ab 18.11.2024) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Öffentlicher Notar | Öffentlicher Notar | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Österreichisches Bundesheer | Milizoffizier | Vermögensvorteile (lit. e) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | WIENER STÄDTISCHE WECHSELSEITIGER VERSICHERUNGSVEREIN - Vermögensverwaltung - Vienna Insurance Group | Mitgliedervertreter (bis 18.05.2026) | Vermögensvorteile (lit. e) |  |
+
+From the declaration lodged with the the register on 10 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

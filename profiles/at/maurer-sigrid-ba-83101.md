@@ -1,6 +1,6 @@
 # Maurer Sigrid, BA
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** GRÜNE; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -14,10 +14,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: GRÜNE (29 October 2013 to 8 November 2017); GRÜNE (23 October 2019 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 132, “Dagegen” 53.
-By area (every vote): abortion: “Dafür” 4; assisted dying: “Dafür” 7, “Dagegen” 5; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 37, “Dagegen” 17; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 42, “Dagegen” 17; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (248)
+
+DERIVED positions (248, from the group's vote, X5; not recorded per member): “Dafür” 168, “Dagegen” 80.
+By area (every vote): abortion: “Dafür” 8, “Dagegen” 5; assisted dying: “Dafür” 8, “Dagegen” 5; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 5, “Dagegen” 1; sex-based rights: “Dafür” 42, “Dagegen” 18; parental rights and education: “Dafür” 6, “Dagegen” 3; free speech and civil liberties: “Dafür” 9, “Dagegen” 2; religious freedom: “Dafür” 19, “Dagegen” 18; marriage and family: “Dafür” 60, “Dagegen” 26; surrogacy and embryology: “Dafür” 7, “Dagegen” 1; prostitution and trafficking: “Dafür” 3, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,7 +59,7 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | GRÜNE (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | GRÜNE (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+228 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -57,14 +72,26 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 1 Jun 2023 | [Versuche der Einschüchterung und der Einschränkung der Meinungsfreiheit des Grünen Parlamentsklub durch die iranische Botschaft - beantwort…](https://www.parlament.gv.at/gegenstand/XXVII/J/15202) | XXVII/J/15202 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
-| 1 Jun 2023 | [Einschränkung der Meinungsfreiheit des Grünen Parlamentsklub durch Angehörige des Österreichischen Bundesheers - beantwortet durch 14733/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/15201) | XXVII/J/15201 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 1 Jun 2023 | [Einschränkung der Meinungsfreiheit des Grünen Parlamentsklub durch Angehörige des Österreichischen Bundesheers - beantwortet durch 14733/AB…](https://www.parlament.gv.at/gegenstand/XXVII/J/15201) | XXVII/J/15201 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 30 May 2023 | [Versuche der Einschüchterung und der Einschränkung der Meinungsfreiheit des Grünen Parlamentsklubs durch die iranische Botschaft - beantwor…](https://www.parlament.gv.at/gegenstand/XXVII/J/15199) | XXVII/J/15199 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 25 February 2025); Hauptausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 24 October 2024); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Ungarn (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Die Grünen Österreich | Mitglied des Bundesvorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FREDA - Die Grüne Zukunftsakademie | Mitglied der Generalversammlung | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 8 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -1,0 +1,2445 @@
+{
+ "members": {
+  "12741": {
+   "name": "Haubner Peter",
+   "route": "nationalrat-and-bundesrat",
+   "file": "710f80a017b7b6f3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201432/20143273_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/12741",
+   "fetched": "2026-10-22",
+   "bytes": 9127,
+   "sitting": true
+  },
+  "145": {
+   "name": "Bures Doris",
+   "route": "nationalrat-and-bundesrat",
+   "file": "95750e1b53a59557.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201448/20144872_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/145",
+   "fetched": "2026-10-22",
+   "bytes": 4526,
+   "sitting": true
+  },
+  "14769": {
+   "name": "Sieber Norbert",
+   "route": "nationalrat-and-bundesrat",
+   "file": "f146af15f5d347d7.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143179_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14769",
+   "fetched": "2026-10-22",
+   "bytes": 8924,
+   "sitting": true
+  },
+  "14795": {
+   "name": "Wöginger August",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b4cf896a8b4b1607.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163234_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14795",
+   "fetched": "2026-10-22",
+   "bytes": 9002,
+   "sitting": true
+  },
+  "14835": {
+   "name": "Bayr Petra, MA MLS",
+   "route": "nationalrat-and-bundesrat",
+   "file": "17a46659018785b4.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142625_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14835",
+   "fetched": "2026-10-22",
+   "bytes": 10420,
+   "sitting": true
+  },
+  "14842": {
+   "name": "Krainer Kai Jan",
+   "route": "nationalrat-and-bundesrat",
+   "file": "f54a9fe1d0ff084d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069571_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14842",
+   "fetched": "2026-10-22",
+   "bytes": 8526,
+   "sitting": true
+  },
+  "14844": {
+   "name": "Matznetter Christoph, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c7ce48fe4d02196a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164636_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14844",
+   "fetched": "2026-10-22",
+   "bytes": 9187,
+   "sitting": true
+  },
+  "14896": {
+   "name": "Scheucher-Pichler Elisabeth, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ae466881cfe73dee.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143355_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14896",
+   "fetched": "2026-10-22",
+   "bytes": 9608,
+   "sitting": true
+  },
+  "1567": {
+   "name": "Fürst Susanne, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b075778e28e1ff35.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069576_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1567",
+   "fetched": "2026-10-22",
+   "bytes": 9507,
+   "sitting": true
+  },
+  "16218": {
+   "name": "Diesner-Wais Martina",
+   "route": "nationalrat-and-bundesrat",
+   "file": "4a53c975a117e47b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143150_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/16218",
+   "fetched": "2026-10-22",
+   "bytes": 8796,
+   "sitting": true
+  },
+  "16234": {
+   "name": "Höfinger Johann, Mst., MBA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "249115776b56dc5f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146198_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/16234",
+   "fetched": "2026-10-22",
+   "bytes": 9043,
+   "sitting": true
+  },
+  "17881": {
+   "name": "Kittl Elisabeth, MMag., BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "24a4454befcbee39.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181201_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/17881",
+   "fetched": "2026-10-22",
+   "bytes": 5677,
+   "sitting": true
+  },
+  "18446": {
+   "name": "Tiefnig Ferdinand",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8334b12dd3b42272.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069554_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/18446",
+   "fetched": "2026-10-22",
+   "bytes": 8806,
+   "sitting": true
+  },
+  "1937": {
+   "name": "Ragger Christian, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d41eaac74912091a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143171_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1937",
+   "fetched": "2026-10-22",
+   "bytes": 9075,
+   "sitting": true
+  },
+  "1944": {
+   "name": "Schmiedlechner Peter",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a5d303a97d40ac51.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143174_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1944",
+   "fetched": "2026-10-22",
+   "bytes": 9401,
+   "sitting": true
+  },
+  "1970": {
+   "name": "Kaniak Gerhard, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "fecbc1a9e8ad6fbb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146197_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1970",
+   "fetched": "2026-10-22",
+   "bytes": 8758,
+   "sitting": true
+  },
+  "1971": {
+   "name": "Schandor Christian, Dipl.-Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "954559f3784bf6f5.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142662_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1971",
+   "fetched": "2026-10-22",
+   "bytes": 9088,
+   "sitting": true
+  },
+  "1972": {
+   "name": "Tschank Markus, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "769edb8dfb861370.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143363_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1972",
+   "fetched": "2026-10-22",
+   "bytes": 8638,
+   "sitting": true
+  },
+  "1974": {
+   "name": "Baumgartner Angela",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d8d488e94f12d1e9.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143147_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1974",
+   "fetched": "2026-10-22",
+   "bytes": 9375,
+   "sitting": true
+  },
+  "1975": {
+   "name": "Bogner-Strauß Juliane, Mag. Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d757b2a7d462bbca.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157908_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1975",
+   "fetched": "2026-10-22",
+   "bytes": 8537,
+   "sitting": true
+  },
+  "1977": {
+   "name": "Graf Tanja",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6150af9ae2f9ff55.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142639_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1977",
+   "fetched": "2026-10-22",
+   "bytes": 9216,
+   "sitting": true
+  },
+  "1979": {
+   "name": "Grünberg Kira",
+   "route": "nationalrat-and-bundesrat",
+   "file": "24f0d3e322ea016f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201678/20167848_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1979",
+   "fetched": "2026-10-22",
+   "bytes": 9793,
+   "sitting": true
+  },
+  "1980": {
+   "name": "Jachs Johanna, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a3c744d973096e5d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157933_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1980",
+   "fetched": "2026-10-22",
+   "bytes": 9318,
+   "sitting": true
+  },
+  "1981": {
+   "name": "Jeitler-Cincelli Carmen, Mag., BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "58ee2695203d4011.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143161_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1981",
+   "fetched": "2026-10-22",
+   "bytes": 8958,
+   "sitting": true
+  },
+  "1986": {
+   "name": "Kugler Gudrun, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ee6d2cfb2028ebcb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144539_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1986",
+   "fetched": "2026-10-22",
+   "bytes": 8601,
+   "sitting": true
+  },
+  "1987": {
+   "name": "Kühberger Andreas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7c0581cdb66fd76b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142647_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1987",
+   "fetched": "2026-10-22",
+   "bytes": 8842,
+   "sitting": true
+  },
+  "2001": {
+   "name": "Lindinger Klaus, Ing., BSc",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ab0ce7333c862f82.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142651_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2001",
+   "fetched": "2026-10-22",
+   "bytes": 8906,
+   "sitting": true
+  },
+  "20056": {
+   "name": "Egger Kurt, Mag. (FH)",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8032a595a765d9ed.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069596_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/20056",
+   "fetched": "2026-10-22",
+   "bytes": 8986,
+   "sitting": true
+  },
+  "20230": {
+   "name": "Ebner Franz, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8bc84b4a196c5c90.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164633_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/20230",
+   "fetched": "2026-10-22",
+   "bytes": 9073,
+   "sitting": true
+  },
+  "20233": {
+   "name": "Pröller Günter",
+   "route": "nationalrat-and-bundesrat",
+   "file": "f936fd374340a0df.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111794_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/20233",
+   "fetched": "2026-10-22",
+   "bytes": 9127,
+   "sitting": true
+  },
+  "20236": {
+   "name": "Prügl Barbara",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ead21f69099c265f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069513_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/20236",
+   "fetched": "2026-10-22",
+   "bytes": 8204,
+   "sitting": true
+  },
+  "20245": {
+   "name": "Steinmaurer Markus",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7e5ad40ac236a03c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069510_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/20245",
+   "fetched": "2026-10-22",
+   "bytes": 8358,
+   "sitting": true
+  },
+  "2122": {
+   "name": "Marchetti Nico",
+   "route": "nationalrat-and-bundesrat",
+   "file": "58f5d087db3a0003.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157953_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2122",
+   "fetched": "2026-10-22",
+   "bytes": 8699,
+   "sitting": true
+  },
+  "2189": {
+   "name": "Feichtinger Elisabeth, BEd BEd",
+   "route": "nationalrat-and-bundesrat",
+   "file": "95619fa37a13c712.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157912_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2189",
+   "fetched": "2026-10-22",
+   "bytes": 8848,
+   "sitting": true
+  },
+  "22822": {
+   "name": "Stotter Markus, BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "22a8157f9927280b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200710/20071010_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/22822",
+   "fetched": "2026-10-22",
+   "bytes": 8920,
+   "sitting": true
+  },
+  "22824": {
+   "name": "Stillebacher Christoph",
+   "route": "nationalrat-and-bundesrat",
+   "file": "cfa0b3023c256677.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200710/20071008_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/22824",
+   "fetched": "2026-10-22",
+   "bytes": 8913,
+   "sitting": true
+  },
+  "22827": {
+   "name": "Schmid Daniel",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a8af83bddbc1d408.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201513/20151356_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/22827",
+   "fetched": "2026-10-22",
+   "bytes": 9139,
+   "sitting": true
+  },
+  "22847": {
+   "name": "Spalt Thomas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "733009eeb176d432.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201746/20174603_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/22847",
+   "fetched": "2026-10-22",
+   "bytes": 4726,
+   "sitting": true
+  },
+  "23167": {
+   "name": "Oxonitsch Christian",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6785723b5a53640f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143351_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/23167",
+   "fetched": "2026-10-22",
+   "bytes": 8482,
+   "sitting": true
+  },
+  "2327": {
+   "name": "Stark Christoph",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8749f7b9fe1403d4.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157961_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2327",
+   "fetched": "2026-10-22",
+   "bytes": 8828,
+   "sitting": true
+  },
+  "2329": {
+   "name": "Taschner Rudolf, Mag. Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "e8ee94cb05ab054c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163229_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2329",
+   "fetched": "2026-10-22",
+   "bytes": 8936,
+   "sitting": true
+  },
+  "2330": {
+   "name": "Laimer Robert",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0a2036861ca083ff.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142649_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2330",
+   "fetched": "2026-10-22",
+   "bytes": 9108,
+   "sitting": true
+  },
+  "2332": {
+   "name": "Zarits Christoph",
+   "route": "nationalrat-and-bundesrat",
+   "file": "bfa4743ca1e1e590.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142676_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2332",
+   "fetched": "2026-10-22",
+   "bytes": 8843,
+   "sitting": true
+  },
+  "2334": {
+   "name": "Nussbaum Verena, Mag.a",
+   "route": "nationalrat-and-bundesrat",
+   "file": "966b74ba25a5806c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142653_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2334",
+   "fetched": "2026-10-22",
+   "bytes": 9159,
+   "sitting": true
+  },
+  "2337": {
+   "name": "Schatz Sabine",
+   "route": "nationalrat-and-bundesrat",
+   "file": "dc5f673439434f62.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143354_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2337",
+   "fetched": "2026-10-22",
+   "bytes": 8560,
+   "sitting": true
+  },
+  "2339": {
+   "name": "Yildirim Selma, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "4c5834704e9698ff.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146192_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2339",
+   "fetched": "2026-10-22",
+   "bytes": 9388,
+   "sitting": true
+  },
+  "2343": {
+   "name": "Hoyos-Trauttmansdorff Douglas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "643cf5b86537c29a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143160_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2343",
+   "fetched": "2026-10-22",
+   "bytes": 8595,
+   "sitting": true
+  },
+  "2345": {
+   "name": "Zadić Alma, Dr., LL.M.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b8c85691a26e26b0.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163231_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2345",
+   "fetched": "2026-10-22",
+   "bytes": 9156,
+   "sitting": true
+  },
+  "23961": {
+   "name": "Hutter Viktoria",
+   "route": "nationalrat-and-bundesrat",
+   "file": "cf53d2cebb7e7b09.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111789_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/23961",
+   "fetched": "2026-10-22",
+   "bytes": 9084,
+   "sitting": true
+  },
+  "23965": {
+   "name": "Kofler Klemens",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a82af12fbd918818.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201067/20106792_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/23965",
+   "fetched": "2026-10-22",
+   "bytes": 8896,
+   "sitting": true
+  },
+  "23967": {
+   "name": "Jagl Simone",
+   "route": "nationalrat-and-bundesrat",
+   "file": "de4ad1facd8cb149.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201067/20106791_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/23967",
+   "fetched": "2026-10-22",
+   "bytes": 9248,
+   "sitting": true
+  },
+  "23968": {
+   "name": "Fischer Christian",
+   "route": "nationalrat-and-bundesrat",
+   "file": "3749d025c75b63f6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200864/20086467_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/23968",
+   "fetched": "2026-10-22",
+   "bytes": 8849,
+   "sitting": true
+  },
+  "24110": {
+   "name": "Arpa Claudia, Mag.a",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8ce38aa5ad0a7db1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201811/20181196_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/24110",
+   "fetched": "2026-10-22",
+   "bytes": 5026,
+   "sitting": true
+  },
+  "24111": {
+   "name": "Theuermann Isabella, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "37e465321df7f1dd.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201067/20106793_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/24111",
+   "fetched": "2026-10-22",
+   "bytes": 8948,
+   "sitting": true
+  },
+  "24112": {
+   "name": "Mertel Manfred, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "392ca029e7376c0f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201563/20156387_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/24112",
+   "fetched": "2026-10-22",
+   "bytes": 9388,
+   "sitting": true
+  },
+  "24113": {
+   "name": "Lassnig Sandra",
+   "route": "nationalrat-and-bundesrat",
+   "file": "fafcc6659e0cf6cf.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111796_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/24113",
+   "fetched": "2026-10-22",
+   "bytes": 9569,
+   "sitting": true
+  },
+  "25214": {
+   "name": "Geieregger Bernadette, BA MSc",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8506e77f9d50c8e8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111790_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/25214",
+   "fetched": "2026-10-22",
+   "bytes": 8811,
+   "sitting": true
+  },
+  "25764": {
+   "name": "Ruprecht Günther",
+   "route": "nationalrat-and-bundesrat",
+   "file": "13c628f9b0998b91.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201513/20151350_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/25764",
+   "fetched": "2026-10-22",
+   "bytes": 8816,
+   "sitting": true
+  },
+  "27589": {
+   "name": "Ruf Bernhard, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "f7bb9f241f483523.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181205_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/27589",
+   "fetched": "2026-10-22",
+   "bytes": 4788,
+   "sitting": true
+  },
+  "2834": {
+   "name": "Graf Martin, Mag. Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5d9ded7713a1fc4f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200696/20069618_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2834",
+   "fetched": "2026-10-22",
+   "bytes": 8655,
+   "sitting": true
+  },
+  "2996": {
+   "name": "Berger Ricarda",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1c9d0dc59dd9dbfc.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201432/20143247_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2996",
+   "fetched": "2026-10-22",
+   "bytes": 8752,
+   "sitting": true
+  },
+  "2998": {
+   "name": "Kainz Alois",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b21f3779ac7e9415.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143162_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2998",
+   "fetched": "2026-10-22",
+   "bytes": 8868,
+   "sitting": true
+  },
+  "30645": {
+   "name": "Berger Tina Angela",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6b7c749d5a0736e1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157907_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30645",
+   "fetched": "2026-10-22",
+   "bytes": 9257,
+   "sitting": true
+  },
+  "30646": {
+   "name": "Eisenhut Irene",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c51f13bc7ba604a6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201432/20143248_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30646",
+   "fetched": "2026-10-22",
+   "bytes": 8700,
+   "sitting": true
+  },
+  "30647": {
+   "name": "Fürtbauer Michael",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b4163ecbed98b53d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142635_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30647",
+   "fetched": "2026-10-22",
+   "bytes": 8927,
+   "sitting": true
+  },
+  "30648": {
+   "name": "Giuliani-Sterrer Marie-Christine, Mag., BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "702c50a506f387fe.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201918/20191857_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30648",
+   "fetched": "2026-10-22",
+   "bytes": 5254,
+   "sitting": true
+  },
+  "30649": {
+   "name": "Hammerl Paul, Mag., MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "91b34150559b956c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142640_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30649",
+   "fetched": "2026-10-22",
+   "bytes": 9028,
+   "sitting": true
+  },
+  "30650": {
+   "name": "Heiß Elisabeth",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5a24a3b997cdfaac.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144508_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30650",
+   "fetched": "2026-10-22",
+   "bytes": 8870,
+   "sitting": true
+  },
+  "30653": {
+   "name": "Erasim Melanie, MSc",
+   "route": "nationalrat-and-bundesrat",
+   "file": "265e4c061eff44f7.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111788_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30653",
+   "fetched": "2026-10-22",
+   "bytes": 9031,
+   "sitting": true
+  },
+  "30655": {
+   "name": "Kolm Barbara, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0c5a881f2aed57aa.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146190_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30655",
+   "fetched": "2026-10-22",
+   "bytes": 8841,
+   "sitting": true
+  },
+  "30656": {
+   "name": "Litzke Manuel, BSc (WU)",
+   "route": "nationalrat-and-bundesrat",
+   "file": "01b2117ad3d30579.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144511_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30656",
+   "fetched": "2026-10-22",
+   "bytes": 8816,
+   "sitting": true
+  },
+  "30657": {
+   "name": "Maier Reinhold",
+   "route": "nationalrat-and-bundesrat",
+   "file": "f900c44ba2273301.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143167_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30657",
+   "fetched": "2026-10-22",
+   "bytes": 9076,
+   "sitting": true
+  },
+  "30658": {
+   "name": "Oberlechner Michael, MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "199eda6d35fa298a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144514_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30658",
+   "fetched": "2026-10-22",
+   "bytes": 8691,
+   "sitting": true
+  },
+  "30659": {
+   "name": "Petschnig Alexander, MMag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "24a98be254e9b75d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144516_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30659",
+   "fetched": "2026-10-22",
+   "bytes": 8643,
+   "sitting": true
+  },
+  "30660": {
+   "name": "Pfeifer Manuel",
+   "route": "nationalrat-and-bundesrat",
+   "file": "76d011c97c5d0d06.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142655_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30660",
+   "fetched": "2026-10-22",
+   "bytes": 9197,
+   "sitting": true
+  },
+  "30661": {
+   "name": "Pracher-Hilander Katayun, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8f049d7fd2e3b6f6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143352_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30661",
+   "fetched": "2026-10-22",
+   "bytes": 8633,
+   "sitting": true
+  },
+  "30662": {
+   "name": "Ranzmaier Christofer",
+   "route": "nationalrat-and-bundesrat",
+   "file": "37db7065fcda515e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143353_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30662",
+   "fetched": "2026-10-22",
+   "bytes": 8958,
+   "sitting": true
+  },
+  "30663": {
+   "name": "Schiefer Arnold, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c7b5661bca99ea32.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143173_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30663",
+   "fetched": "2026-10-22",
+   "bytes": 8951,
+   "sitting": true
+  },
+  "30664": {
+   "name": "Schuh Harald, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "e91e0256be42f62f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143176_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30664",
+   "fetched": "2026-10-22",
+   "bytes": 8605,
+   "sitting": true
+  },
+  "30665": {
+   "name": "Sunitsch Nicole",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b78bcd2a3a3078f1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142670_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30665",
+   "fetched": "2026-10-22",
+   "bytes": 9166,
+   "sitting": true
+  },
+  "30666": {
+   "name": "Thau Harald, Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5862b7d8a6deed41.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142672_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30666",
+   "fetched": "2026-10-22",
+   "bytes": 8641,
+   "sitting": true
+  },
+  "30667": {
+   "name": "Weinzierl Maximilian",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6517eb4238188b26.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143364_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30667",
+   "fetched": "2026-10-22",
+   "bytes": 8734,
+   "sitting": true
+  },
+  "30668": {
+   "name": "Auinger-Oberzaucher Gertraud, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "800282cd9fa904da.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144503_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30668",
+   "fetched": "2026-10-22",
+   "bytes": 8925,
+   "sitting": true
+  },
+  "30669": {
+   "name": "Dengler Veit Valentin",
+   "route": "nationalrat-and-bundesrat",
+   "file": "dde6f6580c05cbfd.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143149_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30669",
+   "fetched": "2026-10-22",
+   "bytes": 8861,
+   "sitting": true
+  },
+  "30670": {
+   "name": "Gasser Johannes, BA Bakk. MSc",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ffba0547f627fd23.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142636_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30670",
+   "fetched": "2026-10-22",
+   "bytes": 8714,
+   "sitting": true
+  },
+  "30680": {
+   "name": "Hofer Markus, MMag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "91393b22b7ec881a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142643_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30680",
+   "fetched": "2026-10-22",
+   "bytes": 8600,
+   "sitting": true
+  },
+  "30681": {
+   "name": "Oberhofer Dominik",
+   "route": "nationalrat-and-bundesrat",
+   "file": "4993a1d14385da4c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143170_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30681",
+   "fetched": "2026-10-22",
+   "bytes": 8793,
+   "sitting": true
+  },
+  "30684": {
+   "name": "Pramhofer Christoph, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d16c221e2e444aee.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142657_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30684",
+   "fetched": "2026-10-22",
+   "bytes": 8739,
+   "sitting": true
+  },
+  "30685": {
+   "name": "Wotschke Sophie Marie, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "92b15adce1da58d2.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144519_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30685",
+   "fetched": "2026-10-22",
+   "bytes": 9084,
+   "sitting": true
+  },
+  "30688": {
+   "name": "Auer Katrin, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "aa6f2a617b6873fb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142624_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30688",
+   "fetched": "2026-10-22",
+   "bytes": 8553,
+   "sitting": true
+  },
+  "30689": {
+   "name": "Baumann Roland",
+   "route": "nationalrat-and-bundesrat",
+   "file": "9f4e033f6d14f49a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144504_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30689",
+   "fetched": "2026-10-22",
+   "bytes": 8981,
+   "sitting": true
+  },
+  "30693": {
+   "name": "Binder Reinhold",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1f1456e1ce8a5ae1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142627_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30693",
+   "fetched": "2026-10-22",
+   "bytes": 9098,
+   "sitting": true
+  },
+  "30694": {
+   "name": "Della Rossa Antonio, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "59519f71f4d4ccef.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143362_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30694",
+   "fetched": "2026-10-22",
+   "bytes": 8509,
+   "sitting": true
+  },
+  "30695": {
+   "name": "Haitzer Andreas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ef9e8b06fedcbe40.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143155_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30695",
+   "fetched": "2026-10-22",
+   "bytes": 8889,
+   "sitting": true
+  },
+  "30697": {
+   "name": "Herzog Bernhard",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7b9bb2f1dc4db566.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143157_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30697",
+   "fetched": "2026-10-22",
+   "bytes": 8993,
+   "sitting": true
+  },
+  "30698": {
+   "name": "Himmer Heinrich, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "432acb4e582c3a30.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144509_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30698",
+   "fetched": "2026-10-22",
+   "bytes": 8897,
+   "sitting": true
+  },
+  "30700": {
+   "name": "Höfler Bernhard",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8a179a9aad9bff4f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143158_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30700",
+   "fetched": "2026-10-22",
+   "bytes": 9020,
+   "sitting": true
+  },
+  "30701": {
+   "name": "Jantscher Franz",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d92da973a6b62c3a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142644_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30701",
+   "fetched": "2026-10-22",
+   "bytes": 8927,
+   "sitting": true
+  },
+  "30702": {
+   "name": "Kocevar Wolfgang",
+   "route": "nationalrat-and-bundesrat",
+   "file": "377aba78c22143cf.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143163_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30702",
+   "fetched": "2026-10-22",
+   "bytes": 8689,
+   "sitting": true
+  },
+  "30704": {
+   "name": "Kumpan-Takacs Silvia, MSc BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "395dee05597f6469.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143346_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30704",
+   "fetched": "2026-10-22",
+   "bytes": 9396,
+   "sitting": true
+  },
+  "30705": {
+   "name": "Moitzi Wolfgang",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b4c0971a7ba403f2.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143347_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30705",
+   "fetched": "2026-10-22",
+   "bytes": 8740,
+   "sitting": true
+  },
+  "30706": {
+   "name": "Sams Manfred, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d137799297702b54.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142661_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30706",
+   "fetched": "2026-10-22",
+   "bytes": 8786,
+   "sitting": true
+  },
+  "30707": {
+   "name": "Stich Paul",
+   "route": "nationalrat-and-bundesrat",
+   "file": "bfaa20820cabc17f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143359_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30707",
+   "fetched": "2026-10-22",
+   "bytes": 8349,
+   "sitting": true
+  },
+  "30708": {
+   "name": "Teiber Barbara, MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0f8b932fff2a7687.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146193_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30708",
+   "fetched": "2026-10-22",
+   "bytes": 8391,
+   "sitting": true
+  },
+  "30709": {
+   "name": "Wieninger Pia Maria, MMag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8479eeae24e6aa8e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143365_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30709",
+   "fetched": "2026-10-22",
+   "bytes": 9028,
+   "sitting": true
+  },
+  "30717": {
+   "name": "Falkner Margreth",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0b0d36143ad66f0a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142633_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30717",
+   "fetched": "2026-10-22",
+   "bytes": 9846,
+   "sitting": true
+  },
+  "30719": {
+   "name": "Gmeinbauer Daniela",
+   "route": "nationalrat-and-bundesrat",
+   "file": "39523d45558755e6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142638_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30719",
+   "fetched": "2026-10-22",
+   "bytes": 9089,
+   "sitting": true
+  },
+  "30722": {
+   "name": "Mair Klaus",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c9019638173b64b1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142652_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30722",
+   "fetched": "2026-10-22",
+   "bytes": 8905,
+   "sitting": true
+  },
+  "30723": {
+   "name": "Servus Harald, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "246bdbb0bc504ba1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143177_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30723",
+   "fetched": "2026-10-22",
+   "bytes": 8938,
+   "sitting": true
+  },
+  "31080": {
+   "name": "Peterl Martin",
+   "route": "nationalrat-and-bundesrat",
+   "file": "24c244857a2cade8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181203_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31080",
+   "fetched": "2026-10-22",
+   "bytes": 4945,
+   "sitting": true
+  },
+  "31081": {
+   "name": "Partl Irene",
+   "route": "nationalrat-and-bundesrat",
+   "file": "cfff7bc4b8e8e232.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201489/20148908_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31081",
+   "fetched": "2026-10-22",
+   "bytes": 8364,
+   "sitting": true
+  },
+  "3133": {
+   "name": "Neumann Maria, MMst. Mag. (FH)",
+   "route": "nationalrat-and-bundesrat",
+   "file": "fe04291d8d16435d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157957_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3133",
+   "fetched": "2026-10-22",
+   "bytes": 10118,
+   "sitting": true
+  },
+  "31470": {
+   "name": "Thoma Christoph",
+   "route": "nationalrat-and-bundesrat",
+   "file": "2b12eaa40619a3b6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201489/20148912_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31470",
+   "fetched": "2026-10-22",
+   "bytes": 9133,
+   "sitting": true
+  },
+  "31483": {
+   "name": "Jäckel Sandra",
+   "route": "nationalrat-and-bundesrat",
+   "file": "83ee8ed815431f7d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201489/20148907_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31483",
+   "fetched": "2026-10-22",
+   "bytes": 8772,
+   "sitting": true
+  },
+  "3155": {
+   "name": "Schartel Andrea Michaela",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5d9a095ce6d623b8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146195_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3155",
+   "fetched": "2026-10-22",
+   "bytes": 10018,
+   "sitting": true
+  },
+  "31679": {
+   "name": "Beer Sandro",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5489535624e4dd5c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201811/20181198_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31679",
+   "fetched": "2026-10-22",
+   "bytes": 4747,
+   "sitting": true
+  },
+  "31905": {
+   "name": "Forstner Sebastian",
+   "route": "nationalrat-and-bundesrat",
+   "file": "2dc037fa516bdc8e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201513/20151354_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31905",
+   "fetched": "2026-10-22",
+   "bytes": 8793,
+   "sitting": true
+  },
+  "31956": {
+   "name": "Kolar Gabriele",
+   "route": "nationalrat-and-bundesrat",
+   "file": "25ac8b35e48137c0.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201487/20148715_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31956",
+   "fetched": "2026-10-22",
+   "bytes": 8790,
+   "sitting": true
+  },
+  "31957": {
+   "name": "Kerschler Bernadette, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0d9bc8ffbee4e3b9.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201563/20156385_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31957",
+   "fetched": "2026-10-22",
+   "bytes": 9542,
+   "sitting": true
+  },
+  "31963": {
+   "name": "Kober Herbert",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5f8bf73bef73986c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201513/20151353_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31963",
+   "fetched": "2026-10-22",
+   "bytes": 8809,
+   "sitting": true
+  },
+  "31964": {
+   "name": "Gradwohl Werner",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b31f6aba705cce40.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201513/20151355_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31964",
+   "fetched": "2026-10-22",
+   "bytes": 9030,
+   "sitting": true
+  },
+  "31965": {
+   "name": "Repolust Manfred",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c699a5e493b81cf1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201563/20156388_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31965",
+   "fetched": "2026-10-22",
+   "bytes": 9142,
+   "sitting": true
+  },
+  "31966": {
+   "name": "Herunter Antonia",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a6418b2a2d7e625e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201513/20151352_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31966",
+   "fetched": "2026-10-22",
+   "bytes": 8818,
+   "sitting": true
+  },
+  "31991": {
+   "name": "Royer Albert",
+   "route": "nationalrat-and-bundesrat",
+   "file": "57ae42a84e977971.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201746/20174602_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/31991",
+   "fetched": "2026-10-22",
+   "bytes": 4869,
+   "sitting": true
+  },
+  "32330": {
+   "name": "Gmeindl Michael",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6f95400712172507.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157928_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32330",
+   "fetched": "2026-10-22",
+   "bytes": 8976,
+   "sitting": true
+  },
+  "32336": {
+   "name": "Trinkl Mario",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5fe2738fee7f0d4e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164642_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32336",
+   "fetched": "2026-10-22",
+   "bytes": 8750,
+   "sitting": true
+  },
+  "32337": {
+   "name": "Schmid Thomas, Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c1012eec0e2ae710.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164638_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32337",
+   "fetched": "2026-10-22",
+   "bytes": 9373,
+   "sitting": true
+  },
+  "32338": {
+   "name": "Karacsony Thomas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a9f3e7a2ce388206.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201543/20154323_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32338",
+   "fetched": "2026-10-22",
+   "bytes": 8888,
+   "sitting": true
+  },
+  "32563": {
+   "name": "Juvan Janos, Mag. (FH)",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8267a21d745a14c5.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157934_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32563",
+   "fetched": "2026-10-22",
+   "bytes": 8801,
+   "sitting": true
+  },
+  "32564": {
+   "name": "Holzegger Ines",
+   "route": "nationalrat-and-bundesrat",
+   "file": "66e0d26b951960b9.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157932_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32564",
+   "fetched": "2026-10-22",
+   "bytes": 8972,
+   "sitting": true
+  },
+  "32567": {
+   "name": "Seltenheim Klaus",
+   "route": "nationalrat-and-bundesrat",
+   "file": "01801c7de8cec36c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157960_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32567",
+   "fetched": "2026-10-22",
+   "bytes": 8683,
+   "sitting": true
+  },
+  "32568": {
+   "name": "Harrer Peter Manfred, Mag. (FH)",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b90ed7169606e88b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157931_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32568",
+   "fetched": "2026-10-22",
+   "bytes": 8930,
+   "sitting": true
+  },
+  "32569": {
+   "name": "Elian Thomas, Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "fc381ab87c58b037.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157911_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32569",
+   "fetched": "2026-10-22",
+   "bytes": 9023,
+   "sitting": true
+  },
+  "32570": {
+   "name": "Grüner Jakob, MMag., LL.M.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "bee12b52ddb4aa79.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157930_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32570",
+   "fetched": "2026-10-22",
+   "bytes": 9021,
+   "sitting": true
+  },
+  "3270": {
+   "name": "Himmer Harald, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "85b19e10f95f9406.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164635_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3270",
+   "fetched": "2026-10-22",
+   "bytes": 8970,
+   "sitting": true
+  },
+  "32817": {
+   "name": "Muthsam Amelie",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1cc8ce56f8939696.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164637_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32817",
+   "fetched": "2026-10-22",
+   "bytes": 9109,
+   "sitting": true
+  },
+  "32831": {
+   "name": "Deutsch Julia, Mag. Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "3d63f656977c206e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164632_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32831",
+   "fetched": "2026-10-22",
+   "bytes": 9177,
+   "sitting": true
+  },
+  "33346": {
+   "name": "Weber Karl, Mag., MSc",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7376ee58f30fd800.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164643_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/33346",
+   "fetched": "2026-10-22",
+   "bytes": 8948,
+   "sitting": true
+  },
+  "33455": {
+   "name": "Schweiger Verena, BA MA MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "e4c8c750c31be291.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164639_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/33455",
+   "fetched": "2026-10-22",
+   "bytes": 5027,
+   "sitting": true
+  },
+  "33456": {
+   "name": "Auer-Stüger Stephan, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6a5ecf4ccb0a813a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164631_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/33456",
+   "fetched": "2026-10-22",
+   "bytes": 9231,
+   "sitting": true
+  },
+  "33457": {
+   "name": "Amhof Nikolaus",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5ce12a3949898613.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164630_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/33457",
+   "fetched": "2026-10-22",
+   "bytes": 9145,
+   "sitting": true
+  },
+  "33458": {
+   "name": "Guggenberger Andreas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "19e456a0b0c23e60.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164634_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/33458",
+   "fetched": "2026-10-22",
+   "bytes": 8888,
+   "sitting": true
+  },
+  "33491": {
+   "name": "Stark Sebastian, BA MSc",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8e12cadef1b0416b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164641_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/33491",
+   "fetched": "2026-10-22",
+   "bytes": 9014,
+   "sitting": true
+  },
+  "3441": {
+   "name": "Wanner Michael",
+   "route": "nationalrat-and-bundesrat",
+   "file": "e90f469908bae62b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201067/20106797_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3441",
+   "fetched": "2026-10-22",
+   "bytes": 9029,
+   "sitting": true
+  },
+  "3459": {
+   "name": "Spanring Andreas Arthur",
+   "route": "nationalrat-and-bundesrat",
+   "file": "65f4f884b3420797.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164640_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3459",
+   "fetched": "2026-10-22",
+   "bytes": 9091,
+   "sitting": true
+  },
+  "3460": {
+   "name": "Bernard Michael",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a32dde653e581c5f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111793_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3460",
+   "fetched": "2026-10-22",
+   "bytes": 8872,
+   "sitting": true
+  },
+  "3487": {
+   "name": "Neurauter Klara",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8a0379a08617f36b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111786_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3487",
+   "fetched": "2026-10-22",
+   "bytes": 9555,
+   "sitting": true
+  },
+  "3489": {
+   "name": "Steiner Christoph",
+   "route": "nationalrat-and-bundesrat",
+   "file": "4801b2f1b9cbdc68.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146189_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3489",
+   "fetched": "2026-10-22",
+   "bytes": 9494,
+   "sitting": true
+  },
+  "35468": {
+   "name": "Belakowitsch Dagmar, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0d9598ec656ffa4a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157906_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35468",
+   "fetched": "2026-10-22",
+   "bytes": 9008,
+   "sitting": true
+  },
+  "35469": {
+   "name": "Darmann Gernot, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "50112f7d20a0e5c0.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146191_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35469",
+   "fetched": "2026-10-22",
+   "bytes": 8792,
+   "sitting": true
+  },
+  "35471": {
+   "name": "Eder-Gitschthaler Andrea, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "cf6fc73a3e5b6296.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201489/20148906_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35471",
+   "fetched": "2026-10-22",
+   "bytes": 9004,
+   "sitting": true
+  },
+  "35487": {
+   "name": "Obernosterer Gabriel",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1b4ab7310648735e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142654_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35487",
+   "fetched": "2026-10-22",
+   "bytes": 9157,
+   "sitting": true
+  },
+  "35489": {
+   "name": "Hörl Franz",
+   "route": "nationalrat-and-bundesrat",
+   "file": "86002140d23990b2.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201918/20191860_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35489",
+   "fetched": "2026-10-22",
+   "bytes": 4804,
+   "sitting": true
+  },
+  "35497": {
+   "name": "Muchitsch Josef",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1d146e64c4f51926.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143348_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35497",
+   "fetched": "2026-10-22",
+   "bytes": 8833,
+   "sitting": true
+  },
+  "35514": {
+   "name": "Zanger Wolfgang",
+   "route": "nationalrat-and-bundesrat",
+   "file": "02bc61a6266c7e56.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201918/20191861_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35514",
+   "fetched": "2026-10-22",
+   "bytes": 4488,
+   "sitting": true
+  },
+  "35520": {
+   "name": "Kickl Herbert",
+   "route": "nationalrat-and-bundesrat",
+   "file": "3c02b2ac15f78fa3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201134/20113455_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35520",
+   "fetched": "2026-10-22",
+   "bytes": 8284,
+   "sitting": true
+  },
+  "35568": {
+   "name": "Nemeth Norbert, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "47a5c0f4fa2792b2.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157955_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35568",
+   "fetched": "2026-10-22",
+   "bytes": 8731,
+   "sitting": false
+  },
+  "36187": {
+   "name": "Mölzer Wendelin",
+   "route": "nationalrat-and-bundesrat",
+   "file": "83de158270ac8abb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143169_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/36187",
+   "fetched": "2026-10-22",
+   "bytes": 8809,
+   "sitting": true
+  },
+  "3717": {
+   "name": "Reifenberger Volker, Ing. Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "4ac1118b3d9ed2bd.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142658_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3717",
+   "fetched": "2026-10-22",
+   "bytes": 8945,
+   "sitting": true
+  },
+  "3725": {
+   "name": "Gfrerer Silvester",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7b2969eb2530528a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111791_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3725",
+   "fetched": "2026-10-22",
+   "bytes": 8989,
+   "sitting": true
+  },
+  "38385": {
+   "name": "Aldali Lisa",
+   "route": "nationalrat-and-bundesrat",
+   "file": "f32afde8f5cd3951.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201746/20174600_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/38385",
+   "fetched": "2026-10-22",
+   "bytes": 5176,
+   "sitting": true
+  },
+  "39602": {
+   "name": "Markytan Wolfgang, MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0c493ebe29132894.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181202_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/39602",
+   "fetched": "2026-10-22",
+   "bytes": 4953,
+   "sitting": true
+  },
+  "39606": {
+   "name": "Viertler Wolfgang, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "fd9f49168775d9de.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201804/20180454_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/39606",
+   "fetched": "2026-10-22",
+   "bytes": 4671,
+   "sitting": true
+  },
+  "40745": {
+   "name": "Staller Hedwig, Dipl.-Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "473df4086cee6571.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201918/20191858_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/40745",
+   "fetched": "2026-10-22",
+   "bytes": 4988,
+   "sitting": true
+  },
+  "40763": {
+   "name": "Seitner Katja",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d2861cbcfee2ac9f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201922/20192292_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/40763",
+   "fetched": "2026-10-22",
+   "bytes": 5077,
+   "sitting": true
+  },
+  "4483": {
+   "name": "Reisinger Dominik",
+   "route": "nationalrat-and-bundesrat",
+   "file": "2c3882f038a00159.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200504/20050467_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/4483",
+   "fetched": "2026-10-22",
+   "bytes": 8217,
+   "sitting": true
+  },
+  "47187": {
+   "name": "Herbert Werner",
+   "route": "nationalrat-and-bundesrat",
+   "file": "3f8e75f60156f018.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200862/20086298_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/47187",
+   "fetched": "2026-10-22",
+   "bytes": 8789,
+   "sitting": true
+  },
+  "4986": {
+   "name": "Schwindsackl Ernest",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c4cdde2762c1497b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069541_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/4986",
+   "fetched": "2026-10-22",
+   "bytes": 8262,
+   "sitting": true
+  },
+  "5065": {
+   "name": "Schilchegger Michael, MMag. Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "4720a561b53f6867.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143356_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5065",
+   "fetched": "2026-10-22",
+   "bytes": 9062,
+   "sitting": true
+  },
+  "51557": {
+   "name": "Deimek Gerhard, Dipl.-Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "bb5e77d94c7ed7fb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142630_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/51557",
+   "fetched": "2026-10-22",
+   "bytes": 9260,
+   "sitting": true
+  },
+  "51568": {
+   "name": "Lausch Christian",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ae903f337eec1b57.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143165_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/51568",
+   "fetched": "2026-10-22",
+   "bytes": 8968,
+   "sitting": true
+  },
+  "51570": {
+   "name": "Rosenkranz Walter, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "bb49a6616fdbcbae.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201432/20143274_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/51570",
+   "fetched": "2026-10-22",
+   "bytes": 8553,
+   "sitting": true
+  },
+  "51571": {
+   "name": "Stefan Harald, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "106bc17b2a9ddb33.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146194_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/51571",
+   "fetched": "2026-10-22",
+   "bytes": 8659,
+   "sitting": true
+  },
+  "51577": {
+   "name": "Linder Maximilian",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b99ed5f00a2d3a3e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146188_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/51577",
+   "fetched": "2026-10-22",
+   "bytes": 8976,
+   "sitting": true
+  },
+  "52727": {
+   "name": "Schmuckenschlager Johannes",
+   "route": "nationalrat-and-bundesrat",
+   "file": "88e2d79a96d3e46d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201678/20167849_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/52727",
+   "fetched": "2026-10-22",
+   "bytes": 8837,
+   "sitting": true
+  },
+  "5438": {
+   "name": "Brandweiner Lukas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ed3d17a2cfe37444.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163222_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5438",
+   "fetched": "2026-10-22",
+   "bytes": 9072,
+   "sitting": true
+  },
+  "5486": {
+   "name": "Pöttinger Laurenz",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7bab6c760a110087.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142656_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5486",
+   "fetched": "2026-10-22",
+   "bytes": 8948,
+   "sitting": true
+  },
+  "55227": {
+   "name": "Hammer Michael, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1067853708a3f1ed.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143156_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/55227",
+   "fetched": "2026-10-22",
+   "bytes": 8741,
+   "sitting": true
+  },
+  "5557": {
+   "name": "Miesenberger Johanna",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5799890f55d64be3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069508_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5557",
+   "fetched": "2026-10-22",
+   "bytes": 8664,
+   "sitting": true
+  },
+  "5623": {
+   "name": "Hechenberger Josef, Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "312325c952e62a47.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142642_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5623",
+   "fetched": "2026-10-22",
+   "bytes": 8643,
+   "sitting": true
+  },
+  "5626": {
+   "name": "Minnich Andreas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6cf03e5fb4d58210.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157954_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5626",
+   "fetched": "2026-10-22",
+   "bytes": 9075,
+   "sitting": true
+  },
+  "5627": {
+   "name": "Reiter Carina",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d75425df18b8e0f6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142659_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5627",
+   "fetched": "2026-10-22",
+   "bytes": 9432,
+   "sitting": true
+  },
+  "5630": {
+   "name": "Schnabel Joachim, Mst.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "bc7d146d569f96ff.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143175_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5630",
+   "fetched": "2026-10-22",
+   "bytes": 9074,
+   "sitting": true
+  },
+  "5632": {
+   "name": "Totter Agnes, MMag. Dr., BEd",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1e923a567416a8c1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157962_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5632",
+   "fetched": "2026-10-22",
+   "bytes": 9261,
+   "sitting": true
+  },
+  "5633": {
+   "name": "Weber Johann, Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "2078309b9fcb6dfa.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157963_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5633",
+   "fetched": "2026-10-22",
+   "bytes": 8768,
+   "sitting": true
+  },
+  "5634": {
+   "name": "Zopf Bettina",
+   "route": "nationalrat-and-bundesrat",
+   "file": "cd63b72a4d4fe206.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163232_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5634",
+   "fetched": "2026-10-22",
+   "bytes": 9230,
+   "sitting": true
+  },
+  "5639": {
+   "name": "Herr Julia Elisabeth",
+   "route": "nationalrat-and-bundesrat",
+   "file": "502be663ade005b1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143344_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5639",
+   "fetched": "2026-10-22",
+   "bytes": 8985,
+   "sitting": true
+  },
+  "5641": {
+   "name": "Köllner Maximilian, MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7562653fd096742c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143164_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5641",
+   "fetched": "2026-10-22",
+   "bytes": 8478,
+   "sitting": true
+  },
+  "5643": {
+   "name": "Oberrauner Petra, Mag.a Dr.in",
+   "route": "nationalrat-and-bundesrat",
+   "file": "633596efc8edb762.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144515_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5643",
+   "fetched": "2026-10-22",
+   "bytes": 9484,
+   "sitting": true
+  },
+  "5644": {
+   "name": "Schroll Alois",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d8fb86b06530390e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142665_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5644",
+   "fetched": "2026-10-22",
+   "bytes": 8985,
+   "sitting": true
+  },
+  "5645": {
+   "name": "Seemayer Michael",
+   "route": "nationalrat-and-bundesrat",
+   "file": "fa7ae36188e17887.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142667_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5645",
+   "fetched": "2026-10-22",
+   "bytes": 8903,
+   "sitting": true
+  },
+  "5646": {
+   "name": "Silvan Rudolf",
+   "route": "nationalrat-and-bundesrat",
+   "file": "27ad6303cf58e0c7.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142668_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5646",
+   "fetched": "2026-10-22",
+   "bytes": 9034,
+   "sitting": true
+  },
+  "5647": {
+   "name": "Tanzler Petra",
+   "route": "nationalrat-and-bundesrat",
+   "file": "988df09d71ad6897.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142671_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5647",
+   "fetched": "2026-10-22",
+   "bytes": 9201,
+   "sitting": true
+  },
+  "5650": {
+   "name": "Disoski Meri, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "3209ee177cecadf3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144505_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5650",
+   "fetched": "2026-10-22",
+   "bytes": 9044,
+   "sitting": true
+  },
+  "5653": {
+   "name": "Gewessler Leonore, BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "85ee9b5ac8808485.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142637_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5653",
+   "fetched": "2026-10-22",
+   "bytes": 9145,
+   "sitting": true
+  },
+  "5654": {
+   "name": "Götze Elisabeth, Dr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a20abdcbd350ff2e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200696/20069675_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5654",
+   "fetched": "2026-10-22",
+   "bytes": 8856,
+   "sitting": true
+  },
+  "5670": {
+   "name": "Koza Markus, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "068f1c83ee535be1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144510_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5670",
+   "fetched": "2026-10-22",
+   "bytes": 8906,
+   "sitting": true
+  },
+  "5672": {
+   "name": "Neßler Barbara",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8b7c92c3ab0fae86.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143350_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5672",
+   "fetched": "2026-10-22",
+   "bytes": 9208,
+   "sitting": true
+  },
+  "5676": {
+   "name": "Schallmeiner Ralph",
+   "route": "nationalrat-and-bundesrat",
+   "file": "789e2e970dbb9f77.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143172_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5676",
+   "fetched": "2026-10-22",
+   "bytes": 8916,
+   "sitting": true
+  },
+  "5677": {
+   "name": "Schwarz Jakob, Mag. Dr., BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "45ddf693d01d272a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144517_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5677",
+   "fetched": "2026-10-22",
+   "bytes": 8670,
+   "sitting": true
+  },
+  "5678": {
+   "name": "Tomaselli Nina, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b1b7dd9ccf0a6812.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143361_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5678",
+   "fetched": "2026-10-22",
+   "bytes": 9468,
+   "sitting": true
+  },
+  "5679": {
+   "name": "Voglauer Olga, Dipl.-Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d8b83b33a5268777.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142673_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5679",
+   "fetched": "2026-10-22",
+   "bytes": 8929,
+   "sitting": true
+  },
+  "5681": {
+   "name": "Zorba Süleyman",
+   "route": "nationalrat-and-bundesrat",
+   "file": "6a06d3e88529cd3b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142677_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5681",
+   "fetched": "2026-10-22",
+   "bytes": 8389,
+   "sitting": true
+  },
+  "5683": {
+   "name": "Brandstötter Henrike",
+   "route": "nationalrat-and-bundesrat",
+   "file": "08db08aaf1ed56cc.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142628_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5683",
+   "fetched": "2026-10-22",
+   "bytes": 9016,
+   "sitting": true
+  },
+  "5684": {
+   "name": "Fiedler Fiona, BEd",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b393bc403d5ef3ad.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142634_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5684",
+   "fetched": "2026-10-22",
+   "bytes": 9586,
+   "sitting": true
+  },
+  "5685": {
+   "name": "von Künsberg Sarre Martina, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7cb7266366c753d3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142648_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5685",
+   "fetched": "2026-10-22",
+   "bytes": 9000,
+   "sitting": true
+  },
+  "5687": {
+   "name": "Shetty Yannick, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "7e0017b5e937f3ac.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143178_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5687",
+   "fetched": "2026-10-22",
+   "bytes": 8822,
+   "sitting": true
+  },
+  "5932": {
+   "name": "Hauschildt-Buschberger Claudia",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0e1fb02b79cb48aa.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181200_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5932",
+   "fetched": "2026-10-22",
+   "bytes": 5155,
+   "sitting": true
+  },
+  "60446": {
+   "name": "Duzdar Muna, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d583fb16fa7ef115.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163223_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/60446",
+   "fetched": "2026-10-22",
+   "bytes": 8936,
+   "sitting": true
+  },
+  "6151": {
+   "name": "Eder Heike, BSc MBA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ca4190c3698e6f0b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142632_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6151",
+   "fetched": "2026-10-22",
+   "bytes": 9411,
+   "sitting": true
+  },
+  "61639": {
+   "name": "Brückl Hermann, MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ae212e4c18387e42.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143148_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/61639",
+   "fetched": "2026-10-22",
+   "bytes": 8828,
+   "sitting": true
+  },
+  "64022": {
+   "name": "Schnedlitz Michael",
+   "route": "nationalrat-and-bundesrat",
+   "file": "e69c2bf0fbd163f1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142664_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/64022",
+   "fetched": "2026-10-22",
+   "bytes": 9011,
+   "sitting": true
+  },
+  "6407": {
+   "name": "Leinfellner Markus",
+   "route": "nationalrat-and-bundesrat",
+   "file": "c1c2e0ea29444724.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142650_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6407",
+   "fetched": "2026-10-22",
+   "bytes": 9085,
+   "sitting": true
+  },
+  "6498": {
+   "name": "Neumann-Hartberger Irene",
+   "route": "nationalrat-and-bundesrat",
+   "file": "17de76691d733ee5.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157956_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6498",
+   "fetched": "2026-10-22",
+   "bytes": 8978,
+   "sitting": true
+  },
+  "6502": {
+   "name": "Prammer Agnes Sirkka, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "42c4788dcd218105.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143358_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6502",
+   "fetched": "2026-10-22",
+   "bytes": 8990,
+   "sitting": true
+  },
+  "6506": {
+   "name": "Deckenbacher Romana, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "82b66e21fba7d4a1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157909_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6506",
+   "fetched": "2026-10-22",
+   "bytes": 8435,
+   "sitting": true
+  },
+  "65219": {
+   "name": "Hammer Lukas, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ac1bce388cc74d9a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144506_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/65219",
+   "fetched": "2026-10-22",
+   "bytes": 8582,
+   "sitting": true
+  },
+  "6534": {
+   "name": "Schwarz-Fuchs Christine, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "399f395cead2a00b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201513/20151351_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6534",
+   "fetched": "2026-10-22",
+   "bytes": 9510,
+   "sitting": true
+  },
+  "67199": {
+   "name": "Gerstl Wolfgang, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1c3b9837f3b800a5.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157927_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/67199",
+   "fetched": "2026-10-22",
+   "bytes": 8861,
+   "sitting": true
+  },
+  "72999": {
+   "name": "Fürlinger Klaus, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "9b145536f10f210e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157926_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/72999",
+   "fetched": "2026-10-22",
+   "bytes": 8828,
+   "sitting": true
+  },
+  "78586": {
+   "name": "Hafenecker Christian, MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "f7cb020302943417.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143154_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/78586",
+   "fetched": "2026-10-22",
+   "bytes": 8704,
+   "sitting": true
+  },
+  "80479": {
+   "name": "Greiner Karin, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "8a4023ad566b6a1e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157964_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/80479",
+   "fetched": "2026-10-22",
+   "bytes": 8532,
+   "sitting": true
+  },
+  "8242": {
+   "name": "Kogler Werner, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "85184bd1942c9a64.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146199_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/8242",
+   "fetched": "2026-10-22",
+   "bytes": 8961,
+   "sitting": true
+  },
+  "83101": {
+   "name": "Maurer Sigrid, BA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a8b06ca8bf5f5bd0.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144513_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83101",
+   "fetched": "2026-10-22",
+   "bytes": 8580,
+   "sitting": true
+  },
+  "83113": {
+   "name": "Kucher Philip",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0fbc232138619eb3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201238/20123879_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83113",
+   "fetched": "2026-10-22",
+   "bytes": 8608,
+   "sitting": true
+  },
+  "83124": {
+   "name": "Bernhard Michael",
+   "route": "nationalrat-and-bundesrat",
+   "file": "35a6d13e1c939eb1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142626_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83124",
+   "fetched": "2026-10-22",
+   "bytes": 8768,
+   "sitting": true
+  },
+  "83125": {
+   "name": "Scherak Nikolaus, Dr., MA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5996049cf3dc1da6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201427/20142769_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83125",
+   "fetched": "2026-10-22",
+   "bytes": 8799,
+   "sitting": true
+  },
+  "83127": {
+   "name": "Fuchs Hubert, MMag. DDr.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "ebcd759e4dbd2244.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143151_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83127",
+   "fetched": "2026-10-22",
+   "bytes": 9063,
+   "sitting": true
+  },
+  "83137": {
+   "name": "Wurm Peter",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d9a09750e871479f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142674_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83137",
+   "fetched": "2026-10-22",
+   "bytes": 8845,
+   "sitting": true
+  },
+  "83148": {
+   "name": "Hanger Andreas, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "5dbd7f7ebb8f9dfd.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201746/20174601_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83148",
+   "fetched": "2026-10-22",
+   "bytes": 4849,
+   "sitting": true
+  },
+  "83150": {
+   "name": "Ottenschläger Andreas",
+   "route": "nationalrat-and-bundesrat",
+   "file": "97b5b83781030c51.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157959_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83150",
+   "fetched": "2026-10-22",
+   "bytes": 9035,
+   "sitting": true
+  },
+  "83153": {
+   "name": "Strasser Georg, Dipl.-Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "163da16c1fe577c2.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142669_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83153",
+   "fetched": "2026-10-22",
+   "bytes": 8657,
+   "sitting": true
+  },
+  "83299": {
+   "name": "Hofinger Manfred, Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "148ebb27c0c6f44c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163225_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83299",
+   "fetched": "2026-10-22",
+   "bytes": 8932,
+   "sitting": true
+  },
+  "83300": {
+   "name": "Ofenauer Friedrich, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "1a7eeb413ed05d3a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157958_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83300",
+   "fetched": "2026-10-22",
+   "bytes": 8786,
+   "sitting": true
+  },
+  "83409": {
+   "name": "Gödl Ernst, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "b3c4a1470dfbda7f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143152_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83409",
+   "fetched": "2026-10-22",
+   "bytes": 8950,
+   "sitting": true
+  },
+  "84868": {
+   "name": "Gruber-Pruner Daniela, Mag.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "84a0bb07abf067d3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201811/20181199_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/84868",
+   "fetched": "2026-10-22",
+   "bytes": 4844,
+   "sitting": true
+  },
+  "86613": {
+   "name": "Lindner Mario",
+   "route": "nationalrat-and-bundesrat",
+   "file": "a74859a90b47ed72.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143166_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/86613",
+   "fetched": "2026-10-22",
+   "bytes": 8740,
+   "sitting": true
+  },
+  "86618": {
+   "name": "Samt Peter",
+   "route": "nationalrat-and-bundesrat",
+   "file": "371d6d5796c18d52.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201645/20164571_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/86618",
+   "fetched": "2026-10-22",
+   "bytes": 8610,
+   "sitting": true
+  },
+  "87001": {
+   "name": "Stögmüller David",
+   "route": "nationalrat-and-bundesrat",
+   "file": "00e0937cc23b37c6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143360_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/87001",
+   "fetched": "2026-10-22",
+   "bytes": 8722,
+   "sitting": true
+  },
+  "87002": {
+   "name": "Ecker Rosa, MBA",
+   "route": "nationalrat-and-bundesrat",
+   "file": "0306841d93b0c123.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142631_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/87002",
+   "fetched": "2026-10-22",
+   "bytes": 9116,
+   "sitting": true
+  },
+  "87039": {
+   "name": "Schuch-Gubik Lisa",
+   "route": "nationalrat-and-bundesrat",
+   "file": "d6e325c18fd74912.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142666_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/87039",
+   "fetched": "2026-10-22",
+   "bytes": 8590,
+   "sitting": true
+  },
+  "91141": {
+   "name": "Doppelbauer Karin, Dipl.-Ing.",
+   "route": "nationalrat-and-bundesrat",
+   "file": "008fde34e6ef46db.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201462/20146201_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/91141",
+   "fetched": "2026-10-22",
+   "bytes": 8930,
+   "sitting": true
+  }
+ },
+ "missing": {
+  "30969": {
+   "checked": "2026-10-22",
+   "why": "robots.txt disallows",
+   "page_url": "https://www.parlament.gv.at/person/30969"
+  }
+ },
+ "country": "at",
+ "routes": [
+  {
+   "route": "nationalrat-and-bundesrat",
+   "chamber": "Nationalrat and Bundesrat",
+   "legislature": "XXVIII. GP",
+   "licence_class": "internal",
+   "licence": "reporting, political education, private non-commercial use only",
+   "terms_url": "https://www.parlament.gv.at/services/hilfe/nutzungsbedingungen/",
+   "credit": "Parlamentsdirektion (official portrait; non-commercial informational use)",
+   "fetched": true,
+   "hold": null
+  }
+ ]
+}

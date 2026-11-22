@@ -1,6 +1,6 @@
 # Luís Gonçalves Pereira
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** CH; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Lisboa
@@ -13,7 +13,12 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 1 January 2026 to 8 February 2026 (Assembleia da República; legislature XVII; CH); 3 November 2023 to 3 November 2023 (Assembleia da República; legislature XV; CH)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: CH (29 March 2022 to 16 October 2026).
+Group spells, as the source dates them: CH (29 March 2022 to 13 November 2026).
+
+## 5CA placement
+
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (5)
 
@@ -38,6 +43,12 @@ Every vote:
 | 9 Feb 2026 | [Recomenda ao Governo que crie um Plano Nacional de Apoio à Saída de Mulheres da Prostituição](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356093) | XVII/R/557 | author | prostitution and trafficking, **watched** |
 | 4 Feb 2026 | [Recomenda ao Governo o restabelecimento da educação para a Segurança, a Defesa e a Paz no âmbito da Estratégia Nacional de Educação para a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356075) | XVII/R/551 | author | parental rights and education |
 | 21 Jan 2026 | [Actualiza a regulação do procedimento de mudança de sexo e de nome próprio no registo civil, em particular no que diz respeito à protecção…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=346025) | XVII/J/391 | author | sex-based rights, **watched** |
+
+## Attendance
+
+- **Plenary**: present at 9 of 9 sitting(s), 2026-01-07 to 2026-01-30.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

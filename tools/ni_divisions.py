@@ -270,6 +270,8 @@ def main():
                 (v.doc_id or d.doc_id, v.person_id, v.member, v.vote,
                  v.designation, today.isoformat()))
             rows += 1
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     # Party as at the DIVISION date, for the same reason questions need it: a
     # vote belongs to the party the member held when they cast it.
     vdates = {d.when.isoformat() for d in targets if d.when}

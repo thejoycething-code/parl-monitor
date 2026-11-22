@@ -378,36 +378,36 @@ publish seen".
 
 | Layer | UK | DE | US / IE / AU | CA | New countries |
 |---|---|---|---|---|---|
-| Collector (bills, votes, members) | yes | yes | yes | yes | yes, 25 countries (see below) |
+| Collector (bills, votes, members) | yes | yes | yes | yes **Since 21 Oct ourcommons.ca and parl.ca refuse us (403, #354): nothing new from the House until a route is agreed.** | yes, 25 countries (see below) |
 | Weekly edition, Slack DM to Chris | yes | yes | yes | yes | 14 own editions + Hungary gazette edition + one monthly Latam edition |
 | Weekly review window (edit or cut before the DM, Asana reading task) | yes (Sunday pull review file, Monday publish; the UK editorial loop and its Asana task were retired 21 Aug) | **built, off** 16 Oct (`de-ca-gaps`): `de` in `config/edition-review.yaml` (off with the default); `tools/de_monitor.py --dm` writes the draft and `reviews/de-review-<date>.md` (Vorgänge, recorded votes, Drucksachen), `edition-publish` sends it | no | no | **built** 11 Oct (`src/edition_review.py`, `tools/edition_review.py`, `config/edition-review.yaml`, branch `ukp-review-window`): all 15 own editions and the Latam monthly write `reviews/<cc>-review-<date>.md` (keep / cut / edit, note, hold / now, merge-preserving) and DM at 06:30 London the next morning via the Mini job `edition-publish` (06:31, 21:10); one combined Asana reading task a week; vote briefs and Latam alerts stay immediate |
-| Triage | API judge | API judge | API or session judge | session judge (provinces) | free session judge, Sundays 16:45 (`tools/edition_judge.py`) |
+| Triage | API judge | API judge | API or session judge | session judge (provinces) ; federal items in the session judge too (#352) | free session judge, Sundays 16:45 (`tools/edition_judge.py`) |
 | Noise filters, mute lists | yes | partly | yes | yes | yes (`src/noise.py`, `config/edition-noise-<cc>.yaml`) |
-| Same-day vote briefs (division watch) | yes | **yes** 16 Oct (`de-ca-gaps`): Bundestag recorded votes through the reader adapter `src/editions/de.py`; daily from abgeordnetenwatch (`vote_brief_sources.DE`) and after the Sunday weekly | yes (`*_division_brief.py`, `src/vote_brief.py`) | **yes** 16 Oct (`ca-gaps`, #217): House divisions daily from the Commons division XML (`vote_brief_sources.CA`) and House and Senate after the Tuesday weekly, through the reader adapter `src/editions/ca.py`; ledger `data/vote-briefs/ca.json` | yes, 20 countries (`src/country_vote_brief.py`): daily for NL, PL, CH, BR, IT; after the weekly for the rest |
-| Daily sweep of new items (bills, motions, questions, agenda) | yes (`tools/day_sweep.py`) | **yes** 16 Oct (`de-ca-gaps`): DIP's Vorgänge dated in the window and the Bundestag's agenda (plenary Tagesordnung, committee sittings; `src/agendas/de.py`), once a day | EU (`tools/eu_day_sweep.py`) | no | **built** 11 Oct (`src/country_day_sweep.py`, readers `src/day_sweep_sources.py`, branch `ukp-day-sweep`): a step of the one daily job (`jobs/vote-briefs-daily.sh`) for NL, PL, CH, BR, IT, AT, FR (agenda only, once a day) and ES (from 23 Dec); tier 1 and watched, the vote briefs' gate; one combined DM with the vote briefs; de-duplicated against the editions, the vote briefs and `data/day-sweep/<cc>.json`; samples `docs/day-sweep-samples/`. **Extended** 11 Oct (branch `gaps-day-sweep`): BE, PT, HR, SK, AR, France's new dossiers, and CL, PE, EC, BO, DO, PA, HN, UY through the Latam alerts' rule and ledger (no double send); MX, CO, SV measured and left out; the daily run about 2 min (55 s before) |
+| Same-day vote briefs (division watch) | yes | **yes** 16 Oct (`de-ca-gaps`): Bundestag recorded votes through the reader adapter `src/editions/de.py`; daily from abgeordnetenwatch (`vote_brief_sources.DE`) and after the Sunday weekly | yes (`*_division_brief.py`, `src/vote_brief.py`) | **yes** 16 Oct (`ca-gaps`, #217): House divisions daily from the Commons division XML (`vote_brief_sources.CA`) and House and Senate after the Tuesday weekly, through the reader adapter `src/editions/ca.py`; ledger `data/vote-briefs/ca.json` **Since 21 Oct ourcommons.ca and parl.ca refuse us (403, #354): nothing new from the House until a route is agreed.** | yes, 20 countries (`src/country_vote_brief.py`): daily for NL, PL, CH, BR, IT; after the weekly for the rest |
+| Daily sweep of new items (bills, motions, questions, agenda) | yes (`tools/day_sweep.py`) | **yes** 16 Oct (`de-ca-gaps`): DIP's Vorgänge dated in the window and the Bundestag's agenda (plenary Tagesordnung, committee sittings; `src/agendas/de.py`), once a day | EU (`tools/eu_day_sweep.py`) | **yes** (#319): LEGISinfo bills and written questions through `src/day_sweep_sources.py`; refused since 21 Oct with the House hosts (#354, recorded as gaps); provinces not swept | **built** 11 Oct (`src/country_day_sweep.py`, readers `src/day_sweep_sources.py`, branch `ukp-day-sweep`): a step of the one daily job (`jobs/vote-briefs-daily.sh`) for NL, PL, CH, BR, IT, AT, FR (agenda only, once a day) and ES (from 23 Dec); tier 1 and watched, the vote briefs' gate; one combined DM with the vote briefs; de-duplicated against the editions, the vote briefs and `data/day-sweep/<cc>.json`; samples `docs/day-sweep-samples/`. **Extended** 11 Oct (branch `gaps-day-sweep`): BE, PT, HR, SK, AR, France's new dossiers, and CL, PE, EC, BO, DO, PA, HN, UY through the Latam alerts' rule and ledger (no double send); MX, CO, SV measured and left out; the daily run about 2 min (55 s before) |
 | 5CA (member stance, five columns) | yes | yes | yes | yes | **built** 10 Oct (`tools/country_5ca.py`, branch `parity-5ca`): sheets from confirmed readings only, none confirmed yet; AT/PT/NL rows derived (X5). Tracker and partner sheet built 10 Oct (`tools/make_country_5ca_web.py`, branch `camp-5ca-sheets`): `docs/5ca-countries.html` weekly, "awaiting sign-off: N readings" per country; partner page gated until a country has a confirmed placement. Posting to Chris built 11 Oct (`tools/country_5ca_post.py`, src/country5ca_post.py, branch `ukp3-5ca-post`; the UK `post_5ca.py` and `republish_canvas.py`): per country and area, from confirmed readings only, a canvas shared with Chris alone and/or a DM, never a channel; rewritten in place on a rerun; refreshed in the Sunday judge job only when confirmed readings change; X5 rows labelled DERIVED, non-attached never placed from a group vote (#80); nothing sent while none is confirmed |
 | Stance sign-off per vote (`config/*_stance.yaml`) | yes | yes | yes | yes | **built** 10 Oct (#65): 975 readings awaiting sign-off after France was limited to final votes and watched amendments (#77), weekly digest DM; signers per country to name (`config/stance_signers.yaml`) |
-| Picking past votes for 5CA (which to sign first) | yes (`find_division_candidates.py`, `review_divisions.py`, `research_shortlist.py`: a review queue, a person adds each vote by hand) | no | no | no | **built** 11 Oct (`src/shortlist5ca.py`, `tools/country_5ca.py --shortlist`, branch `ukp2-5ca-candidates`): every waiting reading ranked by rules (decisive votes on watched bills, close margins, split groups, a meaning line ready, campaigns and briefs, recent first; procedural, near-unanimous and amendment votes sink; collated-only areas last); `docs/5ca-<cc>-shortlist.md` per country (top 20 with why, meaning line, proposed values and the exact `--confirm` command, then the best per area), rewritten in the Sunday judge job; the stance digest DM now leads with each country's top 5. Confirms nothing |
-| Campaign targets and outcomes (`ca_campaign.py`, the 5CA Evaluate) | yes | no | no | no | **built** 10 Oct (`tools/country_campaign.py`, branch `camp-targets`): open, targets, add, find, outcome, score; targets from confirmed readings only, candidates by vote record until then; petition numbers none yet (UK only) |
-| Member profiles | yes | yes; `profiles/de/` in the shared framework 16 Oct (`de-ca-gaps`): this term's 635 members, votes, committee seats | US yes | **yes** 16 Oct (#217): `profiles/ca/`, House and Senate, party at the vote, bill sponsors; a step of `jobs/ca-weekly.sh` | yes, 23 countries (`profiles/<cc>/`, weekly step; X5 derived and X6 as-listed labelled; HR and CL party history sourced), branch `parity-profiles` |
-| Public vote pages, vote tracker, bill timelines | yes (`mp-votes.html`, devolved, timelines) | yes (`de-votes.html`) | yes (`us-`, `ie-`, `au-votes.html`) | **yes** 16 Oct (#217): `partner_site/ca-votes.html`, Canada's rows in the tracker and bill timelines, behind the passphrase; rebuilt in the Sunday `editions-session-judge`; readings from `config/ca_stance.yaml` only when CONFIRMED, evidence-only labelled | **built** 11 Oct (`tools/make_country_votes.py`, src/country_votes.py, branch `ukp-vote-pages`): `partner_site/<cc>-votes.html` for the 22 countries with member or party-group votes, `votes-countries.html` (tracker) and `bill-timelines.html` (watched bills: stages, agenda slots, votes), behind the partner passphrase, weekly in `editions-session-judge`; records only, no for/against before a reading is CONFIRMED; X5 derived and X6 as-listed labelled, non-attached never counted (#80) |
-| Member portraits and party logos | yes (Members API thumbnail on `mp-votes.html`, CC BY 3.0, credit line still to add); logo slot empty by choice | no | no | review cards only | **built** 12 Oct (`src/portraits.py`, `tools/fetch_portraits.py`, `docs/portraits-logos-licences.md`, branch `portraits-logos`): licences checked for every monitored legislature (9 OK with attribution, 12 internal-only, 8 not allowed, 21 unclear); portraits on the vote pages' member cards for **BR and HR** only (cached 96 px thumbnails under `partner_site/portraits/<cc>/`, credit line, never hotlinked), a step in `editions-session-judge`; **no party logos** (trademarks): Wikidata colour chips (`config/party-colours.yaml`) |
-| Member intelligence (interests, cross-party groups, committees, whip lines) | yes (`pull_interests.py`, `load_appgs.py`, `pull_pbc_attendance.py`, `annotate_whips.py`) | committee seats **built** 16 Oct (`de-ca-gaps`, Bundestag committee pages, 41 bodies, 1,806 seats); Nebentätigkeiten built **off** (only abgeordnetenwatch has them as data; its API robots-disallowed, needs Chris's yes) | no | no | **built** 11 Oct (`tools/member_intel.py`, `src/member_intel.py`, branch `ukp-member-intel`), a step of 7 weeklies before the profiles: BR fronts (frentes parlamentares) and organs, NL committee seats and nevenfuncties, CH committees and Interessenbindungen, PL committees, FR committees, délégations and groupes d'études, IT Camera organs, AT committee functions. Groups on our ground flagged by name (`config/member-intel-groups.yaml`) in each profile and a "Groups on our ground" list in each index. Whip: Brazil's orientação de bancada beside each Câmara position (the only published whip). FR HATVP declared interests **built** 11 Oct (branch `fr-hatvp`, `tools/fr_hatvp.py`, monthly, members' own items only). Not built: AT interests, ES (dissolved), AR, CL (stale service), IT Senate (403) |
-| Committee and plenary attendance | yes (`pull_pbc_attendance.py`, bill committees) | no | no | no | **built** 11 Oct (`src/attendance.py`, `tools/country_attendance.py`, branch `ukp2-attendance`), a step of 5 weeklies before the profiles: BR committee and plenary presence register, FR commission présences, CL plenary and committee rolls, NL committee-debate participants ("took part", not a roll), CO plenary (co_attendance), PT plenary roll (added 11 Oct, branch `pt-attendance`: an HTML roll per sitting, not a PDF; 119 XVII sittings, 27,370 marks, every deputy matched to `pt_members` and the member service; motive of each justified absence verbatim; also beside speakers in PT packs); committee-to-bill referrals for BR, FR, NL; plenary vote participation DERIVED from the votes for IT, CH, PL, ES, AR, PE, DO, HU. Shown in profiles and debate packs. Not built: PL, CH, AT, IT committees (none published), PT committees, ES, PE, PA (PDFs) |
+| Picking past votes for 5CA (which to sign first) | yes (`find_division_candidates.py`, `review_divisions.py`, `research_shortlist.py`: a review queue, a person adds each vote by hand) | no | no | **not needed** 22 Oct: every division on our ground has a reading (89 federal and 77 provincial confirmed, 205 and 346 procedural, 0 drafted or unread); the edition's 5CA status lists any new unread division each week | **built** 11 Oct (`src/shortlist5ca.py`, `tools/country_5ca.py --shortlist`, branch `ukp2-5ca-candidates`): every waiting reading ranked by rules (decisive votes on watched bills, close margins, split groups, a meaning line ready, campaigns and briefs, recent first; procedural, near-unanimous and amendment votes sink; collated-only areas last); `docs/5ca-<cc>-shortlist.md` per country (top 20 with why, meaning line, proposed values and the exact `--confirm` command, then the best per area), rewritten in the Sunday judge job; the stance digest DM now leads with each country's top 5. Confirms nothing |
+| Campaign targets and outcomes (`ca_campaign.py`, the 5CA Evaluate) | yes | no | no | **yes** 22 Oct (`ca-parity-gaps`): `tools/country_campaign.py --cc ca` (open, targets, find, outcome, score, performance) through `src/ca_country_source.py`, Canada's own stance file and `tools/ca_5ca.py`; federal only | **built** 10 Oct (`tools/country_campaign.py`, branch `camp-targets`): open, targets, add, find, outcome, score; targets from confirmed readings only, candidates by vote record until then; petition numbers none yet (UK only) |
+| Member profiles | yes | yes; `profiles/de/` in the shared framework 16 Oct (`de-ca-gaps`): this term's 635 members, votes, committee seats | US yes | **yes** 16 Oct (#217): `profiles/ca/`, House and Senate, party at the vote, bill sponsors; a step of `jobs/ca-weekly.sh` (House data frozen since 21 Oct, #354) | yes, 23 countries (`profiles/<cc>/`, weekly step; X5 derived and X6 as-listed labelled; HR and CL party history sourced), branch `parity-profiles` |
+| Public vote pages, vote tracker, bill timelines | yes (`uk-votes.html`, `sp-`, `sd-`, `ni-votes.html` on the shared template since 23 October 2026, when `mp-votes.html` and the devolved trackers were removed; timelines) | yes (`de-votes.html`) | yes (`us-`, `ie-`, `au-votes.html`) | **yes** 16 Oct (#217): `partner_site/ca-votes.html`, Canada's rows in the tracker and bill timelines, behind the passphrase; rebuilt in the Sunday `editions-session-judge`; readings from `config/ca_stance.yaml` only when CONFIRMED, evidence-only labelled | **built** 11 Oct (`tools/make_country_votes.py`, src/country_votes.py, branch `ukp-vote-pages`): `partner_site/<cc>-votes.html` for the 22 countries with member or party-group votes, `votes-countries.html` (tracker) and `bill-timelines.html` (watched bills: stages, agenda slots, votes), behind the partner passphrase, weekly in `editions-session-judge`; records only, no for/against before a reading is CONFIRMED; X5 derived and X6 as-listed labelled, non-attached never counted (#80) |
+| Member portraits and party logos | yes (Members API thumbnail on `mp-votes.html`, CC BY 3.0, credit line still to add); logo slot empty by choice | no | no | **partial** (#356): senators from sencanada.ca (88 of 179) on the shared member card; MPs a gap (ourcommons.ca refuses us); provinces initials | **built** 12 Oct (`src/portraits.py`, `tools/fetch_portraits.py`, `docs/portraits-logos-licences.md`, branch `portraits-logos`): licences checked for every monitored legislature (9 OK with attribution, 12 internal-only, 8 not allowed, 21 unclear); portraits on the vote pages' member cards for **BR and HR** only (cached 96 px thumbnails under `partner_site/portraits/<cc>/`, credit line, never hotlinked), a step in `editions-session-judge`; **no party logos** (trademarks): Wikidata colour chips (`config/party-colours.yaml`) |
+| Member intelligence (interests, cross-party groups, committees, whip lines) | yes (`pull_interests.py`, `load_appgs.py`, `pull_pbc_attendance.py`, `annotate_whips.py`) | committee seats **built** 16 Oct (`de-ca-gaps`, Bundestag committee pages, 41 bodies, 1,806 seats); Nebentätigkeiten **on** 19 Oct (`country-member-records`, abgeordnetenwatch sidejobs under its written permission, 4,681 for 615 members); co-signed motions and bills (de_authorship) and a party line derived from roll calls in the profiles | IE **built** 19 Oct: Register of Members' Interests (Dáil and Seanad, 705 items, 168 members) on `ie-votes.html`, party line derived per division on the IE, AU and US member pages; AU register: gap (aph.gov.au's WAF refuses us, statements are scanned per-member PDFs with spouse columns); US House financial disclosures **built** 20 Oct (Chris's decision; see 3b-2), Senate eFD a gap | **built** 19 Oct: the Ethics Commissioner's registry (disclosure summaries, sponsored travel, gifts: 2,411 items, 287 MPs) and a party line derived from roll calls in `profiles/ca/`; senators not read | **built** 11 Oct (`tools/member_intel.py`, `src/member_intel.py`, branch `ukp-member-intel`), a step of 7 weeklies before the profiles: BR fronts (frentes parlamentares) and organs, NL committee seats and nevenfuncties, CH committees and Interessenbindungen, PL committees, FR committees, délégations and groupes d'études, IT Camera organs, AT committee functions. Groups on our ground flagged by name (`config/member-intel-groups.yaml`) in each profile and a "Groups on our ground" list in each index. Whip: Brazil's orientação de bancada beside each Câmara position (the only published whip). FR HATVP declared interests **built** 11 Oct (branch `fr-hatvp`, `tools/fr_hatvp.py`, monthly, members' own items only). Not built: AT interests, ES (dissolved), AR, CL (stale service), IT Senate (403) |
+| Committee and plenary attendance | yes (`pull_pbc_attendance.py`, bill committees) | no | no | **partial** 22 Oct (`ca-parity-gaps`): the Senate's attendance register (every sitting day: present, excused, leave) and Senate committee minutes (members present) from sencanada.ca, `fetch_ca` in `src/attendance.py`, a step of `jobs/ca-weekly.sh`, backfilling over several weeks; **the House is a gap** (its minutes are on the refused hosts, #354); provinces none | **built** 11 Oct (`src/attendance.py`, `tools/country_attendance.py`, branch `ukp2-attendance`), a step of 5 weeklies before the profiles: BR committee and plenary presence register, FR commission présences, CL plenary and committee rolls, NL committee-debate participants ("took part", not a roll), CO plenary (co_attendance), PT plenary roll (added 11 Oct, branch `pt-attendance`: an HTML roll per sitting, not a PDF; 119 XVII sittings, 27,370 marks, every deputy matched to `pt_members` and the member service; motive of each justified absence verbatim; also beside speakers in PT packs); committee-to-bill referrals for BR, FR, NL; plenary vote participation DERIVED from the votes for IT, CH, PL, ES, AR, PE, DO, HU. Shown in profiles and debate packs. Not built: PL, CH, AT, IT committees (none published), PT committees, ES, PE, PA (PDFs) |
 
-| Length of service (every period each member sat; `tools/pull_service.py`) | yes | no | no | no | **built** 11 Oct (`src/member_service.py`, `tools/member_service.py`, branch `ukp2-service`), a step of 18 weeklies before the profiles (weekly or every four weeks by source): shared tables `ms_periods`, `ms_party`, `ms_runs`. Seat dates for CH (since 1848), NL, FR (from 2002), AT, PT (since 1976), IT Camera (since 1948), ES (since 1977), PL (from 1997), BR (sitting members), CL (militancias), HU (current term); terms only for SK, HR, BE, AR, PE, DO, MX; nothing for EC, SV, GT, CO, UY. Profiles and vote pages say "serving since" and earlier periods with what the source covers, never more; DERIVED positions (AT, PT, NL) only for days the member sat, by their group on the day (also in the 5CA and campaign positions) |
+| Length of service (every period each member sat; `tools/pull_service.py`) | yes | no | no | **partial** (#318, #360): House roles and Senate nomination dates, "in our records since"; House roles refused since 21 Oct; provinces none | **built** 11 Oct (`src/member_service.py`, `tools/member_service.py`, branch `ukp2-service`), a step of 18 weeklies before the profiles (weekly or every four weeks by source): shared tables `ms_periods`, `ms_party`, `ms_runs`. Seat dates for CH (since 1848), NL, FR (from 2002), AT, PT (since 1976), IT Camera (since 1948), ES (since 1977), PL (from 1997), BR (sitting members), CL (militancias), HU (every term since 1990 from each member's W-API record, 20 Oct, branch `hu-mandates`, with first elected, terms served and years of service); terms only for SK, HR, BE, AR, PE, DO, MX; nothing for EC, SV, GT, CO, UY. Profiles and vote pages say "serving since" and earlier periods with what the source covers, never more; DERIVED positions (AT, PT, NL) only for days the member sat, by their group on the day (also in the 5CA and campaign positions) |
 | Debates / speeches | yes | yes | IE, AU | yes | NL, CH, AT, FR, BE (10 Oct, `tools/<cc>_chamber.py`); **HR, SK, PL, BR (11 Oct, branch `gaps-speeches`)**: Sabor transcripts (chair told by the record's shape), NR SR debate record, Sejm per-statement transcripts (answered on the retry), Câmara speeches pre-filtered on its own summaries; in the editions, profiles' since-vote and the debate report, no live read (none same-day); samples `docs/speech-samples/`; not IT (Senate 403), ES (dissolved), PT (questions only) |
-| Parliamentary questions | yes | no | IE | no | NL, PL, FR, PT, BR requests (10 Oct, `tools/<cc>_chamber.py`); already in the editions: SK interpellations, AT J/AB, CH Vorstösse, HU, UY pedidos, HN press, BO written questions: BO4, built 10 Oct, `parity-phases-b` |
-| Committees, courts, petitions, consultations | yes | yes | US courts | yes | constitutional courts (X8) built for CO, EC, PE, PT (10 Oct, `parity-phases-b`); GT gap; no committees. **Petitions and consultations built** 11 Oct (`src/petitions.py`, `tools/country_petitions.py`, branch `ukp-petitions-consult`), a step of 11 weeklies and an edition section: FR (AN and Sénat e-petitions), AT (Ministerialentwürfe in Begutachtung, Petitionen, Bürgerinitiativen, Volksbegehren), CH (Vernehmlassungen, Petitionen, Volksinitiativen in collection), IT (firmereferendum initiatives and referendums, ParteciPa), PT (petições), PL (Sejm consultations, citizens' bills), BE (Chamber petitions), NL (petitions handed to the Kamer), BR (e-Cidadania ideas and public vote, Brasil Participativo), AR (consultapublica), CO (SUCOP, in the Latam edition); not NL internetconsultatie or PL legislacja (robots.txt), ES (no central list), CL (403), MX. **Canada federal committee evidence** (House and joint, key nine incl. SDIR; `tools/ca_committees.py`, `ca_committee_meetings`, `ca_testimony`): a step of `jobs/ca-weekly.sh` since 3 Oct, backfilled to 40-3; finished 12 Oct (branch `ca-committee-evidence`): run-time robots.txt via the guard, budget from `tools/collector_budget.sh`, edition section "Committees: witnesses on our ground" tested. Not built: Senate committees, committee reports |
+| Parliamentary questions | yes | no | IE | **partial**: written questions, status and answering institution (`ca_chamber`, `src/pq_answers_ca.py`); answer text sits behind a form token (permission asked); House host refused since 21 Oct | NL, PL, FR, PT, BR requests (10 Oct, `tools/<cc>_chamber.py`); already in the editions: SK interpellations, AT J/AB, CH Vorstösse, HU, UY pedidos, HN press, BO written questions: BO4, built 10 Oct, `parity-phases-b` |
+| Committees, courts, petitions, consultations | yes | yes | US courts | yes | constitutional courts (X8) built for CO, EC, PE, PT (10 Oct, `parity-phases-b`); GT gap; no committees. **Petitions and consultations built** 11 Oct (`src/petitions.py`, `tools/country_petitions.py`, branch `ukp-petitions-consult`), a step of 11 weeklies and an edition section: FR (AN and Sénat e-petitions), AT (Ministerialentwürfe in Begutachtung, Petitionen, Bürgerinitiativen, Volksbegehren), CH (Vernehmlassungen, Petitionen, Volksinitiativen in collection), IT (firmereferendum initiatives and referendums, ParteciPa), PT (petições), PL (Sejm consultations, citizens' bills), BE (Chamber petitions), NL (petitions handed to the Kamer), BR (e-Cidadania ideas and public vote, Brasil Participativo), AR (consultapublica), CO (SUCOP, in the Latam edition); not NL internetconsultatie or PL legislacja (robots.txt), ES (no central list), CL (403), MX. **Canada federal committee evidence** (House and joint, key nine incl. SDIR; `tools/ca_committees.py`, `ca_committee_meetings`, `ca_testimony`): a step of `jobs/ca-weekly.sh` since 3 Oct, backfilled to 40-3; finished 12 Oct (branch `ca-committee-evidence`): run-time robots.txt via the guard, budget from `tools/collector_budget.sh`, edition section "Committees: witnesses on our ground" tested. Senate committee transcripts and House and Senate committee reports built 12 Oct (#157) |
 | Week ahead / agenda | yes | yes; plus the shared `country_agenda` (plenary Tagesordnung and the next week's, committees by sitting date) 16 Oct | yes | **yes** 16 Oct (#217): `src/agendas/ca.py`, House committee notices, Projected Order of Business, sitting calendar, Senate committee schedule and Order Paper bill items (robots.txt asked; not the full House Order Paper); the edition's This week / Further afield (countdown layout) | yes for NL, PL, CH, BR, IT (Camera), FR, AT, ES (fills from 23 Dec), AR (Senate), HR; **11 Oct (branch `gaps-week-ahead`)**: BE (Chamber eMeeting XML, plenary and committees), PT (Agenda Parlamentar, plenary and committees), SK (programme of a convened sitting), PL committee sittings, ES plenary order of the day read from its PDF; committees were already in for NL, FR, AT, BR; samples `docs/week-ahead-samples/`. Not HU (CAPTCHA), MX (hosts refuse UK; orden del día only on the day), CH committees (confidential), Latam (item 4) |
-| Debate packs, campaign briefs, campaign targets | yes | yes | no | yes | debate packs **built** 10 Oct (`tools/country_debate_pack.py`, manual, 26 countries; placements from confirmed readings only, none yet); campaign briefs **built** 10 Oct (`tools/country_briefs.py`, a weekly step): drafts in English per rulebook rule 6 (#75), NOT READY until stances are confirmed; targets **built** (#69) |
-| Speech clips for social (`social_cut`, `speech_cut`, `pick_speeches`) | yes | no | no | no | **built** 11 Oct (`tools/country_clips.py`, branch `ukp-speech-clips`, manual, nothing posted): CH and AT open (each speech's own official MP4); NL manual (Debat Direct's archive answers us with a placeholder: a person downloads the speech, `--video`); FR and BE located to the second but the cut refuses until the parliament's written agreement is recorded (`config/clip-sources.yaml`); BR, PL, IT, ES not built (no speeches stored). Not yet run end to end: the Mini lacks the footage bundle |
-| Debate today, live read | yes | no | no | no | **built** 10 Oct (`tools/country_debate_today.py`, `tools/country_live_debate.py`, branch `camp-live-debate`) for the four countries whose chamber publishes the same day: NL, CH, FR, BE; not AT (next day or later) or the question-only countries. Before sign-off the live read names no contradiction ("awaiting sign-off"); debate today is a step of the 16:45 net task |
-| Debate report (report and social copy after a debate, DM for approval, canvas) | yes (`tools/debate_report.py`, one paid call) | no | no | no | **built** 11 Oct (`tools/country_debate_report.py`, `src/country_debatereport.py`, branch `ukp2-debate-report`, manual) for the five countries whose speeches we store: NL, CH, AT, FR, BE. English report from templates over the record (no paid AI): speakers on our ground with a verbatim source-language passage each, translations by a person or the free session judge (`--queue-out`/`--queue-in` via `tools/session_judge.sh`), the debated bill's votes (found by the reference in the title, `--item` or a debate pack) and the latest on the same ground with tallies, group splits and vote meanings; clip pack linked. AWAITING SIGN-OFF, no verdicts, until the readings shown are confirmed. DM to Chris alone; `--approve --by NAME` records approval against the files; `--publish` makes the canvas with the UK's code, shared with Chris alone (never a channel), rewritten in place on a re-run. Samples `docs/debate-report-samples/` |
-| Words since the last vote (`since_last_vote.py`) | yes | no | no | no | **built** 11 Oct (`tools/country_since_vote.py`, `src/country_since_vote.py`, branch `ukp2-since-last-vote`, manual) for the countries with speeches and votes: NL, CH, AT, FR, BE. Per area, each member's last recorded vote on it (watched or tier 1, procedure never) and their speeches since, with excerpts. Drift is named only once the vote's reading is CONFIRMED and a person or the free session judge has read the words (`--queue-out` / `--reads`, `read_by` required, a read goes stale when new words arrive); before that "awaiting sign-off", ranked by recency and volume. Group votes (NL shows of hands, AT) never name drift. Optional profile section: `tools/member_profiles.py <cc> --since-vote` (off in the weeklies). Samples `docs/since-vote-samples/` (CH, FR, BE; the published store holds no NL votes or speeches and no AT speeches yet) |
+| Debate packs, campaign briefs, campaign targets | yes | yes | no | **yes**: packs and briefs (1399a7eaf); campaign targets and outcomes 22 Oct (`ca-parity-gaps`) | debate packs **built** 10 Oct (`tools/country_debate_pack.py`, manual, 26 countries; placements from confirmed readings only, none yet); campaign briefs **built** 10 Oct (`tools/country_briefs.py`, a weekly step): drafts in English per rulebook rule 6 (#75), NOT READY until stances are confirmed; targets **built** (#69) |
+| Speech clips for social (`social_cut`, `speech_cut`, `pick_speeches`) | yes | no | no | **manual** 22 Oct (`ca-clip-links`): `tools/country_clips.py pick ca` writes a `watch:` link and the House clock time beside each chosen speech (Hansard at the intervention, the House's embedded committee player, the Senate sitting); a person downloads the speech and runs `cut --video`. The tool fetches no video: ParlVU's robots.txt disallows it (#351). Automated access asked of the Speaker's Office on 22 Oct (sent via info@parl.gc.ca) | **built** 11 Oct (`tools/country_clips.py`, branch `ukp-speech-clips`, manual, nothing posted): CH and AT open (each speech's own official MP4); NL manual (Debat Direct's archive answers us with a placeholder: a person downloads the speech, `--video`); FR and BE located to the second but the cut refuses until the parliament's written agreement is recorded (`config/clip-sources.yaml`); BR, PL, IT, ES not built (no speeches stored). Not yet run end to end: the Mini lacks the footage bundle |
+| Debate today, live read | yes | no | no | **partial** (#351): the Senate's same-day Journals (`src/ca_live.py`); the House has no same-day transcript and is refused | **built** 10 Oct (`tools/country_debate_today.py`, `tools/country_live_debate.py`, branch `camp-live-debate`) for the four countries whose chamber publishes the same day: NL, CH, FR, BE; **BR Senate** 29 Oct (shorthand notes by 4-minute quarto with stage, `src/br_live.py`, previous weekday; delay to be measured at the next sitting); not AT (next day or later) or the question-only countries. Before sign-off the live read names no contradiction ("awaiting sign-off"); debate today is a step of the 16:45 net task |
+| Debate report (report and social copy after a debate, DM for approval, canvas) | yes (`tools/debate_report.py`, one paid call) | no | no | **yes** 22 Oct (`ca-parity-gaps`): `tools/country_debate_report.py --country ca` from the Canadian packs, session-qualified bills ('45-1/C-218'), signed only by confirmed readings, each vote's meaning line; no `--live` (the House has no same-day record) | **built** 11 Oct (`tools/country_debate_report.py`, `src/country_debatereport.py`, branch `ukp2-debate-report`, manual) for the five countries whose speeches we store: NL, CH, AT, FR, BE. English report from templates over the record (no paid AI): speakers on our ground with a verbatim source-language passage each, translations by a person or the free session judge (`--queue-out`/`--queue-in` via `tools/session_judge.sh`), the debated bill's votes (found by the reference in the title, `--item` or a debate pack) and the latest on the same ground with tallies, group splits and vote meanings; clip pack linked. AWAITING SIGN-OFF, no verdicts, until the readings shown are confirmed. DM to Chris alone; `--approve --by NAME` records approval against the files; `--publish` makes the canvas with the UK's code, shared with Chris alone (never a channel), rewritten in place on a re-run. Samples `docs/debate-report-samples/` |
+| Words since the last vote (`since_last_vote.py`) | yes | no | no | **yes** 22 Oct (`ca-parity-gaps`): `tools/country_since_vote.py --cc ca`, House, Senate and committee speeches against each member's last vote on the area; drift named only after a confirmed reading and a named read; by hand, as for every country | **built** 11 Oct (`tools/country_since_vote.py`, `src/country_since_vote.py`, branch `ukp2-since-last-vote`, manual) for the countries with speeches and votes: NL, CH, AT, FR, BE. Per area, each member's last recorded vote on it (watched or tier 1, procedure never) and their speeches since, with excerpts. Drift is named only once the vote's reading is CONFIRMED and a person or the free session judge has read the words (`--queue-out` / `--reads`, `read_by` required, a read goes stale when new words arrive); before that "awaiting sign-off", ranked by recency and volume. Group votes (NL shows of hands, AT) never name drift. Optional profile section: `tools/member_profiles.py <cc> --since-vote` (off in the weeklies). Samples `docs/since-vote-samples/` (CH, FR, BE; the published store holds no NL votes or speeches and no AT speeches yet) |
 | Health summary, Drive | health DM; briefs and debate footage on Drive | health DM | health DM | health DM | **built** 11 Oct (branch `ukp-health-drive`): the 07:30 health DM has one compact section per region (Europe, Latam) plus shared jobs, failed and stale jobs first, step gaps by step, editions behind, the countries' overdue sources (`src/country_health.py`); briefs as Sheets from the UK template and real debate packs on Drive under `Country editions/<Country>/` in the Automated Briefs shared drive, a step of the Sunday `editions-session-judge` (`tools/country_drive.py`, ledger `data/country-drive.json`, at most 30 new sheets a run) |
-| Regional / state parliaments | devolved | Länder (part) | US states: Open States free tier (watched and tier-1 bills first) plus direct feeds for KS, CA, TX, PA, MO, AR (#161, #166) and a GitHub-side step for NJ, MA, MI (#176; NY on Open States; LegiScan built, dropped: no key); AU states: bills or Acts for all eight (#167), divisions with every member's vote for NSW, Vic, SA, Tas, ACT and Qld (#172, #177), none for WA or NT (no route) | provinces; Senate committees and committee reports (#157) | All as steps of existing weeklies, robots.txt asked every run. Spain all 17 via the BOE plus four bill lists (#137); Peru 25 regions + Lima (#138); Mexico 13 state congresses plus gazette routes for SLP, Campeche, Durango, Querétaro and Puebla (via the SCJN reform list), about 58% of the population (#141, #155, #158); Austria 7 Landtage + Vienna's Gemeinderat (#142, #152); Italy 4 councils + Senate amendment texts from the Senate's GitHub (#143, #159); Poland journals 15/16, registers 13/16, Family Charter terms, watchlist (#162, #168); Argentina SAIJ laws for all 24 + bills from 11 chambers (#163; Santa Fe Diputados and both Salta chambers #173, Salta's intake from PDFs #179); Switzerland 10 of 26 cantons (#164; BS, BL, SG, TG and Aargau's adopted acts #177); Belgium Flemish, Walloon, Brussels and COCOM, FWB in part, Flemish votes by member (#165); Brazil 17 of 27 assemblies (16, about 73% of the population, after #169 and #174; Santa Catarina on GitHub #176; Paraná's bills over the one HTTP exception #178). Gaps and blocks in each regional scope doc **Forward agendas (16 October 2026):** one shared table `regional_agenda` (tools/regional_agenda.py, a step of fourteen weeklies), readers for 174 of 295 regional parliaments (3,400 rows on the first scratch run); see "Regional forward agendas" near the end |
-| Vote meanings (what a Yes and a No meant) | yes (`meaning_aye`/`meaning_no`, written by hand) | no | no | no | **built** 11 Oct (`src/vote_meanings.py`, `tools/vote_meanings.py`, branch `ukp-meanings`): every watched and tier-1 vote in the 21 countries with recorded votes, rules first, then the free session judge after the editions' scores within the same ~100 items a week; stored per division (`vote_meanings`); a person overrides in `config/vote-meanings-<cc>.yaml`; shown in editions, the Latam monitor, vote briefs, profiles, debate packs and the 5CA readings guides |
+| Regional / state parliaments | devolved | Länder (part) | US states: Open States free tier (watched and tier-1 bills first) plus direct feeds for KS, CA, TX, PA, MO, AR (#161, #166) and a GitHub-side step for NJ, MA, MI (#176; NY on Open States; LegiScan built, dropped: no key); AU states: bills or Acts for all eight (#167), divisions with every member's vote for NSW, Vic, SA, Tas, ACT and Qld (#172, #177), none for WA or NT (no route) | provinces; Senate committees and committee reports (#157) | All as steps of existing weeklies, robots.txt asked every run. Spain all 17 via the BOE plus four bill lists (#137); Peru 25 regions + Lima (#138); Mexico 13 state congresses plus gazette routes for SLP, Campeche, Durango, Querétaro and Puebla (via the SCJN reform list), about 58% of the population (#141, #155, #158); since 29 October the other 14 states' ADOPTED decrees through the same SCJN list, so all 32 states have a reader (bills for 13, adopted acts for 19); Austria 7 Landtage + Vienna's Gemeinderat (#142, #152); Italy 4 councils + Senate amendment texts from the Senate's GitHub (#143, #159); Poland journals 15/16, registers 13/16, Family Charter terms, watchlist (#162, #168); Argentina SAIJ laws for all 24 + bills from 11 chambers (#163; Santa Fe Diputados and both Salta chambers #173, Salta's intake from PDFs #179); Switzerland 10 of 26 cantons (#164; BS, BL, SG, TG and Aargau's adopted acts #177); Belgium Flemish, Walloon, Brussels and COCOM, FWB in part, Flemish votes by member (#165); Brazil 17 of 27 assemblies (16, about 73% of the population, after #169 and #174; Santa Catarina on GitHub #176; Paraná's bills over the one HTTP exception #178). Gaps and blocks in each regional scope doc **Forward agendas (16 October 2026):** one shared table `regional_agenda` (tools/regional_agenda.py, a step of fourteen weeklies), readers for 174 of 295 regional parliaments (3,400 rows on the first scratch run); see "Regional forward agendas" near the end |
+| Vote meanings (what a Yes and a No meant) | yes (`meaning_aye`/`meaning_no`, written by hand) | no | no | **yes** 22 Oct (`ca-parity-gaps`): `src/ca_vote_meanings.py` through `src/vote_meanings.py` (rules for every House and Senate wording, `config/vote-meanings-ca.yaml` overrides, the session judge): 294 of 294 divisions on our ground; shown under each division in the federal edition and in debate reports | **built** 11 Oct (`src/vote_meanings.py`, `tools/vote_meanings.py`, branch `ukp-meanings`): every watched and tier-1 vote in the 21 countries with recorded votes, rules first, then the free session judge after the editions' scores within the same ~100 items a week; stored per division (`vote_meanings`); a person overrides in `config/vote-meanings-<cc>.yaml`; shown in editions, the Latam monitor, vote briefs, profiles, debate packs and the 5CA readings guides |
 | Later phases, set A (item 6) | | | | | **built 10 Oct** (branch `parity-phases-a`): FR5 Senat votes and dossiers, NL4 Eerste Kamer votes and bills, IT2 dati.camera.it for the Camera, CH6 Swiss Italian texts, SK6 Slovak bill documents |
 
 New-country collectors and what their vote data supports:
@@ -593,6 +593,61 @@ from the laptop); Poland's parliamentary teams (zespoły, not in the API);
 attendance (built separately, 3c below). Not probed: BE, PT, HR, SK, HU and
 the rest of Latin America.
 
+### 3b-2. Member-record parity -- BUILT 19 October 2026 (branch `country-member-records`)
+
+The UK's register of interests (`member_interest`), whip lines per division
+(`division_whip`), EDM signatures and APPGs, brought to the other editions
+where a legitimate published source exists. Measured on the scratch store
+(sha 6875186d) on 19 October 2026.
+
+| Feature | Where | Source | Rows |
+|---|---|---|---|
+| Declared interests, DE | `src/member_intel.fetch_de`, profiles/de | abgeordnetenwatch sidejobs (CC0), written permission (#229), 2.5 s apart (#196), five requests | 4,681 Nebentätigkeiten, 615 of 630 members |
+| Declared interests, IE | `src/member_registers.py`, `ie-votes.html` | Register of Members' Interests PDFs, data.oireachtas.ie (Dáil 2025 register of 25 Feb 2026, Seanad of 10 Mar 2026), never archived | 705 items, 168 members (161 matched to a memberCode) |
+| Declared interests, CA | `src/member_registers.py`, profiles/ca | Ethics Commissioner's public registry (www.ethicscanada.ca): disclosure summaries, sponsored travel, gifts; about 35 requests, never archived | 1,786 + 348 + 277 items, 287 MPs |
+| Declared interests, FR | already built (HATVP, 11 Oct) | | 7,337 |
+| Financial disclosures, US House | `src/us_disclosures.py`, `us-votes.html` (Chris's decision of 20 October 2026) | the Clerk's bulk index (`<year>FD.zip`) and each sitting Member's latest annual report PDF (pypdf), within US_FD_BUDGET (900 s weekly; reports already read are not fetched again), never archived; SP, DC and JT entries dropped; every page that shows it carries the 5 U.S.C. 13107(c) notice | see the PR (live counts of 20 Oct) |
+| Party line per vote | `src/party_line.py`: member profiles (every Spec country but BR, which keeps its published orientação), IE/AU/US member pages; the vote pages' rebels use the same arithmetic | derived from each roll call: the side most of the party's Yes/No voters took (parties of 3+, ties and the non-attached left out), party at the vote only (DE: the listed Fraktion, labelled) | e.g. PL 201 members against their party at least once on our ground, FR 682, CA 376, DE 31; IE 27, AU 23, US 268 |
+| Signature motions | DE: `de_authorship` (co-signed Anträge and Gesetzentwürfe; Anfragen as questions) in profiles/de; US cosponsors already on `us-votes.html` | | DE 511 authored lines, 315 questions |
+
+THE FAMILY RULE. No spouse's, partner's or family member's entry is stored:
+Canada's "Spouse's/Common-Law Partner's" and "Dependent's" sections are
+skipped whole, and any item in any register that names a relative ("with
+spouse", "my late father", "common-law partner") is dropped whole, even a
+joint holding of the member's (`member_registers.family_entry`, tested). The
+source files are never written to data/raw (`archive=False`). On 19 October
+the rule dropped 22 Irish items and every family section of 327 Canadian
+summaries; no stored row of any source names a relative (checked on the
+scratch store).
+
+NOT BUILT, and why:
+  * Australia's registers: aph.gov.au answers our client 403 (its WAF,
+    laptop and GitHub alike, docs/australia-scope.md); the statements are
+    scanned per-member PDFs whose forms have Spouse/partner and Dependent
+    children columns.
+  * US Senate financial disclosures: efdsearch.senate.gov requires accepting
+    its terms of use every session; we do not click through terms
+    automatically. A gap, logged every run.
+  * Canadian senators: BUILT 20 October 2026 (branch `gaps-anglo`, below):
+    each senator's latest public disclosure summary; the scanned ones (17 of
+    75) are not read.
+  * Cross-party groups: Bundestag Parlamentariergruppen are bilateral
+    friendship groups (none on our ground, as France's GA were left out);
+    European Parliament intergroups are not in the EP's open data. Not built.
+    (Superseded 21 October 2026, UK-parity package 8, branch
+    `groups-registers-more`: the EP's intergroups ARE in the EP Open Data API,
+    as WORKING_GROUP bodies 'IG10-..' with each Member's record carrying the
+    memberships; built, with Switzerland's registers of parliamentary and
+    friendship groups (Art. 63 ParlG), Poland's bilateral groups (Sejm API),
+    Austria's bilateral groups, Croatia's friendship groups, the Dutch
+    contactgroepen (now cross_party) and Ecuador's friendship groups.
+    Registers: Hungary's Part C declarations, Croatia's connected companies
+    (own stakes), Chile's InfoProbidad (own activities and companies). Gaps
+    with reasons: src/member_intel.py and src/member_registers.py, "NOT
+    BUILT in UK-parity package 8".)
+  * Whip lines: still only Brazil publishes one. Everywhere else the party
+    line is derived, and labelled DERIVED on every line.
+
 ### 3c. Attendance -- BUILT 11 October 2026 (branch `ukp2-attendance`)
 
 The UK's `tools/pull_pbc_attendance.py` (who attended each bill committee
@@ -680,6 +735,50 @@ named speaker and member to watch (`PLENARY_ROLL_PACKS`, Portugal only; CL
 and CO packs unchanged). Sample: `docs/samples/attendance/pt-plenary.md`.
 Not built: committee attendance (not published); earlier legislatures (the
 index filters by legislature by postback; a later backfill if wanted).
+
+### 3c (Canada). Senate attendance -- BUILT 22 October 2026 (branch `ca-attendance`)
+
+`fetch_ca` in `src/attendance.py`, `tools/country_attendance.py ca`, a step of
+`jobs/ca-weekly.sh` (and the backup workflow) before the profiles. Source:
+sencanada.ca only (robots.txt empty on 22 October 2026, asked on every run
+through `src/robots_guard`; one request a second; at most 300 pages and 10
+minutes a run, so the session's backfill spreads over a few weeks).
+
+- **Plenary, a roll** (`ca-senate-register`): the Senators' Attendance
+  register kept under the Senators Attendance Policy
+  (`/en/attendance/45-1`, then per senator `/en/attendance/month/<id>/<y>/<m>/45-1`).
+  Every sitting day the senator held their seat carries one of "Present and
+  Attending to Senate Business" (present), "Other Public Business" or
+  "Absent Due to Illness" (excused, the record's own reason) or "Leave"
+  (absent). Senators by their sencanada id = `ca_senators.person_id`. The
+  register runs a month or two behind ("Information as of August 2026" on 22
+  October). A senator is read again only when the page's sitting-day count
+  exceeds what is stored.
+- **Committees, who was present** (`ca-senate-committees`): the minutes of
+  each SOCI, LCJC, RIDR and SECD meeting ("Members of the committee present",
+  "Other senators present"), surnames resolved to `ca_senators` only when
+  unique (province or initial where printed); otherwise kept as printed.
+  No absence is printed and no Senate committee membership over time is
+  stored, so a senator's line is "attended N sitting(s) as a member
+  (absences not recorded)", never a share. Sitting keys are
+  `ca_committee_meetings.meeting_key` ('45-1-SOCI-3'). Referrals: studies
+  titled "Bill X-N" (a subject-matter pre-study is not a referral).
+
+- **House of Commons committees, who was present** (`ca-house-committees`,
+  9 November 2026): www.ourcommons.ca refused us from 21 October 2026
+  (#354, never worked around) and answers the Mini again. The Minutes of
+  Proceedings of each key committee meeting (JUST, HESA, FEWO, ETHI, SECU,
+  HUMA, CHPC, SDIR; the meetings `tools/ca_committees.py` lists in
+  `ca_committee_meetings`, in camera included): "Members of the Committee
+  present", "Acting Members present" (status "..., for <MP replaced>"),
+  "Other Members present". MPs resolve to `ca_members` by a unique full
+  name (sitting MPs first, party breaks a tie), else `aff:<affiliationId>`
+  with the printed name. A register of who was present, as the Senate's.
+  At most 150 minutes pages a run. Joint committees (AMAD, REGS, BILI) are
+  on parl.ca: not read.
+
+The House's own sittings publish no roll. A Commons division (`ca_votes`)
+is a vote, not attendance, and gives no participation figure.
 
 ### 3c. Length of service -- BUILT 11 October 2026 (branch `ukp2-service`)
 
@@ -1757,6 +1856,93 @@ the text and matches the country's own taxonomy over it.
   on the Mini, `AMENDTEXT_CC="nl fr it de pt es"`, rerun until nothing is
   left; coverage `ON_DEMAND` "Amendment text backfill"). No reclassify is
   needed: the step applies its own matches.
+- **Brazil** (19 October 2026, branch `amendtext-latam`, `src/amendtext_br.py`):
+  Câmara emenda and destaque votes through the Câmara's open-data API
+  (votação detail -> `objetosPossiveis` -> the EMP/EMC/EMA's signed PDF; an
+  MPV's emendas from the Senate's record) and Senate emenda votes through
+  `/dadosabertos/processo/emenda`. Live: 332 votes, 320 read, 12 gaps, 3 past
+  the gate, none new. The other Latam parliaments were measured; apart from
+  Chile (below) none has a legitimate source of the voted text (Guatemala's
+  and the Dominican Republic's amendments read aloud, Mexico's reservas
+  unnumbered): docs/brazil-scope.md, "Amendment text, the other Latam
+  parliaments".
+- **Chile** (20 October 2026, same branch, `src/amendtext_cl.py`): the
+  Cámara's 600 votes on "Proyecto de Resolución / de Acuerdo N° ..." (no text
+  in its open data; www.camara.cl behind Cloudflare) read from the BCN's
+  session diaries (datos.bcn.cl SPARQL, 10 s between requests): by sitting
+  day and number, the Prosecretario's reading of the title as the purpose.
+  Live: 476 read, 54 gaps, 70 not yet published by the BCN, 4 newly flagged.
+  docs/chile-scope.md, "Resolutions and agreements".
+
+## Amendment and motion text for Canada, Ireland, Australia and the US (19 October 2026, branch `amendtext-anglo`)
+
+The same design as the six countries above (`src/amendtext.py`, the per-area
+ledger gate, the weekly re-apply), with four readers registered in
+`tools/amendment_text.py`. Measured on a scratch copy of the store (sha
+6875186d5594); "gained" means the gate added an area the vote did not carry.
+
+- **Canada** (`src/amendtext_ca.py`): Commons divisions on an opposition
+  motion or its amendments, a report stage motion, a private member's or
+  government motion, an Address in Reply or budget amendment, a motion on
+  Senate amendments, or a reading vote whose subject ends "(amendment)",
+  "(reasoned amendment)", "(hoist)": the "Motion Text" block of the vote's own
+  page on ourcommons.ca, else the Journals that page links (the "That ..."
+  above "(Division No. N"). Senate amendments and motions: the Journals of the
+  Senate the vote page links, the Nth recorded vote of the day matched by
+  sencanada.ca vote ID order AND its printed tallies. Purpose: the whole
+  motion. Applied to `ca_divisions`. 1,729
+  votes name a text (40-3 to 45-1); 1,716 read, 13 gaps (Senate Journals
+  whose vote count or tallies do not match the store, a vote page that timed
+  out); 100 matched, 9 passed the gate, **6 gained an area**: the Carter v.
+  Canada opposition motion (assisted dying, 2015), the laicity motion of 24
+  September 2025 (freedom of religion), the Cuba motion and the net
+  neutrality motion M-168 (free speech), a C-299 report stage amendment
+  ("parental rights", a custody wording: check it) and an illegal border
+  crossings motion (migration, hidden). About 2 s a vote (each Commons page
+  is about 700 KB), so the backlog is the backfill job's.
+- **Ireland** (`src/amendtext_ie.py`): divisions on a motion, and amendment
+  votes whose mover `tools/ie_rollcalls.py` did not find (deferred divisions),
+  read from the division's own debate section (data.oireachtas.ie XML): the
+  mover's "I move:" paragraphs, or the Clerk's reprint in a "(Resumed)"
+  section ("The following motion was moved by ...", "Debate resumed on
+  amendment No. 1: ..."). "That the motion, as amended" is read as the
+  carried amendment (its words alone if it replaced every word after
+  "That"). Purpose: the operative words ("calls on", "agrees", "condemns"
+  ...), else the opening. Applied to `ie_divisions` areas AND own_areas
+  (`src/ie_profiles.py` places through own_areas). 229 votes name a text;
+  187 read, 42 gaps (two or more amendments or motions in one section and no
+  number to tell them apart; a bill's deferred amendment never reprinted);
+  20 matched, 1 passed the gate (area 11, hidden), 0 gained an area.
+- **Australia** (`src/amendtext_au.py`): the Chair's question and the motion or
+  amendment moved, IN FULL, from the same OpenAustralia day file (the
+  collector keeps 600 and 2,500 characters), by the division's own number.
+  Purpose: a second reading amendment's or motion's operative words, else its
+  opening; a bill amendment's opening. Applied to `au_divisions` areas and
+  own_areas. 3,080 divisions name a text; 2,525 read; 555 gaps: 385 whose
+  motion or amendment was moved on another day (no mover in the section; not
+  joined by heading) and 170 whose sheet is printed only on aph.gov.au, which
+  refuses us (APH emailed 9 October 2026, no answer). 244 matched, 34 passed
+  the gate, 0 gained: the collector already matched these texts, ungated.
+- **United States** (`src/amendtext_us.py`): every roll call with an
+  `amendment_key`. The Congress.gov API (the repo's `congress_api_key`, as a
+  header) for the description and purpose, the Congressional Record printing
+  on www.congress.gov (robots.txt asked, Crawl-delay 2), and for a House en
+  bloc the Rules Committee report's "SUMMARY OF THE AMENDMENTS ... MADE IN
+  ORDER", item by item (Part A/B as the description names). Purpose:
+  description and purpose, unless they name nothing ("To improve the bill.",
+  "In the nature of a substitute."). Applied to `us_divisions` areas and
+  own_areas. 807 roll calls name an amendment; 802 read, 5 gaps (API 5xx,
+  retried next run); 112 matched, 25 passed the gate, 0 gained: the
+  collector already matches the same purposes. New: the 22 placeholder and
+  substitute amendments' Record text and the en bloc members' summaries,
+  for review.
+- **Weeklies**: a step in `jobs/{ca,ie,au,us}-weekly.sh` after the collector
+  (budgets 600/300/300/600 s through `tools/collector_budget.sh`), and in
+  `.github/workflows/ca-weekly.yml` (IE, AU and US workflows run their job
+  scripts). `jobs/amendtext-backfill.sh` now defaults to all ten countries.
+- **Taxonomy left alone.** "medical assistance in dying" and MAiD are tier 2
+  (area 2), so the Senate's C-7 amendments and the Commons' C-62 motions read
+  here go to review, not to the vote: a decision for Chris.
 
 ## Government consultations and publications: gov_docs (16 October 2026, branch `country-govdocs`)
 
@@ -2003,3 +2189,404 @@ rows: the renderer should filter by ground.
   days would re-read them). Croatia, Belgium, Switzerland: nothing stored
   changes area (Croatia's 4 textbook rows would only rename their matched
   term; `HR_RECLASSIFY=true` optional).
+
+## Remaining gaps in Australia, Ireland, Canada and the US: legitimate routes (20 October 2026, branch `gaps-anglo`)
+
+Each gap was re-examined for an official or licensed route that answers us,
+robots.txt asked through `src/robots_guard` for every candidate (no block
+worked around, no key or account). Measured on a scratch copy of the store
+(sha cd398c87f1c2) on 20 October 2026. Closed / partly / not:
+
+**Australia** (aph.gov.au and ParlInfo still answer 403 to robots.txt; the
+APH request of 9 October is unanswered).
+
+- *Bills dated in the forward agenda*: **partly (House closed, Senate not)**.
+  HouseLive, `live.reps.gov.au`, the House of Representatives' own live site
+  (the Department of the House's domain; robots.txt a 404), carries the
+  House's sitting calendar for the year and, for each sitting day, the Daily
+  Program and Notice Paper with ParlInfo bill IDs. `tools/au_schedule.py`
+  now stores the calendar's days in `au_sitting_days` (source
+  `houselive-calendar`: 8 House days ahead, 26 to 29 October and 23 to 26
+  November) and the Daily Program and Notice Paper lines in the new
+  `au_house_business` (reader `src/au_houselive.py`); the shared agenda
+  module of #264 (`src/agendas/au.py`, `read_store`) maps both into
+  `country_agenda`, classified on their own words and by bill ID against
+  `au_bills` as well as `au_instruments` (`BILLS` may now name two tables,
+  `src/agenda.bill_rows`), so the countdown's sitting-days line reads "House
+  sitting (plenary Mon 26 ... Thu 29 Oct)" and its tables carry House
+  business on our ground. Nothing for 26 October is published yet (it appears the
+  afternoon before); measured on the 14 and 15 October sitting: 113 points,
+  79 naming a stored bill, 9 on our ground (the Human Rights Bill, the Sex
+  Discrimination Amendment (Sex-based Rights) Bill, the Children Born Alive
+  Protection Bill, the Online Safety (Digital Duty of Care) Bill). The
+  Senate has no such site (`live.senate.gov.au` does not resolve; Notice
+  Paper, Order of Business and Dynamic Red are on aph.gov.au); its days stay
+  the disallowance clocks'. The PM&C sitting calendar PDF answers by direct
+  link but marks days only by cell colour and its index page is behind an
+  Incapsula challenge: not read. data.gov.au's CKAN API is now refused by
+  its robots.txt.
+- *Amendment votes moved on another day (385)*: **partly, 62 joined**.
+  `src/amendtext_au.py` follows the debate by the Parliament's own bill IDs
+  (`<bills><bill id>`) through the earlier sections of the same chamber,
+  same bill set and stage, on that day and up to 30 sitting days before
+  (the mirror's own listing), and takes a text only when ONE remains after
+  the mover the question names (the speaker's ID: surname for a senator,
+  electorate in `au_offices` for a member) and the kind it names (a second
+  reading amendment, an amendment, never the second reading motion); a
+  "stand as printed" question needs a request naming its schedule and every
+  item. 323 stay gaps, each said precisely: 210 motions with no bill in the
+  section (orders for the production of documents, references, notices of
+  motion "No. 791 standing in the name of": their text is on the Senate's
+  Notice Paper), 71 with no candidate (amendments moved in the Federation
+  Chamber, whose proceedings are not in the mirror; guillotined items), 38
+  sections with several divisions and no mover named, 3 with two candidates.
+  Of the 62, 5 matched the taxonomy (review only), 0 passed the gate. The
+  170 sheets printed only on aph.gov.au: **not** (no other host).
+- *Registers of interests, Questions on Notice, Senate Disallowance Alert*:
+  **not**. OpenAustralia's `members/links-register-of-interests.xml` gives
+  only links to aph.gov.au (with a last-updated date per senator); no other
+  copy of the registers, the written questions or the Alert was found. The
+  Federal Register's `parliamentaryScrutiny` stays the only disallowance
+  motion route (its search grammar has `disallowed(Full|Partial)`,
+  outcomes only).
+
+**Ireland.**
+
+- *Forward schedule*: **partly**. The Dáil's order paper app
+  (`dailbusinessapi.oir.ie/api/v1/dailbusiness/items`, keyless JSON,
+  robots.txt a 404) gives about two weeks of days with `isSittingDay`,
+  each work item with the Dáil's own bill number ("Bill 92 of 26": key
+  2026/92), and the Business Committee's Thursday-evening slots about five
+  weeks ahead; its Business Committee report PDF gives the day the Dáil
+  resumes. `tools/ie_schedule.py` fills only what the detailed schedule
+  leaves empty: live, 13 days (3 sitting), 4 Thursday slots to 26 November
+  (titles only, never joined), "Dáil Éireann resumes on Tuesday, 3 November
+  2026"; the edition's Coming up gains "Further ahead". Not: the Seanad (no
+  app), the sitting calendars (the Dáil's provisional calendar on
+  data.oireachtas.ie is a colour grid with no text per day), the Government
+  Legislation Programme (gov.ie and merrionstreet.ie answer 403; no copy on
+  a host that answers), committee work programmes (none published).
+- *SIs laid*: **not** for laying (the Oireachtas Library host
+  opac.oireachtas.ie disallows it in robots.txt; the docs-laid page is a
+  CAPTCHA; no API endpoint). **Partly** for affirmative instruments: the
+  order paper's "Motion re (Referral to Joint Committee of) Proposed
+  approval by Dáil Éireann of the ... Regulations 2026" lines are a
+  'motion' step (source `orderpaper` in `src/secondary_leg_sources/ie.py`):
+  2 this week, none on our ground.
+- *Amendment votes with several amendments in a section (42 gaps)*:
+  **partly, 19 read**. The division is nested in its debate section, in
+  order, so each "Amendment put:" division takes the last amendment moved
+  ("I move amendment No. 9", "Tairgim leasú Uimh. 9", "Debate resumed on
+  amendment No. 15") that no summary disposed of, when the section's
+  nested divisions and the store's votes on it agree in number; the words
+  are the mover's, else the numbered amendment list for that bill, House
+  and stage (the API's `amendmentLists`, PDF). 23 remain: motions moved on
+  another day with no reprint, amendments to amendments put as "Amendment
+  put:", Seanad amendments, sections whose divisions do not line up.
+
+**Canada.**
+
+- *Senators' ethics declarations*: **closed (text summaries), not for
+  scans**. `src/member_registers.py` reads the Senate Ethics Officer's
+  registry list (a keyless GET its page makes) and each senator's latest
+  Public Disclosure Summary (source `ca-senate-disclosure`): 75 listed, 58
+  read, 17 scanned images not read (no OCR of a form whose family section
+  could not then be told apart), 467 items for 56 senators, 51 matched to
+  `ca_senators`. THE FAMILY RULE: Part C 3 (family members' contracts) is
+  skipped whole, Parts G to J not read, any item naming a relative dropped;
+  `family_entry` now knows French ("mon conjoint", "ma fille", "épouse"),
+  since senators file in their own language. Never archived; each PDF is
+  read once (mi_downloads). Sponsored travel forms (a "guest" field that
+  can name a third person) are not read.
+- *Scrutiny of Regulations (REGS)*: **closed**. Its minutes on parl.ca name
+  every file by SOR/SI number with the committee's decision; the Gazette
+  mirror in `src/secondary_leg_sources/ca.py` adds a 'committee' step by
+  number: 6 meetings in 45-1, 147 files, 133 registered in the mirror, 1 on
+  our ground (SOR/2021-90). Reports: one in 45-1, naming no instrument.
+- *Written-question response text*: **not**. Hansard prints only "[For text
+  of questions and responses, see Written Questions website]", the Journals
+  give the sessional paper number, and the website's response text comes
+  from a token-gated call. The House's site search covers response text
+  (`text=`) but shows only the question: not used. The emailed request
+  stands.
+
+**United States.**
+
+- *House floor days*: **closed where the Majority Leader says**.
+  `tools/us_schedule.py` reads majorityleader.gov's weekly schedule
+  (robots.txt allows /schedule/): each bill line under "MONDAY, SEPTEMBER
+  14" or "TUESDAY, SEPTEMBER 15 AND THE BALANCE OF THE WEEK" dates its
+  floor row (`us_schedule.date`, the heading kept in `day_note`); on the
+  week of 14 September, 77 of 78 rows dated. The page carries hidden stale
+  fragments, dropped. The Clerk's floor XML gives the next sitting
+  (`next-legislative-day-convenes`: 22 October, 15:00), a plenary point in
+  the shared agenda (`src/agendas/us.py`); the edition's floor rows show
+  the day ("Mon 14 Sep", "From Tue 15 Sep") where the schedule gives one,
+  else "Week of".
+- *Senate schedule without GitHub*: **partly**. senate.gov, the cloakrooms
+  and the press galleries answer 403 to the laptop and the Mini. govinfo's
+  Congressional Record (RSS, MODS, the Daily Digest granule "Next Meeting of
+  the SENATE") gives the next sitting and its program with bill numbers:
+  the issue of 15 October names 19 October (past, so not stored); only the
+  next sitting, and only once the Record is out.
+
+**Weeklies.** No new step: every route lives in a step the weeklies already
+run (`au_schedule.py`, `ie_schedule.py`, `us_schedule.py`, `member_intel.py
+ca`, `secondary_leg_step.sh ca/ie`, `amendment_text.py --cc au/ie`); the
+job comments say what each now reads, and `ca-weekly.yml`'s comment with
+it. Tests: `tests/test_gaps_anglo.py`.
+
+## Latin American gaps: alternative routes (20 October 2026, branch `gaps-latam`)
+
+Every remaining Latin American gap of the amendment-text, secondary
+legislation, roll-call and written-question rounds, re-probed for a
+legitimate route (official open data, documented or site-own APIs, bulk
+files, gazettes, other official bodies), robots.txt asked through
+src/robots_guard for every URL and redirect hop, nothing worked around.
+Chile's Proyectos de Resolución, Uruguay's IMPO decrees and Argentina's DNU
+committee are other branches' and were not touched. Measured against a
+scratch copy of the store, sha cd398c87f1c2.
+
+| Gap | Result | Built | Live (20 October 2026) |
+|---|---|---|---|
+| Ecuador: Registro Oficial | **closed** | `src/gov_doc_sources/ec.py` (the WordPress feeds of the issue categories: each post is the issue's sumario), `src/secondary_leg_sources/ec.py`, steps in `jobs/ec-weekly.sh` | 372 norms in 14 days, 3 on our ground, about 19 s, no gaps |
+| Dominican Republic: Gaceta Oficial | **closed** | `src/gov_doc_sources/do.py` (the Consultoría Jurídica's document list, each gazette's índice, its public consultations on draft regulations with closing dates), `src/secondary_leg_sources/do.py`, steps in `jobs/do-weekly.sh` | 4 gazettes, 87 acts, 9 consultations (6 open), 0 on our ground, 14 s |
+| Dominican Republic: modificaciones read aloud | **partly** | `src/amendtext_do.py` (the sitting's acta from the SIL, the vote found by its number, tallies checked) in `tools/amendment_text.py`, a step of `jobs/do-weekly.sh` | 75 candidate votes in the store (its do_divisions stop at 8 July 2025): 46 read, 29 gaps (25 whose modifications the parser did not find before the vote, 2 sessions with no acta yet, 1 tally mismatch, 1 numbering); 0 matched our ground: the texts read are corrections of wording and data. The gaps are listed for the next parser pass |
+| Panama: Gaceta Oficial | **closed** | `src/gov_doc_sources/pa.py` (the issue PDFs at their predictable address, walked from a committed ledger; the HTML pages answer an Incapsula challenge and are never requested), `src/secondary_leg_sources/pa.py`, steps in `jobs/pa-weekly.sh` | walked from 30630: 22 issues, 97 instruments, 40 probes, no gaps |
+| El Salvador: Diario Oficial | **closed, about three weeks late** | `src/gov_doc_sources/sv.py` (the site's own issue list, each issue's SUMARIO; TLS 1.3 and encrypted PDFs: the Mini's runner Python and the workflow's pypdf + cryptography), `src/secondary_leg_sources/sv.py`, steps in `jobs/sv-weekly.sh` | on the Mini: 12 issues (16 September to 1 October, the archive's newest), 112 instruments, no gaps. Not runnable from the laptop (TLS) |
+| Panama: no roll calls | **partly** (tallies, never names) | `tools/pa_tallies.py`, table `pa_tallies` (the totals each plenary acta prints, from Legispan, tied to the bill named), Latam edition votes with totals | 101 actas (September 2025 to August 2026), 281 tallies, 132 tied to a stored bill, 5 on our ground |
+| Peru: written questions | **closed** | `tools/pe_questions.py` (table `pe_questions`) and `src/pq_answers_pe.py` (the Congreso's pedidos service: requests, documents and answer PDFs), Latam edition questions with the answer's line, steps in `jobs/pe-weekly.sh` | 502 requests, 4 on our ground, all unanswered with due dates, all askers linked |
+| Bolivia: written answers (not on the list; bo_questions had the PDFs) | **closed** | `src/pq_answers_bo.py` (the Senate's answer bundles), the answer's line in the Latam edition, a step of `jobs/bo-weekly.sh` | 64 Senate questions on our ground: 49 answered and read (about 985,000 characters), 15 unanswered, none unreadable; 22 answers matched an area the question did not (review only). The bundles are OCR'd scans: some key lines are letterhead, worth a look |
+| Mexico: reservas unnumbered | **built, unmeasured** (GitHub side) | `tools/mx_reservas.py`, table `mx_reservas` (the Gaceta's Proyecto de Acta, tied to the vote by date and tally), a step of `jobs/mx-collect.sh` | the hosts time out from the UK; tested on a Wayback copy: 45 reservas tied to dip-66-119 |
+| Guatemala: enmiendas | **not closed** | none | the text is only in the diario de sesiones PDF (robots.txt `Disallow: *.pdf`, on a host that refuses the laptop); no other official copy. Request drafted below |
+| Guatemala: Diario de Centro América | **not closed** | none (no reader built blind) | refuses the laptop (Cloudflare); robots.txt unread; no other host republishes acuerdos. Needs a runner probe (Chris dispatches) |
+| Bolivia: Gaceta Oficial | **not closed** | none | the host times out on 80 and 443 from the laptop and the Mini. Request drafted below |
+| Honduras: La Gaceta in full | **not closed** | none | the sumario names instruments with no subject; the PDFs (up to 28 MB) are the only text. Phase 2 |
+| Bolivia, Honduras: roll calls | **not closed** | none | neither publishes votes, tallies or actas (Honduras' vote module is empty; Bolivia's Senate sessions total 0) |
+| Colombia: written questions | **not closed** | none | one Senate committee's answers only, with no question to attach to (docs/colombia-scope.md) |
+| Ecuador: written questions | **not closed** | none | the fiscalización service answers 401 without credentials written into the site's code (never used). Request drafted below |
+| El Salvador: written questions | **none exist** | none | no written-question record; interpelaciones are oral |
+
+**Panama's segLegis is now refused**: its robots.txt answers HTTP 500
+(17 and 20 October), so pa_bills have not moved since 11 October; the
+12 October request to bhislop@asamblea.gob.pa stands, and Legispan also
+carries bills (a later alternative).
+
+**Workflows kept in step.** Every step above is in its `jobs/<cc>-weekly.sh`,
+which the workflows run. `bo-weekly.yml` and `do-weekly.yml` now install
+pypdf, `sv-weekly.yml` pypdf and cryptography; timeouts raised for do (75),
+bo (55) and pe (70) minutes. `data/gov-docs-state/pa.json` (Panama's walk)
+is committed with data/ by both callers.
+
+### Requests drafted for Chris (Spanish; not sent)
+
+1. **Guatemala, Congreso de la República: the enmiendas.** To the Unidad de
+   Información Pública (unidadaccesolibre@congreso.gob.gt, from the
+   probe's notes; check the address on the Congreso's LAIP page).
+
+   > Asunto: Solicitud de información pública (Decreto 57-2008): enmiendas votadas en el Pleno
+   >
+   > Estimados señores de la Unidad de Información Pública:
+   >
+   > Con fundamento en la Ley de Acceso a la Información Pública (Decreto 57-2008), solicito, en formato electrónico, el texto de las enmiendas (por adición, por sustitución total o parcial y por supresión) sometidas a votación en el Pleno desde el 14 de enero de 2024, con el número de iniciativa, la fecha de la sesión y el número de la votación electrónica a que corresponde cada una.
+   >
+   > Somos CitizenGO, una organización ciudadana que da seguimiento público al trabajo legislativo. Consultamos las votaciones nominales que el Congreso publica en su sitio web, pero el texto de las enmiendas solo aparece en el Diario de Sesiones en PDF, que el archivo robots.txt del sitio excluye de la lectura automatizada, y que respetamos. Si existiera un conjunto de datos abiertos o una dirección autorizada para consultar esos documentos de forma automatizada, con un volumen moderado (unas decenas de documentos por semana), les agradeceríamos indicárnoslo o autorizarlo por escrito.
+   >
+   > Quedo a su disposición para cualquier aclaración.
+   >
+   > Atentamente,
+   > Christopher Joyce, CitizenGO
+
+2. **Bolivia, Gaceta Oficial del Estado Plurinacional.** To the Ministerio de
+   la Presidencia (minpres@presidencia.gob.bo, listed on its site).
+
+   > Asunto: Acceso a la Gaceta Oficial de Bolivia desde el exterior
+   >
+   > Estimados señores del Ministerio de la Presidencia:
+   >
+   > Somos CitizenGO, una organización ciudadana que da seguimiento público a la normativa de varios países de América Latina. Desde el 20 de octubre de 2026 no logramos conectar con gacetaoficialdebolivia.gob.bo desde fuera de Bolivia (el nombre no se resuelve en servidores DNS habituales y el servidor no responde en los puertos 80 y 443).
+   >
+   > Les agradeceríamos saber si el acceso desde el exterior está restringido y, en ese caso, si existe otra vía oficial (un listado de normas publicadas por edición, un servicio de datos abiertos o un correo de suscripción) para consultar los decretos supremos y resoluciones publicados, con una lectura semanal de volumen moderado.
+   >
+   > Muchas gracias de antemano.
+   >
+   > Atentamente,
+   > Christopher Joyce, CitizenGO
+
+3. **Ecuador, Asamblea Nacional: the fiscalización service.** To the
+   Asamblea's Coordinación General de Tecnologías / Parlamento Abierto
+   (address to confirm on asambleanacional.gob.ec; the probe found none).
+
+   > Asunto: Acceso a datos de "Solicitudes de Información Tramitadas" (fiscalizacion.asambleanacional.gob.ec)
+   >
+   > Estimados señores:
+   >
+   > Somos CitizenGO, una organización ciudadana que da seguimiento público al trabajo legislativo. Su portal "Solicitudes de Información Tramitadas" publica los pedidos de información de los asambleístas y las respuestas de las instituciones, pero su servicio de datos exige credenciales. No utilizamos credenciales que no se nos hayan otorgado expresamente.
+   >
+   > ¿Podrían indicarnos si existe un acceso público documentado (un servicio de datos abiertos o un archivo descargable) a esas solicitudes y respuestas, o bien autorizarnos por escrito un acceso de solo lectura, con un volumen moderado (una lectura semanal)?
+   >
+   > Muchas gracias.
+   >
+   > Atentamente,
+   > Christopher Joyce, CitizenGO
+
+## Europe gaps round: legitimate alternative routes (20 October 2026, branch `gaps-europe`)
+
+Each gap below was researched (official open data, documented APIs, bulk
+repositories, other official republishers), every request asked of
+robots.txt through `src/robots_guard.guard`, measured live and built or
+recorded with the reason. Nothing bypassed. Store tested against: sha
+cd398c87f1c2.
+
+| Gap | Result | Route and live count (20 October 2026) |
+|---|---|---|
+| EU committee agendas | **closed** (to the source's horizon) | eMeeting's agenda route `/emeeting/plmrep/OJ/oj` (robots.txt 404; not documented, so asked every run), every committee's meetings then their points into `eu_cmte_agenda` (src/eu_cmte_agenda.py, tools/eu_committees.py, now a guarded client): 6 meetings, 28 points across 26 committees, 0 on our ground. A meeting is listed only once its draft agenda exists (1-3 weeks ahead), which is why nothing came back after 19 October. EP Open Data has no committee agendas; www.europarl.europa.eu is behind an AWS WAF challenge |
+| EU Council agendas | **not** | consilium and its register: Cloudflare challenge (403); data.consilium: placeholder; data.europa.eu search: disallowed |
+| EU delegated acts | **closed, with a counted date for Chris to accept** | src/secondary_leg_sources/eu.py: the EP API's DEA/RPS procedures (each read once, cached in `eu_dea_seen`), the Legislative Observatory's transmission date and period for those on our ground; 117 recent procedures read, 0 on our ground. No source PRINTS the end of the objection period (the Observatory and the Register give months), so it is counted by Reg. 1182/71 and every step says so. Implementing acts have no objection period (not collected). Step added to jobs/eu-weekly.sh and its workflow |
+| DE Bundesrat plenary | **closed** | src/agendas/de.py: the calendar (to-plenum-node.html) and each sitting's Tagesordnung (/SharedDocs/TO/<n>/, numeric view), Crawl-delay 30 honoured: 20 Nov and 18 Dec 2026 in the window, Tagesordnung of 1070 due 3 Nov (404 until then: a calendar point). Tested on 1069: 61 TOPs, 59 with a BR-Drucksache. DIP has no future Bundesrat sitting |
+| BE royal decrees | **not** | Moniteur: every listing path still disallowed; the Council of State lists decrees only after publication, by matter, without titles (36 in 1-19 Oct); no route to drafts. GAPS['be'] reworded. Needs the FPS Justice permission (ask for /eli/arrete/YYYY/MM) |
+| NL consultations, draft AMvBs | **partly** | KOOP's bulk repository (robots.txt 404): the Wetgevingskalender's event files and fiches give each consultation's start and, once closed, its end (gov docs 'ic', 'wgk'; 161 fiches changed in a week); the Tweede Kamer OData prints each voorhang's term (gov docs 'vh': 79 in six months, 15 open; one on our ground, the Ontwerpregeling gender- en lhbtiq+-gelijkheid, term 4 Nov, now a dated scrutiny_deadline). Still missing: an OPEN consultation's closing date |
+| ES / PT decree clocks | **not (not exact)** | ES: the Congreso's count rests on an unpublished Mesa agreement and each date is fixed case by case (a working rule fits 52 votes but disagrees with the press by a day); PT: suspensions are not published and the request date that counts is unclear. Reasons in es.py / pt.py |
+| IT Camera motion texts | **closed** | the four "not printed" misses were misprinted numbers in the vote titles (1-000112, 9/129, 9/77): refs_of reads them right; ODGs on a Doc (177 votes with no ref) now linked; dati.camera.it SPARQL (exempt) as the fallback (607 motions, 308 resolutions, 10,486 ODGs, all with text). 8 part-vote misses remain (numbering) |
+| Oral questions | **closed** for NL, DE, AT, HR, CH | NL: VLOS verslag's vragenuur blocks, matched within the zaak's own vragenuur by its Indiener; DE: the Plenarprotokoll XML's contents block + question paragraph + DIP's number (42 of 42 in tests); AT: the Fragestunde fragment linked from the sitting page (10 of 10); HR: the card's fonogram link (a parser bug made every oral question 'none'); CH: SubjectBusiness -> Transcript (82 of 82) |
+| SK / HR scanned answers | **HR closed, SK needs jbig2dec** | On the Mini OCR read nothing: no Pillow in the venv, Tesseract's stderr not UTF-8, Leptonica refusing /tmp. src/ocr.py now reads the image streams itself: HR answer 2040411 reads on the Mini. The Národná rada's scans are JBIG2: `brew install jbig2dec` on the Mini (Chris), until then a clear gap reason. Tesseract not installed on the laptop (not installed by this round) |
+
+Waiting on Chris: accept the counted EU objection dates (or say to hide
+them); `brew install jbig2dec` on the Mini; the Moniteur permission email
+(ask for /eli/arrete/YYYY/MM). KOOP's SRU (repository.overheid.nl/sru) is
+documented but `Disallow: /`: list it only if Chris decides to.
+
+## Regional gaps re-sourced (23 October 2026, branch `tier2-regional`)
+
+Chris, 23 October 2026: "Try and source the data where we are short."
+
+- **Swiss cantons' recorded votes from OpenParlData.ch.** `tools/ch_cantons.py`
+  gains a last step (`fetch_opd_votes`, one list request a run, a quarter on
+  the first read): the votes, totals as published, of every canton with no
+  vote source of its own here (`OPD_VOTE_CANTONS`; Bern, both Basels,
+  St. Gallen and Thurgau keep their own; Aargau stays refused), into
+  `ch_canton_divisions` keyed `<canton>/v/opd-<id>`, `counts_from`
+  'OpenParlData.ch', classified on the business's own title. Live read: 484
+  votes since 23 July in nine cantons (Lucerne 128, Valais 95, Ticino 89,
+  Fribourg 61, Zürich 46, Jura 23, Uri 16, Glarus 13, Schwyz 13), 9 on our
+  ground; going back further, Obwalden, Zug, Solothurn, Schaffhausen and
+  Appenzell Ausserrhoden have votes too. Cantons with recorded votes: 5 own
+  sources + 14 through OpenParlData = 19 of 26. The Swiss edition names the
+  new cantons and prints the CC BY 4.0 source line. OpenParlData was approved
+  by Chris on 16 October for the cantons it covers except Aargau (agendas);
+  this applies the same approval to its votes: flagged for Chris.
+- **Re-probed no-route regions** (one robots.txt request each): Sardegna now
+  answers 403 (blocked); Bolzano's sitting calendar comes from the CMS's
+  delivery API (deliver.kontent.ai), whose robots.txt disallows it
+  (blocked); País Vasco, Illes Balears, Piemonte, Abruzzo, Valle d'Aosta
+  and Opolskie still time out. Azores: agenda.alra.pt omits its intermediate
+  certificate (DigiCert Global G2 TLS RSA SHA256 2020 CA1), which is why the
+  Mini failed verification on 21 October; verification is never switched
+  off (the Assembly's server config, or Chris approving the intermediate on
+  the Mini).
+- **San Juan (Argentina)**: the Cámara's orders of the day are published
+  (Joomla RSS, a convocation decree and a PDF annex, readable) two days
+  before each sitting, so the Saturday weekly never finds one ahead; left
+  as no-route with that reason.
+
+## Registers of interests: the short editions (23 October 2026, branch `tier2-registers`)
+
+Chris, 23 October 2026: "Try and source the data where we are short."
+Every edition's register cell was checked again against the code (the
+21 October audit predates #349, which added HU, HR and CL).
+
+| Edition | Before | After | Source, or why not |
+|---|---|---|---|
+| AT | blocked ("licence") | **built** | The licence (AT5) was meineabgeordneten.at's. The Parliament prints the register itself: the § 9 BezBegrBVG lists (Unv-Transparenz-G § 6: leading positions in companies, other paid activities, leading honorary positions, yearly income category) for the Nationalrat and the Bundesrat, each one page served as JSON with `?json=TRUE`; two requests a week, `src/member_registers.py fetch_at`, source `at-unvtrans`, a step of `jobs/at-weekly.sh` through `tools/member_intel.py at`. 23 Oct: 1,574 items of 181 NR members, 629 of 60 BR members |
+| EU, BE, BR, AR | partial (0 rows: weekly ran before #321) | wired | already steps of their weeklies (`tools/member_intel.py eu/be/br/ar`); rows arrive with the next Mini run |
+| HU, HR, CL | none | built (#349) | as #349 |
+| ES | none | NA until the new Cortes | dissolved 5 Oct (RD 806/2026); declarations are scanned PDFs; revisit after 23 Dec 2026 |
+| IT | none | NA | Camera: declarations are scanned images (no text layer, no OCR of declarations), the patrimonial documents on gdppdf01.camera.it (robots.txt Disallow: /); the Senate refuses us (403) |
+| PL | none | NA | Sejm: www.sejm.gov.pl Disallow: / for all but Googlebot, the Sejm API has no declarations; Senate: www.senat.gov.pl answers a Cloudflare challenge (23 Oct). The asset forms mix marital joint property in any case |
+| SK | blocked | blocked | www.nrsr.sk behind BunkerWeb; /opendata/ (asked 23 Oct) has no declarations |
+| AU | blocked | blocked | aph.gov.au 403; per-member scanned PDFs with spouse columns; OpenAustralia carries links only |
+| MX | none | blocked | both chambers' hosts refuse UK connections; the PDN declarations system (S1) has no provider for either chamber |
+| Latam (CO, PE, EC, UY, DO, PA, SV, GT, HN, BO, NI) | none | NA | CO: open data is yes/no flags with a spouse flag, declarations behind reCAPTCHA; PE, EC: CAPTCHA; UY, DO: robots 503 / WAF; the rest publish no register we may read (`src/member_registers.py`, package 8 notes) |
+
+## Source the data where we are short: questions and secondary legislation (23 October 2026, branch `tier2-pq-secleg`)
+
+Chris, 23 October 2026: "Try and source the data where we are short." The
+UK's "Written questions and government answers", "Questions and answers
+page" and "Secondary legislation with scrutiny stages" (with the edition's
+block), for every country the leaders' PRs (#386-#390: DE, US, CA, FR, NL,
+PL) did not cover. Official open data first; website pages only where
+robots.txt allows; nothing bypassed; refusals recorded as gaps. Measured on
+a scratch copy of store sha 8a50c1681d20 (the Mini's publish of 04:23Z),
+dry runs only, nothing published. "Questions (6 months)" is the questions
+page's count, country_home.question_rows over 183 days: rows / answered.
+
+| Country | Questions (6 months): before -> after | Answers: source | Secondary legislation: before -> after | Notes, NA and blocked |
+|---|---|---|---|---|
+| Scotland (Holyrood) | 124 / 103 (unchanged) | sp_items (parliament.scot) | **none -> 417 SSIs read in the year, 6 on our ground** (Hate Crime Act characteristic of sex, affirmative; trafficking; Equality Act duties), in the UK edition's devolved section | legislation.gov.uk feeds and item XML (documented open data, Crawl-delay 5). Annulment periods exclude recesses no source prints: not dated |
+| Wales (Senedd) | 49 / 40 (unchanged) | sd_items | **none -> 168 WSIs, 1 on our ground** (Online Safety Act exemptions, affirmative) | 21 answered Welsh questions have no answer text stored (a backfill for the Senedd reader, not done here) |
+| Northern Ireland | 52 / 45 (unchanged) | ni_items, ni_answers | **none -> 212 NI Statutory Rules, 3 on our ground** (baby loss certificates, miscarriage bereavement pay, the 2026 Act's commencement) | |
+| Ireland | 375 / 370 (unchanged, at parity) | ie_questions, pq_answers_ie | block **not in the edition -> wired** (0 on our ground this week: the isb, motions and orderpaper sources hold none) | Laying and annulment: www.oireachtas.ie publications are robots-disallowed, Iris Oifigiúil Disallow: / (unchanged gap) |
+| Australia | 0 (blocked) | none | block **not in the edition -> wired** (264 open for disallowance, 0 on our ground: only migration) | Questions on Notice and their answers are only on aph.gov.au (403 since 21 October 2026, #354); no other official host republishes them (ParlInfo is aph.gov.au). Blocked, not worked round |
+| EU | 11 / 11 -> **57 / 12** | eu_pqs now listed whole (unanswered too); pq_answers_eu drains its backlog weekly | block **not in the edition -> wired** (DEA/RPS: 120 read, 0 on our ground) | |
+| Hungary | 0 -> **44 / 30** | **new src/pq_answers_hu.py**: the record's events say how each was answered (offline: 25 answered, 8 unanswered, 7 withdrawn of 51); the written answers' PDFs (-0001.pdf) are read on the Mini (11 waiting; the laptop gets the CAPTCHA, a gap, never worked round) | 32 stored (Magyar Közlöny, drafts), block already in the edition | Decrees go before no parliamentary procedure: no scrutiny stage exists |
+| Slovakia | 0 -> **3 / 3** | sk_interpellations now listed; pq_answers_sk unchanged | 1 stored, block in the edition | Nariadenia go before no parliamentary procedure |
+| Spain | 0 -> **1 / 0** (the weekly's first read: 75 questions presented since 2 October, 1 on our ground) | **new weekly step** tools/es_history.py --recent 35 (the Congreso's own search, robots.txt allows, 3 s pace) | 1 stored + the RDL convalidation votes | The Government's answers are BOCG Serie D PDFs reached only through each question's record page: not read (a gap) |
+| Italy | 0 (collector built 21 October, first Mini run pending) | pq_answers_it ready | 7 atti del Governo with opinion deadlines | Senato SPARQL refused on 21 October (its own gate) |
+| Austria | 35 / 35 (at parity) | pq_answers_at | drafts only | Made Verordnungen: RIS is Disallow: / and WAF-challenged (unchanged) |
+| Switzerland | 19 / 19 (at parity) | pq_answers_ch | AS acts, Vernehmlassung (0 on our ground) | Ordinances go before no parliamentary procedure |
+| Belgium | 1 / 0 (backfill draining) | pq_answers_be | **gap unchanged**: the Moniteur's listings are robots-disallowed, belgiquelex 403 | Royal decrees: no parliamentary scrutiny except confirmation laws, not on our ground in be_dossiers |
+| Portugal | 6 / 0 (backfill draining) | pq_answers_pt | 2 stored + apreciações parlamentares (the scrutiny route) | |
+| Croatia | 0 (e-Doc walk finds none on our ground) | pq_answers_hr | 1 stored | Uredbe go before no parliamentary procedure |
+| Brazil | 7 / 0 | pq_answers_br | 1 stored | DOU is Disallow: / (unchanged) |
+| Argentina | 0 (Senate pedidos, first Mini run pending) | Senate only (AR4: hcdn via the Mini's monitor) | DNU and Bicameral dictámenes, block in the edition | **The Jefe de Gabinete's Informes al Congreso** (written answers to both Houses, Const. art. 101) are PDFs on www.argentina.gob.ar, whose robots.txt says `Disallow: /*.pdf$` (asked 23 October 2026): blocked |
+| Mexico | 0 | none | 1 stored | Gaceta preguntas on gaceta.diputados.gob.mx refuse UK addresses; senado.gob.mx 403; a runner probe is needed first (no dispatch from a session): blocked |
+| Chile | 0 | none | gov docs mirror, no procedure (the Contraloría's toma de razón is not parliamentary) | The Cámara's oficios de fiscalización are on www.camara.cl (Cloudflare 403; access asked by Chris); opendata.camara.cl has no oficios service: blocked |
+| Colombia | 0 | none | 5 drafts stored | No general route (probed 20 October): Comisión Quinta answer files only, no question or asker; NA in practice |
+| Ecuador | 0 | none | 2 stored; the Asamblea does not review decrees | fiscalizacion.asambleanacional.gob.ec answers 401 (credentials in its code are never used): blocked, permission needed |
+| Peru | 4 / 0 -> **4 / 4** | the request's own "ATENDIDO" mark; pq_answers_pe | 1 stored | |
+| Uruguay | 23 / 0 -> **23 / 12** (63 on our ground in all: 51 CONTESTADO) | **new src/pq_answers_uy.py**: the answer PDF the Cámara's open data links (documentos.diputados.gub.uy, robots.txt 404): 4 read in the dry run (dates from the reply's own "Montevideo, 18 de agosto de 2026"), 6 answered with no PDF linked, 12 unanswered, 41 more for the Mini's weekly | IMPO decrees (none on our ground) | |
+| Bolivia | 13 / 12 (unchanged, at parity for the Senate) | pq_answers_bo; the Senate's answer date now also marks a request answered | **gap unchanged**: the Gaceta Oficial does not answer | |
+| Guatemala, Honduras, El Salvador, Dominican Republic, Panama | 0 | none | GT, HN gaps unchanged (DCA Cloudflare; La Gaceta subjects only in PDFs); SV, DO, PA gov docs mirror, no procedure | **NA**: no written-question procedure with published answers. SV: correspondence piezas are initiatives (scope doc). DO: requests for information are Cámara resolutions, already in do_bills as initiatives (42 since 2025, none on our ground), and no answer is published. GT, HN, PA: interpelaciones and citaciones are oral, in plenary (already in the votes and agenda records) |
+
+What changed, by file:
+- `src/secondary_leg_sources/_lgu.py`, `sp.py`, `sd.py`, `ni.py`: the devolved instruments; steps made, laid (the body named), approved (undated: affirmative), registered, in force. Run by `bash tools/secondary_leg_step.sh <cc>` in `jobs/{sp,sd,ni}-weekly.sh` and their workflows; shown in the UK edition's "Scotland, Wales and Northern Ireland" section (`run_weekly.devolved_from_store`, `src/digest.render_devolved`).
+- `tools/ie_monitor.py`, `au_monitor.py`, `eu_monitor.py`: `secondary_leg_blocks` into the countdown edition (as US and CA).
+- `src/country_home.own_questions`: Hungary's papers (K, I, A), Slovakia's interpellations, the EU's written questions and Spain's questions on the questions page and the home's "What ministers were asked"; `LATAM_ANSWERED`: Uruguay's, Peru's and Bolivia's own answered marks.
+- `src/pq_answers_hu.py` (run by `tools/chamber_step.sh hu`), `src/pq_answers_uy.py` (a step of `jobs/uy-weekly.sh`).
+- `tools/es_history.py --recent`, a step of `jobs/es-weekly.sh`.
+
+Live requests this round (robots.txt included): legislation.gov.uk 17,
+www.congreso.es about 11, documentos.diputados.gub.uy 7, www.argentina.gob.ar 3,
+www.camara.cl 1. All under 20 a host.
+
+## Cross-party groups, tier 2 (23 October 2026, branch `tier2-groups`)
+
+Chris, 23 October 2026: "Try and source the data where we are short." The
+UK-parity audit of 21 October listed 18 editions short on cross-party groups
+(the APPG equivalent); package 8 (#349, 22 October) had since built CH, PL,
+AT, HR, the EP's intergroups, the Dutch contactgroepen and Ecuador. This
+round re-asked every remaining source and built the three that answer, as
+sources beside each country's committee seats (src/member_intel.py; the
+existing weeklies' `tools/member_intel.py <cc>` step, no job change; a
+refusal is a `[gap]` line and leaves last run's rows):
+
+| cc | Source | Rows (live, 23 Oct, laptop scratch store) |
+|---|---|---|
+| ar | the Senate's Grupos Parlamentarios de Amistad, DPP 42/26 (www.senado.gob.ar/micrositios/RInternacionalesGrupos, `ar-senado-grupos-amistad`): every member, Presidencia and Vicepresidencia | 420 seats in 32 groups, 418 matched to ar_members |
+| it | the Italian IPU group's Sezioni bilaterali di amicizia, presidents only (internazionale.camera.it, the PDF of 16 January 2025, `it-uip-sezioni`) | 85 sections, 79 presidents matched (deputies and senators) |
+| be | the Belgian IPU group's 74 bilateral sections, president and vice-president (ipu.senate.be, `be-ipu-sections`) | 126 officers of 66 sections (8 vacant), 65 Chamber members matched; senators by printed name |
+
+No on-our-ground flags proposed: every group is a bilateral or regional
+friendship group (none named for the Holy See).
+
+Still not built, with the reason (module notes in src/member_intel.py):
+IE (the Oireachtas publishes no list or membership of its friendship
+groups); AU (aph.gov.au 403, no other publisher); ES (Cortes dissolved;
+revisit after 23 December 2026); HU (no W-API service; parlament.hu behind a
+CAPTCHA, memberships behind an undocumented widget POST: ask the OGYH to add
+the baráti csoportok to the W-API); MX (hosts refuse the UK); CL (camara.cl
+Cloudflare; the Senate publishes no list); PE (2026-2031 ligas still being
+re-formed; www3.congreso.gob.pe disallowed as the guard reads it); CO, BO,
+DO, HN, PA, SV (no list); UY, GT (403); Argentina's Cámara (hcdn, AR4).
+CA's associations stay on their last rows (parl.ca refused since 21 October:
+never ourcommons.ca/parl.ca).

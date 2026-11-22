@@ -1,19 +1,8 @@
 name: NI Assembly weekly
 on:
-  schedule:
-    # Saturday 06:00 UTC, retry 14:00. The Assembly sits Monday and Tuesday,
-    # so by Saturday the week's divisions and Hansard components are
-    # published, and the slot is clear of the Sunday pull (01:00-15:00 Sun),
-    # the Monday publish (02:00-07:00 Mon) and the monthly UPR (3rd, 06:00).
-    #
-    # Deliberately SIMPLER than sunday-pull.yml, and why is worth recording:
-    # no DST guard pair, because this is a pull with no publish attached and
-    # nobody's morning depends on the London hour; no secrets file, because
-    # every NI endpoint is keyless and the filter is regex, not triage; no
-    # last-chance Monday slot, because a stale NI store costs a week of
-    # watching-brief freshness, not a missed edition.
-    - cron: "0 6 * * 6"
-    - cron: "0 14 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh ni-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:
@@ -104,6 +93,9 @@ jobs:
       # the right thing to act on.
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -121,7 +113,10 @@ jobs:
         # One tar per day folder, only the folders whose content moved.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Pull questions, motions, diary and the forward Order Paper
         run: python3 tools/ni_pull.py | tee /tmp/ni-pull.log
       - name: Harvest divisions, member votes and Hansard
@@ -140,6 +135,11 @@ jobs:
         # committees exist". It is NOT committee scrutiny: NI committee
         # transcripts are not in the Open Data API at all.
         run: python3 tools/ni_committees.py | tee /tmp/ni-committees.log
+      - name: Plenary speeches on our ground (the last 60 days)
+        if: always()
+        # 13 November 2026: the store held no Assembly speech; until then
+        # tools/ni_speeches.py ran only as a history-backfill plan.
+        run: python3 tools/ni_speeches.py --since-days 60 --budget-seconds 600 | tee /tmp/ni-speeches.log
       - name: Pull open NI Executive consultations
         if: always()
         run: python3 tools/dg_consultations.py --nation ni | tee /tmp/ni-consultations.log
@@ -158,14 +158,18 @@ jobs:
         # not published state. Offline, no API calls; a sheet that places
         # nobody is deleted and the run says so.
         run: python3 tools/devolved_5ca.py --nation ni | tee /tmp/ni-5ca.log
-      - name: Rebuild the MLA votes page with each member's record
+      - name: Rebuild the Assembly's vote page on the shared template
         if: always()
-        # Member profiles on our ground (Christopher, 2026-10-09: parity
-        # with Westminster): divisions with the signed 5CA reading, questions,
-        # motions, speeches and 5CA placement per area, offline from the store
-        # this run just refreshed (src/devolved_intel.py). Deployed with the
-        # partner site; committed below so the deploy finds it.
-        run: python3 tools/make_devolved_votes.py --nation ni | tee /tmp/ni-profiles.log
+        # ni-votes.html (src/uk_vote_pages.py), offline from the store this run
+        # just refreshed; the old mla-votes.html is gone (23 October 2026: Chris, 'Remove the partner vote trackers').
+        # Deployed with the partner site; committed below so the deploy finds it.
+        run: python3 tools/make_country_votes.py --country ni | tee /tmp/ni-profiles.log
+      - name: Secondary legislation (NISR on legislation.gov.uk)
+        # 23 October 2026 (Chris, "source the data where we are short"): the
+        # Northern Ireland Statutory Rules on our ground, with their making, laying and coming
+        # into force (src/secondary_leg_sources/ni.py). Never fatal.
+        if: always()
+        run: bash tools/secondary_leg_step.sh ni | tee /tmp/ni-secleg.log
       - name: Health summary
         # The tools print their gaps and then exit 0, so a PARTIAL refresh is
         # a green tick with the detail buried in the log. Lifting the gap lines
@@ -230,7 +234,7 @@ jobs:
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ partner_site/mla-votes.html docs/mla-votes.html
+          git add data/ partner_site/ni-votes.html
           git diff --cached --quiet || git commit -m "NI weekly: $(date -u +%Y-%m-%dT%H:%M)Z"
           # The sidecar MUST land: the store was already published above,
           # so a failed push leaves the release ahead of the repo -- the

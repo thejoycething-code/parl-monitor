@@ -7,7 +7,12 @@ sources read on 12 October 2026: four rows of Lombardia's "CRL - Elenco PDL"
 rows of Campania's list of proposte di legge and of the Marche council's
 PdL index (Latin-1 bytes, as served). The legislature-XI row in
 campania_p1.html is a copy of the XII row above it with its legislature and
-id changed, to test the stop. No network.
+id changed, to test the stop. Lazio's (lazio_*.json, atticrl.regione.lazio.it)
+and Toscana's (toscana_*.json, Iter legis) are rows read on 28 October 2026:
+Lazio's as served (the repetitive proponent arrays emptied), Toscana's
+slimmed by tos_slim, except toscana_pdl_raw.json, one record as served with
+every contact value, tax code and staff account replaced by "[redacted]".
+No network.
 """
 
 import json
@@ -45,6 +50,10 @@ class FakeClient:
     def __init__(self, pages):
         self.pages = pages
         self.urls = []
+        self.archived = {}
+
+    def archive(self, raw, feed, slug):
+        self.archived[slug] = raw
 
     def _get(self, url):
         if url.endswith("/robots.txt"):
@@ -200,6 +209,181 @@ class MarcheTests(unittest.TestCase):
         self.assertEqual(client.urls, [R.MAR_LIST])
 
 
+def lazio(name, endpoint):
+    return R.parse_lazio(json.loads(fixture(name)), endpoint, 5, "XII")
+
+
+class LazioTests(unittest.TestCase):
+    def test_two_kinds_in_the_proposte_list(self):
+        acts = by_key(lazio("lazio_proposte.json", "propostedilegge"))
+        self.assertEqual(sorted(acts), ["laz/XII/pdc-66", "laz/XII/pl-296", "laz/XII/pl-303",
+                                        "laz/XII/pl-304"])
+        a = acts["laz/XII/pl-304"]
+        self.assertEqual(a["label"], "Proposta di legge regionale n. 304/XII")
+        self.assertEqual(a["presented"], "2026-10-02")
+        self.assertEqual(a["status"], "In corso")
+        self.assertIsNone(a["status_date"])
+        self.assertEqual(a["initiative"], "GIUNTA REGIONALE")
+        # The act's own PDF, its spaces encoded.
+        self.assertEqual(a["url"], "https://atticrl.regione.lazio.it/uploads/atticrl/12/"
+                                   "proposta_di_legge/testoproposto/14202_14205_PL%20304.pdf")
+        self.assertEqual(acts["laz/XII/pdc-66"]["label"],
+                         "Proposta di deliberazione consiliare n. 66/XII")
+
+    def test_a_concluded_bill_is_dated_by_its_outcome(self):
+        a = by_key(lazio("lazio_proposte.json", "propostedilegge"))["laz/XII/pl-303"]
+        self.assertEqual(a["status"], "Concluso; approvata")
+        self.assertEqual(a["status_date"], "2026-10-21")
+
+    def test_an_enacted_bill_carries_its_law(self):
+        a = by_key(lazio("lazio_proposte.json", "propostedilegge"))["laz/XII/pl-296"]
+        self.assertEqual(a["law"], "l.r. 18/2026")
+        self.assertEqual(a["status"], "Concluso; approvata; l.r. 18/2026")
+        self.assertEqual(a["status_date"], "2026-07-29")
+
+    def test_motions_name_the_first_signatory(self):
+        acts = by_key(lazio("lazio_mozioni.json", "mozionis"))
+        a = acts["laz/XII/moz-407"]
+        self.assertEqual(a["label"], "Mozione n. 407/XII")
+        self.assertEqual(a["initiative"], "SABATINI DANIELE and 5 other(s)")
+        self.assertEqual(a["url"], "https://atticrl.regione.lazio.it/legislatura/5/mozioni")
+        self.assertIn("laz/XII/moz-402", acts)
+
+    def test_a_linked_order_of_the_day_names_its_bill(self):
+        a = lazio("lazio_odggr.json", "odg-grs")[0]
+        self.assertEqual(a["key"], "laz/XII/odggr-367")
+        self.assertTrue(a["subject"].startswith("on proposta n. 245: DISCIPLINA DEI SERVIZI"))
+        self.assertEqual(a["status_date"], "2026-06-24")
+
+    def test_orders_of_the_day(self):
+        acts = by_key(lazio("lazio_odgs.json", "odgs"))
+        self.assertEqual(acts["laz/XII/odg-11"]["status"], "Concluso; approvata")
+        self.assertEqual(acts["laz/XII/odg-10"]["initiative"], "IANNARELLI MARIA CHIARA")
+
+    def test_an_unpublished_record_is_dropped(self):
+        rows = json.loads(fixture("lazio_mozioni.json"))
+        rows[0]["statoAtto"] = {"id": 2, "stato": "BOZZA"}
+        self.assertEqual(len(R.parse_lazio(rows, "mozionis", 5, "XII")), 1)
+
+    def test_each_list_is_read_to_its_count(self):
+        leg = R.LAZ_CURRENT
+        pages = [(leg, fixture("lazio_legislatura.json"))]
+        bodies = {"propostedilegge": fixture("lazio_proposte.json"),
+                  "mozionis": fixture("lazio_mozioni.json"), "risoluzionis": "[]",
+                  "odgs": fixture("lazio_odgs.json"), "odg-grs": fixture("lazio_odggr.json")}
+        for endpoint, body in bodies.items():
+            n = len(json.loads(body))
+            pages.append((R.laz_list_url(endpoint, 5), str(n)))
+            pages.append((R.laz_list_url(endpoint, 5, 0), body))
+        client = FakeClient(pages)
+        acts, gaps = R.fetch_lazio(client)
+        self.assertEqual((len(acts), gaps), (9, 0))
+        # risoluzioni counted 0: its list is never asked for.
+        self.assertNotIn(R.laz_list_url("risoluzionis", 5, 0), client.urls)
+        self.assertEqual(len(client.urls), 1 + 5 + 4)
+
+    def test_a_count_larger_than_a_page_reads_the_next(self):
+        pages = [(R.LAZ_CURRENT, fixture("lazio_legislatura.json"))]
+        for endpoint, _, _, _ in R.LAZ_LISTS:
+            pages.append((R.laz_list_url(endpoint, 5), "0"))
+        pages[1] = (R.laz_list_url("propostedilegge", 5), "5")
+        pages += [(R.laz_list_url("propostedilegge", 5, 0), fixture("lazio_proposte.json")),
+                  (R.laz_list_url("propostedilegge", 5, 1), "[]")]
+        client = FakeClient(pages)
+        acts, _ = R.fetch_lazio(client)
+        self.assertEqual(len(acts), 4)
+        self.assertIn(R.laz_list_url("propostedilegge", 5, 1), client.urls)
+
+    def test_the_urls(self):
+        self.assertEqual(R.laz_list_url("mozionis", 5, 0),
+                         "https://atticrl.regione.lazio.it/api/public/mozionis?"
+                         "legislaturaId.in=5&page=0&size=100&sort=id,desc")
+        self.assertEqual(R.laz_list_url("mozionis", 5),
+                         "https://atticrl.regione.lazio.it/api/public/mozionis/count?"
+                         "legislaturaId.in=5")
+
+
+def toscana(name):
+    return by_key(R.parse_toscana(json.loads(fixture(name))))
+
+
+class ToscanaTests(unittest.TestCase):
+    def test_a_bill(self):
+        a = toscana("toscana_pdl.json")["tos/XII/pdl-55"]
+        self.assertEqual(a["label"], "Proposta di legge n. 55/XII")
+        self.assertTrue(a["title"].startswith("Disposizioni organizzative sulle procedure di gara"))
+        self.assertEqual(a["presented"], "2026-10-21")
+        self.assertEqual((a["status"], a["status_date"]), ("Commissione", "2026-10-22"))
+        self.assertEqual(a["initiative"], "Giunta regionale")
+        self.assertEqual(a["url"], "https://iterlegis.consiglio.regione.toscana.it/#/atto/"
+                                   "6ad89fe1089b3fcd7cbdafb2")
+
+    def test_an_enacted_bill(self):
+        a = toscana("toscana_pdl.json")["tos/XII/pdl-48"]
+        self.assertEqual(a["law"], "l.r. 23/2026")
+        self.assertEqual(a["status"], "Approvato; l.r. 23/2026")
+
+    def test_councillors_with_their_group(self):
+        a = toscana("toscana_pdl.json")["tos/XII/pdl-45"]
+        self.assertIn("educazione sessuo-affettiva", a["title"])
+        self.assertRegex(a["initiative"], r"^\S.* \([A-Z0-9]+\)( and \d+ other\(s\))?$")
+
+    def test_a_motion_and_its_label(self):
+        acts = toscana("toscana_mozione.json")
+        a = acts["tos/XII/mozione-243"]
+        self.assertEqual(a["label"], "Mozione n. 243/XII")
+        self.assertTrue(a["title"].startswith('Istituzione della "Culla per la Vita"'))
+        self.assertEqual(a["status"], "Presentato")
+
+    def test_orders_of_the_day_and_resolutions(self):
+        self.assertIn("tos/XII/odg-770", toscana("toscana_odg.json"))
+        a = toscana("toscana_pdris.json")["tos/XII/pdris-23"]
+        self.assertEqual(a["label"], "Proposta di risoluzione n. 23/XII")
+        self.assertEqual((a["status"], a["status_date"]), ("Respinto", "2026-10-08"))
+
+    def test_the_slim_copy_keeps_no_contact_data(self):
+        raw = json.loads(fixture("toscana_pdl_raw.json"))
+        slim = R.tos_slim(raw[0])
+        flat = json.dumps(slim)
+        for field in ("email", "codiceFiscale", "telefono", "cellulare", "utenteStato",
+                      "utenteModifica", "recapiti", "redacted"):
+            self.assertNotIn(field, flat)
+        self.assertEqual(slim["proponenti"][0], {"name": "GIANI Eugenio",
+                                                 "role": "Presidente Giunta Regionale Toscana XII",
+                                                 "group": "PD", "person": True})
+        # Slimming twice changes nothing (the client may serve the archive back).
+        self.assertEqual(R.tos_slim(slim), slim)
+        # The served record and its slim copy parse alike.
+        self.assertEqual(R.parse_toscana(raw), R.parse_toscana([slim]))
+
+    def test_each_type_is_paged_and_only_the_slim_copy_archived(self):
+        raw = fixture("toscana_pdl_raw.json")
+        pages = [(R.tos_url(kind, 0), raw if kind == "PDL" else "[]") for kind in R.TOS_KINDS]
+        client = FakeClient(pages)
+        acts, gaps = R.fetch_toscana(client)
+        self.assertEqual((len(acts), gaps), (1, 0))
+        self.assertEqual(len(client.urls), len(R.TOS_KINDS))
+        archived = client.archived["toscana-pdl-p0"].decode("utf-8")
+        self.assertNotIn("redacted", archived)
+        self.assertIn("GIANI Eugenio", archived)
+
+    def test_a_full_page_reads_the_next(self):
+        rows = json.loads(fixture("toscana_pdl.json"))
+        full = json.dumps((rows * R.TOS_PAGE)[:R.TOS_PAGE])
+        pages = [(R.tos_url(kind, 0), "[]") for kind in R.TOS_KINDS]
+        pages[0] = (R.tos_url("PDL", 0), full)
+        pages.append((R.tos_url("PDL", 1), json.dumps(rows[:1])))
+        client = FakeClient(pages)
+        acts, _ = R.fetch_toscana(client)
+        self.assertEqual(len(acts), R.TOS_PAGE + 1)
+        self.assertIn(R.tos_url("PDL", 1), client.urls)
+
+    def test_the_url_names_the_legislature(self):
+        self.assertEqual(R.tos_url("PDL", 0),
+                         "https://iterlegis.consiglio.regione.toscana.it/api/public/attos?"
+                         "page=0&size=100&sort=id,desc&type=PDL&legislaturaSearch=12")
+
+
 def store():
     conn = sqlite3.connect(":memory:")
     it_store.ensure_schema(conn)
@@ -226,6 +410,26 @@ class StoreTests(unittest.TestCase):
         row = conn.execute("SELECT areas FROM it_reg_acts WHERE title LIKE "
                            "'%suicidio medicalmente assistito%'").fetchone()
         self.assertIn(2, json.loads(row[0]))
+
+    def test_lazio_and_toscana_on_our_ground(self):
+        conn = store()
+        R.store_all(conn, lazio("lazio_odgs.json", "odgs"), self.tax, self.wl, "2026-10-28")
+        R.store_all(conn, R.parse_toscana(json.loads(fixture("toscana_pdl.json"))), self.tax,
+                    self.wl, "2026-10-28")
+        areas = dict(conn.execute("SELECT act_key, areas FROM it_reg_acts").fetchall())
+        self.assertIn(12, json.loads(areas["laz/XII/odg-10"]))      # pedopornografia
+        self.assertIn(6, json.loads(areas["tos/XII/pdl-45"]))       # educazione sessuo-affettiva
+        self.assertNotIn(6, json.loads(areas["tos/XII/pdl-55"]))
+
+    def test_a_dated_outcome_is_a_stage_move(self):
+        conn = store()
+        acts = lazio("lazio_proposte.json", "propostedilegge")
+        R.store_all(conn, acts, self.tax, self.wl, "2026-10-05")
+        a = by_key(acts)["laz/XII/pl-304"]
+        a["status"], a["status_date"] = "Concluso; approvata", "2026-10-27"
+        self.assertEqual(R.store_all(conn, acts, self.tax, self.wl, "2026-10-28")[3], 1)
+        self.assertEqual(conn.execute("SELECT status_date, status_seen FROM it_reg_acts WHERE "
+                                      "act_key='laz/XII/pl-304'").fetchone(), ("2026-10-27", 0))
 
     def test_the_first_sighting_is_never_a_change(self):
         conn = store()
@@ -357,6 +561,20 @@ class RobotsAtRunTime(unittest.TestCase):
         self.assertEqual(serving.robots_asked, ["www.cr.campania.it"])
 
 
+class HomePageClosedTests(unittest.TestCase):
+    """src/country_home's regional table drops finished acts, never live ones."""
+
+    def test_finished_italian_statuses(self):
+        from src import country_home as ch
+        for st in ("Concluso; approvata", "Approvato; l.r. 23/2026", "Respinto", "Ritirato",
+                   "Decaduto", "Approvato; Aula: approvato"):
+            self.assertTrue(ch._CLOSED.search(st), st)
+        # Lombardia: approved in committee only, still in passage.
+        for st in ("Preso in carico da Commissioni; commissione: approvato", "In corso",
+                   "Commissione", "Aula"):
+            self.assertFalse(ch._CLOSED.search(st), st)
+
+
 class SchemaTests(unittest.TestCase):
     def test_declared_and_created(self):
         self.assertIn("it_reg_acts", db.TABLES)
@@ -450,7 +668,7 @@ class EditionTests(unittest.TestCase):
 
     def test_coverage_names_the_councils(self):
         line = next(c for c in it_ed.COUNTRY.coverage if "IT3" in c)
-        for name in ("Lombardia", "Campania", "Marche", "Trento"):
+        for name in ("Lombardia", "Lazio", "Campania", "Toscana", "Marche", "Trento"):
             self.assertIn(name, line)
 
 

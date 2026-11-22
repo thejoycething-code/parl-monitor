@@ -615,16 +615,78 @@ def pull_members(conn, client, today, log=print):
     return len(deputies), len(senators), senators, gaps
 
 
+# THE BCN'S OPEN DATA (15 November 2026). www.senado.cl answers the Mini (and
+# GitHub's runners) 403 since 22 October, and senadores_vigentes still lists
+# the 31 from before the March 2026 renewal. The Biblioteca del Congreso
+# Nacional's linked data names every sitting senator, with the Senate's own
+# id (bio:idSenado, the listing's PARLID) and the name parts the Senate's
+# votes are resolved by: a Senate appointment (cargo/2) not ended by the
+# day asked. Measured from the Mini on 15 November 2026: 50 rows. One
+# request; datos.bcn.cl's robots.txt allows every agent, 10 s crawl delay.
+# Party is left to the store (and the BCN's dated spells,
+# tools/cl_senate_parties.py): its labels are not the listing's.
+BCN_SPARQL = "https://datos.bcn.cl/sparql?query={0}&format=json"
+BCN_SENATORS = """PREFIX bio: <http://datos.bcn.cl/ontologies/bcn-biographies#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?sen ?name ?given ?s1 ?s2 ?start ?end WHERE {
+  ?per bio:idSenado ?sen ; rdfs:label ?name ; bio:hasParliamentaryAppointment ?a .
+  OPTIONAL { ?per foaf:givenName ?given }
+  OPTIONAL { ?per bio:surnameOfFather ?s1 }
+  OPTIONAL { ?per bio:surnameOfMother ?s2 }
+  ?a bio:hasPosition <http://datos.bcn.cl/recurso/cl/cargo/2> ;
+     bio:hasBeginning/bio:originalDate ?start .
+  OPTIONAL { ?a bio:hasEnd/bio:originalDate ?end }
+  FILTER(STR(?start) <= "%(day)s" && (!BOUND(?end) || STR(?end) >= "%(day)s"))
+} ORDER BY ?name"""
+
+
+def parse_bcn_senators(doc):
+    """The BCN's SPARQL JSON -> [senator dict] as parse_senators_page's, or
+    None when it is not a SPARQL result."""
+    if not isinstance(doc, dict) or "results" not in doc:
+        return None
+    out, seen = [], set()
+    for b in (doc.get("results") or {}).get("bindings") or []:
+        def v(k):
+            return squash((b.get(k) or {}).get("value") or "")
+        pid = v("sen")
+        if not pid or pid in seen:
+            continue
+        seen.add(pid)
+        given, s1, s2 = v("given"), v("s1"), v("s2")
+        name = " ".join(x for x in (given, s1, s2) if x) or v("name")
+        out.append({"member_key": "S-{0}".format(pid), "source_id": pid, "name": name,
+                    "given": given, "surname1": s1, "surname2": s2,
+                    "party": None, "region": None, "district": None, "sex": None})
+    return out
+
+
+def fetch_bcn_senators(client, today):
+    query = BCN_SENATORS % {"day": today}
+    text = client.get_text(BCN_SPARQL.format(quote(query)), FEED, "bcn-senators")
+    return parse_bcn_senators(json.loads(text))
+
+
 def fetch_senators(conn, client, today, log=print):
-    """The 50 senators from the senado.cl listing; the stale service if not.
-    Returns (senators, gaps)."""
+    """The 50 senators from the senado.cl listing; the BCN's open data if not;
+    the stale service last. Returns (senators, gaps)."""
     gaps = 0
     senators = None
     try:
         senators = parse_senators_page(client.get_text(SENATORS_PAGE, FEED, "senators-page"))
     except FetchError as exc:
-        log("  senators page unavailable ({0}); falling back to senadores_vigentes".format(
+        log("  senators page unavailable ({0}); asking the BCN's open data".format(
             str(exc)[:60]))
+    if not senators:
+        try:
+            senators = fetch_bcn_senators(client, today)
+        except (FetchError, ValueError) as exc:
+            log("  BCN senators unavailable ({0}); falling back to senadores_vigentes".format(
+                str(exc)[:60]))
+            senators = None
+        if senators:
+            log("  senators: {0} from the BCN's open data (datos.bcn.cl)".format(len(senators)))
     if not senators:
         try:
             senators = parse_senadores_vigentes(
@@ -685,11 +747,14 @@ def pull_camara(conn, client, tax, today, since=PERIOD_START, log=print, limit=N
                                                      "votaciones-{0}".format(year)))
         except FetchError as exc:
             _gap(conn, today, "Cámara votes {0}: {1}".format(year, exc))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] Cámara votes {0}: {1}".format(year, str(exc)[:70]))
             gaps += 1
             continue
         if votes is None:
             _gap(conn, today, "Cámara votes {0}: not a vote list".format(year))
+            conn.commit()
             gaps += 1
             continue
         new = sorted((v for v in votes if (v["date"] or "") >= since and v["id"] is not None
@@ -714,6 +779,7 @@ def pull_camara(conn, client, tax, today, since=PERIOD_START, log=print, limit=N
                     bills[b] = None
                 if bills[b]:
                     store_bill(conn, tax, bills[b], today)
+                conn.commit()
             try:
                 d = parse_vote_detail(client.get_bytes(VOTE_DETAIL.format(v["id"]), FEED,
                                                        "vote-{0}".format(v["id"]),
@@ -721,11 +787,13 @@ def pull_camara(conn, client, tax, today, since=PERIOD_START, log=print, limit=N
             except FetchError as exc:
                 # Stop the year rather than skip: the next run resumes here.
                 _gap(conn, today, "Cámara vote {0}: {1}".format(v["id"], exc))
+                conn.commit()
                 log("  [gap] Cámara vote {0}: {1}".format(v["id"], str(exc)[:70]))
                 gaps += 1
                 break
             if d is None:
                 _gap(conn, today, "Cámara vote {0}: not a vote".format(v["id"]))
+                conn.commit()
                 gaps += 1
                 continue
             text, stage, _vt = (bills.get(b) or {}).get("votes", {}).get(v["id"], (None, None, None))

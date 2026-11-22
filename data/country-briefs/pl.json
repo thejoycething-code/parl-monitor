@@ -1,4 +1,26 @@
 {
+ "pl-informacja-na-temat-roli-kultury-mediow-i-edukac-kom-ksp-162": {
+  "changelog": [
+   "2026-11-01 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e8deae23b0336a88d5e982fa27bbef1e4eb64bc894638f8990ba0b57cc3c0a02",
+  "generated": "2026-11-01",
+  "key": "kom-KSP-162",
+  "ready": false,
+  "sha": "8380fa596e7893eb3f9d904aea5ef656f20b25a81d7d14a43d8fa70977d3a8d2",
+  "title": "Informacja na temat roli kultury, mediów i edukacji kulturalnej w przeciwdziałaniu mowie nienawiści oraz budowaniu odpowiedzialnej debaty publicznej"
+ },
+ "pl-poselski-projekt-ustawy-o-zmianie-niektorych-ust-10-3367": {
+  "changelog": [
+   "2026-11-22 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d3ce30931767ddfbd9ada89f7aae6c84318c9097876e7d2b1de77f07adb3416e",
+  "generated": "2026-11-22",
+  "key": "10/3367",
+  "ready": false,
+  "sha": "f0c559391b0f26408cc6948a53abed1366620cf578868990f0c0f145c43eccdd",
+  "title": "Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego"
+ },
  "pl-poselski-projekt-ustawy-o-zmianie-ustawy-kodeks-10-611": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
@@ -13,37 +35,57 @@
  },
  "pl-rozpatrzenie-i-zaopiniowanie-dla-komisji-finanso-kom-str-143": {
   "changelog": [
-   "2026-10-18 tools/country_briefs.py drafted every cell"
+   "2026-10-18 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "063e4c055377e7a09407c6dde30d418914f4fe779992abc1e4741a2254916cf0",
+  "content": "a48db1875cd5fe92f8cddc73fe6a976d2b8bfff83b3fb26b7eefc576fa733382",
   "generated": "2026-10-18",
   "key": "kom-STR-143",
   "ready": false,
-  "sha": "6e1ad22c63c7c34c0982cebdc2a3a25c6f216c4289f5f0cebf9e5d660868dd6a",
+  "sha": "00c46d01c664866fdf64cacdb9950fad76add0e08ebc9ac64b67bf0ad3178a60",
   "title": "Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:"
+ },
+ "pl-rozpatrzenie-poselskiego-projektu-ustawy-o-zmian-kom-nkk01s-27": {
+  "changelog": [
+   "2026-11-01 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "99e6d5c993f5b40a35c514e18c650375e1b76312d37f17f205eeab9dfb9b1f04",
+  "generated": "2026-11-01",
+  "key": "kom-NKK01S-27",
+  "ready": false,
+  "sha": "fc816d55bf845c5f93fb70df43938b609bbffbdcb8880f6fd395d3a8865e311c",
+  "title": "Rozpatrzenie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 2210) - kontynuacja."
  },
  "pl-rzadowy-projekt-ustawy-o-statusie-osoby-najblizs-10-2110": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-18 tools/country_briefs.py refreshed by the builder"
+   "2026-10-18 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "580f8f50363355fd9414177773d8c08cd982f9bd450b04f892c94c8d2466e4d1",
+  "content": "afc7f60f98c8d1aa7028e66044e396171533cfca48e23513bfb0fb0f02439d0b",
   "generated": "2026-10-11",
   "key": "10/2110",
   "ready": false,
-  "sha": "c1eae4694001d1aa706d9ec7b12320211e7c07e62308deab2af7540079a1db09",
+  "sha": "8d6644e84f681bba08c5a677db1e85320bf7f86f5250a55090d6bc6715bcf8e6",
   "title": "Rządowy projekt ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-rzadowy-projekt-ustawy-przepisy-wprowadzajace-us-10-2111": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-18 tools/country_briefs.py refreshed by the builder"
+   "2026-10-18 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8ede2c9e22b7ee58038812cb83e9a4461edff1a0f75372c27ad4d771551d9502",
+  "content": "df86cb70912c7a9fd70777dd0ed37af077bad6a37fc18c6ece695b7de43fea05",
   "generated": "2026-10-11",
   "key": "10/2111",
   "ready": false,
-  "sha": "6352268e957f822fabf52a9d22ac53f2d12d787f844026710e15b39124123589",
+  "sha": "29ba064fc55127ba39c0596d7ed76f43d017f47cee9fb72f204242b4e634d1d0",
   "title": "Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-sprawozdanie-komisji-nadzwyczajnej-o-poselskim-p-67-13": {
@@ -70,13 +112,16 @@
  },
  "pl-sprawozdanie-z-realizacji-programu-polityki-zdro-10-2880": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-01 tools/country_briefs.py refreshed by the builder",
+   "2026-11-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "077d773a4850ef8d7b53a619df4567a88a1398e22dd64be49ffa4c3678e5ff53",
+  "content": "9808ec78dbff1989a498668c7e7933b7863c275a1a8695ccc4a51fe915b418e6",
   "generated": "2026-10-11",
   "key": "10/2880",
   "ready": false,
-  "sha": "9feca28b8f3cf8327d26baf6d35267ef12a916d3716724e29a136b6e619b2111",
+  "sha": "28d421c36b23a9940822ce3f87625a055c7981c0c8f50acf39db7a40f0e88fad",
   "title": "Sprawozdanie z realizacji programu polityki zdrowotnej \"Leczenie niepłodności obejmujące procedury medycznie wspomaganej prokreacji, w tym zapłodnienie pozaustrojowe prowadzone w ośrodku medycznie wspomaganej prokreacji, na lata 2024-2028\" za 2025 r."
  }
 }

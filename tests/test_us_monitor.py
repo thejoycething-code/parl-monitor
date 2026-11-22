@@ -53,6 +53,33 @@ def vote(conn, key, chamber, roll, date, bill_key, legis, areas, own, result="Pa
                      (key, bio, pos, party))
 
 
+class SenateFloorLineTests(unittest.TestCase):
+    """The Senate's part of the sitting-days line (21 October 2026, package 7)."""
+
+    def setUp(self):
+        self.conn = store()
+
+    def floor(self, week, note):
+        self.conn.execute("INSERT INTO us_schedule_weeks (chamber, source, week_of, status, note) "
+                          "VALUES ('senate', 'floor', ?, 'listed', ?)", (week, note))
+
+    def test_this_weeks_session(self):
+        self.floor("2026-10-19", "2026-10-22: Convene at 10:00 a.m.")
+        self.assertEqual(usm.senate_floor_line(self.conn, "2026-10-21"),
+                         "Senate floor: Thursday 22 October: Convene at 10:00 a.m.")
+
+    def test_a_past_session_and_nothing_announced(self):
+        self.floor("2026-10-19", "2026-10-19: Convene for a pro forma session at 9:00 a.m.")
+        self.assertEqual(usm.senate_floor_line(self.conn, "2026-10-21"),
+                         "Senate floor: no further session announced (last on the floor schedule "
+                         "Monday 19 October: Convene for a pro forma session at 9:00 a.m.)")
+
+    def test_none_when_the_shared_line_names_the_senate_or_nothing_is_read(self):
+        self.assertIsNone(usm.senate_floor_line(self.conn, "2026-10-21"))
+        self.floor("2026-10-19", "2026-10-22: Convene at 10:00 a.m.")
+        self.assertIsNone(usm.senate_floor_line(self.conn, "2026-10-21", "Senate floor sitting"))
+
+
 class StageTests(unittest.TestCase):
     def row(self, action, btype="hr", law=None):
         return {"latest_action": action, "bill_type": btype, "law": law}

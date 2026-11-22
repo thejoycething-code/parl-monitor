@@ -55,6 +55,13 @@ from src.ingest import petitions  # noqa: E402
 FEED = "uk_petitions"
 LIST_API = "https://petition.parliament.uk/petitions.json?state={0}"
 DETAIL_API = "https://petition.parliament.uk/petitions/{0}.json"
+# THE ARCHIVE (the history backfill, 23 October 2026: Chris, "backfill
+# everyone back to 2010"): the petitions of earlier Parliaments, the same JSON
+# shape ('archived-petition'), 25 a page (2,082 pages that day). Kept under
+# the same precision gate, with no closing window; their URL is the archive's.
+ARCHIVE_API = "https://petition.parliament.uk/archived/petitions.json?state=all"
+ARCHIVE_PAGE = "https://petition.parliament.uk/archived/petitions/{0}"
+ARCHIVE_MAX_PAGES = 3000
 WINDOW_DAYS = 92
 CLOSED_RESCAN_DAYS = 28
 MAX_PAGES = {"open": 200, "closed": 400}
@@ -125,7 +132,7 @@ def on_our_ground(tax, wl, p):
     return r, True
 
 
-def store(conn, p, r, today_iso):
+def store(conn, p, r, today_iso, url=None):
     old = conn.execute("SELECT threshold_reached, threshold_first_seen FROM uk_petitions WHERE petition_id = ?",
                        (p.id,)).fetchone()
     th = threshold(p)
@@ -152,7 +159,7 @@ def store(conn, p, r, today_iso):
         "debate_url=COALESCE(excluded.debate_url, uk_petitions.debate_url), "
         "response_summary=COALESCE(excluded.response_summary, uk_petitions.response_summary), "
         "departments=excluded.departments",
-        (p.id, p.action, p.state, p.signatures, th, p.government_response_at, debate_date(p), p.url,
+        (p.id, p.action, p.state, p.signatures, th, p.government_response_at, debate_date(p), url or p.url,
          json.dumps(r.issue_areas), json.dumps(r.matched_terms + r.watchlist_hits), today_iso, today_iso,
          r.tier, p.opened_at, p.closing_date or p.closed_at, p.closed_at, p.response_reached, p.debate_reached,
          first_seen_th, held, p.debate_url, p.response_summary, json.dumps(p.departments)))
@@ -197,6 +204,50 @@ class Sweep:
             self.gap("{0} listing capped at {1} pages".format(state, pages))
             return out, False
         return out, True
+
+    def owned_by_current(self, pid):
+        """True when uk_petitions holds `pid` from the current site (its URL is
+        not the archive's): the archive never replaces it."""
+        row = self.conn.execute("SELECT url FROM uk_petitions WHERE petition_id = ?",
+                                (pid,)).fetchone()
+        return bool(row and row[0] and not str(row[0]).startswith(ARCHIVE_PAGE.format("")))
+
+    def archive(self):
+        """Every archived petition on our ground, stored with its archive URL.
+        Returns (pages read, kept)."""
+        self.skipped_owned = 0
+        url, pages, kept = ARCHIVE_API, 0, 0
+        while url and pages < ARCHIVE_MAX_PAGES:
+            if self.clock() > self.deadline:
+                self.gap("archive stopped at page {0}: time budget spent; the rest is read next run"
+                         .format(pages))
+                break
+            try:
+                payload = self.client.get_json(url, FEED, "archive-p{0}".format(pages + 1),
+                                               archive=False)
+            except FetchError as exc:
+                self.gap("archive failed at page {0}: {1}".format(pages + 1, str(exc)[:160]))
+                break
+            for row in payload.get("data") or []:
+                if not row.get("id"):
+                    continue
+                p = parse_row(row)
+                if p.id in self.excluded:
+                    continue
+                r, ok = on_our_ground(self.tax, self.wl, p)
+                if ok and self.owned_by_current(p.id):
+                    # Never replace a row the current reader owns (23 October
+                    # 2026): asked live that day, the archive's ids ran up to
+                    # 560,948 and the current Parliament's from 700,143, so
+                    # they should never meet; if they do, the current wins.
+                    self.skipped_owned += 1
+                elif ok:
+                    store(self.conn, p, r, self.today_iso, url=ARCHIVE_PAGE.format(p.id))
+                    kept += 1
+            self.conn.commit()
+            url = (payload.get("links") or {}).get("next")
+            pages += 1
+        return pages, kept
 
     def detail(self, pid):
         try:
@@ -269,6 +320,8 @@ def main(argv=None):
     ap.add_argument("--full-closed", action="store_true", help="read every closed page this run")
     ap.add_argument("--today", help="YYYY-MM-DD (tests and replays)")
     ap.add_argument("--max-seconds", type=int, default=MAX_SECONDS)
+    ap.add_argument("--archive", action="store_true",
+                    help="earlier Parliaments' petitions from the archive (the history backfill)")
     args = ap.parse_args(argv)
     today = datetime.date.fromisoformat(args.today) if args.today else datetime.date.today()
     conn = db.init_db(db.connect(args.db))
@@ -279,6 +332,18 @@ def main(argv=None):
     settings_path = os.path.join(ROOT, "config", "settings.yaml")
     settings = yaml.safe_load(open(settings_path, encoding="utf-8")) if os.path.exists(settings_path) else {}
     sweep = Sweep(client, conn, tax, wl, today, max_seconds=args.max_seconds)
+    if args.archive:
+        sweep.excluded = petitions.exclusions(settings or {})
+        try:
+            pages, kept = sweep.archive()
+        except Exception as exc:                            # noqa: BLE001
+            sweep.gap("archive failed: {0}".format(str(exc)[:200]))
+            pages, kept = 0, 0
+        write_gaps(conn, today, sweep.gaps)
+        print("uk_petitions: archive, {0} page(s) read, {1} on our ground ({2} left to the "
+              "current reader's row); {3} gap(s)".format(
+                  pages, kept, getattr(sweep, "skipped_owned", 0), len(sweep.gaps)))
+        return (3 if pages else 1) if sweep.gaps else 0
     try:
         stats = sweep.run(full_closed=args.full_closed, settings=settings or {})
     except Exception as exc:                                # noqa: BLE001

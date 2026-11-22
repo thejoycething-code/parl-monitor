@@ -425,6 +425,148 @@ class XSixSpell(unittest.TestCase):
         self.assertEqual(got[1], spec.listed_label)
 
 
+class SeatDates(unittest.TestCase):
+    """Parity package 12 (21 October 2026): Canada, the US, the EU and
+    Croatia's seat dates, on trimmed real replies."""
+
+    def read(self, name):
+        with open(os.path.join(FIX, name), encoding="utf-8") as fh:
+            return fh.read()
+
+    def test_canada_roles_give_every_house_seat_and_caucus(self):
+        periods, spells = ms.parse_ca_roles("25524", self.read("ca-roles-25524.xml"))
+        self.assertEqual(len(periods), 8)
+        self.assertEqual((periods[0]["start"], periods[0]["end"], periods[0]["term"],
+                          periods[0]["seat"]),
+                         ("2025-08-18", None, "45", "Battle River—Crowfoot (Alberta)"))
+        self.assertEqual(periods[-1]["start"], "2004-06-28")
+        self.assertEqual({s["party"] for s in spells}, {"Conservative"})
+        svc = svc_of(periods, spells)
+        got = ms.summary("ca", svc, {}, TODAY)
+        # Lost the seat on 28 April 2025 and came back at a by-election:
+        # serving since the by-election, the 2004-2025 run an earlier period.
+        self.assertEqual(got["since"], "2025-08-18")
+        self.assertEqual((got["earlier"][0]["start"], got["earlier"][0]["end"]),
+                         ("2004-06-28", "2025-04-27"))
+
+    def test_us_terms_are_day_precision_and_a_full_history(self):
+        periods, spells = ms.parse_us_legislators(fixture("us-legislators-current.json"),
+                                                  keep={"C000127", "W000832"})
+        cantwell = [p for p in periods if p["member_key"] == "C000127"]
+        self.assertEqual(cantwell[0]["chamber"], "house")
+        self.assertEqual(cantwell[-1]["chamber"], "senate")
+        self.assertEqual(cantwell[-1]["seat"], "WA")
+        self.assertFalse(any(p["member_key"] == "V000133" for p in periods))     # not kept
+        wahab = [p for p in periods if p["member_key"] == "W000832"]
+        self.assertEqual((wahab[0]["start"], wahab[0]["seat"]), ("2026-09-02", "CA-14"))
+        self.assertIn(ms.US_RECORD, ms.FULL_HISTORY)
+        s = svc_of(cantwell)
+        s.sources = {ms.US_RECORD}
+        got = ms.summary("us", s, {}, TODAY)
+        self.assertTrue(got["full"])
+        self.assertEqual(got["since_chamber"], "senate")
+
+    def test_us_terms_a_congress_apart_are_one_run(self):
+        rows = [{"id": {"bioguide": "A000370"}, "name": {"official_full": "Alma S. Adams"},
+                 "terms": [{"type": "rep", "start": "2014-11-12", "end": "2015-01-03", "state": "NC",
+                            "district": 12, "party": "Democrat"},
+                           {"type": "rep", "start": "2015-01-06", "end": "2017-01-03", "state": "NC",
+                            "district": 12, "party": "Democrat"},
+                           {"type": "rep", "start": "2017-01-03", "end": "2027-01-03", "state": "NC",
+                            "district": 12, "party": "Democrat"}]}]
+        periods, _ = ms.parse_us_legislators(rows)
+        got = ms.summary("us", svc_of(periods), {}, TODAY)
+        self.assertEqual(got["since"], "2014-11-12")
+        self.assertEqual(got["earlier"], [])
+
+    def test_us_party_affiliations_inside_a_term_are_spells(self):
+        periods, spells = ms.parse_us_legislators(fixture("us-legislators-current.json"),
+                                                  keep={"V000133"})
+        self.assertTrue(periods)
+        self.assertGreaterEqual(len({s["party"] for s in spells}), 2)
+
+    def test_eu_terms_and_dated_groups(self):
+        groups = ms.parse_ep_groups(fixture("eu-ep-groups.json"))
+        self.assertEqual(groups["org/5153"], "PPE")
+        periods, spells = ms.parse_ep_mep("124831", fixture("eu-mep-124831.json"), groups)
+        self.assertEqual(sorted((p["term"], p["start"], p["end"]) for p in periods),
+                         [("8", "2014-07-01", "2019-07-01"), ("9", "2019-07-02", "2024-07-15")])
+        self.assertTrue(all(p["seat"] == "ITA" and p["precision"] == "day" for p in periods))
+        nine = [p for p in periods if p["term"] == "9"][0]
+        self.assertEqual(nine["grp"], "NI / PPE")
+        self.assertEqual(ms.party_on(spells, "2022-01-01")["party"], "PPE")
+        got = ms.summary("eu", svc_of(periods, spells), {}, TODAY)
+        self.assertIsNone(got["since"])                                   # left in 2024
+        self.assertEqual(got["ended"], "2024-07-15")
+
+    def test_eu_national_parties_are_dated_party_spells(self):
+        reply = fixture("eu-mep-124831.json")
+        self.assertEqual(set(ms.ep_national_refs(reply)), {"org/5262", "org/4083", "org/5268"})
+        body = {"data": [{"id": "org/6878", "label": "LFI", "altLabel": {
+            "fr": "La France Insoumise", "it": "La France Insoumise", "de": "La France Insoumise"}}]}
+        self.assertEqual(ms.parse_ep_body(body), "La France Insoumise (LFI)")
+        self.assertEqual(ms.parse_ep_body({"data": [{"label": "PD", "altLabel": {
+            "en": "Democratic Party", "it": "Partito Democratico"}}]}), "Democratic Party (PD)")
+        self.assertEqual(ms.parse_ep_body({"data": [{"label": "Fidesz"}]}), "Fidesz")
+        self.assertEqual(ms.parse_ep_body({"data": [{"label": "PN", "altLabel": {"en": "PN", "mt": "PN"},
+                                                     "prefLabel": {"fr": "Partit Nazzjonalista",
+                                                                   "hu": "Partit Nazzjonalista"}}]}),
+                         "Partit Nazzjonalista (PN)")
+        groups = ms.parse_ep_groups(fixture("eu-ep-groups.json"))
+        # org/5268 is not named: its spell is left out, never shown as 'org/5268'.
+        periods, spells = ms.parse_ep_mep("124831", reply, groups,
+                                          {"org/5262": "Forza Italia (FI)", "org/4083": "Old (O)"})
+        party = [(s["party"], s["start"], s["end"]) for s in spells if s["kind"] == "party"]
+        self.assertEqual(sorted(party), [("Forza Italia (FI)", "2021-04-29", "2024-07-15"),
+                                         ("Old (O)", "2014-07-01", "2019-07-01")])
+        self.assertEqual(ms.party_on(spells, "2022-01-01", "party")["party"], "Forza Italia (FI)")
+        self.assertEqual(ms.party_on(spells, "2022-01-01")["party"], "PPE")   # the group
+        by_term = {p["term"]: p for p in periods}
+        self.assertEqual(by_term["9"]["party"], "Forza Italia (FI)")
+        self.assertEqual(by_term["8"]["party"], "Old (O)")
+        self.assertEqual(by_term["9"]["grp"], "NI / PPE")
+        # Without a name map the record reads as before: groups only.
+        _p, plain = ms.parse_ep_mep("124831", reply, groups)
+        self.assertFalse([s for s in plain if s["kind"] == "party"])
+
+    def test_eu_current_committee_seats(self):
+        reply = fixture("eu-mep-124831.json")
+        committees = {"org/6363": "FEMM", "org/6357": "LIBE", "org/3957": "XXXX"}
+        got = ms.parse_ep_committees("124831", reply, committees, "2023-06-01")
+        self.assertEqual(sorted((g["group_name"], g["group_key"]) for g in got),
+                         [("Civil Liberties, Justice and Home Affairs (LIBE)", "LIBE"),
+                          ("Women's Rights and Gender Equality (FEMM)", "FEMM")])
+        self.assertTrue(all(g["member_key"] == "124831" and g["kind"] == "committee" for g in got))
+        self.assertEqual(ms.parse_ep_committees("124831", reply, committees, TODAY), [])  # left
+        self.assertEqual(ms.parse_ep_committee_list({"data": [{"id": "org/31", "label": "DEVE"}]}),
+                         {"org/31": "DEVE"})
+        self.assertEqual(ms.committee_name("ZZZZ"), "ZZZZ")
+
+    def test_croatia_seat_dates_from_the_member_page(self):
+        self.assertEqual(ms.parse_hr_member("androvic-igor-11-saziv",
+                                            self.read("hr-member-androvic-igor-11-saziv.html"), 11),
+                         [])                                              # in abeyance from day one
+        got = ms.parse_hr_member("bedekovic-vesna-11-saziv",
+                                 self.read("hr-member-bedekovic-vesna-11-saziv.html"), 11, None, "IV")
+        self.assertEqual([(p["start"], p["end"], p["term"], p["precision"]) for p in got],
+                         [("2024-05-16", None, "11", "day")])
+        page = ("Početak obnašanja zastupničkog mandata: 02.08.2024. Promjene tijekom "
+                "zastupničkog mandata: zastupniku je započelo mirovanje mandata dana 1. listopada "
+                "2024.; zastupnik nastavlja s obnašanjem mandata od 3. ožujka 2025.; zastupniku je "
+                "prestao mandat dana 30.06.2026. Stranačka pripadnost: X")
+        got = ms.parse_hr_member("x", page, 11)
+        self.assertEqual([(p["start"], p["end"]) for p in got],
+                         [("2024-08-02", "2024-09-30"), ("2025-03-03", "2026-06-29")])
+
+    def test_the_new_fetchers_are_wired_with_a_cadence_and_budget(self):
+        for cc in ("ca", "us", "eu"):
+            self.assertIn(cc, ms.FETCHERS)
+            self.assertIn(cc, ms.STALE_DAYS)
+        self.assertEqual(ms.BUDGET["ca"], 600)
+        self.assertEqual(ms.BUDGET["eu"], 1200)
+        self.assertIn("hr", ms.BUDGET)
+
+
 class Tool(unittest.TestCase):
     def test_cadence_and_a_store_only_country(self):
         tmp = tempfile.mkdtemp()

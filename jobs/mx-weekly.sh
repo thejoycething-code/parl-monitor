@@ -2,13 +2,16 @@
 # Mexico weekly, the Mac Mini's half: the CLOCK, not the work.
 #
 # mini_run: no-store   (reads and writes no store, so the Mini skips the pull)
+# mini_run: commit editions profiles briefs reviews
+# mini_run: collect-outside-lock
 #
 # Run by tools/mini_run.sh mx-weekly (launchd, Saturdays 15:30 London). The
 # Chamber of Deputies' hosts refuse UK addresses -- every diputados.gob.mx
 # address timed out from the laptop in London on 9 October 2026, while
 # GitHub's runners read them (docs/mexico-scope.md). So the Mini keeps the
-# time and GitHub does the work: this dispatches .github/workflows/mx-weekly.yml,
-# which runs jobs/mx-collect.sh against the store. A hand dispatch always
+# time and GitHub does the work: this asks for .github/workflows/mx-weekly.yml,
+# which runs jobs/mx-collect.sh against the store (save-only locking below).
+# A hand dispatch always
 # runs past the workflow's mini-check gate; the stamp mini_run.sh records
 # afterwards (MINI_LAST_MX_WEEKLY) makes the backup crons skip.
 #
@@ -18,7 +21,6 @@
 set -eo pipefail
 cd "$(dirname "$0")/.."
 REPO="thejoycething-code/parl-monitor"
-REF="${RUNNER_REF:-main}"
 # Fortnightly (X9, 10 October 2026): the Mini dispatches only in an ODD ISO
 # week (Guatemala takes the even ones). MX_FORCE=true overrides by hand.
 week=$(date -u +%V)
@@ -46,39 +48,22 @@ if [ "${BUSY:-0}" -gt 0 ] && [ "${MX_FORCE:-}" != "true" ]; then
   echo "mx-weekly: $BUSY run(s) already succeeded or are running today; nothing to dispatch"
   exit 0
 fi
-since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-gh workflow run mx-weekly.yml -R "$REPO" --ref "$REF" -f from_mini=true
-echo "mx-weekly: dispatched mx-weekly.yml on $REF"
-# HOLD THE LOCK UNTIL GITHUB HAS PUBLISHED (12 October 2026). On 10 October
-# this script returned at once, mini_run released the lock, and a Mini job
-# published the store while GitHub collected: the run read 8,388
-# iniciativas and 285 votes, then refused to publish ("THE STORE MOVED UNDER
-# YOU") and the fortnight's Mexico was lost. Waiting here keeps every Mini
-# job queued behind it, as the US weekly's Senate half does. The plist gives
-# the job two hours (the run takes about 45 minutes plus up to 15 for the
-# state congresses; its timeout is 95).
-run_id=
-for _ in $(seq 1 20); do
-  sleep 6
-  run_id=$(gh run list -R "$REPO" --workflow mx-weekly.yml --event workflow_dispatch \
-           --branch "$REF" -L 5 --json databaseId,createdAt \
-           --jq "[.[] | select(.createdAt >= \"$since\")][0].databaseId // empty")
-  [ -n "$run_id" ] && break
-done
-if [ -z "$run_id" ]; then
-  echo "mx-weekly: the dispatched run never appeared; nothing was collected" >&2
+# SAVE-ONLY LOCKING (15 November 2026: Chris, "Switch both to save-only
+# locking"). tools/github_half.sh asks GitHub for the run and waits for it.
+# In a collect lane (this script is marked collect-outside-lock) the Mini
+# holds no lock: GitHub collects with stage_only, hands its change back as
+# the artifact "half-stage", and the save merges it under the writers' lock
+# for a few minutes, instead of the lock being held for the hour GitHub
+# collects (the 10 October lesson: a Mini job published while GitHub
+# collected, and the fortnight was lost). Run the old way (MINI_COLLECT=0),
+# GitHub publishes and the Mini holds its lock meanwhile, as before.
+# github_half judges the run by its pull job, not the run: a run whose gate
+# skipped the work also "succeeds" (12 October 2026).
+source tools/github_half.sh
+rc=0
+github_half mx-weekly.yml -f from_mini=true || rc=$?
+if [ "$rc" -ne 0 ]; then
+  echo "mx-weekly: GitHub's run did not collect (tools/github_half.sh exit $rc)" >&2
   exit 1
 fi
-echo "mx-weekly: waiting for GitHub run $run_id, holding the Mini's lock"
-if ! gh run watch "$run_id" -R "$REPO" --exit-status >/dev/null; then
-  echo "mx-weekly: GitHub run $run_id failed: https://github.com/$REPO/actions/runs/$run_id" >&2
-  exit 1
-fi
-# "Success" is not enough: a run whose gate skipped the work also succeeds
-# (12 October 2026). The collecting job itself must have run and passed.
-PULL=$(gh run view "$run_id" -R "$REPO" --json jobs --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"')
-if [ "$PULL" != "success" ]; then
-  echo "mx-weekly: GitHub run $run_id did not collect (its pull job: $PULL)" >&2
-  exit 1
-fi
-echo "mx-weekly: GitHub run $run_id collected and published"
+echo "mx-weekly: GitHub's run collected"

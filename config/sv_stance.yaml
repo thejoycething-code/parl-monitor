@@ -99,3 +99,35 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOBIERNO DICTAMEN #75 FAVORABLE: a la iniciativa del presidente d'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sv-29B8C15D-EAD1-48B7-AEB7-1C45A9C674FF"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #43 FAVORABLE: a la iniciativa del presidente de la República, por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho del Ministerio de Rel"
+    "on": "a la iniciativa del presidente de la República, por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho del Ministerio de Relaciones Exteriores, en el sentido se apruebe la"
+    dated: "2025-08-07"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 59, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 53, ARENA 2, PCN 2, VAMOS 1, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #43 FAVORABLE: a la iniciativa del presidente de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-11-01 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sv-5D7E3577-8DA9-47FC-8D77-8B121E0B32FE"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR DICTAMEN #16 FAVORABLE: a la iniciativa del vicepresidente de la República, Encargado del Despacho, por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho, en el sentido s"
+    "on": "a la iniciativa del vicepresidente de la República, Encargado del Despacho, por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho, en el sentido se conceda permiso al ciu"
+    dated: "2024-11-05"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 58, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, VAMOS 1, ARENA 1, PDC 1, PCN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR DICTAMEN #16 FAVORABLE: a la iniciativa del vicepresidente de la República, Enca'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"

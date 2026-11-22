@@ -220,6 +220,58 @@ def _at_from_page(client, key, m):
     return (AT_SITE + path if path else None), page
 
 
+class NoRoute(Exception):
+    """No photo route for this member, for a reason the manifest records
+    (fetch_country files it under "missing" with `why`; nothing is requested)."""
+
+    def __init__(self, why):
+        super().__init__(why)
+        self.why = why
+
+
+# Canada (22 October 2026; Chris: "The profile pictures aren't coming through
+# for Canadians"). Two legislatures, two routes, both from tools/review_photos.py
+# (probed live 9 October 2026):
+#   Senate  sencanada.ca's own bio fragment for the senator id the store keys
+#           ('senator-<id>', src/ca_store.py) names the portrait file
+#           (/media/.../sen_pho_<name>_bio_<year>.jpg). Internal-only terms
+#           ("educational, private study, research, criticism, review or news
+#           reporting"); the partner pages count (Chris, 12 October 2026).
+#   Commons ourcommons.ca files the official photo by name and party
+#           (OfficialMPPhotos/45/...), read from the member page. This route
+#           asks nothing of the House (it was written while the House
+#           refused our IP, 21 to 27 October 2026): the MPs' portraits come
+#           from src/member_photos.py, which asks www.ourcommons.ca again
+#           since 8 November 2026. Here every MP is recorded as missing with
+#           the reason, rechecked after RECHECK_MISSING_DAYS.
+CA_SENATE = "https://sencanada.ca"
+CA_SENATE_BIO = (CA_SENATE + "/umbraco/surface/SenatorBioAjax/GetBio?displayFor=senatorheader"
+                 "&senatorId={0}&columns=0")
+CA_SENATE_PHOTO = re.compile(r'(/media/[^"\'\s?]*sen_pho_[^"\'\s?]+\.(?:jpe?g|png))', re.I)
+CA_COMMONS_GAP = ("House of Commons portraits not collected by this route: src/member_photos.py "
+                  "reads them from www.ourcommons.ca")
+
+
+def ca_photo_in(fragment):
+    """The portrait path in a sencanada.ca senator bio fragment, or None."""
+    m = CA_SENATE_PHOTO.search(fragment or "")
+    return html.unescape(m.group(1)) if m else None
+
+
+def _ca_from_page(client, key, m):
+    """Canada: senators from sencanada.ca's bio fragment; MPs not collected
+    here (src/member_photos.py does; CA_COMMONS_GAP)."""
+    k = str(key)
+    hit = re.fullmatch(r"senator-(\d{1,7})", k)
+    if hit:
+        page = CA_SENATE_BIO.format(hit.group(1))
+        path = ca_photo_in(client.get_text(page, FEED, "ca-senate-" + hit.group(1), archive=False))
+        return (CA_SENATE + path if path else None), page
+    if k.isdigit():
+        raise NoRoute(CA_COMMONS_GAP)
+    return None, None
+
+
 def _none(key, m):
     return None, None
 
@@ -270,6 +322,14 @@ SOURCES = {
     # Camera ID and the store keys deputies by Openpolis membership id with
     # no Camera ID (it_members.camera_id empty); senato.it serves us empty
     # pages (no photo path readable, nothing bypassed).
+    # Canada (22 October 2026): the Senate's portraits (internal-only terms);
+    # the Commons' are "used, licence unclear" in the doc and collected by
+    # src/member_photos.py, not here (CA_COMMONS_GAP).
+    "ca": _src("ca", "Senate of Canada (House of Commons not collected)", "internal",
+               "educational, research, review or news reporting use (Senate IP notice)",
+               "https://sencanada.ca/en/intellectual-property/",
+               "Senate of Canada (official portrait; non-commercial informational use)",
+               photo_from_page=_ca_from_page),
     "it": _src("it", "Camera dei deputati and Senato", "internal",
                "non-commercial reuse, integrity kept, source cited",
                "https://comunicazione.camera.it/policy/avvisolegale",
@@ -540,6 +600,12 @@ def fetch_country(client, cc, members, today, max_fetch=200, cache_dir=CACHE_DIR
             manifest["missing"][key] = {"checked": today, "why": "robots.txt disallows",
                                         "page_url": exc.url}
             out["refused"] += 1
+            continue
+        except NoRoute as exc:
+            # Nothing was requested, so the run's budget is not spent on it.
+            budget += 1
+            manifest["missing"][key] = {"checked": today, "why": exc.why}
+            out["missing"] += 1
             continue
         except Exception as exc:
             image_url, page_url = None, None

@@ -1,6 +1,6 @@
 # Isabel Costa
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Braga
@@ -13,7 +13,11 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 3 May 2026 to 1 June 2026 (Assembleia da República; legislature XVII; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (3 June 2025 to 16 October 2026).
+Group spells, as the source dates them: PS (3 June 2025 to 13 November 2026).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (1)
 

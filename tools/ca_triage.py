@@ -310,7 +310,7 @@ def main():
             table, ", ".join("{0}: {1}".format(k, dist[k]) for k in sorted(dist)) or "none"))
     print("ca-triage: {0} of {1} row(s) scored, {2} gap(s).".format(scored, len(items), gaps))
     conn.close()
-    return 1 if gaps else 0
+    return 3 if gaps else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":

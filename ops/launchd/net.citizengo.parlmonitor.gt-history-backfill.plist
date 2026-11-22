@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Guatemala history on the Mac Mini: Thursdays at 14:00 London (15 November
+     2026: Chris, "Once a week"). The Mini is only the clock: congreso.gob.gt
+     challenges it, so jobs/gt-history-backfill.sh asks GitHub for a run of
+     .github/workflows/gt-history.yml (about 55 Actions minutes), which reads
+     the Congreso's sessions and roll calls back to 2010 and resumes from the
+     store each week. Save-only locking (tools/github_half.sh): the Mini holds
+     no lock while GitHub collects. Unload it once the history is read.
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.gt-history-backfill.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.gt-history-backfill</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
+    <string>gt-history-backfill</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>JOB_TIMEOUT</key>
+    <string>6000</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/runner/logs/gt-history-backfill.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/runner/logs/gt-history-backfill.log</string>
+</dict>
+</plist>

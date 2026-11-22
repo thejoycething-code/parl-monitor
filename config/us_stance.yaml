@@ -46,7 +46,7 @@ divisions:
     why_yea: "Voted to pass the Protection of Women and Girls in Sports Act: women's and girls' school sport kept for females."
     nay: -2
     why_nay: "Voted against keeping women's and girls' school sport for females."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-11"
@@ -58,7 +58,7 @@ divisions:
     aye_means: "For sending H.R. 28 back to committee, i.e. against the bill."
     placeable: false
     reason: "A motion to recommit in the 119th House carries no instructions: it is the minority's last procedural vote to send the bill back, cast on party lines. The passage vote the same day carries the reading; this one would only count the same members twice."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "senate-119-1-100"
@@ -73,7 +73,7 @@ divisions:
     nay: -2
     why_nay: "Voted to keep the Protection of Women and Girls in Sports Act from the Senate floor (against cloture)."
     flag: "A cloture vote on a motion to proceed is procedure in form, but it was the Senate's only vote on S. 9 and the filibuster is how the bill died. Drafted at +/-2 as the de facto vote; +/-1 if you read cloture as procedure."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Area 1: abortion. H.R. 21 / S. 6, Born-Alive Abortion Survivors Protection Act ---
@@ -89,7 +89,7 @@ divisions:
     why_yea: "Voted to pass the Born-Alive Abortion Survivors Protection Act."
     nay: -2
     why_nay: "Voted against requiring care for children born alive after an attempted abortion."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-26"
@@ -101,7 +101,7 @@ divisions:
     aye_means: "For sending H.R. 21 back to committee, i.e. against the bill."
     placeable: false
     reason: "A motion to recommit in the 119th House carries no instructions: it is the minority's last procedural vote to send the bill back, cast on party lines. The passage vote the same day carries the reading; this one would only count the same members twice."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "senate-119-1-11"
@@ -116,7 +116,7 @@ divisions:
     nay: -2
     why_nay: "Voted to keep the Born-Alive Abortion Survivors Protection Act from the Senate floor (against cloture)."
     flag: "As for S. 9: cloture on the motion to proceed, drafted at +/-2 as the Senate's only vote on the bill."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Area 3 / 5: gender medicine for children. H.R. 3492 and H.R. 498 (17-18 December 2025) ---
@@ -133,7 +133,7 @@ divisions:
     nay: -2
     why_nay: "Voted against the Protect Children's Innocence Act."
     flag: "Four Republicans voted Nay and three Democrats Yea; whether the criminal-law route (rather than funding) is CitizenGO's ask is your call. Drafted +/-2."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-350"
@@ -145,7 +145,7 @@ divisions:
     aye_means: "For sending H.R. 3492 back to committee, i.e. against the bill."
     placeable: false
     reason: "A motion to recommit in the 119th House carries no instructions: it is the minority's last procedural vote to send the bill back, cast on party lines. The passage vote the same day carries the reading; this one would only count the same members twice."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-362"
@@ -159,7 +159,7 @@ divisions:
     why_yea: "Voted to end federal Medicaid funding of gender transition procedures for minors."
     nay: -2
     why_nay: "Voted to keep federal Medicaid funding of gender transition procedures for minors."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-361"
@@ -171,7 +171,7 @@ divisions:
     aye_means: "For sending H.R. 498 back to committee, i.e. against the bill."
     placeable: false
     reason: "A motion to recommit in the 119th House carries no instructions: it is the minority's last procedural vote to send the bill back, cast on party lines. The passage vote the same day carries the reading; this one would only count the same members twice."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- NDAA amendment votes, matched on their own purposes (H.R. 3838, FY2026; H.R. 8800, FY2027) ---
@@ -187,7 +187,7 @@ divisions:
     why_yea: "Voted to bar gender transition procedures through the military's Exceptional Family Member Program."
     nay: -2
     why_nay: "Voted against barring gender transition procedures through the Exceptional Family Member Program."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-246"
@@ -201,7 +201,7 @@ divisions:
     why_yea: "Voted to end TRICARE coverage of gender-related medical treatment."
     nay: -2
     why_nay: "Voted to keep TRICARE coverage of gender-related medical treatment."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-247"
@@ -215,7 +215,7 @@ divisions:
     why_yea: "Voted to keep women's sport at the service academies for females."
     nay: -2
     why_nay: "Voted against keeping women's sport at the service academies for females."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-248"
@@ -230,7 +230,7 @@ divisions:
     nay: -1
     why_nay: "Voted to allow gender identity questions and non-binary options on DoD forms."
     flag: "Drafted at +/-1: record-keeping, a weaker signal than the medical and sport votes beside it."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-1-249"
@@ -244,7 +244,7 @@ divisions:
     why_yea: "Voted to keep single-sex spaces on military installations by biological sex."
     nay: -2
     why_nay: "Voted against single-sex spaces by biological sex on military installations."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-2-266"
@@ -259,7 +259,7 @@ divisions:
     nay: -1
     why_nay: "Voted against codifying service by biological sex in the armed forces."
     flag: "Military personnel policy rather than a core CitizenGO ask: drafted at +/-1. Four Republicans voted Nay; strike it (placeable: false) if it is off our ground."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-2-267"
@@ -273,7 +273,7 @@ divisions:
     why_yea: "Voted to end TRICARE coverage of gender-related medical care."
     nay: -2
     why_nay: "Voted to keep TRICARE coverage of gender-related medical care."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-2-268"
@@ -287,7 +287,7 @@ divisions:
     why_yea: "Voted to keep girls' sport at DoD schools for girls."
     nay: -2
     why_nay: "Voted against keeping girls' sport at DoD schools for girls."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-2-273"
@@ -302,7 +302,7 @@ divisions:
     nay: -1
     why_nay: "Voted against codifying protections for military chaplains."
     flag: "Religious freedom (area 8). The purpose text is short; drafted at +/-1 until the amendment is read."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Area 1: pregnancy support (January 2026) ---
@@ -318,7 +318,7 @@ divisions:
     why_yea: "Voted to let TANF funds support pro-life pregnancy centres."
     nay: -2
     why_nay: "Voted against TANF funding for pro-life pregnancy centres."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "house-119-2-47"
@@ -333,7 +333,7 @@ divisions:
     nay: -1
     why_nay: "Voted against requiring colleges to inform pregnant students of resources to carry to term."
     flag: "An information duty, not a protection: drafted at +/-1."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "senate-119-2-12"
@@ -347,7 +347,7 @@ divisions:
     why_yea: "Voted to let the Senate take up the Pregnant Students' Rights Act (cloture)."
     nay: -1
     why_nay: "Voted to keep the Pregnant Students' Rights Act from the Senate floor."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "senate-119-2-72"
@@ -362,7 +362,7 @@ divisions:
     nay: 2
     why_nay: "Voted against taking up the resolution restoring abortion in VA care."
     flag: "Here a YEA is AGAINST us: S.J.Res. 103 disapproves a rule that restricts abortion. A motion to proceed, drafted at +/-2 as the resolution's only vote; check the rule's text before signing."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Area 6: parental rights. H.R. 2616, PROTECT Kids Act ---
@@ -378,7 +378,7 @@ divisions:
     why_yea: "Voted to require parental consent before a school socially transitions a child."
     nay: -2
     why_nay: "Voted against requiring parental consent before a school socially transitions a child."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Area 10: IVF ---
@@ -390,8 +390,13 @@ divisions:
     lobbies: "Yea: D 45, R 2, I 2. Nay: R 51."
     motion: "Duckworth Amdt. No. 971 | To establish a deficit-neutral reserve fund relating to protecting access to fertility services, and eliminating barriers for families in need of high-quality, affordable fertility services by expanding nationwide coverage for in vitro fertilization. | To establish a deficit-neutral reserve fund relating to protecting access to fertility services, and eliminating barriers for families in need of high-quality, affordable fertility services by expanding nationwide coverage for in vitro fertilization."
     aye_means: "For the Duckworth amendment to the budget resolution: a deficit-neutral reserve fund for expanding IVF coverage nationwide. Rejected 49-51."
-    read_first: "CitizenGO's position on public IVF coverage is not written down anywhere in the repo, and a reserve-fund amendment to a budget resolution is a messaging vote. No direction proposed: give one, or mark it placeable: false."
-    draft: true
+    yea: -1
+    why_yea: "Voted for a budget reserve fund to expand IVF coverage nationwide."
+    nay: 1
+    why_nay: "Voted against a budget reserve fund to expand IVF coverage nationwide."
+    # Direction: Chris, 20 October 2026, "we're against embryology and IVF" (config/settled_positions.yaml area 10).
+    # +/-1: a reserve-fund amendment to a budget resolution is a messaging vote. Signed 28 October 2026.
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Area 12: trafficking ---
@@ -405,7 +410,7 @@ divisions:
     aye_means: "For passing the Stop Forced Organ Harvesting Act under suspension: sanctions on persons involved in forced organ harvesting."
     placeable: false
     reason: "Passed 406-1: the lobby tells no member apart."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- 13 October 2026: the puberty blocker vote audit (area 3). Signed off by Christopher, 13 October 2026. ---
@@ -474,7 +479,7 @@ bills:
     why_sponsored: "Introduced the Born-Alive Abortion Survivors Protection Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Born-Alive Abortion Survivors Protection Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/s/6"
@@ -484,7 +489,7 @@ bills:
     why_sponsored: "Introduced the Born-Alive Abortion Survivors Protection Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Born-Alive Abortion Survivors Protection Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/7"
@@ -494,7 +499,7 @@ bills:
     why_sponsored: "Introduced the bill making the Hyde Amendment permanent."
     cosponsored: 1
     why_cosponsored: "Cosponsored the bill making the Hyde Amendment permanent."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/s/186"
@@ -504,7 +509,7 @@ bills:
     why_sponsored: "Introduced the bill making the Hyde Amendment permanent."
     cosponsored: 1
     why_cosponsored: "Cosponsored the bill making the Hyde Amendment permanent."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/722"
@@ -514,7 +519,7 @@ bills:
     why_sponsored: "Introduced the Life at Conception Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Life at Conception Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/589"
@@ -524,7 +529,7 @@ bills:
     why_sponsored: "Introduced the repeal of the FACE Act, under which pro-life sidewalk counsellors and protesters were prosecuted."
     cosponsored: 1
     why_cosponsored: "Cosponsored the repeal of the FACE Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/271"
@@ -534,7 +539,7 @@ bills:
     why_sponsored: "Introduced the bill ending federal funding of Planned Parenthood."
     cosponsored: 1
     why_cosponsored: "Cosponsored the bill ending federal funding of Planned Parenthood."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Pro-abortion bills: sponsor -2, cosponsor -1 ---
@@ -546,7 +551,7 @@ bills:
     why_sponsored: "Introduced the bill creating a federal statutory right to abortion."
     cosponsored: -1
     why_cosponsored: "Cosponsored the federal statutory right to abortion."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/s/2150"
@@ -556,7 +561,7 @@ bills:
     why_sponsored: "Introduced the bill creating a federal statutory right to abortion."
     cosponsored: -1
     why_cosponsored: "Cosponsored the federal statutory right to abortion."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/4611"
@@ -566,7 +571,7 @@ bills:
     why_sponsored: "Introduced the bill to repeal the Hyde Amendment's effect (abortion coverage in federal insurance)."
     cosponsored: -1
     why_cosponsored: "Cosponsored the EACH Act (abortion coverage in federal insurance)."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/2029"
@@ -576,7 +581,7 @@ bills:
     why_sponsored: "Introduced the bill to repeal the Comstock Act's bar on mailing abortion drugs."
     cosponsored: -1
     why_cosponsored: "Cosponsored the repeal of the Comstock Act's bar on mailing abortion drugs."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/sjres/103"
@@ -586,7 +591,7 @@ bills:
     why_sponsored: "Introduced the resolution restoring abortion in VA care."
     cosponsored: -1
     why_cosponsored: "Cosponsored the resolution restoring abortion in VA care."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   # --- Sex based rights and gender medicine: sponsor +/-2, cosponsor +/-1 ---
@@ -598,7 +603,7 @@ bills:
     why_sponsored: "Introduced the Protection of Women and Girls in Sports Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Protection of Women and Girls in Sports Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/s/9"
@@ -608,7 +613,7 @@ bills:
     why_sponsored: "Introduced the Protection of Women and Girls in Sports Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Protection of Women and Girls in Sports Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/3492"
@@ -618,7 +623,7 @@ bills:
     why_sponsored: "Introduced the Protect Children's Innocence Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Protect Children's Innocence Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/498"
@@ -628,7 +633,7 @@ bills:
     why_sponsored: "Introduced the Do No Harm in Medicaid Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Do No Harm in Medicaid Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/5483"
@@ -638,7 +643,7 @@ bills:
     why_sponsored: "Introduced the Chloe Cole Act."
     cosponsored: 1
     why_cosponsored: "Cosponsored the Chloe Cole Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/2616"
@@ -648,7 +653,7 @@ bills:
     why_sponsored: "Introduced the PROTECT Kids Act (parental consent for social transition at school)."
     cosponsored: 1
     why_cosponsored: "Cosponsored the PROTECT Kids Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/15"
@@ -658,7 +663,7 @@ bills:
     why_sponsored: "Introduced the Equality Act (gender identity in the Civil Rights Act, overriding single-sex spaces and RFRA defences)."
     cosponsored: -1
     why_cosponsored: "Cosponsored the Equality Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/s/1503"
@@ -668,7 +673,7 @@ bills:
     why_sponsored: "Introduced the Equality Act."
     cosponsored: -1
     why_cosponsored: "Cosponsored the Equality Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"
 
   - key: "119/hr/2487"
@@ -678,5 +683,5 @@ bills:
     why_sponsored: "Introduced the Transgender Health Care Access Act."
     cosponsored: -1
     why_cosponsored: "Cosponsored the Transgender Health Care Access Act."
-    draft: true
+    signed: "2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)"
     drafted: "Claude, 9 October 2026"

@@ -112,12 +112,20 @@ bill_directions:
     why: "Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in the tourism sector."
     decided: "Drafted by Claude 12 Oct 2026; accepted by Chris on delegation"
     drafted: "Claude, 12 October 2026"
+  # --- drafted by Claude for Chris, 28 October 2026 (decisions page, nna-stance:
+  # 'Claude drafts a direction per bill for Chris'); unsigned until Chris confirms ---
+  - key: "66/1483"
+    direction: with
+    status: draft
+    areas: [6, 7]
+    why: "Lead initiative of the April 2026 reform of the Ley General de los Derechos de Niñas, Niños y Adolescentes (digital environments, cyberbullying, digital violence, personal data; 32 initiatives, dip-66-280): protects children online and keeps parents' duty to supervise. Flag: AGAINST us if the decree brings in age verification or ID checks (Chris, 28 October 2026); the Gaceta text was not readable from here."
+    drafted: "Claude, 28 October 2026, for Chris to sign"
 
 divisions:
 
   # --- drafted 2026-10-10 by tools/country_5ca.py (rules, no AI) ---
   - key: "dip-66-199"
-    status: needs_reading
+    status: draft
     title: "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA; DEL CÓDIGO NACIONAL DE PROCEDIM"
     dated: "2025-12-02"
     chamber: "diputados"
@@ -126,12 +134,13 @@ divisions:
     result: "A favor 442, En contra 0"
     lobbies: "A favor: MORENA 219, PAN 64, PVEM 56, PT 45, PRI 31, MC 26, IND 1"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJE'): read the question put, then write yea/nay."
-    reasoning: "Area 5 (sex-based rights), 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Unanimous: a vote everyone cast the same way tells no member apart."
+    reasoning: "Areas 5, 11. Substantive-equality package (general vote). Direction unclear: the package spans 21 laws. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
 
   - key: "dip-66-200"
-    status: needs_reading
+    status: draft
     title: "DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE LA LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA; DEL CÓDIGO NACIONAL DE PROCEDIM"
     dated: "2025-12-02"
     chamber: "diputados"
@@ -140,9 +149,10 @@ divisions:
     result: "A favor 333, En contra 70, Abstain 22"
     lobbies: "A favor: MORENA 211, PVEM 54, PT 41, MC 25, IND 1, PRI 1. En contra: PAN 61, PRI 9. Abstain: PRI 21, MC 1"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJE'): read the question put, then write yea/nay."
-    reasoning: "Area 5 (sex-based rights), 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: a vote on the reserved articles of the substantive-equality package; which articles were reserved, and what they say, is unread."
+    reasoning: "Areas 5, 11. PAN voted against, PRI mostly abstained. Direction unclear without the reserved articles. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
 
   - key: "dip-66-234"
     status: draft
@@ -163,7 +173,7 @@ divisions:
 
   # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
   - key: "dip-66-280"
-    status: needs_reading
+    status: draft
     title: "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATERIA DE PROTECCIÓN A ENTORNOS DIGITALES, CIBERACOSO, VIOLENCIA DIGITAL Y PROTECCIÓN DE DATOS PERSONALE"
     dated: "2026-04-29"
     chamber: "diputados"
@@ -172,12 +182,13 @@ divisions:
     result: "A favor 449, En contra 0"
     lobbies: "A favor: MORENA 231, PAN 61, PVEM 57, PT 45, PRI 31, MC 23, IND 1"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 66/1483, 66/2154, 66/2201, 66/2325, 66/2373, 66/2374, 66/2480, 66/2854, 66/3023, 66/3324, 66/4155, 66/4421, 66/4448, 66/4555, 66/4668, 66/4721, 66/4791, 66/4799, 66/4935, 66/4941, 66/5005, 66/5007, 66/5022, 66/5124, 66/5140, 66/5146, 66/5148, 66/5149, 66/5187, 66/5188, 66/5227, 66/5234: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATER' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education), 7 (free speech and civil liberties), 9 (marriage and family). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+    placeable: false
+    reason: "Unanimous: a vote everyone cast the same way tells no member apart."
+    reasoning: "Areas 5, 6, 7, 9. Bill direction drafted: WITH us (area 6): the reform protects children from cyberbullying, digital violence and misuse of their personal data, and keeps parents' duty to supervise. Flag: if the decree brings in age verification or ID checks to go online, it is AGAINST us (Chris, 28 October 2026, against age-gating); the Gaceta text could not be read from here, so check it before signing. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
 
   - key: "dip-66-281"
-    status: needs_reading
+    status: draft
     title: "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 18 Y 52 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR CON LA MODIFICACIÓN ACEPTADA POR LA ASAMBLEA)"
     dated: "2026-04-29"
     chamber: "diputados"
@@ -186,12 +197,13 @@ divisions:
     result: "A favor 457, En contra 0"
     lobbies: "A favor: MORENA 235, PAN 62, PVEM 59, PT 46, PRI 33, MC 21, IND 1"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 66/2566, 66/2586, 66/3120: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 18 Y 52 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR CON LA MODIFICACIÓ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+    placeable: false
+    reason: "Migration (area 11) is never scored."
+    reasoning: "Area 11. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
 
   - key: "dip-66-283"
-    status: needs_reading
+    status: draft
     title: "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PERSONAS Y PARA LA PROTECCIÓN Y ASISTENCIA"
     dated: "2026-04-29"
     chamber: "diputados"
@@ -200,12 +212,13 @@ divisions:
     result: "A favor 455, En contra 0"
     lobbies: "A favor: MORENA 232, PAN 63, PVEM 58, PT 44, PRI 35, MC 22, IND 1"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR,' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+    placeable: false
+    reason: "Unanimous: a vote everyone cast the same way tells no member apart."
+    reasoning: "Area 12. Bill direction drafted: WITH us (stronger trafficking offences in the Federal Penal Code). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
 
   - key: "dip-66-298"
-    status: needs_reading
+    status: draft
     title: "DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE NACIONALIDAD ÚNICA PARA EL EJERCICIO DE LA TITULARIDAD DE LOS PODERES EJECUTIVOS FEDERAL Y LOCALE"
     dated: "2026-09-22"
     chamber: "diputados"
@@ -214,12 +227,13 @@ divisions:
     result: "A favor 344, En contra 116, Abstain 1"
     lobbies: "A favor: MORENA 242, PVEM 54, PT 47, IND 1. En contra: PAN 59, PRI 31, MC 26. Abstain: PVEM 1"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+    placeable: false
+    reason: "Migration (area 11) is never scored."
+    reasoning: "Area 11. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
 
   - key: "dip-66-299"
-    status: needs_reading
+    status: draft
     title: "DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE NACIONALIDAD ÚNICA PARA EL EJERCICIO DE LA TITULARIDAD DE LOS PODERES EJECUTIVOS FEDERAL Y LOCALE"
     dated: "2026-09-22"
     chamber: "diputados"
@@ -228,6 +242,25 @@ divisions:
     result: "A favor 334, En contra 109, Abstain 1"
     lobbies: "A favor: MORENA 239, PVEM 53, PT 42. En contra: PAN 57, PRI 28, MC 24. Abstain: IND 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS ME'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 11 (migration)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  # --- drafted 2026-10-25 by tools/country_5ca.py (rules, no AI) ---
+    placeable: false
+    reason: "Migration (area 11) is never scored."
+    reasoning: "Area 11. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
+
+  - key: "dip-66-316"
+    status: draft
+    title: "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PERSONAS Y PARA LA PROTECCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE ESTOS DELITOS, EN MATER"
+    dated: "2026-10-20"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "A favor 419, En contra 0"
+    lobbies: "A favor: MORENA 225, PAN 55, PVEM 51, PT 36, PRI 31, MC 21"
+    vote_kind: "final"
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-25"
+    placeable: false
+    reason: "Unanimous: a vote everyone cast the same way tells no member apart."
+    reasoning: "Area 12. Bill direction drafted: WITH us (reforms to the General Law against trafficking in persons, protecting victims). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts a direction per bill for Chris')."
+

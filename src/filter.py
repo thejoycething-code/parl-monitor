@@ -191,6 +191,12 @@ def load_taxonomy(path, country=None):
                 if isinstance(t, dict) and t.get("only"):
                     if country not in [str(c).lower() for c in t["only"]]:
                         continue
+                # {term, except: [...]} (28 October 2026): the mirror, dropped
+                # for the named collectors only. With a guarded copy tagged
+                # only, it guards a term for one collector (the US states).
+                if isinstance(t, dict) and t.get("except"):
+                    if country in [str(c).lower() for c in t["except"]]:
+                        continue
                 if isinstance(t, dict):
                     guards = [_compile_term(g) for g in (t.get("with") or [])]
                     vetoes = [_compile_term(g) for g in (t.get("without") or [])]

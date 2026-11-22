@@ -67,6 +67,29 @@ chooses: 'auto' (the default), 'openpolis' or 'camera'.
     kept in it_members.camera_id; one that matches no member, or two, is
     keyed 'CD:<Camera ID>', never guessed.
 
+THE SENATE REFUSING US (21 October 2026). From 09:50 UTC that day CloudFront
+answered 403 to every request from our address, on dati.senato.it and
+www.senato.it alike (the block comment above SENATO_HOST says how it was
+measured). The Senate's endpoint is now paced (SENATO_INTERVAL), the run
+stops asking it after a refusal (SenatoGate, one gap; three in a row until
+22 October), and Senate votes and positions come from Openpolis's open API meanwhile, under
+the Senate's own vote identifiers (openpolis_senate_votes,
+senate_positions; positions_source 'senato' or 'openpolis'). Bills (both
+chambers' readings, with TESEO) have no second source: while the Senate
+refuses they are not refreshed, and that is a gap.
+
+THE SENATE AS PRIMARY AGAIN (22 October 2026: Chris, 'Action 1'). The
+Senate's webmaster replied on 22 October: our address was never blocked;
+their bot control had for a while refused many connections from Google's
+subnets, and their advice is to keep a low request rate and call from our
+own public address, which we do. dati.senato.it/robots.txt answered 303,
+not 403, that day. So the Senate's own open data is the first source of
+everything above again, at the same pace (SENATO_INTERVAL, now applied by
+sparql() itself, whichever collector calls it), and the FIRST refusal now
+closes it for the run and, in a Mini job, for the job's later steps
+(SENATO_REFUSALS_TO_STOP; SenatoGate closes the host in src/http's
+breaker too). Openpolis is read for the Senate only once it has refused.
+
 OMNIBUS. TESEO classifies a bill as a whole ('Generale') and article by
 article ('Articoli'). Only the general terms are used: the article terms of
 a single budget law span half the thesaurus, and they put 243 Camera votes
@@ -96,7 +119,14 @@ SENATO_SPARQL = "https://dati.senato.it/sparql"
 CAMERA_SPARQL = "https://dati.camera.it/sparql"
 CAMERA_SOURCES = ("auto", "openpolis", "camera")
 # The 19th legislature's first Camera sitting; the first run reads from here.
-CAMERA_LEGISLATURE_START = {19: "2022-10-13"}
+# Earlier legislatures for the history backfill (23 October 2026: Chris,
+# "backfill everyone back to 2010"), each with its last day so a month
+# window never runs past it. Asked live that day: Openpolis lists the 18th's
+# Camera votes (7,716) and none of the 17th's, so the 16th and 17th are read
+# from dati.camera.it (IT_CAMERA_SOURCE=camera).
+CAMERA_LEGISLATURE_START = {16: "2008-04-29", 17: "2013-03-15", 18: "2018-03-23",
+                            19: "2022-10-13"}
+CAMERA_LEGISLATURE_END = {16: "2013-03-14", 17: "2018-03-22", 18: "2022-10-12"}
 OPENPOLIS = "https://service.opdm.openpolis.io/api-openparlamento/v1/{0}/"
 TAXONOMY_IT = os.path.join(ROOT, "config", "taxonomy-it.yaml")
 TAXONOMY_EN = os.path.join(ROOT, "config", "taxonomy.yaml")
@@ -125,6 +155,147 @@ SENATE_POSITIONS = {"favorevole": "aye", "contrario": "no", "astenuto": "abstain
                     "inCongedoMissione": "mission"}
 CAMERA_POSITIONS = {"AYE": "aye", "NO": "no", "ABST": "abstain", "PRES": "present",
                     "MIS": "mission", "ABSE": "absent", "SEC": "secret"}
+# Openpolis's codes on a SENATE vote, mapped so that a row reads exactly as
+# the Senate's own would (SENATE_POSITIONS): 'PNV' is presenteNonVotante,
+# 'RNV' richiedenteNonVotante. An absent senator ('ABSE') and the presiding
+# one ('PRES') have no row in the Senate's data, so none here either.
+# Measured on 19-232-24 (21 October 2026): 190 rows, all 190 equal to the
+# Senate's own.
+OPENPOLIS_SENATE_POSITIONS = {"AYE": "aye", "NO": "no", "ABST": "abstain", "PNV": "present",
+                              "RNV": "present", "MIS": "mission"}
+
+# --- the Senate's endpoint refusing us (21 October 2026) -------------------------
+#
+# WHAT HAPPENED. dati.senato.it and www.senato.it sit behind one CloudFront
+# distribution. On 21 October 2026 the Mini's it-weekly asked the Senate's
+# SPARQL endpoint for 399 votes' positions between 09:40:25 and 09:50:27
+# UTC (about 40 a minute: the client-wide 0.2 s throttle plus the
+# endpoint's own answer time), and from 09:50:28 every request was refused:
+# HTTP 403 from CloudFront ("x-cache: Error from cloudfront") with the
+# Senate's own "Pagina non accessibile" page. The run then asked 481 more
+# times, each refused, each a [gap] line. Two and a half hours later EVERY
+# path on both hosts, robots.txt and the home page included, still answered
+# 403 to our public address (the laptop and the Mini share it), with our
+# honest User-Agent and with curl's own alike: not a User-Agent rule and
+# not a changed URL, but the address being refused, most likely a rate rule
+# tripped by the burst. Runs at 22 to 31 requests a minute (10, 12 and 19
+# October) were never refused. The laptop met the same refusal on the
+# afternoon of 20 October (src/secondary_leg_sources/it.py). Nothing here
+# tries to get past it.
+# 22 October 2026, the Senate's webmaster: our address was never blocked;
+# their bot control had refused many connections from Google's subnets in
+# that window. Keep the rate low (we do) and call from our own public
+# address (we do). The Senate is the primary source again (module docstring).
+#
+# WHAT THIS COLLECTOR DOES ABOUT IT.
+#   * PACE: dati.senato.it is asked at most once every SENATO_INTERVAL
+#     seconds (24 a minute, under the rate of every run never refused).
+#   * STOP: SenatoGate counts refusals (401, 403, 429) in a row; at
+#     SENATO_REFUSALS_TO_STOP the host is not asked again this run, and
+#     ONE [gap] line says so. A run against a refusing host now costs it
+#     one request, not five hundred (three until 22 October).
+#   * THE LEGITIMATE ALTERNATIVE: Openpolis, whose open API
+#     (src/robots_guard.DOCUMENTED_APIS) already carries the Camera's
+#     votes, carries the Senate's too, under the SAME identifiers
+#     ('19-284-89' is <dati.senato.it/votazione/19-284-89>): every vote
+#     with every senator's vote, and the bills it was on ('S.824'). ONLY
+#     with the Senate's endpoint closed (it is the primary source again
+#     since 22 October 2026), positions and the list of new votes
+#     come from there (positions_source 'openpolis'; 'senato' when the
+#     Senate answered). Openpolis names senators by their registry names
+#     ('Sebastiano Musumeci', where the Senate says 'Nello Musumeci'):
+#     SenatorNames matches them to the Senate's own keys, and a senator it
+#     cannot match to exactly one is keyed 'SO:<Openpolis ID>', never
+#     guessed. Without the Senate's endpoint the senators come from the
+#     store and the bills are not refreshed (a gap: they are the Senate's).
+#   * A failing source in the positions loop (either chamber) stops the
+#     loop after POSITIONS_FAILURES_TO_STOP failures in a row with one gap;
+#     what is left is read next run.
+SENATO_HOST = "dati.senato.it"
+SENATO_INTERVAL = 2.5
+# 22 October 2026 (Chris, 'Action 1'): the Senate is the primary source again
+# (the webmaster's reply, docs/italy-scope.md) and is not asked twice after a
+# refusal: stop at the FIRST one (was three, 21 October).
+SENATO_REFUSALS_TO_STOP = 1
+POSITIONS_FAILURES_TO_STOP = 5
+REFUSAL_STATUS = (401, 403, 429)
+
+
+def _status(exc):
+    """The HTTP status a FetchError carries, else None."""
+    code = getattr(getattr(exc, "cause", None), "code", None)
+    if isinstance(code, int):
+        return code
+    hit = re.search(r"HTTP Error (\d{3})", str(exc))
+    return int(hit.group(1)) if hit else None
+
+
+class SenatoClosed(FetchError):
+    """dati.senato.it was not asked: it refused us earlier in this run."""
+
+    def __init__(self, url, feed, slug, reason):
+        super().__init__(url, feed, slug, 0, reason)
+        self.reason = reason
+
+    def __str__(self):
+        return self.reason
+
+
+class SenatoGate:
+    """Refusals of dati.senato.it in a row, for one run's client. Closed
+    after `limit` of them: every later Senate query raises SenatoClosed
+    without a request. Any other outcome resets the count."""
+
+    def __init__(self, limit=SENATO_REFUSALS_TO_STOP):
+        self.limit = limit
+        self.in_a_row = 0
+        self.closed = None          # the reason, once closed
+        self.skipped = 0
+
+    def check(self, url, slug):
+        if self.closed:
+            self.skipped += 1
+            raise SenatoClosed(url, FEED, slug, self.closed)
+
+    def ok(self):
+        self.in_a_row = 0
+
+    def failed(self, exc):
+        """Count a failure; True when it is the one that closed the gate."""
+        status = _status(exc)
+        if status not in REFUSAL_STATUS:
+            self.in_a_row = 0
+            return False
+        self.in_a_row += 1
+        if self.in_a_row >= self.limit and not self.closed:
+            self.closed = ("dati.senato.it refused {0} request(s) in a row (HTTP {1}); not "
+                           "asked again this run".format(self.in_a_row, status))
+            return True
+        return False
+
+    def close_client_host(self, client):
+        """Close dati.senato.it in the client's own breaker as well (22 October
+        2026), so the other Senate readers of the run (the atti del Governo,
+        the amendment idFase) and, through PM_HOST_BREAKER, the job's later
+        steps do not ask it again either."""
+        close = getattr(client, "close_host", None)
+        if self.closed and callable(close):
+            close(SENATO_HOST, self.closed)
+
+    def summary(self):
+        return "{0}; {1} Senate quer(ies) not sent".format(self.closed, self.skipped)
+
+
+_GATES = {}
+
+
+def senato_gate(client):
+    """The gate of this client (a run uses one client)."""
+    held = _GATES.get(id(client))
+    if held is None or held[0] is not client:
+        held = (client, SenatoGate())
+        _GATES[id(client)] = held
+    return held[1]
 
 
 # --- SPARQL ------------------------------------------------------------------
@@ -135,7 +306,23 @@ def sparql(client, query, slug, endpoint=SENATO_SPARQL):
     `endpoint` is the Senate's by default; IT2 passes the Camera's."""
     url = endpoint + "?" + urllib.parse.urlencode(
         {"query": query, "format": "application/sparql-results+json"})
-    raw = client.get_bytes(url, FEED, slug)
+    if endpoint != SENATO_SPARQL:
+        raw = client.get_bytes(url, FEED, slug)
+    else:
+        gate = senato_gate(client)
+        gate.check(url, slug)
+        # 22 October 2026: the pace is the Senate's whoever asks (the weekly,
+        # the daily briefs, the day sweep), never faster than SENATO_INTERVAL.
+        pace = getattr(client, "set_host_throttle", None)
+        if callable(pace):
+            pace(SENATO_HOST, SENATO_INTERVAL)
+        try:
+            raw = client.get_bytes(url, FEED, slug)
+        except FetchError as exc:
+            if gate.failed(exc):
+                gate.close_client_host(client)
+            raise
+        gate.ok()
     data = json.loads(raw.decode("utf-8"), strict=False)
     return [{k: v.get("value") for k, v in b.items()}
             for b in (data.get("results") or {}).get("bindings") or []]
@@ -364,6 +551,41 @@ class CameraNames:
             self.by_id[camera_id] = key
             return key, True
         return "CD:" + camera_id, False
+
+
+class SenatorNames:
+    """Matches Openpolis's senators to the Senate's own keys ('S:<id>'),
+    21 October 2026. By the whole name first; then by the family name, when
+    exactly one senator's name holds all its words; then, among several, by
+    a given name too. Anything else is 'SO:<Openpolis ID>', never guessed.
+
+    Why: Openpolis gives the registry name ('Sebastiano Musumeci', 'Susanna
+    Camusso', 'Salvatore Domenico Antonio Pogliese') where the Senate gives
+    the name in use ('Nello Musumeci', 'Susanna Lina Giulia Camusso', 'Salvo
+    Pogliese'). On 19-232-24 194 of 205 matched whole and the other 11 by
+    family name, and the positions so keyed equalled the Senate's own."""
+
+    def __init__(self, members):
+        self.tokens = {k: set(name_tokens(m.get("name"))) for k, m in (members or {}).items()
+                       if k.startswith("S:") and m.get("name")}
+        self.by_id = {}
+
+    def resolve(self, op_id, given, family):
+        """(member_key, matched)."""
+        if op_id in self.by_id:
+            return self.by_id[op_id], True
+        full = set(name_tokens(" ".join(x for x in (given, family) if x)))
+        hits = [k for k, t in self.tokens.items() if full and t == full]
+        if len(hits) != 1:
+            fam = set(name_tokens(family))
+            hits = [k for k, t in self.tokens.items() if fam and fam <= t]
+            if len(hits) > 1:
+                giv = set(name_tokens(given))
+                hits = [k for k in hits if giv & self.tokens[k]]
+        if len(hits) == 1:
+            self.by_id[op_id] = hits[0]
+            return hits[0], True
+        return "SO:{0}".format(op_id), False
 
 
 # --- parsing (pure) ------------------------------------------------------------
@@ -708,12 +930,15 @@ def pull_bills(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, budget=
         lo, hi = int(rng[0]["lo"]), int(rng[0]["hi"])
     except (FetchError, KeyError, IndexError, TypeError, ValueError) as exc:
         _gap(conn, today, "Senate SPARQL bill range: {0}".format(exc), log)
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
         return 0, 0, 1
     read = ours = gaps = 0
     for start in range(lo, hi + 1, BILL_RANGE):
         if budget is not None and budget.exhausted():
             log(budget.disclose("bill ranges", read))
             _gap(conn, today, "bills: budget spent at idFase {0}".format(start), log)
+            conn.commit()
             return read, ours, gaps + 1
         end = start + BILL_RANGE
         try:
@@ -722,6 +947,7 @@ def pull_bills(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, budget=
         except FetchError as exc:
             _gap(conn, today, "bills idFase {0}-{1}: {2}".format(start, end, exc), log)
             gaps += 1
+            conn.commit()
             continue
         if len(rows) >= SPARQL_CAP or len(subj) >= SPARQL_CAP:
             _gap(conn, today, "bills idFase {0}-{1}: answer at the {2}-row cap".format(
@@ -741,40 +967,67 @@ def pull_senators(conn, client, today, leg=LEGISLATURE, log=print):
     try:
         members = parse_senators(sparql(client, q_senators(leg), "senators-{0}".format(leg)))
     except FetchError as exc:
-        _gap(conn, today, "Senate SPARQL senators: {0}".format(exc), log)
-        return {}, 1
+        # The senators already stored stand in (21 October 2026): Openpolis's
+        # positions are matched to them, and their group spells date a vote.
+        members = stored_senators(conn)
+        _gap(conn, today, "Senate SPARQL senators: {0}; the {1} stored senator(s) used".format(
+            exc, len(members)), log)
+        conn.commit()
+        return members, 1
     for m in members.values():
         upsert_member(conn, m["key"], "senato", m["name"], m["grp"], m["groups"], today)
     conn.commit()
     return members, 0
 
 
-def pull_senate_votes(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, budget=None):
+def pull_senate_votes(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, budget=None,
+                      members=None):
     """New and recent Senate votes, by sitting range. The first run reads the
     legislature; later runs start two sittings before the newest stored.
+    When the Senate's endpoint refuses (21 October 2026), the votes from
+    there on are read from Openpolis with their positions
+    (openpolis_senate_votes), and the refusal is the one gap.
     Returns (read, ours, gaps)."""
     row = conn.execute("SELECT MAX(sitting) FROM it_divisions WHERE chamber='senato' "
                        "AND legislature=?", (leg,)).fetchone()
     start = max(0, (row[0] or 0) - 2)
+
+    def from_openpolis(lo, why):
+        _gap(conn, today, "Senate SPARQL votes from sitting {0}: {1}; read from Openpolis "
+             "instead".format(lo, why), log)
+        conn.commit()
+        r, o, g = openpolis_senate_votes(conn, client, today, tax, wl, lo,
+                                         members if members else stored_senators(conn), leg,
+                                         log, budget)
+        return r, o, g + 1
+
     try:
         hi = int(sparql(client, q_senate_max_sitting(leg), "senate-max-sitting-{0}".format(leg))
                  [0]["hi"])
-    except (FetchError, KeyError, IndexError, TypeError, ValueError) as exc:
+    except FetchError as exc:
+        return from_openpolis(start, exc)
+    except (KeyError, IndexError, TypeError, ValueError) as exc:
         _gap(conn, today, "Senate SPARQL sittings: {0}".format(exc), log)
+        conn.commit()
         return 0, 0, 1
     read = ours = gaps = 0
     for lo in range(start, hi + 1, SITTING_RANGE):
         if budget is not None and budget.exhausted():
             log(budget.disclose("Senate sitting ranges", read))
             _gap(conn, today, "Senate votes: budget spent at sitting {0}".format(lo), log)
+            conn.commit()
             return read, ours, gaps + 1
         try:
             rows = sparql(client, q_senate_votes(leg, lo, lo + SITTING_RANGE),
                           "senate-votes-{0}-{1}".format(leg, lo))
+        except SenatoClosed as exc:
+            r, o, g = from_openpolis(lo, exc)
+            return read + r, ours + o, gaps + g
         except FetchError as exc:
             _gap(conn, today, "Senate votes sittings {0}-{1}: {2}".format(
                 lo, lo + SITTING_RANGE, exc), log)
             gaps += 1
+            conn.commit()
             continue
         if len(rows) >= SPARQL_CAP:
             _gap(conn, today, "Senate votes sittings {0}-{1}: answer at the cap".format(
@@ -803,6 +1056,7 @@ def _openpolis_list(conn, client, today, leg, cutoff, log, budget):
             log(budget.disclose("Camera vote pages", page))
             _gap(conn, today, "Camera votes: budget spent at page {0}".format(page + 1), log)
             gaps += 1
+            conn.commit()
             break
         try:
             data = client.get_json(url, FEED, "camera-votings-{0}-p{1}".format(leg, page + 1))
@@ -812,6 +1066,7 @@ def _openpolis_list(conn, client, today, leg, cutoff, log, budget):
                 return [], 0, True
             _gap(conn, today, "Camera votes page {0}: {1}".format(page + 1, exc), log)
             gaps += 1
+            conn.commit()
             break
         page += 1
         batch = parse_camera_list(data.get("results"), leg)
@@ -841,11 +1096,13 @@ def camera_sparql_list(conn, client, today, leg, cutoff, log=print, budget=None)
     comes back at the 10,000-row cap may be truncated: a gap."""
     start = cutoff or CAMERA_LEGISLATURE_START.get(int(leg), "2022-10-13")
     end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=1)).isoformat()
+    end = min(end, CAMERA_LEGISLATURE_END.get(int(leg), end))
     seen, gaps = [], 0
     for lo, hi in _months(start, end):
         if budget is not None and budget.exhausted():
             log(budget.disclose("Camera vote months", len(seen)))
             _gap(conn, today, "Camera votes (dati.camera.it): budget spent at {0}".format(lo), log)
+            conn.commit()
             return seen, gaps + 1
         try:
             rows = sparql(client, q_camera_votes(leg, lo, hi),
@@ -853,6 +1110,7 @@ def camera_sparql_list(conn, client, today, leg, cutoff, log=print, budget=None)
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "Camera votes (dati.camera.it) {0}: {1}".format(lo, exc), log)
             gaps += 1
+            conn.commit()
             continue
         if len(rows) >= SPARQL_CAP:
             _gap(conn, today, "Camera votes (dati.camera.it) {0}: answer at the cap".format(lo), log)
@@ -916,6 +1174,169 @@ def pull_camera_votes(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, 
     return len(seen), ours, gaps
 
 
+# --- the Senate's votes from Openpolis (21 October 2026) --------------------------
+
+def parse_openpolis_senate_detail(rec, leg=LEGISLATURE):
+    """(division, [(openpolis_id, given, family, group, position)], published)
+    from an Openpolis Senate vote. The division is shaped as
+    parse_senate_votes shapes the Senate's own: 'original_title' is the
+    Senate's label ('Votazione finale', 'Em. 11.15, Di Girolamo e altri'),
+    the bills are its readings ('S.824' -> '19/S.824'), and the outcome is
+    Openpolis's own word ('Respinta'), never translated."""
+    ident = rec.get("identifier") or rec.get("slug") or ""
+    k = senate_vote_key("/votazione/" + ident)
+    if not k:
+        return None, [], False
+    key, lg, sitting, num = k
+    sit = rec.get("sitting") or {}
+    keys = []
+    for b in rec.get("bills") or []:
+        bk = bill_key(lg, b.get("identifier")) if b.get("identifier") else None
+        if bk and bk not in keys:
+            keys.append(bk)
+    keys.sort(key=_reading_order)
+    title = (rec.get("original_title") or rec.get("title") or "").strip()
+    d = {"key": key, "chamber": "senato",
+         "legislature": lg, "sitting": sitting, "number": num, "date": sit.get("date"),
+         "title": title, "outcome": rec.get("outcome"), "ayes": _int(rec.get("n_ayes")),
+         "noes": _int(rec.get("n_nos")), "abstentions": _int(rec.get("n_abstained")),
+         "bill_keys": keys, "bill_key": keys[0] if keys else None, "bill_inferred": 0,
+         "is_final": int(bool(rec.get("is_final")) or "finale" in title.lower())}
+    positions = []
+    for mv in rec.get("members_votes") or []:
+        m = mv.get("membership") or {}
+        if m.get("id") is None or mv.get("vote") not in OPENPOLIS_SENATE_POSITIONS:
+            continue
+        positions.append((m["id"], m.get("given_name"), m.get("family_name"),
+                          (mv.get("group") or {}).get("acronym"),
+                          OPENPOLIS_SENATE_POSITIONS[mv["vote"]]))
+    published = bool(rec.get("is_secret")) or bool(rec.get("members_votes"))
+    return d, positions, published
+
+
+def senate_detail_openpolis(client, ident, leg=LEGISLATURE):
+    return client.get_json(OPENPOLIS.format(leg) + "votings/{0}/".format(ident),
+                           FEED, "senate-voting-" + ident)
+
+
+def senate_positions_openpolis(conn, client, today, key, date, members, names, leg=LEGISLATURE,
+                               rec=None):
+    """[(member_key, position, group)] from Openpolis, or None while it has
+    no member's vote yet, or has not the vote at all: Openpolis leaves out
+    the Senate's annulled votes ('ANNULLATA') and counter-checks
+    ('Controprova'), answering 404 (19-257-5, 19-267-2, 21 October 2026);
+    those wait for the Senate's own endpoint, not a gap. Raises FetchError."""
+    ident = key[len("senato-"):]
+    if rec is None:
+        try:
+            rec = senate_detail_openpolis(client, ident, leg)
+        except FetchError as exc:
+            if _status(exc) == 404:
+                return None
+            raise
+    _d, plist, published = parse_openpolis_senate_detail(rec, leg)
+    if not published:
+        return None
+    best = {}
+    order = list(OPENPOLIS_SENATE_POSITIONS.values())
+    for op_id, given, family, grp, position in plist:
+        member, matched = names.resolve(op_id, given, family)
+        if matched:
+            grp = group_on((members.get(member) or {}).get("groups"), date) or grp
+        else:
+            upsert_member(conn, member, "senato",
+                          " ".join(x for x in (given, family) if x) or None, grp, None, today)
+        # never two rows for one senator (aye before present, as the Senate's)
+        if member not in best or order.index(position) < order.index(best[member][0]):
+            best[member] = (position, grp)
+    return sorted((m, p, g) for m, (p, g) in best.items())
+
+
+def stored_senators(conn):
+    """The senators already in the store, shaped as parse_senators shapes
+    them: what the run uses when the Senate's endpoint will not answer."""
+    out = {}
+    for key, name, grp, groups in conn.execute(
+            "SELECT member_key, name, grp, groups FROM it_members WHERE chamber='senato' "
+            "AND member_key LIKE 'S:%'"):
+        out[key] = {"key": key, "name": name, "grp": grp, "groups": json.loads(groups or "[]")}
+    return out
+
+
+def openpolis_senate_votes(conn, client, today, tax, wl, start, members, leg=LEGISLATURE,
+                           log=print, budget=None):
+    """New Senate votes from sitting `start` on, with their positions, from
+    Openpolis: the fallback for the vote list when the Senate's endpoint
+    refuses. The list (500 a page, newest first) names the votes; each vote
+    not stored with its positions is read once, which gives its bills (for
+    its areas), its tally and every senator's vote. Returns (read, ours, gaps)."""
+    url = OPENPOLIS.format(leg) + "votings/?branch=S&page_size={0}".format(OPENPOLIS_PAGE)
+    listed, page, gaps = [], 0, 0
+    while url:
+        try:
+            data = client.get_json(url, FEED, "senate-votings-{0}-p{1}".format(leg, page + 1))
+        except FetchError as exc:
+            _gap(conn, today, "Senate votes from Openpolis, page {0}: {1}".format(page + 1, exc), log)
+            conn.commit()
+            return 0, 0, 1
+        page += 1
+        batch = [r for r in data.get("results") or []
+                 if (r.get("sitting") or {}).get("branch") in (None, "S")]
+        listed.extend(r for r in batch if (_int((r.get("sitting") or {}).get("number")) or 0) >= start)
+        # newest first: a page reaching below `start` is the last one needed
+        if not batch or min(_int((r.get("sitting") or {}).get("number")) or 0 for r in batch) < start:
+            break
+        url = data.get("next")
+    names = SenatorNames(members)
+    done = {k for (k,) in conn.execute(
+        "SELECT division_key FROM it_divisions WHERE chamber='senato' AND legislature=? "
+        "AND sitting>=? AND positions_fetched=1", (leg, start))}
+    read = ours = 0
+    failures = []
+    for r in listed:
+        ident = r.get("identifier") or r.get("slug") or ""
+        if "senato-" + ident in done:
+            continue
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Senate votes from Openpolis", read))
+            _gap(conn, today, "Senate votes from Openpolis: budget spent with {0} still to "
+                 "read".format(len(listed) - read), log)
+            conn.commit()
+            return read, ours, gaps + 1
+        try:
+            rec = senate_detail_openpolis(client, ident, leg)
+        except FetchError as exc:
+            failures.append("{0}: {1}".format(ident, exc))
+            if len(failures) >= POSITIONS_FAILURES_TO_STOP:
+                _gap(conn, today, "Senate votes from Openpolis: stopped after {0} failures in a "
+                     "row (last {1})".format(len(failures), failures[-1][:200]), log)
+                conn.commit()
+                return read, ours, gaps + 1
+            continue
+        for f in failures:
+            _gap(conn, today, "Senate vote from Openpolis " + f, log)
+        gaps += len(failures)
+        failures = []
+        conn.commit()
+        d, _plist, _pub = parse_openpolis_senate_detail(rec, leg)
+        if d is None:
+            continue
+        areas = store_division(conn, d, tax, wl, today)
+        conn.commit()
+        positions = senate_positions_openpolis(conn, client, today, d["key"], d["date"], members,
+                                               names, leg, rec=rec)
+        if positions is not None:
+            store_positions(conn, d["key"], positions)
+            conn.execute("UPDATE it_divisions SET positions_source='openpolis' WHERE "
+                         "division_key=?", (d["key"],))
+        conn.commit()
+        read += 1
+        ours += on_our_ground(areas)
+    for f in failures:
+        _gap(conn, today, "Senate vote from Openpolis " + f, log)
+    return read, ours, gaps + len(failures)
+
+
 def camera_positions_openpolis(conn, client, today, key, leg, log=print):
     """(positions, counts) from Openpolis, or (None, None) while every
     position is still 'SEC'. Raises FetchError."""
@@ -960,7 +1381,7 @@ def camera_positions_sparql(conn, client, today, key, names, log=print):
 
 
 def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, budget=None,
-                   source=None):
+                   source=None, chamber=None):
     """Positions for every division that has none yet, newest first, our
     ground before the rest (X15, Chris, 10 October 2026: store every member
     position; until then only our ground was read). Returns (fetched, gaps).
@@ -972,31 +1393,54 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
     docstring); either failing, the other is asked."""
     source = source or camera_source()
     names = None
+    senators = None
     rows = conn.execute(
         "SELECT division_key, chamber, date, areas FROM it_divisions WHERE legislature=? "
-        "AND positions_fetched=0 ORDER BY date DESC, division_key DESC", (leg,)).fetchall()
+        "AND positions_fetched=0 AND (? IS NULL OR chamber=?) "
+        "ORDER BY date DESC, division_key DESC", (leg, chamber, chamber)).fetchall()
     ours = [r for r in rows if on_our_ground(json.loads(r[3] or "[]"))]
     todo = ours + [r for r in rows if not on_our_ground(json.loads(r[3] or "[]"))]
     fetched = gaps = 0
-    for key, chamber, date, _areas in todo:
+    # Failures in a row are held back: an isolated one is its own gap once a
+    # later vote succeeds; POSITIONS_FAILURES_TO_STOP in a row end the loop
+    # with ONE gap (21 October 2026: 481 refused requests, 481 gap lines).
+    failing = []
+    for i, (key, chamber, date, _areas) in enumerate(todo):
+        conn.commit()   # the previous division's writes, before this one's requests
+        if len(failing) >= POSITIONS_FAILURES_TO_STOP:
+            _gap(conn, today, "positions: stopped after {0} failures in a row ({1} to {2}; last: "
+                 "{3}); {4} division(s) left for the next run".format(
+                     len(failing), failing[0][0], failing[-1][0], failing[-1][1][:240],
+                     len(todo) - i + len(failing)), log)
+            conn.commit()
+            return fetched, gaps + 1
         if budget is not None and budget.exhausted():
+            for k, err in failing:
+                _gap(conn, today, "positions {0}: {1}".format(k, err), log)
+            gaps += len(failing)
             log(budget.disclose("division positions", fetched))
             if fetched < len(ours):
                 _gap(conn, today, "positions: budget spent with {0} division(s) on our ground "
                      "left".format(len(ours) - fetched), log)
+                conn.commit()
                 return fetched, gaps + 1
             log("  positions: {0} division(s) off our ground still owed; next run".format(
                 len(todo) - fetched))
+            conn.commit()
             return fetched, gaps
         try:
             if chamber == "senato":
-                _, lg, sitting, num = key.split("-")
-                vote_id = "{0}-{1}-{2}".format(lg, sitting, num)
-                rows = sparql(client, q_senate_positions(vote_id), "senate-positions-" + key)
-                positions = []
-                for member, position in parse_senate_positions(rows):
-                    groups = (members.get(member) or {}).get("groups")
-                    positions.append((member, position, group_on(groups, date)))
+                if senators is None:
+                    senators = SenatorNames(members or stored_senators(conn))
+                positions, used = senate_positions(conn, client, today, key, date,
+                                                   members or {}, senators, leg)
+                if positions is None:
+                    log("  {0}: positions not on Openpolis (yet); left for the Senate's "
+                        "endpoint or the next run".format(key))
+                    continue
+                conn.execute("UPDATE it_divisions SET positions_source=? WHERE division_key=?",
+                             (used, key))
+                conn.commit()
             else:
                 if names is None:
                     names = CameraNames(conn)
@@ -1021,6 +1465,7 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
                                              "abstentions=? WHERE division_key=?",
                                              (counts["ayes"], counts["noes"],
                                               counts["abstentions"], key))
+                            conn.commit()
                         else:
                             positions = camera_positions_sparql(conn, client, today, key,
                                                                 names, log)
@@ -1029,6 +1474,7 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
                     except (FetchError, ValueError) as exc:
                         errors.append("{0}: {1}".format(src, exc))
                         positions = None
+                    conn.commit()
                     if positions is not None:
                         used = src
                         break
@@ -1040,13 +1486,41 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
                 conn.execute("UPDATE it_divisions SET positions_source=? WHERE division_key=?",
                              (used, key))
         except FetchError as exc:
-            _gap(conn, today, "positions {0}: {1}".format(key, exc), log)
-            gaps += 1
+            failing.append((key, str(exc)))
             continue
+        for k, err in failing:
+            _gap(conn, today, "positions {0}: {1}".format(k, err), log)
+        gaps += len(failing)
+        failing = []
         store_positions(conn, key, positions)
         conn.commit()
         fetched += 1
-    return fetched, gaps
+    for k, err in failing:
+        _gap(conn, today, "positions {0}: {1}".format(k, err), log)
+    return fetched, gaps + len(failing)
+
+
+def senate_positions(conn, client, today, key, date, members, names, leg=LEGISLATURE):
+    """(positions, source) for a Senate vote: the Senate's endpoint first,
+    Openpolis when it refuses or is closed for the run (21 October 2026).
+    positions is None while Openpolis has no member's vote yet. Raises
+    FetchError when neither answers."""
+    _, lg, sitting, num = key.split("-")
+    vote_id = "{0}-{1}-{2}".format(lg, sitting, num)
+    try:
+        rows = sparql(client, q_senate_positions(vote_id), "senate-positions-" + key)
+    except FetchError as first:
+        try:
+            return senate_positions_openpolis(conn, client, today, key, date, members, names,
+                                              leg), "openpolis"
+        except (FetchError, ValueError) as exc:
+            raise FetchError(key, FEED, key, 1, "senato: {0}; openpolis: {1}".format(
+                str(first)[:160], str(exc)[:160]))
+    positions = []
+    for member, position in parse_senate_positions(rows):
+        groups = (members.get(member) or {}).get("groups")
+        positions.append((member, position, group_on(groups, date)))
+    return positions, "senato"
 
 
 # --- offline ---------------------------------------------------------------------
@@ -1105,6 +1579,8 @@ def main():
     ap.add_argument("--no-senate", action="store_true")
     ap.add_argument("--no-camera", action="store_true")
     ap.add_argument("--no-positions", action="store_true")
+    ap.add_argument("--positions-chamber", choices=("senato", "camera"),
+                    help="read the positions owed for one chamber only (default both)")
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored bills and divisions, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
@@ -1112,6 +1588,8 @@ def main():
                     help="one live query to each source, store nothing")
     args = ap.parse_args()
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
+    # 21 October 2026: never faster than the runs the Senate never refused.
+    client.set_host_throttle(SENATO_HOST, SENATO_INTERVAL)
     today = datetime.date.today().isoformat()
     leg = args.legislature
     tax_path = args.taxonomy or taxonomy_path()
@@ -1143,7 +1621,8 @@ def main():
         print("it-rollcalls: {0} bill reading(s) read, {1} on our ground, {2} gap(s)".format(
             read, ours, g))
     if not args.no_senate:
-        read, ours, g = pull_senate_votes(conn, client, today, tax, wl, leg, budget=budget)
+        read, ours, g = pull_senate_votes(conn, client, today, tax, wl, leg, budget=budget,
+                                          members=members)
         gaps += g
         print("it-rollcalls: {0} Senate vote(s) read, {1} on our ground, {2} gap(s)".format(
             read, ours, g))
@@ -1154,9 +1633,15 @@ def main():
         print("it-rollcalls: {0} Camera vote(s) read, {1} on our ground, {2} gap(s)".format(
             read, ours, g))
     if not args.no_positions:
-        fetched, g = pull_positions(conn, client, today, members, leg, budget=budget)
+        fetched, g = pull_positions(conn, client, today, members, leg, budget=budget,
+                                    chamber=args.positions_chamber)
         gaps += g
         print("it-rollcalls: positions for {0} division(s), {1} gap(s)".format(fetched, g))
+    gate = senato_gate(client)
+    if gate.closed:
+        _gap(conn, today, "Senate open data: " + gate.summary())
+        conn.commit()
+        gaps += 1
     summary(conn)
     conn.close()
     # 3: stored what it could and recorded gaps (jobs/it-weekly.sh publishes it).

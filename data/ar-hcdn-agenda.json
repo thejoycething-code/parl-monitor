@@ -1,0 +1,25 @@
+{
+ "about": "The Cámara de Diputados' committee agenda (www.hcdn.gob.ar/comisiones/agenda/) as the scheduled Argentina monitor on the Mac Mini last read it (tools/ar_hcdn_actas.py, src/agendas/ar_hcdn.py; AR4). Read into country_agenda by src/agendas/ar.py fill_from_store.",
+ "details": {
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1393&prosecretaria=comisiones": {
+   "read_on": "2026-11-07",
+   "room": "Sala 4 - Anexo \"A\" - Informativa",
+   "subject": "Fueron invitadas mujeres travestis y trans, víctimas de los recientes ataques transfóbicos ocurridos en los bosques de Palermo, en la Ciudad Autónoma de Buenos Aires. Fueron invitados representantes de distintas entidades a fin de abordar aspectos vinculados con la Trazabilidad de la Pesca. Proyectos de resolución y declaración. A continuación fueron invitados empresarios provinciales de la región del litio, quienes expondrán sobre desarrollos mineros en sus respectivas provincias. Fueron invitados especialistas con el objetivo de analizar la problemática de los discursos de odio y las dinámicas de estigmatización publica y su impacto en relación a los derechos de comunicación y a la libertad de expresión."
+  }
+ },
+ "meetings": [
+  {
+   "committee": "REUNIÓN CONJUNTA",
+   "date": "2026-11-12",
+   "doc": "https://parlamentaria.hcdn.gob.ar/comisiones/reuniones/1393/archivo/QV1HXSV7PTVEKETJ.pdf",
+   "id": "hcdn/2026-11-12/9ced7b0155",
+   "room": "Sala 4 - Anexo \"A\" - Informativa",
+   "subject": "--> MUJERES Y DIVERSIDAD, DERECHOS HUMANOS Y GARANTIAS INVITADAS. Fueron invitadas mujeres travestis y trans, víctimas de los recientes ataques transfóbicos ocurridos en los bosques de Palermo, en la Ciudad Autónoma de Buenos Aires.",
+   "time": "14:30",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1393&prosecretaria=comisiones"
+  }
+ ],
+ "read_on": "2026-11-07",
+ "status": "ok",
+ "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
+}

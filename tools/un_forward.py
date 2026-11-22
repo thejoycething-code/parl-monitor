@@ -103,7 +103,8 @@ def _why(exc):
     """
     cause = str(getattr(exc, "cause", None) or exc)
     url = str(getattr(exc, "url", "") or "")
-    if "hrcportal.ohchr.org" in (url + cause) or "robots.txt" in cause:
+    if "indico.un.org" in (url + cause) or "hrcportal.ohchr.org" in (url + cause) \
+            or "robots.txt" in cause:
         return cause            # already says which route failed, and why
     if "403" in cause and "ohchr.org" in (url + cause):
         return ("HTTP 403 from www.ohchr.org (a Cloudflare bot challenge since "
@@ -339,6 +340,9 @@ class Collected:
 
 
 TB_SOURCE = "Treaty bodies (Indico.UN; OHCHR)"
+# 28 October 2026: HRC sessions come from Indico.UN first, OHCHR's two hosts
+# (both challenged) only as fallbacks; the row says so, as TB_SOURCE does.
+HRC_SOURCE = "HRC sessions (Indico.UN; OHCHR)"
 
 
 def collect(client, today, days, tax, wl, conn=None, walk=True, pga_client=None, log=print,
@@ -346,25 +350,28 @@ def collect(client, today, days, tax, wl, conn=None, walk=True, pga_client=None,
     """Read every UN source into a Collected. Nothing is written.
 
     tb_client (13 October 2026): the robots-guarded client for the treaty
-    body sources (Indico.UN, tbinternet); built over `client` when not passed.
+    body sources (Indico.UN, tbinternet) and, since 28 October 2026, the HRC
+    sessions' Indico.UN export; built over `client` when not passed.
 
     rows are the chronological list; signals the linked ground items
     (un_signals.build_signals); checks the CheckLog.
     """
     rows, gaps, checks = [], [], un_checks.CheckLog()
     open_calls = []
+    tc = tb_client or robots_guard.GuardedClient(client, "uncal", log=log)
 
     try:
-        # hrcportal.ohchr.org first: www.ohchr.org is behind a Cloudflare
-        # challenge since 13 October 2026 (src/ingest/un_calendar.py).
-        sessions, route = un_calendar.fetch_sessions_routed(client)
-        checks.read("HRC sessions (OHCHR)", sessions, key=lambda s: s.starts,
+        # Indico.UN first: www.ohchr.org has been behind a Cloudflare
+        # challenge since 13 October 2026 and hrcportal.ohchr.org since 28
+        # October (src/ingest/un_calendar.py).
+        sessions, route = un_calendar.fetch_sessions_routed(client, indico_client=tc)
+        checks.read(HRC_SOURCE, sessions, key=lambda s: s.starts,
                     title=lambda s: s.name, detail="via " + route)
         for s in un_calendar.upcoming(sessions, today=today, horizon_days=days):
             rows.append((s.starts, "SESSION", s.name, s.when, "", s.url,
                          un_store.item_id("session", s.body, s.number), s))
     except FetchError as exc:
-        checks.failed("HRC sessions (OHCHR)", _why(exc))
+        checks.failed(HRC_SOURCE, _why(exc))
         gaps.append("HRC sessions: {0}".format(_why(exc)))
 
     try:
@@ -501,7 +508,6 @@ def collect(client, today, days, tax, wl, conn=None, walk=True, pga_client=None,
     # deadlines from tbinternet only while its robots.txt allows (it reads
     # Disallow: / since 13 October). Both go through the robots guard. One
     # check row: read OK when either source gave rows, the detail says which.
-    tc = tb_client or robots_guard.GuardedClient(client, "uncal", log=log)
     tb_items, tb_notes, tb_errors = [], [], []
     try:
         tb_sessions, tb_failures = un_calendar.fetch_treaty_sessions(tc)
@@ -604,12 +610,20 @@ def store_drafts(conn, drafts_to_store, session, today):
         store(conn, rows, body, session, today.isoformat())
 
 
+def first_sign_gaps(checks):
+    """The check-log sources feeding first signs (un_signals.build_signals)
+    that could not be read this run, by name (28 October 2026)."""
+    feeds = ("UN Journal:", "PGA letters", DOCS_SOURCE, IGOV_SOURCE, "docs.un.org")
+    return [c.source for c in (checks.unread() if checks is not None else [])
+            if c.source.startswith(feeds)]
+
+
 def render(rows, today, days, signals, checks, gaps, changes=None, stored=False, new_ids=None):
     """The forward look as text lines. Plain, British, no em dashes."""
     out = ["UN forward look (next {0} days), as of {1}: {2} item(s)".format(days, today, len(rows)), ""]
     due = un_signals.due_soon(signals, today)
     first = un_signals.first_signs(signals, today, new_ids=new_ids)
-    out.extend(un_signals.render_top(due, first, today))
+    out.extend(un_signals.render_top(due, first, today, unread=first_sign_gaps(checks)))
     out.append("")
     for when, kind, title, detail, areas, url, _id, _obj in rows:
         left = (when - today).days

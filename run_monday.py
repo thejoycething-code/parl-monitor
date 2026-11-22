@@ -94,7 +94,9 @@ def whatson_reread_and_judge(week, judge_max=40, chunk=20, log=print):
 
 def tracker_url():
     base = (run_weekly.load_settings().get("partner_site_url") or "").rstrip("/")
-    return base + "/mp-votes.html" if base else None
+    # Westminster's vote page (23 October 2026: mp-votes.html removed; Chris,
+    # "Remove the partner vote trackers").
+    return base + "/uk-votes.html" if base else None
 
 
 def edition_number(conn, week):
@@ -297,30 +299,64 @@ def main():
     # The petitions companion page: petitions are kept out of the report
     # (Christopher, 2026-09-07) and surface here instead.
     from src import intel as _intel
-    pet_page = partner.build_petitions_page(
+    from src import petitions_page as _petitions_page    # the restyled page (23 Oct 2026)
+    pet_page = _petitions_page.build(
         os.path.join(ROOT, "partner_site"), pq_conn,
         _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))
-    # Issue pages (Christopher, 2026-09-07): one page per area, everything the
-    # store holds on it, read only.
-    from src import issuepages as _issuepages
-    try:
-        issue_paths = _issuepages.build(os.path.join(ROOT, "partner_site"), pq_conn,
-                                        _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))
-        print("issue pages: {0} written".format(len(issue_paths)))
-    except Exception as exc:                                # noqa: BLE001
-        print("issue pages: skipped ({0})".format(exc))
     # The tracker app (Christopher, 2026-10-18): every tracked item in one
-    # full-page view, with calendar, RSS and CSV. Other parliaments come from
-    # the sidecar tools/make_country_votes.py writes.
+    # full-page view, with calendar, RSS and CSV. Other parliaments' bills
+    # (the sidecar tools/make_country_votes.py writes) wait for their own
+    # country editions.
     from src import tracker_app as _tracker
     try:
         t_path, t_n, t_changed = _tracker.build(
             os.path.join(ROOT, "partner_site"), pq_conn, datetime.date.today(),
             _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")),
-            _tracker.load_country_sidecar())
+            ())   # the UK edition: Westminster and the devolved legislatures only (Christopher, 2026-10-19)
         print("tracker: {0} item(s), {1} change(s) -> {2}".format(t_n, t_changed, t_path))
     except Exception as exc:                                # noqa: BLE001
         print("tracker: skipped ({0})".format(exc))
+        t_n = None
+    # The UK's Vote briefs page (Christopher, 2026-10-22): the division briefs in
+    # data/briefs/ as pages, before the home page so its search finds them.
+    from src import vote_brief_pages as _vote_briefs
+    try:
+        print("vote briefs: {0} UK brief(s)".format(_vote_briefs.write_uk(os.path.join(ROOT, "partner_site"))))
+    except Exception as exc:                                # noqa: BLE001
+        print("vote briefs: skipped ({0})".format(exc))
+    # The staff site's home page (Christopher, 2026-10-19): this edition as a
+    # dashboard; partner.build_site makes it index.html.
+    from src import home_page as _home
+    try:
+        h_path = _home.build(os.path.join(ROOT, "partner_site"), partner_md,
+                             counts={"tracked": t_n, "archive": len(weeks), "issues": len(
+                                 [a for a in _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
+                                  if a not in partner.HIDDEN_AREAS])},
+                             built=datetime.date.today().strftime("%a %d %b %Y").replace(" 0", " "),
+                             db=os.path.join(ROOT, "data", "parl-monitor.db"))
+        print("home page: {0}".format(h_path))
+    except Exception as exc:                                # noqa: BLE001
+        print("home page: skipped ({0})".format(exc))
+    # The country editions' home, edition and tracker pages (src/country_site.py,
+    # 19 October 2026): built only when TRACKER_COUNTRIES turns them on. Off,
+    # the default, this writes nothing and prints nothing.
+    from src import country_site as _country_site
+    try:
+        for line in _country_site.summary_lines(_country_site.build_all(
+                os.path.join(ROOT, "partner_site"), pq_conn, datetime.date.today(),
+                _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))):
+            print(line)
+    except Exception as exc:                                # noqa: BLE001
+        print("country site: skipped ({0})".format(exc))
+    # The questions and answers page (src/questions_page.py, 24 October 2026):
+    # every parliament's written questions on our issues, full width.
+    from src import questions_page as _questions_page
+    try:
+        print("questions page: {0}".format(_questions_page.build(
+            os.path.join(ROOT, "partner_site"), pq_conn,
+            _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))))
+    except Exception as exc:                                # noqa: BLE001
+        print("questions page: skipped ({0})".format(exc))
     pq_conn.close()
     site = partner.build_site(os.path.join(ROOT, "partner_site"), week, partner_md, weeks,
                               pq_rows=pq_edition.pq_rows,
@@ -344,14 +380,21 @@ def main():
                         # one also has no raw payload yet for the page to render.
                         # First run, 2026-09-10: 13 of 23 signed-off divisions.
                         ("tracker ledger", ["tools/ledger_tracker_divisions.py"]),
-                        ("vote tracker", ["tools/make_vote_tracker.py"]),
-                        ("msp votes", ["tools/make_msp_votes.py"]),
-                        # Wales and NI in one call: the tool builds every
-                        # nation when it is given no arguments.
-                        ("ms/mla votes", ["tools/make_devolved_votes.py"]),
+                        # The UK's vote pages on the shared template (src/uk_vote_pages.py):
+                        # Westminster, Holyrood, the Senedd and the NI Assembly. The old
+                        # partner trackers (mp-votes, msp-votes, ms-votes, mla-votes) are
+                        # gone (23 October 2026: Chris, "Remove the partner vote trackers").
+                        ("uk vote pages", ["tools/make_country_votes.py", "--country", "uk", "--country", "sp",
+                                           "--country", "sd", "--country", "ni"]),
                         ("5ca sheets", ["tools/make_5ca_web.py"]),
                         ("5ca matrix", ["tools/make_5ca_matrix.py"]),
                         ("briefs", ["tools/make_briefs.py"]),
+                        # Tell each bill brief's review task when its bill has moved
+                        # on or closed (22 November 2026, Chris: "Build 1").
+                        ("brief stage updates", ["tools/brief_stage_updates.py"]),
+                        # Pre-fill the Evaluate stage of every closed campaign's brief
+                        # that has its petition linked (rulebook section 35).
+                        ("brief evaluate", ["tools/brief_evaluate.py", "--due"]),
                         ("brief sheets", ["tools/publish_briefs_to_drive.py"]),
                         # Flag the week's debates for the evening pack task
                         # (17 Sept 2026): the week-ahead's debate-shaped items on
@@ -408,6 +451,16 @@ def main():
         print("5ca tracker: {0}".format(tracker_out[0].strip() if tracker_out else "ok"))
     except Exception as exc:
         print("5ca tracker: failed ({0}); edition unaffected".format(exc))
+
+    # Every page of the staff site in the shared sidebar (Christopher,
+    # 2026-10-19), after the last step above that writes one.
+    try:
+        done = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "wrap_site.py"),
+                               os.path.join(ROOT, "partner_site")],
+                              check=True, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        print((done.stdout or b"").decode("utf-8", "replace").strip())
+    except Exception as exc:
+        print("wrap-site: failed ({0}); pages keep their own layout".format(exc))
 
     # The per-area CSVs are what a campaigner pastes into a Campaigns Brief, so
     # they are refreshed with the tracker rather than left at whatever date they

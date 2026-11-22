@@ -1,6 +1,6 @@
 # Groningen van, D.A.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `afc7a846-0edb-4172-a6ac-f924caf1b69b`
@@ -13,11 +13,24 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (11 September 2025 to 11 November 2025); VVD (12 May 2026 to 31 August 2026).
 
-## Votes on our ground (88)
+## 5CA placement
+
+- abortion (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-23; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
+
+## Votes on our ground (95)
 
 Recorded positions (6): “Tegen” 5, “Voor” 1.
-DERIVED positions (82, from the group's vote, X5; not recorded per member): “Voor” 43, “Tegen” 39.
-By area (every vote): abortion: “Tegen” 11, “Voor” 3; assisted dying: “Voor” 2; sex-based rights: “Voor” 14, “Tegen” 4; parental rights and education: “Tegen” 4, “Voor” 4; free speech and civil liberties: “Voor” 8, “Tegen” 3; religious freedom: “Tegen” 15, “Voor” 6; marriage and family: “Voor” 3, “Tegen” 2; surrogacy and embryology: “Voor” 7, “Tegen” 6; prostitution and trafficking: “Tegen” 1.
+DERIVED positions (89, from the group's vote, X5; not recorded per member): “Voor” 47, “Tegen” 42.
+By area (every vote): abortion: “Tegen” 12, “Voor” 3; assisted dying: “Voor” 2; sex-based rights: “Voor” 14, “Tegen” 4; parental rights and education: “Tegen” 5, “Voor” 4; free speech and civil liberties: “Voor” 10, “Tegen” 4; religious freedom: “Tegen” 15, “Voor” 7; marriage and family: “Voor” 4, “Tegen” 3; surrogacy and embryology: “Voor” 7, “Tegen” 6; prostitution and trafficking: “Tegen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5.
 
 The latest 20:
 
@@ -34,6 +47,8 @@ The latest 20:
 | 30 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Moorman over scholen voldoende ruimte bieden om gelijkwaardigheid te stimuleren in het kader van burgerschapsonderwijs](https://www.tweedekamer.nl/zoeken?qry=2026Z13423) | parental rights and education, tier 2 |
 | 30 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Ceder en Moorman over het bestaande aanbod rond suïcidepreventie goed ontsluiten voor scholen](https://www.tweedekamer.nl/zoeken?qry=2026Z13419) | assisted dying, tier 2 |
 | 23 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Groningen c.s. over onderzoek naar de strafbaarstelling van het online verspreiden van medische desinformatie](https://www.tweedekamer.nl/zoeken?qry=2026Z13843) | free speech and civil liberties, tier 2 |
+| 23 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Kostić en Zalinyan over zich met medestanders in de EU inzetten voor een verbod op pfas-houdende bestrijdingsmiddelen](https://www.tweedekamer.nl/zoeken?qry=2026Z13568) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 23 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over het onderzoeken van de situatie van Syrische christenen](https://www.tweedekamer.nl/zoeken?qry=2026Z13492) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Diederik van Dijk c.s. over het onderzoeken van de situatie van…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 23 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Raijer over afzien van een verlaging van de leerplichtige leeftijd naar 4 jaar](https://www.tweedekamer.nl/zoeken?qry=2026Z13342) | parental rights and education, tier 2 |
 | 23 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Boomsma over het schrappen van de meld- en overlegplicht voor zover sprake is van seksuele intimidatie; on: Wijzigin…](https://www.tweedekamer.nl/zoeken?qry=2026Z11643) | prostitution and trafficking, tier 2 |
 | 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Dobbe c.s. over de Ghanese wetgeving die inzet op strafbaarstelling en gevangenisstraf voor de lhbtiqa+-gemeenschap en bo…](https://www.tweedekamer.nl/zoeken?qry=2026Z12936) | sex-based rights, tier 2 |
@@ -41,10 +56,8 @@ The latest 20:
 | 16 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Meetelen over de jeugdbescherming landelijk en eenduidig organiseren](https://www.tweedekamer.nl/zoeken?qry=2026Z12864) | parental rights and education, tier 2 |
 | 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Podt c.s. over signalen van discriminerende lhbtiq+-content door grote onlineplatforms betrekken bij het toezicht op de n…](https://www.tweedekamer.nl/zoeken?qry=2026Z12645) · their vote meant: to adopt the motion asking that reports of discriminatory LGBTIQ+ content on large online platforms be taken into account when supervising compliance with the Digital Services Act (read by the free session judge) | sex-based rights, free speech and civil liberties, tier 1 |
 | 16 Jun 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Clemminck over aandacht voor culturele en religieuze factoren als oorzaken van dalende acceptatie bij de monitoring van d…](https://www.tweedekamer.nl/zoeken?qry=2026Z12644) | sex-based rights, tier 2 |
-| 16 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Clemminck over geen steun geven aan bindende EU-verplichtingen op het terrein van onderwijs, gezinsbeleid en familierecht…](https://www.tweedekamer.nl/zoeken?qry=2026Z12643) · their vote meant: to reject the motion on withholding support from binding EU obligations on education, family policy and family law beyond the treaties (read by the free session judge) | marriage and family, tier 1 |
-| 16 Jun 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Clemminck en Keijzer over de verdere uitvoering van de nationale aanpak moslimdiscriminatie aanhouden](https://www.tweedekamer.nl/zoeken?qry=2026Z12573) | religious freedom, tier 2 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

@@ -1,6 +1,6 @@
 # Bayr Petra, MA MLS
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9D Wien Süd (W)
@@ -13,10 +13,25 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (20 December 2002 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2021-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2019-03-27; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (396)
+
+DERIVED positions (396, from the group's vote, X5; not recorded per member): “Dafür” 253, “Dagegen” 143.
+By area (every vote): abortion: “Dafür” 11, “Dagegen” 5; assisted dying: “Dafür” 20, “Dagegen” 3; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 50, “Dagegen” 32; parental rights and education: “Dagegen” 12, “Dafür” 10; free speech and civil liberties: “Dafür” 12, “Dagegen” 5; religious freedom: “Dafür” 34, “Dagegen” 18; marriage and family: “Dafür” 90, “Dagegen” 61; surrogacy and embryology: “Dafür” 7, “Dagegen” 3; prostitution and trafficking: “Dafür” 9, “Dagegen” 2; organ donation: “Dafür” 5.
 
 The latest 20:
 
@@ -43,34 +58,57 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+376 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 13 Dec 2022 | [Verankerung von Stealthing im Sexualkundeunterricht](https://www.parlament.gv.at/gegenstand/XXVII/A/3043) | XXVII/A/3043 | named on the item (Selbständiger Entschließungsantrag) | parental rights and education |
-| 23 Jun 2020 | [illegaler Organhandel in China](https://www.parlament.gv.at/gegenstand/XXVII/AEA/25) | XXVII/AEA/25 | named on the item (Selbständiger Ausschuss-Entschließungsantrag) | organ donation |
-| 28 May 2020 | [Schluss mit dem diskriminierenden Erlass gegen intergeschlechtliche Menschen](https://www.parlament.gv.at/gegenstand/XXVII/A/577) | XXVII/A/577 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
-| 3 Apr 2020 | [verschreibungspflichtige Abgabe von Mifepriston (Mifegyne ®) in Apotheken](https://www.parlament.gv.at/gegenstand/XXVII/A/416) | XXVII/A/416 | named on the item (Selbständiger Entschließungsantrag) | abortion |
+| 13 Dec 2022 | [Verankerung von Stealthing im Sexualkundeunterricht (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3043) | XXVII/A/3043 | named on the item (Selbständiger Entschließungsantrag) | parental rights and education |
+| 23 Jun 2020 | [illegaler Organhandel in China (ÖVP, GRÜNE, NEOS, SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/AEA/25) | XXVII/AEA/25 | named on the item (Selbständiger Ausschuss-Entschließungsantrag) | organ donation |
+| 28 May 2020 | [Schluss mit dem diskriminierenden Erlass gegen intergeschlechtliche Menschen (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/577) | XXVII/A/577 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 3 Apr 2020 | [verschreibungspflichtige Abgabe von Mifepriston (Mifegyne ®) in Apotheken (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/416) | XXVII/A/416 | named on the item (Selbständiger Entschließungsantrag) | abortion |
 
-## Questions on our ground (7)
+## Questions on our ground (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 25 Apr 2024 | [Internationale Praktiken rund um das Thema Leihmutterschaft - beantwortet durch 17861/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18446) | XXVII/J/18446 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
-| 25 Apr 2024 | [Internationale Praktiken rund um das Thema Leihmutterschaft - beantwortet durch 17850/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18445) | XXVII/J/18445 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
+| 25 Apr 2024 | [Internationale Praktiken rund um das Thema Leihmutterschaft - beantwortet durch 17861/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/18446) | XXVII/J/18446 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
+| 25 Apr 2024 | [Internationale Praktiken rund um das Thema Leihmutterschaft - beantwortet durch 17850/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/18445) | XXVII/J/18445 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
 | 15 Feb 2022 | [Nationale Strategie gegen Antisemitismus - Entscheidung der StA betreffend den Vergleich der Wannseekonferenz mit der Impfpflicht der Twitt…](https://www.parlament.gv.at/gegenstand/XXVII/J/9765) | XXVII/J/9765 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7333/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7424) | XXVII/J/7424 | named on the item (Schriftliche Anfrage) | organ donation |
-| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7326/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7423) | XXVII/J/7423 | named on the item (Schriftliche Anfrage) | organ donation |
-| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7322/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7422) | XXVII/J/7422 | named on the item (Schriftliche Anfrage) | organ donation |
-| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7329/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7421) | XXVII/J/7421 | named on the item (Schriftliche Anfrage) | organ donation |
+| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7333/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/7424) | XXVII/J/7424 | named on the item (Schriftliche Anfrage) | organ donation |
+| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7326/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/7423) | XXVII/J/7423 | named on the item (Schriftliche Anfrage) | organ donation |
+| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7322/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/7422) | XXVII/J/7422 | named on the item (Schriftliche Anfrage) | organ donation |
+| 19 Jul 2021 | [Was wurde aus der Entschließung betreffend illegalen Organhandel in China? - beantwortet durch 7329/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/7421) | XXVII/J/7421 | named on the item (Schriftliche Anfrage) | religious freedom, organ donation |
+| 17 Dec 2013 | [Verknüpfung der Prävention von HIV/Aids und anderen sexuell übertragbaren Krankheiten mit Sexualpädagogik und Familienplanung in Österreich…](https://www.parlament.gv.at/gegenstand/XXV/J/271) | XXV/J/271 | named on the item (Schriftliche Anfrage) | parental rights and education |
+| 15 Jan 2013 | [Befragungsmethoden von LGBTI-Asylwerbern/innen im Bundesasylamt - beantwortet durch 13344/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/J/13581) | XXIV/J/13581 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 20 Sep 2012 | [Antisemitismus und Polizei - beantwortet durch 12424/AB (GRÜNE, SPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/J/12664) | XXIV/J/12664 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (14)
+## Committees and groups (18)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Außenpolitischer Ausschuss (Mitglied, since 26 February 2025); Außenpolitischer Ausschuss (Obfrau, since 2 April 2025); Außenpolitischer Ausschuss (Schriftführerin, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Finanzausschuss (Mitglied, since 26 February 2025); Finanzausschuss (Schriftführerin, since 2 December 2025); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Schriftführerin, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 19 March 2025); Ständiger Unterausschuss in ESM-Angelegenheiten (Ersatzmitglied, since 25 February 2025); Unvereinbarkeitsausschuss (Ersatzmitglied, since 25 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Brasilien, Guyana, Suriname (Mitglied); Parlamentarische Gruppe Österreich-Kasachstan, Kirgisistan, Mongolei, Tadschikistan, Turkmenistan, Usbekistan (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Obfrau); Parlamentarische Gruppe Österreich-Zentralamerika (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | European Parliamentary Forum on Sexual and Reproductive Rights | Präsidentin (bis 18.11.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Global Council For Political Renewal (GCPR) | Zweite stellvertretende Vorsitzende des Rates für Menschenrechte und humanitäre Hilfe | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | International Planned Parenthood Federation | Member of the Policy, Strategy and Investment Committee | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreich-Israelische Gesellschaft | Zweite Kassierin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Parliamentarians for Global Action | Member of the Executive Committee und Kassierin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Frauen | Mitglied des Bundesfrauenvorstandes (Beisitzerin) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Frauen Wien | stv. Landesfrauenvorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Frauen Wien Favoriten | Bezirksfrauenvorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Wien Favoriten | stv. Bezirksparteivorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wiener Bildungsakademie | Präsidentin | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 10 June 2025; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

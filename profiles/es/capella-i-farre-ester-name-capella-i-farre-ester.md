@@ -1,0 +1,52 @@
+# Capella i Farré, Ester
+
+Spain. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
+
+- **Party:** not given by the source
+- **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
+
+## Length of service
+
+- Not in the service source read (es-diputados, 21 November 2026: every seat in the Congreso since the Constituent legislature (1977)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
+## Votes on our ground (47)
+
+Recorded positions (47): “Sí” 33, “No” 6, “Abstención” 4, “No vota” 4.
+By area (every vote): abortion: “No vota” 1, “Sí” 1; assisted dying: “Sí” 2; gender medicine and children: “Sí” 1; sex-based rights: “Sí” 25, “Abstención” 4, “No” 3; parental rights and education: “No vota” 1; free speech and civil liberties: “Sí” 5; religious freedom: “No vota” 2; marriage and family: “No” 3, “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 29 May 2018 | Sí | GER (at the vote) | [Moción consecuencia de interpelación urgente del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea, sobre la situació…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=29/05/2018) | sex-based rights, tier 2 |
+| 10 May 2018 | Sí | GER (at the vote) | [Proposición de Ley del Parlamento de Cataluña, de reforma de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, de despenalizac…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=10/05/2018) · their vote meant: to pass the text “Proposición de Ley del Parlamento de Cataluña, de reforma de la Ley Orgánica 10/1995, de…” as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 12 Apr 2018 | Sí | GER (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Integral para la igualdad de trato y la no discriminación.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=12/04/2018) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, Integral para la igualdad de trato…” as a whole (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 20 Mar 2018 | No | GER (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa al incremento de la edad para contraer matrimonio.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=20/03/2018) | marriage and family, tier 2 |
+| 13 Mar 2018 | Sí | GER (at the vote) | [Proposición de Ley del Grupo Parlamentario de Esquerra Republicana, Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de novie…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=13/03/2018) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario de Esquerra Republicana, Orgánica por la que…” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 22 Feb 2018 | No | GER (at the vote) | [Votación de la enmienda a la totalidad de texto alternativo a la Proposición de Ley contra la discriminación por orientación sexual, identi…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=22/02/2018) · their vote meant: against the alternative text (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 30 Nov 2017 | Sí | GER (at the vote) | [Propuesta de los Grupos Parlamentarios Socialista, Confederal de Unidos Podemos-En Comú Podem-En Marea, Ciudadanos, de Esquerra Republicana…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=30/11/2017) | sex-based rights, tier 2 |
+| 30 Nov 2017 | Sí | GER (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la reforma de la Ley 3/2007, de 15 de marzo, reguladora de la rectificación reg…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=30/11/2017) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, para la reforma de la Ley 3/2007…” as a whole (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
+| 23 Nov 2017 | Sí | GER (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, relativa a que el Gobierno apruebe por Decreto-Ley, en caso de prórroga presupues…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=23/11/2017) | sex-based rights, tier 2 |
+| 17 Oct 2017 | No vota | GER (at the vote) | [Del Grupo Parlamentario Ciudadanos, sobre el adoctrinamiento ideológico en los centros educativos en España.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=17/10/2017) | parental rights and education, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 56. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 57. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 58. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | No | GER (at the vote) | [Votos particulares del Grupo Parlamentario Ciudadanos Voto particular 8. Acuerdo de la Comisión de Igualdad, en relación con el Informe de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Abstención | GER (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Voto particular 9. Acuerdo de la Comisión de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Voto particular 10. Acuerdo de la Comisión d…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Votos particulares 11, 14, 16 a 18, 25, 33,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Voto particular 15.. Acuerdo de la Comisión…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Votos particulares 19, 20, 28 y 36. Acuerdo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+| 28 Sep 2017 | Sí | GER (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Votos particulares 21, 24, 26 y 29. Acuerdo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
+
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The parliamentary group the vote file names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

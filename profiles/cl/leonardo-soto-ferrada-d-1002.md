@@ -1,18 +1,18 @@
 # Leonardo Soto Ferrada
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `D-1002`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (74)
+## Votes on our ground (76)
 
-Recorded positions (74): “Afirmativo” 65, “No Vota” 5, “Abstención” 2, “En Contra” 2.
-By area (every vote): gender medicine and children: “Afirmativo” 3, “No Vota” 3, “Abstención” 1; sex-based rights: “Afirmativo” 4, “No Vota” 4, “En Contra” 2; parental rights and education: “Afirmativo” 55, “No Vota” 1; free speech and civil liberties: “Afirmativo” 1; marriage and family: “En Contra” 2, “Abstención” 1, “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 1.
+Recorded positions (76): “Afirmativo” 66, “No Vota” 6, “Abstención” 2, “En Contra” 2.
+By area (every vote): gender medicine and children: “Afirmativo” 3, “No Vota” 3, “Abstención” 1; sex-based rights: “Afirmativo” 4, “No Vota” 4, “En Contra” 2; parental rights and education: “Afirmativo” 55, “No Vota” 1; free speech and civil liberties: “Afirmativo” 1; religious freedom: “Afirmativo” 1, “No Vota” 1; marriage and family: “En Contra” 2, “Abstención” 1, “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 1.
 
 The latest 20:
 
@@ -39,7 +39,13 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Grupo Bicameral de Transparencia (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

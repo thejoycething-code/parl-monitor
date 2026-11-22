@@ -1,6 +1,6 @@
 # Zadić Alma, Dr., LL.M.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** GRÜNE; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9 Wien (W)
@@ -13,6 +13,18 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 - **What the source covers:** every Nationalrat and Bundesrat mandate the Parliament's biographies list. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: Liste Pilz (9 November 2017 to 19 November 2018); Parlamentsklub JETZT (20 November 2018 to 8 July 2019); OK (9 July 2019 to 22 October 2019); GRÜNE (23 October 2019 to 7 January 2020); GRÜNE (24 October 2024 to now).
+
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Votes on our ground (56)
 
@@ -61,7 +73,7 @@ The latest 20:
 | 10 Jun 2021 | ["Stoppt Femizide. Endlich ein Ende der Gewalt gegen Frauen"](https://www.parlament.gv.at/gegenstand/XXVII/AUA/199) | XXVII/AUA/199 | named on the item (Ausschussbegutachtung) | sex-based rights |
 | 12 Mar 2020 | ["Abtreibungsverbot in Österreich".](https://www.parlament.gv.at/gegenstand/XXVII/AUA/41) | XXVII/AUA/41 | named on the item (Ausschussbegutachtung) | abortion |
 
-## Questions on our ground (161)
+## Questions on our ground (164)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -73,26 +85,40 @@ The latest 20:
 | 20 Nov 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 116/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/117) | XXVIII/J/117 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 18 Nov 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten](https://www.parlament.gv.at/gegenstand/XXVII/AB/18804) | XXVII/AB/18804 | named on the item (Anfragebeantwortung) | sex-based rights |
 | 24 Oct 2024 | [Entwicklung von Hasskriminalität und vorurteilsmotivierten Verbrechen im Jahr 2024 - beantwortet durch 5/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/37) | XXVIII/J/37 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
-| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 18804/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/19448) | XXVII/J/19448 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 18 Sep 2024 | ["LGBTQ"-Propaganda auf Steuerzahlerkosten - beantwortet durch 18804/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/19448) | XXVII/J/19448 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 27 Aug 2024 | [Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung](https://www.parlament.gv.at/gegenstand/XXVII/AB/18378) | XXVII/AB/18378 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
 | 12 Aug 2024 | [Obsorge für unbegleitete Minderjährige ab dem ersten Tag durch die Kinder- und Jugendhilfe](https://www.parlament.gv.at/gegenstand/XXVII/AB/18226) | XXVII/AB/18226 | named on the item (Anfragebeantwortung) | marriage and family |
 | 12 Aug 2024 | [Einrichtung eines zentralen Registers über Samen- und Eizellspenden](https://www.parlament.gv.at/gegenstand/XXVII/AB/18225) | XXVII/AB/18225 | named on the item (Anfragebeantwortung) | surrogacy and embryology |
 | 9 Aug 2024 | ["Endlich Transparenz über Entwicklung von Hasskriminalität in Österreich schaffen!"](https://www.parlament.gv.at/gegenstand/XXVII/AB/18189) | XXVII/AB/18189 | named on the item (Anfragebeantwortung) | free speech and civil liberties |
 | 6 Aug 2024 | [Anzahl der in Österreich geschlossenen Kinderehen 2024](https://www.parlament.gv.at/gegenstand/XXVII/AB/18178) | XXVII/AB/18178 | named on the item (Anfragebeantwortung) | marriage and family |
 | 29 Jul 2024 | [Islamismusverdächtiger konnte fast zwei Jahre lang Justizwache-Ausbildung absolvieren](https://www.parlament.gv.at/gegenstand/XXVII/AB/18151) | XXVII/AB/18151 | named on the item (Anfragebeantwortung) | religious freedom |
-| 27 Jun 2024 | [Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung - beantwortet durch 18378/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18982) | XXVII/J/18982 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
-| 20 Jun 2024 | [Anzahl der in Österreich geschlossenen Kinderehen 2024 - beantwortet durch 18178/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18939) | XXVII/J/18939 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 12 Jun 2024 | [Obsorge für unbegleitete Minderjährige ab dem ersten Tag durch die Kinder- und Jugendhilfe - beantwortet durch 18226/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18793) | XXVII/J/18793 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 12 Jun 2024 | [Einrichtung eines zentralen Registers über Samen- und Eizellspenden - beantwortet durch 18225/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18791) | XXVII/J/18791 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
-| 11 Jun 2024 | [Endlich Transparenz über Entwicklung von Hasskriminalität in Österreich schaffen! - beantwortet durch 18189/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/18777) | XXVII/J/18777 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 27 Jun 2024 | [Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung - beantwortet durch 18378/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/18982) | XXVII/J/18982 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
+| 20 Jun 2024 | [Anzahl der in Österreich geschlossenen Kinderehen 2024 - beantwortet durch 18178/AB (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/J/18939) | XXVII/J/18939 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 12 Jun 2024 | [Obsorge für unbegleitete Minderjährige ab dem ersten Tag durch die Kinder- und Jugendhilfe - beantwortet durch 18226/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/18793) | XXVII/J/18793 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 12 Jun 2024 | [Einrichtung eines zentralen Registers über Samen- und Eizellspenden - beantwortet durch 18225/AB (ÖVP)](https://www.parlament.gv.at/gegenstand/XXVII/J/18791) | XXVII/J/18791 | named on the item (Schriftliche Anfrage) | surrogacy and embryology |
+| 11 Jun 2024 | [Endlich Transparenz über Entwicklung von Hasskriminalität in Österreich schaffen! - beantwortet durch 18189/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/18777) | XXVII/J/18777 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 
-141 earlier item(s) are in the store.
+144 earlier item(s) are in the store.
 
-## Committees and groups (10)
+## Committees and groups (13)
 
 - **Committees:** **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); **Justizausschuss (Obmannstellvertreterin, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für innere Angelegenheiten (Mitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Mitglied, since 26 February 2025); Geschäftsordnungsausschuss (Mitglied, since 25 February 2025); Geschäftsordnungsausschuss (Schriftführerin, since 17 June 2025); Immunitätsausschuss (Ersatzmitglied, since 25 October 2024); Verfassungsausschuss (Mitglied, since 26 February 2025); Verfassungsausschuss (Schriftführerin, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bosnien-Herzegowina, Kosovo (Obfrau); Parlamentarische Gruppe Österreich-Kroatien (Mitglied); Parlamentarische Gruppe Österreich-Polen (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2024 |  | 5 (über 12.000 Euro) | 2024-01-01 to now |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Margaretha Lupac-Stiftung für Parlamentarismus und Demokratie | Mitglied des Kuratoriums (ab 31.01.2025) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Bund | Bundesministerin für Justiz (bis 03.03.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 26 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

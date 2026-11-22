@@ -95,7 +95,7 @@ class AtTheVote(Base):
         self.assertIn(mp.SAMPLE_MARK, text)
         self.assertIn("| 1 Jun 2026 | YES | KO (at the vote) | [głosowanie nad całością; on: "
                       "Pkt 3. Projekt ustawy o ochronie życia]", text)
-        self.assertIn("never a verdict", text)
+        self.assertIn("only where a vote has a verdict", text)
         self.assertNotIn("—", text)
         index = open(os.path.join(out, "pl", "index.md"), encoding="utf-8").read()
         self.assertIn("[Anna Nowak](anna-nowak-10-1.md)", index)

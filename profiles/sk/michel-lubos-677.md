@@ -1,0 +1,39 @@
+# Micheľ, Ľuboš
+
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
+
+- **Party:** -; latest seen in the member list
+- **Constituency or region:** Prešovský
+- **Elected on the list of:** Slovenská demokratická a kresťanská únia - Demokratická strana
+- **Source id:** `677`
+
+## Length of service
+
+- **Terms in the source:** term 4, Slovenská demokratická a kresťanská únia – Demokratická strana (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
+## Votes on our ground (7)
+
+Recorded positions (7): “0 (neprítomný)” 7.
+By area (every vote): sex-based rights: “0 (neprítomný)” 1; parental rights and education: “0 (neprítomný)” 1; marriage and family: “0 (neprítomný)” 5.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 27 Apr 2010 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o bodoch z informácie 1 až 6. Návrh poslancov Národnej rady Slovenskej republiky Martina Kuruca a Juraja Lišku na vydanie zákona…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=26852) | marriage and family, tier 1 |
+| 27 Apr 2010 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Madej, 1. návrh. Návrh poslancov Národnej rady Slovenskej republiky M…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=26853) | marriage and family, tier 1 |
+| 27 Apr 2010 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Madej, 2. návrh. Návrh poslancov Národnej rady Slovenskej republiky M…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=26854) | marriage and family, tier 1 |
+| 27 Apr 2010 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Martina Kuruca a Juraja Lišku na vydanie zákona,…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=26856) | marriage and family, tier 1 |
+| 9 Mar 2010 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Martina Kuruca a Jur…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=26726) | marriage and family, tier 1 |
+| 10 Feb 2010 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Daniela Lipšica na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=26444) | sex-based rights, tier 2 |
+| 9 Feb 2010 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Lászlóa Szigetiho na…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=26400) | parental rights and education, tier 2 |
+
+## Notes
+
+- Party: The club the vote page groups each member under (no club: independent). Positions are the Národná rada's codes, with its word beside each.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

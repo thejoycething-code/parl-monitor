@@ -89,3 +89,7 @@ Asylum Bill.
   backup workflow will record a gap if the WAF refuses them.
 - The edition renderer (another branch) reads these tables; nothing here
   renders them.
+
+## Secondary legislation: SSIs, WSIs and NI Statutory Rules (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+Westminster's SIs were followed; the devolved legislatures' were not. src/secondary_leg_sources/_lgu.py (sp.py, sd.py, ni.py) reads legislation.gov.uk (The National Archives' documented open data; robots.txt allows, Crawl-delay 5): each type's year list in one request (`/ssi/2026/data.feed?results-count=500`), classified on title, SI heading and explanatory note (a title match at any tier, else tier 1), then each one on our ground's `made/data.xml`: made, laid (the body named), coming into force, and the procedure in its own words ("laid before and approved by resolution of the Scottish Parliament"; "Laid before the Assembly in draft"). No annulment deadline is dated (recess days are not printed). A step of each devolved weekly (jobs/sp-weekly.sh, sd-weekly.sh, ni-weekly.sh and their workflows), shown under "Secondary legislation on our ground" in the UK edition's devolved section. Live on 23 October 2026: 417 SSIs, 168 WSIs and 212 NI rules in the year; 6, 1 and 3 on our ground. See docs/country-parity-handover.md, "Source the data where we are short".

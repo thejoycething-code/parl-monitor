@@ -26,6 +26,10 @@
 # published, and this script exits 0 so the caller commits the sidecars with
 # it. Any other failure publishes NOTHING and exits non-zero.
 # mini_run: commit profiles briefs
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
+# 2026): in a lane of its own, on a copy of the store; the lock only to merge
+# and publish (tools/collect_save.sh). MINI_COLLECT=0 runs it the old way.
+# mini_run: collect-outside-lock
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -37,9 +41,13 @@ if [ "${DO_RECLASSIFY:-}" = "true" ]; then
 fi
 rc=0
 # DO4 (Chris, 10 October 2026): backfill the 2020-2024 period's votes too.
-# The current period is always read first (tools/do_rollcalls.py), so the
-# backfill only spends what the budget leaves, spread over a few runs; what
-# is stored is not asked again. DO_BACKFILL=false turns it off.
+# The current period's iniciativas and then the votes are read first
+# (tools/do_rollcalls.py), then the 2020-2024 votes (until 13 November 2026
+# --period read that period's iniciativas only, never its votes), then its
+# iniciativas, so the backfill only spends what the budget leaves,
+# and it resumes where it stopped (13 November 2026: it restarted from page 1
+# each week and starved the votes; none after 8 July 2025 was stored).
+# DO_BACKFILL=false turns it off.
 periods=()
 if [ "${DO_BACKFILL:-true}" = "true" ]; then
   periods=(--period 2020-2024)
@@ -47,7 +55,24 @@ fi
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/do_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS")" "${periods[@]}" || rc=$?
+# The third argument keeps the later budgeted steps' 900 s (the amendment
+# text, the gov docs and secondary legislation steps, below) out of it.
+python3 tools/do_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" "${periods[@]}" || rc=$?
+# The modificaciones a vote decided (20 October 2026, branch gaps-latam,
+# tools/amendment_text.py, src/amendtext_do.py): read from the sitting's acta
+# in the SIL (published two to nine months late; a session with no acta yet
+# is a gap retried next run). Within five minutes; exit 3 is gaps recorded.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/amendment_text.py --cc do --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
+    || [ $? -eq 3 ] || echo "  [gap] do-amendment-text failed; the next run retries"
+fi
+# Government publications and secondary legislation (20 October 2026, branch
+# gaps-latam): the Consultoría Jurídica's Gaceta Oficial índices and public
+# consultations on draft regulations (src/gov_doc_sources/do.py) into
+# gov_docs, then the decrees and drafts on our ground into sec_leg
+# (src/secondary_leg_sources/do.py, a mirror). Never fatal.
+bash tools/gov_docs_step.sh do
+bash tools/secondary_leg_step.sh do
 # Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py):
 # this country's watched and tier-1 votes not briefed yet, written to
 # data/briefs/ and sent in one DM to Chris alone, de-duplicated in
@@ -72,6 +97,38 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_service.py do \
     || echo "  [gap] member-service: do not fully read; last run's rows kept"
 fi
+# The sittings ahead (tools/country_agenda.py do, src/agenda.py; 23 October 2026:
+# Chris, 'source the data where we are short'): the Cámara de Diputados' order of the day (src/agendas/do.py: the SIL's sesion/ordenes and one PDF a sitting, at most four),
+# into country_agenda after the collector so the bills they name match this
+# week's store, for the Latam monitor's countdown. A failure is a [gap] line;
+# last week's points stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/country_agenda.py do || echo "  [gap] the week-ahead agenda step failed"
+fi
+# What was said in the Cámara de Diputados (tools/do_chamber.py, 13 November
+# 2026): each sitting's Debates transcript, or its Acta once that replaces
+# it, each member's contribution matched on its own words, into do_speeches.
+# Time-boxed to what is left of the hour (at most ten minutes), six
+# transcripts a run; never fatal, skipped on GitHub (tools/chamber_step.sh).
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  bash tools/chamber_step.sh do "$SECONDS"
+fi
+# The Senate's votes worked out from its plenary actas (tools/do_senate_actas.py,
+# 19 November 2026): the DSpace archive memoriahistorica.senadord.gob.do,
+# actas from 2022 not read yet, oldest first, at most ten minutes of what is
+# left. Per-senator rows only where the voters are proven (Chris: "proven
+# ones score, flagged"). The first runs work through the 262-acta backlog;
+# later weeks read the few new ones (posted two to eight months late).
+# Never fatal; exit 3 is gaps recorded.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  sen_budget=$(bash tools/collector_budget.sh 600 "$SECONDS")
+  if [ "$sen_budget" -gt 60 ]; then
+    python3 tools/do_senate_actas.py --budget-seconds "$sen_budget" \
+      || [ $? -eq 3 ] || echo "  [gap] do-senate-actas failed; the next run retries"
+  else
+    echo "  [gap] do-senate-actas: no time left this run; the next run reads it"
+  fi
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/do/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.
@@ -93,5 +150,6 @@ python3 tools/country_briefs.py --cc do \
   || echo "  [gap] country-briefs failed for do; last week's briefs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
-python3 tools/raw_state.py --push
+python3 tools/raw_state.py --push || RAW_PUSH_FAILED=1   # never skips the store push (11 Nov 2026: hu-weekly)
 python3 tools/db_state.py --push
+[ -z "${RAW_PUSH_FAILED:-}" ] || exit 1

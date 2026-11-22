@@ -1,18 +1,19 @@
 # Paula Labra Besserer
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `D-1136`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 12 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
-## Votes on our ground (70)
+## Votes on our ground (72)
 
-Recorded positions (70): “En Contra” 45, “Abstención” 9, “Afirmativo” 8, “No Vota” 8.
-By area (every vote): gender medicine and children: “Afirmativo” 2, “No Vota” 1; sex-based rights: “No Vota” 4, “Afirmativo” 3, “Abstención” 1, “En Contra” 1; parental rights and education: “En Contra” 44, “Abstención” 7, “Afirmativo” 5; free speech and civil liberties: “Abstención” 1, “Afirmativo” 1; marriage and family: “No Vota” 4; prostitution and trafficking: “No Vota” 1.
+Recorded positions (72): “En Contra” 46, “Abstención” 9, “No Vota” 9, “Afirmativo” 8.
+By area (every vote): gender medicine and children: “Afirmativo” 2, “No Vota” 1; sex-based rights: “No Vota” 4, “Afirmativo” 3, “Abstención” 1, “En Contra” 1; parental rights and education: “En Contra” 44, “Abstención” 7, “Afirmativo” 5; free speech and civil liberties: “Abstención” 1, “Afirmativo” 1; religious freedom: “En Contra” 1, “No Vota” 1; marriage and family: “No Vota” 4; prostitution and trafficking: “No Vota” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,7 +40,7 @@ The latest 20:
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

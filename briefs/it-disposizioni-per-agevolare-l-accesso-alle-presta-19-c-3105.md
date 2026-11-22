@@ -35,13 +35,13 @@ Life
 
 What: Disposizioni per agevolare l'accesso alle prestazioni sanitarie di crioconservazione degli ovociti a scopo precauzionale. Who: Dep. Loizzo Simona, Dep. Centemero Giulio. The decision lies with the Camera dei deputati. Where it stands: da assegn. a commis. (last recorded event: 2026-09-15). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Disposizioni per agevolare l'accesso alle prestazioni sanitarie di crioconservazione degli ovociti a scopo precauzionale (19/C.3105)
 - Who: Dep. Loizzo Simona, Dep. Centemero Giulio; Camera dei deputati
 - Stage: da assegn. a commis. (2026-09-15)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Camera dei deputati: FDI 120, PD-IDP 73, LEGA 60, FI-PPE 54, M5S 51, MISTO 22, AZ-PER-RE 10, AVS 10, NM(N-C-U-I)-M 8, IV-C-RE 7.
+- 5CA summary: 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Camera dei deputati (parlamentari).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 364; allies (++): 16; firm opponents (--): 35, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Camera dei deputati (parlamentari).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Camera dei deputati: FDI 120, PD-IDP 73, LEGA 60, FI-PPE 54, M5S 51, MISTO 22, AZ-PER-RE 10, AVS 10, NM(N-C-U-I)-M 8, IV-C-RE 7.
+1. **Vote arithmetic:** 212 with us, 137 against, 66 undecided or with no record (Camera dei deputati).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Camera dei deputati): ++ x16  + x196  0 x66  - x102  -- x35. Targets (Y): 364. The sheet is beside this file: it-disposizioni-per-agevolare-l-accesso-alle-presta-19-c-3105-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -166,6 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `19/C.3105`. Add a `bill_directions` line (direction with/against, why) to config/it_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc it --confirm-direction 19/C.3105 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: camera surrogacy and embryology, from CONFIRMED readings only. Readings for area 10: 45 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Italian.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -174,3 +176,7 @@ Changelog:
 
 - 2026-10-12 tools/country_briefs.py drafted every cell
 - 2026-10-17 tools/country_briefs.py refreshed by the builder
+- 2026-10-19 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-14 tools/country_briefs.py refreshed by the builder

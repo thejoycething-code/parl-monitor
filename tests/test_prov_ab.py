@@ -297,8 +297,12 @@ class CollectTests(unittest.TestCase):
         self.assertGreater(stats["tally_gaps"], 0)
         self.assertTrue(any("tally check failed" in g for g in ctx.gaps))
         self.assertEqual(conn.execute("SELECT status FROM prov_sittings").fetchone()[0], "gap")
-        ok = conn.execute("SELECT positions_ok FROM prov_divisions WHERE division_key='ab-31-1-2024-12-03-2'").fetchone()[0]
-        self.assertEqual(ok, 0)
+        ok, note = conn.execute("SELECT positions_ok, tally_note FROM prov_divisions "
+                                "WHERE division_key='ab-31-1-2024-12-03-2'").fetchone()
+        # One member short (12 November 2026): the printed names are trusted,
+        # asterisked; the sitting stays owed all the same.
+        self.assertEqual(ok, 1)
+        self.assertTrue(ps.is_partial(note))
         ctx, stats = self.run_collect(conn)
         self.assertEqual(stats["records_read"], 1)             # owed, so read again
 
@@ -538,6 +542,7 @@ class RosterLegislatureTests(unittest.TestCase):
 JOHNSON_KEY = "ab-28-1-2013-11-19-2"
 NOTOTAL_KEY = "ab-28-1-2012-12-03-7"
 MISNUMBERED_KEY = "ab-29-1-2015-11-26-3"
+WILSON_KEY = "ab-28-1-2013-05-13-2"
 
 
 def reviewed(**sections):
@@ -651,7 +656,7 @@ class ReviewedDivisionTests(unittest.TestCase):
                 pn.ReviewedDivisions.load("ab", fh.name)
         finally:
             os.unlink(fh.name)
-        self.assertEqual(sorted(self.shipped.by), [NOTOTAL_KEY, JOHNSON_KEY, MISNUMBERED_KEY])
+        self.assertEqual(sorted(self.shipped.by), sorted([NOTOTAL_KEY, JOHNSON_KEY, MISNUMBERED_KEY, WILSON_KEY]))
 
 
 class JointBillTests(unittest.TestCase):
@@ -718,3 +723,29 @@ class NameRunTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AddedFromHansardTests(unittest.TestCase):
+    """13 May 2013: the V&P prints 14 against over 13 names; Hansard names Wilson."""
+
+    def test_wilson_added(self):
+        from src import prov_names as pn
+        rev = pn.ReviewedDivisions.load("ab")
+
+        class Res:
+            def resolve(self, label, date, legislature, document=None):
+                return "k-" + label, "test"
+
+            def term_for(self, member, date, legislature=None):
+                return {"member_key": member}
+
+            def party_at(self, member, date, legislature=None):
+                return None
+
+        names = ["Anderson", "Blakeman", "Smith", "Anglin", "Donovan", "Swann", "Barnes", "Hale", "Towle",
+                 "Bikman", "Mason", "Bilous", "Notley"]
+        raw = {"yeas": 36, "nays": 14, "yea_labels": ["Y%d" % k for k in range(36)], "nay_labels": names}
+        votes, ok, note = ab.resolve_division(raw, Res(), "2013-05-13", 28, reviewed=rev,
+                                              division_key="ab-28-1-2013-05-13-2")
+        self.assertTrue(ok, note)
+        self.assertIn("0828", {v["member_key"] for v in votes if v["position"] == "Nay"})

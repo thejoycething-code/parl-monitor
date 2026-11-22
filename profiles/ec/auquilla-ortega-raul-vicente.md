@@ -1,0 +1,43 @@
+# AUQUILLA ORTEGA RAÚL VICENTE
+
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `AUQUILLA ORTEGA RAUL VICENTE`
+
+## Votes on our ground (47)
+
+Recorded positions (47): “SI” 25, “NO” 15, “ABSTENCION” 7.
+By area (every vote): abortion: “ABSTENCION” 1, “NO” 1, “SI” 1; sex-based rights: “SI” 11, “ABSTENCION” 2, “NO” 2; parental rights and education: “ABSTENCION” 4, “SI” 4, “NO” 3; free speech and civil liberties: “SI” 10, “NO” 9; religious freedom: “SI” 1; prostitution and trafficking: “SI” 3; organ donation: “SI” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 10 May 2021 | SI | not known (as listed, not at the vote) | Informe que recomienda la ratificación del Acuerdo entre el Gobierno de la República del Ecuador y el Gobierno de los Emiratos Árabes Unido… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 6 May 2021 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y Combatir la Viole… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 9 Mar 2021 | SI | not known (as listed, not at the vote) | Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Educación Intercultural / Aprobación del Proyecto… | parental rights and education, tier 2 |
+| 26 Jan 2021 | SI | not known (as listed, not at the vote) | Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de… | free speech and civil liberties, tier 1 |
+| 10 Dec 2020 | SI | not known (as listed, not at the vote) | Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Aprobación del Proyecto de Ley Orgá… · their vote meant: to approve the text “Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 27 Aug 2020 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante de la Comisión Multipartidista de Investigación de las denuncias presentadas en contra de… | free speech and civil liberties, tier 1 |
+| 25 Aug 2020 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Reconsideración de lo resuelto por el Pl… | abortion, tier 2 |
+| 25 Aug 2020 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Código Orgánico de Salud / Aprobación del Proyecto de Código Orgáni… | abortion, tier 2 |
+| 17 Sep 2019 | NO | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Reformatoria del Código Integral Penal / Moción Número Dos: Aprobación de los artículos 33, 34… · their vote meant: against approving it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 4 Apr 2019 | SI | not known (as listed, not at the vote) | Proyecto de Resolución de rechazo a los actos violentos y femicidio en la ciudad de Latacunga, provincia de Cotopaxi; y convocatoria de ent… | sex-based rights, tier 2 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para el al… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción para la ra… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
+| 14 Feb 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Parcial al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación / Moción presentada… | free speech and civil liberties, tier 1 |
+| 10 Jan 2019 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe No Vinculante respecto de la Objeción Parcial al Proyecto de Ley Orgánica Interpretativa a la Disposici… | parental rights and education, tier 2 |
+| 13 Nov 2018 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre el Informe para Segundo Debate del Proyecto de Ley Orgánica Interpretativa a la Disposición General Novena de la L… | parental rights and education, tier 2 |
+| 13 Sep 2018 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra de los niños, niñas y adolescentes y exhortar a la… · their vote meant: to adopt the resolution or decision “Proyecto de Resolución para rechazar los delitos de violencia sexual cometidos en contra…” (by rule, from the vote's wording and the bill) | sex-based rights, religious freedom, prostitution and trafficking, tier 1 |
+| 23 Jan 2018 | ABSTENCION | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Moción de allanamiento a… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Bloque 3: Ratificaciones… | sex-based rights, tier 2 |
+| 23 Jan 2018 | SI | not known (as listed, not at the vote) | Objeción Parcial del Proyecto de Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Bloque 2: Ratificaciones… | sex-based rights, tier 2 |
+
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

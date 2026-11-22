@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:pl-row-db79c1c98a-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Rozpatrzenie petycji w sprawie nadzoru nad komornikami sądowymi (BKSP-153-X-1036/26)
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties\,Marriage family
+DESCRIPTION:Komisja do spraw petycji\; also on the agenda: rozpatrzenie petycji w sprawie zmiany ustawy z dnia 23 kwietnia 1964 r. kodeks cywilny w
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PET
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-8e21884c5e-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Informacja na temat sytuacji mężczyzn w Polsce w kontekście polityki społecznej\, ze szczególnym uwzględnieniem zdrowia\, aktywności zawodowej\, ojcostwa i bezpieczeństwa społecznego
+CATEGORIES:Marriage family
+DESCRIPTION:Komisja polityki społecznej i rodziny\, subcommittee
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PSR
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-e7e8424433-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druk nr 3267)
+CATEGORIES:Marriage family
+DESCRIPTION:Komisja do spraw deregulacji
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=DER
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-fe5168b137-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Rozpatrzenie poselskiego projektu ustawy o minimalnym wynagrodzeniu za pracę (druk nr 1811).
+CATEGORIES:Freedom of religion
+DESCRIPTION:Komisja gospodarki i rozwoju
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=GOR
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-b63b6b9164-20261117@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Date: Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 3268 )
+CATEGORIES:Assisted dying\,Free speech\, privacy and civil liberties
+DESCRIPTION:Plenary\, sitting 69 (3 days\, to 19 nov)\; also on the agenda: sprawozdanie komisji zdrowia o poselskim projekcie ustawy o zmianie ustawy o prawach
+URL:https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=69
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-b77cdc401e-20261118@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Rozpatrzenie poprawek zgłoszonych w czasie drugiego czytania do projektu ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (druki nr 2621 i 3326).
+CATEGORIES:Assisted dying
+DESCRIPTION:Komisja zdrowia
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=ZDR
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-526c03d134-20261129@parl-monitor
+DTSTAMP:20261116T060000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Closes: Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego
+CATEGORIES:Freedom of religion
+DESCRIPTION:Consultation closes on an MPs' bill to abolish the Church Fund and end its use to pay social insurance contributions for clergy\, which bears on public funding arrangements for religious ministers.
+URL:https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F36623%2F2026
+END:VEVENT
+END:VCALENDAR

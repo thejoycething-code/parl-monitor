@@ -1,0 +1,11 @@
+{"name": "Dee Dunn", "given_name": "Dee", "family_name": "Dunn", "gender": "female", "image": null,
+ "other_info": {}, "links": [],
+ "memberships": [
+  {"url": "/politicians/memberships/6002/", "start_date": "2025-04-28", "end_date": null,
+   "party": {"name": {"en": "Liberal Party of Canada"}, "short_name": {"en": "Liberal"}},
+   "label": {"en": "Liberal MP for Halifax"},
+   "riding": {"name": {"en": "Halifax"}, "province": "NS", "id": 12006}},
+  {"url": "/politicians/memberships/5002/", "start_date": "2021-09-20", "end_date": "2025-04-27",
+   "party": {"name": {"en": "New Democratic Party"}, "short_name": {"en": "NDP"}},
+   "label": {"en": "NDP MP for Halifax"},
+   "riding": {"name": {"en": "Halifax"}, "province": "NS", "id": 12006}}]}
