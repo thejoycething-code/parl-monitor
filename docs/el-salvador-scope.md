@@ -540,6 +540,15 @@ Quema Agrícola ...").
 - Live on 20 October 2026, run on the Mini with its runner Python (the
   reader copied to a temporary folder, removed after): 12 issues (16
   September to 1 October), 112 instruments, no gaps.
+- **Refused since 15 November 2026.** The list API answers 403 to the
+  Mini, and GitHub's probe run 45042699593 (22 November) got a Cloudflare
+  "Just a moment..." challenge on robots.txt itself. The site refuses
+  programs from both, and the challenge is never worked around. The reader
+  now asks once a run: a refusal is logged as a `[skip]` with that note (no
+  gap, no breaker), and the week the site answers again it reads on as
+  before. A timeout or a TLS failure is still a gap. The 8 November run was
+  the last that read it (118 issues listed). Chris, 22 November 2026: "Yes,
+  all three".
 - Written questions: none exist. The Asamblea's correspondence piezas are
   initiatives; interpelaciones and llamados would be plenary piezas already
   stored, answered orally with no transcript online (probed 20 October 2026).

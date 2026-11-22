@@ -2380,6 +2380,9 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--canton", nargs="*", choices=ORDER, help="default: every canton read")
+    ap.add_argument("--exclude", nargs="*", choices=ORDER, default=[],
+                    help="cantons read elsewhere this run (22 November 2026: Ticino by the "
+                         "weekly's GitHub half); left alone, no gap")
     ap.add_argument("--reclassify", action="store_true")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--today", default=None, help=argparse.SUPPRESS)   # tests: a fixed day
@@ -2395,7 +2398,7 @@ def main(argv=None):
         except AttributeError:
             pass
     today = args.today or datetime.date.today().isoformat()
-    cantons = args.canton or list(ORDER)
+    cantons = [c for c in (args.canton or ORDER) if c not in args.exclude]
     if args.dry_run:
         for canton in cantons:
             try:

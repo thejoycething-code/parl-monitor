@@ -26,6 +26,9 @@ if [ "$budget" -le 60 ]; then
   echo "  [gap] ${cc}-regional-agenda: no time left this run (${spent}s spent); the stored forward agenda stands"
   exit 0
 fi
+# REGIONAL_AGENDA_EXCLUDE: region codes read elsewhere this run (22 November
+# 2026: Ticino by the Switzerland weekly's GitHub half), left alone here.
 python3 tools/regional_agenda.py "$cc" --budget-seconds "$budget" \
+  ${REGIONAL_AGENDA_EXCLUDE:+--exclude $REGIONAL_AGENDA_EXCLUDE} \
   || echo "  [gap] ${cc}-regional-agenda exited $? (regions not read are in the gaps table); the store and edition go on"
 exit 0

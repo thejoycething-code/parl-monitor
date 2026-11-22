@@ -156,6 +156,20 @@ def months(today):
     return [(d.year, d.month), (prev.year, prev.month)]
 
 
+# A REFUSAL (22 November 2026, Chris: "Yes, all three"). From 15 November
+# the list API answers 403 to the Mini, and GitHub's probe run 45042699593
+# got a Cloudflare "Just a moment..." challenge on robots.txt itself: the
+# site refuses programs from both. Never worked around. The first list
+# request that is refused ends the run as a skip (one request a week, no
+# breaker, no fresh gap); the note says why, and the week it answers again
+# the reader reads on as before. A timeout or a TLS failure is still a gap.
+REFUSED = ("HTTP Error 403", "HTTP Error 429", "Just a moment")
+
+
+def refused(exc):
+    return any(r in str(exc) for r in REFUSED)
+
+
 def fetch(client, today, log=print):
     start = (datetime.date.fromisoformat(today) - datetime.timedelta(days=DAYS)).isoformat()
     issues, gaps = [], []
@@ -165,6 +179,11 @@ def fetch(client, today, log=print):
                                    "list-{0}-{1:02d}".format(year, month))
             issues += parse_list(raw)
         except Exception as exc:                        # noqa: BLE001
+            if refused(exc) and not issues:
+                return G.fetched([], skipped=True, note=(
+                    "refused: www.diariooficial.gob.sv turns programs away (HTTP 403 / Cloudflare "
+                    "challenge, the Mini and GitHub's runners, since 15 November 2026); asked "
+                    "once a run, never worked around"))
             gaps.append("issue list {0}-{1:02d} unreadable: {2}".format(year, month, str(exc)[:140]))
     issues = sorted({i["id"]: i for i in issues if (i["date"] or "") >= start}.values(),
                     key=lambda i: i["date"], reverse=True)[:MAX_ISSUES]

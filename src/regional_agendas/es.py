@@ -940,7 +940,14 @@ REGIONS = {
                     note="asambleamadrid.es answers every path, robots.txt included, with a Sucuri "
                          "firewall page (403 / JavaScript challenge); never bypassed. No open-data "
                          "copy of the agenda found (datos.comunidad.madrid's API is robots-disallowed)"),
-    "vc": ra.region("Comunitat Valenciana", reader=read_vc),
+    # 22 November 2026 (Chris: "Yes, all three"): no route while the host
+    # does not answer anyone we run from. read_vc stays: when it answers
+    # again, put reader=read_vc back and drop the status.
+    "vc": ra.region("Comunitat Valenciana", status="no-route",
+                    note="www.cortsvalencianes.es does not answer the Mini or GitHub's runners "
+                         "(robots.txt times out: the Mini on 14 and 21 November 2026, GitHub's "
+                         "probe run 45042699593 on 22 November; on 7 November it failed "
+                         "CERTIFICATE_VERIFY_FAILED); re-probe before restoring the reader"),
     "ga": ra.region("Galicia", status="blocked",
                     note="parlamentodegalicia.gal (and .es) answer Akamai 403 'Access Denied' on "
                          "every path, robots.txt included"),
