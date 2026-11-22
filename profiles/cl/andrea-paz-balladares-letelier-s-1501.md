@@ -1,0 +1,45 @@
+# Andrea Paz Balladares Letelier
+
+Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
+
+- **Party:** R.N.; latest seen in the member list
+- **Constituency or region:** 9 (Región del Maule)
+- **Source id:** `S-1501`
+
+## Length of service
+
+- Not in the service source read (cl-militancias, 19 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+
+## Party history
+
+- Partido Renovación Nacional: 11 March 2026 to now (the BCN's militancies)
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Jul 2026 | Modifica diversos cuerpos legales, con el objeto de agravar las sanciones en el caso de entrega o exhibición de material pornográfico e ina… | 18442-07 | author | free speech and civil liberties, prostitution and trafficking |
+
+## Committees and groups (6)
+
+- **Committees:** Comisión de Agricultura (Integrante); Comisión de Ética y Transparencia del Senado (Integrante); Comisión de Familia, Infancia y Adolescencia. (Integrante); Comisión de Trabajo y Previsión Social (Integrante); Comisión Especial Mixta de Presupuestos (Integrante); Comisión Primera Subcomisión Mixta de Presupuestos (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: ASESORIAS TINGLADO LIMITADA; Cantidad / Porcentaje: 50; Giro registrado en SII: TERMINO DE GIRO; Fecha de adquisición: 06-08-2013; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: CHANPU SPA; Cantidad / Porcentaje: 50; Giro registrado en SII: TERMINO GIRO; Fecha de adquisición: 18-05-2022; Valor Corriente en plazo o Valor Libro: 500.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: LOS GUINDOS CONSULTORES LIMITADA; Cantidad / Porcentaje: 50; Giro registrado en SII: TERMINO DE GIRO; Fecha de adquisición: 24-02-2015; Valor Corriente en plazo o Valor Libro: 2.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: TARGETING CONSULTORES LIMITADA; Cantidad / Porcentaje: 33.33; Giro registrado en SII: TERMINO DE GIRO; Fecha de adquisición: 15-04-2014; Valor Corriente en plazo o Valor Libro: 3.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 9 April 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1782029).
+
+The register's own words; nothing here is a judgement of the interest.
+
+## Notes
+
+- Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

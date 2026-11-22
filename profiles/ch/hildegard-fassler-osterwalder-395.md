@@ -1,0 +1,74 @@
+# Hildegard Fässler-Osterwalder
+
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
+
+- **Party:** SP; latest seen in the member list
+- **Constituency or region:** St. Gallen
+- **Parliamentary group (latest):** S
+- **Status:** not on the source's current list
+- **Source id:** `395`
+
+## Length of service
+
+- **Last period ended:** 3 March 2013
+- **Periods:** 3 March 1997 to 3 March 2013 (Nationalrat; S)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: S (3 March 1997 to 3 March 2013).
+
+Party spells, as the source dates them: SP (3 March 1997 to 3 March 2013).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: S (first 3 December 2007, last 14 December 2012).
+
+## Votes on our ground (174)
+
+Recorded positions (174): “Ja” 110, “Nein” 61, “Nicht teilgenommen” 3.
+By area (every vote): abortion: “Ja” 1, “Nein” 1; assisted dying: “Ja” 3, “Nein” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 4, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 25, “Nein” 23; free speech and civil liberties: “Ja” 18, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Nein” 7, “Ja” 4; marriage and family: “Ja” 45, “Nein” 22; surrogacy and embryology: “Ja” 3; prostitution and trafficking: “Ja” 27, “Nein” 6, “Nicht teilgenommen” 1; organ donation: “Ja” 5, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 168, against it 2.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 14 Dec 2012 | Ja | S (at the vote) | [Annahme des Postulates; on: Facebook-Zugang für Kinder](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123545) · bill's areas | parental rights and education |
+| 14 Dec 2012 | Ja | S (at the vote) | [Annahme des Postulates; on: Anlauf- und Beratungsstellen für Opfer von fürsorgerischen Zwangsmassnahmen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123608) · bill's areas | religious freedom |
+| 14 Dec 2012 | Ja | S (at the vote) | [Annahme des Postulates; on: Zeitgemässes kohärentes Zivil- und insbesondere Familienrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20123607) · bill's areas | marriage and family |
+| 13 Dec 2012 | Ja | S (at the vote) | [Annahme der Motion; on: Mediation. Gemeinsame elterliche Verantwortung fördern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113094) · bill's areas | marriage and family |
+| 13 Dec 2012 | Ja | S (at the vote) | [Mo. 11.4046; on: Adoptionsrecht. Gleiche Chancen für alle Familien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114046) · bill's areas | marriage and family |
+| 28 Sep 2012 | Ja | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Nationales Verhüllungsverbot im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100333) · bill's areas | religious freedom |
+| 28 Sep 2012 | Ja | S (at the vote) | [Schlussabstimmung; on: Betäubungsmittelgesetz. Revision](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20040439) · bill's areas | parental rights and education |
+| 26 Sep 2012 | Ja | S (at the vote) | [Abstimmung; on: Gesetzliche Grundlage für die Aufsicht über die Sterbehilfeorganisationen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20073163) · bill's areas | assisted dying |
+| 26 Sep 2012 | Ja | S (at the vote) | [Gesamtabstimmung; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 26 Sep 2012 | Nein | S (at the vote) | [Ziff. III; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 26 Sep 2012 | Nein | S (at the vote) | [Schlusstitel, Art. 12, Abs. 5; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 133; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |
+| 25 Sep 2012 | Ja | S (at the vote) | [Schlusstitel, Art. 12, Abs. 4; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 311, Abs. 1, Ziff. 2; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 301a; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 301a, Abs. 3; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 301a, Abs. 2, Bst. b; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 301, Abs. 1bis, Ziff. 2; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 301, Abs. 1bis, Ziff. 1; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+| 25 Sep 2012 | Nein | S (at the vote) | [Art. 301, Abs. 1; on: Zivilgesetzbuch. Elterliche Sorge](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20110070) · bill's areas | parental rights and education |
+
+154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Dec 2011 | [Indien als Apotheke der Armen. Kostengünstigen Zugang zu Medikamenten sichern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20114079) | 11.4079 | submitted by | organ donation |
+| 14 Jun 2011 | [14. Juni 2011. Bäuerinnen fallen durchs Netz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20115317) | 11.5317 | submitted by | marriage and family |
+| 10 Mar 2010 | [Lehrgang Basisbildung Kinderbetreuung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103077) | 10.3077 | submitted by | marriage and family |
+| 15 Dec 2008 | [Wohlerworbene Rechte. Widerspruch zur Verfassung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20081130) | 08.1130 | submitted by | marriage and family |
+
+## Notes
+
+- Party: Party is the member's party; the vote record names the parliamentary group (Fraktion) at each vote, which is what each vote line shows.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

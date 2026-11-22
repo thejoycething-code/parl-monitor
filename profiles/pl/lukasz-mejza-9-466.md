@@ -1,0 +1,58 @@
+# Łukasz Mejza
+
+Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Poland members](index.md).
+
+- **Party:** niez.; latest seen in the member list
+- **Constituency or region:** Zielona Góra (8)
+- **Status:** not on the source's current list
+- **Source id:** `9/466`
+
+## Length of service
+
+- Not in the service source read (pl-sejm-terms, 15 November 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: niez. (first 16 March 2021, last 30 August 2023).
+
+## Votes on our ground (299)
+
+Recorded positions (299): “NO” 153, “YES” 104, “ABSENT” 29, “ABSTAIN” 12, “VOTE\_VALID” 1.
+By area (every vote): abortion: “ABSTAIN” 4, “NO” 1, “YES” 1; sex-based rights: “NO” 3, “ABSENT” 1; parental rights and education: “NO” 93, “YES” 56, “ABSENT” 6, “ABSTAIN” 5; free speech and civil liberties: “YES” 22, “NO” 19, “VOTE\_VALID” 1; religious freedom: “ABSENT” 10, “NO” 4, “YES” 3; marriage and family: “NO” 31, “YES” 19, “ABSENT” 12, “ABSTAIN” 3; surrogacy and embryology: “NO” 3, “YES” 3.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 Aug 2023 | NO | niez. (at the vote) | [poprawki nr 3-5 oraz 7-10; on: Pkt. 41 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo oświatowe oraz niekt…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=169) | parental rights and education, tier 2 |
+| 30 Aug 2023 | YES | niez. (at the vote) | [poprawki nr 1-2, 6 i 11; on: Pkt. 41 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo oświatowe oraz niektór…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=168) | parental rights and education, tier 2 |
+| 17 Aug 2023 | YES | niez. (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 35 Drugie czytanie komisyjnego projektu uchwały w sprawie Sprawozdania Krajowej Rady Radiofonii…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=161) | free speech and civil liberties, tier 2 |
+| 17 Aug 2023 | NO | niez. (at the vote) | [poprawka 1; on: Pkt. 35 Drugie czytanie komisyjnego projektu uchwały w sprawie Sprawozdania Krajowej Rady Radiofonii i Telewizji z działaln…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=160) | free speech and civil liberties, tier 2 |
+| 17 Aug 2023 | YES | niez. (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druk…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=157) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
+| 17 Aug 2023 | YES | niez. (at the vote) | [poprawka 5; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=156) | parental rights and education, tier 2 |
+| 17 Aug 2023 | ABSENT | niez. (at the vote) | [poprawki nr 2-4; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=155) | parental rights and education, tier 2 |
+| 17 Aug 2023 | NO | niez. (at the vote) | [poprawka 1; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=154) | parental rights and education, tier 2 |
+| 17 Aug 2023 | NO | niez. (at the vote) | [wniosek o odrzucenie w całości projektu.; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatow…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=153) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawka 15; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektó…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=99) | marriage and family, tier 2 |
+| 28 Jul 2023 | ABSENT | niez. (at the vote) | [poprawka 13; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektó…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=98) | marriage and family, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawka 9; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektór…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=97) | marriage and family, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawka 8; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektór…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=96) | marriage and family, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawka 7; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektór…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=95) | marriage and family, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawka 5; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektór…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=94) | marriage and family, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawka 3; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektór…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=93) | marriage and family, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawki nr 2, 4, 6, 10-12, 14 i 16; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=92) | marriage and family, tier 2 |
+| 28 Jul 2023 | NO | niez. (at the vote) | [poprawka 1; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektór…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=91) | marriage and family, tier 2 |
+| 28 Jul 2023 | YES | niez. (at the vote) | [poprawki nr 18-20; on: Pkt. 11 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Karta Nauczyciela oraz niektórych…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=69) · bill's areas | parental rights and education, tier 2 |
+| 28 Jul 2023 | YES | niez. (at the vote) | [poprawka 17; on: Pkt. 11 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Karta Nauczyciela oraz niektórych innych…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=68) · bill's areas | parental rights and education, tier 2 |
+
+279 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the Sejm's vote record names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

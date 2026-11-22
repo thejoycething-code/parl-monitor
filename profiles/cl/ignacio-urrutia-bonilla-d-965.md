@@ -1,0 +1,47 @@
+# IGNACIO URRUTIA BONILLA
+
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `D-965`
+
+## Length of service
+
+- Not in the service source read (cl-militancias, 19 November 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+
+## Votes on our ground (42)
+
+Recorded positions (42): “Afirmativo” 32, “En Contra” 10.
+By area (every vote): abortion: “Afirmativo” 14; parental rights and education: “Afirmativo” 8, “En Contra” 8; marriage and family: “Afirmativo” 6, “En Contra” 2; prostitution and trafficking: “Afirmativo” 2; organ donation: “Afirmativo” 2.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 4 Mar 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 | parental rights and education |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7254-07 Inadmisibilidad indicación propuesta por Comisión de Derechos Humanos | abortion |
+| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7254-07 Texto propuesto por el Senado | abortion |
+| 14 May 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7254-07 | abortion |
+| 9 May 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 Texto de la Comisión de Familia con las modificaciones o enmiendas introducidas por la Comisión de Constitución, con la… | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 134 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 | marriage and family |
+| 3 Nov 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 1° y 2°, salvo el numeral 3 del artículo 1° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 Numeral 3 del artículo 1° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 3° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 4° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 6° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 7° | abortion |
+| 14 Sep 2011 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7526-13 8° | abortion |
+
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

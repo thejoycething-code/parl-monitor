@@ -1,0 +1,72 @@
+# Claude Ruey
+
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
+
+- **Party:** FDP-Liberale; latest seen in the member list
+- **Constituency or region:** Waadt
+- **Parliamentary group (latest):** RL
+- **Status:** not on the source's current list
+- **Source id:** `505`
+
+## Length of service
+
+- **Last period ended:** 4 December 2011
+- **Periods:** 6 December 1999 to 4 December 2011 (Nationalrat; L / RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: L (6 December 1999 to 30 November 2003); RL (1 December 2003 to 4 December 2011).
+
+Party spells, as the source dates them: LPS (6 December 1999 to 4 December 2011).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: RL (first 3 December 2007, last 30 September 2011).
+
+## Votes on our ground (102)
+
+Recorded positions (102): “Ja” 34, “Nicht teilgenommen” 33, “Nein” 30, “Enthaltung” 5.
+By area (every vote): abortion: “Nein” 1, “Nicht teilgenommen” 1; assisted dying: “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nicht teilgenommen” 1; sex-based rights: “Nein” 4, “Ja” 2, “Nicht teilgenommen” 1; parental rights and education: “Ja” 6, “Nicht teilgenommen” 5, “Nein” 3, “Enthaltung” 1; free speech and civil liberties: “Ja” 7, “Nicht teilgenommen” 4; religious freedom: “Ja” 3, “Nein” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; marriage and family: “Nein” 18, “Nicht teilgenommen” 15, “Ja” 11, “Enthaltung” 3; surrogacy and embryology: “Ja” 2, “Nein” 1; prostitution and trafficking: “Ja” 8, “Nicht teilgenommen” 7, “Nein” 1; organ donation: “Ja” 3, “Nicht teilgenommen” 2, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 48, against it 16.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Sep 2011 | Nein | RL (at the vote) | [Adopter la motion; on: Schutz von Migrantinnen, die Opfer ehelicher Gewalt wurden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103515) · bill's areas | sex-based rights |
+| 28 Sep 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter la motion; on: Sicherstellung der gesetzlichen Vertretung von unbegleiteten minderjährigen Asylsuchenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103323) · bill's areas | parental rights and education |
+| 28 Sep 2011 | Enthaltung | RL (at the vote) | [Adopter la motion; on: Kinderrechte im Dublin-Verfahren. Ermöglichung der Familienzusammenführung bei unbegleiteten minderjährigen Asylsuch…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103322) · bill's areas | parental rights and education |
+| 28 Sep 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter la motion; on: Berücksichtigung des Kindeswohls bei der Beurteilung der Wegweisung von unbegleiteten minderjährigen Asylsuchenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103321) · bill's areas | parental rights and education |
+| 28 Sep 2011 | Ja | RL (at the vote) | [Adopter la motion; on: Wahrung der Kinderrechte bei der Unterbringung von unbegleiteten minderjährigen Asylsuchenden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103320) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |
+| 28 Sep 2011 | Enthaltung | RL (at the vote) | [Adopter la motion; on: Personenkontrolle. Effizienter Datenzugriff der Sozialversicherungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103206) · bill's areas | marriage and family |
+| 28 Sep 2011 | Enthaltung | RL (at the vote) | [Adopter la motion; on: Runter mit den Masken!](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103173) · bill's areas | religious freedom |
+| 28 Sep 2011 | Ja | RL (at the vote) | [Adopter la motion; on: Verstärkung der Migrationsaussenpolitik](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103071) · bill's areas · **against their party's majority** (derived from the roll call) | prostitution and trafficking |
+| 17 Jun 2011 | Ja | RL (at the vote) | [09.439 et 10.308 - Vote final; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID oh…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas | free speech and civil liberties |
+| 17 Jun 2011 | Ja | RL (at the vote) | [Adopter la motion; on: Beseitigung der Heiratsstrafe](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20104127) · bill's areas | marriage and family |
+| 8 Jun 2011 | Ja | RL (at the vote) | [Adopter le postulat; on: Überprüfung des Informationskonzepts für Katastrophenfälle](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113322) · bill's areas | free speech and civil liberties |
+| 12 Apr 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter la motion; on: Streichung des Schwangerschaftsabbruchs aus dem Leistungskatalog der obligatorischen Krankenpflegeversicherung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093525) · bill's areas | abortion |
+| 12 Apr 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter la motion; on: Streichung von Geschlechtsumwandlungen aus dem Leistungskatalog](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093524) · bill's areas | gender medicine and children |
+| 18 Mar 2011 | Ja | RL (at the vote) | [Vote final; on: Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20100065) · their vote meant: to pass the text “Zuteilung von Organen zur Transplantation. Vereinbarung mit Liechtenstein” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 18 Mar 2011 | Nein | RL (at the vote) | [Vote final; on: Ein Kind, eine Zulage](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20060476) | marriage and family, tier 2 |
+| 17 Mar 2011 | Nicht teilgenommen | RL (at the vote) | [Vote sur l'ensemble; on: Allen Schweizer Staatsangehörigen auch weiterhin den Bezug einer herkömmlichen, nichtbiometrischen ID ohne Chip zu…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090439) · bill's areas | free speech and civil liberties |
+| 16 Mar 2011 | Ja | RL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Entkriminalisierung von Cannabis](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20090488) · bill's areas | parental rights and education |
+| 15 Mar 2011 | Nicht teilgenommen | RL (at the vote) | [Proposition de la majorité (donner suite); on: Für einen Elternurlaub](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20080330) · bill's areas | marriage and family |
+| 3 Mar 2011 | Nicht teilgenommen | RL (at the vote) | [Proposition de la commission (adopter la motion); on: Effektivität und Effizienz im Bereich Jugendmedienschutz und Bekämpfung von Internetk…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20103466) · bill's areas | parental rights and education |
+| 2 Mar 2011 | Nicht teilgenommen | RL (at the vote) | [Adopter la motion; on: Lex Helvetica](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093452) · bill's areas | religious freedom |
+
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 2 Mar 2011 | [Schutz bedrängter Christen in der Türkei](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20113040) | 11.3040 | submitted by | religious freedom |
+| 2 Jun 2008 | [Gefährdete Religionsfreiheit in Algerien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20085165) | 08.5165 | submitted by | religious freedom |
+
+## Notes
+
+- Party: Party is the member's party; the vote record names the parliamentary group (Fraktion) at each vote, which is what each vote line shows.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
