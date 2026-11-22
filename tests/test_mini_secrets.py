@@ -273,6 +273,15 @@ class TemplateTests(unittest.TestCase):
         self.assertNotIn("ANTHROPIC_AUTH_TOKEN", names)
         self.assertIn("PM_SYNC_DSN", names)
 
+    def test_no_comment_holds_a_reference(self):
+        # pass-cli inject parses comment lines too: a placeholder reference there
+        # fails the whole template on the Mini (22 November 2026).
+        for name in TEMPLATES:
+            for line in open(os.path.join(ROOT, "config", name), encoding="utf-8"):
+                if line.lstrip().startswith("#"):
+                    self.assertNotIn("{{", line, name)
+                    self.assertNotIn("pass://", line, name)
+
     def test_no_template_holds_a_value(self):
         for name in TEMPLATES:
             text = open(os.path.join(ROOT, "config", name), encoding="utf-8").read()
