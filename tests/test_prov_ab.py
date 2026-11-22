@@ -531,6 +531,28 @@ class RosterLegislatureTests(unittest.TestCase):
         r = pn.Resolver.from_conn(conn, "ab")
         self.assertEqual(r.resolve("Notley", "2019-06-05", 30)[0], "0791")
 
+    def test_a_member_who_left_since_the_page_was_read_is_read_again(self):
+        """Shane Getson (22 November 2026): his page was read while he sat,
+        so his 31st Legislature term stayed open after the roster listed him
+        as a former member. Notley, former on the fixture roster, stands in."""
+        conn = db.init_db(db.connect(":memory:"))
+        rows = {r["mid"]: r for r in ab.parse_roster(fx("ab_roster_31.html"))}
+        ps.replace_terms(conn, "ab", "0791", [{"legislature": 31, "party": "NDP", "start": "2023-05-29",
+                                               "end": None, "party_dated": 1}], "member-page", legislature=31)
+        lines = []
+        ctx = Context(conn, _Client({ab.ROSTER.format(31): fx("ab_roster_31.html"),
+                                     rows["0791"]["href"]: fx("ab_member_0791.html")}),
+                      "ab", log=lines.append, robots=False)
+        ab.fetch_roster(ctx, 31)
+        ends = [r[0] for r in conn.execute("SELECT end FROM prov_member_terms WHERE member_key='0791' "
+                                           "AND legislature=31 AND source='member-page'")]
+        self.assertTrue(ends and all(ends), ends)
+        # and once closed, a later run does not read her page again
+        ctx.client.pages.pop(rows["0791"]["href"])
+        ctx.gaps.clear()
+        ab.fetch_roster(ctx, 31)
+        self.assertFalse([g for g in ctx.gaps if "mid=0791" in g])
+
 
 # -- Christopher's three decisions (2 October 2026) ----------------------------
 #
