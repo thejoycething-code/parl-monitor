@@ -4409,7 +4409,7 @@
       "sha256": "9ff555d56bb34fc6bc539acec7f2b381b561d61cccc0a024e47ea85d29014846"
     },
     "2026-11-22": {
-      "bytes": 385748653,
+      "bytes": 558345554,
       "feeds": [
         "bills",
         "bo-questions",
@@ -4456,6 +4456,9 @@
         "pl-rollcalls",
         "pq",
         "prov-bc",
+        "prov-nt",
+        "prov-nu",
+        "prov-pe",
         "sk-rollcalls",
         "social-posts",
         "stats",
@@ -4467,11 +4470,11 @@
         "whatson",
         "wms"
       ],
-      "files": 30650,
-      "parts": 14,
+      "files": 30887,
+      "parts": 15,
       "published_by": "local",
-      "published_utc": "2026-11-22T21:35:13Z",
-      "sha256": "0602ea236365e119220bfbf6542dd43c4a8ce89d1f8e6b0c3912dc7e22e6e9e5"
+      "published_utc": "2026-11-22T22:10:41Z",
+      "sha256": "a49545f4815c8455ddbefe274834c020d8af4568372d937011939e41fe4e9345"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
