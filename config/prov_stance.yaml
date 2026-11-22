@@ -8025,4 +8025,224 @@ divisions:
       test this entry set itself, the Nay was not about our ground and the
       Yea was Liberal and PC together: evidence only.
 
-bills: []
+bills:
+  # --- Nova Scotia private members' bills -----------------------------------
+  # DRAFTED 22 November 2026 for Christopher ("fill the evidence gaps in NS
+  # and NL"). Every entry is `draft: true` and places nobody until confirmed
+  # (delete the line). Each text was read in full from nslegislature.ca
+  # through the Mac Mini (the laptop's VPN exit is refused). Sponsorship
+  # places only the sponsor, at weight 3, on every area the bill is tagged
+  # with. Newfoundland and Labrador has none: its five bills on our ground
+  # are government bills, and the store holds no sponsors for it.
+  - key: ns-63-2/242
+    title: "Protecting Access to Reproductive Health Care Act"
+    sponsor: "Claudia Chender"
+    source: https://nslegislature.ca/legc/bills/63rd_2nd/1st_read/b242.htm
+    draft: true
+    sponsored: -2
+    why_sponsored: "Sponsored Nova Scotia's abortion 'access zone' law, which bans protest, 'interference' and even informing a person about abortion near clinics, pharmacies and doctors' homes."
+    note: >
+      Passed (Royal Assent, March 2020) as a private member's bill. s.2(f)(iii)
+      makes 'informing or attempting to inform another person concerning issues
+      related to abortion services' interference; s.3 bans it, protest and
+      besetting in an access zone. -2, not -1 as for the Alberta second-reading
+      votes: she wrote the law.
+  - key: ns-63-2/1
+    title: "Affirming Sexual Orientation and Gender Identity Act"
+    sponsor: "Karla MacFarlane"
+    source: https://nslegislature.ca/legc/bills/63rd_2nd/1st_read/b001.htm
+    draft: true
+    sponsored: -1
+    why_sponsored: "Sponsored a ban on any health-care treatment seeking to change the sexual orientation or gender identity of under-18s, with parents barred from consenting."
+    note: >
+      s.2(1) and (4). Exempts 'identity exploration' and sex-reassignment
+      surgery. -1 as for the Quebec conversion reading; CLOSE CALL at -2 for the
+      parental-consent bar.
+  - key: ns-63-2/3
+    title: "Respect for Sexual Orientation and Gender Identity Act"
+    sponsor: "Susan Leblanc"
+    source: https://nslegislature.ca/legc/bills/63rd_2nd/1st_read/b003.htm
+    draft: true
+    sponsored: -1
+    why_sponsored: "Sponsored a ban on conversion therapy for minors in health care and counselling, with representatives barred from consenting."
+    note: >
+      s.2(2) and (4), s.5 (Counselling Therapists Act). Exempts gender-affirming
+      surgery and services. -1 as for ns-63-2/1; CLOSE CALL at -2.
+  - key: ns-62-3/35
+    title: "An Act Respecting Gender-Neutral Identification"
+    sponsor: "Denise Peterson-Rafuse"
+    source: https://nslegislature.ca/legc/bills/62nd_3rd/1st_read/b035.htm
+    draft: true
+    sponsored: -1
+    why_sponsored: "Sponsored a bill removing sex from health cards and offering an 'X' in place of sex on driver's licences."
+    note: >
+      Clauses 1 to 3. Recording sex on identity documents is the sex-based-
+      rights ground.
+  - key: ns-63-1/89
+    title: "An Act Respecting Gender-neutral Identification"
+    sponsor: "Claudia Chender"
+    source: https://nslegislature.ca/legc/bills/63rd_1st/1st_read/b089.htm
+    draft: true
+    sponsored: -1
+    why_sponsored: "Sponsored a bill removing sex from health cards and offering an 'X' in place of sex on driver's licences."
+    note: >
+      Same text as ns-62-3/35.
+  - key: ns-63-2/70
+    title: "Gender-Neutral Identification, An Act Respecting"
+    sponsor: "Claudia Chender"
+    source: https://nslegislature.ca/legc/bills/63rd_2nd/1st_read/b070.htm
+    draft: true
+    sponsored: -1
+    why_sponsored: "Sponsored a bill removing sex from health cards and offering an 'X' in place of sex on driver's licences."
+    note: >
+      Same text as ns-62-3/35, reintroduced.
+  - key: ns-64-1/86
+    title: "Harvey's Law"
+    sponsor: "Keith Irving"
+    source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b086.htm
+    draft: true
+    sponsored: 1
+    why_sponsored: "Sponsored a bill requiring health professionals to give parents balanced, evidence-based information on Down syndrome with a prenatal diagnosis."
+    note: >
+      s.4. The information covers life expectancy, development and family
+      supports, against a prenatal diagnosis that most often ends in abortion.
+      +1: support for life at diagnosis, not a restriction. CLOSE CALL: evidence
+      only if the reviewer reads it as neutral health information.
+  - key: ns-64-1/440
+    title: "Harvey's Law"
+    sponsor: "Keith Irving"
+    source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b440.htm
+    draft: true
+    sponsored: 1
+    why_sponsored: "Sponsored a bill requiring health professionals to give parents balanced, evidence-based information on Down syndrome with a prenatal diagnosis."
+    note: >
+      Same text as ns-64-1/86, reintroduced; s.4 in force from 21 March 2025.
+  - key: ns-65-1/56
+    title: "Harvey's Law"
+    sponsor: "Iain Rankin"
+    source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b056.htm
+    draft: true
+    sponsored: 1
+    why_sponsored: "Sponsored a bill requiring health professionals to give parents balanced, evidence-based information on Down syndrome with a prenatal diagnosis."
+    note: >
+      Same text as ns-64-1/440.
+  - key: ns-65-1/57
+    title: "Down Syndrome Day Act"
+    sponsor: "Iain Rankin"
+    source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b057.htm
+    draft: true
+    placeable: false
+    reason: >
+      Names 21 March Down Syndrome Day; nothing else (passed September 2026).
+      Tagged on 'Down syndrome'.
+  - key: ns-63-3/73
+    title: "Free Birth Control Act"
+    sponsor: "Susan Leblanc"
+    source: https://nslegislature.ca/legc/bills/63rd_3rd/1st_read/b073.htm
+    draft: true
+    placeable: false
+    reason: >
+      Makes prescription and emergency contraception an insured service. Tagged
+      on 'abortion' from s.4(5), a savings clause that keeps surgical abortion
+      and Mifegymiso insured as they are. CLOSE CALL: a reviewer who reads
+      publicly funded emergency contraception as our ground may value it.
+  - key: ns-64-1/80
+    title: "Free Birth Control Act"
+    sponsor: "Claudia Chender"
+    source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b080.htm
+    draft: true
+    placeable: false
+    reason: >
+      As ns-63-3/73.
+  - key: ns-65-1/84
+    title: "Free Birth Control Act"
+    sponsor: "Susan Leblanc"
+    source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b084.htm
+    draft: true
+    placeable: false
+    reason: >
+      As ns-63-3/73.
+  - key: ns-65-1/142
+    title: "Reproductive Healthcare Act"
+    sponsor: "Claudia Chender"
+    source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b142.htm
+    draft: true
+    placeable: false
+    reason: >
+      As ns-63-3/73, plus hormone replacement therapy for menopause.
+  - key: ns-65-1/268
+    title: "Making Women's Reproductive Healthcare Free Act"
+    sponsor: "Claudia Chender"
+    source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b268.htm
+    draft: true
+    placeable: false
+    reason: >
+      Free contraception and menopause treatment (as ns-65-1/142), a Publicly
+      Funded IVF Program, and repeal of the Fertility and Surrogacy Tax Credit.
+      Tagged abortion and surrogacy/embryology; one value would score both
+      areas, and the parts pull different ways (state-funded IVF against us, the
+      surrogacy credit's repeal with us). CLOSE CALL: a reviewer may split it by
+      hand in config/prov_member_amendments.yaml.
+  - key: ns-65-1/219
+    title: "Labour Standards Code (amended)"
+    sponsor: "Iain Rankin"
+    source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b219.htm
+    draft: true
+    placeable: false
+    reason: >
+      Paid leave for victims of gender-based violence. Tagged assisted dying on
+      'coercion' and sex-based rights on 'gender expression' in definitions: not
+      ours.
+  - key: ns-65-1/217
+    title: "Misuse of Non-disclosure Agreements Act"
+    sponsor: "Derek Mombourquette"
+    source: https://nslegislature.ca/legc/bills/65th_1st/1st_read/b217.htm
+    draft: true
+    placeable: false
+    reason: >
+      Limits NDAs concealing harassment and violence. Tagged on 'coercion' and
+      'gender expression' in definitions: not ours.
+  - key: ns-64-1/156
+    title: "Acadian and Francophone Education Act"
+    sponsor: "Ronnie LeBlanc"
+    source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b156.htm
+    draft: true
+    placeable: false
+    reason: >
+      French-first-language school governance. Tagged on 'home education' in a
+      clause on the Minister's supervision of home schooling for Conseil pupils:
+      not ours as introduced.
+  - key: ns-64-1/12
+    title: "Dismantling Racism and Hate Act"
+    sponsor: "Angela Simmonds"
+    source: https://nslegislature.ca/legc/bills/64th_1st/1st_read/b012.htm
+    draft: true
+    placeable: false
+    reason: >
+      A ministerial anti-racism strategy and consultation; no offence or speech
+      restriction. Tagged on 'Islamophobia'.
+  - key: ns-62-3/50
+    title: "Safer Universities and Colleges Act"
+    sponsor: "Lenore Zann"
+    source: https://nslegislature.ca/legc/bills/62nd_3rd/1st_read/b050.htm
+    draft: true
+    placeable: false
+    reason: >
+      Campus sexual-violence policies. Tagged on 'gender expression' in the
+      definition of sexual violence: not ours.
+  - key: ns-63-1/83
+    title: "Safer Universities and Colleges Act"
+    sponsor: "Lenore Zann"
+    source: https://nslegislature.ca/legc/bills/63rd_1st/1st_read/b083.htm
+    draft: true
+    placeable: false
+    reason: >
+      As ns-62-3/50.
+  - key: ns-63-2/102
+    title: "Safer Universities and Colleges Act"
+    sponsor: "Lenore Zann"
+    source: https://nslegislature.ca/legc/bills/63rd_2nd/1st_read/b102.htm
+    draft: true
+    placeable: false
+    reason: >
+      As ns-62-3/50.
