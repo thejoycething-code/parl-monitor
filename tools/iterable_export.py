@@ -20,9 +20,14 @@ user only); each run loads it before opening the list. When
 Iterable signs it out, the run changes nothing, DMs Chris to sign in again,
 and exits 3 (a gap).
 
-THE EXPORT: the saved EN_GB dynamic list (ITERABLE_LIST_ID, in
-~/runner/settings; "Is eligible to receive message types equals EN_GB"),
-Save as, CSV file, only email and geolocations ticked, Export. The file goes to
+THE EXPORT: the saved UK dynamic list (ITERABLE_LIST_ID, in ~/runner/settings:
+444090, "[INTERNAL] UK supporters, pressure map": geolocations.country is GB
+or one of its spellings, or eligible for message type EN_GB), so supporters
+we may no longer email are counted too. Save as, CSV file, only email,
+geolocations and "Is eligible to receive message types" ticked, Export. The
+last marks who is marketable (EN_GB) on the map (Chris, 22 November 2026:
+"some of those will be non marketable so it'd be good if that is
+distinguishable"). The file goes to
 a temporary folder outside the repo, is read by tools/pressure_map.py (only
 the postcode, and the email as an in-memory keyed hash), and is deleted in a
 finally block whatever happens. It is never archived: data/raw is for
@@ -57,10 +62,12 @@ import pressure_map as pm  # noqa: E402
 APP = "https://app.eu.iterable.com"
 PROFILE = os.path.expanduser(os.environ.get("ITERABLE_PROFILE", "~/runner/iterable-profile"))
 STATE = os.path.join(PROFILE, "session.json")          # the signed-in session, owner-only (0600)
-FIELDS = ("email", "geolocations")
+ELIGIBLE = "Is eligible to receive message types"   # the export dialog's label for it
+FIELDS = ("email", "geolocations", ELIGIBLE)         # ticked in the dialog
+COLUMNS = ("email", "geolocations", "subscribedMessageTypeIds")   # the CSV's header for them (measured 22 Nov 2026)
 GUARD = 0.20
 FLOOR = 100000
-SOURCE = "Iterable EN_GB members (weekly, Mac Mini)"
+SOURCE = "Iterable UK supporters (weekly, Mac Mini)"
 TIMEOUT_MS = 120000
 EXPORT_TIMEOUT_MS = 900000
 
@@ -76,10 +83,10 @@ def signed_out(url):
 
 
 def check_header(path):
-    """The export's columns, refused unless email and geolocations are there."""
+    """The export's columns, refused unless email, geolocations and eligibility are there."""
     with open(path, newline="", encoding="utf-8-sig") as fh:
         head = [h.strip().lower() for h in next(csv.reader(fh), [])]
-    missing = [f for f in FIELDS if f not in head]
+    missing = [f for f in COLUMNS if f.lower() not in head]
     if missing:
         raise ValueError("the export has no {0} column (it has: {1})".format(", ".join(missing), ", ".join(head)))
     return head
@@ -236,7 +243,8 @@ def run(today=None, force=False, headless=True, send=None, exporter=None, counte
                "At the Mini, run: python3 tools/iterable_export.py --sign-in (in ~/runner/parl-monitor).", send)
             return 3
         check_header(path)
-        per_seat, missed = (counter or pm.count_seats)([path], None, log)
+        got = (counter or pm.count_seats)([path], None, log)
+        per_seat, missed, marketable = (tuple(got) + (None,))[:3]
     finally:
         shutil.rmtree(folder, ignore_errors=True)           # the export never outlives the run
     total = sum(per_seat.values())
@@ -246,9 +254,11 @@ def run(today=None, force=False, headless=True, send=None, exporter=None, counte
         log("  refused: " + why)
         dm("Pressure map not refreshed: {0}. Last week's map stays.".format(why), send)
         return 1
-    pm.store(per_seat, SOURCE, today, out)
-    line = "Pressure map refreshed from Iterable: {0:,} supporters in {1} seats ({2:+,} on last time){3}.".format(
-        total, len(per_seat), total - old, ", {0:,} not placed".format(missed) if missed else "")
+    pm.store(per_seat, SOURCE, today, out, marketable)
+    line = "Pressure map refreshed from Iterable: {0:,} supporters in {1} seats ({2:+,} on last time){3}{4}.".format(
+        total, len(per_seat), total - old,
+        ", {0:,} of them marketable".format(sum(marketable.values())) if marketable else "",
+        ", {0:,} not placed".format(missed) if missed else "")
     log(line)
     dm(line, send)
     return 0

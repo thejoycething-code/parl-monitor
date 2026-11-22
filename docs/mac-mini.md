@@ -1829,7 +1829,7 @@ in Chrome, with Chris's approval to automate the site.
 
 | Job | When | What | JOB_TIMEOUT | Heartbeat |
 |---|---|---|---|---|
-| `pressure-map` | Saturdays **07:40** | exports the saved EN_GB dynamic list (email and geolocations only), counts per seat, deletes the export, commits the seat file | 2400 | none (does not publish the store) |
+| `pressure-map` | Saturdays **07:40** | exports the saved UK dynamic list (email, geolocations and eligibility only), counts per seat, all and marketable, deletes the export, commits the seat file | 2400 | none (does not publish the store) |
 
 **Sign-in.** The job has its own Chrome profile, `~/runner/iterable-profile`,
 used for nothing else. Chris signs in there himself, at the Mini's screen or
@@ -1848,9 +1848,20 @@ same command again. `python3 tools/iterable_export.py --check` says whether the
 sign-in still holds.
 
 **Setup, once.** `python3 -m pip install playwright` (it drives the installed
-Chrome; no browser download), `ITERABLE_LIST_ID=<id>` in `~/runner/settings`
-(the dynamic list "EN_GB members, pressure map": Is eligible to receive message
-types equals EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
+Chrome; no browser download), `ITERABLE_LIST_ID=444090` in `~/runner/settings`
+(the dynamic list "[INTERNAL] UK supporters, pressure map": geolocations.country
+is GB or one of its spellings, or Is eligible to receive message types equals
+EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
+
+**Marketable (22 November 2026).** The list holds UK supporters whether or not
+we may still email them; the export's eligibility column (headed
+`subscribedMessageTypeIds` in the CSV) marks who is marketable, EN_GB (id 4968).
+`data/seat-supporters.csv` keeps both counts, `supporters` (all) and
+`marketable`; the tracker's constituencies map colours seats by either, or by
+the not marketable remainder, and each seat's panel shows the split. The member
+briefs still rank by all supporters. The earlier list, 444078 (EN_GB members
+only), is no longer exported. The first run on the UK list moves the total by
+more than the guard allows, so it was run once by hand with `--force`.
 
 **Privacy.** The export lands in a temporary folder outside the repo and is
 deleted in a `finally` block whatever happens. It is never archived. Only the
