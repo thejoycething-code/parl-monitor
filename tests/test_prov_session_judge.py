@@ -152,12 +152,14 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(sum("not a provincial item" in x for x in logs), 2)
 
     def test_a_noise_muted_item_is_not_queued(self):
-        tpm.bill(self.conn, "ns-65-1/57", "Down Syndrome Day Act", [1],
+        # a bill no reading covers: a signed one (config/prov_stance.yaml) is
+        # shown whatever the noise filter says, as ns-65-1/57 is since 22 November 2026
+        tpm.bill(self.conn, "ns-65-1/9057", "Down Syndrome Day Act", [1],
                  stages=[{"stage": "First Reading", "date": "2026-10-08"}])
-        self.conn.execute("UPDATE prov_bills SET matched_terms='[\"Down syndrome\"]' WHERE bill_key='ns-65-1/57'")
-        self.assertIn("prov_bills:ns-65-1/57", [i.id for i in pt.pending(self.conn, tpm.TODAY)])
+        self.conn.execute("UPDATE prov_bills SET matched_terms='[\"Down syndrome\"]' WHERE bill_key='ns-65-1/9057'")
+        self.assertIn("prov_bills:ns-65-1/9057", [i.id for i in pt.pending(self.conn, tpm.TODAY)])
         pt.queue_out(self.conn, self.path, tpm.TODAY, 25, log=lambda *_: None)
-        self.assertNotIn("prov_bills:ns-65-1/57", self.ids())
+        self.assertNotIn("prov_bills:ns-65-1/9057", self.ids())
 
     def test_the_wrong_file_fails(self):
         with open(self.path, "w", encoding="utf-8") as fh:
