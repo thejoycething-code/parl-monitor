@@ -86,7 +86,7 @@ def deadline_detail(title, doc_type=None, committee=False):
 
 def _closing(detail):
     return (detail or "").endswith("closes")
-NATION_GOVT = {"ni": NI_GOVT, "scotland": SCOT_GOVT, "wales": WELSH_GOVT}
+NATION_GOVT = {"ni": NI_GOVT, "scotland": SCOT_GOVT, "wales": WELSH_GOVT, "nhse": "NHS England"}
 
 # The devolved watching briefs hide migration (area 11) everywhere they are
 # shown, as the old Devolved section did (run_weekly.devolved_from_store).
