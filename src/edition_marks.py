@@ -58,7 +58,8 @@ JS = r"""
       var bar = document.createElement('span'); bar.className = 'em-bar'; bar.dataset.id = it.id;
       bar.innerHTML = '<button type="button" class="why" title="Why this item">Why?</button>' +
         '<button type="button" class="up" title="Good call">&#128077;</button>' +
-        '<button type="button" class="down" title="Wrong call">&#128078;</button>';
+        '<button type="button" class="down" title="Wrong call">&#128078;</button>' +
+        '<button type="button" class="copy" title="Copy as a two-line message">Copy</button>';
       var why = document.createElement('span'); why.className = 'em-why'; why.hidden = true;
       why.innerHTML = (it.terms && it.terms.length ? '<b>Matched:</b> ' + esc(it.terms.join(', ')) + ' · ' : '') +
         '<b>Judge:</b> ' + (it.score != null ? esc(it.score) + '/3 · ' : '') + esc(it.why || 'no reason recorded') +
@@ -66,6 +67,8 @@ JS = r"""
       host.appendChild(bar); host.appendChild(why);
       var title = a.textContent.slice(0, 300);
       bar.querySelector('.why').onclick = function(){ why.hidden = !why.hidden; };
+      bar.querySelector('.copy').onclick = function(){ var b = this, msg = '*' + a.textContent.replace(/\s+/g, ' ').trim() + '*\n' + a.href;
+        if (window.cgoCopy) window.cgoCopy(msg, b); else if (navigator.clipboard) navigator.clipboard.writeText(msg); };
       bar.querySelector('.up').onclick = function(){ send(it.id, (marks[it.id] || {}).v === 'up' ? '' : 'up', title, bar); };
       bar.querySelector('.down').onclick = function(){ send(it.id, (marks[it.id] || {}).v === 'down' ? '' : 'down', title, bar); };
       why.querySelector('.wrong').onclick = function(){ send(it.id, 'down', title, bar); };
