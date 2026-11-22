@@ -38,65 +38,52 @@ _Senado and Cámara de Diputados de la Nación. Edition 9, covering 15 November 
 | dip/4772-D-2026 | - | none set | conversion practices · religious freedom | Declaración welcoming an ecumenical group's statement against 'terapias de conversión'. | no change |
 | dip/4948-D-2026 | - | none set | prostitution and trafficking | A national framework prohibiting establishments of sexual exploitation in federal jurisdiction (the abolitionist position). | no change |
 
-> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. 5 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**8 item(s) on our ground**: 8 debates; none watched.
+**5 item(s) on our ground**: 5 debates; none watched.
 
 Leading:
-- Debate: *Promoción de los Derechos de las Niñas, Niños y Adolescentes* (parental rights and education, free speech and civil liberties, religious freedom, prostitution and trafficking)
-- Debate: *Inviolabilidad de la Propiedad Privada* (abortion, religious freedom)
-- Debate: *Homenajes* (abortion, religious freedom)
+- Debate: *Consideración en conjunto de dictámenes de la Comisión de Relaciones Exteriores y Culto* (sex-based rights)
 
 ### Said in the chamber
 
+- **Debate** · debate-963ec2afc899 · 19 Nov · sex-based rights · tier 1
+  *Consideración en conjunto de dictámenes de la Comisión de Relaciones Exteriores y Culto*
+  1 speech on our ground (Senado), each matched in its own words: CAPITANICH, JORGE MILTON.
+  _Judge 3/3: The Senate is approving the Istanbul Convention in a bundle, which the speaker says passed blind, with no named guarantor or costs; a direct sex-based rights trigger to act on now._
+  CAPITANICH, JORGE MILTON (JUSTICIALISTA): Jorge Capitanich raised objections to the Paraguay flights agreement, citing asymmetry and no impact study, and said benefits of the Finland agreement are not demonstrated (“...que son estratégicos para este Consejo. Por eso, votamos a favor. Con respecto al Convenio de Estambul, creemos que…”)
+  [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
 - **Debate** · debate-0f84d3d108b0 · 19 Nov · abortion, parental rights and education, free speech and civil liberties, religious freedom · tier 1
   *Moción de preferencia respecto del tratamiento del proyecto de ley en revisión sobre ludopatía. (CD. 26/24.)*
   5 speeches on our ground (Senado), each matched in its own words: MAYANS, JOSÉ MIGUEL ÁNGEL, MÁRQUEZ, NADIA JUDITH, JUEZ, LUIS ALFREDO, ABDALA, BARTOLOMÉ ESTEBAN, GUZMÁN CORAITA, GONZALO.
-  MAYANS, JOSÉ MIGUEL ÁNGEL (JUSTICIALISTA): “...y que, obviamente, es de conocimiento público que también es un pedido de la Iglesia Católica y de otros credos, fundamentalmente por el tema que trata. El primer tema es el de la salud pública, porque naturalmente es la prevención por el tema...”
-  MÁRQUEZ, NADIA JUDITH (LA LIBERTAD AVANZA): “...Muchas gracias. Si vamos a hablar de lo que pidió el Papa y de lo que piden otros cultos, deroguemos el aborto, que lo aprobaron en el gobierno de ustedes, con un Papa argentino en contra del aborto. Y la verdad es que me refiero solo a los...”
-  JUEZ, LUIS ALFREDO (LA LIBERTAD AVANZA): “...juego y las apuestas online en la provincia de Córdoba. Fue un terrible quilombo, se enojaron conmigo. Dije: “Loco, pero esto es una locura, están siendo funcionales a un tema que, en definitiva, nosotros venimos censurando hace un montón de tiempo”.”
-  ABDALA, BARTOLOMÉ ESTEBAN (LA LIBERTAD AVANZA): “...tenemos que legislar por una sociedad mejor. Estoy a favor, el día que se trate el aborto… Siempre me manifesté como celeste. En este caso puntual, donde se está pidiendo que votemos una ley sobre tablas sin dictamen, me parece que no son los usos y...”
-  GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): “...de trabajar en esos puntos: ludopatía, protección integral de los menores en los entornos digitales y otros temas. Así que 19/20 de noviembre de 2026 Sesión ordinaria Pág. 19 vamos a trabajar con urgencia, pero también con responsabilidad y...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
-- **Debate** · debate-3d0d6ad03965 · 19 Nov · free speech and civil liberties · tier 1
-  *Aniversario del programa “Fórmula Tuerca y todos los deportes”. (Continuación.)*
-  1 speech on our ground (Senado), each matched in its own words: ARCE, CARLOS OMAR.
-  ARCE, CARLOS OMAR (MOVIMIENTO POR MISIONES): “...y senadoras; también, a la Comisión de Sistemas, Medios de Comunicación y Libertad de Expresión. Este es un proyecto de declaración de interés de una persona muy querida por todos los misioneros, que el 1° de julio cumplió cincuenta y cinco...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
-- **Debate** · debate-3feeb854bc78 · 19 Nov · religious freedom · tier 1
-  *Prórroga de la Emergencia Nacional en Discapacidad*
-  1 speech on our ground (Senado), each matched in its own words: SORIA, MARTIN IGNACIO.
-  SORIA, MARTIN IGNACIO (JUSTICIALISTA): “Gracias, presidenta. Tuvo que venir el Papa, la máxima autoridad de la Iglesia católica en el mundo, tuvo que venir desde el otro lado a decirle en la cara a Milei, a su hermana y a su Gobierno que las personas con discapacidad no son un peso para la...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
-- **Debate** · debate-427ca63668dc · 19 Nov · free speech and civil liberties · tier 1
-  *Tratado de Cooperación en materia de Patentes. (PCT.)*
-  2 speeches on our ground (Senado), each matched in its own words: Pao ltroni, PAOLTRONI, FRANCISCO MANUEL.
-  Pao ltroni: “Tengo que aclararlo, señor presidente, porque esta es una desinformación.”
-  PAOLTRONI, FRANCISCO MANUEL (LA LIBERTAD AVANZA): “Esta es una desinformación y hay que hablar como corresponde respecto de lo que se dijo. No es un tratado de libre comercio, ojalá lo hubiera sido, presidente; es un tratado de cooperación de patentes. Lo que sí viene, y esperemos que pronto, es el...”
+  _Judge 2/3: Gambling bill debate includes calls to repeal abortion and Church requests. The gambling content is off our ground, but the abortion remarks are on record._
+  MAYANS, JOSÉ MIGUEL ÁNGEL (JUSTICIALISTA): José Mayans urged the Senate to treat the gambling addiction prevention bill now, arguing it would otherwise lapse on 30 November and has broad backing, including from the Catholic Church (“...y que, obviamente, es de conocimiento público que también es un pedido de la Iglesia Católica y de otros credos, fun…”)
+  MÁRQUEZ, NADIA JUDITH (LA LIBERTAD AVANZA): Márquez called on Kirchnerist senators to back repealing abortion, which their government approved, citing the Pope's call for life, while seeking changes to the gambling addiction bill (“...Muchas gracias. Si vamos a hablar de lo que pidió el Papa y de lo que piden otros cultos, deroguemos el aborto, que…”)
+  JUEZ, LUIS ALFREDO (LA LIBERTAD AVANZA): Luis Juez said gambling is the most serious scourge facing society, one that is powerful and cross-party, and that some legislation is better than none (“...juego y las apuestas online en la provincia de Córdoba. Fue un terrible quilombo, se enojaron conmigo. Dije: “Loco,…”)
+  ABDALA, BARTOLOMÉ ESTEBAN (LA LIBERTAD AVANZA): Bartolomé Abdala said the bill from Diputados did not satisfy the Senate and that illegal transnational websites should be addressed under the Penal Code (“...tenemos que legislar por una sociedad mejor. Estoy a favor, el día que se trate el aborto… Siempre me manifesté como…”)
+  GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): Gonzalo Guzmán Coraita said the gambling addiction bill from Diputados has observations and that three committee chairs will convene a plenary to consider it, with urgency but prudence (“...de trabajar en esos puntos: ludopatía, protección integral de los menores en los entornos digitales y otros temas. A…”)
   [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
 - **Debate** · debate-5c90b6e72a3b · 19 Nov · parental rights and education, free speech and civil liberties, religious freedom, prostitution and trafficking · tier 1
   *Promoción de los Derechos de las Niñas, Niños y Adolescentes*
   2 speeches on our ground (Senado), each matched in its own words: CRISTINA, ANDREA MARCELA, GUZMÁN CORAITA, GONZALO.
-  CRISTINA, ANDREA MARCELA (FRENTE PRO): “...potenció, teniendo en los últimos años cada vez más presencia fundamentalmente en entornos digitales, y exponiendo a los chicos a situaciones de violencia 24 ho ras al día los siete días de la semana, lo cual impacta en la salud física y mental de...”
-  GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): “...en las redes sociales, y el 46,9 por ciento ha declarado no saber qué es el grooming. Eso nos hace notar la necesidad de trabajar en esta temática. De acuerdo con el Sistema Nacional de Información Criminal, en el año 2024 en Salta se...”
+  _Judge 1/3: Senate speeches on children's digital exposure and grooming with no bill attached; background for the online-safety debate, nothing to action yet._
+  CRISTINA, ANDREA MARCELA (FRENTE PRO): Andrea Cristina argued that a children's protection bill, pending for almost eight years after unanimous approval in each chamber, should pass as violence against children has grown, increasingly online (“...potenció, teniendo en los últimos años cada vez más presencia fundamentalmente en entornos digitales, y exponiendo a…”)
+  GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): Gonzalo Guzmán Coraita backed Andrea Cristina's bill, arguing it would set safe protocols for responding to violence in homes, schools, clubs, religious institutions and online (“...en las redes sociales, y el 46,9 por ciento ha declarado no saber qué es el grooming. Eso nos hace notar la necesida…”)
   [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
 - **Debate** · debate-73f2d429f97e · 19 Nov · abortion, religious freedom · tier 1
   *Inviolabilidad de la Propiedad Privada*
   1 speech on our ground (Senado), each matched in its own words: CAPITANICH, JORGE MILTON.
-  CAPITANICH, JORGE MILTON (JUSTICIALISTA): “...Pero también es necesario remarcar -hablando de León XIV- el concepto que la Santa Iglesia católica tiene a través de la doctrina social de la Iglesia, desde Rerum novarum, pasando por Pacem in terris, o Laborem exercens, o Populorum progressio, o...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
-- **Debate** · debate-963ec2afc899 · 19 Nov · sex-based rights · tier 1
-  *Consideración en conjunto de dictámenes de la Comisión de Relaciones Exteriores y Culto*
-  1 speech on our ground (Senado), each matched in its own words: CAPITANICH, JORGE MILTON.
-  CAPITANICH, JORGE MILTON (JUSTICIALISTA): “...que son estratégicos para este Consejo. Por eso, votamos a favor. Con respecto al Convenio de Estambul, creemos que se aprueba a ciegas. No se sabe quién será el garante ni cuánto costará el cuaderno. La competencia para proveedores locales: equipos...”
+  _Judge 1/3: Property-rights debate in the Senate; the Catholic social doctrine citation is incidental, so this is background for religious freedom work only._
+  CAPITANICH, JORGE MILTON (JUSTICIALISTA): Jorge Capitanich objected to reforms on expropriation, including Law 21.499, which he said created arbitrary costs for the public sector, and noted Article 17 protects property (“...Pero también es necesario remarcar -hablando de León XIV- el concepto que la Santa Iglesia católica tiene a través d…”)
   [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
 - **Debate** · debate-fb1bc3ed8a79 · 19 Nov · abortion, religious freedom · tier 1
   *Homenajes*
   2 speeches on our ground (Senado), each matched in its own words: BEDIA, VILMA FACUNDA, MAYANS, JOSÉ MIGUEL ÁNGEL.
-  BEDIA, VILMA FACUNDA (LA LIBERTAD AVANZA): “Hay un mensaje fundamental del Papa basado en su encíclica Magnifica humanitas: el niño por nacer, la familia, que es el principio de la creación divina. Cuando digo “divina”, hablo como una mujer de fe. Porque, con orgullo y con humildad, digo que...”
-  MAYANS, JOSÉ MIGUEL ÁNGEL (JUSTICIALISTA): “...a esas personas por derecho propio y por un Estado de derecho, dado que tienen derecho a la vida y a la salud… ¿Cómo se ejerce eso si el E stado no tiene en cuenta esto? Esa persona con discapacidad, que leyó… Aparte de eso, la persona que la...”
+  _Judge 1/3: A tribute session, not a vote; speeches invoking 'el niño por nacer' signal pro-life framing in the Argentine Senate but create no trigger, so background only._
+  BEDIA, VILMA FACUNDA (LA LIBERTAD AVANZA): Vilma Bedia paid tribute to Pope León XIV, stressing the unborn child and the family as the principle of divine creation, speaking as a woman of faith (“Hay un mensaje fundamental del Papa basado en su encíclica Magnifica humanitas: el niño por nacer, la familia, que es e…”)
+  MAYANS, JOSÉ MIGUEL ÁNGEL (JUSTICIALISTA): Mayans said the Pope's visit was a moment of reflection, that the Pope urged the state to ensure a dignified life, and that workers' rights had just been undermined (“...a esas personas por derecho propio y por un Estado de derecho, dado que tienen derecho a la vida y a la salud… ¿Cómo…”)
   [Source](https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac)
 
 ### Nearing lapse (Ley 13.640)
@@ -231,6 +218,6 @@ None of the 19 watched item(s) moved in this edition's period.
 - Questions: 1 batch(es) read in the window, 8 questions in them, 0 on our ground.
 - Petitions and consultations: national public consultations (consultapublica): read 21 November 2026, 1 listed, 0 on our ground (20 consultations on the site, 1 open or just closed).
 - Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 21 November 2026, 4 point(s), 0 on our ground or watched; the agenda reaches 27 November 2026.
-- **Left out by the noise filters** (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): 3 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

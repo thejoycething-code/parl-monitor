@@ -131,3 +131,94 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR DICTAMEN #16 FAVORABLE: a la iniciativa del vicepresidente de la República, Enca'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sv-EFB57F23-016E-4CAF-8C2C-14141D911C32"
+    status: needs_reading
+    title: "PIEZA 2A FS: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se exonere al Viceministerio de Diáspora y Movilidad Humana, del pago de todo tipo de impuestos, incluyendo el impuesto a la transferencia de bienes mu"
+    "on": "Exoneracion de impuestos donacion de zapatos"
+    dated: "2024-05-15"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 60, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, ARENA 2, PCN 2, VAMOS 1, PDC 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2024-2027/2/2A: CitizenGO's position on 'Exoneracion de impuestos donacion de zapatos' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sv-F6B7FD53-5603-4E47-91CC-38AEF2EAB738"
+    status: needs_reading
+    title: "PIEZA 2A DT: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se exonere al Viceministerio de Diáspora y Movilidad Humana, del pago de todo tipo de impuestos, incluyendo el impuesto a la transferencia de bienes mu"
+    "on": "Exoneracion de impuestos donacion de zapatos"
+    dated: "2024-05-15"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 56, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 53, PCN 2, PDC 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2024-2027/2/2A: CitizenGO's position on 'Exoneracion de impuestos donacion de zapatos' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sv-08DE29B7-1F49-4F73-8CE6-C2C0F3753FCE"
+    status: needs_reading
+    title: "SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #9 FAVORABLE: a la iniciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, en el sentido se ratifique el Canje de Notas para el Proye"
+    "on": "a la iniciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, en el sentido se ratifique el Canje de Notas para el Proyecto de Becas para el Desarrollo de"
+    dated: "2024-10-03"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 60, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, ARENA 2, PCN 2, VAMOS 1, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #9 FAVORABLE: a la iniciativa del presidente de la República'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sv-D62B66F7-2D18-46D3-83B3-C615DAE81AB9"
+    status: needs_reading
+    title: "SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #8 FAVORABLE: a la niciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, en el sentido se ratifique el Canje de Notas para la Promoc"
+    "on": "a la niciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, en el sentido se ratifique el Canje de Notas para la Promoción de la Producción de Materiales"
+    dated: "2024-10-03"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 58, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 52, ARENA 2, PCN 2, VAMOS 1, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #8 FAVORABLE: a la niciativa del presidente de la República '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sv-83EE52D5-F42C-4B37-9886-77114EA1216E"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOB. DICTAMEN #84 FAVORABLE: a la iniciativa del presidente de la República, por medio del viceministro de Diáspora y Movilidad Humana, Encargado del Despacho Ministerial, en el sentido"
+    "on": "a la iniciativa del presidente de la República, por medio del viceministro de Diáspora y Movilidad Humana, Encargado del Despacho Ministerial, en el sentido se ratifique el \"Acuerdo para la Promoción"
+    dated: "2026-11-10"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 59, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, ARENA 2, PCN 2, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOB. DICTAMEN #84 FAVORABLE: a la iniciativa del presidente de la'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "sv-A726EFCD-9B04-41D1-A928-078424E895CF"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOB. DICTAMEN #85 FAVORABLE: a la iniciativa del presidente de la República, por medio del Viceministro de Diáspora y Movilidad Humana, Encargado del Despacho Ministerial, en el sentido"
+    "on": "a la iniciativa del presidente de la República, por medio del Viceministro de Diáspora y Movilidad Humana, Encargado del Despacho Ministerial, en el sentido se ratifique el \"Acuerdo entre el gobierno"
+    dated: "2026-11-10"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 59, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, ARENA 2, PCN 2, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOB. DICTAMEN #85 FAVORABLE: a la iniciativa del presidente de la'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

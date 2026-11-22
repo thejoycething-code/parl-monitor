@@ -100,3 +100,35 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Proyecto de Ley número 064 de 2023 Senado'): read the question put, then write yea/nay."
     reasoning: "Area 9 (marriage and family). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "senado-2024-12-11-803ab64c03"
+    status: needs_reading
+    title: "Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por la sola voluntad de cualquiera de los cónyuges y se dictan otras disposiciones."
+    "on": "DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS DOS CONYUGES Y SE DICTAN OTRAS DISPOSICIONES"
+    dated: "2024-12-11"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    watched: "senado/2023/64"
+    result: "Sí 55, No 10"
+    lobbies: "Sí: ? 55. No: ? 10"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se perm'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-2025-12-15-f5fae7935d"
+    status: needs_reading
+    title: "PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO"
+    "on": "ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la capacitación obligatoria en violencias contra las mujeres y enfoque de género a los servidores públicos, particulares que dese"
+    dated: "2025-12-15"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "Sí 107, No 1"
+    lobbies: "Sí: ? 74, PACTO HISTÓRICO 6, PARTIDO LIBERAL 6, CENTRO DEMOCRÁTICO 6, CONSERVADOR 5, CAMBIO RADICAL 4, PARTIDO DE LA U 2, ALIANZA VERDE 2, CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN 1, CITREP 11- CONSEJO COMUNITARIO LOS ANDES 1. No: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

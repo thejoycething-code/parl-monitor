@@ -14,11 +14,17 @@
    "sha": "3ef5b1d62e7e2448",
    "title": "2026-10 AT Brief DRAFT: Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ)"
   },
+  "eu-digital-services-act-advertising-repository-guidelines": {
+   "id": "1gl4iGu08dZqw_OC28X-VCsYDLvQDgyVxNcWOiEHAe2s",
+   "month": "2026-11",
+   "sha": "414ab36a92f70350",
+   "title": "2026-11 EU Brief DRAFT: Digital Services Act - Advertising Repository Guidelines"
+  },
   "sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-9-1254": {
    "cc": "sk",
    "id": "1FKYGGfL2a7G-ypOTEpSJHoWmSnH8fXe8DYPDTWTIK8A",
    "month": "2026-11",
-   "sha": "210c7def7c19618c",
+   "sha": "ac5590a3f66e17fe",
    "title": "2026-11 SK Brief DRAFT: Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a "
   }
  },
@@ -179,6 +185,42 @@
    "folder_id": "1pMZ4HnsxCdi7cDR5w9T7hjc60Lz-pj_O",
    "url": "https://drive.google.com/drive/folders/1pMZ4HnsxCdi7cDR5w9T7hjc60Lz-pj_O"
   },
+  "ca-2026-11-17-medical-assistance-in-dying-safeguards-act": {
+   "cc": "ca",
+   "files": {
+    "README.md": "191280d8a797a95964e1e4ad99972b58",
+    "checklist.md": "bebfe93acbbd1aeebcc539d8a27c8d0f",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "2b35e68244d8a414dba5c67e71a00565",
+    "summary.md": "d445de5e4a84c14a7a33127f7b06fa70"
+   },
+   "folder_id": "13zkhmRuvgBs3K97NCoMGlrcqlLtnn1Ia",
+   "url": "https://drive.google.com/drive/folders/13zkhmRuvgBs3K97NCoMGlrcqlLtnn1Ia"
+  },
+  "ca-2026-11-17-resuming-debate-on-the-motion-of-the-honoura": {
+   "cc": "ca",
+   "files": {
+    "README.md": "288c4637b8ab255be6b19ba93e80845e",
+    "checklist.md": "028610974208868a91102e477b3dda75",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "4a0efc9cb9fcbe48ad247926315a45ba",
+    "summary.md": "d4b8d6fa3b664e5df8c0b7051e5c42ac"
+   },
+   "folder_id": "1c8LARt34gnCaWDK73J_p6ceOoKnaYsEI",
+   "url": "https://drive.google.com/drive/folders/1c8LARt34gnCaWDK73J_p6ceOoKnaYsEI"
+  },
+  "ca-2026-11-17-safe-social-media-act": {
+   "cc": "ca",
+   "files": {
+    "README.md": "43a6690f54d8250910c8efb42a595194",
+    "checklist.md": "c267a88f8982a6c8fbed38b32f186bca",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "c86542f6b62e24a489f86b30c1fa3065",
+    "summary.md": "fe97f8ab77a0aae2c82a61313276ca93"
+   },
+   "folder_id": "1PS1hrXUjG03-tkVnc155FtLpeZ5qNlNb",
+   "url": "https://drive.google.com/drive/folders/1PS1hrXUjG03-tkVnc155FtLpeZ5qNlNb"
+  },
   "de-2026-11-05-top-14-beratung-der-beschlussempfehlung-und": {
    "cc": "de",
    "files": {
@@ -190,6 +232,18 @@
    },
    "folder_id": "1QQdAYDuafFJRqfpIEEXDL99TGTdeAu3o",
    "url": "https://drive.google.com/drive/folders/1QQdAYDuafFJRqfpIEEXDL99TGTdeAu3o"
+  },
+  "fr-2026-12-01-autoriser-le-diagnostic-preimplantatoire-des": {
+   "cc": "fr",
+   "files": {
+    "README.md": "168ab497fd92851f9c1482bb7aeeb70e",
+    "checklist.md": "6cd88e8c3b1bca4544ed79e7cf7d1d1d",
+    "members.csv": "21c4c86189d0f9563b84a37c0dfe6a22",
+    "pack.md": "91e385f8bbfc1fda96d7cd06e89b4b9b",
+    "summary.md": "7fbeae3c9d7da3b4835c917157e23852"
+   },
+   "folder_id": "1zLWuj4Fq_Uv6ZpyU7-AfW7QAFl5BxDFQ",
+   "url": "https://drive.google.com/drive/folders/1zLWuj4Fq_Uv6ZpyU7-AfW7QAFl5BxDFQ"
   },
   "ie-2026-10-21-government-business-media-regulation-bill-20": {
    "cc": "ie",
@@ -302,11 +356,11 @@
   "nl-2026-11-18-antwoorden-op-vragen-commissie-over-de-kabin": {
    "cc": "nl",
    "files": {
-    "README.md": "3f8e85b61cc30b7480a6858ccc1a3eb8",
+    "README.md": "e864ace1956921c83157746b63633725",
     "checklist.md": "1dac0c34a7f838707ad6e6af5f84d621",
     "members.csv": "0d43958bc3622897cebc99fb72db5ddd",
-    "pack.md": "8afe821dd0e9a3e7f334f01d75312fd4",
-    "summary.md": "75e9d500fe4c2e14650bf892ef277771"
+    "pack.md": "e2f3bc034944bd53e3c7b93fc3f671d3",
+    "summary.md": "70cd4f50b01c669e766fe5ee49bdef11"
    },
    "folder_id": "1xBOed5TVuAQTqLvOdFxWoM_a8ysqR-gP",
    "url": "https://drive.google.com/drive/folders/1xBOed5TVuAQTqLvOdFxWoM_a8ysqR-gP"

@@ -6,7 +6,300 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed (105 automatically).
+Counts: 0 proposed, 22 procedural (evidence only), 106 need reading, 206 confirmed (105 automatically). 27 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+
+## Procedural (evidence only once confirmed)
+
+### [ ] `pl-9-39-102` wniosek o uzupełnienie porządku dziennego
+
+- 2021-10-14; Procedural (wniosek o uzupełnienie porządku dziennego): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “Rozstrzygnięcie przez Sejm wniosku o uzupełnienie porządku dziennego o punkt: Pierwsze…”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-9-27-90` głosowanie nad przyjęciem wniosku o niezwłoczne przystąpienie do drugiego czytania projektu ustawy zawartego w druku nr 915 bez odsyłania do komisji
+
+- 2021-03-30; Procedural (głosowanie nad przyjęciem wniosku o niezwłoczne przystąpienie do drugiego czytania projektu ustawy zawartego w druku nr ): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to move the text “Pkt 22. porz. dzien. Pierwsze czytanie obywatelskiego projektu ustawy Tak dla rodziny…” straight to second reading; **Przeciw** = against moving straight to second reading. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-9-21-62` głosowanie nad rozstrzygnięciem przez Sejm wniosku o uzupełnienie porządku dziennego o punkt: Informacja Ministra Rodziny, Pracy i Polityki Społecznej na temat 
+
+- 2020-11-19; Procedural (głosowanie nad rozstrzygnięciem przez Sejm wniosku o uzupełnienie porządku dziennego o punkt: Informacja Ministra Rodzin): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “21. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 18, 19 i 27 listopada 2020 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-9-15-4` głosowanie nad rozstrzygnięciem przez Sejm wniosku o uzupełnienie porządku dziennego o punkt: Pierwsze czytanie poselskiego projektu ustawy o bezpiecznym przery
+
+- 2020-07-24; Procedural (głosowanie nad rozstrzygnięciem przez Sejm wniosku o uzupełnienie porządku dziennego o punkt: Pierwsze czytanie poselski): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “15. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 22, 23 i 24 lipca 2020 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-9-10-10` głosowanie nad przyjęciem wniosku o niezwłoczne przystąpienie do drugiego czytania projektu ustawy zawartego w druku nr 36, bez odsyłania do komisji
+
+- 2020-04-16; Procedural (głosowanie nad przyjęciem wniosku o niezwłoczne przystąpienie do drugiego czytania projektu ustawy zawartego w druku nr ): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to move the text “Pkt 7. porz. dzien. Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z…” straight to second reading; **Przeciw** = against moving straight to second reading. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-8-39-5` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów na temat zapowiedzianego zamiaru wypowi
+
+- 2017-04-07; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “39. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 5, 6 i 7 kwietnia 2017 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-98-1` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkty obejmujące pierwsze czytanie poselskiego projektu ustawy o związkach partnerskich (
+
+- 2015-08-04; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkty obejmujące pierwsze czytanie poselskiego pr): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “98. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 4 i 5 sierpnia 2015 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-93-1` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkty obejmujące pierwsze czytania poselskich projektów ustaw: o związkach partnerskich, 
+
+- 2015-05-26; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkty obejmujące pierwsze czytania poselskich pro): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “93. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 26 i 27 maja 2015 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-87-1` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy o przejęci
+
+- 2015-02-18; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący pierwsze czytanie poselskiego pro): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “87. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 18, 19 i 20 lutego 2015 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-86-37` głosowanie nad uzupełnieniem porządku dziennego o punkt w brzmieniu: Sprawozdanie Komisji Sprawiedliwości i Praw Człowieka oraz Komisji Spraw Zagranicznych o rz
+
+- 2015-02-06; Procedural (głosowanie nad uzupełnieniem porządku dziennego o punkt w brzmieniu: Sprawozdanie Komisji Sprawiedliwości i Praw Człowie): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “86. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 4, 5 i 6 lutego 2015 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-83-6` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkty obejmujące pierwsze czytanie poselskiego projektu ustawy o związkach partnerskich, 
+
+- 2014-12-17; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkty obejmujące pierwsze czytanie poselskiego pr): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “83. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 17, 18 i 19 grudnia 2014 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-69-3` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów na temat postępu procesu ratyfikacji Ko
+
+- 2014-06-05; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “69. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 5, 6 i 10 czerwca 2014 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-65-3` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt: Pierwsze czytanie poselskiego projektu ustawy o świadomym rodzicielstwie (druk nr 1
+
+- 2014-04-02; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt: Pierwsze czytanie poselskiego projektu usta): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “65. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 2, 3 i 4 kwietnia 2014 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-60-2` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację ministra edukacji narodowej w sprawie nadzoru nad nauczaniem p
+
+- 2014-02-05; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację ministra edukacji naro): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “60. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 5, 6 i 7 lutego 2014 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-46-2` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację Rady Ministrów na temat przypadków sądowej i urzędniczej inger
+
+- 2013-07-23; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację Rady Ministrów na tema): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “46. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 23, 24, 25 i 26 lipca 2013 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-25-1` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów na temat przedłużających się negocjacji
+
+- 2012-11-07; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację prezesa Rady Ministrów): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “25. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 7, 8 i 9 listopada 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-24-7` głosowanie nad uzupełnieniem porządku dziennego o punkt: Sprawozdanie Komisji Polityki Społecznej i Rodziny oraz Komisji Zdrowia o poselskim projekcie ustawy o 
+
+- 2012-10-24; Procedural (głosowanie nad uzupełnieniem porządku dziennego o punkt: Sprawozdanie Komisji Polityki Społecznej i Rodziny oraz Komisji): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “24. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 23 i 24 października 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-24-1` głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację rządu na temat planów likwidacji Funduszu Kościelnego i prowad
+
+- 2012-10-23; Procedural (głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację rządu na temat planów ): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “24. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 23 i 24 października 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-19-5` głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy Przepisy wprowadzające ustawę o związkach partnerskich (dru
+
+- 2012-07-24; Procedural (głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy Przepisy wprowadzaj): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “19. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 24, 25, 26 i 27 lipca 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-19-4` głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy o związkach partnerskich (druk nr 554)
+
+- 2012-07-24; Procedural (głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy o związkach partner): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “19. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 24, 25, 26 i 27 lipca 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-19-3` głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy Przepisy wprowadzające ustawę o związkach partnerskich, dru
+
+- 2012-07-24; Procedural (głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy Przepisy wprowadzaj): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “19. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 24, 25, 26 i 27 lipca 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `pl-7-19-2` głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy o związkach partnerskich, druk nr 552
+
+- 2012-07-24; Procedural (głosowanie nad utrzymaniem w porządku dziennym punktu: Pierwsze czytanie poselskiego projektu ustawy o związkach partner): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
+- Meaning: **Za** = to change the order of business to take the text “19. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 24, 25, 26 i 27 lipca 2012 r.”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+## Needs reading (no box: write the values first)
+
+- `pl-10-69-91` 2026-11-19 poprawki nr 2-3, 12-14, 19, 23-24 i 29 [amendment]: An amendment, an article or one point ('poprawki nr 2-3, 12-14, 19, 23-24 i 29'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 2 to the text “Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-73-6` 2023-03-07 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/3008: CitizenGO's position on 'Pkt. 9 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 7 stycznia 1993 r
+  - Meaning: **Za** = to reject the text “Pkt. 9 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 7…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- `pl-9-69-1` 2022-12-15 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/2756: CitizenGO's position on 'Pkt. 1 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 
+  - Meaning: **Za** = to reject the text “Pkt. 1 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy - Kodeks karny…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- `pl-9-57-39` 2022-06-23 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/2298: CitizenGO's position on 'Pkt. 11 Pierwsze czytanie obywatelskiego projektu ustawy o bezpiecznym przerywaniu ciąży i innych
+  - Meaning: **Za** = to reject the text “Pkt. 11 Pierwsze czytanie obywatelskiego projektu ustawy o bezpiecznym przerywaniu ciąży…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- `pl-9-52-62` 2022-04-07 poprawki nr 7-9 [amendment]: An amendment, an article or one point ('poprawki nr 7-9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 7 to the text “Pkt. 22 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wyrobach medycznych…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-52-61` 2022-04-07 poprawki nr 4-5 [amendment]: An amendment, an article or one point ('poprawki nr 4-5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 4 to the text “Pkt. 22 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wyrobach medycznych…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-52-60` 2022-04-07 poprawka 3 [amendment]: An amendment, an article or one point ('poprawka 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 3 to the text “Pkt. 22 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wyrobach medycznych…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-52-59` 2022-04-07 poprawki nr 2 i 6 [amendment]: An amendment, an article or one point ('poprawki nr 2 i 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendments 2 and 6 to the text “Pkt. 22 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wyrobach medycznych…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-52-58` 2022-04-07 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 22 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wyrobach medycznych…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-50-5` 2022-03-09 głosowanie nad całością projektu. [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 9/1764: CitizenGO's position on 'Pkt. 1 Sprawozdanie Komisji o rządowym projekcie ustawy o wyrobach medycznych (druki nr 1764 i 2047)' n
+  - Meaning: **Za** = to pass the text “Pkt. 1 Sprawozdanie Komisji o rządowym projekcie ustawy o wyrobach medycznych (druki nr…” as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-20` 2021-12-02 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/1693: CitizenGO's position on 'Pkt. 16 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy Kodeks karny oraz o zmi
+  - Meaning: **Za** = to reject the text “Pkt. 16 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy Kodeks karny…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-118` 2021-12-02 poprawka 15 [amendment]: An amendment, an article or one point ('poprawka 15'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 15 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-117` 2021-12-02 poprawka 14 [amendment]: An amendment, an article or one point ('poprawka 14'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 14 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-116` 2021-12-02 poprawka 13 [amendment]: An amendment, an article or one point ('poprawka 13'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 13 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-115` 2021-12-02 poprawka 11 [amendment]: An amendment, an article or one point ('poprawka 11'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 11 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-114` 2021-12-02 poprawka 7 [amendment]: An amendment, an article or one point ('poprawka 7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 7 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-113` 2021-12-02 poprawki nr 4-6, 8-10 i 12 [amendment]: An amendment, an article or one point ('poprawki nr 4-6, 8-10 i 12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 4 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-112` 2021-12-02 poprawki nr 3 oraz 16-17 [amendment]: An amendment, an article or one point ('poprawki nr 3 oraz 16-17'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 3 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-111` 2021-12-02 poprawka 2 [amendment]: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 2 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-43-110` 2021-12-02 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Prawo o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-84` 2021-10-29 głosowanie nad całością projektu. [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 9/1504: CitizenGO's position on 'Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu drogowym oraz 
+  - Meaning: **Za** = to pass the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…” as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-83` 2021-10-29 poprawka 9 [amendment]: An amendment, an article or one point ('poprawka 9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 9 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-82` 2021-10-29 poprawka 8 [amendment]: An amendment, an article or one point ('poprawka 8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 8 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-81` 2021-10-29 poprawka 7 [amendment]: An amendment, an article or one point ('poprawka 7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 7 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-80` 2021-10-29 poprawka 6 [amendment]: An amendment, an article or one point ('poprawka 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 6 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-79` 2021-10-29 poprawka 5 [amendment]: An amendment, an article or one point ('poprawka 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 5 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-78` 2021-10-29 poprawka 4 [amendment]: An amendment, an article or one point ('poprawka 4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 4 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-77` 2021-10-29 poprawka 3 [amendment]: An amendment, an article or one point ('poprawka 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 3 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-76` 2021-10-29 poprawki nr 1-2 [amendment]: An amendment, an article or one point ('poprawki nr 1-2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo o ruchu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-40-16` 2021-10-29 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/1607: CitizenGO's position on 'Pkt. 11 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 24 lipca 2015 r.
+  - Meaning: **Za** = to reject the text “Pkt. 11 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 24 lipca…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- `pl-9-38-172` 2021-10-01 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/1504: CitizenGO's position on 'Pkt. 34 Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy - Prawo o ruchu drogowym ora
+  - Meaning: **Za** = to reject the text “Pkt. 34 Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy - Prawo o ruchu…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- `pl-9-34-3` 2021-07-07 głosowanie nad przyjęciem wniosku [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku'): read the question put, then write yea/nay.
+- `pl-9-30-8` 2021-05-19 głosowanie nad przyjęciem wniosku [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku'): read the question put, then write yea/nay.
+- `pl-9-30-7` 2021-05-19 głosowanie nad przyjęciem wniosku [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku'): read the question put, then write yea/nay.
+- `pl-9-30-6` 2021-05-19 głosowanie nad przyjęciem wniosku [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku'): read the question put, then write yea/nay.
+- `pl-9-27-89` 2021-03-30 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 915 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 915'): read the question put, then write yea/nay.
+- `pl-9-27-14` 2021-03-17 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 962 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 962'): read the question put, then write yea/nay.
+- `pl-9-25-8` 2021-01-20 głosowanie nad odrzuceniem poprawki [amendment]: An amendment, an article or one point ('głosowanie nad odrzuceniem poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad odrzuceniem poprawki”) on the text “Pkt 9. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-23-22` 2020-12-16 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 822 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 822'): read the question put, then write yea/nay.
+- `pl-9-23-21` 2020-12-16 głosowanie nad przyjęciem wniosku mniejszości [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku mniejszości'): read the question put, then write yea/nay.
+- `pl-9-10-9` 2020-04-16 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 36 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 36'): read the question put, then write yea/nay.
+- `pl-8-57-12` 2018-01-26 głosowanie nad przyjęciem wniosku o odrzucenie informacji ministra spraw wewnętrznych i administracji [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie informacji ministra spraw wewnętrznych i administracji'): read the question put, then write yea/nay.
+- `pl-8-55-10` 2018-01-10 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 2146 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 2146'): read the question put, then write yea/nay.
+- `pl-8-34-1` 2017-01-26 głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację ministra spr [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację ministra sprawiedliwoś'): which side is ours depends on its text, which the store 
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o…”) on the text “34. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 11, 12 i 13 stycznia 2017 r.”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-8-29-80` 2016-11-04 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 878 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 878'): read the question put, then write yea/nay.
+- `pl-8-27-12` 2016-10-06 głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 784 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku komisji o odrzucenie projektu ustawy zawartego w druku nr 784'): read the question put, then write yea/nay.
+- `pl-8-26-18` 2016-09-23 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 525 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 525'): read the question put, then write yea/nay.
+- `pl-8-26-17` 2016-09-23 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 830 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 830'): read the question put, then write yea/nay.
+- `pl-8-26-16` 2016-09-23 głosowanie nad przyjęciem wniosku o skierowanie projektu ustawy zawartego w druku nr 784 do Komisji Polityki S [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie projektu ustawy zawartego w druku nr 784 do Komisji Polityki Społecznej '): read the question put, then write yea/nay.
+- `pl-8-26-15` 2016-09-23 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 784 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 784'): read the question put, then write yea/nay.
+- `pl-8-25-1` 2016-09-13 głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację ministra zdr [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o punkt obejmujący informację ministra zdrowia w spr'): which side is ours depends on its text, which the store 
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem wniosku o uzupełnienie porządku dziennego o…”) on the text “25. posiedzenie Sejmu Rzeczypospolitej Polskiej w dniach 13 i 14 września 2016 r.”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-101-50` 2015-09-25 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3767, wraz z przyjętą poprawką [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3767, wraz z przyjętą poprawką'): which side is ours depends on its text, which the store does not hold. 
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z…”) on the text “Pkt 27. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-99-98` 2015-09-11 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 3806 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 3806'): read the question put, then write yea/nay.
+- `pl-7-99-56` 2015-09-10 głosowanie nad odrzuceniem 13. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad odrzuceniem 13. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad odrzuceniem 13. poprawki”) on the text “Pkt 28. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o uzgodnieniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-99-55` 2015-09-10 głosowanie nad odrzuceniem 10. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad odrzuceniem 10. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad odrzuceniem 10. poprawki”) on the text “Pkt 28. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o uzgodnieniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-99-54` 2015-09-10 głosowanie nad odrzuceniem 9. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad odrzuceniem 9. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad odrzuceniem 9. poprawki”) on the text “Pkt 28. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o uzgodnieniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-99-53` 2015-09-10 głosowanie nad odrzuceniem 8. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad odrzuceniem 8. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad odrzuceniem 8. poprawki”) on the text “Pkt 28. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o uzgodnieniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-99-52` 2015-09-10 głosowanie nad odrzuceniem poprawek od 1. do 7., 11., 12. i od 14. do 17. [other]: The kind of vote could not be read from its wording ('głosowanie nad odrzuceniem poprawek od 1. do 7., 11., 12. i od 14. do 17.'): read the question put, then write yea/nay.
+- `pl-7-97-17` 2015-07-23 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3648 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3648'): read the question put, then write yea/nay.
+- `pl-7-95-9` 2015-06-25 głosowanie nad przyjęciem 4. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 4. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 4. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-8` 2015-06-25 głosowanie nad przyjęciem 3. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 3. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 3. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-7` 2015-06-25 głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25. [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25.'): read the question put, then write yea/nay.
+- `pl-7-95-6` 2015-06-25 głosowanie nad przyjęciem 1. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 1. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 1. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-5` 2015-06-25 głosowanie nad przyjęciem wniosku mniejszości [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku mniejszości'): read the question put, then write yea/nay.
+- `pl-7-95-17` 2015-06-25 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470'): read the question put, then write yea/nay.
+- `pl-7-95-16` 2015-06-25 głosowanie nad przyjęciem 3. wniosku mniejszości [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem 3. wniosku mniejszości'): read the question put, then write yea/nay.
+- `pl-7-95-15` 2015-06-25 głosowanie nad przyjęciem 26. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 26. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 26. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-14` 2015-06-25 głosowanie nad przyjęciem 14. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 14. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 14. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-13` 2015-06-25 głosowanie nad przyjęciem 13. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 13. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 13. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-12` 2015-06-25 głosowanie nad przyjęciem 9. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 9. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 9. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-11` 2015-06-25 głosowanie nad przyjęciem 7. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 7. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 7. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-95-10` 2015-06-25 głosowanie nad przyjęciem 6. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 6. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 6. poprawki”) on the text “Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-93-54` 2015-05-27 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3356 [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3356'): read the question put, then write yea/nay.
+- `pl-7-90-38` 2015-04-09 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie gen [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzki'): read the question put, then write yea/nay.
+- `pl-7-90-36` 2015-04-09 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu rządowego projektu ustawy o leczeniu niepł [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu rządowego projektu ustawy o leczeniu niepłodności'): read the question put, then write yea/nay.
+- `pl-7-86-40` 2015-02-06 głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalc [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalczaniu prze'): read the question put, then write yea/nay.
+- `pl-7-86-39` 2015-02-06 głosowanie nad przyjęciem 2. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 2. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 2. poprawki”) on the text “Pkt 27. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o ratyfikacji…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-86-38` 2015-02-06 głosowanie nad przyjęciem 1. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 1. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 1. poprawki”) on the text “Pkt 27. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o ratyfikacji…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-7-75-39` 2014-09-26 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
+- `pl-7-69-52` 2014-06-10 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
+- `pl-7-66-44` 2014-04-24 głosowanie nad przyjęciem wniosku komisji o odrzucenie poselskiego projektu ustawy o edukacji seksualnej, zawa [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku komisji o odrzucenie poselskiego projektu ustawy o edukacji seksualnej, zawartego w dr'): read the question put, then write yea/nay.
+- `pl-7-55-23` 2013-12-06 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o uzgodnieniu  [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o uzgodnieniu płci, zawa'): read the question put, then write yea/nay.
+- `pl-7-50-21` 2013-09-27 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu obywatelskiego projektu ustawy o zmianie u [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu obywatelskiego projektu ustawy o zmianie ustawy o pl'): read the question put, then write yea/nay.
+- `pl-7-36-8` 2013-03-22 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
+- `pl-7-32-49` 2013-01-25 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o umowie związ [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o umowie związku partner'): read the question put, then write yea/nay.
+- `pl-7-32-48` 2013-01-25 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy Przepisy wprow [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy Przepisy wprowadzające u'): read the question put, then write yea/nay.
+- `pl-7-32-47` 2013-01-25 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o związkach pa [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o związkach partnerskich'): read the question put, then write yea/nay.
+- `pl-7-32-46` 2013-01-25 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy Przepisy wprow [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy Przepisy wprowadzające u'): read the question put, then write yea/nay.
+- `pl-7-32-45` 2013-01-25 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o związkach pa [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o związkach partnerskich'): read the question put, then write yea/nay.
+- `pl-7-24-13` 2012-10-24 głosowanie nad przyjęciem wniosku o odrzucenie w całości poselskiego projektu ustawy o zmianie ustawy o planow [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w całości poselskiego projektu ustawy o zmianie ustawy o planowaniu rodzi'): read the question put, then write yea/nay.
+- `pl-7-23-19` 2012-10-10 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy o plano'): read the question put, then write yea/nay.
+- `pl-7-16-25` 2012-06-15 głosowanie nad przyjęciem wniosku o odrzucenie w całości poselskiego projektu ustawy o zmianie ustawy o przeję [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w całości poselskiego projektu ustawy o zmianie ustawy o przejęciu przez '): read the question put, then write yea/nay.
+- `pl-7-16-24` 2012-06-15 głosowanie nad przyjęciem wniosku o odrzucenie w całości poselskiego projektu ustawy o zmianie ustawy o przeję [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w całości poselskiego projektu ustawy o zmianie ustawy o przejęciu przez '): read the question put, then write yea/nay.
+- `pl-7-15-20` 2012-05-25 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
+- `pl-7-15-19` 2012-05-25 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
+- `pl-7-11-6` 2012-03-30 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
+- `pl-6-99-170` 2011-08-31 głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie'): read the question put, then write yea/nay.
+- `pl-6-95-128` 2011-07-01 głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu r [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, oc'): read the question put, then write yea/nay.
+- `pl-6-95-126` 2011-07-01 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu obywatelskiego projektu ustawy o zmianie u [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu obywatelskiego projektu ustawy o zmianie ustawy o pl'): read the question put, then write yea/nay.
+- `pl-6-93-49` 2011-05-27 głosowanie nad przyjęciem w całości projektu uchwały w sprawie uznania projektu rozporządzenia Rady w sprawie  [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu uchwały w sprawie uznania projektu rozporządzenia Rady w sprawie jurysdykcj'): read the question put, then write yea/nay.
+- `pl-6-87-6` 2011-03-18 głosowanie nad przyjęciem w całości projektu rezolucji w sprawie wezwania Prezydenta Rzeczypospolitej Polskiej [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu rezolucji w sprawie wezwania Prezydenta Rzeczypospolitej Polskiej, Prezesa '): read the question put, then write yea/nay.
+- `pl-6-77-99` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zakazie zapł [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zakazie zapłodnienia p'): read the question put, then write yea/nay.
+- `pl-6-77-98` 2010-10-29 głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embr [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzk'): read the question put, then write yea/nay.
+- `pl-6-77-97` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie gen [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzki'): read the question put, then write yea/nay.
+- `pl-6-77-96` 2010-10-29 głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embr [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzk'): read the question put, then write yea/nay.
+- `pl-6-77-95` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie gen [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzki'): read the question put, then write yea/nay.
 
 ## Confirmed
 
@@ -1039,6 +1332,36 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 
 - Za +2 / Przeciw -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Za** = to reject 10/31 (state-funded IVF programme) outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+
+## Collated only (an area excluded from the 5CA; places nobody, needs no one)
+
+- `pl-9-40-71` 2021-10-29 poprawka 12
+- `pl-9-40-70` 2021-10-29 poprawka 11
+- `pl-9-40-69` 2021-10-29 poprawka 10
+- `pl-9-40-68` 2021-10-29 poprawka 9
+- `pl-9-40-67` 2021-10-29 poprawka 8
+- `pl-9-40-66` 2021-10-29 poprawka 7
+- `pl-9-40-65` 2021-10-29 poprawka 6
+- `pl-9-40-64` 2021-10-29 poprawka 4
+- `pl-9-40-63` 2021-10-29 poprawka 3
+- `pl-9-40-62` 2021-10-29 poprawki nr 2 i 13
+- `pl-9-40-61` 2021-10-29 poprawki nr 1 i 5
+- `pl-9-39-40` 2021-10-14 głosowanie nad całością projektu.
+- `pl-9-39-39` 2021-10-14 poprawka 5
+- `pl-9-39-38` 2021-10-14 wniosek mniejszości 4
+- `pl-9-39-37` 2021-10-14 Poprawka nr 4, Wniosek mniejszości nr 3
+- `pl-9-39-36` 2021-10-14 Poprawka nr 3, Wniosek mniejszości nr 2
+- `pl-9-39-35` 2021-10-14 poprawka 2
+- `pl-9-39-34` 2021-10-14 poprawka 1
+- `pl-9-39-33` 2021-10-14 wniosek mniejszości 1
+- `pl-9-39-32` 2021-10-14 wniosek o odrzucenie w całości projektu.
+- `pl-8-38-13` 2017-03-23 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 1390
+- `pl-8-36-37` 2017-02-24 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 1199
+- `pl-8-36-23` 2017-02-24 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 1284
+- `pl-7-90-37` 2015-04-09 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta
+- `pl-7-63-36` 2014-03-14 głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Umowy między Rzecząpospolitą Polską a Republ
+- `pl-7-10-7` 2012-03-16 głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Umowy między Rządem Rzeczypospolitej Polskie
+- `pl-6-77-94` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

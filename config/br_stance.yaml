@@ -803,3 +803,49 @@ divisions:
     read_first: "An amendment, an article or one point ('Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 14 (gambling and betting)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-25"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-340812-208"
+    status: needs_reading
+    title: "Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386."
+    "on": "Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulher, do Idoso, da Criança e do Adolescente, da Juventude e Minorias."
+    dated: "2016-04-27"
+    chamber: "camara"
+    areas: [1]
+    tier: 1
+    result: "approved; Sim 259, Não 122, Abstain 11"
+    lobbies: "Sim: PMDB 37, PSDB 34, PP 30, DEM 22, PR 22, PSD 21, PRB 18, PSB 16, PTB 11, SD 9, PTN 8, PHS 7, PSC 7, PV 4, PROS 3, PEN 3, PPS 3, PSL 2, PDT 1, PTdoB 1. Não: PT 43, PMDB 12, PDT 11, PCdoB 10, PSB 8, PSDB 7, PSOL 6, PSD 5, PR 4, PPS 4, PTB 3, PTdoB 2, SD 2, DEM 1, PV 1, PP 1, PTN 1, S.PART. 1. Abstain: PSD 1, PSB 1, PTB 1, PSDB 1, PT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-1672576-141"
+    status: needs_reading
+    title: "Mantido o texto. Sim: 301; não: 115; abstenção: 5; total: 421."
+    "on": "Modifica o artigo 181 da Lei nº 7.565, de 19 de dezembro de 1986. NOVA EMENTA: Altera as Leis nºs 7.064, de 6 de dezembro de 1982, 7.565, de 19 de dezembro de 1986 (Código Brasileiro de Aeronáutica),"
+    dated: "2019-03-20"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Sim 301, Não 115, Abstain 7"
+    lobbies: "Sim: PT 44, PDT 26, PSB 26, PR 24, PSD 24, MDB 21, PP 20, PSDB 20, DEM 17, SOLIDARIEDADE 9, PODE 9, PSOL 8, PTB 7, PCdoB 7, PRB 5, AVANTE 5, PSC 5, PROS 4, PSL 4, PPS 3, PV 3, PATRI 3, PMN 3, PPL 1, PRP 1, S.PART. 1, PHS 1. Não: PSL 41, PRB 18, PP 9, MDB 8, NOVO 8, PPS 5, DEM 4, PR 4, PROS 3, PSD 3, PSDB 3, PTB 3, SOLIDARIEDADE 2, PSC 2, PATRI 1, AVANTE 1. Abstain: PROS 1, PSL 1, PR 1, PP 1, PSD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Mantido o texto. Sim: 301; não: 115; abstenção: 5; total: 421.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "camara-2208720-68"
+    status: needs_reading
+    title: "Rejeitada a Emenda n° 72. Sim 114, não 284, total 398."
+    "on": "Altera a Lei nº 13.844, de 18 junho de 2019, a Lei nº 8.171, de 17 de janeiro de 1991, a Lei nº 12.897, de 18 de dezembro de 2013, a Lei nº 9.613, de 3 de março de 1998, e a Lei nº 13.334, de 13 de se"
+    dated: "2019-10-15"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "rejected; Sim 114, Não 284, Abstain 1"
+    lobbies: "Sim: PT 41, PDT 20, PSB 17, PSOL 9, CIDADANIA 7, PCdoB 6, PSDB 3, PROS 2, PSD 2, PV 2, PODE 2, MDB 1, SOLIDARIEDADE 1, REDE 1. Não: PSL 48, PL 32, PSD 28, MDB 27, PP 25, PSDB 20, REPUBLICANOS 19, DEM 17, PTB 11, SOLIDARIEDADE 11, PSB 7, NOVO 7, PSC 6, PDT 5, PODE 5, PROS 5, AVANTE 5, PATRIOTA 4, PV 1, CIDADANIA 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

@@ -4,12 +4,20 @@ _Assemblée nationale and Sénat. Edition 10, covering 15 November 2026 to 21 No
 
 *Sitting this week:* Assemblée nationale sitting (plenary Tue 24, Wed 25 and Thu 26 Nov)
 
+## Big dates
+
+> **BIG DATE** · **Tuesday 1 December** · ASSEMBLÉE NATIONALE · surrogacy and embryology
+>
+> **[Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104)**, Séance publique.
+>
+> *Why it matters:* Public sitting of the French National Assembly to debate a bill allowing preimplantation diagnosis for chromosomal aneuploidies for couples and for women in medically assisted reproduction, bearing on embryo screening.
+
 ## This week · Sat 21 to Sun 29 November
 
 | When | Where | What | Issue |
 |---|---|---|---|
 | Mon 23 Nov | ASSEMBLÉE NATIONALE | [table ronde de représentants des rectorats :](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461771), Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty | religious freedom |
-| Wed 25 Nov | ASSEMBLÉE NATIONALE | [Examen de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation ;](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461671), Commission des affaires sociales | surrogacy and embryology |
+| Wed 25 Nov | ASSEMBLÉE NATIONALE | [Examen de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation ;](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461671), Commission des affaires sociales. *Committee review on 25 November of a bill widening embryo aneuploidy screening to couples and women in assisted reproduction. It expands embryo selection: track the amendments closely.* | surrogacy and embryology |
 | Wed 25 Nov | ASSEMBLÉE NATIONALE | [Examen du texte](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461514), Commission des affaires européennes | parental rights and education · free speech and civil liberties |
 | Standing note | GOVT | [Aide à mourir: decrees to watch](https://www.assemblee-nationale.fr/dyn/17/dossiers/fin_de_vie_17e), decrees to watch for in the Journal officiel: The decree in Conseil d'État on the procedure (art. 13, L.1111-12-11): information, the request and its confirmation, checking the conditions, access to the art. 427-1 register.; The Haute Autorité de santé's recommendations on the lethal substances and good practice (L.161-37 23° CSS): not a decree; its working group sat until 8 October 2026.; The decree in Conseil d'État on the commission de contrôle et d'évaluation (art. 15, L.1111-12-13 IV): its membership and independence.; The ministerial arrêtés designating the pharmacies à usage intérieur that prepare and dispense the substance (art. 6, L.1111-12-4 VIII; art. 16, L.5121-1).; The decree in Conseil d'État on the information system recording each step, after the CNIL's opinion (art. 15, L.1111-12-13 II).; The decree in Conseil d'État, after the CNIL's opinion, on the register of conscience-clause declarations (L.1111-12-13 I 3°).; The joint health and social security arrêté on prices and fees (art. 17 II), due by about 18 November 2026.; The decree setting when the art. 427-1 register check starts (art. 5 II), by 31 December 2028 at the latest.; The ordonnance extending the law overseas (art. 19), due within a year of promulgation.. *This standing note lists the decrees, arrêtés and recommendations still awaited to put France's aide à mourir (assisted dying) law into effect, covering the procedure, the oversight commission, pharmacies and prices.* | assisted dying |
 
@@ -17,10 +25,10 @@ _Assemblée nationale and Sénat. Edition 10, covering 15 November 2026 to 21 No
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 1 Dec | ASSEMBLÉE NATIONALE | [Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104), Séance publique, then Wed 2 Dec | surrogacy and embryology |
-| Wed 2 Dec | ASSEMBLÉE NATIONALE | [Table ronde, non ouverte à la presse, de la réponse de l'État avec les organismes SDFE, OFAC / PHAROS, le Pôle national de lutte contre la haine en ligne, la DILCRAH, le ministère de l'Éducation nationale, l'Arcom](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461618), Committee meeting (PO888212) | free speech and civil liberties |
-| Thu 10 Dec | ASSEMBLÉE NATIONALE | [Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31117), Séance publique | free speech and civil liberties |
-| Thu 10 Dec | ASSEMBLÉE NATIONALE | [Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461758), Office parlementaire d'évaluation des choix scientifiques et technologiques | surrogacy and embryology |
+| **Tue 1 Dec · BIG DATE** | ASSEMBLÉE NATIONALE | **[Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31104)**, Séance publique, then Wed 2 Dec. *Public sitting of the French National Assembly to debate a bill allowing preimplantation diagnosis for chromosomal aneuploidies for couples and for women in medically assisted reproduction, bearing on embryo screening.* | surrogacy and embryology |
+| Wed 2 Dec | ASSEMBLÉE NATIONALE | [Table ronde, non ouverte à la presse, de la réponse de l'État avec les organismes SDFE, OFAC / PHAROS, le Pôle national de lutte contre la haine en ligne, la DILCRAH, le ministère de l'Éducation nationale, l'Arcom](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461618), Committee meeting (PO888212). *A closed-press committee round table on 2 December hears police, regulators and ministry officials on the State's response to online hate, a matter bearing on free speech.* | free speech and civil liberties |
+| Thu 10 Dec | ASSEMBLÉE NATIONALE | [Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31117), Séance publique. *On 10 December the Assemblée nationale holds a public sitting on a constitutional bill to introduce a constructive motion of censure, a matter recorded under free speech and civil liberties.* | free speech and civil liberties |
+| Thu 10 Dec | ASSEMBLÉE NATIONALE | [Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461758), Office parlementaire d'évaluation des choix scientifiques et technologiques. *On 10 December a parliamentary hearing of the CCNE, the national ethics committee, addresses its opinion ahead of a future bioethics law revision, a matter bearing on surrogacy and embryology.* | surrogacy and embryology |
 
 ## Key questions
 
@@ -28,11 +36,11 @@ _Assemblée nationale and Sénat. Edition 10, covering 15 November 2026 to 21 No
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19685](https://questions.assemblee-nationale.fr/q17/17-19685QE.htm), Mme Gabrielle Cathala (LFI-NFP): *Perspectives d'évolution du cadre légal du DPI-A* | to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées |
-| Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19750](https://questions.assemblee-nationale.fr/q17/17-19750QE.htm), M. Antoine Valentin (UDR): *Entrisme religieux au sein de l'École nationale de la magistrature* | to Ministère de la justice |
-| Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19766](https://questions.assemblee-nationale.fr/q17/17-19766QE.htm), Mme Alexandra Martin (Alpes-Maritimes) (DR): *Accompagnement élèves en situation de handicap / établissement hors contrat* | to Ministère délégué auprès de la ministre de la santé, des familles, de l’autonomie et des personnes handicapées, chargé de l’autonomie et des personnes handicapées |
-| Thu 5 Nov | ASSEMBLÉE NATIONALE | [SEQ261110588](https://www.senat.fr/questions/base/2026/qSEQ261110588.html), M. Gérard Lahellec (CRCE-K): *Incertitudes juridiques entourant les autorisations d'absence accordées aux agentes publiques souhaitant effectuer un don d'ovocytes* | to Action et comptes publics |
-| Thu 5 Nov | ASSEMBLÉE NATIONALE | [SEQ261110656](https://www.senat.fr/questions/base/2026/qSEQ261110656.html), M. Ian Brossat (CRCE-K): *Protection des citoyens de confession musulmane et de leurs lieux de culte face à la multiplication des violences et menaces racistes* | to Intérieur |
+| Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19685](https://questions.assemblee-nationale.fr/q17/17-19685QE.htm), Mme Gabrielle Cathala (LFI-NFP): *Perspectives d'évolution du cadre légal du DPI-A* | Gabrielle Cathala (LFI-NFP) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about prospects for changing the legal framework for preimplantation genetic diagnosis for aneuploidies (DPI-A); no answer is recorded yet. It concerns possible changes to the rules on testing embryos before implantation, which bears on embryology. |
+| Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19750](https://questions.assemblee-nationale.fr/q17/17-19750QE.htm), M. Antoine Valentin (UDR): *Entrisme religieux au sein de l'École nationale de la magistrature* | Antoine Valentin (UDR) asked the Ministry of Justice about religious entryism within the École nationale de la magistrature, the national school that trains judges; no answer is recorded yet. It bears on religious freedom and the secular character of state institutions. |
+| Tue 17 Nov | ASSEMBLÉE NATIONALE | [QE 19766](https://questions.assemblee-nationale.fr/q17/17-19766QE.htm), Mme Alexandra Martin (Alpes-Maritimes) (DR): *Accompagnement élèves en situation de handicap / établissement hors contrat* | Alexandra Martin (DR, Alpes-Maritimes) asked the minister delegate for autonomy and persons with disabilities about support for pupils with disabilities in schools outside state contract; no answer is recorded yet. It concerns the schooling options of families whose children have disabilities, which bears on parental choice in education. |
+| Thu 5 Nov | ASSEMBLÉE NATIONALE | [SEQ261110588](https://www.senat.fr/questions/base/2026/qSEQ261110588.html), M. Gérard Lahellec (CRCE-K): *Incertitudes juridiques entourant les autorisations d'absence accordées aux agentes publiques souhaitant effectuer un don d'ovocytes* | M. Gérard Lahellec (CRCE-K) asked the Ministry of Action and Public Accounts about legal uncertainty over leave of absence for female public servants who wish to donate eggs, and no answer is recorded yet. It is filed under surrogacy and embryology. |
+| Thu 5 Nov | ASSEMBLÉE NATIONALE | [SEQ261110656](https://www.senat.fr/questions/base/2026/qSEQ261110656.html), M. Ian Brossat (CRCE-K): *Protection des citoyens de confession musulmane et de leurs lieux de culte face à la multiplication des violences et menaces racistes* | M. Ian Brossat (CRCE-K) asked the Ministry of the Interior about protection for citizens of Muslim faith and their places of worship against the growing number of racist violence and threats, and no answer is recorded yet. It is filed under free speech and civil liberties, and religious freedom. |
 | Wed 4 Nov | ASSEMBLÉE NATIONALE | [QG 1916](https://questions.assemblee-nationale.fr/q17/17-1916QG.htm): *Lutte contre le racisme et l’islamophobie* | to Ministère de l'intérieur; answered 4 Nov by Ministère de l'intérieur: “Je vous répondrai avec calme que le racisme est une grande cause nationale.” |
 
 ## Petitions
@@ -72,7 +80,7 @@ _Assemblée nationale and Sénat. Edition 10, covering 15 November 2026 to 21 No
 | DLR5L17N53187 | - | none set | free speech and civil liberties | Protect minors from the risks of social networks (ppl25-304): the under-15 social media rule and age checks. | no change |
 | DLR5L17N53403 | - | none set | sex-based rights | Droits des personnes LGBTQIA+, intersex children and 'reconnaissance du genre a l'etat civil'. | no change |
 
-> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 4 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -98,6 +106,7 @@ Leading:
 - **Petition or consultation** · an:i-7801 · 21 Nov · free speech and civil liberties · tier 1
   *Non à la fermeture de CNews - Défendons la liberté d'expression et le pluralisme des médias*
   Petition (Commission des affaires culturelles et de l'éducation): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: Petition to keep CNews on air frames a free speech and pluralism fight; it needs 100,000 signatures to trigger a debate, so track signature growth._
   Signatures: 2; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 5 November 2026, closes 19 June 2029.
   In its own words: “Face aux initiatives visant à interdire ou fermer la chaîne d'information CNews (canal 14 de la TNT)”
@@ -105,6 +114,7 @@ Leading:
 - **Petition or consultation** · an:i-7824 · 21 Nov · religious freedom · tier 1
   *Pour l’étourdissement de tous les animaux avant leur mise à mort, y compris lors de l’abattage rituel*
   Petition (Commission des affaires économiques): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: A petition to end stunning exemptions for ritual slaughter has four signatures, but any restriction on kosher or halal slaughter is a religious freedom issue to watch._
   Signatures: 4; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 6 November 2026, closes 19 June 2029.
   In its own words: “Nous demandons à l’Assemblée nationale de légiférer afin que tout animal soit étourdi avant sa mise”
@@ -112,6 +122,7 @@ Leading:
 - **Petition or consultation** · an:i-7965 · 21 Nov · free speech and civil liberties · tier 1
   *Pétition pour la création d'une commission d'enquête parlementaire sur l'efficacité de la régulation audiovisuelle et le fonctionnement de l'Arcom*
   Petition (Commission des affaires culturelles et de l'éducation): new in this edition. Status: “Enregistrée”.
+  _Judge 2/3: A petition seeking an inquiry into the Arcom media regulator bears on free speech oversight; eight signatures so far, but watch whether the Conférence des présidents schedules it._
   Signatures: 8; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 10 November 2026, closes 19 June 2029.
   In its own words: “Madame, Monsieur, Une nouvelle fois, une pétition citoyenne a été écartée par l'Assemblée nationa”
@@ -254,23 +265,23 @@ Leading:
 - **Debate** · debate-b3da0960e69b · 19 Nov · free speech and civil liberties · tier 1
   *Régulariser les travailleurs sans-papiers*
   1 speech on our ground, each matched in its own words: M. Paul Christophle.
-  M. Paul Christophle (SOC): “...parle d’eux en droit, mais il vise en fait à réparer les liens abîmés par les discours de haine, par la bêtise des hommes - et des femmes - politiques qui attisent tous les jours la peur, la division et le rejet. (Applaudissements sur quelques...”
+  M. Paul Christophle (SOC): Christophle argued that the text he presented, regularising foreign workers in France, would repair bonds damaged by hate speech and by politicians who stoke fear, division and rejection (“...parle d’eux en droit, mais il vise en fait à réparer les liens abîmés par les discours de haine, par la bêtise des h…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N070.xml)
 - **Debate** · debate-6a3f4d92d67f · 18 Nov · religious freedom, prostitution and trafficking · tier 1
   *Questions au gouvernement: Action publique*
   1 speech on our ground, each matched in its own words: M. Marc Chavent.
-  M. Marc Chavent (UDR): “...sur les réseaux sociaux, simplement parce qu’ils sont français. Tout ceci à visage découvert et en toute impunité.Or que font les représentants de l’État dans l’Ain ? Rien. Nos usines ferment, les chaînes de production sont à l’arrêt. Le...”
+  M. Marc Chavent (UDR): Chavent argued that state representatives in Ain are doing nothing about violence, calls to kill French people online and factory closures, asking if Oyonnax is becoming a lost territory (“...sur les réseaux sociaux, simplement parce qu’ils sont français. Tout ceci à visage découvert et en toute impunité.Or…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N066.xml)
 - **Debate** · debate-0472539fcef6 · 17 Nov · free speech and civil liberties · tier 1
   *Questions au gouvernement: Sécurité des établissements scolaires*
   1 speech on our ground, each matched in its own words: Mme Sandrine Lalanne.
-  Mme Sandrine Lalanne (EPR): “...- avec des familles souvent seules et parfois dépassées -, une crise des réseaux sociaux qui banalisent et enveniment la violence.Face à elle, aucun ministre ne peut agir seul : ni l’intérieur sans l’éducation, ni l’éducation sans la...”
+  Mme Sandrine Lalanne (EPR): Sandrine Lalanne argued that school violence calls for structural security measures such as access controls, and asked the education minister what resources the state will commit alongside local authorities (“...- avec des familles souvent seules et parfois dépassées -, une crise des réseaux sociaux qui banalisent et envenimen…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N064.xml)
 - **Debate** · debate-6a5416566095 · 17 Nov · parental rights and education, prostitution and trafficking · tier 1
   *Questions au gouvernement: Exploitation sexuelle des mineurs*
   2 speeches on our ground, each matched in its own words: Mme Perrine Goulet, Mme Camille Galliard-Minier.
-  Mme Perrine Goulet (DEM): “Grooming, loverboys, sugar dating, escorting, michetonnage, pigeonnage, prostitution : autant de termes qui cachent une vérité crue, l’exploitation sexuelle des mineurs. Ce sont 15 000 à 20 000 enfants de notre pays qui sont livrés aux proxénètes et à...”
-  Mme Camille Galliard-Minier, ministre déléguée chargée de l’autonomie et des personnes handicapées: “Cette éducation à la vie affective et relationnelle et à la sexualité est essentielle - en veillant à ne jamais faire peser sur l’enfant la responsabilité de sa protection.La formation des adultes qui entourent les enfants doit également être...”
+  Mme Perrine Goulet (DEM): Perrine Goulet argued that 15 000 to 20 000 children in France are exploited through digital tools, and that their past abuse makes them vulnerable to exploitation (“Grooming, loverboys, sugar dating, escorting, michetonnage, pigeonnage, prostitution : autant de termes qui cachent une…”)
+  Mme Camille Galliard-Minier, ministre déléguée chargée de l’autonomie et des personnes handicapées: The minister argued that prevention requires emotional and sexual education for every child, and stronger training for the adults around them (“Cette éducation à la vie affective et relationnelle et à la sexualité est essentielle - en veillant à ne jamais faire p…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N064.xml)
 - **Debate** · debate-798c4a47bafd · 17 Nov · free speech and civil liberties · tier 1
   *Questions au gouvernement: Réponses sécuritaires aux manifestations*
@@ -287,7 +298,7 @@ None of the 7 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 8 row(s) on our ground or watched to Sun 24 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Journal officiel décrets and arrêtés; draft décrets and arrêtés out to the environment ministry's public consultation (mirrored from gov docs): read 2026-11-21, 2 in the window, 2 on our ground.
-- Big dates are rows the free session judge scored 3 (1 of 8 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (6 of 8 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 21 November 2026.
 - Dossiers, scrutins and deputies come from the Assemblée nationale's open data (the weekly zips are archived, FR3).
 - The Sénat (FR5) comes from data.senat.fr's Dosleg dump, read at most weekly and only when it changed; it records no outcome word, so Senate votes show their counts and the majority required.

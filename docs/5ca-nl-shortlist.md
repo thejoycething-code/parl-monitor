@@ -1,6 +1,6 @@
 # Netherlands 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-08, by rules, no AI call. **This list confirms nothing.** It ranks the 291 readings waiting in `config/nl_stance.yaml` (0 proposed, 9 procedural, 282 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-nl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-22, by rules, no AI call. **This list confirms nothing.** It ranks the 512 readings waiting in `config/nl_stance.yaml` (0 proposed, 9 procedural, 503 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-nl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -90,19 +90,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2025Z12329, 36624: CitizenGO's position on '["Initiatief))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `938d68a1-0f16-44bf-bcc0-f6e4a9a7c9da` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 938d68a1-0f16-44bf-bcc0-f6e4a9a7c9da --by 'Christopher Joyce'`
 
-### 8. `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` Motie: Motie van het lid Ram over ngo's die een rol spelen als schakel binnen mensensmokkel verbieden en/of uitsluiten van financiering uit 
-
-- **Why first (73 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 74-71; meaning line quotes the source.
-- **When / result:** 2025-05-20; Tweede Kamer; Aangenomen. (74-71); Voor 74, Tegen 71
-- **On:** ["Ontwikkelingsraad"]
-- **Area:** migration, prostitution and trafficking
-- **Lobbies:** Voor: PVV 36, VVD 24, BBB 7, FVD 3, SGP 3, JA21 1. Tegen: GroenLinks-PvdA 24, NSC 19, D66 8, CDA 5, SP 5, ChristenUnie 3, DENK 3, PvdD 2, Volt 2
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Ram over ngo's die een rol spelen als schakel binnen…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 2025Z09526, 21501-04: CitizenGO's position on '["Ontwikkelingsraad"]' needs a human reading. Add a `bill_directions` line or write yea/nay here.
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2025Z09526, 21501-04: CitizenGO's position on '["Ontwikk))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 3570d22f-9fed-448e-a5a1-9333d7d8a9b9 --by 'Christopher Joyce'`
-
-### 9. `322b18a0-a79f-48cf-be0c-f0b7f906190a` Motie: Motie van het lid Sneller over wetteksten en beleidsregels zo formuleren dat ze alvast geschikt zijn voor meerouderschap en meerouder
+### 8. `322b18a0-a79f-48cf-be0c-f0b7f906190a` Motie: Motie van het lid Sneller over wetteksten en beleidsregels zo formuleren dat ze alvast geschikt zijn voor meerouderschap en meerouder
 
 - **Why first (73 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 73-77; meaning line quotes the source.
 - **When / result:** 2025-04-08; Tweede Kamer; Verworpen.; Voor 73, Tegen 77
@@ -114,7 +102,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2025Z06461, 33836: CitizenGO's position on '["Personen- ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `322b18a0-a79f-48cf-be0c-f0b7f906190a` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 322b18a0-a79f-48cf-be0c-f0b7f906190a --by 'Christopher Joyce'`
 
-### 10. `ff2cae4f-93fc-4282-b7d6-57c6c28da409` Motie: Motie van het lid Hijink over abortuszorg in het ziekenhuis vrijstellen van het eigen risico
+### 9. `ff2cae4f-93fc-4282-b7d6-57c6c28da409` Motie: Motie van het lid Hijink over abortuszorg in het ziekenhuis vrijstellen van het eigen risico
 
 - **Why first (73 points):** a vote on the whole text; the last such vote on its bill; watched bill 35737; contested: 62-88; meaning line ready.
 - **When / result:** 2022-02-10; Tweede Kamer; Verworpen.; Voor 62, Tegen 88
@@ -126,31 +114,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion tabled in the dossier of 35737 (against): its own text decides which side is ours, not the bill's direction. Read it, then write ye))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ff2cae4f-93fc-4282-b7d6-57c6c28da409` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm ff2cae4f-93fc-4282-b7d6-57c6c28da409 --by 'Christopher Joyce'`
 
-### 11. `3f35abc6-e420-4a10-bee1-7cc687a1eed7` Motie: Motie van het lid Diederik van Dijk c.s. over het onderzoeken van de situatie van Syrische christenen
-
-- **Why first (72 points):** a vote on the whole text; the last such vote on its bill; tier 1; close-ish: 79-70; meaning line quotes the source; this year.
-- **When / result:** 2026-06-23; Tweede Kamer; Aangenomen.; Voor 79, Tegen 70
-- **On:** ["Vreemdelingenbeleid"]
-- **Area:** religious freedom, migration
-- **Lobbies:** Voor: VVD 78, PRO 20, SP 17, JA21 11, BBB 10, ChristenUnie 10, PvdD 8, Groep Markuszower 7, DENK 6, SGP 5, 50PLUS 4, Volt 3. Tegen: D66 57, PVV 47, CDA 39, FVD 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Diederik van Dijk c.s. over het onderzoeken van de situatie van…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z13492, 19637: CitizenGO's position on '["Vreemdelingenbeleid"]' needs a human reading. Add a `bill_directions` line or write yea/nay here.
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z13492, 19637: CitizenGO's position on '["Vreemdelin))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `3f35abc6-e420-4a10-bee1-7cc687a1eed7` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 3f35abc6-e420-4a10-bee1-7cc687a1eed7 --by 'Christopher Joyce'`
-
-### 12. `b71a979e-4662-4084-a00c-1a19352befa8` Motie: Motie van de leden Kostić en Zalinyan over zich met medestanders in de EU inzetten voor een verbod op pfas-houdende bestrijdingsmidde
-
-- **Why first (72 points):** a vote on the whole text; the last such vote on its bill; tier 1; close-ish: 79-70; meaning line quotes the source; this year.
-- **When / result:** 2026-06-23; Tweede Kamer; Aangenomen.; Voor 79, Tegen 70
-- **On:** ["Gezondheid en milieu"]
-- **Area:** abortion
-- **Lobbies:** Voor: D66 57, CDA 39, PRO 20, SP 17, ChristenUnie 10, PvdD 8, DENK 6, 50PLUS 4, Volt 3. Tegen: VVD 78, PVV 47, JA21 11, BBB 10, FVD 8, Groep Markuszower 7, SGP 5 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Kostić en Zalinyan over zich met medestanders in de EU inzetten…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z13568, 28089: CitizenGO's position on '["Gezondheid en milieu"]' needs a human reading. Add a `bill_directions` line or write yea/nay here.
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z13568, 28089: CitizenGO's position on '["Gezondheid))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `b71a979e-4662-4084-a00c-1a19352befa8` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm b71a979e-4662-4084-a00c-1a19352befa8 --by 'Christopher Joyce'`
-
-### 13. `ed614a5b-c9c5-411c-8d04-48bdd723d83c` Motie: Motie van de leden Diederik van Dijk en Bikker over de nota van wijziging aan de Raad van State voorleggen alvorens over het wetsvoor
+### 10. `ed614a5b-c9c5-411c-8d04-48bdd723d83c` Motie: Motie van de leden Diederik van Dijk en Bikker over de nota van wijziging aan de Raad van State voorleggen alvorens over het wetsvoor
 
 - **Why first (70 points):** a vote on the whole text; the last such vote on its bill; watched bill 36178; meaning line ready.
 - **When / result:** 2025-09-09; Tweede Kamer; Verworpen.; Voor 57, Tegen 92
@@ -162,7 +126,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion tabled in the dossier of 36178 (against): its own text decides which side is ours, not the bill's direction. Read it, then write ye))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ed614a5b-c9c5-411c-8d04-48bdd723d83c` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm ed614a5b-c9c5-411c-8d04-48bdd723d83c --by 'Christopher Joyce'`
 
-### 14. `ed802fbe-421f-4acd-9887-72978abce150` Motie: Gewijzigde motie van het lid Mutluer over de Kamer zo snel mogelijk de inventarisatie aangaande de behoefte aan een steunpunt doen to
+### 11. `ed802fbe-421f-4acd-9887-72978abce150` Motie: Gewijzigde motie van het lid Mutluer over de Kamer zo snel mogelijk de inventarisatie aangaande de behoefte aan een steunpunt doen to
 
 - **Why first (70 points):** a vote on the whole text; the last such vote on its bill; watched bill 36178; meaning line ready.
 - **When / result:** 2025-09-09; Tweede Kamer; Aangenomen.; Voor 100, Tegen 49
@@ -174,7 +138,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion tabled in the dossier of 36178 (against): its own text decides which side is ours, not the bill's direction. Read it, then write ye))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ed802fbe-421f-4acd-9887-72978abce150` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm ed802fbe-421f-4acd-9887-72978abce150 --by 'Christopher Joyce'`
 
-### 15. `721c8571-14ec-4884-93c4-b28a7bfc836c` Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22
+### 12. `721c8571-14ec-4884-93c4-b28a7bfc836c` Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22
 
 - **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; split JA21 (4 against their group); meaning line quotes the source; recent.
 - **When / result:** 2026-10-27; Tweede Kamer; Verworpen. (40-106); Voor 40, Tegen 106
@@ -186,7 +150,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22489, 37020-XVI: CitizenGO's position on '["Vastst))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `721c8571-14ec-4884-93c4-b28a7bfc836c` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 721c8571-14ec-4884-93c4-b28a7bfc836c --by 'Christopher Joyce'`
 
-### 16. `d062d763-ec35-4bf7-9ea0-f1f6d970507f` Motie: Motie van de leden Krul en Ceder over initiatief nemen voor een kopgroep met gelijkgestemde landen om mogelijke aanscherpingen van de
+### 13. `d062d763-ec35-4bf7-9ea0-f1f6d970507f` Motie: Motie van de leden Krul en Ceder over initiatief nemen voor een kopgroep met gelijkgestemde landen om mogelijke aanscherpingen van de
 
 - **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 73-72; meaning line quotes the source.
 - **When / result:** 2024-10-15; Tweede Kamer; Aangenomen. (73-72); Voor 73, Tegen 72
@@ -198,7 +162,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2024Z15373, 36531: CitizenGO's position on '["Uitvoering))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `d062d763-ec35-4bf7-9ea0-f1f6d970507f` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm d062d763-ec35-4bf7-9ea0-f1f6d970507f --by 'Christopher Joyce'`
 
-### 17. `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` Motie: Motie van het lid Kostić c.s. over het op korte termijn beantwoorden van de vragen en het adresseren van de zorgen omtrent de wijzigi
+### 14. `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` Motie: Motie van het lid Kostić c.s. over het op korte termijn beantwoorden van de vragen en het adresseren van de zorgen omtrent de wijzigi
 
 - **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 73-77; meaning line quotes the source.
 - **When / result:** 2024-04-23; Tweede Kamer; Verworpen.; Voor 73, Tegen 77
@@ -210,7 +174,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2024Z06322, 33836: CitizenGO's position on '["Personen- ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm e4495a2f-7299-41bd-a2e8-0e19f0d4967e --by 'Christopher Joyce'`
 
-### 18. `962eac9e-a697-4ac1-a3bf-829f7b60084e` Motie: Motie van het lid Diederik van Dijk over een advies van de Gezondheidsraad over in hoeverre de huidige benadering van genderbevestige
+### 15. `962eac9e-a697-4ac1-a3bf-829f7b60084e` Motie: Motie van het lid Diederik van Dijk over een advies van de Gezondheidsraad over in hoeverre de huidige benadering van genderbevestige
 
 - **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 76-74; meaning line quotes the source.
 - **When / result:** 2024-01-30; Tweede Kamer; Aangenomen.; Voor 76, Tegen 74
@@ -222,7 +186,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2024Z01174, 36410-XVI: CitizenGO's position on '["Vastst))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `962eac9e-a697-4ac1-a3bf-829f7b60084e` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 962eac9e-a697-4ac1-a3bf-829f7b60084e --by 'Christopher Joyce'`
 
-### 19. `4313b8b6-b02b-4c20-b4f1-011f0e9ce147` Motie: Motie van het lid Helder c.s. over in het kader van het beschermen van de lichamelijke integriteit van minderjarigen de uitzondering 
+### 16. `4313b8b6-b02b-4c20-b4f1-011f0e9ce147` Motie: Motie van het lid Helder c.s. over in het kader van het beschermen van de lichamelijke integriteit van minderjarigen de uitzondering 
 
 - **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 74-75; meaning line quotes the source.
 - **When / result:** 2023-12-21; Tweede Kamer; Verworpen.; Voor 74, Tegen 75
@@ -234,7 +198,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2023Z20872, 28638: CitizenGO's position on '["Mensenhand))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `4313b8b6-b02b-4c20-b4f1-011f0e9ce147` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 4313b8b6-b02b-4c20-b4f1-011f0e9ce147 --by 'Christopher Joyce'`
 
-### 20. `cc857e23-a976-456c-a47a-f4718802ed48` Motie: Motie van het lid Leijten over de Kamer periodiek informeren over de onderhandelingen over de Europese digitale identiteit en niet in
+### 17. `cc857e23-a976-456c-a47a-f4718802ed48` Motie: Motie van het lid Leijten over de Kamer periodiek informeren over de onderhandelingen over de Europese digitale identiteit en niet in
 
 - **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 73-77; meaning line quotes the source.
 - **When / result:** 2023-02-21; Tweede Kamer; Verworpen.; Voor 73, Tegen 77
@@ -246,20 +210,57 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2023Z02745, 36305: CitizenGO's position on '["Interpella))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `cc857e23-a976-456c-a47a-f4718802ed48` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm cc857e23-a976-456c-a47a-f4718802ed48 --by 'Christopher Joyce'`
 
+### 18. `4f685b91-431c-47ed-969f-1fe5f425c7c1` Motie: Motie van het lid Leijten over niet instemmen met de Raadsconclusie over de Europese digitale identiteit
+
+- **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 76-74; meaning line quotes the source.
+- **When / result:** 2022-12-01; Tweede Kamer; Aangenomen.; Voor 76, Tegen 74
+- **On:** ["Raad voor Vervoer, Telecommunicatie en Energie"]
+- **Area:** free speech and civil liberties
+- **Lobbies:** Voor: PVV 37, GroenLinks 15, PvdA 15, SP 15, ChristenUnie 10, BBB 8, FVD 6, PvdD 6, DENK 4, Groep Van Haga 3, JA21 3, SGP 3, Volt 3, BIJ1 1. Tegen: VVD 69, D66 36, CDA 24, Fractie Den Haan 1, Gündoğan 1 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Leijten over niet instemmen met de Raadsconclusie over de…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 2022Z23596, 21501-33: CitizenGO's position on '["Raad voor Vervoer, Telecommunicatie en Energie"]' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2022Z23596, 21501-33: CitizenGO's position on '["Raad vo))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `4f685b91-431c-47ed-969f-1fe5f425c7c1` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 4f685b91-431c-47ed-969f-1fe5f425c7c1 --by 'Christopher Joyce'`
+
+### 19. `69755ebc-4c98-4611-b922-444f70845a96` Motie: Motie van het lid Van Gerven over met kinderartsen in gesprek gaan over de wachttijden in de transgenderzorg
+
+- **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 71-78; meaning line quotes the source.
+- **When / result:** 2021-02-25; Tweede Kamer; Verworpen.; Voor 71, Tegen 78
+- **On:** ["Ziekenhuiszorg"]
+- **Area:** gender medicine and children, sex-based rights
+- **Lobbies:** Voor: PVV 38, D66 34, SP 15, PvdA 9, PvdD 6, 50PLUS 3, Krol 1, Van Kooten-Arissen 1. Tegen: VVD 59, CDA 21, GroenLinks 15, ChristenUnie 7, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Van Gerven over met kinderartsen in gesprek gaan over de…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 2021Z03808, 31016: CitizenGO's position on '["Ziekenhuiszorg"]' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2021Z03808, 31016: CitizenGO's position on '["Ziekenhuis))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `69755ebc-4c98-4611-b922-444f70845a96` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm 69755ebc-4c98-4611-b922-444f70845a96 --by 'Christopher Joyce'`
+
+### 20. `d6d5175a-95d6-4b5f-8fd1-e3b7619e39db` Motie: Motie van het lid Van Nispen c.s. over bespreken welke extra investering nodig is om de bestrijding van mensenhandel te intensiveren
+
+- **Why first (68 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 74-76; meaning line quotes the source.
+- **When / result:** 2019-07-04; Tweede Kamer; Verworpen.; Voor 74, Tegen 76
+- **On:** ["Mensenhandel"]
+- **Area:** prostitution and trafficking
+- **Lobbies:** Voor: PVV 20, SP 15, GroenLinks 14, PvdA 9, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2. Tegen: VVD 37, D66 20, CDA 19, ChristenUnie 5 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Van Nispen c.s. over bespreken welke extra investering nodig is…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z14633, 28638: CitizenGO's position on '["Mensenhandel"]' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z14633, 28638: CitizenGO's position on '["Mensenhand))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `d6d5175a-95d6-4b5f-8fd1-e3b7619e39db` in config/nl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc nl --confirm d6d5175a-95d6-4b5f-8fd1-e3b7619e39db --by 'Christopher Joyce'`
+
 ## By area (rank in the whole list)
 
-- **abortion** (57 waiting): #2 `1a2cf652-52f5-4b89-b7d8-3555d866b3bb` 2026-10-27, 81 pts; #4 `a10da565-7bff-462b-b35a-ed56b6964187` 2025-10-02, 73 pts; #5 `51d3baff-36c4-400d-9f29-63a4093fe338` 2025-09-23, 73 pts
-- **assisted dying** (16 waiting): #6 `7b2e845b-de2b-4937-8c05-74c986771f12` 2025-06-25, 73 pts; #7 `938d68a1-0f16-44bf-bcc0-f6e4a9a7c9da` 2025-06-25, 73 pts; #28 `a8903a0e-cd23-4e45-94a2-eade1c09d19b` 2025-06-25, 67 pts
-- **gender medicine and children** (21 waiting): #17 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 68 pts; #18 `962eac9e-a697-4ac1-a3bf-829f7b60084e` 2024-01-30, 68 pts; #22 `69755ebc-4c98-4611-b922-444f70845a96` 2021-02-25, 68 pts
-- **conversion practices** (5 waiting): #13 `ed614a5b-c9c5-411c-8d04-48bdd723d83c` 2025-09-09, 70 pts; #14 `ed802fbe-421f-4acd-9887-72978abce150` 2025-09-09, 70 pts; #194 `789602b2-ed4f-4eee-8993-d7d47ecb06c8` 2021-01-26, 48 pts
-- **sex-based rights** (24 waiting): #13 `ed614a5b-c9c5-411c-8d04-48bdd723d83c` 2025-09-09, 70 pts; #14 `ed802fbe-421f-4acd-9887-72978abce150` 2025-09-09, 70 pts; #17 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 68 pts
-- **parental rights and education** (24 waiting): #36 `ad2389d7-3e64-4dcb-99b7-5328a98800ae` 2024-12-03, 67 pts; #46 `111360c7-7eec-4831-ae9b-edae78c5da2a` 2026-10-06, 63 pts; #47 `14000375-2145-423f-975b-1d1a3ad29eeb` 2024-10-15, 62 pts
-- **free speech and civil liberties** (43 waiting): #3 `73100562-d9b8-4e0f-bf4f-5c1e04414d1e` 2025-10-02, 73 pts; #16 `d062d763-ec35-4bf7-9ea0-f1f6d970507f` 2024-10-15, 68 pts; #20 `cc857e23-a976-456c-a47a-f4718802ed48` 2023-02-21, 68 pts
-- **religious freedom** (19 waiting): #11 `3f35abc6-e420-4a10-bee1-7cc687a1eed7` 2026-06-23, 72 pts; #24 `e9b935ec-c7d6-4125-b9ef-2351559e21cd` 2025-10-02, 67 pts; #30 `47d6d09f-0d60-4b6b-b8cd-653331e889b0` 2025-06-17, 67 pts
-- **marriage and family** (12 waiting): #9 `322b18a0-a79f-48cf-be0c-f0b7f906190a` 2025-04-08, 73 pts; #31 `b8eea955-0068-42a6-bd4c-b1d9b907475c` 2025-04-08, 67 pts; #35 `53f0b05d-48af-436f-91ed-90b3262d34d6` 2025-01-21, 67 pts
-- **surrogacy and embryology** (27 waiting): #1 `8fb1d920-3b7c-448b-8913-93f7b76078f8` 2026-10-27, 83 pts; #43 `873edab1-beb6-4dc1-b8c0-ccd6f903c8cf` 2026-10-27, 63 pts; #44 `fec0f537-1610-4f62-aab7-40ea761089dc` 2026-10-27, 63 pts
-- **migration** (8 waiting): #8 `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` 2025-05-20, 73 pts; #11 `3f35abc6-e420-4a10-bee1-7cc687a1eed7` 2026-06-23, 72 pts; #61 `e655d02e-3190-431c-bae5-b56fc599d024` 2026-02-10, 58 pts
-- **prostitution and trafficking** (79 waiting): #8 `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` 2025-05-20, 73 pts; #19 `4313b8b6-b02b-4c20-b4f1-011f0e9ce147` 2023-12-21, 68 pts; #52 `7c8d6259-62ad-41e5-90fd-0373e5cd6088` 2023-10-03, 62 pts
+- **abortion** (90 waiting): #2 `1a2cf652-52f5-4b89-b7d8-3555d866b3bb` 2026-10-27, 81 pts; #4 `a10da565-7bff-462b-b35a-ed56b6964187` 2025-10-02, 73 pts; #5 `51d3baff-36c4-400d-9f29-63a4093fe338` 2025-09-23, 73 pts
+- **assisted dying** (31 waiting): #6 `7b2e845b-de2b-4937-8c05-74c986771f12` 2025-06-25, 73 pts; #7 `938d68a1-0f16-44bf-bcc0-f6e4a9a7c9da` 2025-06-25, 73 pts; #36 `a8903a0e-cd23-4e45-94a2-eade1c09d19b` 2025-06-25, 67 pts
+- **gender medicine and children** (32 waiting): #14 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 68 pts; #15 `962eac9e-a697-4ac1-a3bf-829f7b60084e` 2024-01-30, 68 pts; #19 `69755ebc-4c98-4611-b922-444f70845a96` 2021-02-25, 68 pts
+- **conversion practices** (7 waiting): #10 `ed614a5b-c9c5-411c-8d04-48bdd723d83c` 2025-09-09, 70 pts; #11 `ed802fbe-421f-4acd-9887-72978abce150` 2025-09-09, 70 pts; #203 `789602b2-ed4f-4eee-8993-d7d47ecb06c8` 2021-01-26, 48 pts
+- **sex-based rights** (39 waiting): #10 `ed614a5b-c9c5-411c-8d04-48bdd723d83c` 2025-09-09, 70 pts; #11 `ed802fbe-421f-4acd-9887-72978abce150` 2025-09-09, 70 pts; #14 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 68 pts
+- **parental rights and education** (36 waiting): #44 `ad2389d7-3e64-4dcb-99b7-5328a98800ae` 2024-12-03, 67 pts; #55 `14000375-2145-423f-975b-1d1a3ad29eeb` 2024-10-15, 62 pts; #56 `0b412bc7-ae78-4160-a0f9-28bfcdbe371c` 2024-06-18, 62 pts
+- **free speech and civil liberties** (49 waiting): #3 `73100562-d9b8-4e0f-bf4f-5c1e04414d1e` 2025-10-02, 73 pts; #13 `d062d763-ec35-4bf7-9ea0-f1f6d970507f` 2024-10-15, 68 pts; #17 `cc857e23-a976-456c-a47a-f4718802ed48` 2023-02-21, 68 pts
+- **religious freedom** (44 waiting): #32 `e9b935ec-c7d6-4125-b9ef-2351559e21cd` 2025-10-02, 67 pts; #38 `47d6d09f-0d60-4b6b-b8cd-653331e889b0` 2025-06-17, 67 pts; #87 `c55e3c9f-3bd4-4f57-83e1-1917d1c2a6c3` 2012-05-16, 56 pts
+- **marriage and family** (31 waiting): #8 `322b18a0-a79f-48cf-be0c-f0b7f906190a` 2025-04-08, 73 pts; #27 `95a711a7-704c-4eb1-bda0-f9e0fc623278` 2012-03-20, 68 pts; #39 `b8eea955-0068-42a6-bd4c-b1d9b907475c` 2025-04-08, 67 pts
+- **surrogacy and embryology** (36 waiting): #1 `8fb1d920-3b7c-448b-8913-93f7b76078f8` 2026-10-27, 83 pts; #52 `873edab1-beb6-4dc1-b8c0-ccd6f903c8cf` 2026-10-27, 63 pts; #53 `fec0f537-1610-4f62-aab7-40ea761089dc` 2026-10-27, 63 pts
+- **migration** (11 waiting): #27 `95a711a7-704c-4eb1-bda0-f9e0fc623278` 2012-03-20, 68 pts; #86 `d405986d-70c6-4a6a-ab0e-55a000bfded3` 2015-10-13, 56 pts; #118 `7ce72a3e-0715-4ada-9cf6-a3cd5da858b5` 2025-01-28, 53 pts
+- **prostitution and trafficking** (170 waiting): #16 `4313b8b6-b02b-4c20-b4f1-011f0e9ce147` 2023-12-21, 68 pts; #20 `d6d5175a-95d6-4b5f-8fd1-e3b7619e39db` 2019-07-04, 68 pts; #21 `f8355eb9-5149-4a70-a86a-480b87be2495` 2016-06-21, 68 pts
+- **organ donation** (1 waiting): #367 `13eaadee-f30d-4efd-9933-f9c20141a1f1` 2018-10-18, 33 pts
 
 ## How the points work
 

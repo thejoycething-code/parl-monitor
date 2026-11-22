@@ -8,7 +8,7 @@ _Nationalrat and Bundesrat. Edition 9, covering 15 November 2026 to 21 November 
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 24 Nov | LANDTAG STMK | [Dringliche Anfrage: Bildungsschlusslicht und Budgetkürzung: Wie will die Landesregierung den Rückstand bei der Kinderbetreuung aufholen?](https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=ea36f0ee-d162-4e56-bf7a-f8af607daa52), questions, Landtag | marriage and family |
+| Tue 24 Nov | LANDTAG STMK | [Dringliche Anfrage: Bildungsschlusslicht und Budgetkürzung: Wie will die Landesregierung den Rückstand bei der Kinderbetreuung aufholen?](https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=ea36f0ee-d162-4e56-bf7a-f8af607daa52), questions, Landtag. *Urgent question in the Styrian Landtag asks the state government how it will close its childcare backlog, its title citing a last-place education ranking and a budget cut, which bears on family policy.* | marriage and family |
 | Tue 24 Nov | LANDTAG STMK | [Treffsichere Sozialpolitik statt sozialromantischem Gießkannenprinzip](https://pallast2.stmk.gv.at/pallast-p/pub/document?ref=9c1630f5-d3f7-433b-9fc9-0bd0dc05ede2), chamber business, Landtag | marriage and family |
 
 ## Further afield · Mon 30 November to 24 January
@@ -21,12 +21,12 @@ _Nationalrat and Bundesrat. Edition 9, covering 15 November 2026 to 21 November 
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Thu 19 Nov | NATIONALRAT | [XXVIII/J/7531](https://www.parlament.gv.at/gegenstand/XXVIII/J/7531): *Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - Frist für die Beantwortung 19.01.2027* | no answer yet, due 19 Jan |
-| Fri 13 Nov | NATIONALRAT | [XXVIII/J/7486](https://www.parlament.gv.at/gegenstand/XXVIII/J/7486): *Politische Agitation durch schulfremde Organisationen während des Unterrichts und Mobilisierung von Schülern für Demonstrationen gegen das Kopftuchverbot* | no answer yet, due 13 Jan |
-| Fri 13 Nov | NATIONALRAT | [XXVIII/AB/6257](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6257): *Folgeanfrage zu 2366/J "Rolle der 'Faktenchecker' als 'vertrauenswürdige Hinweisgeber' zur Überwachung von Hassrede und Desinformation auf Onlineplattformen"* | - |
-| Mon 9 Nov | NATIONALRAT | [XXVIII/J/7467](https://www.parlament.gv.at/gegenstand/XXVIII/J/7467): *Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)* | no answer yet, due 9 Jan |
-| Mon 9 Nov | NATIONALRAT | [XXVIII/J/7468](https://www.parlament.gv.at/gegenstand/XXVIII/J/7468): *Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)* | no answer yet, due 9 Jan |
-| Mon 2 Nov | NATIONALRAT | [XXVIII/J/7447](https://www.parlament.gv.at/gegenstand/XXVIII/J/7447): *Benachteiligung christlicher Schüler und organisatorische Missstände beim Religionsunterricht an Wiener Pflichtschulen - Frist für die Beantwortung 02.01.2027* | no answer yet, due 2 Jan |
+| Thu 19 Nov | NATIONALRAT | [XXVIII/J/7531](https://www.parlament.gv.at/gegenstand/XXVIII/J/7531): *Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - Frist für die Beantwortung 19.01.2027* | Written question 7531/J in the Austrian Nationalrat asks about 'chat control', the automated surveillance of private communication, and its effects on fundamental rights in Austria; the record does not name the minister addressed, and no answer is recorded yet. It matters for free speech and civil liberties, since automated monitoring of private messages bears directly on fundamental rights. |
+| Fri 13 Nov | NATIONALRAT | [XXVIII/J/7486](https://www.parlament.gv.at/gegenstand/XXVIII/J/7486): *Politische Agitation durch schulfremde Organisationen während des Unterrichts und Mobilisierung von Schülern für Demonstrationen gegen das Kopftuchverbot* | Written question 7486/J in the Austrian Nationalrat asks about political agitation by outside organisations during lessons and the mobilisation of pupils for demonstrations against the headscarf ban; the record does not name the minister addressed, and no answer is recorded yet. It concerns the political activity of outside groups in schools, which bears on religious freedom. |
+| Fri 13 Nov | NATIONALRAT | [XXVIII/AB/6257](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6257): *Folgeanfrage zu 2366/J "Rolle der 'Faktenchecker' als 'vertrauenswürdige Hinweisgeber' zur Überwachung von Hassrede und Desinformation auf Onlineplattformen"* | A follow-up to 2366/J asks about the role of fact-checkers as 'trusted flaggers' in monitoring hate speech and disinformation on online platforms; the record marks answer 6257/AB as concluded but does not give its content. It bears on free speech and how online content is moderated. |
+| Mon 9 Nov | NATIONALRAT | [XXVIII/J/7467](https://www.parlament.gv.at/gegenstand/XXVIII/J/7467): *Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)* | Written question 7467/J from the FPÖ asks about the consequences of a Supreme Court (OGH) ruling on maternity benefit (Wochengeld) after an abortion, and no answer is recorded yet. The question bears on the abortion issue because it concerns payments to women after a termination of pregnancy. |
+| Mon 9 Nov | NATIONALRAT | [XXVIII/J/7468](https://www.parlament.gv.at/gegenstand/XXVIII/J/7468): *Konsequenzen der OGH-Entscheidung zum Wochengeld nach Schwangerschaftsabbruch - Frist für die Beantwortung 09.01.2027 (FPÖ)* | Written question 7468/J from the FPÖ asks about the consequences of a Supreme Court (OGH) ruling on maternity benefit (Wochengeld) after an abortion, and no answer is recorded yet. The question bears on the abortion issue because it concerns payments to women after a termination of pregnancy. |
+| Mon 2 Nov | NATIONALRAT | [XXVIII/J/7447](https://www.parlament.gv.at/gegenstand/XXVIII/J/7447): *Benachteiligung christlicher Schüler und organisatorische Missstände beim Religionsunterricht an Wiener Pflichtschulen - Frist für die Beantwortung 02.01.2027* | A written question (7447/J) asks about the disadvantage of Christian pupils and organisational shortcomings in religious instruction at Vienna's compulsory schools. The record shows it in progress, with the answer due by 2 January 2027, and it is filed under religious freedom. |
 
 ## Petitions
 
@@ -87,7 +87,7 @@ _Nationalrat and Bundesrat. Edition 9, covering 15 November 2026 to 21 November 
 | wien/201628 | - | none set | religious freedom | Wien: putting the school headscarf ban (Kopftuchverbot) into effect in Vienna's schools. | no change |
 | wien/201766 | - | none set | religious freedom | Wien: the Kopftuchverbot for under-14s from school year 2026/27 and parents' duty to comply. | no change |
 
-> **How to read this edition.** Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. 6 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -96,7 +96,6 @@ Plus **2 item(s) in the Landtage**: 2 answers; none watched (their own section b
 
 Leading:
 - Question: *Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - F…* (free speech and civil liberties)
-- New item: *Klares Nein Österreichs zu einer anlasslosen Vorratsdatenspeicherung auf EU-Ebene (GRÜNE)* (free speech and civil liberties)
 - Debate: *TOP 6-7 Gleichbehandlungsberichte für die Privatwirtschaft und den Bund* (sex-based rights, religious freedom, marriage and family)
 
 ### New on our ground
@@ -104,6 +103,7 @@ Leading:
 - **New item** · XXVIII/A/1181 · 18 Nov · free speech and civil liberties · tier 1
   *Klares Nein Österreichs zu einer anlasslosen Vorratsdatenspeicherung auf EU-Ebene (GRÜNE)*
   Motion for a resolution (Entschließungsantrag), 1181/A(E); in progress (stage 3 of 5).
+  _Judge 1/3: A Green motion opposing indiscriminate EU-level data retention, now at stage three of five. A privacy-policy item with little bearing on our campaigns; file as background only._
   [Source](https://www.parlament.gv.at/gegenstand/XXVIII/A/1181)
 
 ### Questions
@@ -111,6 +111,7 @@ Leading:
 - **Question** · XXVIII/J/7531 · 19 Nov · free speech and civil liberties · tier 1
   *Chatkontrolle, automatisierte Überwachung privater Kommunikation und Auswirkungen auf die Grundrechte in Österreich - Frist für die Beantwortung 19.01.2027 (FPÖ)*
   Written question (schriftliche Anfrage), 7531/J; in progress (stage 3 of 5).
+  _Judge 2/3: FPÖ's written question on Chat Control and surveillance of private communication. Answer due January 2027; the government's reply on fundamental rights will matter._
   No answer yet (due 19 Jan).
   [Source](https://www.parlament.gv.at/gegenstand/XXVIII/J/7531)
 - **Question** · XXVIII/J/7522 · 18 Nov · religious freedom · tier 2
@@ -128,26 +129,30 @@ Leading:
 
 ### Said in the chamber
 
-- **Debate** · debate-01b58c3af479 · 18 Nov · assisted dying · tier 1
-  *TOP 22-26 Versorgung von Personen mit postakuten Infektionssyndromen*
-  1 speech on our ground (Nationalrat), each matched in its own words: Irene Eisenhut.
-  Irene Eisenhut (FPÖ): “Und darüber hinaus brauchen die Betroffenen mobile Unterstützungsangebote, bis hin zu einer bedarfsgerechten Versorgung zu Hause. Menschen mit ME/CFS brauchen nicht nur Anerkennung - natürlich brauchen sie auch die Anerkennung der Erkrankung -, aber sie...”
-  [Source](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_19_54_43_01047290.html)
 - **Debate** · debate-4f539785d7d6 · 18 Nov · sex-based rights, religious freedom, marriage and family · tier 1
   *TOP 6-7 Gleichbehandlungsberichte für die Privatwirtschaft und den Bund*
   2 speeches on our ground (Nationalrat), each matched in its own words: Rosa Ecker, Ricarda Berger.
-  Rosa Ecker (FPÖ): “...mich bleibt trotzdem die frauenpolitische Frage: Wer schützt jene Mädchen, die das Kopftuch nicht freiwillig tragen? Wer spricht über familiären oder religiösen Druck? Zum Abschluss noch eine Zahl aus dem Bericht für die Privatwirtschaft: Beim Senat...”
-  Ricarda Berger (FPÖ): “Ansonsten wird bei jedem Gendersternchen ein Kulturkampf geführt , aber wenn es um kleine Mädchen geht, die unterdrückt werden, dann ist plötzlich Stille. Ich halte diese Doppelmoral wirklich für unerträglich, meine sehr geehrten Damen und Herren! Wir...”
+  _Judge 2/3: FPÖ speeches on coerced headscarves and gender-star politics feed the religious-freedom and sex-based-rights debate; note the framing for the Austrian digest, no action yet._
+  Rosa Ecker (FPÖ): Ecker argued that not every claim of discrimination is actual discrimination, and questioned whether state calls for quotas and withdrawal of funding remain equal-treatment policy (“...mich bleibt trotzdem die frauenpolitische Frage: Wer schützt jene Mädchen, die das Kopftuch nicht freiwillig tragen?…”)
+  Ricarda Berger (FPÖ): Berger argued that the state Equal Treatment Ombud office campaigned against the school headscarf ban for girls under 14, showing double standards (“Ansonsten wird bei jedem Gendersternchen ein Kulturkampf geführt , aber wenn es um kleine Mädchen geht, die unterdrückt…”)
   [Source](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_14_26_31_01045677.html)
+- **Debate** · debate-01b58c3af479 · 18 Nov · assisted dying · tier 1
+  *TOP 22-26 Versorgung von Personen mit postakuten Infektionssyndromen*
+  1 speech on our ground (Nationalrat), each matched in its own words: Irene Eisenhut.
+  _Judge 1/3: Nationalrat debate on care for patients with post-acute infection syndromes, including ME/CFS. The assisted-suicide match sits outside the excerpt; check the full speech before dismissing it as background._
+  Irene Eisenhut (FPÖ): Eisenhut argued that people with ME/CFS need mobile care at home, and that despite an all-party resolution and action plan, support has not reached those affected (“Und darüber hinaus brauchen die Betroffenen mobile Unterstützungsangebote, bis hin zu einer bedarfsgerechten Versorgung…”)
+  [Source](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_19_54_43_01047290.html)
 - **Debate** · debate-9fe6692c92d1 · 18 Nov · free speech and civil liberties · tier 1
   *TOP 1-3 Medienpaket mit neuer Zustellförderung für Printmedien*
   1 speech on our ground (Nationalrat), each matched in its own words: Sabine Schatz.
-  Sabine Schatz (SPÖ): “...zu verhindern, wir sind in Vorbereitung, um den Missbrauch von Klagen gegen Hass im Netz zu unterbinden. Was aber sind die drei wesentlichen Punkte der heute beschlossenen Reform? - Zum einen, und das ist heute schon mehrfach erwähnt worden,...”
+  _Judge 1/3: Austrian media package with anti-abuse rules for lawsuits over online hate; a limited free-speech point, mainly subsidy, so background only._
+  Sabine Schatz (SPÖ): Schatz argued that the media package creates an independent contact point to protect journalists from threats and violence, with a particular focus on sexist violence against women journalists (“...zu verhindern, wir sind in Vorbereitung, um den Missbrauch von Klagen gegen Hass im Netz zu unterbinden. Was aber si…”)
   [Source](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_11_27_14_01045003.html)
 - **Debate** · debate-ab9bc9e22f98 · 18 Nov · free speech and civil liberties · tier 1
   *TOP 10 Hilfsmittel bei der Matura*
   1 speech on our ground (Nationalrat), each matched in its own words: Heinrich Himmer.
-  Heinrich Himmer (SPÖ): “...- herzustellen und zu sagen: So etwas wollen wir nicht! Ja, Herr Kollege Brückl, Meinungsfreiheit ist ein ganz entscheidender Punkt. Wir haben ja heute mit dem Medienpaket massiv dazu beigetragen. Dem haben Sie übrigens Ihre Zustimmung verweigert....”
+  _Judge 1/3: A speech on a media package and freedom of expression, but the item concerns exam aids; background only unless the media package reaches a vote._
+  Heinrich Himmer (SPÖ): Himmer argued that the FPÖ distances itself only partly from far-right ideas spread among pupils outside schools, and that it did not back a review of banning the Identitarian Movement (“...- herzustellen und zu sagen: So etwas wollen wir nicht! Ja, Herr Kollege Brückl, Meinungsfreiheit ist ein ganz entsc…”)
   [Source](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/105/A_-_16_40_09_01046292.html)
 
 ### Watchlist

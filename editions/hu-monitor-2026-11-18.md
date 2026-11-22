@@ -45,9 +45,9 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 9, covering 16 No
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Wed 11 Nov | ORSZÁGGYŰLÉS | [I/1039](https://www.parlament.hu/irom43/01039/01039.pdf): *Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígéretet későbbre halasztja a kormány?* | - |
-| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1021](https://www.parlament.hu/irom43/01021/01021.pdf): *Mikor távolítják el az engedély nélkül kihelyezett gyűlöletkeltő táblát? 2* | - |
-| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1044](https://www.parlament.hu/irom43/01044/01044.pdf): *Milyen beleszólást kapnak a szülők az iskolai szexuális nevelés tartalmába?* | - |
+| Wed 11 Nov | ORSZÁGGYŰLÉS | [I/1039](https://www.parlament.hu/irom43/01039/01039.pdf): *Számíthatnak-e a családok a GYES és a GYET megduplázására 2027-ben, vagy ezt az ígéretet későbbre halasztja a kormány?* | István Simicskó (KDNP) submitted interpellation I/1039 on 11 November 2026, asking whether families can expect the GYES and GYET childcare allowances to be doubled in 2027 or whether the government will postpone the pledge; the record shows it as submitted, with no answer recorded. It concerns state financial support for families. |
+| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1021](https://www.parlament.hu/irom43/01021/01021.pdf): *Mikor távolítják el az engedély nélkül kihelyezett gyűlöletkeltő táblát? 2* | Rétvári Bence (KDNP) asked when a hate-inciting billboard put up without permission will be removed, and the question was still awaiting a written answer on 18 November 2026. It is filed under free speech and civil liberties. |
+| Wed 11 Nov | ORSZÁGGYŰLÉS | [K/1044](https://www.parlament.hu/irom43/01044/01044.pdf): *Milyen beleszólást kapnak a szülők az iskolai szexuális nevelés tartalmába?* | Hortay Olivér (Fidesz) asked what influence parents have over the content of school sex education, and the question was still awaiting a written answer on 18 November 2026. It is filed under parental rights and education. |
 
 ## Secondary legislation
 
@@ -119,7 +119,7 @@ None of the 13 watched item(s) moved in this edition's period.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-11-18, 101 in the window, 101 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-11-18, 335 in the window, 17 on our ground.
 - Big dates are rows the free session judge scored 3 (0 of 24 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 18 November 2026.
+- Store last read 22 November 2026.
 - The Magyar Közlöny is read in full, every issue; each contents entry is classified by its Hungarian title.
 - Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, and the Kúria's local-government rulings are stored but not shown unless watched.
 - The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) are not read.

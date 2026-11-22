@@ -277,3 +277,333 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 11/262, item:214487: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, drugo čitanje, P.Z.E. br. 262 - predlagateljica: Vlada Republike Hrvatsk' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "hr-9-204718"
+    status: needs_reading
+    title: "KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 59"
+    "on": "KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 59;"
+    dated: "2017-01-20"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 121, Protiv 2, Abstain 2"
+    lobbies: "Za: HDZ 54, SDP 17, Most 11, NZ 11, BM 365 5, HNS 4, HSS 4, GLAS 3, SDSS 3, SNAGA 1, Blok 1, HDS 1, HSLS 1, Demokrati 1, NLM 1, HDSSB 1, HSU 1, HRAST 1. Protiv: Živi zid 2. Abstain: NZ 1, HSU 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/59, item:204718: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 59;' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-204927"
+    status: needs_reading
+    title: "KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, drugo čitanje P. Z. E. br. 59"
+    "on": "KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, drugo čitanje P. Z. E. br. 59;"
+    dated: "2017-06-30"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 76, Protiv 16, Abstain 1"
+    lobbies: "Za: HDZ 55, NZ 7, HNS 5, HDS 2, SDSS 2, BM 365 2, Reformisti 1, HDSSB 1, HRAST 1. Protiv: SDP 14, Živi zid 1, NZ 1. Abstain: SNAGA 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/59, item:204927: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, drugo čitanje P. Z. E. br. 59;' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-204941"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVATSKOJ, prvo čitanje, P. Z. E. br. 140"
+    "on": "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVATSKOJ, prvo čitanje, P. Z. E. br. 140;"
+    dated: "2017-07-07"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 128, Protiv 0"
+    lobbies: "Za: HDZ 54, SDP 21, NZ 11, Most 7, HNS 5, BM 365 5, GLAS 3, SDSS 3, Živi zid 2, IDS 2, HDS 2, HSU 2, HSS 2, NLM 2, SNAGA 1, Reformisti 1, NHR 1, HDSSB 1, Blok 1, PH 1, HRAST 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/140, item:204941: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVATSKOJ, prv' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-205400"
+    status: needs_reading
+    title: "KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVATSKOJ, drugo čitanje, P.Z.E. br. 140 - predlagateljica: Vlada Republike Hrvatske"
+    "on": "KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVATSKOJ, drugo čitanje, P.Z.E. br. 140 - predlagateljica: Vlada"
+    dated: "2018-02-02"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 115, Protiv 0, Abstain 2"
+    lobbies: "Za: HDZ 54, SDP 16, NZ 11, Most 6, HNS 5, GLAS 3, SDSS 3, HSS 3, BM 365 3, NLM 2, SNAGA 1, IDS 1, Reformisti 1, NHR 1, HDSSB 1, HDS 1, HSLS 1, PH 1, HRAST 1. Abstain: Živi zid 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/140, item:205400: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVATS' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-205582"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 318 - predlagateljica: Vlada Republ"
+    "on": "PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z."
+    dated: "2018-04-13"
+    chamber: "sabor"
+    areas: [5, 9]
+    tier: 1
+    result: "Rasprava je zaključena 12. travnja 2018. Zakon je donesen na 8. sjednici 13. travnja 2018. (110 glasova \"za\", \"30 protiv; Za 110, Protiv 30, Abstain 2"
+    lobbies: "Za: HDZ 38, SDP 29, NZ 11, HNS 5, HSS 5, GLAS 3, IDS 3, SDSS 3, BM 365 3, Most 3, HSU 2, SNAGA 1, Reformisti 1, HDSSB 1, HSLS 1, Demokrati 1. Protiv: HDZ 14, Most 6, HDS 2, NZ 2, NHR 1, Blok 1, PH 1, NLM 1, BM 365 1, HRAST 1. Abstain: NLM 1, HDZ 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBI'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-205666"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 328 - predlagateljica: Vlada Republike Hrvatske"
+    "on": "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 328 - predlagateljica: Vlada Republike Hrvatske;"
+    dated: "2018-05-10"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 76, Protiv 1, Abstain 14"
+    lobbies: "Za: HDZ 55, NZ 7, HNS 5, SDSS 3, HDS 2, BM 365 2, Reformisti 1, HDSSB 1. Protiv: NZ 1. Abstain: SDP 12, HSS 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O STRANCIMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-207619"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - predlagatelj: Klub zastupnika GLAS-a i HSU-a;"
+    dated: "2019-02-08"
+    chamber: "sabor"
+    areas: [8]
+    tier: 1
+    result: "Zaključak nije donesen na 11. sjednici 8. veljače 2019. (27 glasova \"za\", 67 \"protiv“, 9 \"suzdržanih\").; Za 27, Protiv 67, Abstain 9"
+    lobbies: "Za: SDP 15, GLAS 4, IDS 3, HSU 1, Demokrati 1, SIP 1, NLM 1, BM 365 1. Protiv: HDZ 53, NZ 6, HDS 2, BM 365 2, Reformisti 1, HDSSB 1, HSLS 1, HRAST 1. Abstain: HNS 5, SDSS 3, NZ 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - pre'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-207602"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;"
+    dated: "2019-03-01"
+    chamber: "sabor"
+    areas: [9]
+    tier: 1
+    result: "Na 11. sjednici 1. ožujka 2019. donesen je zaključak da se ne prihvaća Prijedlog zakona (81 glas \"za\", 3 \"protiv“, 2 \"su; Za 81, Protiv 3, Abstain 2"
+    lobbies: "Za: HDZ 54, NZ 8, HNS 5, SDSS 3, GLAS 2, HDS 2, SDP 2, BM 365 2, Reformisti 1, HDSSB 1, HSLS 1. Protiv: Živi zid 2, SDP 1. Abstain: SDP 1, NLM 1"
+    vote_kind: "inverted"
+    read_first: "A vote whose Yes rejects the text (the record says so), but no bill direction is on file for 9/228, item:207602: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 228 - predlagatelj: zastupnik Ivan Pernar;' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-207857"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O STRANCIMA, prvo čitanje, P.Z. 354 - predlagatelj: Klub zastupnika GLAS-a i HSU-a"
+    dated: "2019-06-28"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 17, Protiv 73, Abstain 5"
+    lobbies: "Za: SDP 12, GLAS 3, SNAGA 1, BM 365 1. Protiv: HDZ 55, NZ 7, HNS 3, BM 365 3, HDS 2, SDSS 2, HSLS 1. Abstain: HNS 2, NZ 2, Most 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for item:207857: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O STRANCIMA, prvo čitanje, P.Z. 354 - predlagatelj: Klub zastupnika GLAS-a i HSU-a' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-208118"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ŽIVOTNOM PARTNERSTVU OSOBA ISTOG SPOLA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 697 - predlagateljica: Vlada Republike Hrvatske"
+    dated: "2019-10-02"
+    chamber: "sabor"
+    areas: [9]
+    tier: 1
+    result: "Dana 18. rujna 2019. na 14. sjednici prihvaćena je primjena hitnog postupka. Zakon je donesen na 14. sjednici 2. listopa; Za 81, Protiv 12, Abstain 19"
+    lobbies: "Za: HDZ 54, NZ 7, HNS 5, BM 365 5, SDSS 3, IDS 2, HDS 2, Reformisti 1, HDSSB 1, HSLS 1. Protiv: Most 4, HSS 3, NZ 1, Demokrati 1, NLM 1, SIP 1, HRAST 1. Abstain: SDP 14, Živi zid 2, SNAGA 1, GLAS 1, NLM 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O ŽIVOTNOM PARTNERSTVU OSOBA ISTOG SPOLA, S KONAČNIM PRIJEDLOGOM ZAKONA, '): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-208135"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 714 - predlagateljica: Vlada Republike Hrvatske"
+    dated: "2019-10-02"
+    chamber: "sabor"
+    areas: [9]
+    tier: 1
+    result: "Dana 18. rujna 2019. na 14. sjednici prihvaćena je primjena hitnog postupka. Zakon je donesen na 14. sjednici 2. listopa; Za 81, Protiv 12, Abstain 19"
+    lobbies: "Za: HDZ 54, NZ 7, HNS 5, BM 365 5, SDSS 3, IDS 2, HDS 2, Reformisti 1, HDSSB 1, HSLS 1. Protiv: Most 4, HSS 3, NZ 1, Demokrati 1, NLM 1, SIP 1, HRAST 1. Abstain: SDP 14, Živi zid 2, SNAGA 1, GLAS 1, NLM 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O IZMJENAMA OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-9-208578"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O STRANCIMA, prvo čitanje, P.Z.E. br. 840 - predlagateljica: Vlada Republike Hrvatske"
+    dated: "2020-02-28"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 79, Protiv 7, Abstain 22"
+    lobbies: "Za: HDZ 55, NZ 7, HNS 5, BM 365 4, SDSS 3, HDS 2, HDSSB 1, HSLS 1, GLAS 1. Protiv: Most 4, Živi zid 2, NZ 1. Abstain: SDP 14, HSS 2, GLAS 2, SNAGA 1, PH 1, Demokrati 1, HSU 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/840, item:208578: CitizenGO's position on 'PRIJEDLOG ZAKONA O STRANCIMA, prvo čitanje, P.Z.E. br. 840 - predlagateljica: Vlada Republike Hrvatske' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-210252"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVATSKOJ, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 267 - predlagateljica: Vlada Repub"
+    dated: "2022-04-08"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 122, Protiv 0"
+    lobbies: "Za: HDZ 62, NZ 15, SDP 13, Socijaldemokrati 9, Možemo! 4, SDSS 3, Most 3, HSLS 2, Domovinski pokret 1, IDS 1, HDS 1, Blok 1, NL 1, Reformisti 1, GLAS 1, SsIP 1, RF 1, Hrvatski suverenisti 1, HNS 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O OBVEZNOM ZDRAVSTVENOM OSIGURANJU I ZDRAVSTVENOJ ZAŠTITI STRANACA U REPUBLICI HRVAT'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-210323"
+    status: needs_reading
+    title: "KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i drugo čitanje, P.Z. br. 35 - predlagatelj: Klub zastupnika SDP-a"
+    dated: "2022-05-13"
+    chamber: "sabor"
+    areas: [1]
+    tier: 1
+    result: "Dana 2. listopada 2020. na 3. sjednici prihvaćena je primjena hitnog postupka. Zakon nije donesen na 11. sjednici, 13. s; Za 47, Protiv 78, Abstain 5"
+    lobbies: "Za: SDP 14, Socijaldemokrati 10, NZ 6, Možemo! 4, SDSS 3, HSLS 2, NL 1, HSS 1, Reformisti 1, GLAS 1, IDS 1, SsIP 1, RF 1, Centar 1. Protiv: HDZ 62, Most 7, NZ 3, Hrvatski suverenisti 3, Domovinski pokret 2, HDS 1. Abstain: NZ 4, HNS 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10/35, item:210323: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, hitni postupak, prvo i drugo čitanje, P.Z. br. 35 - predlagatelj: Klub zas' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-210459"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIMA S RODITELJSKOM ODGOVORNOŠĆU TE O ME?UNARODNOJ OTMICI DJECE, prvo čitanje,"
+    "on": "PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIMA S RODITELJSKOM ODGOVORNOŠĆU TE O"
+    dated: "2022-05-27"
+    chamber: "sabor"
+    areas: [9]
+    tier: 1
+    result: "Na 11. sjednici, 27. svibnja 2022. donesen je zaključak da se prihvaća Prijedlog zakona. Sve primjedbe, prijedlozi i miš; Za 118, Protiv 0"
+    lobbies: "Za: HDZ 62, SDP 12, NZ 12, Socijaldemokrati 9, Možemo! 3, Most 3, IDS 2, HSLS 2, SDSS 2, Hrvatski suverenisti 2, HDS 1, Domovinski pokret 1, NL 1, Reformisti 1, GLAS 1, SsIP 1, RF 1, Centar 1, HNS 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10/278, item:210459: CitizenGO's position on 'PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNIM SPOROVI' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-210516"
+    status: needs_reading
+    title: "KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIMA S RODITELJSKOM ODGOVORNOŠĆU TE O MEĐUNARODNOJ OTMICI DJECE, drugo"
+    dated: "2022-07-08"
+    chamber: "sabor"
+    areas: [9]
+    tier: 1
+    result: "Zakon je donesen na 11. sjednici, 8. srpnja 2022. (jednoglasno, 119 glasova \"za\").; Za 119, Protiv 0"
+    lobbies: "Za: HDZ 62, SDP 13, NZ 12, Socijaldemokrati 7, Možemo! 4, Domovinski pokret 3, SDSS 3, Hrvatski suverenisti 3, IDS 2, HSLS 2, HDS 1, Blok 1, NL 1, HSS 1, Reformisti 1, GLAS 1, Centar 1, HNS 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10/278, item:210516: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EU) 2019/1111 OD 25. LIPNJA 2019. O NADLEŽNOSTI, PRIZNAVANJU I IZVRŠENJU ODLUKA U BRAČNIM' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-210467"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJEV U SVIM OVLAŠTENIM ZDRAVSTVENIM USTANOVAMA U REPUBLICI HRVATSKOJ - predlagateljica: zastupnica Anka Mrak-Taritaš"
+    dated: "2022-07-15"
+    chamber: "sabor"
+    areas: [1]
+    tier: 1
+    result: "Zaključak nije donesen na 11. sjednici, 15. srpnja 2022. (38 glasova \"za\", 73 \"protiv\", 2 \"suzdržana\").; Za 38, Protiv 73, Abstain 2"
+    lobbies: "Za: SDP 11, NZ 6, Možemo! 4, Socijaldemokrati 4, IDS 2, HSLS 2, SDSS 2, NL 1, HSS 1, Reformisti 1, GLAS 1, SsIP 1, RF 1, Centar 1. Protiv: HDZ 62, NZ 6, Domovinski pokret 3, HDS 1, Blok 1. Abstain: SDSS 1, HNS 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČKA O OBAVEZI OSIGURAVANJA ZAKONSKOG PRAVA NA PREKID TRUDNOĆE NA ZAHTJEV U SVIM OVLAŠTENIM ZDRAVSTVENIM '): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-210580"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O STRANCIMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 342 - predlagateljica: Vlada Republike Hrvatske"
+    dated: "2022-09-23"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 116, Protiv 9, Abstain 4"
+    lobbies: "Za: HDZ 62, SDP 13, NZ 12, Socijaldemokrati 10, Možemo! 4, SDSS 3, IDS 2, HSLS 2, Fokus 1, HDS 1, NL 1, Reformisti 1, GLAS 1, SsIP 1, Centar 1, HNS 1. Protiv: Most 6, Hrvatski suverenisti 2, RF 1. Abstain: Domovinski pokret 2, Blok 1, Fokus 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O STRANCIMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-212077"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKLJUČKA O OBVEZI VLADE REPUBLIKE HRVATSKE DA PODNESE HRVATSKOME SABORU IZVJEŠĆE O STANJU ILEGALNIH MIGRACIJA NA PODRUČJU REPUBLIKE HRVATSKE ZA RAZDOBLJE OD ULASKA REPUBLIKE HRVATSKE U ŠENGENSKI PROSTOR DO ZADNJEG DANA U MJESECU"
+    dated: "2023-11-16"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 120, Protiv 0, Abstain 5"
+    lobbies: "Za: HDZ 62, SDP 12, NZ 12, Socijaldemokrati 11, Most 4, Hrvatski suverenisti 4, Domovinski pokret 3, SDSS 3, IDS 2, HDS 2, HSLS 2, HSS 1, HNS 1, PH 1. Abstain: Možemo! 3, NL 1, RF 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČKA O OBVEZI VLADE REPUBLIKE HRVATSKE DA PODNESE HRVATSKOME SABORU IZVJEŠĆE O STANJU ILEGALNIH MIGRACIJA'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-212261"
+    status: needs_reading
+    title: "IZVJEŠĆE O STANJU ILEGALNIH MIGRACIJA NA PODRUČJU REPUBLIKE HRVATSKE ZA RAZDOBLJE OD ULASKA REPUBLIKE HRVATSKE U SCHENGENSKI PROSTOR - podnositeljica: Vlada Republike Hrvatske"
+    dated: "2023-11-16"
+    chamber: "sabor"
+    areas: [11]
+    tier: 1
+    result: "Za 108, Protiv 13, Abstain 5"
+    lobbies: "Za: HDZ 62, SDP 12, Socijaldemokrati 11, NZ 11, SDSS 3, IDS 2, HDS 2, HSLS 2, HSS 1, HNS 1, PH 1. Protiv: Most 4, Hrvatski suverenisti 4, Domovinski pokret 3, RF 1, NZ 1. Abstain: Možemo! 3, NZ 1, NL 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('IZVJEŠĆE O STANJU ILEGALNIH MIGRACIJA NA PODRUČJU REPUBLIKE HRVATSKE ZA RAZDOBLJE OD ULASKA REPUBLIKE HRVATSKE U SCHENGE'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-212263"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578 – predlagateljica: Vlada Republike Hrvatske"
+    dated: "2023-11-16"
+    chamber: "sabor"
+    areas: [9]
+    tier: 1
+    result: "Na 19. sjednici, 16. studenoga 2023. donesen je zaključak da se prihvaća Prijedlog zakona. Sve primjedbe, prijedlozi i m; Za 77, Protiv 4, Abstain 44"
+    lobbies: "Za: HDZ 62, NZ 7, SDSS 3, HDS 2, HSLS 2, HNS 1. Protiv: Možemo! 3, NL 1. Abstain: SDP 12, Socijaldemokrati 11, NZ 7, Hrvatski suverenisti 4, Domovinski pokret 3, IDS 2, HSS 1, GLAS 1, SsIP 1, RF 1, Most 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10/578, item:212263: CitizenGO's position on 'PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578 – predlagateljica: Vlada Republike Hrvatske' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-212128"
+    status: needs_reading
+    title: "PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - predlagateljica: zastupnica Anka Mrak-Taritaš"
+    dated: "2023-12-15"
+    chamber: "sabor"
+    areas: [8]
+    tier: 1
+    result: "Zaključak nije donesen na 19. sjednici, 15. prosinca 2023. (30 glasova \"za\", 81 \"protiv\").; Za 30, Protiv 81"
+    lobbies: "Za: SDP 10, Socijaldemokrati 6, NZ 5, Možemo! 3, NL 1, GLAS 1, SsIP 1, RF 1, HRB 1, Centar 1. Protiv: HDZ 62, NZ 7, SDSS 3, HDS 2, HSLS 2, Hrvatski suverenisti 2, Domovinski pokret 1, HNS 1, OIP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ZAKLJUČAKA O POKRETANJU POSTUPKA PREGOVORA O IZMJENAMA UGOVORA IZMEĐU SVETE STOLICE I REPUBLIKE HRVATSKE - pre'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "hr-10-212316"
+    status: needs_reading
+    title: "KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čitanje, P.Z. br. 578 – predlagateljica: Vlada Republike Hrvatske"
+    dated: "2023-12-15"
+    chamber: "sabor"
+    areas: [9]
+    tier: 1
+    result: "Zakon je donesen na 19. sjednici, 15. prosinca 2023. (78 glasova \"za\", 9 \"protiv\", 27 \"suzdržanih\"). Zaključak Kluba zas; Za 78, Protiv 9, Abstain 27"
+    lobbies: "Za: HDZ 62, NZ 7, HDS 2, Domovinski pokret 2, HSLS 2, SDSS 2, HNS 1. Protiv: Možemo! 3, NZ 1, NL 1, GLAS 1, SsIP 1, RF 1, Centar 1. Abstain: SDP 10, Socijaldemokrati 8, NZ 6, IDS 2, Hrvatski suverenisti 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10/578, item:212316: CitizenGO's position on 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čitanje, P.Z. br. 578 – predlagateljica: Vlada Republike Hrvatske' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

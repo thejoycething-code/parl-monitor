@@ -534,3 +534,486 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria de '): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "ec-1000120"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de Ley Orgánica de Comunicación"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación"
+    dated: "2012-04-11"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 36, No 64, Abstain 24"
+    lobbies: "Sí: ? 36. No: ? 64. Abstain: ? 24"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Archivar el Proyecto de Ley Orgánica de Comunicación'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000122"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Moción que se vote Artículo por Artículo"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación"
+    dated: "2012-04-11"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 63, No 50, Abstain 11"
+    lobbies: "Sí: ? 63. No: ? 50. Abstain: ? 11"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Moción que se vote Artículo por Artículo'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000124"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Apelación de la Presidencia Pedido por Abdala Bucarám"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación"
+    dated: "2012-04-11"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 59, No 63, Abstain 1"
+    lobbies: "Sí: ? 59. No: ? 63. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación / Apelación de la Presidencia Pedido por Abdala Bucarám'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000147"
+    status: needs_reading
+    title: "Informe de la Comisión Especializada de Justicia y Estructura del Estado respecto del Indulto solicitado a favor del señor José Díaz Balboa / Indulto en favor del señor José Díaz Balboa, de nacionalidad española"
+    "on": "Informe de la Comisión Especializada de Justicia y Estructura del Estado respecto del Indulto solicitado a favor del señor José Díaz Balboa"
+    dated: "2012-04-24"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 99, No 0, Abstain 2"
+    lobbies: "Sí: ? 99. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión Especializada de Justicia y Estructura del Estado respecto del Indulto solicitado a favor del señ'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000175"
+    status: needs_reading
+    title: "Informe de la Comisión Especializada de Soberanía, Integración, Relaciones Internacionales y Seguridad Integral, correspondiente al pedido de aprobación de la Convención para Reducir los Casos de Apatridia / Convención para reducir los caso"
+    "on": "Informe de la Comisión Especializada de Soberanía, Integración, Relaciones Internacionales y Seguridad Integral, correspondiente al pedido de aprobación de la Convención para Reducir los Casos de Apat"
+    dated: "2012-06-14"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 94, No 0, Abstain 2"
+    lobbies: "Sí: ? 94. Abstain: ? 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión Especializada de Soberanía, Integración, Relaciones Internacionales y Seguridad Integral, corresp'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000234"
+    status: draft
+    title: "Himno Nacional de la República del Ecuador / SOLICITUD DE CAMBIO DEL ORDEN DEL DÍA: CONOCIMIENTO Y APROBACIÓN DEL PROYECTO DE RESOLUCIÓN QUE TIENE LA FINALIDAD DE RECHAZAR EL DECRETO EMITIDO POR EL GOBIERNO ESPAÑOL, QUE PROHÍBE EL ACCESO A"
+    "on": "Himno Nacional de la República del Ecuador"
+    dated: "2012-09-06"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 100, No 0, Abstain 1"
+    lobbies: "Sí: ? 100. Abstain: ? 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Himno Nacional de la República del Ecuador / SOLICITUD DE CAMBIO DEL ORDEN DEL DÍA: CONOCIMIENTO Y APROBACIÓN DEL PROYEC): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 11 (migration). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000241"
+    status: draft
+    title: "Himno Nacional de la República del Ecuador / Cambio de Orden del Día: Proyecto de Resolución que insta al Gobierno de España a revisar el Real Decreto Ley Español 16-2012 que prohíbe el acceso a servicios de salud a los migrantes en situaci"
+    "on": "Himno Nacional de la República del Ecuador"
+    dated: "2012-09-13"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 54, No 17, Abstain 28"
+    lobbies: "Sí: ? 54. No: ? 17. Abstain: ? 29"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Himno Nacional de la República del Ecuador / Cambio de Orden del Día: Proyecto de Resolución que insta al Gobierno de Es): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 11 (migration). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000317"
+    status: needs_reading
+    title: "Primer Debate del Proyecto de Ley que Garantiza la Repatriación de Restos Mortales de Migrantes Ecuatorianos Fallecidos en el Exterior / Solicitud de archivo del Proyecto de Ley que Garantiza la Repatriación de Restos Mortales de Migrantes"
+    "on": "Primer Debate del Proyecto de Ley que Garantiza la Repatriación de Restos Mortales de Migrantes Ecuatorianos Fallecidos en el Exterior"
+    dated: "2012-11-14"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 35, No 16, Abstain 29"
+    lobbies: "Sí: ? 35. No: ? 16. Abstain: ? 29"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Primer Debate del Proyecto de Ley que Garantiza la Repatriación de Restos Mortales de Migrantes Ecuatorianos Fallecidos '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000318"
+    status: needs_reading
+    title: "Primer Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería / Solicitud de archivo del Proyecto de Ley Reformatoria a la Ley de Extranjería por parte de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones I"
+    "on": "Primer Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería"
+    dated: "2012-11-14"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 39, No 18, Abstain 19"
+    lobbies: "Sí: ? 39. No: ? 18. Abstain: ? 19"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Primer Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería / Solicitud de archivo del Proyecto de Ley Reform'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000455"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA MOCION DEL ASAMBLEISTA ZEVALLOS"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 107, No 25, Abstain 2"
+    lobbies: "Sí: ? 107. No: ? 25. Abstain: ? 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LA VOTACION DE LA MOCION DEL '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000456"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR TÍTULOS"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 107, No 20"
+    lobbies: "Sí: ? 107. No: ? 20"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / VOTACION POR TÍTULOS'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000457"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 108, No 26, Abstain 1"
+    lobbies: "Sí: ? 108. No: ? 26. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / CONSIDERANDOS, DENOMINACION Y TITULO I'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000458"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 108, No 26, Abstain 1"
+    lobbies: "Sí: ? 108. No: ? 26. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO II'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000459"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 108, No 26, Abstain 1"
+    lobbies: "Sí: ? 108. No: ? 26. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO III'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000460"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 108, No 26, Abstain 1"
+    lobbies: "Sí: ? 108. No: ? 26. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO IV'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000461"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 110, No 25"
+    lobbies: "Sí: ? 110. No: ? 25"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO V'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000462"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 110, No 25"
+    lobbies: "Sí: ? 110. No: ? 25"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / TITULO VI'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000463"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINALES"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 108, No 26, Abstain 1"
+    lobbies: "Sí: ? 108. No: ? 26. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / DISPOSICIONES DEROGATORIAS, TRANSITORIAS Y FINAL'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000464"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE COMUNICACION"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación"
+    dated: "2013-06-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 27, No 107, Abstain 1"
+    lobbies: "Sí: ? 27. No: ? 107. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica de Comunicación (Votación / RECONSIDERACION DE LAS VOTACIONES DE LA LEY DE C'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000480"
+    status: needs_reading
+    title: "Informe para Segundo Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería / Archivar el Proyecto de Ley Reformatoria a la Ley de Extranjería"
+    "on": "Informe para Segundo Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería"
+    dated: "2013-07-04"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 105, No 4, Abstain 9"
+    lobbies: "Sí: ? 105. No: ? 4. Abstain: ? 9"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Segundo Debate del Proyecto de Ley Reformatoria a la Ley de Extranjería / Archivar el Proyecto de Ley Refor'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000498"
+    status: needs_reading
+    title: "Proyecto de Resolución de Respaldo y Solidaridad con la Comunidad Migrante ante la Reforma Migratoria en Estados Unidos / Resolución de Respaldo y Solidaridad con la Comunidad Migrante ante la Reforma Migratoria en Estados Unidos"
+    "on": "Proyecto de Resolución de Respaldo y Solidaridad con la Comunidad Migrante ante la Reforma Migratoria en Estados Unidos"
+    dated: "2013-07-18"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 119, No 1"
+    lobbies: "Sí: ? 119. No: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución de Respaldo y Solidaridad con la Comunidad Migrante ante la Reforma Migratoria en Estados Unidos '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000550"
+    status: needs_reading
+    title: "Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguridad Integral, sobre el pedido de aprobación del \"Memorando de Entendimiento entre la República del Ecuador y la República de Guate"
+    "on": "Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguridad Integral, sobre el pedido de aprobación del \"Memorando de Entendimiento entre la Repúb"
+    dated: "2013-10-22"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 119, No 0"
+    lobbies: "Sí: ? 119. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguridad Integr'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000655"
+    status: needs_reading
+    title: "Proyecto de Resolución que Exhorta a los Estados Unidos de Norteamérica, los países de la Unión Europea, Canadá y México, para que concedan visas humanitarias a los familiares de migrantes ecuatorianos en casos de accidentes y/o enfermedade"
+    "on": "Proyecto de Resolución que Exhorta a los Estados Unidos de Norteamérica, los países de la Unión Europea, Canadá y México, para que concedan visas humanitarias a los familiares de migrantes ecuatoriano"
+    dated: "2014-07-17"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 96, No 0"
+    lobbies: "Sí: ? 96"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución que Exhorta a los Estados Unidos de Norteamérica, los países de la Unión Europea, Canadá y México'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000664"
+    status: needs_reading
+    title: "Proyecto de Resolución relativa a la protección de niñas, niños y adolescentes migrantes que viajan en condiciones peligrosas / Aprobación del Proyecto de Resolución relativa a la protección de niñas, niños y adolescentes migrantes que viaj"
+    "on": "Proyecto de Resolución relativa a la protección de niñas, niños y adolescentes migrantes que viajan en condiciones peligrosas"
+    dated: "2014-09-11"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 114, No 1, Abstain 4"
+    lobbies: "Sí: ? 113, Revolución Ciudadana 1. No: ? 1. Abstain: ? 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución relativa a la protección de niñas, niños y adolescentes migrantes que viajan en condiciones pelig'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000819"
+    status: needs_reading
+    title: "Proyecto de Resolución a favor de las familias migrantes ecuatorianas y sus hijas e hijos en la República Italiana / Aprobación del Proyecto de Resolución a favor de las familias migrantes ecuatorianas y sus hijas e hijos en la República It"
+    "on": "Proyecto de Resolución a favor de las familias migrantes ecuatorianas y sus hijas e hijos en la República Italiana"
+    dated: "2015-10-01"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 106, No 0, Abstain 8"
+    lobbies: "Sí: ? 106. Abstain: ? 8"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución a favor de las familias migrantes ecuatorianas y sus hijas e hijos en la República Italiana / Apr'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000840"
+    status: needs_reading
+    title: "Proyecto de Resolución para exhortar al Parlamento Italiano, la aprobación de un proyecto de ley con el fin de modificar el artículo 29 del Texto Único de las Disposiciones relativas a la Disciplina de la Inmigración y normas sobre la condi"
+    "on": "Proyecto de Resolución para exhortar al Parlamento Italiano, la aprobación de un proyecto de ley con el fin de modificar el artículo 29 del Texto Único de las Disposiciones relativas a la Disciplina d"
+    dated: "2015-12-10"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 92, No 0, Abstain 7"
+    lobbies: "Sí: ? 91, Revolución Ciudadana 1. Abstain: ? 7"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución para exhortar al Parlamento Italiano, la aprobación de un proyecto de ley con el fin de modificar'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000894"
+    status: needs_reading
+    title: "Proyecto de Resolución que exhorta al Gobierno Nacional a solicitar al Gobierno de los Estados Unidos de Norteamérica para que los migrantes ecuatorianos sean beneficiados del Estatus de Protección Temporal (TPS) / Aprobación del Proyecto d"
+    "on": "Proyecto de Resolución que exhorta al Gobierno Nacional a solicitar al Gobierno de los Estados Unidos de Norteamérica para que los migrantes ecuatorianos sean beneficiados del Estatus de Protección Te"
+    dated: "2016-05-31"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 110, No 0, Abstain 1"
+    lobbies: "Sí: ? 109, Revolución Ciudadana 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución que exhorta al Gobierno Nacional a solicitar al Gobierno de los Estados Unidos de Norteamérica pa'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000926"
+    status: needs_reading
+    title: "Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Género, Intergeneracional, de Pueblos y Nacio"
+    "on": "Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Géner"
+    dated: "2016-07-13"
+    chamber: "asamblea"
+    areas: [5, 11]
+    tier: 1
+    result: "Sí 83, No 30"
+    lobbies: "Sí: ? 82, Revolución Ciudadana 1. No: ? 30"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1000927"
+    status: needs_reading
+    title: "Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Género, Intergeneracional, de Pueblos y Nacio"
+    "on": "Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representantes de la sociedad civil ante los Consejos Nacionales para la Igualdad de Géner"
+    dated: "2016-07-13"
+    chamber: "asamblea"
+    areas: [5, 11]
+    tier: 1
+    result: "Sí 87, No 30"
+    lobbies: "Sí: ? 86, Revolución Ciudadana 1. No: ? 30"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Designación de los delegados para la selección y designación de las y los Consejeros principales y suplentes, representa'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1001004"
+    status: needs_reading
+    title: "Segundo debate del Proyecto de Ley Orgánica de Movilidad Humana / Aprobación del Proyecto de Ley Orgánica de Movilidad Humana"
+    "on": "Segundo debate del Proyecto de Ley Orgánica de Movilidad Humana"
+    dated: "2017-01-05"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 88, No 0"
+    lobbies: "Sí: ? 88"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo debate del Proyecto de Ley Orgánica de Movilidad Humana / Aprobación del Proyecto de Ley Orgánica de Movilidad H'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1001005"
+    status: needs_reading
+    title: "Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguridad Integral, respecto del pedido de aprobación del \"Acuerdo de Cooperación entre el Gobierno de la República de Ecuador y la Ofic"
+    "on": "Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguridad Integral, respecto del pedido de aprobación del \"Acuerdo de Cooperación entre el Gobie"
+    dated: "2017-01-09"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 97, No 0"
+    lobbies: "Sí: ? 96, Revolución Ciudadana 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión Especializada Permanente de Soberanía, Integración, Relaciones Internacionales y Seguridad Integr'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "ec-1001007"
+    status: needs_reading
+    title: "Segundo debate del Proyecto de Código Orgánico Administrativo / Moción que autoriza a la Secretaría General a realizar el cambio en el artículo 36 inciso cuarto de la Ley Orgánica de Movilidad Humana, en lo relativo al derecho a la exención"
+    "on": "Segundo debate del Proyecto de Código Orgánico Administrativo"
+    dated: "2017-01-09"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 96, No 0"
+    lobbies: "Sí: ? 95, Revolución Ciudadana 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo debate del Proyecto de Código Orgánico Administrativo / Moción que autoriza a la Secretaría General a realizar e'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

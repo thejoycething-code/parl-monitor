@@ -16,13 +16,13 @@ _Nationalrat and Ständerat. Edition 9, covering 8 November 2026 to 21 November 
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Mon 23 Nov | CANTON ZH | [Jahresberichte und Nachweis der Einhaltung der negativen Zweckbindung der Kirchensteuern der juristischen Personen 2025 der Evangelisch-reformierten Landeskirche](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/1b519e202ad6477bb9f800002da2f9c4-332/1/pdf), chamber business, Kantonsrat; also on the agenda: Lernen aus Femiziden: Standardisierte indikatorengestütztes Monitoring und | sex-based rights · religious freedom |
+| Mon 23 Nov | CANTON ZH | [Jahresberichte und Nachweis der Einhaltung der negativen Zweckbindung der Kirchensteuern der juristischen Personen 2025 der Evangelisch-reformierten Landeskirche](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/1b519e202ad6477bb9f800002da2f9c4-332/1/pdf), chamber business, Kantonsrat; also on the agenda: Lernen aus Femiziden: Standardisierte indikatorengestütztes Monitoring und. *Zurich cantonal council business on 2025 annual reports from Protestant, Roman Catholic, Christian Catholic and Jewish communities on their use of church tax, which bears on religious freedom.* | sex-based rights · religious freedom |
 | Mon 23 Nov | CANTON BE | [Lernen aus Femiziden: standardisiertes, indikatorengestütztes Monitoring und interdisziplinäre Reviews](https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.html?guid=c65135376a4343ff9cc3deef915ba552), chamber business, Grosser Rat; also on the agenda: Restkostenfinanzierung der spezialisierten Palliativpflege: Abbildung; «Deepfakes im Klassenzimmer?» - Umgang mit digitaler und KI-generierter sexualisierter | assisted dying · sex-based rights · free speech and civil liberties |
-| Mon 23 Nov | CANTON ZH | [Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/1b519e202ad6477bb9f800002da2f9c4-332/1/pdf), debate, Kantonsrat | conversion practices |
-| Tue 24 Nov | CANTON VD | [EMPD (1er débat) ordonnant la suspension du traitement de l’initiative « Pour un congé parental vaudois ».](https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/3e1a1414-8d0f-40b3-8c8a-836d1561715d/meeting/1033717), chamber business, Grand Conseil | marriage and family |
-| Tue 24 Nov | CANTON VD | [Réponse du Conseil d'Etat au Grand Conseil à l'interpellation Géraldine Dubuis et consorts - Contraception d’urgence : faut-il revoir les pratiques ? (26_INT_46).](https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/3168cf0a-669f-4c6a-b73f-bb6e528f23f8/meeting/1033717), questions, Grand Conseil | abortion |
-| Wed 25 Nov | CANTON ZG | [Interpellation von Philip C. Brunner, Fabio Iten, Anna Bieri, Gregor Bruhin, Thomas Gwerder, Manuela Käch, Michael Riboni](https://kr-geschaefte.zug.ch/gast/geschaefte/3091), questions, Kantonsrat | marriage and family |
-| Thu 26 Nov | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/116/?session=151), motion, Grand Conseil | surrogacy and embryology |
+| Mon 23 Nov | CANTON ZH | [Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/1b519e202ad6477bb9f800002da2f9c4-332/1/pdf), debate, Kantonsrat. *The Zurich cantonal council holds a reduced debate on a cantonal initiative calling for conversion measures to be effectively banned, which concerns conversion practices.* | conversion practices |
+| Tue 24 Nov | CANTON VD | [EMPD (1er débat) ordonnant la suspension du traitement de l’initiative « Pour un congé parental vaudois ».](https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/3e1a1414-8d0f-40b3-8c8a-836d1561715d/meeting/1033717), chamber business, Grand Conseil. *The Vaud Grand Council holds the first debate on a decree to suspend processing of the initiative "For a Vaud parental leave", bearing on parental leave policy.* | marriage and family |
+| Tue 24 Nov | CANTON VD | [Réponse du Conseil d'Etat au Grand Conseil à l'interpellation Géraldine Dubuis et consorts - Contraception d’urgence : faut-il revoir les pratiques ? (26_INT_46).](https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/3168cf0a-669f-4c6a-b73f-bb6e528f23f8/meeting/1033717), questions, Grand Conseil. *The Vaud Council of State's response to an interpellation by Géraldine Dubuis and others on whether emergency contraception practices should be revised, a matter relevant to abortion policy.* | abortion |
+| Wed 25 Nov | CANTON ZG | [Interpellation von Philip C. Brunner, Fabio Iten, Anna Bieri, Gregor Bruhin, Thomas Gwerder, Manuela Käch, Michael Riboni](https://kr-geschaefte.zug.ch/gast/geschaefte/3091), questions, Kantonsrat. *An interpellation by nine members of the Zug cantonal parliament asks about implementing individual taxation after the federal vote of 8 March 2026, a reform that bears on how married couples are taxed.* | marriage and family |
+| Thu 26 Nov | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/116/?session=151), motion, Grand Conseil. *The Geneva Grand Council's health committee reports on a resolution asking the Federal Assembly to let single women access medically assisted procreation, a question of eligibility for assisted reproduction.* | surrogacy and embryology |
 
 ## Further afield · Mon 30 November to 24 January
 
@@ -30,9 +30,9 @@ _Nationalrat and Ständerat. Edition 9, covering 8 November 2026 to 21 November 
 |---|---|---|---|
 | **Mon 30 Nov · BIG DATE** | CANTON SG | **[Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen](https://www.ratsinfo.sg.ch/sessionen/110)**, bill stage, Kantonsrat. *The St Gallen cantonal parliament takes a bill stage on creating a legal basis for permitting assisted suicide, which goes to the question of whether and how assisted dying is regulated.* | assisted dying |
 | Mon 30 Nov | CANTON SG | [Kostenexplosion bei schulergänzender Kinderbetreuung - Überforderung kleiner Schulgemeinden?](https://www.ratsinfo.sg.ch/sessionen/110), chamber business, Kantonsrat; also on the agenda: Moscheen in St.Gallen: Religionsfreiheit ja - fremdstaatliche Einflussnahme nein | religious freedom · marriage and family |
-| Thu 3 Dec | CANTON BL | [Babyklappe und anonyme Kindesabgaben in der Region Basel - Versorgung, Verantwortung und staatliche Zuständigkeit](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=a13376ef72c348fc8a075518ed092663), chamber business, Landrat; also on the agenda: Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn; Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des | abortion · sex-based rights · parental rights and education |
-| Tue 8 Dec | CANTON SO | [Interpellation André Wyss (EVP, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung](https://ratsinfo.so.ch/sessionen/1), questions, Kantonsrat | prostitution and trafficking |
-| Tue 8 Dec | CANTON SO | [Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der E-ID»](https://ratsinfo.so.ch/sessionen/1), petition, Kantonsrat | free speech and civil liberties |
+| Thu 3 Dec | CANTON BL | [Babyklappe und anonyme Kindesabgaben in der Region Basel - Versorgung, Verantwortung und staatliche Zuständigkeit](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=a13376ef72c348fc8a075518ed092663), chamber business, Landrat; also on the agenda: Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn; Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des. *On 3 December the Landrat takes up baby hatches and anonymous child surrender in the Basel region, questions of care, responsibility and state competence that bear on parental rights.* | abortion · sex-based rights · parental rights and education |
+| Tue 8 Dec | CANTON SO | [Interpellation André Wyss (EVP, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung](https://ratsinfo.so.ch/sessionen/1), questions, Kantonsrat. *On 8 December the Kantonsrat takes up an interpellation by André Wyss (EVP, Rohr) on leaving prostitution and sex work and on occupational reorientation, a matter bearing on prostitution and trafficking.* | prostitution and trafficking |
+| Tue 8 Dec | CANTON SO | [Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der E-ID»](https://ratsinfo.so.ch/sessionen/1), petition, Kantonsrat. *On 8 December the Kantonsrat considers a petition asking that the e-ID be anchored in law as voluntary, with equal treatment and at no cost, a matter bearing on civil liberties.* | free speech and civil liberties |
 
 ## Reference
 
@@ -56,7 +56,7 @@ _Nationalrat and Ständerat. Edition 9, covering 8 November 2026 to 21 November 
 | ge/M3087 | - | none set | gender medicine and children | Geneva motion to put gender-transition care ('soins de transition de genre') into highly specialised medicine; noted 4 September 2026. | no change |
 | ge/M3137 | - | none set | gender medicine and children | Geneva motion for a moratorium on gender reassignment ('réassignation/conversion sexuelle') for minors; refused 23 January 2026. | no change |
 
-> **How to read this edition.** Items come from the Switzerland store, classified by taxonomy-atch v0.3, taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-ch.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German or French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both councils record every member's position, with the Fraktion at the vote; the Nationalrat's tallies are counted from those positions. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ch.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Switzerland store, classified by taxonomy-atch v0.3, taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-ch.yaml. 9 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German or French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both councils record every member's position, with the Fraktion at the vote; the Nationalrat's tallies are counted from those positions. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ch.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -65,16 +65,17 @@ Plus **14 item(s) in the Cantons**: 4 recorded votes, 2 new items, 3 stage moves
 
 Leading:
 - Stage move: *Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden* (sex-based rights, free speech and civil liberties)
-- Stage move: *Menschenrechtslage der serbischen Gemeinschaft und der anderen Minderheiten in Kosovo. Handlungsmöglichkeiten und Aktio…* (religious freedom)
-- Stage move: *Demografische Alterung. Auswirkungen auf Wohlstand, Wettbewerbsfähigkeit und die langfristige Zukunftsfähigkeit der Sch…* (marriage and family)
-- Stage move: *Moderne Strafverfolgung ermöglichen. Klare Rechtsgrundlagen für KI und automatisierte Datenanalysen schaffen* (prostitution and trafficking)
 - Stage move: *KI-Systeme zur Erstellung von Kinderpornografie nicht tolerieren* (prostitution and trafficking)
+- Stage move: *KI-Systeme für die Erstellung von Kinderpornografie. Keine Toleranz* (free speech and civil liberties, prostitution and trafficking)
+- Stage move: *Gesetzliche Regelung zur verbindlichen Altersverifikation im Internet* (parental rights and education)
+- Stage move: *Menschenhandel effektiv bekämpfen. Schweizer Modell zum Schutz vor sexueller Ausbeutung* (prostitution and trafficking)
 
 ### Stage moves
 
 - **Stage move** · 21.513 · 20 Nov · sex-based rights, free speech and civil liberties · tier 1
   *Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden*
   Parliamentary initiative 21.513, submitted by Marti Min Li in the Nationalrat; status changed on 20 November 2026. Status: “Beratung in Kommission des Nationalrates abgeschlossen”.
+  _Judge 3/3: Committee deliberation on the bill penalising hatred based on sex is complete, so the plenary is next. Prepare a free speech and sex-based rights submission to Nationalrat members now._
   French title: *Pénaliser les appels à la haine et à la violence en raison du sexe*
   4 more with the same title: 21.514, 21.515, 21.516, 21.527.
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210513)
@@ -84,35 +85,17 @@ Leading:
   _Judge 2/3: A disinformation strategy motion has reached the Council of States committee. Anyone defining "disinformation" in law risks policing lawful speech, so this is a free speech overreach risk to watch._
   French title: *Une stratégie pour combattre la désinformation*
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519)
-- **Stage move** · 26.4115 · 20 Nov · religious freedom · tier 1
-  *Menschenrechtslage der serbischen Gemeinschaft und der anderen Minderheiten in Kosovo. Handlungsmöglichkeiten und Aktionsplan der Schweiz*
-  Postulate 26.4115, submitted by Chiesa Marco in the Ständerat; status changed on 20 November 2026. Status: “In Ständerat geplant”.
-  French title: *Situation des droits de l'homme de la communauté serbe et des autres minorités au Kosovo. Options d'interventions et plan d'action de la Suisse*
-  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264115)
-- **Stage move** · 26.4184 · 20 Nov · marriage and family · tier 1
-  *Demografische Alterung. Auswirkungen auf Wohlstand, Wettbewerbsfähigkeit und die langfristige Zukunftsfähigkeit der Schweiz*
-  Postulate 26.4184, submitted by Müller Damian in the Ständerat; status changed on 20 November 2026. Status: “In Ständerat geplant”.
-  French title: *Vieillissement de la population. Répercussions sur la prospérité, la compétitivité et la pérennité de la Suisse*
-  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264184)
-- **Stage move** · 26.4288 · 20 Nov · prostitution and trafficking · tier 1
-  *Moderne Strafverfolgung ermöglichen. Klare Rechtsgrundlagen für KI und automatisierte Datenanalysen schaffen*
-  Motion 26.4288, submitted by Müller Damian in the Ständerat; status changed on 20 November 2026. Status: “In Ständerat geplant”.
-  French title: *Faire entrer la poursuite pénale dans la modernité. Créer des bases légales claires pour le recours à l'IA et les analyses de données automatisées*
-  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264288)
-- **Stage move** · 26.4476 · 20 Nov · free speech and civil liberties · tier 1
-  *Schutz der Demokratie vor den Risiken künstlicher Intelligenz*
-  Motion 26.4476, submitted by Binder-Keller Marianne in the Ständerat; status changed on 20 November 2026. Status: “In Ständerat geplant”.
-  French title: *Protection de la démocratie contre les risques de l'intelligence artificielle*
-  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264476)
 - **Stage move** · 26.4391 · 18 Nov · prostitution and trafficking · tier 1
   *KI-Systeme zur Erstellung von Kinderpornografie nicht tolerieren*
   Motion 26.4391, submitted by Bulliard-Marbach Christine in the Nationalrat; status changed on 18 November 2026. Status: “Stellungnahme zum Vorstoss liegt vor”.
+  _Judge 2/3: The Federal Council's opinion is in on a motion to ban AI systems generating child abuse material; a broadly supported protection measure, so monitor rather than campaign._
   French title: *Interdire les systèmes d'intelligence artificielle destinés à la génération de contenus pédopornographiques*
   1 more with the same title: 26.4401.
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264391)
 - **Stage move** · 26.4507 · 18 Nov · free speech and civil liberties, prostitution and trafficking · tier 1
   *KI-Systeme für die Erstellung von Kinderpornografie. Keine Toleranz*
   Motion 26.4507, submitted by Tschopp Jean in the Nationalrat; status changed on 18 November 2026. Status: “Stellungnahme zum Vorstoss liegt vor”.
+  _Judge 2/3: A second Federal Council opinion on AI systems generating child abuse material; a broadly supported protection measure, so monitor it as a child protection item, not an overreach trigger._
   French title: *Ne pas tolérer les systèmes d'IA destinés à la création de matériel pédopornographique*
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264507)
 - **Stage move** · 25.2046 · 12 Nov · parental rights and education · tier 1
@@ -151,6 +134,28 @@ Leading:
   _Judge 1/3: A Swiss domestic violence framework law motion is in committee. It touches family life only indirectly and matched on a loose term, so it is background unless the wording turns to gender definitions._
   French title: *Une loi-cadre pour la protection contre la violence domestique. Pour une réglementation contraignante de la protection, de la prévention et de la répression*
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556)
+- **Stage move** · 25.472 · 20 Nov · free speech and civil liberties · tier 2
+  *Deine digitale Stimme zählt. Petition mit Wirkung. Einführung der digitalen Petition*
+  Parliamentary initiative 25.472, submitted by Flach Beat in the Nationalrat; status changed on 20 November 2026. Status: “In Nationalrat geplant”.
+  French title: *Ta voix numérique compte ! Création de la pétition numérique, un instrument efficace*
+  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250472)
+- **Stage move** · 25.496 · 20 Nov · marriage and family · tier 2
+  *Ausbildungszulagen. Anpassung an die heutigen Gegebenheiten*
+  Parliamentary initiative 25.496, submitted by Docourt Martine in the Nationalrat; status changed on 20 November 2026. Status: “In Nationalrat geplant”.
+  French title: *Allocations de formation. S'adapter aux réalités d'aujourd’hui*
+  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250496)
+- **Stage move** · 26.4115 · 20 Nov · religious freedom · tier 1
+  *Menschenrechtslage der serbischen Gemeinschaft und der anderen Minderheiten in Kosovo. Handlungsmöglichkeiten und Aktionsplan der Schweiz*
+  Postulate 26.4115, submitted by Chiesa Marco in the Ständerat; status changed on 20 November 2026. Status: “In Ständerat geplant”.
+  _Judge 1/3: A Ständerat postulate on Serbian and minority rights in Kosovo, with religious freedom only incidentally matched. Background for the Swiss monitor; no action needed beyond noting the 20 November stage move._
+  French title: *Situation des droits de l'homme de la communauté serbe et des autres minorités au Kosovo. Options d'interventions et plan d'action de la Suisse*
+  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264115)
+- **Stage move** · 26.4184 · 20 Nov · marriage and family · tier 1
+  *Demografische Alterung. Auswirkungen auf Wohlstand, Wettbewerbsfähigkeit und die langfristige Zukunftsfähigkeit der Schweiz*
+  Postulate 26.4184, submitted by Müller Damian in the Ständerat; status changed on 20 November 2026. Status: “In Ständerat geplant”.
+  _Judge 1/3: A Ständerat postulate on demographic ageing and its effect on prosperity and competitiveness. Background only: demographics feed family-policy debates, but no immediate action is needed._
+  French title: *Vieillissement de la population. Répercussions sur la prospérité, la compétitivité et la pérennité de la Suisse*
+  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264184)
 - _And 13 more, lower in the order; in the store._
 
 ### Court rulings
@@ -265,7 +270,7 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Secondary legislation: Bundesrat and departmental ordinances (AS) and draft ordinances in Vernehmlassung (mirrored from gov docs): read 2026-11-21, 0 in the window, 0 on our ground (gov docs last read 2026-11-21: as 168 listed, 1 on our ground; nsb 499 listed, 0 on our ground; vl 45 listed, 0 on our ground).
 - Big dates are rows the free session judge scored 3 (3 of 12 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
-- Store last read 21 November 2026.
+- Store last read 22 November 2026.
 - Businesses and Nationalrat votes come from the Parliament's OData service; Ständerat votes from its session spreadsheets.
 - Matched on German (taxonomy-atch), French (taxonomy-fr) and, since CH6, Italian (taxonomy-it, Italy's list without its Italy-only terms) texts.
 - Statuses are the Parliament's own German words. Federal popular votes are a later phase; five cantonal parliaments are read since CH7 (the Cantons section).

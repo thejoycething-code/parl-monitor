@@ -40,53 +40,56 @@ _Hrvatski sabor. Edition 8, covering 15 November 2026 to 21 November 2026. Weekl
 | item:214529 | - | none set | abortion | The same interpellation, 10th session appearance. | no change |
 | item:214612 | - | none set | abortion | Interpellation on the Government's record on women's reproductive rights (16 members), 12th session appearance. | no change |
 
-> **How to read this edition.** Items come from the Croatia store, classified by taxonomy-hr v0.2 (approved without a native read, X4) and config/watchlist-hr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Croatian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote states the question put: on a conclusion not to accept a bill, “Za” is a vote to reject it. Party splits use the party in the member list when the vote was collected, not party at the vote (X6), so no member-level claims are made. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Croatia store, classified by taxonomy-hr v0.2 (approved without a native read, X4) and config/watchlist-hr.yaml. 8 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Croatian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote states the question put: on a conclusion not to accept a bill, “Za” is a vote to reject it. Party splits use the party in the member list when the vote was collected, not party at the vote (X6), so no member-level claims are made. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **203 item(s) on our ground**: 202 new items, 1 question; none watched.
 
 Leading:
+- New item: *PRIJEDLOG ZAKONA O PRESAĐIVANJU LJUDSKIH ORGANAU SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…* (organ donation)
+- New item: *PRIJEDLOG OBITELJSKOG ZAKONA, prvo čitanje, P.Z.E. br. 544* (marriage and family)
 - New item: *PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UZIMANJU I PRESAĐIVANJU DIJELOVA LJUDSKOG TIJELA U SVRHU LIJEČENJA, S…* (organ donation)
 - New item: *PRIJEDLOG ZAKONA O BIOMEDICINSKI POTPOMOGNUTOJ OPLODNJI - predlagatelj Klub zastupnika SDP-a, prvo čitanje, P.Z. br. 47…* (surrogacy and embryology)
 - New item: *PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA - predlagatelj zastupnik Dragutin Lesar, prvo čitanje, P. Z. br. 522;* (marriage and family)
-- New item: *PRIJEDLOG ZAKONA O IZMJENI OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z…* (marriage and family)
-- New item: *PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O ZAŠTITI DJECE OD SEKSUALNOG ISKORIŠTAVANJA I SEKSUALNOG ZLOS…* (prostitution and trafficking)
 
 ### New on our ground
 
+- **New item** · 7/227 · 18 Nov · organ donation · tier 1
+  *PRIJEDLOG ZAKONA O PRESAĐIVANJU LJUDSKIH ORGANAU SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 227*
+  Put on the agenda of session 6. Status: “voted”.
+  _Judge 3/3: Croatia's transplant law passed urgent first and second readings; check for opt-out or deemed consent, which would trigger our organ donation opposition at once._
+  [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-presadivanju-ljudskih-organau-svrhu-lijecenja-s-konacnim-0?t=39810&tid=202731)
+- **New item** · 7/544 · 18 Nov · marriage and family · tier 1
+  *PRIJEDLOG OBITELJSKOG ZAKONA, prvo čitanje, P.Z.E. br. 544*
+  Put on the agenda of session 10. Status: “voted”.
+  _Judge 3/3: A new Family Law has passed first reading; check the definition of family, parental rights and cohabitation provisions now, before amendment deadlines close._
+  [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-obiteljskog-zakona-prvo-citanje-pze-br-544-0?t=41020&tid=203336)
 - **New item** · 6/314 · 20 Nov · organ donation · tier 1
   *PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UZIMANJU I PRESAĐIVANJU DIJELOVA LJUDSKOG TIJELA U SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 314;*
   Put on the agenda of session 9. Status: “voted”.
+  _Judge 2/3: Croatia voted on transplant law amendments under urgent procedure. Obtain the final text and check for opt-out or deemed consent, which we oppose._
   [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-uzimanju-i-presadivanju-dijelova-0?t=36410&tid=201031)
 - **New item** · 6/470 · 20 Nov · surrogacy and embryology · tier 1
   *PRIJEDLOG ZAKONA O BIOMEDICINSKI POTPOMOGNUTOJ OPLODNJI - predlagatelj Klub zastupnika SDP-a, prvo čitanje, P.Z. br. 470;*
   Put on the agenda of session 15. Status: “not yet debated”.
+  _Judge 2/3: Opposition SDP bill on medically assisted fertilisation, first reading, not yet debated. Assisted reproduction law can open embryo and surrogacy questions; check the text before session 15 and brief the Croatian team._
   [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-biomedicinski-potpomognutoj-oplodnji-predlagatelj-klub-7?t=37022&tid=201337)
 - **New item** · 6/522 · 20 Nov · marriage and family · tier 1
   *PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA - predlagatelj zastupnik Dragutin Lesar, prvo čitanje, P. Z. br. 522;*
   Put on the agenda of session 17. Status: “not yet debated”.
+  _Judge 2/3: A first-reading bill amending the Family Act, due for session 17 and not yet debated. Family law goes to the heart of marriage and family work: check the text and prepare a response now._
   [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-obiteljskog-zakona-predlagatelj-zastupnik-dragutin-3?t=37336&tid=201494)
 - **New item** · 6/762 · 20 Nov · marriage and family · tier 1
   *PRIJEDLOG ZAKONA O IZMJENI OBITELJSKOG ZAKONA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 762;*
   Put on the agenda of session 23. Status: “voted”.
+  _Judge 2/3: Croatian Family Act amendment fast-tracked through both readings in one sitting; check whether it changes marriage or family definitions before the Sabor concludes._
   [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-obiteljskog-zakona-s-konacnim-prijedlogom-zakona-hitni-0?t=38322&tid=201987)
-- **New item** · 6/853 · 20 Nov · prostitution and trafficking · tier 1
-  *PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O ZAŠTITI DJECE OD SEKSUALNOG ISKORIŠTAVANJA I SEKSUALNOG ZLOSTAVLJANJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 853;*
-  Put on the agenda of session 23. Status: “voted”.
-  [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-zastiti-djece-od-0?t=38616&tid=202134)
-- **New item** · 7/227 · 18 Nov · organ donation · tier 1
-  *PRIJEDLOG ZAKONA O PRESAĐIVANJU LJUDSKIH ORGANAU SVRHU LIJEČENJA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z.E. br. 227*
-  Put on the agenda of session 6. Status: “voted”.
-  [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-presadivanju-ljudskih-organau-svrhu-lijecenja-s-konacnim-0?t=39810&tid=202731)
 - **New item** · 7/453 · 18 Nov · marriage and family · tier 1
   *PRIJEDLOG ZAKONA O PROVEDBI UREDBE VIJEĆA (EZ) BR. 2201/2003 OD 27. STUDENOGA 2003. O NADLEŽNOSTI, PRIZNANJU I IZVRŠENJU SUDSKIH ODLUKA U BRAČNIM SPOROVIMA I U STVARIMA POVEZANIM S RODITELJSKOM ODGOVORNOŠĆU, KOJOM SE STAVLJA IZVAN SNAGE UREDBA (EZ) BR. 1347/2000, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P. Z. E. br. 453;*
   Put on the agenda of session 9. Status: “voted”.
+  _Judge 2/3: Croatia implements the EU Brussels II bis regulation on matrimonial disputes and parental responsibility; procedural, but it governs recognition of foreign family rulings, so note it for family work._
   [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-vijeca-ez-br-2201/2003-od-27-studenoga-2003-o-0?t=40592&tid=203122)
-- **New item** · 7/544 · 18 Nov · marriage and family · tier 1
-  *PRIJEDLOG OBITELJSKOG ZAKONA, prvo čitanje, P.Z.E. br. 544*
-  Put on the agenda of session 10. Status: “voted”.
-  [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-obiteljskog-zakona-prvo-citanje-pze-br-544-0?t=41020&tid=203336)
 - **New item** · 7/584 · 18 Nov · marriage and family · tier 1
   *PRIJEDLOG ZAKONA O ŽIVOTNOM PARTNERSTVU, prvo čitanje, P. Z. br. 584;*
   Put on the agenda of session 12. Status: “voted”.
@@ -115,6 +118,10 @@ Leading:
   *PRIJEDLOG ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 318 - predlagateljica: Vlada Republike Hrvatske;*
   Put on the agenda of session 8. Status: “voted”.
   [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-potvrdivanju-konvencije-vijeca-europe-o-sprecavanju-i-borbi-3?t=45512&tid=205582)
+- **New item** · 9/340 · 17 Nov · marriage and family · tier 1
+  *PRIJEDLOG ZAKONA O DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 340 - predlagatelj: Klub zastupnika GLAS-a i HSU-a*
+  Put on the agenda of session 8. Status: “not yet debated”.
+  [Source](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-obiteljskog-zakona-prvo-citanje-pz-br-340-2?t=45798&tid=205725)
 - _And 187 more, lower in the order; in the store._
 
 ### Questions

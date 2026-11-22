@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc cl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/cl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 2 procedural (evidence only), 9 need reading, 0 confirmed (0 automatically). 16 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 2 procedural (evidence only), 23 need reading, 0 confirmed (0 automatically). 36 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -36,6 +36,11 @@ Counts: 1 proposed, 2 procedural (evidence only), 9 need reading, 0 confirmed (0
 
 ## Needs reading (no box: write the values first)
 
+- `camara-91229` 2026-11-12 Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Su [other]: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 10 - Prog 01 En la Partida 16, Capítulo 10 (Subsecretarí'): read the question put, then write yea/nay.
+- `camara-91203` 2026-11-12 Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Ministerio de Salud, por inter [other]: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Olivares Javier Part 16 - Cap 02 - Prog 01 “El Ministerio de Salud, por intermedio del '): read the question put, then write yea/nay.
+- `camara-91201` 2026-11-12 Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Pr [other]: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 02 - Prog 01 En la Partida 16, Capítulo 02, Programa 01,'): read the question put, then write yea/nay.
+- `camara-91191` 2026-11-12 Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para [other]: The kind of vote could not be read from its wording ('Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir'): read the question put, then write yea/nay.
+- `camara-91055` 2026-11-11 Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los [other]: The kind of vote could not be read from its wording ('Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta d'): read the question put, then write yea/nay.
 - `camara-90141` 2026-09-23 Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jai [amendment]: An amendment, an article or one point ('Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para a'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Question text is truncated; it adds an exemption to the transport-obstruction offence, but the full wording could not be found.
   - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
@@ -51,9 +56,36 @@ Counts: 1 proposed, 2 procedural (evidence only), 9 need reading, 0 confirmed (0
   - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para…”) on the text “Ley de Presupuestos para el Sector Público correspondiente al año 2025”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camara-41979` 2024-07-24 Proyecto de Resolución N° 1167 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1167'): read the question put, then write yea/nay.
   - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1167”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camara-39648` 2018-01-23 Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para suprimir en el inciso primero de [amendment]: An amendment, an article or one point ('Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para suprimir en el inciso primero del artículo'): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 8924-07 Indicación renovada del diputado señor Jaime…”) on the text “Reconoce y da protección al derecho a la identidad de género.”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-39647` 2018-01-23 Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para agregar en el inciso primero del [amendment]: An amendment, an article or one point ('Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para agregar en el inciso primero del artículo '): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 8924-07 Indicación renovada del diputado señor Jaime…”) on the text “Reconoce y da protección al derecho a la identidad de género.”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-39640` 2018-01-23 Boletín N° 8924-07 Frase “Se entenderá por expresión de género la manifestación externa de los rasgos cultural [other]: The kind of vote could not be read from its wording ('Boletín N° 8924-07 Frase “Se entenderá por expresión de género la manifestación externa de los rasgos culturales que per'): read the question put, then write yea/nay.
+- `camara-39638` 2018-01-23 Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para intercalar el siguiente artículo [amendment]: An amendment, an article or one point ('Boletín N° 8924-07 Indicación renovada del diputado señor Jaime Bellolio para intercalar el siguiente artículo 2°, pasan'): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 8924-07 Indicación renovada del diputado señor Jaime…”) on the text “Reconoce y da protección al derecho a la identidad de género.”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-37124` 2016-03-17 Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg, don Nicolás: para agregar al artículo 1° [amendment]: An amendment, an article or one point ('Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg, don Nicolás: para agregar al artículo 1° el siguie'): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 9895-11 indicación renovada del diputado señor Monckeberg…”) on the text “Regula la despenalización de la interrupción voluntaria del embarazo en tres causales.”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-37122` 2016-03-17 Boletín N° 9895-11 indicación renovada de la diputada señora Nogueira y de los diputados señores Coloma y Monc [amendment]: An amendment, an article or one point ('Boletín N° 9895-11 indicación renovada de la diputada señora Nogueira y de los diputados señores Coloma y Monckeberg, do'): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 9895-11 indicación renovada de la diputada señora Nogueira…”) on the text “Regula la despenalización de la interrupción voluntaria del embarazo en tres causales.”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-10569` 2011-05-11 Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las diputadas María Antonie [amendment]: An amendment, an article or one point ('Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las diputadas María Antonieta Saa y C'): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la…”) on the text “Boletín N° 7123-04 número 1 del artículo único, conjuntamente con la indicación de las…”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-11655` 2011-04-06 Boletín N° 6190-19 artículo segundo transitorio –que ha pasado a ser tercero transitorio-, cuya votación separ [amendment]: An amendment, an article or one point ('Boletín N° 6190-19 artículo segundo transitorio –que ha pasado a ser tercero transitorio-, cuya votación separada se ha '): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 6190-19 artículo segundo transitorio -que ha pasado a ser…”) on the text “Permite la introducción de la televisión digital terrestre.”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-12769` 2010-09-29 Boletín N° 3536-18 Artículo 1°, número 1, con indicación de la Comisión de Constitución para sustituir el núme [amendment]: An amendment, an article or one point ('Boletín N° 3536-18 Artículo 1°, número 1, con indicación de la Comisión de Constitución para sustituir el número 1 por e'): which side is ours depends on its text, which the store 
+  - Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 3536-18 Artículo 1°, número 1, con indicación de la…”) on the text “Modifica la ley de matrimonio civil, estableciendo que será el ministro de la Iglesia…”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `senado-18532-37de15a63be5` 2026-11-11 En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a Adolfo Jo
+- `senado-18081-70b24cac5397` 2026-11-11 En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a la señora
+- `senado-17900-bf5335431760` 2026-11-11 En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena al señor Al
+- `senado-17198-9aeb394b44f4` 2026-11-11 En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena al señor An
+- `senado-17002-1ae3fcb6cb20` 2026-11-11 En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a la señora
+- `senado-13872-3dd2f242ce2e` 2026-11-11 En votación, en general y en particular, el proyecto de ley que rehabilita la nacionalidad chilena a doña Ana 
+- `camara-91061` 2026-11-11 Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 02 Trimestralmente, dentro de los 
+- `camara-91058` 2026-11-11 Boletín N° 18702-05 del diputado Barraza Marcos Part 10 - Cap 06 - Prog 02 “Agréguese a la Partida 10, Capítul
+- `camara-91056` 2026-11-11 Boletín N° 18702-05 del diputado Olivares Javier Part 10 - Cap 06 - Prog 01 - Sub 24 - Item 02 Indicación Para
+- `camara-91054` 2026-11-11 Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 Semestralmente, dentro de los t
 - `camara-89383` 2026-07-13 Boletín N° 18399-06 Artículo único del proyecto, en los términos propuestos por la Comisión de Gobierno Interi
 - `camara-86430` 2025-11-18 Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente t
 - `camara-86417` 2025-11-18 Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente t
@@ -70,6 +102,16 @@ Counts: 1 proposed, 2 procedural (evidence only), 9 need reading, 0 confirmed (0
 - `camara-42604` 2024-11-12 Boletín N° 17142-05 Indicación N° 71 del diputado Longton Andrés a la Part 05 - Cap 10 - Prog 01 Para incorpor
 - `camara-42602` 2024-11-12 Boletín N° 17142-05 Indicación N° 63 del Ejecutivo Part 05 - Cap 10 - Prog 01 - Sub 24 - Item 01 En uso de mis
 - `camara-41413` 2024-11-12 Boletín N° 17142-05 Votación Separada de la Partida 05 MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA Capítulo 35
+- `camara-33585` 2024-03-20 Boletín N° 13991-07 Artículo 17 del proyecto con indicación renovada de la diputada Flores, del siguiente teno
+- `camara-27242` 2024-03-12 Boletín N° 15661-07 El numeral 5) del artículo segundo del proyecto, en los términos propuestos por la Comisió
+- `camara-24921` 2024-01-17 Boletín N° 16034-06 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que 
+- `camara-40701` 2023-12-13 Boletín N° 16034-06 Indicación renovada de los diputados Becker, Berger y Longton, para agregar un nuevo numer
+- `camara-38061` 2023-12-13 Boletín N° 16034-06 Indicación renovada de los diputados Becker, Berger y Longton, para incorporar el siguient
+- `camara-35446` 2023-11-14 Boletín N° 16330-05 Indicación N° 76 de la Partida 05 del diputado Longton Andrés y otros Part 05 - Cap 35 - P
+- `camara-35443` 2023-11-14 Boletín N° 16330-05 Indicación N° 68 de la Partida 05 de la diputada Naveillan Gloria - Votación Separada Part
+- `camara-24265` 2023-10-02 Boletín N° 15643-06 1.- En votación particular el texto sugerido por la Comisión de Gobierno Interior, Naciona
+- `camara-31397` 2023-07-11 Boletín N° 15409-06 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que 
+- `camara-24726` 2023-04-18 Boletín N° 15270-06 Las enmiendas del Senado al proyecto de ley, originado en moción, que “Modifica la ley N°2
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

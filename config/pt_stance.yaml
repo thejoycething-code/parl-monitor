@@ -1015,3 +1015,1792 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVII/J/623: CitizenGO's position on 'Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-11-22 by tools/country_5ca.py (rules, no AI) ---
+  - key: "XII/61683"
+    status: needs_reading
+    title: "Votação na especialidade: Votação da proposta do PCP de aditamento de um artigo 36.º-B (Divórcio, separação de facto e viuvez))"
+    "on": "Cria um regime extraordinário de proteção de devedores de crédito à habitação em situação económica muito difícil."
+    dated: "2012-09-21"
+    chamber: "ar"
+    areas: [9]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 74, PCP 14, BE 8, PEV 2. Contra: PSD 108, CDS-PP 24 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Votação da proposta do PCP de aditamento de um artigo 36.º-B (Divórcio, separação de facto e v'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XII/64783"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo às Apreciações Parlamentares n.ºs 50/XII/2.ª (PCP) e n.º 51/XII/2.ª (PS)."
+    "on": "Decreto-Lei n.º 47/2013, de 5 de abril, que \"Estabelece o regime jurídico-laboral dos trabalhadores periféricos externos do Ministério dos Negócios Estrangeiros, incluindo os trabalhadores das residên"
+    dated: "2013-07-29"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PSD 108, PS 74, CDS-PP 24. Contra: PCP 14, BE 8, PEV 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XII/A/50: CitizenGO's position on 'Decreto-Lei n.º 47/2013, de 5 de abril, que \"Estabelece o regime jurídico-laboral dos trabalhadores periféricos externos do Ministério dos N' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XII/64784"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo às Apreciações Parlamentares n.ºs 50/XII/2.ª (PCP) e n.º 51/XII/2.ª (PS)."
+    "on": "Decreto-Lei n.º 47/2013, de 5 de abril, que \"Estabelece o regime jurídico-laboral dos trabalhadores periféricos externos do Ministério dos Negócios Estrangeiros, incluindo os trabalhadores das residên"
+    dated: "2013-07-29"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PSD 108, PS 74, CDS-PP 24. Contra: PCP 14, BE 8, PEV 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XII/A/51: CitizenGO's position on 'Decreto-Lei n.º 47/2013, de 5 de abril, que \"Estabelece o regime jurídico-laboral dos trabalhadores periféricos externos do Ministério dos N' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XII/68465"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo à Proposta de Lei n.º 243/XII/4.ª (GOV)"
+    "on": "Procede à primeira alteração à Lei n.º 66-A/2007, de 11 de dezembro, que define as competências, modo de organização e funcionamento do Conselho das Comunidades Portuguesas."
+    dated: "2015-02-06"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PSD 108, PS 74, CDS-PP 24. Contra: PCP 14, PEV 2. Abstain: BE 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XII/P/243: CitizenGO's position on 'Procede à primeira alteração à Lei n.º 66-A/2007, de 11 de dezembro, que define as competências, modo de organização e funcionamento do Cons' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XIII/84860"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo à Proposta de Lei n.º 184/XIII/4.ª (GOV)"
+    "on": "Aprova a revisão global da linguagem utilizada nas convenções internacionais relevantes em matéria de direitos humanos a que a República Portuguesa se encontra vinculada."
+    dated: "2019-05-10"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PSD 89, PS 85, BE 19, CDS-PP 18, PCP 15, PEV 2, Ninsc 1, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XIII/P/184: CitizenGO's position on 'Aprova a revisão global da linguagem utilizada nas convenções internacionais relevantes em matéria de direitos humanos a que a República Por' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XIII/84765"
+    status: needs_reading
+    title: "Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/2006, de 26 de julho"
+    "on": "Alteração ao Regime Jurídico da Gestação de Substituição (quinta alteração à Lei n.º 32/2006, de 26 de julho)"
+    dated: "2019-07-19"
+    chamber: "ar"
+    areas: [10]
+    tier: 1
+    result: "Rejeitado"
+    lobbies: "A favor: PS 85, BE 19, PEV 2, Ninsc 1, PAN 1. Contra: PSD 89, CDS-PP 18, PCP 15 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/2006, de 26 '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XIV/89763"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 779/XIV/2.ª (PAN), e 784/XIV/2.ª (CDS-PP"
+    "on": "Recomenda ao Governo a mobilização da comunidade internacional no sentido de travar os crimes perpetrados contra a humanidade em Moçambique"
+    dated: "2021-01-20"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 108, PSD 79, BE 19, PCP 10, CDS-PP 5, PAN 3, Ninsc 2, PEV 2, IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XIV/R/779: CitizenGO's position on 'Recomenda ao Governo a mobilização da comunidade internacional no sentido de travar os crimes perpetrados contra a humanidade em Moçambique' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XIV/89764"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 779/XIV/2.ª (PAN), e 784/XIV/2.ª (CDS-PP"
+    "on": "Colocar a crise humanitária e o problema de terrorismo vivido em Moçambique nas prioridades da Presidência Portuguesa do Conselho da União Europeia"
+    dated: "2021-01-20"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 108, PSD 79, BE 19, PCP 10, CDS-PP 5, PAN 3, Ninsc 2, PEV 2, IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XIV/R/784: CitizenGO's position on 'Colocar a crise humanitária e o problema de terrorismo vivido em Moçambique nas prioridades da Presidência Portuguesa do Conselho da União E' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XIV/92010"
+    status: needs_reading
+    title: "Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de 26 de julho (constante do artigo 2.º do Decreto); Emenda ao n.º 1 do artigo 22.º-A da Lei n.º 32/200"
+    "on": "Determina as circunstâncias em que é permitida a inseminação post mortem e altera a Lei n.º 32/2006, de 26 de julho relativa à procriação medicamente assistida"
+    dated: "2021-10-22"
+    chamber: "ar"
+    areas: [10]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 103, BE 19, PCP 10, PAN 3, Ninsc 2, PEV 2, IL 1. Contra: PSD 79, CDS-PP 5, CH 1. Abstain: PS 5 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XIV/92356"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projeto de Resolução n.ºs 1294/XIV/2.ª (PS) e 1357/XIV/2.ª (PSD)"
+    "on": "Recomenda ao Governo o reforço do diálogo com os EUA em matéria de descontaminação e medidas de prevenção de riscos ambientais"
+    dated: "2021-11-19"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XIV/R/1294: CitizenGO's position on 'Recomenda ao Governo o reforço do diálogo com os EUA em matéria de descontaminação e medidas de prevenção de riscos ambientais' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XIV/92358"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projeto de Resolução n.ºs 1294/XIV/2.ª (PS) e 1357/XIV/2.ª (PSD)"
+    "on": "Descontaminação dos solos e aquíferos no âmbito do Acordo de Cooperação e Defesa entre Portugal e os Estados Unidos da América"
+    dated: "2021-11-19"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XIV/R/1357: CitizenGO's position on 'Descontaminação dos solos e aquíferos no âmbito do Acordo de Cooperação e Defesa entre Portugal e os Estados Unidos da América' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/92989"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2022-06-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Aprovado"
+    lobbies: "A favor: PS 109, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 63, CH 12, PS 7, PCP 6. Abstain: PS 4, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/74 (a draft): passing it is AGAINST us -- PS euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/92990"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-06-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Aprovado"
+    lobbies: "A favor: PS 109, IL 8, PSD 5, BE 5, L 1, PAN 1. Contra: PSD 63, CH 12, PS 7, PCP 6. Abstain: PS 4, PSD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/5 (BE euthanasia bill): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/5 (BE euthanasia bill): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/5 (a draft): passing it is AGAINST us -- BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023 after two vetoes and a confirmation vote on 12 May 2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/92991"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2022-06-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Aprovado"
+    lobbies: "A favor: PS 108, IL 8, PSD 5, BE 5, L 1, PAN 1. Contra: PSD 62, CH 12, PS 7, PCP 6. Abstain: PS 5, PSD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/83 (a draft): passing it is AGAINST us -- PAN euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/92992"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-06-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Aprovado"
+    lobbies: "A favor: PS 109, IL 8, BE 5, L 1, PAN 1. Contra: PSD 63, CH 12, PS 7, PCP 6. Abstain: PS 4, PSD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/111 (a draft): passing it is AGAINST us -- IL euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/92993"
+    status: needs_reading
+    title: "Votação Deliberação:"
+    "on": "Realização de um referendo sobre a despenalização da morte medicamente assistida"
+    dated: "2022-06-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/R/62"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, PSD 9, IL 8, PCP 6, BE 5, L 1, PAN 1. Abstain: PSD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação Deliberação:'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103710"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Rejeitado"
+    lobbies: "A favor: PSD 77. Contra: PS 120, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/5 (BE euthanasia bill): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/5 (BE euthanasia bill): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/5 (a draft): passing it is AGAINST us -- BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023 after two vetoes and a confirmation vote on 12 May 2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103711"
+    status: draft
+    title: "Votação do recurso da decisão do PAR:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, IL 8, PCP 6, BE 5, L 1, PAN 1. Abstain: PSD 77 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR:): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103712"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV/1.ª (BE); 74/XV/1.ª (PS); 83/XV/1.ª (PAN); e 111/XV/1.ª (IL)"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Aprovado"
+    lobbies: "A favor: PS 113, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 58, CH 12, PS 6, PCP 6. Abstain: PSD 3, PS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/5 (BE euthanasia bill): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/5 (BE euthanasia bill): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/5 (a draft): passing it is AGAINST us -- BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023 after two vetoes and a confirmation vote on 12 May 2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103713"
+    status: draft
+    title: "Votação do recurso da decisão do PAR:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, IL 8, PCP 6, BE 5, L 1, PAN 1. Abstain: PSD 77 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR:): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103714"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Rejeitado"
+    lobbies: "A favor: PSD 77. Contra: PS 120, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/74 (a draft): passing it is AGAINST us -- PS euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103715"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV/1.ª (BE); 74/XV/1.ª (PS); 83/XV/1.ª (PAN); e 111/XV/1.ª (IL)"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Aprovado"
+    lobbies: "A favor: PS 113, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 58, CH 12, PS 6, PCP 6. Abstain: PSD 3, PS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/74 (PS euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/74 (a draft): passing it is AGAINST us -- PS euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103716"
+    status: draft
+    title: "Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República em manter no guião de votações o Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberd"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, IL 8, PCP 6, BE 5, L 1, PAN 1. Abstain: PSD 77 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103717"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Rejeitado"
+    lobbies: "A favor: PSD 77. Contra: PS 120, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/83 (a draft): passing it is AGAINST us -- PAN euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103718"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV/1.ª (BE); 74/XV/1.ª (PS); 83/XV/1.ª (PAN); e 111/XV/1.ª (IL)"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Aprovado"
+    lobbies: "A favor: PS 113, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 58, CH 12, PS 6, PCP 6. Abstain: PSD 3, PS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/83 (PAN euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/83 (a draft): passing it is AGAINST us -- PAN euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103719"
+    status: draft
+    title: "Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República em manter no guião de votações o Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberd"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, IL 8, PCP 6, BE 5, L 1, PAN 1. Abstain: PSD 77 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103720"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Rejeitado"
+    lobbies: "A favor: PSD 77. Contra: PS 120, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/111 (a draft): passing it is AGAINST us -- IL euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103721"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 5/XV/1.ª (BE); 74/XV/1.ª (PS); 83/XV/1.ª (PAN); e 111/XV/1.ª (IL)"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2022-12-09"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Aprovado"
+    lobbies: "A favor: PS 113, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 58, CH 12, PS 6, PCP 6. Abstain: PSD 3, PS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/111 (IL euthanasia bill merged into Lei 22/2023): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying). Bill direction on file for XV/J/111 (a draft): passing it is AGAINST us -- IL euthanasia bill merged into Lei 22/2023. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103853"
+    status: draft
+    title: "Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidões do Decreto da Assembleia da República n.º 23/XV"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-01-04"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, PSD 77, IL 8, PCP 6, BE 5, L 1, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103854"
+    status: draft
+    title: "Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidões do Decreto da Assembleia da República n.º 23/XV"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2023-01-04"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, PSD 77, IL 8, PCP 6, BE 5, L 1, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103859"
+    status: draft
+    title: "Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidões do Decreto da Assembleia da República n.º 23/XV"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2023-01-04"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, PSD 77, IL 8, PCP 6, BE 5, L 1, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103860"
+    status: draft
+    title: "Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da República sobre a “Reclamação contra inexatidões do Decreto da Assembleia da República n.º 23/XV"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-01-04"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 12. Contra: PS 120, PSD 77, IL 8, PCP 6, BE 5, L 1, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Votação do recurso da decisão do PAR: Recurso apresentado pelo CH contra a decisão do Presidente da Assembleia da Repúbl): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 2 (assisted dying). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103935"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo ao Projeto de Resolução 290/XV/1.ª (PS)"
+    "on": "Recomenda ao Governo que reforce o Ensino de Português no Estrangeiro nas suas diferentes dimensões e intensifique o uso das tecnologias digitais para o tornar mais atrativo, interativo e ajustado ao"
+    dated: "2023-01-13"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 77, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/290: CitizenGO's position on 'Recomenda ao Governo que reforce o Ensino de Português no Estrangeiro nas suas diferentes dimensões e intensifique o uso das tecnologias dig' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/103936"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo ao Projeto de Resolução 298/XV/1.ª (PAN)"
+    "on": "Pela condenação do Mundial 2022 no Qatar"
+    dated: "2023-01-13"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, CH 12, IL 8, PCP 6, BE 5, L 1, PAN 1. Abstain: PSD 77 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/298: CitizenGO's position on 'Pela condenação do Mundial 2022 no Qatar' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/104630"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/5: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/104633"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do PS, IL, BE e PAN – emenda do n.º 2 do artigo 9.º ;"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/5: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/104635"
+    status: needs_reading
+    title: "Votação novo decreto: Votação do novo Decreto com as alterações introduzidas"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114976"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/74: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114977"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do PS, IL, BE e PAN – emenda do n.º 2 do artigo 9.º ;"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/74: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114978"
+    status: needs_reading
+    title: "Votação novo decreto: Votação do novo Decreto com as alterações introduzidas"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114979"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/83: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114980"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do PS, IL, BE e PAN – emenda do n.º 2 do artigo 9.º ;"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/83: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114981"
+    status: needs_reading
+    title: "Votação novo decreto: Votação do novo Decreto com as alterações introduzidas"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114982"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – emenda da alínea f) do artigo 2.º'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/111: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114983"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Proposta de alteração do PS, IL, BE e PAN – emenda do n.º 2 do artigo 9.º ;"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do PS, IL, BE e PAN – aditamento de um novo n.º 5 ao artigo 3.º ; Propos'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). The bill's direction (XV/J/111: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114984"
+    status: needs_reading
+    title: "Votação novo decreto: Votação do novo Decreto com as alterações introduzidas"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-03-31"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, IL 8, PSD 6, BE 5, L 1, PAN 1. Contra: PSD 64, CH 12, PCP 6, PS 5. Abstain: PS 1, PSD 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação novo decreto: Votação do novo Decreto com as alterações introduzidas'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114757"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Reforço da garantia de exercício do direito à autodeterminação da identidade de género, da expressão de género e do direito à proteção das características sexuais no âmbito escolar"
+    dated: "2023-04-21"
+    chamber: "ar"
+    areas: [5]
+    watched: "XV/J/359"
+    result: "Aprovado"
+    lobbies: "A favor: PS 118, PCP 6, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12. Abstain: IL 8, PS 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/359 (Strengthens the right to self-determination of gender identity): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/359 (Strengthens the right to self-determination of gender identity): against passing it, with CitizenGO's position."
+    reasoning: "Area 5 (sex-based rights). Bill direction on file for XV/J/359 (a draft): passing it is AGAINST us -- Strengthens the right to self-determination of gender identity; passed 15 December 2023, then vetoed. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114769"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Procede à primeira alteração da Lei n.º 38/2018, de 7 de agosto, que estabelece o direito à autodeterminação da identidade de género e expressão de género e o direito à proteção das características se"
+    dated: "2023-04-21"
+    chamber: "ar"
+    areas: [5]
+    watched: "XV/J/21"
+    result: "Aprovado"
+    lobbies: "A favor: PS 118, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12. Abstain: IL 8, PCP 6, PS 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/21 (First amendment to Lei 38/2018; passed 15 December 2023, then vetoed): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/21 (First amendment to Lei 38/2018; passed 15 December 2023, then vetoed): against passing it, with CitizenGO's position."
+    reasoning: "Area 5 (sex-based rights). Bill direction on file for XV/J/21 (a draft): passing it is AGAINST us -- First amendment to Lei 38/2018; passed 15 December 2023, then vetoed. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114770"
+    status: draft
+    title: "Votação na generalidade:"
+    "on": "Proibição e criminalização das “práticas de conversão”, que visam a repressão da orientação sexual, da identidade de género ou da expressão de género"
+    dated: "2023-04-21"
+    chamber: "ar"
+    areas: [4, 5]
+    watched: "XV/J/209"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, PSD 77, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PS 6, PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/209 (Livre bill banning conversion practices): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/209 (Livre bill banning conversion practices): against passing it, with CitizenGO's position."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Bill direction on file for XV/J/209 (a draft): passing it is AGAINST us -- Livre bill banning conversion practices; merged into the law published 29 January 2024. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114771"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018, de 7 de agosto"
+    dated: "2023-04-21"
+    chamber: "ar"
+    areas: [5, 6]
+    watched: "XV/J/332"
+    result: "Aprovado"
+    lobbies: "A favor: PS 118, IL 8, PCP 6, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12. Abstain: PS 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/332 (Measures schools must adopt to implement Lei 38/2018 (gender self-identification in school): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/332 (Measures schools must adopt to implement Lei 38/2018 (gender self-identification in school): against passing it, with CitizenGO's position."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education). Bill direction on file for XV/J/332 (a draft): passing it is AGAINST us -- Measures schools must adopt to implement Lei 38/2018 (gender self-identification in schools); passed 15 December 2023, then vetoed. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114774"
+    status: draft
+    title: "Votação na generalidade:"
+    "on": "Proíbe práticas atentatórias contra pessoas LGBT+ através das denominadas «terapias de conversão sexual»"
+    dated: "2023-04-21"
+    chamber: "ar"
+    areas: [4, 5]
+    watched: "XV/J/707"
+    result: "Aprovado"
+    lobbies: "A favor: PS 114, PSD 77, IL 8, BE 5, L 1, PAN 1. Abstain: CH 12, PS 6, PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024): against passing it, with CitizenGO's position."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Bill direction on file for XV/J/707 (a draft): passing it is AGAINST us -- PS bill banning 'conversion therapies'; merged into the law published 29 January 2024. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114933"
+    status: needs_reading
+    title: "Confirmação do decreto:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-05-12"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/5"
+    result: "Aprovado"
+    lobbies: "A favor: PSD 7. Contra: PS 4. Abstain: PSD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114948"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 407/XV/1.ª (PSD)"
+    "on": "Criação de um Tribunal Especial Internacional Para os Crimes cometidos na Guerra da Ucrânia"
+    dated: "2023-05-12"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 77, CH 12, IL 8, BE 5, L 1, PAN 1. Contra: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/407: CitizenGO's position on 'Criação de um Tribunal Especial Internacional Para os Crimes cometidos na Guerra da Ucrânia' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114949"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 407/XV/1.ª (PSD)"
+    "on": "Recomenda ao Governo que apoie o processo de constituição de um tribunal penal especial para investigar e julgar os crimes de guerra perpetrados pela Rússia na invasão da Ucrânia"
+    dated: "2023-05-12"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 77, CH 12, IL 8, BE 5, L 1, PAN 1. Contra: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/467: CitizenGO's position on 'Recomenda ao Governo que apoie o processo de constituição de um tribunal penal especial para investigar e julgar os crimes de guerra perpetr' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/114950"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo ao Projeto de Resolução n.º 468/XV/1.ª (PAN)"
+    "on": "Recomenda ao Governo que condene o ecocídio provocado pela Rússia na Ucrânia e que apoie as iniciativas internacionais tendentes a assegurar a reparação da destruição ambiental provocada"
+    dated: "2023-05-12"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 77, CH 12, IL 8, L 1, PAN 1. Contra: PCP 6. Abstain: BE 5 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/468: CitizenGO's position on 'Recomenda ao Governo que condene o ecocídio provocado pela Rússia na Ucrânia e que apoie as iniciativas internacionais tendentes a assegurar' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115438"
+    status: needs_reading
+    title: "Confirmação do decreto:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal"
+    dated: "2023-05-12"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/74"
+    result: "Aprovado"
+    lobbies: "A favor: PSD 7. Contra: PS 4. Abstain: PSD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115439"
+    status: needs_reading
+    title: "Confirmação do decreto:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal"
+    dated: "2023-05-12"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/83"
+    result: "Aprovado"
+    lobbies: "A favor: PSD 7. Contra: PS 4. Abstain: PSD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115440"
+    status: needs_reading
+    title: "Confirmação do decreto:"
+    "on": "Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal"
+    dated: "2023-05-12"
+    chamber: "ar"
+    areas: [2]
+    watched: "XV/J/111"
+    result: "Aprovado"
+    lobbies: "A favor: PSD 7. Contra: PS 4. Abstain: PSD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Confirmação do decreto:'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115334"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas Projeto de Resolução n.º 577/XV/1.ª (PS)"
+    "on": "Recomenda ao Governo que desencadeie o procedimento final para conclusão da vinculação da República Portuguesa à Carta Europeia das Línguas Regionais ou Minoritárias"
+    dated: "2023-06-30"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/577: CitizenGO's position on 'Recomenda ao Governo que desencadeie o procedimento final para conclusão da vinculação da República Portuguesa à Carta Europeia das Línguas ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115408"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projeto de Lei n.os 377/XV/1.ª (PSD); 516/XV/1.ª (PS), e 587/XV/1.ª (PAN)"
+    "on": "Procede à segunda alteração da Lei n.º 66-A/2007, de 11 de dezembro, que define as competências, modo de organização e funcionamento do Conselho das Comunidades Portuguesas"
+    dated: "2023-07-07"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PAN 1. Contra: PSD 77, CH 12, IL 8. Abstain: PCP 6, BE 5, L 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/J/377: CitizenGO's position on 'Procede à segunda alteração da Lei n.º 66-A/2007, de 11 de dezembro, que define as competências, modo de organização e funcionamento do Con' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115409"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projeto de Lei n.os 377/XV/1.ª (PSD); 516/XV/1.ª (PS), e 587/XV/1.ª (PAN)"
+    "on": "Segunda alteração à Lei n.º 66-A/2007, de 11 de dezembro, que define as competências, modo de organização e funcionamento do Conselho das Comunidades Portuguesas"
+    dated: "2023-07-07"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PAN 1. Contra: PSD 77, CH 12, IL 8. Abstain: PCP 6, BE 5, L 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/J/516: CitizenGO's position on 'Segunda alteração à Lei n.º 66-A/2007, de 11 de dezembro, que define as competências, modo de organização e funcionamento do Conselho das Co' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115410"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projeto de Lei n.os 377/XV/1.ª (PSD); 516/XV/1.ª (PS), e 587/XV/1.ª (PAN)"
+    "on": "Reforça as competências do Conselho das Comunidades Portuguesas e os direitos dos respectivos conselheiros, alterando a Lei n.º 66-A/2007, de 11 de dezembro"
+    dated: "2023-07-07"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PAN 1. Contra: PSD 77, CH 12, IL 8. Abstain: PCP 6, BE 5, L 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/J/587: CitizenGO's position on 'Reforça as competências do Conselho das Comunidades Portuguesas e os direitos dos respectivos conselheiros, alterando a Lei n.º 66-A/2007, d' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/115475"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo ao Projeto de Resolução n.º 781/XV/1.ª (BE)"
+    "on": "Recomenda ao Governo que remeta para apreciação a Convenção sobre a Eliminação da Violência e do Assédio no Mundo do Trabalho, da Organização Internacional do Trabalho"
+    dated: "2023-07-19"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/781: CitizenGO's position on 'Recomenda ao Governo que remeta para apreciação a Convenção sobre a Eliminação da Violência e do Assédio no Mundo do Trabalho, da Organizaçã' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126068"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.º 332/XV/1.ª (PS); 21/XV/1.ª (PAN); e 359/XV/1.ª (BE)"
+    "on": "Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018, de 7 de agosto"
+    dated: "2023-12-15"
+    chamber: "ar"
+    areas: [5, 6]
+    watched: "XV/J/332"
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12, IL 8. Abstain: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/332 (Measures schools must adopt to implement Lei 38/2018 (gender self-identification in school): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/332 (Measures schools must adopt to implement Lei 38/2018 (gender self-identification in school): against passing it, with CitizenGO's position."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education). Bill direction on file for XV/J/332 (a draft): passing it is AGAINST us -- Measures schools must adopt to implement Lei 38/2018 (gender self-identification in schools); passed 15 December 2023, then vetoed. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126069"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.º 332/XV/1.ª (PS); 21/XV/1.ª (PAN); e 359/XV/1.ª (BE)"
+    "on": "Procede à primeira alteração da Lei n.º 38/2018, de 7 de agosto, que estabelece o direito à autodeterminação da identidade de género e expressão de género e o direito à proteção das características se"
+    dated: "2023-12-15"
+    chamber: "ar"
+    areas: [5]
+    watched: "XV/J/21"
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12, IL 8. Abstain: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/21 (First amendment to Lei 38/2018; passed 15 December 2023, then vetoed): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/21 (First amendment to Lei 38/2018; passed 15 December 2023, then vetoed): against passing it, with CitizenGO's position."
+    reasoning: "Area 5 (sex-based rights). Bill direction on file for XV/J/21 (a draft): passing it is AGAINST us -- First amendment to Lei 38/2018; passed 15 December 2023, then vetoed. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126070"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.º 332/XV/1.ª (PS); 21/XV/1.ª (PAN); e 359/XV/1.ª (BE)"
+    "on": "Reforço da garantia de exercício do direito à autodeterminação da identidade de género, da expressão de género e do direito à proteção das características sexuais no âmbito escolar"
+    dated: "2023-12-15"
+    chamber: "ar"
+    areas: [5]
+    watched: "XV/J/359"
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12, IL 8. Abstain: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/359 (Strengthens the right to self-determination of gender identity): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/359 (Strengthens the right to self-determination of gender identity): against passing it, with CitizenGO's position."
+    reasoning: "Area 5 (sex-based rights). Bill direction on file for XV/J/359 (a draft): passing it is AGAINST us -- Strengthens the right to self-determination of gender identity; passed 15 December 2023, then vetoed. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126114"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 72/XV/1.ª (BE); 209/XV/1.ª (L); 699/XV/1.ª (PAN); e 707/XV/1.ª (PS)"
+    "on": "Proibição e criminalização das “práticas de conversão”, que visam a repressão da orientação sexual, da identidade de género ou da expressão de género"
+    dated: "2023-12-21"
+    chamber: "ar"
+    areas: [4, 5]
+    watched: "XV/J/209"
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, IL 8, PCP 6, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/209 (Livre bill banning conversion practices): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/209 (Livre bill banning conversion practices): against passing it, with CitizenGO's position."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Bill direction on file for XV/J/209 (a draft): passing it is AGAINST us -- Livre bill banning conversion practices; merged into the law published 29 January 2024. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126116"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Projetos de Lei n.ºs 72/XV/1.ª (BE); 209/XV/1.ª (L); 699/XV/1.ª (PAN); e 707/XV/1.ª (PS)"
+    "on": "Proíbe práticas atentatórias contra pessoas LGBT+ através das denominadas «terapias de conversão sexual»"
+    dated: "2023-12-21"
+    chamber: "ar"
+    areas: [4, 5]
+    watched: "XV/J/707"
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, IL 8, PCP 6, BE 5, L 1, PAN 1. Contra: PSD 77, CH 12 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XV/J/707 (PS bill banning 'conversion therapies'; merged into the law published 29 January 2024): against passing it, with CitizenGO's position."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Bill direction on file for XV/J/707 (a draft): passing it is AGAINST us -- PS bill banning 'conversion therapies'; merged into the law published 29 January 2024. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126157"
+    status: needs_reading
+    title: "Votação na generalidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 963/XV/2.ª (PAN); e 965/XV/2.ª (PSD)"
+    "on": "Recomenda ao Governo a realização de ações específicas de sensibilização das comunidades de portugueses residentes no estrangeiro no âmbito das campanhas de esclarecimento cívico relativas às eleições"
+    dated: "2024-01-05"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/963: CitizenGO's position on 'Recomenda ao Governo a realização de ações específicas de sensibilização das comunidades de portugueses residentes no estrangeiro no âmbito ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126158"
+    status: needs_reading
+    title: "Votação na especialidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 963/XV/2.ª (PAN); e 965/XV/2.ª (PSD); - Votação da assunção pelo Plenário d"
+    "on": "Recomenda ao Governo a realização de ações específicas de sensibilização das comunidades de portugueses residentes no estrangeiro no âmbito das campanhas de esclarecimento cívico relativas às eleições"
+    dated: "2024-01-05"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portugu'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126159"
+    status: needs_reading
+    title: "Votação final global: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 963/XV/2.ª (PAN); e 965/XV/2.ª (PSD)"
+    "on": "Recomenda ao Governo a realização de ações específicas de sensibilização das comunidades de portugueses residentes no estrangeiro no âmbito das campanhas de esclarecimento cívico relativas às eleições"
+    dated: "2024-01-05"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/963: CitizenGO's position on 'Recomenda ao Governo a realização de ações específicas de sensibilização das comunidades de portugueses residentes no estrangeiro no âmbito ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126197"
+    status: needs_reading
+    title: "Votação na generalidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 963/XV/2.ª (PAN); e 965/XV/2.ª (PSD)"
+    "on": "Recomenda ao Governo a realização de ações de sensibilização junto das comunidades de portugueses no estrangeiro no âmbito das campanhas de esclarecimento eleitoral relativas às eleições para a Assemb"
+    dated: "2024-01-05"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/965: CitizenGO's position on 'Recomenda ao Governo a realização de ações de sensibilização junto das comunidades de portugueses no estrangeiro no âmbito das campanhas de ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126198"
+    status: needs_reading
+    title: "Votação na especialidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 963/XV/2.ª (PAN); e 965/XV/2.ª (PSD); - Votação da assunção pelo Plenário d"
+    "on": "Recomenda ao Governo a realização de ações de sensibilização junto das comunidades de portugueses no estrangeiro no âmbito das campanhas de esclarecimento eleitoral relativas às eleições para a Assemb"
+    dated: "2024-01-05"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portugu'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126199"
+    status: needs_reading
+    title: "Votação final global: Texto de Substituição apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 963/XV/2.ª (PAN); e 965/XV/2.ª (PSD)"
+    "on": "Recomenda ao Governo a realização de ações de sensibilização junto das comunidades de portugueses no estrangeiro no âmbito das campanhas de esclarecimento eleitoral relativas às eleições para a Assemb"
+    dated: "2024-01-05"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/965: CitizenGO's position on 'Recomenda ao Governo a realização de ações de sensibilização junto das comunidades de portugueses no estrangeiro no âmbito das campanhas de ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126262"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 957/XV/2.ª (PS); 966/XV/2.ª (PAN); e 943/XV/2.ª (L)"
+    "on": "Recomenda ao Governo que encete todos os esforços diplomáticos para defender a criação do Estado da Palestina, a par da existência do Estado de Israel, lado a lado, a viver em paz e segurança, tal com"
+    dated: "2024-01-11"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 76, IL 8, BE 5, L 1, PAN 1. Contra: CH 12. Abstain: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/957: CitizenGO's position on 'Recomenda ao Governo que encete todos os esforços diplomáticos para defender a criação do Estado da Palestina, a par da existência do Estado' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126263"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 957/XV/2.ª (PS); 966/XV/2.ª (PAN); e 943/XV/2.ª (L)"
+    "on": "Pelo fim imediato do conflito israelo-palestiniano e por uma paz duradoura, com a efetivação da solução dos dois estados em conformidade com o Plano de Partilha das Nações Unidas de 1947"
+    dated: "2024-01-11"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 76, IL 8, BE 5, L 1, PAN 1. Contra: CH 12. Abstain: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/966: CitizenGO's position on 'Pelo fim imediato do conflito israelo-palestiniano e por uma paz duradoura, com a efetivação da solução dos dois estados em conformidade com' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126264"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.ºs 957/XV/2.ª (PS); 966/XV/2.ª (PAN); e 943/XV/2.ª (L)"
+    "on": "Recomenda ao Governo que avance para o reconhecimento da independência da Palestina"
+    dated: "2024-01-11"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 76, IL 8, BE 5, L 1, PAN 1. Contra: CH 12. Abstain: PCP 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/943: CitizenGO's position on 'Recomenda ao Governo que avance para o reconhecimento da independência da Palestina' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XV/126265"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo ao Projeto de Resolução n.º 946/XV/2.ª (PAN)"
+    "on": "Recomenda ao Governo que adote medidas que promovam a integração em instituições de ensino nacionais de estudantes, investigadores e docentes, provenientes de instituições de ensino superior de Israel"
+    dated: "2024-01-11"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 120, PSD 76, IL 8, PCP 6, BE 5, L 1, PAN 1. Abstain: CH 12 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XV/R/946: CitizenGO's position on 'Recomenda ao Governo que adote medidas que promovam a integração em instituições de ensino nacionais de estudantes, investigadores e docente' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127058"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Recomenda ao Governo que proceda à conclusão do processo de regulamentação das disposições legais que permitem o acesso à gestação de substituição"
+    dated: "2024-09-27"
+    chamber: "ar"
+    areas: [2, 10]
+    watched: "XVI/R/290"
+    result: "Rejeitado"
+    lobbies: "A favor: PS 78, IL 8, BE 5, L 4, PAN 1. Contra: PSD 78, CH 50, PCP 4, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/R/290 (Calls for the regulations that would make the euthanasia law (Lei 22/2023) operative): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/R/290 (Calls for the regulations that would make the euthanasia law (Lei 22/2023) operative): against passing it, with CitizenGO's position."
+    reasoning: "Area 2 (assisted dying), 10 (surrogacy and embryology). Bill direction on file for XVI/R/290 (a draft): passing it is AGAINST us -- Calls for the regulations that would make the euthanasia law (Lei 22/2023) operative; rejected 27 September 2024. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127420"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 243/XVI/1.ª (L); 297/XVI/1.ª (CH) e 384/XVI/1.ª (BE)"
+    "on": "Em solidariedade com as mulheres do Irão na luta pela liberdade"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/243: CitizenGO's position on 'Em solidariedade com as mulheres do Irão na luta pela liberdade' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127421"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 243/XVI/1.ª (L); 297/XVI/1.ª (CH) e 384/XVI/1.ª (BE)"
+    "on": "Recomenda ao Governo que defenda, junto do Irão e da comunidade internacional, os direitos das mulheres iranianas"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/297: CitizenGO's position on 'Recomenda ao Governo que defenda, junto do Irão e da comunidade internacional, os direitos das mulheres iranianas' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127422"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 243/XVI/1.ª (L); 297/XVI/1.ª (CH) e 384/XVI/1.ª (BE)"
+    "on": "Apoio às mulheres do Irão e à sua luta pela liberdade"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/384: CitizenGO's position on 'Apoio às mulheres do Irão e à sua luta pela liberdade' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127423"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 255/XVI/1.ª (PAN); 275/XVI/1.ª (IL); 286/XVI/1.ª (BE) e 296/XVI/1.ª (PS)"
+    "on": "Recomenda ao Governo que condene a aprovação pelo Afeganistão da Lei sobre Propagação da Virtude e Prevenção do Vício e o Apartheid de Género em curso naquele país contra meninas, raparigas e mulheres"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/255: CitizenGO's position on 'Recomenda ao Governo que condene a aprovação pelo Afeganistão da Lei sobre Propagação da Virtude e Prevenção do Vício e o Apartheid de Géner' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127424"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 255/XVI/1.ª (PAN); 275/XVI/1.ª (IL); 286/XVI/1.ª (BE) e 296/XVI/1.ª (PS)"
+    "on": "Para que o Governo inste perante o Tribunal Penal Internacional que as medidas declaradas pelo regime Talibã contra as mulheres afegãs sejam consideradas “crime contra a humanidade”"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/275: CitizenGO's position on 'Para que o Governo inste perante o Tribunal Penal Internacional que as medidas declaradas pelo regime Talibã contra as mulheres afegãs sejam' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127425"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 255/XVI/1.ª (PAN); 275/XVI/1.ª (IL); 286/XVI/1.ª (BE) e 296/XVI/1.ª (PS)"
+    "on": "Recomenda ao Governo que denuncie junto do Tribunal Penal Internacional o silenciamento da voz das mulheres e raparigas afegãs"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/286: CitizenGO's position on 'Recomenda ao Governo que denuncie junto do Tribunal Penal Internacional o silenciamento da voz das mulheres e raparigas afegãs' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127426"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 255/XVI/1.ª (PAN); 275/XVI/1.ª (IL); 286/XVI/1.ª (BE) e 296/XVI/1.ª (PS)"
+    "on": "Recomenda ao Governo que denuncie ao Tribunal Penal Internacional como crime contra a humanidade o ataque aos direitos das mulheres no Afeganistão"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/296: CitizenGO's position on 'Recomenda ao Governo que denuncie ao Tribunal Penal Internacional como crime contra a humanidade o ataque aos direitos das mulheres no Afega' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127428"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 244/XVI/1.ª (CH); 312/XVI/1.ª (PSD); 359/XVI/1.ª (BE) e 369/XVI/1.ª (L)"
+    "on": "Recomenda ao Governo que tome todas as medidas para defender a democracia e o Estado de Direito na República Bolivariana da Venezuela"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, PSD 78, CH 50, IL 8, BE 5, L 4, CDS-PP 2, PAN 1. Contra: PCP 4 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/244: CitizenGO's position on 'Recomenda ao Governo que tome todas as medidas para defender a democracia e o Estado de Direito na República Bolivariana da Venezuela' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127429"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 244/XVI/1.ª (CH); 312/XVI/1.ª (PSD); 359/XVI/1.ª (BE) e 369/XVI/1.ª (L)"
+    "on": "Recomenda ao Governo que continue a empreender todos os esforços necessários para garantir a segurança da comunidade portuguesa residente na Venezuela, que continue a acompanhar de perto a situação po"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, PSD 78, CH 50, IL 8, BE 5, L 4, CDS-PP 2, PAN 1. Contra: PCP 4 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/312: CitizenGO's position on 'Recomenda ao Governo que continue a empreender todos os esforços necessários para garantir a segurança da comunidade portuguesa residente na' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127430"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 244/XVI/1.ª (CH); 312/XVI/1.ª (PSD); 359/XVI/1.ª (BE) e 369/XVI/1.ª (L)"
+    "on": "Pelo respeito da vontade do povo venezuelano e dos seus direitos, liberdades e garantias"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, PSD 78, CH 50, IL 8, BE 5, L 4, CDS-PP 2, PAN 1. Contra: PCP 4 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/359: CitizenGO's position on 'Pelo respeito da vontade do povo venezuelano e dos seus direitos, liberdades e garantias' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127431"
+    status: needs_reading
+    title: "Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas relativo aos Projetos de Resolução n.º 244/XVI/1.ª (CH); 312/XVI/1.ª (PSD); 359/XVI/1.ª (BE) e 369/XVI/1.ª (L)"
+    "on": "Em apoio à luta pela democracia e pela integridade eleitoral na Venezuela"
+    dated: "2024-10-31"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, PSD 78, CH 50, IL 8, BE 5, L 4, CDS-PP 2, PAN 1. Contra: PCP 4 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/369: CitizenGO's position on 'Em apoio à luta pela democracia e pela integridade eleitoral na Venezuela' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127829"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Procede à 3.ª Alteração à Lei n.º 16/2007, de 17 de abril alterando alguns dos requisitos para a realização da interrupção voluntária da gravidez não punível e densificando o regime de exercício do di"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1, 8]
+    watched: "XVI/J/264"
+    result: "Rejeitado"
+    lobbies: "A favor: PS 78, IL 8, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CH 50, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/J/264 (Third amendment to Lei 16/2007 (abortion law)): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/J/264 (Third amendment to Lei 16/2007 (abortion law)): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion), 8 (religious freedom). Bill direction on file for XVI/J/264 (a draft): passing it is AGAINST us -- Third amendment to Lei 16/2007 (abortion law); rejected 10 January 2025 in the abortion package. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127830"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Altera a Lei n.º 16/2007, de 17 de abril, sobre a exclusão de ilicitude nos casos de interrupção voluntária de gravidez"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1]
+    watched: "XVI/J/324"
+    result: "Rejeitado"
+    lobbies: "A favor: BE 5, L 4, PCP 4. Contra: PSD 78, CH 50, CDS-PP 2. Abstain: PS 78, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/J/324 (Amends Lei 16/2007 on abortion): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/J/324 (Amends Lei 16/2007 on abortion): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for XVI/J/324 (a draft): passing it is AGAINST us -- Amends Lei 16/2007 on abortion; rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127831"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Reforça os direitos das mulheres no acesso à interrupção voluntária da gravidez e à sua autodeterminação (Alteração ao Código Penal e segunda alteração à Lei n.º 16/2007, de 17 de abril)"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1]
+    watched: "XVI/J/403"
+    result: "Rejeitado"
+    lobbies: "A favor: PS 78, IL 8, BE 5, L 4, PCP 4. Contra: PSD 78, CH 50, CDS-PP 2. Abstain: PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/J/403 (Widens access to abortion): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/J/403 (Widens access to abortion): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for XVI/J/403 (a draft): passing it is AGAINST us -- Widens access to abortion; rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127832"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Reforça o apoio dado às mulheres que recorrem à consulta prévia de IVG e densifica direito de objeção de consciência dos profissionais de saúde, procedendo à alteração à Lei n.º 16/2007, de 17 de abri"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1, 8]
+    watched: "XVI/J/405"
+    result: "Rejeitado"
+    lobbies: "A favor: PS 78, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CH 50, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/J/405 (Abortion consultation and conscientious objection): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/J/405 (Abortion consultation and conscientious objection): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion), 8 (religious freedom). Bill direction on file for XVI/J/405 (a draft): passing it is AGAINST us -- Abortion consultation and conscientious objection; rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127833"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Altera a Lei 16/2007, de 17 de abril, densificando o acesso à informação relevante das grávidas para a formação de uma decisão livre, consciente e responsável e reforçando o regime do exercício do dir"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1, 8]
+    watched: "XVI/J/408"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 50, CDS-PP 2. Contra: PS 78, PSD 78, IL 8, BE 5, L 4, PCP 4, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: 2
+    why_yea: "Voted A favor on XVI/J/408 (Information for pregnant women before abortion (Lei 16/2007)): for passing it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Contra on XVI/J/408 (Information for pregnant women before abortion (Lei 16/2007)): against passing it, against CitizenGO's position."
+    reasoning: "Area 1 (abortion), 8 (religious freedom). Bill direction on file for XVI/J/408 (a draft): passing it is WITH us -- Information for pregnant women before abortion (Lei 16/2007); rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127835"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Pelo alargamento do prazo da interrupção voluntária da gravidez e aprofundamento da Lei n.º 16/2007, de 17 de abril"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1]
+    watched: "XVI/J/410"
+    result: "Rejeitado"
+    lobbies: "A favor: BE 5, L 4, PCP 4. Contra: PSD 78, CH 50, CDS-PP 2. Abstain: PS 78, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/J/410 (Extends the abortion time limit): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/J/410 (Extends the abortion time limit): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for XVI/J/410 (a draft): passing it is AGAINST us -- Extends the abortion time limit; rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127836"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Pela garantia de proteção à mulher grávida e ao nascituro em todas as fases e circunstâncias e o reforço da informação sobre redes de apoio e cuidados"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1]
+    watched: "XVI/J/412"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 50, CDS-PP 2. Contra: PS 78, PSD 78, IL 8, BE 5, L 4, PCP 4, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: 2
+    why_yea: "Voted A favor on XVI/J/412 (Protection of the pregnant woman and the unborn child): for passing it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Contra on XVI/J/412 (Protection of the pregnant woman and the unborn child): against passing it, against CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for XVI/J/412 (a draft): passing it is WITH us -- Protection of the pregnant woman and the unborn child; rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127837"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Cumprir o direito de acesso à Interrupção Voluntária da Gravidez (IVG)"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1]
+    watched: "XVI/R/513"
+    result: "Rejeitado"
+    lobbies: "A favor: PS 78, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CH 50, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/R/513 (Access to abortion (IVG)): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/R/513 (Access to abortion (IVG)): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for XVI/R/513 (a draft): passing it is AGAINST us -- Access to abortion (IVG); rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/127838"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Recomenda a contratação de médicos e demais profissionais de saúde, não objetores, necessários para garantir o direito de acesso à interrupção voluntária da gravidez"
+    dated: "2025-01-10"
+    chamber: "ar"
+    areas: [1]
+    watched: "XVI/R/514"
+    result: "Rejeitado"
+    lobbies: "A favor: BE 5, L 4, PCP 4, PAN 1. Contra: PS 78, PSD 78, CH 50, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted A favor on XVI/R/514 (Hiring non-objecting doctors to guarantee abortion access): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Contra on XVI/R/514 (Hiring non-objecting doctors to guarantee abortion access): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for XVI/R/514 (a draft): passing it is AGAINST us -- Hiring non-objecting doctors to guarantee abortion access; rejected 10 January 2025. This vote is a vote on the whole text or the motion itself, so A favor is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/128404"
+    status: needs_reading
+    title: "Votação na generalidade:"
+    "on": "Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e Desenvolvimento (CD) nos estabelecimentos dos ensinos básico e secundário"
+    dated: "2025-02-14"
+    chamber: "ar"
+    areas: [6]
+    watched: "XVI/J/345"
+    result: "Rejeitado"
+    lobbies: "A favor: CH 49, IL 8, CDS-PP 2, Ninsc 1. Contra: PS 78, PSD 78, BE 5, L 4, PCP 4, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/J/345: CitizenGO's position on 'Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e Desenvolvimento (CD) nos estabelecimentos' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/128406"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-22"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Votação na generalidade:"
+    "on": "Recomenda ao Governo que reveja o conteúdo da disciplina de Cidadania e Desenvolvimento e retire o seu conteúdo ideológico"
+    dated: "2025-02-14"
+    chamber: "ar"
+    areas: [6]
+    watched: "XVI/R/611"
+    result: "Aprovado"
+    lobbies: "A favor: PSD 78, CH 49, IL 8, CDS-PP 2, Ninsc 1. Contra: PS 78, BE 5, L 4, PCP 4, PAN 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    yea: 2
+    why_yea: "Voted A favor on XVI/R/611 (Remove ideological content from Cidadania e Desenvolvimento): for passing it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Contra on XVI/R/611 (Remove ideological content from Cidadania e Desenvolvimento): against passing it, against CitizenGO's position."
+    reasoning: "Area 6 (parental rights and education). Bill direction on file for XVI/R/611 (a draft): passing it is WITH us -- Remove ideological content from Cidadania e Desenvolvimento; approved on generality 14 February 2025. This vote is a vote on the whole text or the motion itself, so A favor is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/128658"
+    status: needs_reading
+    title: "Votação final global: Texto Final relativo ao Projeto de Resolução n.º 675/XVI/1.ª (PAN) apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas"
+    "on": "Pela valorização e dignificação dos trabalhadores dos Serviços Periféricos Externos do Ministério dos Negócios Estrangeiros"
+    dated: "2025-03-06"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, CH 49, IL 8, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/675: CitizenGO's position on 'Pela valorização e dignificação dos trabalhadores dos Serviços Periféricos Externos do Ministério dos Negócios Estrangeiros' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/128659"
+    status: needs_reading
+    title: "Votação final global: Texto Final relativo ao Projeto de Resolução n.º 678/XVI/1.ª (L) apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas"
+    "on": "Recomenda ao Governo que iguale as condições de pagamento de todos os trabalhadores consulares"
+    dated: "2025-03-06"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, CH 49, IL 8, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/678: CitizenGO's position on 'Recomenda ao Governo que iguale as condições de pagamento de todos os trabalhadores consulares' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/128660"
+    status: needs_reading
+    title: "Votação final global: Texto Final relativo ao Projeto de Resolução n.º 675/XVI/1.ª (PAN) apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas"
+    "on": "Recomenda ao Governo a expansão e reforço da Rede Consular Portuguesa"
+    dated: "2025-03-06"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, CH 49, IL 8, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/679: CitizenGO's position on 'Recomenda ao Governo a expansão e reforço da Rede Consular Portuguesa' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/128661"
+    status: needs_reading
+    title: "Votação final global: Texto Final relativo ao Projeto de Resolução n.º 675/XVI/1.ª (PAN) apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas"
+    "on": "Recomenda ao Governo a disponibilização de mais serviços através do Consulado Virtual"
+    dated: "2025-03-06"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, CH 49, IL 8, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/R/680: CitizenGO's position on 'Recomenda ao Governo a disponibilização de mais serviços através do Consulado Virtual' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/138792"
+    status: needs_reading
+    title: "Votação final global: Texto Final relativo ao Projeto de Lei n.º 521/XVI/1.ª (PAN), apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas"
+    "on": "Garante que a remuneração dos trabalhadores dos serviços Periféricos Externos do Ministério dos Negócios Estrangeiros é determinada em euros, alterando o Decreto-Lei n.º 47/2013, de 5 de abril"
+    dated: "2025-03-14"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, CH 49, IL 8, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/J/521: CitizenGO's position on 'Garante que a remuneração dos trabalhadores dos serviços Periféricos Externos do Ministério dos Negócios Estrangeiros é determinada em euros' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  - key: "XVI/138798"
+    status: needs_reading
+    title: "Votação final global: Texto Final relativo ao Projeto de Lei n.º 533/XVI/1.ª (PS), apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas"
+    "on": "Consagra o acesso ao passaporte especial para os funcionários consulares em funções no estrangeiro, alterando o Decreto-Lei n.º 83/2000, de 11 de Maio"
+    dated: "2025-03-14"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 78, CH 49, IL 8, BE 5, L 4, PCP 4, PAN 1. Contra: PSD 78, CDS-PP 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/J/533: CitizenGO's position on 'Consagra o acesso ao passaporte especial para os funcionários consulares em funções no estrangeiro, alterando o Decreto-Lei n.º 83/2000, de ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"

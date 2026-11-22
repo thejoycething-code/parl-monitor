@@ -1,6 +1,6 @@
 # Brazil 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-08, by rules, no AI call. **This list confirms nothing.** It ranks the 35 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 24 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-22, by rules, no AI call. **This list confirms nothing.** It ranks the 37 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 26 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -241,12 +241,13 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (6 waiting): #1 `camara-2482078-57` 2025-11-05, 95 pts; #8 `camara-2553457-17` 2025-11-05, 36 pts; #20 `camara-2482078-49` 2025-11-05, 25 pts
+- **abortion** (7 waiting): #1 `camara-2482078-57` 2025-11-05, 95 pts; #8 `camara-2553457-17` 2025-11-05, 36 pts; #20 `camara-2482078-49` 2025-11-05, 25 pts
+- **sex-based rights** (1 waiting): #24 `camara-2208720-68` 2019-10-15, 23 pts
 - **parental rights and education** (12 waiting): #5 `camara-534328-180` 2022-05-19, 40 pts; #6 `camara-534328-197` 2022-05-19, 39 pts; #9 `camara-534328-184` 2022-05-19, 33 pts
 - **free speech and civil liberties** (4 waiting): #2 `camara-2310837-8` 2023-04-25, 48 pts; #3 `senado-6147` 2020-06-30, 46 pts; #4 `senado-6148` 2020-06-30, 46 pts
-- **religious freedom** (4 waiting): #18 `camara-2351506-95` 2026-05-28, 27 pts; #30 `camara-2351506-102` 2026-05-28, 0 pts; #34 `camara-2351506-34` 2023-09-19, -17 pts
-- **marriage and family** (4 waiting): #22 `camara-346155-112` 2023-10-10, 25 pts; #27 `senado-4758` 2010-07-07, 12 pts; #28 `camara-597005-101` 2015-09-24, 8 pts
-- **prostitution and trafficking** (1 waiting): #33 `senado-5692` 2017-04-19, -10 pts
+- **religious freedom** (4 waiting): #18 `camara-2351506-95` 2026-05-28, 27 pts; #32 `camara-2351506-102` 2026-05-28, 0 pts; #36 `camara-2351506-34` 2023-09-19, -17 pts
+- **marriage and family** (4 waiting): #22 `camara-346155-112` 2023-10-10, 25 pts; #29 `senado-4758` 2010-07-07, 12 pts; #30 `camara-597005-101` 2015-09-24, 8 pts
+- **prostitution and trafficking** (1 waiting): #35 `senado-5692` 2017-04-19, -10 pts
 - **gambling and betting** (4 waiting): #16 `camara-2374400-58` 2023-09-13, 31 pts; #19 `senado-6797` 2023-12-12, 27 pts; #23 `camara-15460-176` 2022-02-24, 23 pts
 
 ## How the points work

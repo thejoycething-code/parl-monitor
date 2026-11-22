@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ch_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 35 need reading, 69 confirmed (14 automatically). 46 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 0 procedural (evidence only), 82 need reading, 69 confirmed (14 automatically). 65 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Needs reading (no box: write the values first)
 
@@ -50,16 +50,26 @@ Counts: 0 proposed, 0 procedural (evidence only), 35 need reading, 69 confirmed 
   - Meaning: **Ja** = for the committee majority's proposal (Eintreten) on the text “Bei häuslicher Gewalt die Härtefallpraxis nach Artikel 50 AIG garantieren”; **Nein** = for the committee minority's proposal (Nichteintreten). _(by rule, from the vote's wording and the bill)_
 - `nr-31475` 2023-12-06 Gilt auch für: 21.514, 21.515, 21.516, 21.522, 21.527 [other]: The kind of vote could not be read from its wording ('Gilt auch für: 21.514, 21.515, 21.516, 21.522, 21.527'): read the question put, then write yea/nay.
   - Meaning: **Ja** = for the committee majority's proposal (Der Initiative Folge geben) on the text “Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden”; **Nein** = for the committee minority's proposal (Der Initiative keine Folge geben). _(by rule, from the vote's wording and the bill)_
+- `sr-6075` 2023-09-27 Abstimmung über die Motion [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 23.3950: CitizenGO's position on 'Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von Schlepperwesen 
+  - Meaning: **Ja** = for the motion's author's proposal (to accept) on the text “Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von…”; **Nein** = for the Federal Council's proposal (to reject). _(by rule, from the vote's wording and the bill)_
 - `nr-28996` 2022-06-16 Antrag der Mehrheit (keine Folge geben) [other]: The kind of vote could not be read from its wording ('Antrag der Mehrheit (keine Folge geben)'): read the question put, then write yea/nay.
   - Meaning: **Ja** = for the committee majority's proposal (keine Folge geben) on the text “Entschädigung für Opfer von Menschenhandel (Art. 182 StGB)”; **Nein** = for the committee minority's proposal (Folge geben). _(by rule, from the vote's wording and the bill)_
 - `nr-28987` 2022-06-16 Antrag der Mehrheit und des Bundesrates (Anahme der Motion) [other]: The kind of vote could not be read from its wording ('Antrag der Mehrheit und des Bundesrates (Anahme der Motion)'): read the question put, then write yea/nay.
   - Meaning: **Ja** = for the committee majority's and the Federal Council's proposal (Anahme der Motion) on the text “Präventionskampagnen gegen Gewalt”; **Nein** = for the committee minority's proposal (to reject). _(by rule, from the vote's wording and the bill)_
+- `sr-4146` 2020-12-18 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.468: CitizenGO's position on 'Ehe für alle' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+  - Meaning: **Ja** = for adopting the text “Ehe für alle”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
 - `nr-25923` 2020-12-18 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.468: CitizenGO's position on 'Ehe für alle' needs a human reading. Add a `bill_directions` line or write yea/nay here.
   - Meaning: **Ja** = for adopting the text “Ehe für alle”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
 - `nr-25709` 2020-12-09 Art. 252 Abs. 2 (gilt auch für Gliederungstitel vor Art. 255, Art. 255 Randtitel, Art. 255a, Art. 256 Randtite [amendment]: An amendment, an article or one point ('Art. 252 Abs. 2 (gilt auch für Gliederungstitel vor Art. 255, Art. 255 Randtitel, Art. 255a, Art. 256 Randtitel und Art.'): which side is ours depends on its text, which the store 
   - Meaning: **Ja** = for the committee majority's proposal (as the Council of States decided) on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (biffer). _(by rule, from the vote's wording and the bill)_
 - `nr-25708` 2020-12-09 Art. 252 Abs. 2 (gilt auch für Art. 255 Randtitel I, Art. 255a, Art. 256 Randtitel und Art. 24 Abs. 3 FMedG) [amendment]: An amendment, an article or one point ('Art. 252 Abs. 2 (gilt auch für Art. 255 Randtitel I, Art. 255a, Art. 256 Randtitel und Art. 24 Abs. 3 FMedG)'): which side is ours depends on its text, which the store does not hol
   - Meaning: **Ja** = for the committee majority's proposal (as the Council of States decided) on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (I Vogt). _(by rule, from the vote's wording and the bill)_
+- `sr-3992` 2020-12-01 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.468: CitizenGO's position on 'Ehe für alle' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+  - Meaning: **Ja** = for adopting the text “Ehe für alle”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `sr-3635` 2020-06-19 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
+  - Meaning: **Ja** = for adopting the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `sr-3634` 2020-06-19 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
+  - Meaning: **Ja** = for adopting the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
 - `nr-24487` 2020-06-19 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
   - Meaning: **Ja** = for adopting the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
 - `nr-24486` 2020-06-19 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
@@ -84,6 +94,89 @@ Counts: 0 proposed, 0 procedural (evidence only), 35 need reading, 69 confirmed 
   - Meaning: **Ja** = for the committee majority's proposal on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (biffer). _(by rule, from the vote's wording and the bill)_
 - `nr-23557` 2019-12-12 Entrer en matière [other]: The kind of vote could not be read from its wording ('Entrer en matière'): read the question put, then write yea/nay.
   - Meaning: **Ja** = for the committee majority's proposal (ne pas entrer en matière) on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (entrer en matière). _(by rule, from the vote's wording and the bill)_
+- `sr-3173` 2019-09-26 Vote sur l'ensemble [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19.023: CitizenGO's position on 'Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag' needs a human reading. Add a `
+  - Meaning: **Ja** = for “Adopter l'arrêté fédérale” on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag” (the Council's own words); **Nein** = for “Rejet”. _(by rule, from the vote's wording and the bill)_
+- `nr-21367` 2018-09-25 Art. 261bis (le vote vaut également pour l'art. 171c Code pénal militaire) [amendment]: An amendment, an article or one point ('Art. 261bis (le vote vaut également pour l'art. 171c Code pénal militaire)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (selon projet de la commission) on the text “Kampf gegen die Diskriminierung aufgrund der sexuellen Orientierung”; **Nein** = for the committee minority's proposal (selon CF). _(by rule, from the vote's wording and the bill)_
+- `sr-916` 2015-06-19 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_dire
+  - Meaning: **Ja** = for “Adopter l'arrêté fédérale” on the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative” (the Council's own words); **Nein** = for “Rejet”. _(by rule, from the vote's wording and the bill)_
+- `nr-15942` 2015-06-19 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_dire
+  - Meaning: **Ja** = for adopting the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
+- `nr-15791` 2015-06-11 Proposition de la Conférence de conciliation [other]: The kind of vote could not be read from its wording ('Proposition de la Conférence de conciliation'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for “Adopter la proposition de la Conférence de conciliation (recommandation de…” on the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative” (the Council's own words); **Nein** = for “Rejeter la proposition de la Conférence de conciliation (classement de l'arrêté…”. _(by rule, from the vote's wording and the bill)_
+- `sr-723` 2015-03-18 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_dire
+  - Meaning: **Ja** = for “Adopter l'arrêté fédérale” on the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative” (the Council's own words); **Nein** = for “Rejet”. _(by rule, from the vote's wording and the bill)_
+- `sr-721` 2015-03-18 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_dire
+  - Meaning: **Ja** = for “Adopter l'arrêté fédérale” on the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative” (the Council's own words); **Nein** = for “Rejet”. _(by rule, from the vote's wording and the bill)_
+- `nr-15383` 2015-03-18 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_dire
+  - Meaning: **Ja** = for adopting the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
+- `sr-645` 2015-03-04 Vote sur l'ensemble [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.085: CitizenGO's position on 'Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative' needs a human reading. Add a `bill_dire
+  - Meaning: **Ja** = for “Adopter l'arrêté fédérale” on the text “Für Ehe und Familie - gegen die Heiratsstrafe. Volksinitiative” (the Council's own words); **Nein** = for “Rejet”. _(by rule, from the vote's wording and the bill)_
+- `sr-618` 2014-12-12 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for “Adopter la loi fédérale” on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…” (the Council's own words); **Nein** = for “Rejet”. _(by rule, from the vote's wording and the bill)_
+- `sr-617` 2014-12-12 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for “Adopter l'arrêté fédérale” on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…” (the Council's own words); **Nein** = for “Rejet”. _(by rule, from the vote's wording and the bill)_
+- `nr-15051` 2014-12-12 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for adopting the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
+- `nr-15050` 2014-12-12 Vote final [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for adopting the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for rejecting the bill. _(by rule, from the vote's wording and the bill)_
+- `nr-14056` 2014-06-03 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for agreeing to the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-14055` 2014-06-03 Art. 17 Abs. 1 [amendment]: An amendment, an article or one point ('Art. 17 Abs. 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for the committee minority's proposal (Graf Maya). _(by rule, from the vote's wording and the bill)_
+- `nr-14054` 2014-06-03 Art. 17 Abs. 1 Bst. b [amendment]: An amendment, an article or one point ('Art. 17 Abs. 1 Bst. b'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (Graf Maya) on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for the committee majority's proposal (Graf Maya). _(by rule, from the vote's wording and the bill)_
+- `nr-14053` 2014-06-03 Art. 5a Abs. 1 und 3 (sowie für die in Klammern aufgeführten Bestimmungen) [amendment]: An amendment, an article or one point ('Art. 5a Abs. 1 und 3 (sowie für die in Klammern aufgeführten Bestimmungen)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for the committee minority's proposal (Graf Maya). _(by rule, from the vote's wording and the bill)_
+- `nr-14052` 2014-06-03 Art. 5a Abs. 3 (sowie für die in Klammern aufgeführten Bestimmungen) [amendment]: An amendment, an article or one point ('Art. 5a Abs. 3 (sowie für die in Klammern aufgeführten Bestimmungen)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for “Antrag der Mehrheit” on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…” (the Council's own words); **Nein** = for “Einzelantrag Mahrer”. _(by rule, from the vote's wording and the bill)_
+- `nr-14051` 2014-06-03 Art. 3 Abs. 4 und Art. 37 Bst. b [amendment]: An amendment, an article or one point ('Art. 3 Abs. 4 und Art. 37 Bst. b'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for “Antrag der Kommission” on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…” (the Council's own words); **Nein** = for “Einzelantrag Munz”. _(by rule, from the vote's wording and the bill)_
+- `nr-14050` 2014-06-03 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for agreeing to the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-14049` 2014-06-03 Art. 119 Abs. 2 Bst. c (gilt auch für Art. 5 Bst. c, Art. 5a bis, Art. 14a Abs. 2 Bst. a und Art. 33 des Fortp [amendment]: An amendment, an article or one point ('Art. 119 Abs. 2 Bst. c (gilt auch für Art. 5 Bst. c, Art. 5a bis, Art. 14a Abs. 2 Bst. a und Art. 33 des Fortpflanzungsm'): which side is ours depends on its text, which the store 
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for the committee minority's proposal (Lohr). _(by rule, from the vote's wording and the bill)_
+- `sr-75` 2014-03-11 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for adopting the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `sr-70` 2014-03-11 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 13.051: CitizenGO's position on 'Präimplantationsdiagnostik. Änderung der Bundesverfassung und des Fortpflanzungsmedizingesetzes' needs 
+  - Meaning: **Ja** = for adopting the text “Präimplantationsdiagnostik. Änderung der Bundesverfassung und des…”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-13322` 2013-09-27 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 12.052: CitizenGO's position on 'Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch Streichung der Koste
+  - Meaning: **Ja** = for “Anahme der Vorlage (Empfehlung auf Ablehnung der Volksinitiative)” on the text “Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch…” (the Council's own words); **Nein** = for “Ablehnung der Vorlage”. _(by rule, from the vote's wording and the bill)_
+- `nr-12594` 2013-04-17 Art. 2 [amendment]: An amendment, an article or one point ('Art. 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (to reject) on the text “Abtreibungsfinanzierung ist Privatsache - Entlastung der Krankenversicherung durch…”; **Nein** = for the committee minority's proposal (to accept). _(by rule, from the vote's wording and the bill)_
+- `nr-11425` 2012-06-15 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 11.018: CitizenGO's position on 'Massnahmen gegen Zwangsheiraten. Bundesgesetz' needs a human reading. Add a `bill_directions` line or w
+  - Meaning: **Ja** = to pass the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz” as a whole; **Nein** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `nr-11418` 2012-06-15 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 07.419: CitizenGO's position on 'Verfassungsbasis für eine umfassende Familienpolitik' needs a human reading. Add a `bill_directions` li
+  - Meaning: **Ja** = to pass the text “Verfassungsbasis für eine umfassende Familienpolitik” as a whole; **Nein** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `nr-10778` 2012-03-07 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 07.419: CitizenGO's position on 'Verfassungsbasis für eine umfassende Familienpolitik' needs a human reading. Add a `bill_directions` li
+  - Meaning: **Ja** = for adopting the text “Verfassungsbasis für eine umfassende Familienpolitik”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-10777` 2012-03-07 Art. 115a Abs. 4 [amendment]: An amendment, an article or one point ('Art. 115a Abs. 4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Verfassungsbasis für eine umfassende Familienpolitik”; **Nein** = for the committee minority's proposal (Fehr Jacqueline). _(by rule, from the vote's wording and the bill)_
+- `nr-10776` 2012-03-07 Art. 115a Abs. 2bis [amendment]: An amendment, an article or one point ('Art. 115a Abs. 2bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for adopting the text “Verfassungsbasis für eine umfassende Familienpolitik”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-10775` 2012-03-07 Eintreten [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 07.419: CitizenGO's position on 'Verfassungsbasis für eine umfassende Familienpolitik' needs a human reading. Add a `bill_directions` li
+  - Meaning: **Ja** = for the committee majority's proposal (eintreten) on the text “Verfassungsbasis für eine umfassende Familienpolitik”; **Nein** = for the committee minority's proposal (nicht eintreten). _(by rule, from the vote's wording and the bill)_
+- `nr-10632` 2012-02-28 Zivilgesetzbuch Art. 105 [amendment]: An amendment, an article or one point ('Zivilgesetzbuch Art. 105'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz”; **Nein** = for the committee minority's proposal (Geissbühler). _(by rule, from the vote's wording and the bill)_
+- `nr-10624` 2012-02-28 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 11.018: CitizenGO's position on 'Massnahmen gegen Zwangsheiraten. Bundesgesetz' needs a human reading. Add a `bill_directions` line or w
+  - Meaning: **Ja** = for adopting the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-10623` 2012-02-28 Strafgesetzbuch Art. 181a [amendment]: An amendment, an article or one point ('Strafgesetzbuch Art. 181a'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz”; **Nein** = for the committee minority's proposal (Lustenberger). _(by rule, from the vote's wording and the bill)_
+- `nr-10622` 2012-02-28 Bundesgesetz über das internationale Privatrecht Art. 45a Abs. 5 [amendment]: An amendment, an article or one point ('Bundesgesetz über das internationale Privatrecht Art. 45a Abs. 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz”; **Nein** = for the committee minority's proposal (Geissbühler). _(by rule, from the vote's wording and the bill)_
+- `nr-10619` 2012-02-28 Ausländergesetz Art. 61 Abs. 3 [amendment]: An amendment, an article or one point ('Ausländergesetz Art. 61 Abs. 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz”; **Nein** = for the committee minority's proposal (Tschümperlin). _(by rule, from the vote's wording and the bill)_
+- `nr-10618` 2012-02-28 Ausländergesetz Art. 45a (gilt auch für Art. 50 abs. 2 und 85 abs. 8 Ausländergesetz, sowie Art. 51 Abs. 1bis  [amendment]: An amendment, an article or one point ('Ausländergesetz Art. 45a (gilt auch für Art. 50 abs. 2 und 85 abs. 8 Ausländergesetz, sowie Art. 51 Abs. 1bis und Art. 7'): which side is ours depends on its text, which the store 
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz”; **Nein** = for the committee minority's proposal (Streiff). _(by rule, from the vote's wording and the bill)_
+- `nr-10617` 2012-02-28 Ausländergesetz Art. 45 [amendment]: An amendment, an article or one point ('Ausländergesetz Art. 45'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Massnahmen gegen Zwangsheiraten. Bundesgesetz”; **Nein** = for the committee minority's proposal (Geissbühler). _(by rule, from the vote's wording and the bill)_
+- `nr-10551` 2011-12-23 Schlussabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10.097: CitizenGO's position on 'Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeug
+  - Meaning: **Ja** = to pass the text “Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den…” as a whole; **Nein** = against passing it. _(by rule, from the vote's wording and the bill)_
+- `nr-10413` 2011-12-15 Eintreten [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10.097: CitizenGO's position on 'Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeug
+  - Meaning: **Ja** = for the committee majority's proposal (= eintreten) on the text “Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den…”; **Nein** = for the committee minority's proposal (= nicht eintreten). _(by rule, from the vote's wording and the bill)_
+- `nr-10412` 2011-12-15 Gesamtabstimmung [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 10.097: CitizenGO's position on 'Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den ausserprozessualen Zeug
+  - Meaning: **Ja** = for agreeing to the text “Übereinkommen über die Bekämpfung des Menschenhandels und Bundesgesetz über den…”; **Nein** = for rejecting it. _(by rule, from the vote's wording and the bill)_
+- `nr-4216` 2008-03-20 (no wording stored) [other]: The kind of vote could not be read from its wording (''): read the question put, then write yea/nay.
 
 ## Confirmed
 
@@ -460,8 +553,16 @@ Counts: 0 proposed, 0 procedural (evidence only), 35 need reading, 69 confirmed 
 - `nr-32801` 2024-06-10 Eintreten
 - `nr-32537` 2024-05-27 Buchstabe c
 - `nr-32536` 2024-05-27 Buchstabe a
+- `sr-6131` 2023-09-29 Schlussabstimmung
+- `nr-31413` 2023-09-29 Schlussabstimmung
+- `nr-31028` 2023-09-13 Gesamtabstimmung
+- `nr-31027` 2023-09-13 Art. 9 Abs. 1
+- `sr-5862` 2023-06-08 Gesamtabstimmung
+- `sr-4717` 2021-10-01 Schlussabstimmung
+- `sr-4716` 2021-10-01 Schlussabstimmung
 - `nr-27606` 2021-10-01 Schlussabstimmung
 - `nr-27605` 2021-10-01 Schlussabstimmung
+- `sr-4615` 2021-09-20 Gesamtabstimmung
 - `nr-26640` 2021-05-05 Art. 2
 - `nr-26635` 2021-05-05 Gesamtabstimmung
 - `nr-26633` 2021-05-05 Art. 18 Abs. 1 Bst. d
@@ -480,6 +581,17 @@ Counts: 0 proposed, 0 procedural (evidence only), 35 need reading, 69 confirmed 
 - `nr-24491` 2020-06-19 Vote final
 - `nr-23544` 2019-12-10 Vote sur l'ensemble
 - `nr-23541` 2019-12-10 Art. 1
+- `sr-913` 2015-06-19 Vote final
+- `nr-15939` 2015-06-19 Vote final
+- `nr-15165` 2015-03-05 Vote sur l'ensemble
+- `nr-15164` 2015-03-05 Art. 69, al. 3
+- `nr-15163` 2015-03-05 Art. 56, al. 4
+- `nr-15162` 2015-03-05 Art. 10, al. 1bis et 6
+- `nr-15161` 2015-03-05 Art. 8 (vaut également pour 'art. 5, al. 1, l'art. 8a, l'art. 61, al. 2. let. a deuxième partie et l'art. 69, 
+- `nr-9052` 2011-03-18 Vote final
+- `nr-8611` 2010-12-14 Vote sur l'ensemble
+- `nr-6340` 2009-06-12 Vote final
+- `nr-5468` 2009-03-03 Vote sur l'ensemble
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

@@ -12,15 +12,7 @@ _Assembleia da República. Edition 9, covering 15 November 2026 to 21 November 2
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Thu 3 Dec | ASSEMBLEIA DA REPÚBLICA | [Projeto de Lei n.º 804/XVII/2.ª (PSD): Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://agenda.parlamento.pt/), Plenário Reunião n.º 25 | marriage and family |
-
-## Key questions
-
-*The most important questions on our issues from the last three weeks, several from one member on one day as one row. Titles are the source's own.*
-
-| Date | Where | Question | Asked / why it matters |
-|---|---|---|---|
-| Thu 15 Oct | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/203](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231833), Fabian Figueiredo (BE): *Duas jurisdições, uma criança: articulação entre o processo penal e a regulação das responsabilidades parentais quando um progenitor é arguido ou acusado de* | Fabian Figueiredo (BE) asked the Minister of Justice how criminal proceedings and the regulation of parental responsibilities are coordinated when a parent is a defendant or accused, and no answer is recorded. It bears on parental responsibility in cases involving a child. |
+| Thu 3 Dec | ASSEMBLEIA DA REPÚBLICA | [Projeto de Lei n.º 804/XVII/2.ª (PSD): Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco](https://agenda.parlamento.pt/), Plenário Reunião n.º 25. *On 3 December the plenary debates Bill 804/XVII/2.ª from the PSD, which strengthens protection for lawyers in matters of parenthood, serious illness and high-risk pregnancy, a matter bearing on family life.* | marriage and family |
 
 ## Petitions
 
@@ -94,14 +86,11 @@ _Assembleia da República. Edition 9, covering 15 November 2026 to 21 November 2
 | XVII/R/557 | - | none set | prostitution and trafficking | National plan to help women leave prostitution. | no change |
 | XVII/R/897 | - | none set | surrogacy and embryology | IL resolution calling on the Government to regulate surrogacy (gestacao de substituicao) under the existing law. | no change |
 
-> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **2 item(s) on our ground**: 1 new item, 1 question; none watched.
-
-Leading:
-- Question: *Duas jurisdições, uma criança: articulação entre o processo penal e a regulação das responsabilidades parentais quando…* (parental rights and education, free speech and civil liberties, prostitution and trafficking)
 
 ### New on our ground
 
@@ -115,6 +104,7 @@ Leading:
 - **Question** · XVII/2/P/203 · 15 Oct · parental rights and education, free speech and civil liberties, prostitution and trafficking · tier 1
   *Duas jurisdições, uma criança: articulação entre o processo penal e a regulação das responsabilidades parentais quando um progenitor é arguido ou acusado de crimes sexuais contra crianças*
   Written question from Fabian Figueiredo (BE) to Ministra da Justiça; answered 16 Nov.
+  _Judge 1/3: Background only: a child-protection question on custody when a parent is charged, answered 16 November. Read the answer for any new custody commitment._
   Answered on 16 Nov by Ministra da Justiça: “Os dados estatísticos sobre processos tutelares cíveis, recolhidos a partir da aplicação de tramitação processual dos tribunais judiciais de 1.º instância não permitem identificar especificamente as regulações urgentes das...”
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231833)
 
@@ -128,6 +118,7 @@ None of the 45 watched item(s) moved in this edition's period.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Apreciação parlamentar requests on decree-laws (mirrored): read 2026-11-21, 17 in the window, 0 on our ground; Diário da República portarias and regulations; draft decrees on ConsultaLEX (mirrored from gov docs): read 2026-11-21, 3 in the window, 3 on our ground.
 - Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 21 November 2026.
 - Initiatives, votes and deputies come from the Assembleia's open data (Iniciativas and InformacaoBase, XVII legislature).
 - Constitutional court: the Tribunal Constitucional's acórdãos of the Plenário and the Secções, read slowly (it rate-limits), on their opening and dispositivo.

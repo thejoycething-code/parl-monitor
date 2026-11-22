@@ -48,7 +48,7 @@ _Národná rada Slovenskej republiky. Edition 9, covering 16 November 2026 to 17
 **A quiet week.** Nothing on our ground in the Národná rada Slovenskej republiky between 16 November 2026 and 17 November 2026.
 
 - Watchlist: 1 item(s), none moved.
-- Store last read 17 November 2026.
+- Store last read 22 November 2026.
 - Left out by the noise filters: nothing.
 - Week ahead (the Národná rada's open data, Meetings and MeetingProgram): read 17 November 2026, 219 point(s), 19 on our ground or watched; the agenda reaches 17 November 2026. The 61. schôdza last sat on 2026-11-11; the open data does not say whether it has closed, so only its points not yet voted are listed; the 64. schôdza last sat on 2026-11-16; the open data does not say whether it has closed, so only its points not yet voted are listed.
 
