@@ -1838,7 +1838,11 @@ over Screen Sharing:
     cd ~/runner/parl-monitor && python3 tools/iterable_export.py --sign-in
 
 He types his password or lets Proton Pass fill it, does any second factor, and
-closes the window. No code here reads, stores or types a password. When
+when Iterable shows, presses Enter in Terminal (leaving the window open): the
+tool saves the session to `~/runner/iterable-profile/session.json` (mode 600)
+and closes the window. Iterable's app session is a browser-session cookie that
+Chrome drops on close, so every run loads that file and saves it again after
+opening the list. No code here reads, stores or types a password. When
 Iterable signs the profile out, the job changes nothing and DMs him to run the
 same command again. `python3 tools/iterable_export.py --check` says whether the
 sign-in still holds.

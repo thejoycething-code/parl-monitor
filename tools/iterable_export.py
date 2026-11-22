@@ -12,7 +12,11 @@ drives Iterable's own export in Chrome, the way he does by hand.
 SIGN-IN: a Chrome profile of its own (PROFILE, ~/runner/iterable-profile), used
 for nothing else. Chris signs in there himself with --sign-in (his password,
 or Proton Pass filling it, and any second factor); this code never sees,
-stores or types a password. Chrome keeps the session in that profile. When
+stores or types a password. Iterable's app session is a browser-session
+cookie, which Chrome drops when the window closes (measured 22 November 2026:
+only auth.eu.iterable.com cookies survived), so --sign-in waits until Chris
+is inside Iterable and saves the session itself to STATE (readable by this
+user only); each run loads it before opening the list. When
 Iterable signs it out, the run changes nothing, DMs Chris to sign in again,
 and exits 3 (a gap).
 
@@ -38,6 +42,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime
+import json
 import os
 import shutil
 import sys
@@ -51,6 +56,7 @@ import pressure_map as pm  # noqa: E402
 
 APP = "https://app.eu.iterable.com"
 PROFILE = os.path.expanduser(os.environ.get("ITERABLE_PROFILE", "~/runner/iterable-profile"))
+STATE = os.path.join(PROFILE, "session.json")          # the signed-in session, owner-only (0600)
 FIELDS = ("email", "geolocations")
 GUARD = 0.20
 FLOOR = 100000
@@ -98,20 +104,60 @@ def _browser(p, headless):
                                                 accept_downloads=True, viewport={"width": 1400, "height": 1000})
 
 
-def sign_in():
-    """Open Iterable in the job's own profile for Chris to sign in; wait for the window to close."""
+def save_state(ctx, path=STATE):
+    """The session's cookies and storage, readable by this user only."""
+    fd = os.open(path + ".tmp", os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    os.close(fd)
+    ctx.storage_state(path=path + ".tmp")
+    os.chmod(path + ".tmp", 0o600)
+    os.replace(path + ".tmp", path)
+
+
+def load_state(ctx, path=STATE):
+    """Put the saved session's cookies back (a session cookie does not survive Chrome closing)."""
+    if not os.path.exists(path):
+        return False
+    with open(path, encoding="utf-8") as fh:
+        cookies = (json.load(fh) or {}).get("cookies") or []
+    if cookies:
+        ctx.add_cookies(cookies)
+    return bool(cookies)
+
+
+def inside(ctx):
+    """The first open page that is inside the Iterable app, or None (Iterable may open a new tab)."""
+    for pg in ctx.pages:
+        try:
+            if not signed_out(pg.url):
+                return pg
+        except Exception:                                    # noqa: BLE001 (a tab closing as we look)
+            continue
+    return None
+
+
+def sign_in(ask=input):
+    """Open Iterable in the job's own profile for Chris to sign in; save the session when he says he is in."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         ctx = _browser(p, headless=False)
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        page.goto(APP + "/segmentation", timeout=TIMEOUT_MS)
-        print("Sign in to Iterable in the Chrome window (CitizenGO Production), then close the window.")
         try:
-            page.wait_for_event("close", timeout=0)
-        except Exception:                                    # noqa: BLE001 (window closed another way)
-            pass
-        ctx.close()
-    return 0
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto(APP + "/segmentation", timeout=TIMEOUT_MS)
+            for _ in range(3):
+                ask("Sign in to Iterable in the Chrome window (CitizenGO Production). When you can see Iterable, "
+                    "press Enter here (leave the window open). ")
+                pg = inside(ctx)
+                if pg:
+                    pg.wait_for_timeout(2000)                # let the app finish setting its cookies
+                    save_state(ctx)
+                    print("Signed in: session saved. The weekly export can run. The window closes now.")
+                    return 0
+                print("Not inside Iterable yet (the window shows {0}). Finish signing in, then press Enter.".format(
+                    ", ".join(pg.url.split("?")[0] for pg in ctx.pages) or "no page"))
+            print("Nothing saved. Run --sign-in again.")
+            return 3
+        finally:
+            ctx.close()
 
 
 def _list_id():
@@ -145,11 +191,14 @@ def export(folder, list_id, headless=True, check_only=False):
     with sync_playwright() as p:
         ctx = _browser(p, headless)
         try:
+            load_state(ctx)
             page = ctx.pages[0] if ctx.pages else ctx.new_page()
             page.goto("{0}/segmentation?emailListId={1}".format(APP, list_id), timeout=TIMEOUT_MS)
-            page.wait_for_load_state("networkidle", timeout=TIMEOUT_MS)
+            page.wait_for_load_state("load", timeout=TIMEOUT_MS)   # never "networkidle": the app keeps polling
+            page.wait_for_timeout(5000)                      # a signed-out session redirects to auth here
             if signed_out(page.url):
                 raise SignedOut(page.url.split("?")[0])
+            save_state(ctx)                                  # in: keep the session as Iterable renews it
             save_as = page.get_by_role("button", name="Save as")
             save_as.wait_for(timeout=TIMEOUT_MS)
             if check_only:
@@ -161,6 +210,7 @@ def export(folder, list_id, headless=True, check_only=False):
                 dialog.get_by_role("button", name="Export").click()
             path = os.path.join(folder, "export.csv")
             dl.value.save_as(path)
+            save_state(ctx)                                  # keep the session as Iterable last renewed it
             return path
         finally:
             ctx.close()

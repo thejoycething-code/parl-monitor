@@ -1,5 +1,6 @@
 """The weekly Iterable export (tools/iterable_export.py): no browser here, the
 export and the postcode lookup are stood in for."""
+import json
 import os
 import sys
 import tempfile
@@ -77,6 +78,26 @@ class IterableExportTests(unittest.TestCase):
         self.assertFalse(os.path.exists(self.out))
         self.assertFalse(os.path.exists(folders[0]))
         self.assertIn("--sign-in", self.sent[0])
+
+    def test_the_session_is_saved_owner_only_and_put_back(self):
+        path = os.path.join(tempfile.mkdtemp(), "session.json")
+
+        class Ctx:
+            added = []
+
+            def storage_state(self, path):
+                with open(path, "w") as fh:
+                    json.dump({"cookies": [{"name": "s", "value": "v", "domain": "app.eu.iterable.com",
+                                            "path": "/"}], "origins": []}, fh)
+
+            def add_cookies(self, cookies):
+                self.added += cookies
+        ie.save_state(Ctx(), path)
+        self.assertEqual(os.stat(path).st_mode & 0o777, 0o600)
+        ctx = Ctx()
+        self.assertTrue(ie.load_state(ctx, path))
+        self.assertEqual(ctx.added[0]["domain"], "app.eu.iterable.com")
+        self.assertFalse(ie.load_state(Ctx(), path + ".missing"))
 
     def test_no_password_is_ever_handled(self):
         src = open(os.path.join(ROOT, "tools", "iterable_export.py"), encoding="utf-8").read().lower()
