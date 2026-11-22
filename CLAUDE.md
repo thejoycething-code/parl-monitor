@@ -69,6 +69,11 @@ what ran where, what failed, what is overdue, and GitHub's minutes.
   same way; `ops/launchd/*.plist` hold their times.
 - Local manual runs still work: run_weekly.py / run_monday.py with
   config/secrets.yaml (gitignored; template in secrets.yaml.example).
+  On Chris's laptop that file is generated from Proton Pass: the secrets sit
+  in the CitizenGO vault, config/secrets.yaml.tpl holds `{{ pass://... }}`
+  references, and `tools/secrets_from_pass.sh` writes the file (`--check`
+  reports drift). Rotate a key in Pass, then rerun it; never hand-edit the
+  generated file. The Mini's secrets.yaml and ~/runner/env are separate.
 
 **Rules for working with the runner** (they keep the repo under 60 GitHub
 Actions minutes a day, the bar for making it private again):
