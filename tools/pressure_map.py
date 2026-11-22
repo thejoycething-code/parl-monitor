@@ -156,6 +156,22 @@ def lookup(client, postcodes, log=print):
     return out
 
 
+def count_seats(paths, column=None, log=print, client=None):
+    """({seat: supporters}, unplaced) from supporter exports: read, each person
+    once, postcodes looked up bare, nothing kept but the counts."""
+    counts, no_mail = read_many(paths, column)
+    log("{0:,} supporters with a UK postcode across {1} file(s), {2:,} distinct postcodes".format(
+        sum(counts.values()), len(paths), len(counts)))
+    if no_mail and len(paths) > 1:
+        log("  note: no email column in {0}, so a person there who is also in another file may count "
+            "twice".format(", ".join(no_mail)))
+    if client is None:
+        from src import robots_guard
+        from src.http import HttpClient
+        client = robots_guard.guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
+    return by_seat(counts, lookup(client, counts))
+
+
 def by_seat(counts, seats):
     """({seat: supporters}, unmatched supporters)."""
     out, missed = {}, 0
@@ -231,17 +247,7 @@ def main(argv=None):
                     per_seat[row["seat"].strip()] = per_seat.get(row["seat"].strip(), 0) + int(row["supporters"])
         missed = 0
     else:
-        from src import robots_guard
-        from src.http import HttpClient
-        counts, no_mail = read_many(paths, args.column)
-        print("{0:,} supporters with a UK postcode across {1} file(s), {2:,} distinct postcodes".format(
-            sum(counts.values()), len(paths), len(counts)))
-        if no_mail and len(paths) > 1:
-            print("  note: no email column in {0}, so a person there who is also in another file may count "
-                  "twice".format(", ".join(no_mail)))
-        client = robots_guard.guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
-        per_seat, missed = by_seat(counts, lookup(client, counts))
-        del counts
+        per_seat, missed = count_seats(paths, args.column)
     n = store(per_seat, args.source, today, args.out)
     print("pressure map: {0:,} supporters in {1} seat(s){2}; seats under {3} written as 0. Written to {4}: "
           "commit and push it.".format(sum(per_seat.values()), n, ", {0:,} not placed (postcode unknown)".format(missed)

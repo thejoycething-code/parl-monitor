@@ -1819,3 +1819,39 @@ What the Mini held on 22 November 2026, mapped by key name only:
   would bill any `claude` call that does not unset it to the API.
 - **`config/secrets.yaml`** gained `congress_api_key` and `openstates_api_key` (the same keys
   as in `~/runner/env`) so that `--check` can say identical.
+
+## The weekly pressure map from Iterable (22 November 2026, branch `feat/iterable-weekly-export`)
+
+Supporters per Westminster seat (`data/seat-supporters.csv`, read by the target
+lists and member briefs) refresh every week from Iterable with no clicks from
+Chris. There is no Iterable API key, so the job drives Iterable's own CSV export
+in Chrome, with Chris's approval to automate the site.
+
+| Job | When | What | JOB_TIMEOUT | Heartbeat |
+|---|---|---|---|---|
+| `pressure-map` | Saturdays **07:40** | exports the saved EN_GB dynamic list (email and geolocations only), counts per seat, deletes the export, commits the seat file | 2400 | none (does not publish the store) |
+
+**Sign-in.** The job has its own Chrome profile, `~/runner/iterable-profile`,
+used for nothing else. Chris signs in there himself, at the Mini's screen or
+over Screen Sharing:
+
+    cd ~/runner/parl-monitor && python3 tools/iterable_export.py --sign-in
+
+He types his password or lets Proton Pass fill it, does any second factor, and
+closes the window. No code here reads, stores or types a password. When
+Iterable signs the profile out, the job changes nothing and DMs him to run the
+same command again. `python3 tools/iterable_export.py --check` says whether the
+sign-in still holds.
+
+**Setup, once.** `python3 -m pip install playwright` (it drives the installed
+Chrome; no browser download), `ITERABLE_LIST_ID=<id>` in `~/runner/settings`
+(the dynamic list "EN_GB members, pressure map": Is eligible to receive message
+types equals EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
+
+**Privacy.** The export lands in a temporary folder outside the repo and is
+deleted in a `finally` block whatever happens. It is never archived. Only the
+postcode is read, the email only as an in-memory keyed hash, postcodes go to
+postcodes.io bare, and only counts per seat are kept (seats under 5 written as 0).
+
+**Guard.** A total that moves more than 20% in a week, or falls under 100,000,
+keeps last week's map and DMs Chris. `--force` accepts a real move once.

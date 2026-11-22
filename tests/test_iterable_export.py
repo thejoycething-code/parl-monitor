@@ -1,0 +1,88 @@
+"""The weekly Iterable export (tools/iterable_export.py): no browser here, the
+export and the postcode lookup are stood in for."""
+import os
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import iterable_export as ie  # noqa: E402
+import pressure_map as pm  # noqa: E402
+
+
+def _fake_export(rows="email,geolocations\na@x.org,{}\n", seen=None):
+    def exporter(folder, list_id, headless):
+        if seen is not None:
+            seen.append(folder)
+        path = os.path.join(folder, "export.csv")
+        with open(path, "w") as fh:
+            fh.write(rows)
+        return path
+    return exporter
+
+
+class IterableExportTests(unittest.TestCase):
+    def setUp(self):
+        os.environ["ITERABLE_LIST_ID"] = "123"
+        self.out = os.path.join(tempfile.mkdtemp(), "seats.csv")
+        self.sent = []
+
+    def test_sign_in_pages_are_recognised(self):
+        self.assertFalse(ie.signed_out("https://app.eu.iterable.com/segmentation?emailListId=1"))
+        self.assertTrue(ie.signed_out("https://app.eu.iterable.com/login?next=%2Fsegmentation"))
+        self.assertTrue(ie.signed_out("https://accounts.google.com/o/oauth2"))
+
+    def test_an_export_without_geolocations_is_refused(self):
+        path = os.path.join(tempfile.mkdtemp(), "e.csv")
+        with open(path, "w") as fh:
+            fh.write("userId,email\n,a@x.org\n")
+        with self.assertRaises(ValueError):
+            ie.check_header(path)
+
+    def test_the_guard(self):
+        self.assertIsNone(ie.guard(300000, 0))
+        self.assertIsNone(ie.guard(330000, 300000))
+        self.assertIn("moved", ie.guard(200000, 300000))
+        self.assertIsNone(ie.guard(200000, 300000, force=True))
+        self.assertIn("incomplete", ie.guard(5000, 0, force=True))
+
+    def test_a_good_run_writes_counts_dms_and_deletes_the_export(self):
+        folders = []
+        rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(seen=folders),
+                    counter=lambda paths, col, log: ({"Hull East": 150000, "Leeds Central": 180000}, 12),
+                    out=self.out, log=lambda *_: None)
+        self.assertEqual(rc, 0)
+        self.assertEqual(sum(pm.supporters(self.out).values()), 330000)
+        self.assertFalse(os.path.exists(folders[0]))
+        self.assertIn("330,000 supporters in 2 seats", self.sent[0])
+
+    def test_a_big_drop_keeps_last_weeks_map(self):
+        pm.store({"Hull East": 330000}, "old", "2026-11-21", self.out)
+        rc = ie.run("2026-11-28", send=self.sent.append, exporter=_fake_export(),
+                    counter=lambda paths, col, log: ({"Hull East": 150000}, 0), out=self.out, log=lambda *_: None)
+        self.assertEqual(rc, 1)
+        self.assertEqual(sum(pm.supporters(self.out).values()), 330000)
+        self.assertIn("not refreshed", self.sent[0])
+
+    def test_signed_out_is_a_gap_that_changes_nothing(self):
+        folders = []
+
+        def exporter(folder, list_id, headless):
+            folders.append(folder)
+            raise ie.SignedOut("https://app.eu.iterable.com/login")
+        rc = ie.run("2026-11-28", send=self.sent.append, exporter=exporter, out=self.out, log=lambda *_: None)
+        self.assertEqual(rc, 3)
+        self.assertFalse(os.path.exists(self.out))
+        self.assertFalse(os.path.exists(folders[0]))
+        self.assertIn("--sign-in", self.sent[0])
+
+    def test_no_password_is_ever_handled(self):
+        src = open(os.path.join(ROOT, "tools", "iterable_export.py"), encoding="utf-8").read().lower()
+        for word in ("pass-cli", "password=", ".fill(", "keychain"):
+            self.assertNotIn(word, src)
+
+
+if __name__ == "__main__":
+    unittest.main()
