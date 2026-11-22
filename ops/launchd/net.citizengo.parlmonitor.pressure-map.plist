@@ -6,7 +6,8 @@
      Mac Mini only: no GitHub workflow and no mini-check gate. Time limit 40 minutes.
      Needs: Playwright (python3 -m pip install playwright; it drives the installed Chrome),
      ITERABLE_LIST_ID in ~/runner/settings, and Chris signed in once with
-     python3 tools/iterable_export.py --sign-in (at the Mini's screen).
+     python3 tools/iterable_export.py with its sign-in flag (at the Mini's screen;
+     the flag is not written out here: XML comments cannot hold two hyphens).
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.pressure-map.plist -->
 <plist version="1.0">
