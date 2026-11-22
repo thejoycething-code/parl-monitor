@@ -1637,8 +1637,20 @@ def countdown_from_store(conn, edition, wl=None):
     # ONLY last week's divisions (Mon-Sun before the edition), Westminster
     # and devolved, grouped by debate (src/countdown.recorded_votes).
     edition.recorded_votes = cd.recorded_votes(conn, edition.week_commencing, tracker)
+    edition.tracker = tracker
     edition.key_questions = cd.key_questions(conn, edition.week_commencing)
     return edition
+
+
+def _settings_flag(name, default=None):
+    """One key of config/settings.yaml, or the default."""
+    try:
+        import yaml
+        with open(os.path.join(ROOT, "config", "settings.yaml"), encoding="utf-8") as handle:
+            got = (yaml.safe_load(handle) or {}).get(name)
+    except (OSError, ValueError):
+        return default
+    return default if got is None else got
 
 
 def queue_path(week_commencing):
@@ -1882,6 +1894,9 @@ def render_edition(week_commencing, db_name, draft=False, with_edition=False, wh
                               (week_commencing,)).fetchone()[0]
     edition = digest.Edition(week_commencing=week_commencing, number=number,
                              mode=mode)
+    # B5 (22 November 2026): a recess edition renders short unless
+    # config/settings.yaml says short_recess_editions: false.
+    edition.short_recess = bool(_settings_flag("short_recess_editions", True))
     edition.taxonomy_version = filt.load_taxonomy(
         os.path.join(ROOT, "config", "taxonomy.yaml")).version
 

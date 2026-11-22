@@ -21,7 +21,7 @@ import sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 
-from src import alerts, filter as filt, publish  # noqa: E402
+from src import alerts, filter as filt, publish, today_feed  # noqa: E402
 from src.http import HttpClient  # noqa: E402
 
 LEDGER = os.path.join(ROOT, "data", "alerts", "sent.json")
@@ -63,8 +63,20 @@ def main(argv=None, client=None, conn=None, secrets=None, send=None):
     if args.dry_run:
         print(text)
         return 0
-    send = send or publish.slack_dm
-    result = send(secrets if secrets is not None else publish.load_secrets(), text)
+    secrets = secrets if secrets is not None else publish.load_secrets()
+    if send is None and today_feed.enabled():
+        # The Today page (A1): only what is due within a day is DMed; the
+        # rest goes to the morning page. Both count as delivered.
+        now = [a for a in new if alerts.due_within_a_day(a, today)]
+        later = [a for a in new if not alerts.due_within_a_day(a, today)]
+        result = {}
+        if later:
+            result = publish.slack_dm(secrets, alerts.message(later, today, gaps), urgent=False)
+        if now and not result.get("error"):
+            result = publish.slack_dm(secrets, alerts.message(now, today, gaps if not later else ()), urgent=True)
+    else:
+        send = send or publish.slack_dm
+        result = send(secrets, text)
     if result.get("error"):
         print("  DM failed: " + result["error"])
         return 1

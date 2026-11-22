@@ -182,6 +182,11 @@ touch "$RAW_MARK"
 t python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
 t python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good calendar stands"   # devolved sitting days for the live Home (26 Oct 2026)
 t python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
+# The Today page (A1, 22 November 2026): the week's messages that were not
+# DMed, under a health card from a feed written now (not yesterday's 07:30).
+TODAY_STATUS="$(mktemp -t today-status.XXXXXX)"
+t python3 tools/status_feed.py --out "$TODAY_STATUS" || echo "  [gap] status feed for the Today page failed"
+t python3 tools/make_today.py partner_site --status "$TODAY_STATUS" || echo "  [gap] Today page not rebuilt"
 t python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
 t python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
 # Canada's riding results (28 October 2026): the Canada weekly keeps them; until the
@@ -266,6 +271,10 @@ fi
   mkdir -p "$WORK/blobjs" && npm i --prefix "$WORK/blobjs" --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1
   cp tools/pull_pack_inputs.mjs "$WORK/blobjs/" && node "$WORK/blobjs/pull_pack_inputs.mjs" "$PWD/data/packs" \
     || echo "pull failed: skipped"
+  # The marks made on the site (B3 thumbs, F1 "wrong", the F4 monthly check):
+  # data/marks/marks.json, read by the check page below and the Monday judge evaluation.
+  cp tools/pull_marks.mjs "$WORK/blobjs/" && node "$WORK/blobjs/pull_marks.mjs" "$PWD/data/marks" \
+    || echo "marks pull failed: skipped"
   exit 0
 )
 
@@ -273,6 +282,10 @@ fi
 # built by make_country_tracker), the member photos packed one file per
 # country (never fatal: without them the cards show initials), then every
 # page wrapped in the staff site's sidebar (idempotent).
+# The edition's "Why this item" lines and thumbs (B3, F1), and the monthly
+# five-minute check (F4), both from the store and the marks pulled above.
+t python3 tools/make_edition_marks.py partner_site || echo "[gap] edition marks not added; the edition reads as before"
+t python3 tools/make_judge_check.py partner_site || echo "[gap] the monthly check page not rebuilt"
 t python3 tools/pack_thumbs.py || echo "[gap] pack thumbnails not made; cards keep a plain tile"
 t python3 tools/make_debate_packs.py partner_site || exit 1
 t python3 tools/make_vote_briefs.py partner_site || exit 1

@@ -597,6 +597,18 @@ def _arg(argv, name):
     return None
 
 
+def needs_attention(path=None):
+    """True when the jobs status feed (data/status.json, written by health.sh
+    just before this) lists anything worst-first, or cannot be read."""
+    path = path or os.path.join(ROOT, "data", "status.json")
+    try:
+        with open(path, encoding="utf-8") as handle:
+            feed = json.load(handle)
+    except (OSError, ValueError):
+        return True
+    return bool(feed.get("attention") or feed.get("errors"))
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     now = datetime.datetime.now(datetime.timezone.utc)
@@ -642,7 +654,9 @@ def main(argv=None):
     if "--dm" in argv:
         from src import publish
         try:
-            result = publish.slack_dm(publish.load_secrets(), text)
+            # The Today page (A1): an all-clear morning waits on the page;
+            # a morning with something wrong is still a DM.
+            result = publish.slack_dm(publish.load_secrets(), text, urgent=needs_attention())
         except Exception as exc:                            # noqa: BLE001
             result = {"error": str(exc)}
         print("\nDM: {0}".format(result.get("error") or result.get("skipped") or "sent"))

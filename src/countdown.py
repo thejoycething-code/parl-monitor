@@ -632,6 +632,7 @@ def load_tracker(conn, path):
                     "ayes": row["ayes"], "noes": row["noes"], "area": issue.get("area"),
                     "issue": issue.get("name") or d.get("issue"), "short": d.get("short"),
                     "bill": (issue.get("bill") or "").split(" - ")[0].strip(),
+                    "our_side": str(d.get("our_side") or "").lower() or None,
                     "url": "https://votes.parliament.uk/Votes/Commons/Division/{0}".format(d["id"])})
     out.sort(key=lambda v: (v["date"], v["id"]), reverse=True)
     return out
@@ -1631,6 +1632,62 @@ def recorded_vote_line(entry):
     return head + "{0}: {1}".format(debate, "; ".join(bits))
 
 
+# -- B4: wins and losses since last week (22 November 2026) ----------------------
+
+def wins_losses(edition):
+    """(wins, losses, other) lines for last week (votes_window):
+    * a signed-off division whose `our_side` lobby carried is a win, one
+      whose lobby lost a loss (config/vote_tracker.yaml);
+    * a board bill that fell is listed neutrally, as is Royal Assent: which
+      way a bill's end went for us is a human call;
+    * a petition the Government answered in the window, also neutral."""
+    start, end = votes_window(edition.week_commencing)
+    s, e = start.isoformat(), end.isoformat()
+    wins, losses, other = [], [], []
+    for v in edition.tracker or []:
+        if not (v.get("date") and s <= v["date"][:10] <= e) or v.get("ayes") is None or v.get("noes") is None:
+            continue
+        side = v.get("our_side")
+        if side not in ("aye", "no"):
+            continue
+        carried = v["ayes"] > v["noes"]
+        won = carried if side == "aye" else not carried
+        line = "{0} · Commons · [{1}]({2}): {3}".format(day_label(v["date"][:10]), v.get("short") or v.get("title"),
+                                                        v["url"], _result(v))
+        if v.get("bill"):
+            line += " ({0})".format(v["bill"])
+        (wins if won else losses).append(line)
+    for r in edition.board_rows or []:
+        when = getattr(r, "closed_date", None) or ""
+        if getattr(r, "transition", None) in ("FALLEN", "ROYAL_ASSENT") and s <= when[:10] <= e:
+            what = "fell" if r.transition == "FALLEN" else "received Royal Assent"
+            other.append("{0} · [{1}]({2}) {3}".format(day_label(when[:10]), r.title, r.link, what))
+    for p in getattr(edition, "petitions", None) or []:
+        rd = p.get("response_date") or ""
+        if s <= rd[:10] <= e:
+            title = "[{0}]({1})".format(p["title"], p["url"]) if p.get("url") else p["title"]
+            other.append("{0} · Government answered the petition {1} ({2:,} signatures)".format(
+                day_label(rd[:10]), title, p.get("signatures") or 0))
+    return wins, losses, other
+
+
+def render_wins_losses(edition):
+    wins, losses, other = wins_losses(edition)
+    if not (wins or losses or other):
+        return None
+    start, end = votes_window(edition.week_commencing)
+    out = ["## Wins and losses since last week", "",
+           "*{0}. A vote is a win or a loss by the side signed off in the vote tracker; "
+           "bills and petitions are listed for you to call.*".format(span_label(start, end)), ""]
+    if wins:
+        out += ["**Went our way**", ""] + ["- " + l for l in wins] + [""]
+    if losses:
+        out += ["**Went against us**", ""] + ["- " + l for l in losses] + [""]
+    if other:
+        out += ["**Also happened**", ""] + ["- " + l for l in other] + [""]
+    return "\n".join(out)
+
+
 def render_recorded_votes(groups, week_commencing):
     """The Recorded votes block: one line per debate, or the single line
     saying there were none."""
@@ -1802,6 +1859,87 @@ def render_table(rows, names=None):
             when_cell(r), r.where, what_cell(r).replace("|", "/"),
             issue_label(r.areas, names) or "-"))
     return out
+
+
+# -- B2: "Do this week" (Chris, 22 November 2026, monitor ideas board) --------
+DO_MAX = 3
+DEFAULT_OWNER = "Chris"
+_DEADLINE_KINDS = ("deadline", "consultation")
+
+
+_OWNERS = None
+
+
+def load_owners(path=None):
+    """config/settings.yaml `action_owners`, read once ({} when absent)."""
+    global _OWNERS
+    if _OWNERS is None or path:
+        import os
+        import yaml
+        path = path or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "settings.yaml")
+        try:
+            with open(path, encoding="utf-8") as handle:
+                _OWNERS = (yaml.safe_load(handle) or {}).get("action_owners") or {}
+        except (OSError, ValueError):
+            _OWNERS = {}
+    return _OWNERS
+
+
+def action_owner(areas, owners=None):
+    """The owner for an action on these issue areas: config/settings.yaml
+    `action_owners` (area number or "default" -> name), else Chris."""
+    owners = owners or {}
+    for a in areas or []:
+        name = owners.get(str(a)) or owners.get(a)
+        if name:
+            return name
+    return owners.get("default") or DEFAULT_OWNER
+
+
+def do_items(rows, week_start, week_end, owners=None, cap=DO_MAX):
+    """Up to `cap` actions from the week's rows: big dates first, then
+    deadlines, earliest first. Each is (verb line, owner, by-date ISO, row)."""
+    ws, we = str(week_start), str(week_end)
+    pool = [r for r in rows if r.date and ws <= r.date <= we and not r.running
+            and (r.big or r.kind in _DEADLINE_KINDS)]
+    pool.sort(key=lambda r: (not r.big, r.date, r.clock, r.title.lower()))
+    out, seen = [], set()
+    for r in pool:
+        key = (r.url or r.title).lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        if r.kind in _DEADLINE_KINDS or (r.detail or "").endswith(("closes", "evidence closes")):
+            verb, by = "Send our response", r.date
+        else:
+            verb = "Brief members and supporters before"
+            d = _date(r.date)
+            by = (d - datetime.timedelta(days=1)).isoformat() if d else r.date
+            if by < ws:
+                by = r.date
+        out.append((verb, action_owner(r.areas, owners), by, r))
+        if len(out) >= cap:
+            break
+    return out
+
+
+def render_do_this_week(rows, week_start, week_end, owners=None, names=None):
+    """The box at the top of the edition: a to-do, not a reference list."""
+    items = do_items(rows, week_start, week_end, owners if owners is not None else load_owners())
+    if not items:
+        return None
+    out = ["## Do this week", ""]
+    for n, (verb, owner, by, r) in enumerate(items, 1):
+        what = _title_md(r)
+        if verb.endswith("before"):
+            line = "{0} {1}: {2} ({3})".format(verb, day_label(r.date), what, r.where)
+        else:
+            line = "{0}: {1} ({2})".format(verb, what, r.where)
+        out.append("{0}. {1} · **Owner:** {2} · **By:** {3}".format(n, line, owner, day_label(by)))
+    out.append("")
+    out.append("*From this week's big dates and deadlines; everything else below is reference.*")
+    out.append("")
+    return "\n".join(out)
 
 
 def render_big_dates(big, names=None):

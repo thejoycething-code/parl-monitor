@@ -277,6 +277,10 @@ def main():
         from src import evalbank
         ev_conn = db.connect(os.path.join(ROOT, "data", run_weekly._db_name(week)))
         explicit, implicit = evalbank.ingest_samples(ev_conn, os.path.join(ROOT, "reviews"))
+        # The marks made on the site (B3, F1, F4; 22 November 2026).
+        site_marks = evalbank.ingest_site_marks(ev_conn, os.path.join(ROOT, "data", "marks", "marks.json"))
+        if site_marks:
+            print("judge eval: {0} verdict(s) labelled from the site's marks".format(site_marks))
         sample_path, n_sample = evalbank.write_sample(
             ev_conn, week, os.path.join(ROOT, "reviews", "judge-sample-{0}.md".format(week)))
         evalbank.report(ev_conn, write_to=os.path.join(ROOT, "docs", "judge-eval.md"))

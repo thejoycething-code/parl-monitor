@@ -273,6 +273,7 @@ ACTIVE = (
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
     (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^bills(/.*)?\.html$", "/bills.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
+    (r"^today\.html$", "/today.html"), (r"^jobs\.html$", "/jobs.html"), (r"^check\.html$", "/today.html"),
     (r"^campaign-briefs(/.*)?\.html$", "/campaign-briefs.html"),
 
 )
@@ -575,7 +576,8 @@ def sidebar(active="home", counts=None, built=None, edition=None):
 </nav>""".format(
         head=side_head(edition),
         health=e((edition or {}).get("health") or "/coverage.html"),
-        home=nav("◉", "Home", base, None, active == "home"),
+        home=nav("◉", "Home", base, None, active == "home") + (
+            "" if edition else nav("☀", "Today", "/today.html", None, active == "/today.html")),
         cal=nav("▦", "Calendar", base + "tracker/#calendar", None, active == "calendar"),
         tools=tools,
         # Key debate today (debate packs 8A/8C, 20 October 2026): a badge on the
