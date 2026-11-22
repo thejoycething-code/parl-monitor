@@ -1458,6 +1458,10 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Bluesky posts": "Mac Mini only (jobs/bluesky-posts.sh, Wednesdays 10:40, 22 "
+                     "November 2026): members' own Bluesky posts on our ground for the "
+                     "said-versus-voted record; a 30-day look back, so a missed week "
+                     "loses nothing and no cadence is enforced.",
     "Colombia Gaceta backfill": "Mac Mini only (jobs/co-gaceta-backfill.sh, nightly "
                                 "20:45, 13 November 2026): reads the Senate plenary "
                                 "actas in the Gaceta del Congreso that the Colombia "
