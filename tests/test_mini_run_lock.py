@@ -328,7 +328,7 @@ class LockQueueTests(unittest.TestCase):
         self.assertEqual(rc, 1, out)
         self.assertNotIn("moving there", out)
         self.assertRegex(out, r"FAILED at lock: waited \d+s; ahead of us when we gave up: none; "
-                              r"holder: history-backfill-br\n")
+                              r"holder: history-backfill-br \(lane backfill-2, since \d\d-\d\d:\d\dZ\)\n")
         for p in (h1, h2):
             self.assertEqual(self.finish(p)[0], 0)
 

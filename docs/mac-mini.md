@@ -1088,11 +1088,8 @@ at `LOCK_WAIT` (2 h) with nothing collected. A lane wait now names the lane
 and when its holder took it (`holder: history-backfill (lane backfill-1,
 since 19-20:58Z)`). An idle lane costs only its git clone.
 
-**Waiting for a backfill lane (22 November 2026).** On 19 November two
-history-backfill runs held both lanes for four hours; us-states-ar-backfill
-and gt-diario-backfill each queued on one, gave up after the writers' two
-hours (`FAILED at lock`), and their save phases then sent a second DM each
-(`save: nothing staged`). Now:
+**Waiting for a backfill lane (22 November 2026).** The same night each
+failed job's save phase sent a second DM (`save: nothing staged`). Now also:
 
 - a backfill's collect phase waits up to `MINI_BACKFILL_LANE_WAIT` (default
   21600 s, six hours) for a lane, since it holds up no one while it waits;
