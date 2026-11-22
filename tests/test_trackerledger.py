@@ -215,6 +215,50 @@ class SignedStanceTests(unittest.TestCase):
         self.assertIn("not scored", rows["div:c2275:aye"][1])
 
 
+class NotAreasTests(unittest.TestCase):
+    """Chris, 22 November 2026: the children's social media votes come OFF the
+    parental-rights topic (area 6) entirely: "an online safety vote, not parental
+    rights", and CitizenGO UK has no agreed online safety position. Not flipped, not
+    scored 0, not moved to another topic: on no area, so the parental-rights sheet
+    rests on the remaining parental-rights, RSHE and schools evidence. Before this
+    the Aye on 15 and 22 April 2026 (Government side) placed some 240 Labour MPs at +
+    and the Conservatives at - on the 16 November parental-rights sheet."""
+
+    SOCIAL_MEDIA = {2270, 2271, 2320, 2338}    # LA37 VPNs, LA38 x3 (9 Mar, 15 Apr, 22 Apr 2026)
+    SCHOOL_PHONES = {1950, 2275, 2323}         # unscored, and still on area 6
+
+    def _vote(self, conn, mid, ref, areas, stance, date="2026-04-22"):
+        from src import intel
+        intel.record_event(conn, mid, date, "vote", ref, "Voted: Children's Wellbeing and Schools Bill", areas=areas)
+        conn.execute("INSERT OR REPLACE INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', ?, '2026-11-22')",
+                     (ref, stance, tl.SIGNED_MODEL))
+        conn.commit()
+
+    def test_only_the_named_area_comes_off_and_a_rerun_changes_nothing(self):
+        cfg = {"issues": [{"id": "x", "area": 6}],
+               "divisions": [{"id": 2338, "issue": "x", "not_areas": [6]}, {"id": 2275, "issue": "x"}]}
+        conn = store()
+        stance_rows = [("div:c2338:aye", [6, 7]), ("div:c2338:no", [6]), ("div:c2338:absent", [6]),
+                       ("div:c23380:aye", [6]), ("div:c2275:aye", [6])]
+        from src import intel
+        for i, (ref, areas) in enumerate(stance_rows):
+            intel.record_event(conn, i + 1, "2026-04-22", "vote", ref, "x", areas=areas)
+        self.assertEqual(tl.apply_not_areas(conn, cfg, log=lambda *_: None), 3)
+        got = {r[0]: r[1] for r in conn.execute("SELECT ref, areas FROM mp_events")}
+        self.assertEqual(got["div:c2338:aye"], "[7]")
+        self.assertIsNone(got["div:c2338:no"])
+        self.assertIsNone(got["div:c2338:absent"])
+        self.assertEqual(got["div:c23380:aye"], "[6]")              # another division, untouched
+        self.assertEqual(got["div:c2275:aye"], "[6]")
+        self.assertEqual(tl.apply_not_areas(conn, cfg, log=lambda *_: None), 0)
+
+    def test_a_division_off_its_issue_area_is_ledgered_without_it(self):
+        cfg = {"issues": [{"id": "x", "area": 6}],
+               "divisions": [{"id": 2338, "issue": "x", "not_areas": [6]}, {"id": 2275, "issue": "x"}]}
+        got = {d: a for d, _h, a, _i in tl.missing_divisions(store(), cfg)}
+        self.assertEqual(got, {2338: [], 2275: [6]})
+
+
 class StoreTests(unittest.TestCase):
     """Against the real store, when it is here: no signed-off tracker division may be
     publishing a verdict on voters the ledger does not hold. Thirteen were, on
