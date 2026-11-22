@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""The weekly pressure map from Iterable, on the Mac Mini, with no clicks from Chris.
+
+    python3 tools/iterable_export.py --sign-in     # once, at the Mini's screen: Chris signs in
+    python3 tools/iterable_export.py --check       # is the saved sign-in still good?
+    python3 tools/iterable_export.py               # the weekly run (jobs/pressure-map.sh)
+
+Chris, 22 November 2026: "Yes, build it" (with approval to automate the
+Iterable website from the Mini). No API key is available to him, so the job
+drives Iterable's own export in Chrome, the way he does by hand.
+
+SIGN-IN: a Chrome profile of its own (PROFILE, ~/runner/iterable-profile), used
+for nothing else. Chris signs in there himself with --sign-in (his password,
+or Proton Pass filling it, and any second factor); this code never sees,
+stores or types a password. Chrome keeps the session in that profile. When
+Iterable signs it out, the run changes nothing, DMs Chris to sign in again,
+and exits 3 (a gap).
+
+THE EXPORT: the saved EN_GB dynamic list (ITERABLE_LIST_ID, in
+~/runner/settings; "Is eligible to receive message types equals EN_GB"),
+Save as, CSV file, only email and geolocations ticked, Export. The file goes to
+a temporary folder outside the repo, is read by tools/pressure_map.py (only
+the postcode, and the email as an in-memory keyed hash), and is deleted in a
+finally block whatever happens. It is never archived: data/raw is for
+Parliament's open data, not supporters' personal data.
+
+THE GUARD: the new total must be within GUARD (20%) of the last file's and at
+least FLOOR supporters, or nothing is written and Chris gets a DM. A half
+export or a changed list never wipes out the map. --force accepts a big move
+once, by hand.
+
+Writes data/seat-supporters.csv (committed by tools/mini_run.sh's
+`git add -A data`); the Monday tracker deploy picks it up.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime
+import os
+import shutil
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import pressure_map as pm  # noqa: E402
+
+APP = "https://app.eu.iterable.com"
+PROFILE = os.path.expanduser(os.environ.get("ITERABLE_PROFILE", "~/runner/iterable-profile"))
+FIELDS = ("email", "geolocations")
+GUARD = 0.20
+FLOOR = 100000
+SOURCE = "Iterable EN_GB members (weekly, Mac Mini)"
+TIMEOUT_MS = 120000
+EXPORT_TIMEOUT_MS = 900000
+
+
+class SignedOut(Exception):
+    pass
+
+
+def signed_out(url):
+    """True when Iterable has sent the browser to its sign-in page."""
+    u = (url or "").lower()
+    return not u.startswith(APP) or any(w in u for w in ("/login", "/signin", "/sign-in", "/sso", "/auth"))
+
+
+def check_header(path):
+    """The export's columns, refused unless email and geolocations are there."""
+    with open(path, newline="", encoding="utf-8-sig") as fh:
+        head = [h.strip().lower() for h in next(csv.reader(fh), [])]
+    missing = [f for f in FIELDS if f not in head]
+    if missing:
+        raise ValueError("the export has no {0} column (it has: {1})".format(", ".join(missing), ", ".join(head)))
+    return head
+
+
+def guard(new_total, old_total, force=False):
+    """None when the new map may replace the old, else the reason it may not."""
+    if new_total < FLOOR:
+        return "only {0:,} supporters placed (under {1:,}): the export looks incomplete".format(new_total, FLOOR)
+    if force or not old_total:
+        return None
+    move = (new_total - old_total) / float(old_total)
+    if abs(move) > GUARD:
+        return "the total moved {0:+.0%} in a week ({1:,} to {2:,}); run with --force if that is real".format(
+            move, old_total, new_total)
+    return None
+
+
+def _browser(p, headless):
+    os.makedirs(PROFILE, exist_ok=True)
+    return p.chromium.launch_persistent_context(PROFILE, channel="chrome", headless=headless,
+                                                accept_downloads=True, viewport={"width": 1400, "height": 1000})
+
+
+def sign_in():
+    """Open Iterable in the job's own profile for Chris to sign in; wait for the window to close."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        ctx = _browser(p, headless=False)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page.goto(APP + "/segmentation", timeout=TIMEOUT_MS)
+        print("Sign in to Iterable in the Chrome window (CitizenGO Production), then close the window.")
+        try:
+            page.wait_for_event("close", timeout=0)
+        except Exception:                                    # noqa: BLE001 (window closed another way)
+            pass
+        ctx.close()
+    return 0
+
+
+def _list_id():
+    got = (os.environ.get("ITERABLE_LIST_ID") or "").strip()
+    if not got.isdigit():
+        raise SystemExit("ITERABLE_LIST_ID is not set (the saved EN_GB dynamic list's ID, in ~/runner/settings)")
+    return got
+
+
+def _tick_only(page, wanted):
+    """In the Export to CSV dialog: tick the wanted fields, untick the rest where Iterable allows."""
+    dialog = page.get_by_role("dialog").filter(has_text="Export to CSV")
+    dialog.wait_for(timeout=TIMEOUT_MS)
+    for box in dialog.get_by_role("checkbox").all():
+        name = (box.evaluate("b => (b.parentElement.textContent || '').trim()") or "")
+        on = box.get_attribute("aria-checked") == "true"
+        if (name in wanted) != on and name:
+            box.click()
+            page.wait_for_timeout(300)
+    ticked = {(b.evaluate("b => (b.parentElement.textContent || '').trim()") or "")
+              for b in dialog.get_by_role("checkbox").all() if b.get_attribute("aria-checked") == "true"}
+    lacking = [w for w in wanted if w not in ticked]
+    if lacking:
+        raise RuntimeError("could not tick {0} in Iterable's export dialog".format(", ".join(lacking)))
+    return dialog
+
+
+def export(folder, list_id, headless=True, check_only=False):
+    """The list's CSV saved into folder; its path. Raises SignedOut."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        ctx = _browser(p, headless)
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto("{0}/segmentation?emailListId={1}".format(APP, list_id), timeout=TIMEOUT_MS)
+            page.wait_for_load_state("networkidle", timeout=TIMEOUT_MS)
+            if signed_out(page.url):
+                raise SignedOut(page.url.split("?")[0])
+            save_as = page.get_by_role("button", name="Save as")
+            save_as.wait_for(timeout=TIMEOUT_MS)
+            if check_only:
+                return None
+            save_as.click()
+            page.locator('[data-id="option-segmentation-sam-act-btn-csv"]').click(timeout=TIMEOUT_MS)
+            dialog = _tick_only(page, FIELDS)
+            with page.expect_download(timeout=EXPORT_TIMEOUT_MS) as dl:
+                dialog.get_by_role("button", name="Export").click()
+            path = os.path.join(folder, "export.csv")
+            dl.value.save_as(path)
+            return path
+        finally:
+            ctx.close()
+
+
+def dm(text, send=None):
+    if send is None:
+        from src import publish
+        return publish.slack_dm(publish.load_secrets(), text)
+    return send(text)
+
+
+def run(today=None, force=False, headless=True, send=None, exporter=None, counter=None, out=pm.PATH, log=print):
+    """0 written, 3 signed out (a gap), 1 refused or failed. Nothing is written unless all is well."""
+    today = today or datetime.date.today().isoformat()
+    folder = tempfile.mkdtemp(prefix="iterable-")
+    try:
+        try:
+            path = (exporter or export)(folder, _list_id(), headless)
+        except SignedOut:
+            log("  [gap] Iterable has signed the Mini out: nothing changed")
+            dm("Pressure map: Iterable has signed the Mac Mini out, so this week's map was not refreshed. "
+               "At the Mini, run: python3 tools/iterable_export.py --sign-in (in ~/runner/parl-monitor).", send)
+            return 3
+        check_header(path)
+        per_seat, missed = (counter or pm.count_seats)([path], None, log)
+    finally:
+        shutil.rmtree(folder, ignore_errors=True)           # the export never outlives the run
+    total = sum(per_seat.values())
+    old = sum(pm.supporters(out).values())
+    why = guard(total, old, force)
+    if why:
+        log("  refused: " + why)
+        dm("Pressure map not refreshed: {0}. Last week's map stays.".format(why), send)
+        return 1
+    pm.store(per_seat, SOURCE, today, out)
+    line = "Pressure map refreshed from Iterable: {0:,} supporters in {1} seats ({2:+,} on last time){3}.".format(
+        total, len(per_seat), total - old, ", {0:,} not placed".format(missed) if missed else "")
+    log(line)
+    dm(line, send)
+    return 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--sign-in", action="store_true", help="open Iterable in the job's profile for Chris to sign in")
+    g.add_argument("--check", action="store_true", help="is the saved sign-in still good?")
+    ap.add_argument("--force", action="store_true", help="accept a move bigger than the weekly guard, once")
+    ap.add_argument("--show", action="store_true", help="run the browser in a window (to watch or debug)")
+    args = ap.parse_args(argv)
+    if args.sign_in:
+        return sign_in()
+    if args.check:
+        try:
+            export(None, _list_id(), not args.show, check_only=True)
+        except SignedOut:
+            print("signed out: run --sign-in")
+            return 3
+        print("signed in: the export page opens")
+        return 0
+    return run(force=args.force, headless=not args.show)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
