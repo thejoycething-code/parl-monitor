@@ -30,6 +30,9 @@ from __future__ import annotations
 
 import datetime
 import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 WINDOW_DAYS = 365
 PER_MEMBER = 5
@@ -58,7 +61,7 @@ def _has(conn, table):
     return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone())
 
 
-def evidence(conn, member_ids=None):
+def evidence(conn, member_ids=None, posts_path=None):
     """(words, votes): {(member_id, area): [(date, stance, item dict)]}, nonzero stances only."""
     words, votes = {}, {}
     where, args = "", []
@@ -77,6 +80,28 @@ def evidence(conn, member_ids=None):
         bucket = votes if kind == "vote" else words
         for a in _areas(areas):
             bucket.setdefault((mid, a), []).append((d, st, item))
+    # Posts added by hand (tools/member_posts.py): the committed file, read
+    # here so a campaigner's addition needs no store write.
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "member_posts", os.path.join(ROOT, "tools", "member_posts.py"))
+        mp = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mp)
+        hand = mp.load(posts_path or mp.PATH)
+    except Exception:                                       # noqa: BLE001
+        hand = []
+    for p in hand:
+        st = {"with": 2, "against": -2}.get(p.get("reading"))
+        d = _date(str(p.get("posted") or ""))
+        mid = p.get("member_id")
+        if not st or d is None or mid is None or (args and int(mid) not in args):
+            continue
+        t = " ".join((p.get("text") or "").split())
+        item = {"date": d.isoformat(), "kind": "post", "platform": p.get("platform"), "ref": p.get("url"),
+                "line": t if len(t) <= 200 else t[:199].rsplit(" ", 1)[0] + "...", "stance": st}
+        for a in p.get("areas") or []:
+            words.setdefault((int(mid), int(a)), []).append((d, st, item))
     if _has(conn, "member_posts"):
         rows = conn.execute(
             "SELECT member_id, posted, platform, url, areas, text, stance FROM member_posts "
@@ -138,12 +163,12 @@ def pair(word_list, vote_list, window=WINDOW_DAYS):
     return out
 
 
-def contradictions(conn, member_ids=None, per_member=PER_MEMBER, area_names=None):
+def contradictions(conn, member_ids=None, per_member=PER_MEMBER, area_names=None, posts_path=None):
     """{member_id: [record]}, newest first, at most per_member each. A record:
     {area, area_name, kind, label, word, vote, days_apart}."""
     from src import stance
     skip = set(getattr(stance, "HIDDEN_AREAS", ())) | set(getattr(stance, "NO_POSITION_AREAS", ()))
-    words, votes = evidence(conn, member_ids)
+    words, votes = evidence(conn, member_ids, posts_path)
     found = {}
     for (mid, area), wl in words.items():
         if area in skip:          # migration: collated, never campaigned

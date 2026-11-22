@@ -78,3 +78,42 @@ class OnRecordTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HandPostTests(unittest.TestCase):
+    """tools/member_posts.py: a campaigner's post, from the committed file."""
+
+    def setUp(self):
+        import importlib.util
+        import tempfile
+        spec = importlib.util.spec_from_file_location("member_posts", os.path.join(ROOT, "tools", "member_posts.py"))
+        self.mp = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.mp)
+        from src import filter as filt
+        self.tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+        self.wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+        self.path = os.path.join(tempfile.mkdtemp(), "posts.yaml")
+
+    def test_entry_takes_area_from_the_text_and_platform_from_the_link(self):
+        e = self.mp.make_entry(1, "https://x.com/someone/status/1", "2026-09-05", "against",
+                               "I back the assisted dying bill all the way", tax=self.tax, wl=self.wl)
+        self.assertEqual(e["platform"], "X")
+        self.assertIn(2, e["areas"])
+
+    def test_refusals(self):
+        with self.assertRaises(ValueError):
+            self.mp.make_entry(1, "https://example.com/x", "2026-09-05", "with", "assisted dying", tax=self.tax, wl=self.wl)
+        with self.assertRaises(ValueError):
+            self.mp.make_entry(1, "https://x.com/a/status/1", "2026-09-05", "with", "Lovely weather", tax=self.tax, wl=self.wl)
+
+    def test_a_hand_post_pairs_with_a_vote(self):
+        conn = store()
+        e = self.mp.make_entry(1, "https://www.facebook.com/mp/posts/9", "2026-09-20", "with",
+                               "Proud to support the Hospice Funding Bill and our local hospices", areas=[2],
+                               tax=self.tax, wl=self.wl)
+        self.mp.save([e], self.path)
+        conn.execute("DELETE FROM mp_events WHERE ref = 'h:1'")
+        found = on_record.contradictions(conn, posts_path=self.path)
+        self.assertEqual(found[1][0]["vote"]["ref"], "div:1:no")
+        self.assertEqual(on_record.word_label(found[1][0]["word"]), "Post on Facebook")
+        self.assertEqual(on_record.contradictions(conn, posts_path=self.path + ".none").get(1), None)
