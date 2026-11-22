@@ -1461,6 +1461,9 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Social posts backfill": "Mac Mini only, by hand (jobs/social-backfill.sh through "
+                             "tools/social_backfill_loop.sh, 22 November 2026): the X and Facebook backlog in "
+                             "batches that each save",
     "Social posts": "Mac Mini only (jobs/social-posts.sh, Tuesdays 15:20, 22 November 2026): members' X and "
                     "Facebook posts, found and read one at a time",
     "Bluesky posts": "Mac Mini only (jobs/bluesky-posts.sh, Wednesdays 10:40, 22 "

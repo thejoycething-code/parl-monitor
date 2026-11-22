@@ -45,6 +45,15 @@ SOCIAL_SEEN_SQL = """CREATE TABLE IF NOT EXISTS social_seen (
   capture TEXT, posted TEXT, fetched_on TEXT, outcome TEXT
 )"""
 
+SOCIAL_SCAN_SQL = """CREATE TABLE IF NOT EXISTS social_scan (
+  -- Each X or Facebook account whose archive index tools/social_posts.py
+  -- has read back to `back_to`: the backfill's cursor, so it runs in batches
+  -- that each save (jobs/social-backfill.sh; 22 November 2026).
+  platform TEXT NOT NULL, account TEXT NOT NULL, member_id INTEGER,
+  back_to TEXT NOT NULL, scanned_on TEXT NOT NULL,
+  PRIMARY KEY (platform, account)
+)"""
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY,            -- '{feed}:{source_id}'
@@ -2264,7 +2273,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3036,6 +3045,7 @@ TABLES = (
     "brief_evaluate",
     "member_posts",
     "social_seen",
+    "social_scan",
     "publish_log",
     "stance",
     "pull_log",

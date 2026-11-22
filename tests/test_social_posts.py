@@ -119,7 +119,40 @@ class RunTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM social_seen WHERE fetched_on IS NULL").fetchone()[0], 2)
 
     def test_summary_says_what_is_left(self):
-        self.assertIn("social posts: 0 link(s) still to read", self.lines)
+        self.assertIn("social posts: 0 link(s) still to read; 2 account(s) still to backfill", self.lines)
+
+
+class BackfillBatchTests(unittest.TestCase):
+    def test_batches_walk_the_accounts_and_each_is_marked_once_read(self):
+        conn, client = store(), FakeClient()
+        lines = []
+        sp.run(conn, client, TAX, WL, "2026-11-22", backfill=True, batch=1, caps={"X": 0, "Facebook": 0},
+               log=lines.append)
+        self.assertIn("social posts: backfill batch of 1 account(s); 1 more after it", lines)
+        self.assertEqual(sp.left(conn), (1, 1))
+        sp.run(conn, client, TAX, WL, "2026-11-22", backfill=True, batch=1, caps={"X": 0, "Facebook": 0},
+               log=lambda *_: None)
+        self.assertEqual(sp.left(conn)[0], 0)
+        n = len(client.urls)
+        sp.run(conn, client, TAX, WL, "2026-11-22", backfill=True, batch=1, caps={"X": 0, "Facebook": 0},
+               log=lambda *_: None)
+        self.assertFalse([u for u in client.urls[n:] if u.startswith(sp.CDX)])
+
+    def test_an_account_whose_index_failed_is_not_marked(self):
+        class Failing(FakeClient):
+            def get_text(self, url, feed, slug, **kw):
+                if url.startswith(sp.CDX) and "facebook" in url:
+                    raise FetchError(url, feed, slug, 1, "HTTP Error 504")
+                return FakeClient.get_text(self, url, feed, slug, **kw)
+        conn = store()
+        sp.run(conn, Failing(), TAX, WL, "2026-11-22", backfill=True, caps={"X": 0, "Facebook": 0},
+               log=lambda *_: None)
+        self.assertEqual([r[0] for r in conn.execute("SELECT platform FROM social_scan")], ["X"])
+
+    def test_left_never_writes(self):
+        conn = store()
+        self.assertEqual(sp.left(conn), (2, 0))
+        self.assertFalse(conn.execute("SELECT 1 FROM sqlite_master WHERE name LIKE 'social_%'").fetchone())
 
 
 class RulesTests(unittest.TestCase):

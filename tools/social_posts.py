@@ -1,7 +1,9 @@
 """Members' X and Facebook posts on our ground, found and read one at a time.
 
     python3 tools/social_posts.py                    # find new links, read up to the caps
-    python3 tools/social_posts.py --backfill         # find links back to 4 July 2024 too
+    python3 tools/social_posts.py --backfill --batch 150 --read 200
+                                                     # the next 150 accounts back to 4 July 2024
+    python3 tools/social_posts.py --left             # accounts not yet backfilled, links unread
     python3 tools/social_posts.py --read 0           # find only
     python3 tools/social_posts.py --status           # what the queue holds
 
@@ -132,9 +134,11 @@ def cdx_rows(client, query, slug):
 
 
 def find_archive(conn, client, accts, today, since, log=print):
-    """Every post link the Wayback Machine has captured since `since`. (found, gaps)"""
+    """Every post link the Wayback Machine has captured since `since`. (found, gaps)
+    An account read in full back to the Parliament's start is marked in social_scan."""
     found, gaps = 0, 0
     for (mid, platform), h in sorted(accts.items()):
+        failed = False
         if platform == "X":
             patterns = ["x.com/{0}/status/*".format(h), "twitter.com/{0}/status/*".format(h)]
         else:
@@ -146,6 +150,7 @@ def find_archive(conn, client, accts, today, since, log=print):
                 rows = cdx_rows(client, q, "cdx-{0}-{1}".format(platform.lower(), h))
             except (FetchError, ValueError) as exc:
                 gaps += 1
+                failed = True
                 log("  [gap] {0}: archive index {1}: {2}".format(FEED, pat, getattr(exc, "cause", exc)))
                 continue
             for orig, ts, status in rows:
@@ -159,8 +164,30 @@ def find_archive(conn, client, accts, today, since, log=print):
                     if got and ts[:8] >= PARLIAMENT_START.replace("-", ""):
                         found += remember(conn, got[0], got[1], mid, "Facebook", h, "archive", today,
                                           capture="{0}|{1}".format(ts, orig))
-    conn.commit()
+        if not failed and since <= PARLIAMENT_START:
+            conn.execute("INSERT OR REPLACE INTO social_scan (platform, account, member_id, back_to, scanned_on) "
+                         "VALUES (?, ?, ?, ?, ?)", (platform, h, mid, PARLIAMENT_START, today))
+        conn.commit()                       # account by account: a run cut short keeps what it found
     return found, gaps
+
+
+def _has(conn, table):
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?", (table,)).fetchone())
+
+
+def not_backfilled(conn, accts):
+    """The accounts whose archive index has not been read back to the Parliament's start."""
+    done = {(p, a) for p, a in conn.execute("SELECT platform, account FROM social_scan WHERE back_to <= ?",
+                                            (PARLIAMENT_START,))} if _has(conn, "social_scan") else set()
+    return {k: h for k, h in accts.items() if (k[1], h) not in done}
+
+
+def left(conn):
+    """(accounts not yet backfilled, links still to read). Never writes: the loop
+    asks it of the published store (tools/social_backfill_loop.sh)."""
+    unread = 0 if not _has(conn, "social_seen") else conn.execute("SELECT COUNT(*) FROM social_seen WHERE fetched_on IS NULL "
+                          "AND (platform = 'X' OR capture IS NOT NULL)").fetchone()[0]
+    return len(not_backfilled(conn, accounts(conn))), unread
 
 
 def find_websites(conn, client, accts, today, log=print):
@@ -280,10 +307,19 @@ def status(conn):
                         "GROUP BY 1, 2 ORDER BY 1, 2").fetchall()
 
 
-def run(conn, client, tax, wl, today, backfill=False, read=True, caps=None, log=print):
+def run(conn, client, tax, wl, today, backfill=False, read=True, caps=None, batch=None, log=print):
+    """One run. With `backfill`, only the next `batch` accounts not yet read back to
+    the Parliament's start (all of them when `batch` is None)."""
     conn.execute(db.SOCIAL_SEEN_SQL)
+    conn.execute(db.SOCIAL_SCAN_SQL)
     conn.execute(db.MEMBER_POSTS_SQL)
     accts = accounts(conn)
+    if backfill:
+        todo = not_backfilled(conn, accts)
+        keys = sorted(todo)[:batch] if batch else sorted(todo)
+        accts = {k: todo[k] for k in keys}
+        log("social posts: backfill batch of {0} account(s); {1} more after it".format(
+            len(accts), len(todo) - len(accts)))
     since = PARLIAMENT_START if backfill else (
         datetime.date.fromisoformat(today) - datetime.timedelta(days=RECENT_DAYS)).isoformat()
     a_found, a_gaps = find_archive(conn, client, accts, today, since, log=log)
@@ -294,8 +330,8 @@ def run(conn, client, tax, wl, today, backfill=False, read=True, caps=None, log=
     for platform, t in tallies.items():
         log("  {0}: read {1}: {2}".format(platform, sum(v for k, v in t.items() if k != "gap"),
                                           ", ".join("{0} {1}".format(v, k) for k, v in t.items() if v)))
-    unread = conn.execute("SELECT COUNT(*) FROM social_seen WHERE fetched_on IS NULL").fetchone()[0]
-    log("social posts: {0} link(s) still to read".format(unread))
+    acc_left, unread = left(conn)
+    log("social posts: {0} link(s) still to read; {1} account(s) still to backfill".format(unread, acc_left))
     return tallies
 
 
@@ -303,9 +339,16 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--backfill", action="store_true", help="find links back to " + PARLIAMENT_START)
     ap.add_argument("--read", type=int, metavar="N", help="read at most N per platform this run (0: find only)")
+    ap.add_argument("--batch", type=int, metavar="N", help="with --backfill: only the next N accounts")
     ap.add_argument("--status", action="store_true")
+    ap.add_argument("--left", action="store_true", help="print: accounts not backfilled, links unread")
     args = ap.parse_args(argv)
-    conn = db.connect(os.path.join(ROOT, "data", "parl-monitor.db"))
+    path = os.path.join(ROOT, "data", "parl-monitor.db")
+    if args.left:
+        import sqlite3
+        print("{0} {1}".format(*left(sqlite3.connect("file:{0}?mode=ro".format(path), uri=True))))
+        return 0
+    conn = db.connect(path)
     conn.execute(db.SOCIAL_SEEN_SQL)
     if args.status:
         for row in status(conn):
@@ -316,7 +359,7 @@ def main(argv=None):
     client = robots_guard.guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
     caps = None if args.read is None else {p: args.read for p in CAPS}
     run(conn, client, tax, wl, datetime.date.today().isoformat(), backfill=args.backfill,
-        read=args.read != 0, caps=caps)
+        read=args.read != 0, caps=caps, batch=args.batch)
     return 0
 
 
