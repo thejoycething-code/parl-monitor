@@ -155,6 +155,16 @@ a scratch database with `setup.sql` applied, never at the live project.
   link; a night with nothing changed, about 40 seconds of fingerprinting.
 - A table whose SQLite primary key holds duplicates or NULLs is copied
   without the key, and the log says so.
+- Big tables (22 November 2026): by then the copy was 10.4 GB (27 million
+  more rows of votes since October) and the Supabase disk had grown on its own
+  from 8 to 18 GB. 3.4 GB of that was indexes, 2.9 GB of it the primary keys
+  of the big vote tables, with no recorded use. A table of 1 million rows or
+  more (BIG_ROWS) is now copied in its key order with a small BRIN index on
+  the key's first column (the division) in place of the key; the member
+  indexes stay. Copies still in the old form are redone three a night
+  (MIGRATE_PER_RUN), so the rewrite never floods the write-ahead log. The disk
+  never shrinks by itself: Supabase right-sizes it (1.2x the database) only at
+  a project upgrade.
 - `pm_auth_failures` keeps 30 days; the sync prunes it.
 - Every tool answer is framed as quoted data: a notice, then the text between
   `<<monitor-data TAG>>` markers with a random tag per answer, so quoted text

@@ -233,6 +233,9 @@ class _Cur:
         self.pg.sql.append(sql)
         return _Copy(self.pg.rows)
 
+    def execute(self, sql, *a):
+        self.pg.sql.append(sql)
+
 
 class _Pg:
     def __init__(self):
@@ -280,6 +283,68 @@ class AppendRowsTests(unittest.TestCase):
         self.c.commit()
         store = mcp_sync.open_store(self.path)
         self.assertIsNone(mcp_sync.append_rows(_Pg(), store, "v", mcp_sync.columns(store, "v"), self.old))
+
+
+class BigTableTests(unittest.TestCase):
+    """22 November 2026: a big copy comes in key order, with a BRIN index on
+    the key's first column and no primary key."""
+
+    def setUp(self):
+        from src import vote_intern
+        self.path = os.path.join(tempfile.mkdtemp(), "s.db")
+        c = sqlite3.connect(self.path)
+        vote_intern.ensure(c, vote_intern.IT_VOTES)
+        # Dictionary ids in insertion order: camera-2 gets its id first, so
+        # key order (by id) puts camera-2 before camera-1.
+        c.executemany("INSERT INTO it_votes VALUES (?, ?, ?, ?)", [
+            ("camera-2", "C:9", "no", "PD"), ("camera-1", "C:1", "aye", None),
+            ("camera-2", "C:1", "aye", "M5S"), ("camera-1", "C:9", "no", "PD")])
+        c.executescript("""
+            CREATE TABLE hv (vote_ts TEXT, member_id TEXT, position TEXT,
+                             PRIMARY KEY (vote_ts, member_id));
+            INSERT INTO hv VALUES ('b', '2', 'x'), ('a', '9', 'y'), ('a', '1', 'z');
+        """)
+        c.commit()
+        c.close()
+        self.store = mcp_sync.open_store(self.path)
+
+    def test_interned_rows_come_from_the_numbers_in_key_order(self):
+        cols = mcp_sync.columns(self.store, "it_votes")
+        sql = mcp_sync.key_order_select(self.store, "it_votes", cols, mcp_sync.pk_of(cols))
+        self.assertIn('FROM "it_votes_n" v', sql)
+        got = list(self.store.execute(sql))
+        self.assertEqual(sorted(got, key=repr), sorted(self.store.execute("SELECT * FROM it_votes"), key=repr))
+        self.assertEqual([r[0] for r in got], ["camera-2", "camera-2", "camera-1", "camera-1"])
+        self.assertIn(("camera-1", "C:1", "aye", None), got)
+
+    def test_a_plain_table_is_ordered_by_its_key(self):
+        cols = mcp_sync.columns(self.store, "hv")
+        sql = mcp_sync.key_order_select(self.store, "hv", cols, mcp_sync.pk_of(cols))
+        self.assertEqual(list(self.store.execute(sql)),
+                         [("a", "1", "z"), ("a", "9", "y"), ("b", "2", "x")])
+
+    def test_whole_copy_reads_in_key_order_only_when_big(self):
+        cols = mcp_sync.columns(self.store, "hv")
+        pg = _Pg()
+        self.assertEqual(mcp_sync.copy_table(pg, self.store, "hv", cols, big=True), 3)
+        self.assertEqual(pg.rows[0], ["a", "1", "z"])
+        pg = _Pg()
+        mcp_sync.copy_table(pg, self.store, "hv", cols)
+        self.assertEqual(pg.rows[0], ["b", "2", "x"])
+
+    def test_big_finish_has_brin_and_no_primary_key(self):
+        cols = mcp_sync.columns(self.store, "it_votes")
+        idx = mcp_sync.indexes(self.store, "it_votes")
+        pg = _Pg()
+        mcp_sync.finish_table(pg, "it_votes", cols, idx, "2611220600", big=True)
+        sql = "\n".join(pg.sql)
+        self.assertNotIn("PRIMARY KEY", sql)
+        self.assertIn('USING brin ("division_key") WITH (pages_per_range = 32)', sql)
+        self.assertIn('("member_key")', sql)          # the member index stays
+        self.assertNotIn('("division_key", "member_key")', sql)
+        pg = _Pg()
+        mcp_sync.finish_table(pg, "it_votes", cols, idx, "2611220600")
+        self.assertIn("ADD PRIMARY KEY", "\n".join(pg.sql))
 
 
 @unittest.skipUnless(os.environ.get("PM_SYNC_TEST_DSN"), "PM_SYNC_TEST_DSN not set")
