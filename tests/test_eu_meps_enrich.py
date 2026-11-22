@@ -64,7 +64,8 @@ class EnrichTests(unittest.TestCase):
         self.run_once("2026-11-28", limit=None)
         self.conn.execute("INSERT INTO eu_meps (person_id, name, first_seen, last_seen) "
                           "VALUES ('new', 'new', '2026-12-30', '2026-12-30')")
-        self.conn.execute("UPDATE eu_meps SET enriched_on='2026-11-01' WHERE person_id='old149'")
+        stale = (datetime.date(2026, 12, 30) - datetime.timedelta(days=enr.RECHECK_DAYS + 1)).isoformat()
+        self.conn.execute("UPDATE eu_meps SET enriched_on=? WHERE person_id='old149'", (stale,))
         asked = self.run_once("2026-12-30", limit=2)
         self.assertEqual(asked, ["new", "old149"])
 
