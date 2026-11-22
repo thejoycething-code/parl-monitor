@@ -214,6 +214,10 @@ class ScopeTests(unittest.TestCase):
 
     # Workflow file -> Mac Mini job, where the two names differ.
     MINI_JOB = {"coverage-watch": "coverage", "un-calls-weekly": "un-weekday"}
+    # Pipelines with no GitHub workflow at all, Mac Mini only: name -> job.
+    # Brazil's state agendas (22 November 2026): most of those hosts do not
+    # answer GitHub's runners either, so a backup would read nothing.
+    MINI_ONLY = {"Brazil state agendas": "br-agenda-weekly"}
 
     def test_every_watched_pipeline_is_alerted_on(self):
         """coverage.py noticing is no use if nobody is told. Since 22 October
@@ -228,8 +232,13 @@ class ScopeTests(unittest.TestCase):
                 by_name[yaml.safe_load(fh)["name"]] = os.path.basename(path)[:-4]
         for name in list(cov.PIPELINES) + ["Coverage watch"]:
             wf = by_name.get(name)
-            self.assertIsNotNone(wf, name)
-            job = self.MINI_JOB.get(wf, wf)
+            if name in self.MINI_ONLY:
+                self.assertIsNone(wf, "{0} has a workflow now: take it out of MINI_ONLY".format(name))
+                job = self.MINI_ONLY[name]
+                self.assertTrue(os.path.exists(os.path.join(ROOT, "jobs", job + ".sh")), name)
+            else:
+                self.assertIsNotNone(wf, name)
+                job = self.MINI_JOB.get(wf, wf)
             self.assertTrue(os.path.exists(os.path.join(
                 ROOT, "ops", "launchd", "net.citizengo.parlmonitor.{0}.plist".format(job))),
                 "{0} has no Mac Mini slot, so its failure would be silent".format(name))

@@ -105,6 +105,9 @@ PIPELINES = {
     "Spain weekly": (7, 4, "Spain's Congreso de los Diputados: initiatives, plenary votes, deputies, and the Spanish edition; campaign brief drafts"),
     # Scheduled 9 October 2026, Saturdays (br-weekly.yml; the Mac Mini first).
     "Brazil weekly": (7, 4, "Brazil's National Congress: Câmara and Senado nominal votes, and the Brazilian edition; campaign brief drafts"),
+    # 22 November 2026, Saturdays 08:30 (jobs/br-agenda-weekly.sh, Mac Mini only):
+    # the state assemblies' forward agendas, out of the Brazil weekly's hour.
+    "Brazil state agendas": (7, 4, "Brazil's state assemblies: upcoming plenary and committee agendas for the countdown"),
     # Scheduled 9 October 2026, Thursdays (cl-weekly.yml; the Mac Mini first).
     "Chile weekly": (7, 4, "Chile's National Congress: bills, Cámara and Senate votes; campaign brief drafts"),
     # Scheduled 9 October 2026, Sundays (do-weekly.yml; the Mac Mini first).
