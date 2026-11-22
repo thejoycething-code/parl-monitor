@@ -40,18 +40,23 @@ def perf_conn(rows):
     conn = sqlite3.connect(":memory:")
     conn.row_factory = sqlite3.Row
     db.init_db(conn)
+    conn.execute("DROP TABLE campaign_performance")  # schema's; a lean copy below
     conn.execute("CREATE TABLE campaign_performance (petition_id INTEGER, "
                  "name TEXT, areas TEXT, new_members INTEGER, "
-                 "signatures INTEGER, logged_at TEXT)")
-    for pid, name, areas, new_members in rows:
+                 "signatures INTEGER, logged_at TEXT, launch_date TEXT)")
+    for row in rows:
+        pid, name, areas, new_members = row[:4]
+        launch = row[4] if len(row) > 4 else "2025-06-01"
         conn.execute("INSERT INTO campaign_performance (petition_id, name, "
-                     "areas, new_members, signatures, logged_at) "
-                     "VALUES (?,?,?,?,?, '2026-08-20')",
+                     "areas, new_members, signatures, logged_at, "
+                     "launch_date) VALUES (?,?,?,?,?, '2026-08-20', ?)",
                      (pid, name, json.dumps(areas), new_members,
-                      new_members * 4))
+                      new_members * 4, launch))
     conn.commit()
     return conn
 
+
+TIM_TODAY = datetime.date(2026, 10, 19)
 
 NI_SUBJECT = {"kind": "consultation", "areas": [6], "nation": "N. Ireland",
               "title": "Consultation on the RE Core Syllabus",
@@ -67,7 +72,7 @@ class TimCandidateTests(unittest.TestCase):
             (17165, "Protect Christian Teaching in NI Schools", [8], 29509),
             (12992, "Stop LGBT indoctrination clubs in schools", [6], 4417),
             (14001, "Defend marriage", [3], 9000)])
-        got = mb.tim_candidates(conn, NI_SUBJECT)
+        got = mb.tim_candidates(conn, NI_SUBJECT, TIM_TODAY)
         self.assertEqual([c["id"] for c in got], [17165, 12992])
 
     def test_westminster_subjects_use_area_overlap_only(self):
@@ -75,13 +80,28 @@ class TimCandidateTests(unittest.TestCase):
             (17165, "Protect Christian Teaching in NI Schools", [8], 29509),
             (12992, "Stop LGBT indoctrination clubs in schools", [6], 4417)])
         subject = dict(NI_SUBJECT, nation=None)
-        self.assertEqual([c["id"] for c in mb.tim_candidates(conn, subject)],
+        self.assertEqual([c["id"] for c in mb.tim_candidates(conn, subject,
+                                                             TIM_TODAY)],
                          [12992])
+
+    def test_only_petitions_launched_9_to_24_months_ago(self):
+        # campaign-brief-filler 0.1.2: newer signers are not inactive yet,
+        # older ones have gone cold. Launch dates relative to 19 Oct 2026.
+        conn = perf_conn([
+            (1, "Schools petition, 8 months", [6], 50, "2026-02-15"),
+            (2, "Schools petition, 10 months", [6], 40, "2025-12-15"),
+            (3, "Schools petition, 23 months", [6], 30, "2024-11-25"),
+            (4, "Schools petition, 25 months", [6], 20, "2024-09-15"),
+            (5, "Schools petition, no date", [6], 10, None)])
+        got = mb.tim_candidates(conn, dict(NI_SUBJECT, nation=None),
+                                TIM_TODAY)
+        self.assertEqual([c["id"] for c in got], [2, 3])
 
     def test_the_whitelist_is_capped_and_ranked(self):
         conn = perf_conn([(9000 + i, "Education petition {0}".format(i),
                            [6], i) for i in range(20)])
-        got = mb.tim_candidates(conn, dict(NI_SUBJECT, nation=None))
+        got = mb.tim_candidates(conn, dict(NI_SUBJECT, nation=None),
+                                TIM_TODAY)
         self.assertEqual(len(got), 15)
         self.assertEqual(got[0]["new_members"], 19)
 
@@ -466,8 +486,9 @@ class MarkdownReflectsTheOctoberRulesTests(unittest.TestCase):
         self.assertIn("**Where it stands:**", md)
         self.assertNotIn("| Background / Context |", md)
         self.assertIn("### RF#1 ", md)
-        self.assertIn("Plan score (-10..+10): 2", md)
-        self.assertIn("Plan score (-10..+10): [CAMPAIGNER]", md)
+        # One label per row, carried by the comment itself (sample brief
+        # review, 19 October 2026): no second "-10..+10" header line.
+        self.assertNotIn("-10..+10", md)
         self.assertIn("Backlash check: none", md)
         self.assertIn("Expected by the end of the classical series: 1 "
                       "signatures  \nScore:", md)

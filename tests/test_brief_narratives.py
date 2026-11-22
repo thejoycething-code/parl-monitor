@@ -54,10 +54,14 @@ def store():
                  "'2026-10-10', 'consultation', 'consultation', 'Consultation on relationships "
                  "education guidance', 'https://www.gov.uk/x', '[6]', 3, 'Parents lose their say.', "
                  "'2026-12-01', 1)")
+    conn.execute("DROP TABLE campaign_performance")  # schema's; a lean copy below
     conn.execute("CREATE TABLE campaign_performance (petition_id INTEGER, name TEXT, areas TEXT, "
-                 "new_members INTEGER, signatures INTEGER, logged_at TEXT, final INTEGER)")
+                 "new_members INTEGER, signatures INTEGER, logged_at TEXT, final INTEGER, "
+                 "launch_date TEXT)")
+    # Launched a year ago: inside the TIM window (9 to 24 months) whenever the suite runs.
+    launched = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
     conn.execute("INSERT INTO campaign_performance VALUES (17165, 'Stop assisted suicide', '[2]', "
-                 "900, 4000, '2026-10-01', 1)")
+                 "900, 4000, '2026-10-01', 1, ?)", (launched,))
     conn.commit()
     return conn
 

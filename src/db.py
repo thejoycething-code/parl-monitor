@@ -1692,6 +1692,52 @@ CREATE TABLE IF NOT EXISTS brief_log (
   drive_file_id TEXT,
   followup_gid TEXT
 );
+CREATE TABLE IF NOT EXISTS campaign_performance (
+  -- EN GB campaign figures per petition, the RF#1 benchmark the Campaigns
+  -- Briefs score against. Written by tools/log_campaign_performance.py (hand
+  -- logs), tools/load_looker_campaigns.py and, from 19 October 2026,
+  -- tools/looker_live.py (live Looker figures before every brief run); read
+  -- by tools/make_briefs.py. The writers still create it at the point of
+  -- use; declaring it here puts the live pull's shared state in db.TABLES.
+  -- Columns match the live table exactly, so init_db is a no-op on every
+  -- store that already has it.
+  petition_id INTEGER PRIMARY KEY,
+  name TEXT,
+  launch_date TEXT,
+  last_activity TEXT,
+  new_members INTEGER,
+  reactivated INTEGER,
+  signatures INTEGER,
+  areas TEXT,
+  source TEXT,
+  logged_at TEXT,
+  raised_eur REAL,
+  donations_once INTEGER,
+  donations_monthly INTEGER,
+  monthly_12mo_eur REAL,
+  final INTEGER
+);
+CREATE TABLE IF NOT EXISTS looker_campaigns (
+  -- Looker campaign figures (signatures, new members, email-attributed EUR)
+  -- per Looker program key. Written by tools/load_looker_campaigns.py (the
+  -- hand export) and tools/looker_live.py (Bluebook 3.0 money, live); read
+  -- by tools/make_briefs.py for RF#1. Declared here for the same reason as
+  -- campaign_performance; columns in the live table's order.
+  program TEXT PRIMARY KEY,
+  list_name TEXT,
+  campaign_name TEXT,
+  bound TEXT,
+  looker_topic TEXT,
+  start_date TEXT,
+  signatures INTEGER,
+  new_members INTEGER,
+  otd_eur REAL,
+  md_eur REAL,
+  sent_emails INTEGER,
+  areas TEXT,
+  logged_at TEXT NOT NULL,
+  area_source TEXT
+);
 CREATE TABLE IF NOT EXISTS publish_log (
   -- Which Slack canvas and channel message carry which week's WESTMINSTER
   -- edition. Written by run_monday.py after a successful publish; read by
@@ -2284,6 +2330,8 @@ def record_gaps(conn, feed, details, edition=None):
 
 # Tables the schema is expected to create; used by init verification and tests.
 TABLES = (
+    "campaign_performance",
+    "looker_campaigns",
     "items",
     "sweep_log",
     "petitions",

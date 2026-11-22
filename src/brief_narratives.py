@@ -78,9 +78,13 @@ FIELD_LIMITS = {
     "ask": (60, 2500), "injustice": (120, 5000), "arguments": (150, 6500),
     "urgency": (80, 3500), "listen": (40, 2000), "bad_outcome": (40, 1800),
     "good_outcome": (40, 1800), "offline": (30, 1800), "tim": (10, 1500),
-    "image": (30, 1200), "rf4_gain": (40, 2000), "rf4_cost": (60, 2500),
+    "image": (30, 1200), "rf2": (40, 2000), "rf3": (40, 2000),
+    "rf4_gain": (40, 2000), "rf4_cost": (60, 2500),
 }
-OPTIONAL = {"addressee", "tim"}
+# rf2 and rf3 joined with campaign-brief-filler 0.1.2 (19 October 2026);
+# optional so narratives drafted before then still pass, but a drafted one
+# must end in its Score: line like rf4_gain.
+OPTIONAL = {"addressee", "tim", "rf2", "rf3"}
 BACKGROUND_LABELS = ("**What:**", "**Who:**", "**Where it stands:**",
                      "**What's next:**", "**Why it matters:**")
 
@@ -157,7 +161,7 @@ Checked on the way back (a breach sends the item back to the queue): British
 spelling, no em dashes, no markdown headings (lines starting #), the campaign
 name opening "Tell ", the Background ending in its five bold labelled lines
 (**What:**, **Who:**, **Where it stands:**, **What's next:**, **Why it
-matters:**), rf4_gain ending in a "Score:" line, rf4_cost carrying a
+matters:**), rf2, rf3 and rf4_gain ending in a "Score:" line, rf4_cost carrying a
 "Backlash check:" line and a "Score:" line, and these lengths in characters:
 {limits}.
 
@@ -383,6 +387,9 @@ def check_fields(fields, record_text, wanted, tim_ids=None):
     for q in _QUOTE.findall(bg):
         if len(q.split()) >= 6 and _norm(q).strip(" .,;:") not in record_norm:
             return "background quotes words the record does not hold: {0!r}".format(q[:80])
+    for fid in ("rf2", "rf3"):
+        if fid in fields and not re.search(r"^Score:", fields[fid], re.M):
+            return "{0} has no 'Score:' line".format(fid)
     if not re.search(r"^Score:", fields["rf4_gain"], re.M):
         return "rf4_gain has no 'Score:' line"
     if not re.search(r"^Backlash check:", fields["rf4_cost"], re.M):
