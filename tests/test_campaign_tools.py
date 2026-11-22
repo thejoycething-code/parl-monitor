@@ -82,6 +82,29 @@ class PressureMapTests(unittest.TestCase):
         self.assertTrue(pm.inside_repo(os.path.join(ROOT, "data", "x.csv")))
         self.assertEqual(pm.main(["--import", os.path.join(ROOT, "data", "x.csv")]), 1)
 
+    def test_several_files_count_each_person_once_by_email(self):
+        d = tempfile.mkdtemp()
+        a, b, c = (os.path.join(d, n) for n in ("a.csv", "b.csv", "c.csv"))
+        with open(a, "w") as fh:
+            fh.write("Email,Postcode\nX@x.org,SW1A 1AA\ny@x.org,SW1A 1AA\nx@x.org ,SW1A 1AA\n")
+        with open(b, "w") as fh:
+            fh.write("email,Post Code\nx@x.org,SW1A1AA\nz@x.org,M1 1AE\n")
+        with open(c, "w") as fh:
+            fh.write("Postcode\nM1 1AE\n")
+        counts, no_mail = pm.read_many([a, b, c])
+        self.assertEqual(counts, {"SW1A 1AA": 2, "M1 1AE": 2})          # x once, y, z, and c's one row
+        self.assertEqual(no_mail, ["c.csv"])
+        calls = []
+        orig = pm.lookup
+        pm.lookup = lambda client, counts: calls.append(dict(counts)) or {}
+        try:
+            out = os.path.join(d, "out.csv")
+            self.assertEqual(pm.main(["--import", a, b, "--out", out]), 0)
+        finally:
+            pm.lookup = orig
+        self.assertEqual(calls, [{"SW1A 1AA": 2, "M1 1AE": 1}])
+        self.assertNotIn("x.org", open(out).read())
+
     def test_a_missing_export_is_a_plain_error_not_a_traceback(self):
         self.assertEqual(pm.main(["--import", "/no/such/export.csv"]), 1)
 
