@@ -195,7 +195,13 @@
 "10/3318": "10/3318",
 "10/3319": "10/3319",
 "10/3326": "10/2621",
+"10/3326-A": "10/2621",
 "10/3335": "10/3335",
+"10/3367": "10/3367",
+"10/3368": "10/3368",
+"10/3369": "10/3369",
+"10/3378": "10/3267",
+"10/3398": "10/3398",
 "10/343": "10/343",
 "10/376": "10/319",
 "10/384": "10/384",
@@ -8215,6 +8221,50 @@
 "term": 6,
 "tier": 2,
 "title": "Informacja Rzecznika Praw Dziecka o skutkach obowiązywania Ustawy z dnia 10 czerwca 2010 roku o zmianie ustawy o przeciwdziałaniu przemocy w rodzinie oraz niektórych innych ustaw"
+},
+{
+"areas": "[8]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"Fundusz* Kościeln*\", \"Kościel*\", \"duchown*\"]",
+"number": "3367",
+"process_key": "10/3367",
+"start_date": "2026-10-29",
+"term": 10,
+"tier": 1,
+"title": "Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego"
+},
+{
+"areas": "[1]",
+"document_type": "projekt uchwały",
+"matched_terms": "[\"zdrowi* prokreacyjn*\"]",
+"number": "3368",
+"process_key": "10/3368",
+"start_date": "2026-11-09",
+"term": 10,
+"tier": 2,
+"title": "Poselski projekt uchwały w sprawie ustanowienia dnia 7 maja Ogólnopolskim Dniem Zdrowia Prokreacyjnego"
+},
+{
+"areas": "[9]",
+"document_type": "informacja rządowa",
+"matched_terms": "[\"Aktywn* rodzic*\"]",
+"number": "3369",
+"process_key": "10/3369",
+"start_date": "2026-11-05",
+"term": 10,
+"tier": 2,
+"title": "Sprawozdanie Rady Ministrów z realizacji ustawy o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka -\"Aktywny rodzic\" za okres od 01.10.2024 do 31.12.2025 r."
+},
+{
+"areas": "[9]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"rozwod*\"]",
+"number": "3398",
+"process_key": "10/3398",
+"start_date": "2026-11-18",
+"term": 10,
+"tier": 2,
+"title": "Rządowy projekt ustawy o zmianie niektórych ustaw w związku z rozwojem rejestrów publicznych prowadzonych z wykorzystaniem systemu rejestrów państwowych"
 }
 ]
 }

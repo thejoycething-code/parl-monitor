@@ -4409,7 +4409,7 @@
       "sha256": "9ff555d56bb34fc6bc539acec7f2b381b561d61cccc0a024e47ea85d29014846"
     },
     "2026-11-22": {
-      "bytes": 5185838,
+      "bytes": 16920964,
       "feeds": [
         "bills",
         "committee",
@@ -4420,15 +4420,26 @@
         "govuk",
         "hansard",
         "legislation-gov-uk",
+        "member-intel",
+        "pl-agenda",
+        "pl-chamber",
+        "pl-govdocs",
+        "pl-ministers",
+        "pl-petitions",
+        "pl-pq-answers",
+        "pl-regional-agenda",
+        "pl-regions",
+        "pl-rollcalls",
         "pq",
         "stats",
         "whatson",
         "wms"
       ],
-      "files": 978,
+      "files": 1488,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-22T02:50:53Z",
-      "sha256": "4dc806189425f56225115f1b25b79331f602814c84990a0e2f2f97f573f6f473"
+      "published_utc": "2026-11-22T04:30:29Z",
+      "sha256": "603b343469032801118d1a3284438753cbabf6691f1c10e4a9682d41ac8108b8"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
