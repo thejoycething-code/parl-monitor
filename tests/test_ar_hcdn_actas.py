@@ -460,8 +460,13 @@ class Ar4Tests(unittest.TestCase):
     def test_the_weekly_runs_it_on_the_mini_only(self):
         job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
         self.assertIn("python3 tools/ar_hcdn_actas.py", job)
-        step = job.split("python3 tools/ar_hcdn_actas.py", 1)[0].rsplit("\nif ", 1)[1]
-        self.assertIn('"${GITHUB_ACTIONS:-}" != "true"', step)
+        # The Mini's own step (the last one in the script) stays off GitHub's
+        # backup run; GitHub reads the host only as the half, behind
+        # AR_HCDN_HALF (AR4 as changed by Chris, 22 November 2026).
+        mini = job.rsplit("python3 tools/ar_hcdn_actas.py", 1)[0].rsplit("\nif ", 1)[1]
+        self.assertIn('"${GITHUB_ACTIONS:-}" != "true"', mini)
+        half = job.split("python3 tools/ar_hcdn_actas.py", 1)[0].rsplit("\n  if ", 1)[1]
+        self.assertIn('"${AR_HCDN_HALF:-}" = "true"', half)
         flow = open(os.path.join(ROOT, ".github", "workflows", "ar-weekly.yml"), encoding="utf-8").read()
         self.assertIn("bash jobs/ar-weekly.sh", flow)
 

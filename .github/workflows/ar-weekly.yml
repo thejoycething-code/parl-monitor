@@ -36,6 +36,14 @@ on:
         description: "The Mini's half only: the Boletín Oficial and one register turn"
         type: boolean
         default: false
+      hcdn_half:
+        # With github_half: www.hcdn.gob.ar does not answer the Mini, so the
+        # half also reads its committee agenda, the actas probe and the Jefe de
+        # Gabinete's Informes (AR4 as changed by Chris, 22 November 2026,
+        # "Yes, change AR4"). Never by hand.
+        description: "With the half: also read www.hcdn.gob.ar (it does not answer the Mini)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -151,6 +159,7 @@ jobs:
           AR_RECLASSIFY: ${{ inputs.reclassify }}
           AR_SENATE_BACKFILL: ${{ inputs.senate_backfill }}
           AR_GITHUB_HALF: ${{ inputs.github_half }}
+          AR_HCDN_HALF: ${{ inputs.github_half == true && inputs.hcdn_half == true }}
           # The edition DMs Chris alone (src/country_edition.py forces his id).
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_DM_USER_ID: U05LJP0BT61

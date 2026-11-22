@@ -58,11 +58,20 @@ class WiringTests(unittest.TestCase):
         self.assertIn('AR_GITHUB_HALF', job)
         self.assertIn("AR_GITHUB_HALF: ${{ inputs.github_half }}", wf)
         self.assertIn("from-mini: ${{ inputs.github_half == true", wf)
-        # the half never reads www.hcdn.gob.ar (AR4): only the collector and the Boletín
         half = job.split('if [ "${AR_GITHUB_HALF:-}" = "true" ]; then', 1)[1].split("\nfi\n", 1)[0]
-        self.assertNotIn("ar_hcdn_actas", half)
         self.assertIn("--no-senate", half)
         self.assertIn("--sources bo", half)
+        # www.hcdn.gob.ar from GitHub only when the Mini found it silent (AR4 as
+        # changed by Chris, 22 November 2026): inside AR_HCDN_HALF, nowhere else.
+        hcdn = half.split('if [ "${AR_HCDN_HALF:-}" = "true" ]; then', 1)
+        self.assertEqual(len(hcdn), 2, "the half's HCDN steps sit behind AR_HCDN_HALF")
+        self.assertNotIn("ar_hcdn_actas", hcdn[0])
+        self.assertIn("ar_hcdn_actas.py", hcdn[1])
+        self.assertIn("ar_jgm_informes.py", hcdn[1])
+        self.assertIn('-f hcdn_half="$NEED_HCDN"', job)
+        self.assertIn("AR_HCDN_HALF: ${{ inputs.github_half == true && inputs.hcdn_half == true }}", wf)
+        # the Mini skips its own HCDN steps when GitHub read the host
+        self.assertEqual(job.count('if [ "${HCDN_ON_GITHUB:-}" = "true" ]; then'), 2)
 
     def test_gov_docs_step_passes_options(self):
         step = self.read("tools", "gov_docs_step.sh")

@@ -342,7 +342,10 @@ def main(argv=None):
     ap.add_argument("--max", type=int, default=MAX_PER_RUN)
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     args = ap.parse_args(argv)
-    if os.environ.get("GITHUB_ACTIONS") == "true":
+    # AR4 as changed by Chris on 22 November 2026 ("Yes, change AR4"): on
+    # GitHub only as the weekly's half, when www.hcdn.gob.ar does not
+    # answer the Mini (jobs/ar-weekly.sh sets AR_HCDN_HALF).
+    if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("AR_HCDN_HALF") != "true":
         print("{0}: not run on GitHub (AR4: hcdn hosts are read by the Mac Mini's scheduled "
               "monitor only)".format(FEED))
         return 0
