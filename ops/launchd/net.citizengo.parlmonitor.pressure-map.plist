@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The weekly pressure map on the Mac Mini (jobs/pressure-map.sh): Saturdays 07:40 London.
+     Exports the EN_GB dynamic list from Iterable in the job's own signed-in Chrome profile,
+     counts supporters per Westminster seat, deletes the export, commits data/seat-supporters.csv.
+     Mac Mini only: no GitHub workflow and no mini-check gate. Time limit 40 minutes.
+     Needs: Playwright (python3 -m pip install playwright; it drives the installed Chrome),
+     ITERABLE_LIST_ID in ~/runner/settings, and Chris signed in once with
+     python3 tools/iterable_export.py --sign-in (at the Mini's screen).
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.pressure-map.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.pressure-map</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
+    <string>pressure-map</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>JOB_TIMEOUT</key>
+    <string>2400</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>7</integer><key>Minute</key><integer>40</integer></dict>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/runner/logs/pressure-map.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/runner/logs/pressure-map.log</string>
+</dict>
+</plist>
