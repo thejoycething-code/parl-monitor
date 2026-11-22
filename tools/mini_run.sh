@@ -910,7 +910,7 @@ elif [ -n "$store_unpublished" ]; then
   # the untracked briefs in, and the rerun briefed the same nine bills again.
   # The Today page's messages (data/today/) record DMs too: each stood in
   # for a DM that was not sent, so it must not be lost with the store.
-  for d in data/briefs data/vote-briefs data/today; do
+  for d in data/briefs data/vote-briefs data/today data/vote-kits; do
     [ -e "$d" ] && git add -A -- "$d"
   done
 else
