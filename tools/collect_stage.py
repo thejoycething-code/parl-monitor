@@ -143,9 +143,14 @@ def _commit_dirs(job):
             lines = handle.readlines()
         for line in lines:
             if line.startswith("# mini_run: commit "):
-                extra = line[len("# mini_run: commit "):].strip()
-                if extra and not extra.startswith(("data", "/")) and ".." not in extra:
-                    out.append(extra)
+                # Several folders on one line, split on whitespace as
+                # tools/mini_run.sh does (`for extra in $(sed ...)`). Read
+                # whole, "editions profiles briefs reviews" named no folder,
+                # so from 14 to 22 November no lane job's editions, profiles,
+                # briefs or reviews were saved (br "editions behind").
+                for extra in line[len("# mini_run: commit "):].split():
+                    if not extra.startswith(("data", "/")) and ".." not in extra:
+                        out.append(extra)
     except OSError:
         pass
     return out

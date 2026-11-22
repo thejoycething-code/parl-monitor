@@ -169,6 +169,44 @@ class RoundTripTests(unittest.TestCase):
         self.assertFalse(db_state.has_capture(self.writers.db))
 
 
+class CommitDirsTests(unittest.TestCase):
+    """22 November 2026: "# mini_run: commit editions profiles briefs reviews"
+    was read as ONE folder, so no lane job's editions, profiles, briefs or
+    reviews were saved from 14 November. Split as tools/mini_run.sh does."""
+
+    def setUp(self):
+        self.mod = load_tool()
+        self.root = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.root, True)
+        os.makedirs(os.path.join(self.root, "jobs"))
+        self.old_root, self.mod.ROOT = self.mod.ROOT, self.root
+
+    def tearDown(self):
+        self.mod.ROOT = self.old_root
+
+    def dirs(self, text):
+        with open(os.path.join(self.root, "jobs", "x.sh"), "w", encoding="utf-8") as h:
+            h.write(text)
+        return self.mod._commit_dirs("x")
+
+    def test_several_folders_on_one_line(self):
+        self.assertEqual(self.dirs("# mini_run: commit editions profiles briefs reviews\n"),
+                         ["editions", "profiles", "briefs", "reviews"])
+
+    def test_a_file_path_and_unsafe_names(self):
+        self.assertEqual(self.dirs("# mini_run: commit editions reviews docs/judge-eval.md\n"
+                                   "# mini_run: commit data/x ../up /abs partner_site/ni-votes.html\n"),
+                         ["editions", "reviews", "docs/judge-eval.md", "partner_site/ni-votes.html"])
+
+    def test_every_real_job_line_names_existing_folders(self):
+        jobs = os.path.join(ROOT, "jobs")
+        self.mod.ROOT = ROOT
+        for name in sorted(os.listdir(jobs)):
+            if name.endswith(".sh"):
+                for d in self.mod._commit_dirs(name[:-3]):
+                    self.assertNotIn(" ", d, name)
+
+
 class WrapperTests(unittest.TestCase):
     def src(self):
         with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:
