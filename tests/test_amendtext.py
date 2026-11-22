@@ -111,6 +111,16 @@ class AmendTextTests(unittest.TestCase):
         self.run_once()
         self.assertEqual(self.reader.calls - calls, 1)
 
+    def test_an_unreadable_text_is_recorded_once(self):
+        """22 November 2026: asked again every run, recorded once."""
+        self.run_once(today="2026-11-14")
+        self.conn.execute("UPDATE gaps SET edition='2026-11-14'")
+        calls = self.reader.calls
+        self.run_once(today="2026-11-21")
+        self.assertEqual(self.reader.calls - calls, 1)          # still asked again
+        rows = self.conn.execute("SELECT edition FROM gaps WHERE feed='xx-amendment-text'").fetchall()
+        self.assertEqual([r[0] for r in rows], ["2026-11-14"])  # but not recorded again
+
     def test_reapply_after_collector_reset(self):
         self.run_once()
         self.conn.execute("UPDATE xx_divisions SET areas='[]', matched_terms='[]', tier=NULL "

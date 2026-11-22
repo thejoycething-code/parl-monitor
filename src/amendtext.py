@@ -337,6 +337,17 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     conn.commit()
     if record_gaps and gaps:
         feed = "{0}-amendment-text".format(reader.cc)
+        # RECORDED ONCE (22 November 2026, Chris: "Yes, quiet them"). An
+        # unreadable text is asked again every run (a document can be fixed at
+        # the source) but a gap already on record is not recorded again: the
+        # same scanned or headless PDFs filled the table every week (26 a run
+        # in Argentina and in Hungary). The summary line above still counts them.
+        seen = {r[0] for r in conn.execute("SELECT detail FROM gaps WHERE feed = ?", (feed,))}
+        known = sum(1 for g in gaps if g in seen)
+        gaps = [g for g in gaps if g not in seen]
+        if known:
+            log("  {0}: {1} unreadable text(s) already on record, not recorded again".format(
+                reader.cc.upper(), known))
         for g in gaps[:MAX_GAP_ROWS]:
             db.record_gap(conn, feed, g)
         if len(gaps) > MAX_GAP_ROWS:
