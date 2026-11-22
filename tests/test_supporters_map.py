@@ -33,7 +33,7 @@ class SupportersMapTests(unittest.TestCase):
         page = cs.index_page([], DV, [], [], got, DEV)
         self.assertIn('<button data-c="sup">Supporters</button>', page)
         self.assertIn('<button data-s="mk">Marketable</button><button data-s="nm">Not marketable</button>', page)
-        self.assertIn("marketable ones are those we may email", page)
+        self.assertIn("marketable ones are those a UK send reaches", page)
         self.assertNotIn("—", page.split("<script")[0])
 
     def test_without_marketable_there_is_no_split_and_without_counts_no_mode(self):
