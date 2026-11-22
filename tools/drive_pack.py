@@ -27,7 +27,7 @@ def main():
     args = ap.parse_args()
     url, done = drivepack.publish(args.pack.rstrip("/"), log=print, dry_run=args.dry_run, prune=args.prune)
     n_up = sum(1 for d in done if not d.get("skipped")); n_skip = sum(1 for d in done if d.get("skipped"))
-    print("%s\n%d uploaded, %d already there" % (url, n_up, n_skip))
+    print("%s\n%d uploaded, %d already there" % (url or "(no folder yet: a dry run creates nothing)", n_up, n_skip))
 
 
 if __name__ == "__main__":

@@ -41,13 +41,17 @@ def _token():
     return token, pbd.FOLDER_ID, pbd.api
 
 
-def home_folder(api, token, drive_id, name=DRIVE_NAME):
-    """The id of the "Parliamentary Monitor" folder at the top of the shared drive, made once."""
-    folder_id, _made = find_or_create_folder(api, token, drive_id, name, drive_id)
+def home_folder(api, token, drive_id, name=DRIVE_NAME, create=True):
+    """The id of the "Parliamentary Monitor" folder at the top of the shared drive, made
+    once (or None when `create` is False and it is not there yet)."""
+    folder_id, _made = find_or_create_folder(api, token, drive_id, name, drive_id, create=create)
     return folder_id
 
 
-def find_or_create_folder(api, token, parent_id, name, drive_id):
+def find_or_create_folder(api, token, parent_id, name, drive_id, create=True):
+    """(id, made). With create=False a missing folder is (None, False): a dry run looks
+    and never writes (22 Nov 2026: `drive_pack.py --dry-run` made the Immigration and
+    Asylum Bill folder in the shared drive)."""
     q = urllib.parse.urlencode({
         "q": "name = '%s' and '%s' in parents and mimeType = 'application/vnd.google-apps.folder' and trashed = false" % (name.replace("'", "\\'"), parent_id),
         "corpora": "drive", "driveId": drive_id, "includeItemsFromAllDrives": "true", "supportsAllDrives": "true",
@@ -55,6 +59,8 @@ def find_or_create_folder(api, token, parent_id, name, drive_id):
     got = api(token, "https://www.googleapis.com/drive/v3/files?" + q)
     if got.get("files"):
         return got["files"][0]["id"], False
+    if not create:
+        return None, False
     made = api(token, "https://www.googleapis.com/drive/v3/files?supportsAllDrives=true",
                {"name": name, "mimeType": "application/vnd.google-apps.folder", "parents": [parent_id]})
     return made["id"], True
@@ -241,11 +247,14 @@ def publish(pack_dir, log=print, dry_run=False, api=None, token=None, drive_id=N
     if api is None:
         token, drive_id, api = _token()
     sub = folder_name(state)
-    folder_id, made = find_or_create_folder(api, token, home_folder(api, token, drive_id), sub, drive_id)
+    home = home_folder(api, token, drive_id, create=not dry_run)
+    folder_id, made = find_or_create_folder(api, token, home, sub, drive_id, create=not dry_run) if home else (None, False)
     if made:
         log("  created the folder '%s' in %s" % (sub, DRIVE_NAME))
-    url = "https://drive.google.com/drive/folders/" + folder_id
-    have = existing_files(api, token, folder_id, drive_id)
+    if folder_id is None:
+        log("  would create the folder '%s' in %s" % (sub, DRIVE_NAME))
+    url = "https://drive.google.com/drive/folders/" + folder_id if folder_id else None
+    have = existing_files(api, token, folder_id, drive_id) if folder_id else {}
     done = []
     wanted = set()
     for path, name in deliverables(pack_dir):
