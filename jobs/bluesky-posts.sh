@@ -6,6 +6,8 @@
 # keep those on our ground, have the free session judge read each onto the
 # stance scale, then publish the store. src/on_record.py pairs them with the
 # member's votes at the next deploy. No key, no spend, nothing from GitHub.
+# The judge reads every unread post in member_posts, so the X and Facebook
+# posts Tuesday's jobs/social-posts.sh kept are read here too.
 #
 # MINI ONLY, NO GITHUB WORKFLOW: a missed week is caught up by the next, since
 # the look back (30 days) is longer than the gap.

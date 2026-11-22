@@ -143,7 +143,8 @@ def render(person, chamber, today):
         from src import on_record
         out += ["## Said versus voted", "",
                 "_Words and the nearest vote on the same subject read as pointing opposite ways "
-                "(src/on_record.py). Draft readings: a lead to check, never a charge._", ""]
+                "(src/on_record.py). Draft readings: a lead to check, never a charge. "
+                + on_record.COVERAGE_NOTE + "_", ""]
         out += on_record.lines(p["on_record"])
         out.append("")
 
