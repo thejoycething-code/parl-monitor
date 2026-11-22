@@ -15,6 +15,10 @@ at developers.facebook.com, open the Graph API Explorer, pick the app and
 generate a User access token, then exchange it for a long-lived one
 (about 60 days). Save it in Proton Pass and add a line to
 config/secrets.yaml.tpl:  meta_ad_library_token: "{{ pass://... }}"
+Then put its expiry date in the Mini's ~/runner/settings as
+META_AD_TOKEN_EXPIRES=YYYY-MM-DD: the 07:30 health DM warns ten days before
+(tools/health_summary.meta_token_lines), and says so every morning if the API
+refuses the token (TOKEN_REFUSED). Renew it the same way and update the date.
 
 HOW: for each member with a Facebook page (member_contact 'facebook'), the
 ads that ran in the UK as political or issue ads and name the member, then
@@ -50,6 +54,9 @@ FIELDS = ("id,page_id,page_name,ad_delivery_start_time,ad_delivery_stop_time,ad_
           "ad_snapshot_url,spend,impressions,bylines")
 SINCE = "2024-07-04"
 MAX_PAGES = 5
+# Said when the API refuses the token; tools/health_summary.py repeats it every
+# morning until a run reads ads again (the token lasts about 60 days).
+TOKEN_REFUSED = "Meta Ad Library token refused"
 
 
 def _norm(text):
@@ -130,8 +137,10 @@ def run(conn, client, token, tax, wl, today, log=print):
             gaps += 1
             log("  [gap] {0}: {1}: {2}".format(FEED, name, getattr(exc, "cause", exc)))
             if gaps >= 3 and not stored:
-                log("  [gap] {0}: three failures and nothing read: the token or the API refuses us; "
-                    "stopping".format(FEED))
+                code = getattr(getattr(exc, "cause", None), "code", None)
+                log("  [gap] {0}: three failures and nothing read: {1}; stopping".format(
+                    FEED, TOKEN_REFUSED + " (HTTP {0}): renew it".format(code) if code in (400, 401, 403)
+                    else "the API refuses us"))
                 break
             continue
         mine = [a for a in ads if own_page(a.get("page_name"), name, known.get(mid, set()), a.get("page_id"))]

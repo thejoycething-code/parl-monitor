@@ -379,6 +379,72 @@ def pass_lines(runner=None, now=None):
     return out
 
 
+META_TOKEN_WARN_DAYS = 10
+
+
+def meta_token_lines(runner=None, now=None):
+    """The Meta Ad Library token's expiry (tools/mp_ads.py; 22 November 2026,
+    Chris: "Build ... 6"): META_AD_TOKEN_EXPIRES=YYYY-MM-DD in
+    ~/runner/settings, a warning from ten days before. Silent without it."""
+    runner = runner or os.path.join(os.path.expanduser("~"), "runner")
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    try:
+        with open(os.path.join(runner, "settings"), encoding="utf-8") as handle:
+            lines = handle.read().splitlines()
+    except OSError:
+        return []
+    out = []
+    for line in lines:
+        if not line.startswith("META_AD_TOKEN_EXPIRES="):
+            continue
+        try:
+            day = datetime.date.fromisoformat(line.split("=", 1)[1].strip().strip("'\""))
+        except ValueError:
+            continue
+        left = (day - now.date()).days
+        if left <= META_TOKEN_WARN_DAYS:
+            out.append("• :warning: the Meta Ad Library token {0} {1}{2}: make a new long-lived one, "
+                       "replace it in Proton Pass and update META_AD_TOKEN_EXPIRES (tools/mp_ads.py)".format(
+                           "expired" if left < 0 else "expires", day,
+                           "" if left < 0 else " ({0} days)".format(left)))
+    return out
+
+
+def backfill_lines(db_path, now=None):
+    """The X and Facebook post backfill's progress (tools/social_posts.py;
+    22 November 2026, Chris: "Build ... 4"): accounts still to look up, posts
+    still to read, the last week's pace and a rough finish. Silent once both
+    are done, or without the tables."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    try:
+        conn = sqlite3.connect("file:{0}?mode=ro".format(db_path), uri=True)
+    except sqlite3.Error:
+        return []
+    try:
+        import social_posts as sp
+        if not sp._has(conn, "social_seen"):
+            return []
+        accounts, unread = sp.left(conn)
+        if not accounts and not unread:
+            return []
+        week = (now.date() - datetime.timedelta(days=7)).isoformat()
+        done = conn.execute("SELECT COUNT(*) FROM social_seen WHERE fetched_on >= ?", (week,)).fetchone()[0]
+    except Exception as exc:                                # noqa: BLE001
+        return ["• social posts backfill: progress not read ({0})".format(str(exc)[:120])]
+    finally:
+        conn.close()
+    line = "• social posts backfill: {0:,} account(s) still to look up, {1:,} post(s) still to read; ".format(
+        accounts, unread)
+    if done:
+        days = unread / (done / 7.0)
+        line += "{0:,} read in the last 7 days, so about {1} at this pace (done about {2})".format(
+            done, "{0:.0f} day(s)".format(days) if days < 14 else "{0:.0f} weeks".format(days / 7),
+            (now.date() + datetime.timedelta(days=round(days))).isoformat())
+    else:
+        line += "none read in the last 7 days"
+    return [line]
+
+
 def london(when):
     try:
         from zoneinfo import ZoneInfo
@@ -388,6 +454,7 @@ def london(when):
 
 
 BULK_LOGIN = "Open States bulk files now need a login"   # tools/us_states.BULK_LOGIN
+META_REFUSED = "Meta Ad Library token refused"          # tools/mp_ads.TOKEN_REFUSED
 
 
 def source_warnings(full):
@@ -405,6 +472,10 @@ def source_warnings(full):
             out.append("• :warning: {0} ({1} at {2}, {3} session file(s)); the state "
                        "legislatures fall back to the API's daily cap".format(
                            BULK_LOGIN, job, london(started), len(hit)))
+        if any(META_REFUSED in g for g in gaps):
+            out.append("• :warning: {0} ({1} at {2}): members' paid ads are not being read; make a new "
+                       "long-lived token and replace it in Proton Pass (tools/mp_ads.py)".format(
+                           META_REFUSED, job, london(started)))
     return out
 
 
@@ -564,7 +635,8 @@ def main(argv=None):
                   country_jobs=country_health.all_jobs() if countries else (),
                   store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
                   + (raw_size(os.path.join(ROOT, "data", "raw.json")) or [])
-                  + disk_lines() + pass_lines() or None,
+                  + disk_lines() + pass_lines() + meta_token_lines()
+                  + backfill_lines(os.path.join(ROOT, "data", "parl-monitor.db"), now) or None,
                   stalls=stalls, warnings=source_warnings(full))
     print(text)
     if "--dm" in argv:
