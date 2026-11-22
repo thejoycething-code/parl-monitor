@@ -28,11 +28,7 @@ import os
 import re
 
 SITE = "https://parliamentary-monitor.vercel.app"
-GUIDES_SQL = """CREATE TABLE IF NOT EXISTS response_guides (
-  -- Three points a supporter can make, written by the session judge with the
-  -- drafted response (tools/response_drafts.py; D4, 22 November 2026).
-  key TEXT PRIMARY KEY, guide TEXT NOT NULL, drafted_on TEXT NOT NULL
-)"""
+from src.db import RESPONSE_GUIDES_SQL as GUIDES_SQL  # noqa: E402  (the table lives in the store schema)
 SKIP_HEADINGS = re.compile(r"^(who|about|introduction|summary|conclusion|response|citizengo)", re.I)
 
 

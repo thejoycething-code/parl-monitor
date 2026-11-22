@@ -132,6 +132,11 @@ RESPONSE_DRAFTS_SQL = """CREATE TABLE IF NOT EXISTS response_drafts (
   drafted_by  TEXT, drafted_on TEXT NOT NULL,
   notified_on TEXT, decided_on TEXT
 )"""
+RESPONSE_GUIDES_SQL = """CREATE TABLE IF NOT EXISTS response_guides (
+  -- Three points a supporter can make, written by the session judge with the
+  -- drafted response (tools/response_drafts.py; D4, 22 November 2026).
+  key TEXT PRIMARY KEY, guide TEXT NOT NULL, drafted_on TEXT NOT NULL
+)"""
 OPPOSITION_ECHOES_SQL = """CREATE TABLE IF NOT EXISTS opposition_echoes (
   -- A member naming one of those organisations in Parliament (a speech,
   -- question or motion held in mp_events): who carries their lines.
@@ -2358,7 +2363,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3140,6 +3145,7 @@ TABLES = (
     "opposition_echoes",
     "petition_alerts",
     "response_drafts",
+    "response_guides",
     "publish_log",
     "stance",
     "pull_log",

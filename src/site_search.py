@@ -53,8 +53,10 @@ def _tracker_items(site_dir, base="/"):
                      # searched but not shown: the item's issue areas, so
                      # "assisted dying" finds the questions on it too
                      "x": " ".join(a if isinstance(a, str) else str(a.get("name", "")) for a in (i.get("areas") or [])),
-                     # C3's date chips: the item's own date (answered or tabled, else its latest event)
-                     "d": (got.group(1) if got else (max(dates)[:10] if dates else None))})
+                     })
+        day = got.group(1) if got else (max(dates)[:10] if dates else None)
+        if day:                  # C3's date chips: the item's own date (answered or tabled, else its latest event)
+            rows[-1]["d"] = day
     return rows
 
 
