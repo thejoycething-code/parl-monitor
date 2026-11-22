@@ -155,5 +155,32 @@ class AfterVoteTests(unittest.TestCase):
             shutil.rmtree(out)
 
 
+class DeskFeedTests(unittest.TestCase):
+    """E2 and E4: the division JSON the desk reads, and the calendar copy."""
+
+    def test_division_json(self):
+        import sys
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+        import division_brief
+        conn = store()
+        out = os.path.join(tempfile.mkdtemp(), "division-c777.json")
+        v = [Voter(member_id=1, name="A", party="Labour", seat="", vote="aye"),
+             Voter(member_id=2, name="B", party="Conservative", seat="", vote="no")]
+        got = division_brief.write_json(out, division(300, 200), v, conn=conn)
+        self.assertEqual((got["bill"], got["ayes"], got["noes"], got["date"]), ("Health Bill", 300, 200, "2026-11-25"))
+        self.assertEqual(got["url"], "https://votes.parliament.uk/Votes/Commons/Division/777")
+        self.assertEqual(json.load(open(out))["parties"], [["Conservative", 0, 1], ["Labour", 1, 0]])
+
+    def test_moments_rows(self):
+        import sys
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+        import mcp_sync
+        rows = mcp_sync.moments_rows(store(), TODAY)
+        self.assertTrue(rows)
+        self.assertEqual(len(rows[0]), len(mcp_sync.MOMENTS_COLS))
+        self.assertEqual(len({r[0] for r in rows}), len(rows))
+        self.assertIn("_moments", mcp_sync.OWN)
+
+
 if __name__ == "__main__":
     unittest.main()

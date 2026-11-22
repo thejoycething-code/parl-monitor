@@ -105,6 +105,18 @@ create table if not exists pm._editions (
   body      text not null
 );
 
+-- The campaigns calendar (src/moments.py), worked out at each sync (E4,
+-- 22 November 2026: the desk's Calendar reads it). tools/mcp_sync.py also
+-- creates it if absent.
+create table if not exists pm._moments (
+  key   text primary key,
+  date  date,
+  kind  text,
+  title text,
+  url   text,
+  note  text
+);
+
 reset role;
 
 -- Read-only SQL for the MCP. The query runs as pm_reader inside a read-only

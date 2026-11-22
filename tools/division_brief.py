@@ -247,6 +247,35 @@ def dm_text(division, voters, brief_url, previous=None):
     return "\n".join(lines)
 
 
+def write_json(path, division, voters, conn=None):
+    """E2 (Chris, 22 November 2026): the facts of the division for the desk's
+    "How your MPs voted" drafts (citizengo-meta-reports scripts/parl-vote-drafts.js,
+    which reads this folder on the same Mini). The board bill it is on, when
+    the store knows, and whether that bill reaches Scotland."""
+    bill, scotland = None, False
+    own = conn is None
+    conn = conn or vote_kits.open_store()
+    if conn is not None:
+        try:
+            b = vote_kits.board_bill_for(conn, division.title)
+            if b:
+                bill = b["title"]
+                ext = b.get("extent") or ""
+                scotland = ext in ("United Kingdom", "Great Britain") or "Scotland" in ext
+        except Exception:                                   # noqa: BLE001 - the JSON never fails the brief
+            pass
+        finally:
+            if own:
+                conn.close()
+    payload = {"id": division.id, "house": division.house, "title": " ".join((division.title or "").split()),
+               "date": str(division.date)[:10] if division.date else None, "ayes": division.aye_count,
+               "noes": division.no_count, "url": division.url, "bill": bill, "scotland": scotland,
+               "parties": [list(p) for p in party_splits(voters)[:6]]}
+    with open(path, "w", encoding="utf-8") as handle:
+        json.dump(payload, handle, ensure_ascii=False)
+    return payload
+
+
 def on_our_ground(title, tax, wl):
     entities = [e[0] for e in (wl.bill_titles or [])] + [e[0] for e in (wl.act_shorts or [])]
     if div_ingest.matches_watchlist(title, entities):
@@ -301,6 +330,7 @@ def run(date, out_dir=BRIEFS, force=False, dm=True, client=None, secrets=None, l
         written += 1
         url = "https://github.com/{0}/blob/main/{1}".format(REPO, os.path.relpath(path, ROOT))
         log("  {0}{1} {2}: brief written -> {3}".format(prefix, d.id, d.title, os.path.relpath(path, ROOT)))
+        write_json(path[:-3] + ".json", division, voters)
         text = dm_text(division, voters, url, previous)
         # D3 (Chris, 22 November 2026): on a board bill with a target list, the
         # after-the-vote kit beside the brief, and the DM goes straight away.
