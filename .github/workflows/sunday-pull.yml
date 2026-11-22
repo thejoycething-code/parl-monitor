@@ -292,6 +292,18 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/govuk_docs.py
+      - name: Pull ministers' meetings with groups on our issues (G2)
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/ministers_meetings.py
+      - name: Pull Electoral Commission donations from groups on our issues (G4)
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_ec_donations.py
+      - name: Pull NHS England's consultation hub (G5)
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/dg_consultations.py --nation nhse
       - name: Pull official statistics release calendars on our topics
         # GOV.UK's release calendar, Public Health Scotland's and National
         # Records of Scotland's -> stats_releases (tools/stats_watch.py,

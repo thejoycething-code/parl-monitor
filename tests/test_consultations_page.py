@@ -170,5 +170,25 @@ class Page(unittest.TestCase):
         self.assertNotIn("Migration only call", page)
 
 
+
+class NhsEngland(unittest.TestCase):
+    """G5 (Chris, 22 November 2026): NHS England's consultation hub, read like the NI and Scottish Citizen Space."""
+
+    def test_finder_parsed_and_shown_as_government(self):
+        from src import consultations_page as cp
+        from src.ingest import devolved
+        html = ('<ul><li class="x consultation-state-open"><h2><a href="/specialised-commissioning/gender-service/">'
+                'Draft service specification: children and young people\'s gender service</a></h2>'
+                '<span>We are seeking views on the draft service specification.</span>'
+                '<span>Opened</span> 3 November 2026</li></ul>')
+        got = devolved.parse_citizen_space_finder(html, "nhse", "https://www.engage.england.nhs.uk")
+        self.assertEqual(got[0].url, "https://www.engage.england.nhs.uk/specialised-commissioning/gender-service/")
+        conn = store()
+        conn.execute("INSERT INTO dg_consultations (key, nation, title, url, summary, opened, closes, areas, tier, first_seen, "
+                     "last_seen) VALUES ('nhse:/g/', 'nhse', 'Draft service specification', 'https://www.engage.england.nhs.uk/g/', "
+                     "'Views on the draft.', '2026-11-03', '2027-01-12', '[3]', 1, '2026-11-08', '2026-11-08')")
+        row = next(r for r in cp.devolved_rows(conn) if r["t"] == "Draft service specification")
+        self.assertEqual((row["w"], row["g"], row["s"]), ("NHS England", "government", "NHS England engagement hub"))
+
 if __name__ == "__main__":
     unittest.main()

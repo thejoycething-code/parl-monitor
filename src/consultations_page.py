@@ -43,7 +43,8 @@ REGULATORS = ("Ofcom", "Ofsted", "Ofqual", "Equality and Human Rights Commission
               "Charity Commission", "Competition and Markets Authority", "Human Fertilisation and Embryology Authority",
               "Human Tissue Authority", "Care Quality Commission", "General Medical Council", "Gambling Commission",
               "Advertising Standards Authority", "Office for Students")
-NATION_GOVT = {"scotland": "Scottish Government", "wales": "Welsh Government", "ni": "Northern Ireland Executive"}
+NATION_GOVT = {"scotland": "Scottish Government", "wales": "Welsh Government", "ni": "Northern Ireland Executive",
+               "nhse": "NHS England"}
 # The NI departments' Citizen Space paths (consultations.nidirect.gov.uk/<slug>/)
 NI_DEPTS = {"daera": "Department of Agriculture, Environment and Rural Affairs", "de": "Department of Education",
             "dfc": "Department for Communities", "dfe": "Department for the Economy", "dfi": "Department for Infrastructure",
@@ -156,8 +157,10 @@ def devolved_rows(conn):
         if nation == "ni":
             m = re.search(r"consultations\.nidirect\.gov\.uk/([a-z]+)/", url or "")
             who = NI_DEPTS.get(m.group(1), who) if m else who
-        out.append(_entry(_key(url), title, url, who, "devolved", _kind(title), areas, opened, closes, _plain(summary), tier,
-                          {"scotland": "consult.gov.scot", "wales": "gov.wales", "ni": "NI Citizen Space"}.get(nation, nation),
+        out.append(_entry(_key(url), title, url, who, "government" if nation == "nhse" else "devolved", _kind(title), areas,
+                          opened, closes, _plain(summary), tier,
+                          {"scotland": "consult.gov.scot", "wales": "gov.wales", "ni": "NI Citizen Space",
+                           "nhse": "NHS England engagement hub"}.get(nation, nation),
                           seen=seen))
     return out
 

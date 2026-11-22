@@ -117,6 +117,7 @@ def westminster(conn, labels, today, hidden=None):
             if m:
                 item_areas[int(m.group(1))] = _areas(areas)
     cards = []
+    opp = opposition_names()
     for b in conn.execute("SELECT * FROM committee_business WHERE kept = 1 ORDER BY id DESC").fetchall():
         b = dict(b)
         areas = _shown(_areas(b["areas"]) or item_areas.get(b["id"], []))
@@ -133,6 +134,7 @@ def westminster(conn, labels, today, hidden=None):
                              "tr": s["transcript_url"] or "", "w": wit})
         pubs = [dict(p) for p in conn.execute(
             "SELECT * FROM committee_publications WHERE business_id = ? ORDER BY published DESC, id DESC", (b["id"],))]
+        written = written_rows(conn, b["id"], opp)
         answered = {p["response_to"] for p in pubs if p["response_to"]}
         periods = json.loads(b["evidence_periods"] or "[]")
         open_calls = [p for p in periods if p.get("open") or (p.get("end") and p["end"][:10] >= today.isoformat())]
@@ -146,8 +148,38 @@ def westminster(conn, labels, today, hidden=None):
             "s": sessions,
             "p": [{"d": p["published"] or "", "ty": p["type"] or "", "t": p["description"], "u": p["url"],
                    "dep": p["responding_department"] or "", "rt": p["response_to"] or 0, "id": p["id"],
-                   "ans": p["id"] in answered} for p in pubs]})
+                   "ans": p["id"] in answered} for p in pubs],
+            "we": written})
     return cards
+
+
+def opposition_names(path=None):
+    """{lower-case name: organisation} from config/opposition.yaml, for G3's flag."""
+    import yaml
+    path = path or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "opposition.yaml")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            orgs = (yaml.safe_load(fh) or {}).get("orgs") or []
+    except (OSError, ValueError):
+        return {}
+    return {n.lower(): o["name"] for o in orgs for n in (o.get("names") or [o.get("name")]) if n}
+
+
+def written_rows(conn, business_id, opp=None):
+    """G3: who submitted written evidence, the other side's campaigns first (by
+    config/opposition.yaml). [{n, u, d, opp}]."""
+    if not _table(conn, "committee_written_evidence"):
+        return []
+    opp = opp or {}
+    out = []
+    for r in conn.execute("SELECT * FROM committee_written_evidence WHERE business_id = ? ORDER BY published DESC, id DESC",
+                          (business_id,)):
+        names = json.loads(r["organisations"] or "[]") or json.loads(r["witnesses"] or "[]")
+        label = ", ".join(names) or (r["reference"] or "Submission {0}".format(r["id"]))
+        hit = next((org for n in names for key, org in opp.items() if key in n.lower()), None)
+        out.append({"n": label, "u": r["url"] or "", "d": r["published"] or "", "opp": hit or ""})
+    out.sort(key=lambda w: (not w["opp"],))
+    return out
 
 
 GENERIC = re.compile(r"(?i)^(oral|written)?\s*(briefing|evidence|submission|paper)s?(\s+(from|by)\b.*)?$")
@@ -393,6 +425,10 @@ JS = r"""
     var left = (c.sc ? '<h4>Terms of reference</h4><div class="cm-sc">' + esc(c.sc) + '</div>' + (c.more ? '<p class="cm-s">Cut short: the full text is on the inquiry page.</p>' : '') : '') +
       (c.u ? '<p><a class="cm-s" href="' + esc(c.u) + '" target="_blank" rel="noopener"><b>The inquiry on committees.parliament.uk ↗</b></a>' + (c.od ? ' <span class="cm-s">· opened ' + day(c.od) + '</span>' : '') + '</p>' : '') +
       (c.ev.length ? '<h4>Written evidence</h4>' + c.ev.map(function(p){ return '<div class="cm-box">' + (p.o && (!p.e || p.e.slice(0, 10) >= TODAY) ? 'Open: closes ' : 'Closed ') + day(p.e) + (hm(p.e) ? ', ' + hm(p.e) : '') + '</div>'; }).join('') : '') +
+      (c.we && c.we.length ? '<h4>Who submitted written evidence (' + c.we.length + ')</h4>' + c.we.slice(0, 40).map(function(w){
+        return '<div class="cm-box">' + (w.opp ? '<span class="cm-tag" style="background:#FDE7E7;color:#B80000">Other side</span> ' : '') +
+          (w.u ? '<a href="' + esc(w.u) + '" target="_blank" rel="noopener">' + esc(w.n) + ' ↗</a>' : esc(w.n)) + (w.d ? ' <span class="cm-s">' + day(w.d) + '</span>' : '') + '</div>'; }).join('') +
+        (c.we.length > 40 ? '<p class="cm-s">And ' + (c.we.length - 40) + ' more on the inquiry page.</p>' : '') : '') +
       (c.p.length ? '<h4>Publications</h4>' + c.p.map(pub).join('') : (c.ty === 'Agenda items' ? '' : '<h4>Publications</h4><p class="cm-s">No report or response yet.</p>'));
     var right = '<h4>' + (c.sh || (c.ty === 'Agenda items' ? 'On the agenda' : 'Evidence sessions')) + '</h4>' + (c.s.length ? c.s.slice().reverse().map(sess).join('') : '<p class="cm-s">No public session listed.</p>');
     return '<div class="cm-det"><div>' + left + '</div><div>' + right + '</div></div>'; }

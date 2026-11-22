@@ -87,7 +87,7 @@ SCHEMA = "pm"
 LOAD_SUFFIX = "__load"
 # Bookkeeping tables live in pm beside the copies; a store table can never be
 # named like them (SQLite names starting with an underscore are not used).
-OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions")
+OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions", "_moments")
 # Store tables the MCP never sees (Chris, 10 November 2026). They stay in the
 # store for the jobs that use them; a table added here is dropped from pm at
 # the next sync, like one the store no longer has.
@@ -574,6 +574,25 @@ FILE_SETS = (
 )
 
 
+# The campaigns calendar (src/moments.py), worked out from the store at each
+# sync: the desk's Calendar shows its big dates as Parliament markers (E4,
+# Chris 22 November 2026; citizengo-meta-reports lib/parl.js bigDates).
+MOMENTS_COLS = ("key", "date", "kind", "title", "url", "note")
+MOMENTS_SQL = ("CREATE TABLE IF NOT EXISTS pm._moments (key text primary key, date date, kind text, "
+               "title text, url text, note text)")
+
+
+def moments_rows(store, today=None):
+    from src import moments
+    seen, out = set(), []
+    for m in moments.gather(store, today or datetime.date.today()):
+        if m["key"] in seen:
+            continue
+        seen.add(m["key"])
+        out.append((m["key"], m["date"], m["kind"], m["title"], m.get("url"), m.get("note")))
+    return out
+
+
 def sidecar():
     try:
         with open(SIDECAR, encoding="utf-8") as f:
@@ -654,6 +673,18 @@ def sync(dsn, store_path=STORE, only=None):
                 record_table(pg, name, n, fp, [(c, "", 0) for c in cols], None)
                 pg.commit()
                 print("  {0}: {1:,} rows".format(name, n))
+            try:
+                rows_m = moments_rows(store)
+                fp = "{0}:{1}".format(len(rows_m), hashlib.blake2b(json.dumps(rows_m).encode(), digest_size=16).hexdigest())
+                if known.get("_moments") != fp:
+                    pg.execute(MOMENTS_SQL)
+                    n = reload_set(pg, "_moments", MOMENTS_COLS, rows_m)
+                    record_table(pg, "_moments", n, fp, [(c, "", 0) for c in MOMENTS_COLS], None)
+                    pg.commit()
+                    print("  _moments: {0:,} rows".format(n))
+            except Exception as exc:   # noqa: BLE001 - the calendar copy never fails the sync
+                pg.rollback()
+                print("  [gap] _moments not copied: {0}".format(exc))
             # The MCP's brute-force log keeps 30 days (mcp_server/sql/setup.sql).
             pg.execute("DELETE FROM public.pm_auth_failures WHERE at < now() - interval '30 days'")
             pg.commit()

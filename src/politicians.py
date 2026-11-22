@@ -155,6 +155,10 @@ def westminster_facts(conn):
             spells.append([party, started, ended])
     for mid, n in conn.execute("SELECT member_id, COUNT(*) FROM member_interest GROUP BY member_id"):
         at(mid)["int"] = [n, "https://members.parliament.uk/member/{0}/registeredinterests".format(mid)]
+    # G4 (22 November 2026): donations, gifts and visits from groups on our
+    # issues, either side, named in the register entry. The rest stays a count.
+    for mid, rows in donations_from_groups(conn).items():
+        at(mid)["don"] = rows
     for mid, since in conn.execute("SELECT id, since FROM members"):
         if since:
             at(mid)["since"] = since[:4]
@@ -1143,14 +1147,56 @@ def _committees_card(person, ch=None):
             '</div>')
 
 
+def donations_from_groups(conn, orgs=None):
+    """{member id: [[group, side, category, date, summary]]}: register entries
+    for donations, gifts and visits that name a group on our issues (G4)."""
+    from src import issue_orgs
+    import json as _json
+    orgs = issue_orgs.load() if orgs is None else orgs
+    out = {}
+    try:
+        rows = conn.execute(
+            "SELECT member_id, category, summary, registered, fields FROM member_interest "
+            "WHERE category LIKE '%onation%' OR category LIKE '%ift%' OR category LIKE '%isit%' "
+            "ORDER BY registered DESC").fetchall()
+    except Exception:                                       # noqa: BLE001
+        return out
+    for mid, cat, summary, registered, fields in rows:
+        try:
+            vals = [str(f.get("value")) for f in (_json.loads(fields or "[]") or [])
+                    if isinstance(f, dict) and isinstance(f.get("value"), str)]
+        except (ValueError, TypeError, AttributeError):
+            vals = []
+        for name, side in issue_orgs.match(" | ".join([summary or ""] + vals), orgs):
+            out.setdefault(mid, []).append([name, side, cat or "", (registered or "")[:10], summary or ""])
+    # The Electoral Commission's register (tools/pull_ec_donations.py).
+    try:
+        for mid, org, side, value, accepted, nature, donor in conn.execute(
+                "SELECT member_id, org, side, value, accepted, nature, donor FROM ec_donations "
+                "WHERE member_id IS NOT NULL ORDER BY accepted DESC"):
+            what = "{0}{1} from {2} (Electoral Commission)".format(
+                "£{0:,.0f} ".format(value) if value else "", (nature or "donation").lower(), donor)
+            out.setdefault(mid, []).append([org, side, "Donation", accepted or "", what])
+    except Exception:                                       # noqa: BLE001
+        pass
+    for rows_ in out.values():
+        rows_.sort(key=lambda r: r[3] or "", reverse=True)
+    return out
+
+
 def _interests_card(person, ch):
     f = person.get("facts") or {}
     i = f.get("int")
     if not i:
         return ""
+    don = f.get("don") or []
+    rows = "".join('<li><b>{0}</b> <span class="pp-note">{1}{2}</span><br><small>{3}</small></li>'.format(
+        e(g), "the other side · " if side == "other" else "", e(_day(d) if d else cat), e(s if len(s) < 200 else s[:199] + "…"))
+        for g, side, cat, d, s in don[:6])
     return ('<div class="pp-panel pp-low"><h3>Interests and money <a href="{1}" target="_blank" rel="noopener">Register ↗</a></h3>'
-            '<p>{0} entr{2} {3}.</p></div>').format(i[0], e(i[1]), "y" if i[0] == 1 else "ies",
-                                                   e(ch.get("interests_where") or "on the Register of Members' Financial Interests"))
+            '<p>{0} entr{2} {3}.</p>{4}</div>').format(i[0], e(i[1]), "y" if i[0] == 1 else "ies",
+                                                   e(ch.get("interests_where") or "on the Register of Members' Financial Interests"),
+                                                   '<p><b>From groups on our issues:</b></p><ul>' + rows + '</ul>' if rows else "")
 
 
 

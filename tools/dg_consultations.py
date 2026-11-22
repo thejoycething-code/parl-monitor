@@ -92,7 +92,7 @@ CITIZEN_SPACE_MAX_PAGES = 12
 
 
 def fetch_open(client, nation, log):
-    if nation in ("scotland", "ni"):
+    if nation in ("scotland", "ni", "nhse"):
         url = devolved.SOURCES[nation]
         host = url.split("/consultation_finder")[0]
         out, seen, page = [], set(), 0
