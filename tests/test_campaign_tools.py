@@ -82,6 +82,9 @@ class PressureMapTests(unittest.TestCase):
         self.assertTrue(pm.inside_repo(os.path.join(ROOT, "data", "x.csv")))
         self.assertEqual(pm.main(["--import", os.path.join(ROOT, "data", "x.csv")]), 1)
 
+    def test_a_missing_export_is_a_plain_error_not_a_traceback(self):
+        self.assertEqual(pm.main(["--import", "/no/such/export.csv"]), 1)
+
     def test_supporters_break_ties_and_show_in_the_list(self):
         bill = mp_brief.live_bills(store())[0]
         persuadable, _ = mp_brief.rank(bill, [SWING_A, SWING_B], TODAY)
