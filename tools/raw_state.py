@@ -933,7 +933,8 @@ class publish_guard:
         return False
 
 
-def push(log=print):
+def push(log=print, only=None):
+    """only: day folder names to consider; None publishes every changed one."""
     if os.environ.get("MINI_CHAIN_DEFER") == "1":
         log("raw archive publish deferred to the end of the chain")
         return 0
@@ -942,6 +943,11 @@ def push(log=print):
         log("raw archive publish deferred: collect phase; the save phase publishes it")
         return 0
     folders = local_folders()
+    if only is not None:
+        # The deploy names the folders its build wrote into (20 November
+        # 2026): the rest may differ from the published copies in ways this
+        # job did not cause, and re-sending them whole cost ~1.3 GB a run.
+        folders = [f for f in folders if f in set(only)]
     if not folders:
         log("no raw folders to publish under {0}".format(RAW))
         return 0
@@ -1241,7 +1247,7 @@ def main():
         return pull(since_days=since_days, include=include, feeds=feeds)
     if "--push" in sys.argv:
         with publish_guard():
-            return push()
+            return push(only=list_arg(sys.argv, "--only"))
     print(__doc__)
     return 1
 

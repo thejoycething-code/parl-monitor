@@ -1101,3 +1101,28 @@ class StatCacheTests(unittest.TestCase):
 
     def test_cache_lives_beside_the_index(self):
         self.assertEqual(os.path.dirname(rs.stat_cache_path()), os.path.dirname(rs.INDEX))
+
+
+class PushOnlyTests(RawReleaseFixture):
+    """--push --only names the day folders to publish (20 November 2026: the
+    deploy wrote one file in today's folder and sent five day folders whole)."""
+
+    def setUp(self):
+        super().setUp()
+        rs.PART_BYTES = 10 ** 9
+        self.folder = os.path.join(self.raw, "2026-11-10")
+        self.log = []
+
+    add = AddOnTests.add
+    push = AddOnTests.push
+
+    def test_only_the_named_folder_goes_up(self):
+        self.push()
+        other = os.path.join(self.raw, "2026-11-09")
+        os.makedirs(other, exist_ok=True)
+        with open(os.path.join(other, "x.json.gz"), "wb") as fh:
+            fh.write(b"x")
+        self.add("f.json.gz")
+        self.assertEqual(rs.push(log=self.log.append, only=["2026-11-10"]), 0)
+        self.assertNotIn("2026-11-09", self.side["folders"])
+        self.assertEqual(self.side["folders"]["2026-11-10"]["parts"], 2)

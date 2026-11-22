@@ -370,9 +370,13 @@ grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 # 2026): what this job commits is each page whole, as built.
 t python3 tools/wrap_site.py --inline-data partner_site || exit 1
 
-# A division payload fetched for a newly configured id lands here.
-if [ -n "$(find data/raw -type f -newer "$RAW_MARK" -print -quit 2>/dev/null)" ]; then
-  t python3 tools/raw_state.py --push || exit 1
+# A division payload fetched for a newly configured id lands here. Only the
+# day folders the build wrote into go up (20 November 2026: one new file in
+# today's folder sent five day folders whole, about 1.3 GB, because the lane's
+# copies of the older days differ slightly from the published ones).
+RAW_NEW="$(find data/raw -type f -newer "$RAW_MARK" 2>/dev/null | cut -d/ -f3 | sort -u | paste -sd, -)"
+if [ -n "$RAW_NEW" ]; then
+  t python3 tools/raw_state.py --push --only "$RAW_NEW" || exit 1
 else
   echo "raw archive: the build added no raw files; nothing to publish"
 fi
