@@ -44,13 +44,19 @@ def _tracker_items(site_dir, base="/"):
         return []
     rows = []
     for i in json.loads(m.group(1)).get("items", []):
+        got = re.search(r"(\d{4}-\d{2}-\d{2})$", i.get("title") or "")
+        dates = [e.get("date") for e in i.get("events") or [] if isinstance(e, dict) and e.get("date")]
         title = re.sub(r",? (answered|tabled) \d{4}-\d{2}-\d{2}$", "", i.get("title") or "")
         rows.append({"k": KIND.get(i.get("type"), (i.get("type") or "Item").title()), "t": title,
                      "s": " · ".join(x for x in (i.get("where"), i.get("stage")) if x),
                      "u": base + "tracker/#item/" + i["id"],
                      # searched but not shown: the item's issue areas, so
                      # "assisted dying" finds the questions on it too
-                     "x": " ".join(a if isinstance(a, str) else str(a.get("name", "")) for a in (i.get("areas") or []))})
+                     "x": " ".join(a if isinstance(a, str) else str(a.get("name", "")) for a in (i.get("areas") or [])),
+                     })
+        day = got.group(1) if got else (max(dates)[:10] if dates else None)
+        if day:                  # C3's date chips: the item's own date (answered or tabled, else its latest event)
+            rows[-1]["d"] = day
     return rows
 
 

@@ -93,6 +93,30 @@ def last_slot(slots, now):
     return None
 
 
+def next_slot(slots, now):
+    """The earliest London time after `now` that any slot names, or None
+    (H1, the job grid: 22 November 2026)."""
+    tz = _london()
+    local = now.astimezone(tz)
+    best = None
+    for ahead in range(0, 32):
+        day = (local + datetime.timedelta(days=ahead)).date()
+        for s in slots:
+            wd = s.get("Weekday")
+            if wd is not None and (wd % 7) != (day.isoweekday() % 7):
+                continue
+            if s.get("Day") is not None and s["Day"] != day.day:
+                continue
+            if s.get("Month") is not None and s["Month"] != day.month:
+                continue
+            at = datetime.datetime.combine(day, datetime.time(s.get("Hour", 0), s.get("Minute", 0)), tz)
+            if at > local and (best is None or at < best):
+                best = at
+        if best is not None:
+            return best.astimezone(datetime.timezone.utc)
+    return None
+
+
 def job_rows(runs, sched, now):
     by_job = {}
     for job, started, outcome, gaps in runs or []:
@@ -119,6 +143,13 @@ def job_rows(runs, sched, now):
             "last_gaps": len(last[2]) if last else 0,
             "last_ok": ok[-1][0].isoformat() if ok else None,
             "expected_since": slot.isoformat() if slot else None,
+            # Added 22 November 2026 for the staff site's job grid (H1);
+            # additive, so schema 1 readers are unaffected.
+            "next_slot": (next_slot(sched[job], now).isoformat()
+                          if sched.get(job) and next_slot(sched[job], now) else None),
+            "runs_7d": sum(1 for r in history if now - r[0] <= datetime.timedelta(days=7)),
+            "failed_7d": sum(1 for r in history if now - r[0] <= datetime.timedelta(days=7)
+                             and r[1] not in ("ok", "running")),
         })
     return rows
 

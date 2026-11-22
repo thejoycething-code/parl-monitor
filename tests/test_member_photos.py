@@ -607,7 +607,7 @@ class JobAndDeployTests(unittest.TestCase):
     def test_sidebar_foot_links_the_credits(self):
         from src import home_page
         side = home_page.sidebar("home")
-        self.assertIn('<div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>', side)
+        self.assertIn('<div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>', side)
         # F5 with F7 (25 Oct 2026): no "Built" date, even when a page passes one
         page = "<html><body>" + home_page.sidebar("home", built="1 Jan") + "</body></html>"
         self.assertNotIn("Built 1 Jan", home_page._refresh(page, "issues.html"))

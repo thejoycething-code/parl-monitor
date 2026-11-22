@@ -210,6 +210,33 @@ class PageTests(unittest.TestCase):
         self.assertIn("Stage history is not collected for Holyrood bills yet", page)
 
 
+    def test_scoreboard_and_what_changed(self):
+        """C2 and C7 (Chris, 22 November 2026)."""
+        page = self.read("bills/health-bill.html")
+        self.assertIn('class="am-sc"', page)
+        self.assertIn('<div class="lost"><b>1</b><span>Lost</span></div>', page)
+        self.assertIn('<div class="dropped"><b>1</b><span>Dropped</span></div>', page)
+        self.assertIn('<div class="waiting"><b>1</b><span>Waiting</span></div>', page)
+        self.assertIn('id="ch-l"', page)
+        ch = json.loads(re.search(r"window\.BC = (.*?);window\.BA", page, re.S).group(1))
+        self.assertEqual(ch, sorted(ch, key=lambda c: c["d"], reverse=True))
+        kinds = {c["k"] for c in ch}
+        self.assertIn("Vote", kinds)
+        self.assertIn("Sitting", kinds)
+        self.assertTrue(all(c["d"] <= datetime.date.today().isoformat() for c in ch))
+
+    def test_changes_helper(self):
+        b = {"stages": [{"description": "Report stage", "house": "Commons", "sittings": ["2026-10-27", "2099-01-01"]}],
+             "votes": [], "packs": [], "briefs": [],
+             "arows": [{"fs": "2026-10-20", "ds": "2026-10-28", "our": True, "n": "NC1", "h": "Clause", "sg": "Commons report",
+                        "oc": "Negatived on division", "tl": "200–300"},
+                       {"fs": "2026-10-20", "ds": "", "our": False, "n": "2", "h": "x", "sg": "", "oc": "No decision", "tl": ""},
+                       {"fs": "2026-10-20", "ds": "", "our": False, "n": "3", "h": "y", "sg": "", "oc": "No decision", "tl": ""}]}
+        ch = bills_page.changes(b, today=datetime.date(2026, 11, 1))
+        self.assertEqual([c["k"] for c in ch], ["Decided", "Sitting", "Tabled", "Tabled"])
+        self.assertIn("negatived on division, 200–300", ch[0]["t"])
+        self.assertIn("2 other amendments", " ".join(c["t"] for c in ch))
+
 class HelperTests(unittest.TestCase):
     def test_next_iso_rolls_the_year(self):
         ref = datetime.date(2026, 10, 26)

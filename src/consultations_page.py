@@ -326,7 +326,14 @@ def build(site_dir, conn, area_labels=None, today=None):
     hidden = []
     rows = entries(conn, area_labels, hidden)
     asof = max([r["ls"] for r in rows if r["ls"]] or [today.isoformat()])
-    page = page_html(rows, asof, GROUPS, loose.hidden_html(hidden, "consultation or call", "consultations or calls"),
+    guides = ""
+    try:                                   # D4: the supporter guides, one page per drafted call
+        from src import supporter_guides
+        real = os.path.basename(os.path.abspath(site_dir)) == "partner_site"     # tests build elsewhere: no Today line
+        guides = supporter_guides.list_html(supporter_guides.build(site_dir, conn, today, announce=real))
+    except Exception as exc:               # noqa: BLE001
+        print("  [gap] supporter guides not built: {0}".format(exc))
+    page = page_html(rows, asof, GROUPS, guides + loose.hidden_html(hidden, "consultation or call", "consultations or calls"),
                      'Open consultations and calls for evidence on our issues from GOV.UK, Ofcom, the Scottish and Welsh '
                      'Governments, the Northern Ireland departments and Westminster select committees, closing soonest first. Countdowns are '
                      'worked out from today\'s date; under 7 days is red. Where a source gives no closing date the card says so. Closed recently '

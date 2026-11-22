@@ -187,6 +187,8 @@ t python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting cal
 TODAY_STATUS="$(mktemp -t today-status.XXXXXX)"
 t python3 tools/status_feed.py --out "$TODAY_STATUS" || echo "  [gap] status feed for the Today page failed"
 t python3 tools/make_today.py partner_site --status "$TODAY_STATUS" || echo "  [gap] Today page not rebuilt"
+# The job grid and effort versus yield (H1, H5): the same fresh feed, plus the Mini's logs.
+t python3 tools/make_jobs_page.py partner_site --status "$TODAY_STATUS" || echo "  [gap] Jobs page not rebuilt"
 t python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
 t python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
 # Canada's riding results (28 October 2026): the Canada weekly keeps them; until the
@@ -293,6 +295,7 @@ t python3 tools/make_campaign_briefs.py partner_site || exit 1   # the UK RF4 ca
 # Politician Profiles: every sitting MP, peer, MSP, MS and MLA (src/politicians.py,
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
 t python3 tools/make_politicians.py partner_site || exit 1
+t python3 tools/make_vote_day.py partner_site || echo "[gap] vote-day sheets not built"   # D2 (22 Nov 2026)
 t python3 tools/make_petitions_page.py partner_site || exit 1
 # Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
 # the committees' calls; until the store first has them, fetch them here.
