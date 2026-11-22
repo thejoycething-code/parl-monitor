@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- EU weekly on the Mac Mini (jobs/eu-weekly.sh): Saturdays 11:00 London, the hour the
-     GitHub crons (10:00 and 18:00 Sat UTC) were set for in BST. Time limit 75 minutes.
+     GitHub crons (10:00 and 18:00 Sat UTC) were set for in BST. Time limit 90 minutes (75 until 22 November 2026: the run had reached 70 and passed 75 on 14 and 21 November).
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.eu-weekly.plist -->
 <plist version="1.0">
@@ -17,7 +17,7 @@
   <key>EnvironmentVariables</key>
   <dict>
     <key>JOB_TIMEOUT</key>
-    <string>4500</string>
+    <string>5400</string>
   </dict>
   <key>StartCalendarInterval</key>
   <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>11</integer><key>Minute</key><integer>0</integer></dict>
