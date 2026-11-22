@@ -54,6 +54,31 @@ SOCIAL_SCAN_SQL = """CREATE TABLE IF NOT EXISTS social_scan (
   PRIMARY KEY (platform, account)
 )"""
 
+ON_RECORD_CHECKS_SQL = """CREATE TABLE IF NOT EXISTS on_record_checks (
+  -- A second reading of a said-versus-voted record (tools/on_record_check.py,
+  -- the free session judge; 22 November 2026, Chris: "Do 3"): do the words
+  -- and the vote really point opposite ways on the same question? 'not'
+  -- drops the record; 'real' marks it checked.
+  word_ref TEXT NOT NULL, vote_ref TEXT NOT NULL, member_id INTEGER,
+  verdict TEXT NOT NULL, why TEXT, checked_by TEXT, checked_on TEXT NOT NULL,
+  PRIMARY KEY (word_ref, vote_ref)
+)"""
+
+MP_ADS_SQL = """CREATE TABLE IF NOT EXISTS mp_ads (
+  -- A member's own paid political or issue ad on Facebook or Instagram, from
+  -- Meta's Ad Library API (tools/mp_ads.py; 22 November 2026, Chris: "Add in
+  -- 5"). areas: the taxonomy areas its text is on ([] when none of ours).
+  ad_id TEXT PRIMARY KEY, member_id INTEGER, page_id TEXT, page_name TEXT,
+  started TEXT, stopped TEXT, body TEXT, snapshot_url TEXT,
+  spend_lower TEXT, spend_upper TEXT, bylines TEXT, areas TEXT, first_seen TEXT NOT NULL
+)"""
+
+MP_AD_PAGES_SQL = """CREATE TABLE IF NOT EXISTS mp_ad_pages (
+  -- The Facebook page IDs a member's ads were paid from, once matched by name.
+  member_id INTEGER NOT NULL, page_id TEXT NOT NULL, page_name TEXT, first_seen TEXT NOT NULL,
+  PRIMARY KEY (member_id, page_id)
+)"""
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY,            -- '{feed}:{source_id}'
@@ -2273,7 +2298,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3046,6 +3071,9 @@ TABLES = (
     "member_posts",
     "social_seen",
     "social_scan",
+    "on_record_checks",
+    "mp_ads",
+    "mp_ad_pages",
     "publish_log",
     "stance",
     "pull_log",

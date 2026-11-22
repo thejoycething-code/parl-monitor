@@ -147,6 +147,9 @@ def render(person, chamber, today):
                 + on_record.COVERAGE_NOTE + "_", ""]
         out += on_record.lines(p["on_record"])
         out.append("")
+    if p.get("ads"):
+        from src import on_record
+        out += ["## Paid political ads", ""] + on_record.ad_lines(p["ads"]) + [""]
 
     com, grp = f.get("com") or [], f.get("grp") or []
     if com or grp:

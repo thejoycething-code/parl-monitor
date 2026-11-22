@@ -519,13 +519,25 @@ def _on_record_card(person):
         return ""
     from src import on_record
     rows = "".join(
-        '<div class="pp-q"><b>{0}</b> on {1}<br>{2}, {3}: \u201c{4}\u201d<br>Vote, {5}: {6}</div>'.format(
+        '<div class="pp-q"><b>{0}</b> on {1}{7}<br>{2}, {3}: \u201c{4}\u201d<br>Vote, {5}: {6}</div>'.format(
             e(r["label"]), e(r["area_name"]), e(on_record.word_label(r["word"])), e(_day(r["word"]["date"])),
-            e(r["word"]["line"]), e(_day(r["vote"]["date"])), e(r["vote"]["line"]))
+            e(r["word"]["line"]), e(_day(r["vote"]["date"])), e(r["vote"]["line"]),
+            " (checked on a second reading)" if r.get("checked") else "")
         for r in recs)
     return ('<div class="pp-panel pp-rec"><h3>Said versus voted</h3>{0}<p class="pp-note">Words and the nearest '
             'vote on the same subject, read as pointing opposite ways. The readings are drafts: a lead to check '
             'against the record, never a charge to publish. {1}</p></div>').format(rows, e(on_record.COVERAGE_NOTE))
+
+
+def _ads_card(person):
+    """Members' own paid political ads (tools/mp_ads.py, Meta's Ad Library)."""
+    a = person.get("ads")
+    if not a:
+        return ""
+    rows = "".join('<div class="pp-q">{0}: \u201c{1}\u201d <a href="{2}">Ad Library</a></div>'.format(
+        e(_day(d)), e((b or "")[:200]), e(u)) for d, b, u in a["latest"])
+    return ('<div class="pp-panel pp-ads"><h3>Paid political ads</h3><p>{0} on Facebook and Instagram since {1}, '
+            '{2} on our issues.</p>{3}</div>').format(a["ads"], e(_day(a["since"])), a["ours"], rows)
 
 
 def _attach_on_record(conn, chambers):
@@ -546,6 +558,7 @@ def _attach_on_record(conn, chambers):
             for r in recs or []:
                 r["area_name"] = _area_name(r["area"])
             p["on_record"] = recs or []
+            p["ads"] = on_record.ads_summary(conn, int(p["key"])) if str(p.get("key", "")).isdigit() else None
 
 
 LIVE_WORDS = {"House of Commons": ("commons",), "House of Lords": ("lords",), "Scottish Parliament": ("holyrood", "scottish parliament"),
@@ -1174,7 +1187,7 @@ def profile_page(person, ch, vdb=None):
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
         _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch),
-        _on_record_card(person))
+        _on_record_card(person) + _ads_card(person))
     if person.get("archive"):
         # A former member no vote page shows (src/country_politicians.py,
         # 19 November 2026): their record as the weekly wrote it.
