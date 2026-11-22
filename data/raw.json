@@ -4409,7 +4409,7 @@
       "sha256": "9ff555d56bb34fc6bc539acec7f2b381b561d61cccc0a024e47ea85d29014846"
     },
     "2026-11-22": {
-      "bytes": 310166939,
+      "bytes": 312054004,
       "feeds": [
         "bills",
         "br-chamber",
@@ -4455,11 +4455,11 @@
         "whatson",
         "wms"
       ],
-      "files": 20827,
-      "parts": 5,
+      "files": 20833,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-22T09:31:48Z",
-      "sha256": "49fd81539a8a23d40be0ce9dcf060ece59000cb71ddfb368a53aabf0c9213126"
+      "published_utc": "2026-11-22T10:04:51Z",
+      "sha256": "37677c2787df5cef21acc11620bc08b90a26ee3a4bdee76fd2b717be21974934"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
