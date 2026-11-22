@@ -33,6 +33,10 @@ MERGE_GAP_S = 240.0        # a speaker's next contribution within this of the la
 ANCHOR_WORDS = 25          # Hansard words used to find the speech's first and last moment
 MARGIN_S = 25.0            # fetched either side of the Hansard span
 TAIL_MARGINS = (25.0, 150.0, 420.0)   # forward margins tried until the speech's last words are heard
+HEAD_LEADS = (0.0, 150.0, 420.0)       # extra seconds fetched BEFORE the span until its first words are heard
+# Hansard's narrative printed under the member after the speech ends: never spoken by them.
+_NARRATIVE = re.compile(r"Debate interrupted \(|put forthwith the Question|Brought up, and (?:added|read)|"
+                        r"The House divided:|Question put(?: forthwith)?, That")
 PLAY = (1920, 1080)
 CAPTION_POS = (960, 985)
 CAPTION_SIZE = 46
@@ -135,6 +139,20 @@ def _clock_seconds(state, hms):
     if t < ev - datetime.timedelta(hours=6):        # a sitting that ran past midnight
         t += datetime.timedelta(days=1)
     return (t - ev).total_seconds()
+
+
+def spoken_text(text):
+    """The text up to where Hansard's narrative takes over.
+
+    22 Nov 2026, Immigration and Asylum Bill (Report, 17 Nov): Anna Turley's
+    wind-up was printed with "Debate interrupted (Programme Order, 13 July). The
+    Deputy Speaker put forthwith the Question..." and the full text of four new
+    clauses ("...—(Anna Turley.) ... Brought up, and added to the Bill.") under her
+    name. The tail anchor looked for the clauses' last words, never heard them,
+    widened to the seven-minute cap, and the clip ran 29 minutes with the clause
+    text in its captions. Anchors and captions use the words before the narrative."""
+    m = _NARRATIVE.search(text or "")
+    return (text[:m.start()].rstrip() if m and m.start() > 0 else text or "")
 
 
 def anchors(text, n=ANCHOR_WORDS):
@@ -292,12 +310,17 @@ def build(pack_dir, ff, log=print, whisper_model="small.en", only=None, provisio
     fontsdir = os.path.join(hd, "fonts"); sc.copy_fonts(fontsdir)
     logo = sc.LOGO if os.path.exists(sc.LOGO) else None
     rows = []
+    shift = sc.measured_offset(state)
     for s, c, span in todo:
         n = numbers.get((s["name"], c.get("at")), len(numbers) + 1)
         tag = "%02d-%s-%s" % (n, sc.slug(s["name"]), (c.get("at") or "").replace(":", ""))
         if span is None:
             log("  %s: no Hansard span within two minutes of %s; skipped" % (s["name"], c.get("at")))
             rows.append((s, c, None, "no span")); continue
+        c = dict(c, text=spoken_text(c.get("text")))
+        # Hansard's clock runs off the footage's by the offset the check measured
+        # (-28 s on 17 Nov 2026), so the span is shifted by it before anything is fetched.
+        span = (span[0] + shift, span[1] + shift)
         window = os.path.join(hd, tag + "-window.mp4")
         words_json = os.path.join(hd, tag + "-window.words.json")
         # The span's END is an estimate (the next contribution's start, itself
@@ -305,25 +328,40 @@ def build(pack_dir, ff, log=print, whisper_model="small.en", only=None, provisio
         # anchored their start and lost their tail, ending on Hansard time. So the
         # window grows FORWARD until the speech's last words are heard, or the cap.
         start = end = r1 = r2 = None
-        for tail_margin in TAIL_MARGINS:
+        # Then BACKWARD until the first words are heard: 17 Nov 2026, Turley's reply
+        # to Costigan carried Timecode 15:09:50 but was spoken at 15:06:18; the head
+        # was never in the window and the clip began three and a half minutes late.
+        tries = [(HEAD_LEADS[0], t) for t in TAIL_MARGINS]
+        i = 0
+        while i < len(tries):
+            lead, tail_margin = tries[i]
             if os.path.exists(window) and os.path.exists(window + ".json"):
                 have = json.load(open(window + ".json"))
                 # A cached window is for ONE span. Merging (12 Sept) stretched
                 # Bradley's from 162 s to 17 min under the same tag: a window cut
-                # for a different span is stale, whatever its tail margin.
+                # for a different span is stale, whatever its margins.
                 stale_span = have.get("span") is not None and any(abs(a - b) > 1.0 for a, b in zip(have["span"], span))
-                if stale_span or have.get("tail_margin", MARGIN_S) < tail_margin or have.get("tail_margin") is None and tail_margin != TAIL_MARGINS[0]:
-                    forget(hd, tag, part_too=stale_span)
+                if (stale_span or have.get("tail_margin", MARGIN_S) < tail_margin or have.get("lead", 0.0) < lead
+                        or have.get("tail_margin") is None and tail_margin != TAIL_MARGINS[0]):
+                    forget(hd, tag, part_too=True)
             if not os.path.exists(window):
-                file_start, raw = hlsfetch.fetch_window(manifest, span[0], span[1] + (tail_margin - MARGIN_S), window, ff, height=height, margin=MARGIN_S, log=None)
-                json.dump({"file_start": file_start, "tail_margin": tail_margin, "span": list(span)}, open(window + ".json", "w"))
-                log("  %s: fetched %.0f MB for %s (tail margin %.0fs)" % (s["name"], raw / 1e6, c.get("at"), tail_margin))
+                file_start, raw = hlsfetch.fetch_window(manifest, max(0.0, span[0] - lead), span[1] + (tail_margin - MARGIN_S), window, ff, height=height, margin=MARGIN_S, log=None)
+                json.dump({"file_start": file_start, "tail_margin": tail_margin, "lead": lead, "span": list(span)}, open(window + ".json", "w"))
+                log("  %s: fetched %.0f MB for %s (lead %.0fs, tail margin %.0fs)" % (s["name"], raw / 1e6, c.get("at"), lead, tail_margin))
             file_start = json.load(open(window + ".json"))["file_start"]
             words = alignclip.transcribe(window, os.path.join(hd, tag + "-window.wav"), ff, model_size=whisper_model, words_json=words_json, log=lambda *_a: None)
             start, end, r1, r2 = trim_bounds(words, c["text"], file_start, span, log=None)
-            if r2 is not None or tail_margin == TAIL_MARGINS[-1]:
-                break
-            log("  %s: last words not heard within %.0fs of the span's end; widening" % (s["name"], tail_margin))
+            if r2 is None and tail_margin != TAIL_MARGINS[-1] and lead == HEAD_LEADS[0]:
+                log("  %s: last words not heard within %.0fs of the span's end; widening" % (s["name"], tail_margin))
+                i += 1
+                continue
+            if r1 is None and lead != HEAD_LEADS[-1]:
+                log("  %s: first words not heard within %.0fs before the span; widening back" % (s["name"], lead + MARGIN_S))
+                nxt = HEAD_LEADS[HEAD_LEADS.index(lead) + 1]
+                tries = tries[:i + 1] + [(nxt, tail_margin)]
+                i += 1
+                continue
+            break
         if r1 is None or r2 is None:
             log("  [trim] %s%s" % ("start from Hansard time" if r1 is None else "", "; end from Hansard time" if r2 is None else ""))
         part = os.path.join(hd, tag + ".mp4")
