@@ -38,6 +38,8 @@ def main():
     if not args.dry_run:
         n = trackerledger.apply_signed_stances(conn, cfg, log=print)
         print("tracker stances: %d lobby ref(s) written or corrected from sign-offs" % n)
+        n = trackerledger.apply_not_areas(conn, cfg, log=print)
+        print("tracker not_areas: %d ledger row(s) taken off an area" % n)
     conn.close()
     done = [r for r in report if isinstance(r[3], int)]
     gaps = [r for r in report if isinstance(r[3], str)]

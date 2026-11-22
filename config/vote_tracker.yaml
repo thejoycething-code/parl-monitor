@@ -1006,6 +1006,10 @@ divisions:
     signed_off: true
     our_side: aye
     # Chris, 28 October 2026: "On UK under 16s, we are not in favour of a social media ban." Was "no" (signed 2026-09-11).
+    # Chris, 22 November 2026: off the parental-rights topic entirely, "an online safety
+    # vote, not parental rights"; CitizenGO UK has no agreed online safety position, so
+    # it sits on no topic (not flipped, not scored 0, not moved). Stays on the record.
+    not_areas: [6]
     short: "Lords Amendment 38: under-16 social media ban (first round)"
     context: "9 March 2026. Lords Amendment 38, tabled by Lord Nash, would have barred under-16s from social media platforms. Result 307-173."
     meaning_aye: Voted with the Government to remove the Lords' ban on under-16s using social media.
@@ -1018,6 +1022,10 @@ divisions:
     signed_off: true
     our_side: aye
     # Chris, 28 October 2026: "On UK under 16s, we are not in favour of a social media ban." Was "no" (signed 2026-09-11).
+    # Chris, 22 November 2026: off the parental-rights topic entirely, "an online safety
+    # vote, not parental rights"; CitizenGO UK has no agreed online safety position, so
+    # it sits on no topic (not flipped, not scored 0, not moved). Stays on the record.
+    not_areas: [6]
     short: "Lords Amendment 37: children's use of VPNs"
     context: "9 March 2026. Lords Amendment 37 addressed children's use of VPNs to evade age checks; the Government replaced it with a power to age-restrict VPN use by regulations. Result 321-106 (Conservatives against, Liberal Democrats did not oppose)."
     meaning_aye: Voted with the Government to remove the Lords' restriction on children's use of VPNs.
@@ -1042,6 +1050,10 @@ divisions:
     signed_off: true
     our_side: aye
     # Chris, 28 October 2026: "On UK under 16s, we are not in favour of a social media ban." Was "no" (signed 2026-09-11).
+    # Chris, 22 November 2026: off the parental-rights topic entirely, "an online safety
+    # vote, not parental rights"; CitizenGO UK has no agreed online safety position, so
+    # it sits on no topic (not flipped, not scored 0, not moved). Stays on the record.
+    not_areas: [6]
     short: "Amendments in lieu of Lords Amendment 38 (second round)"
     context: "15 April 2026. The Government's amendments in lieu replaced the under-16 social media ban with a consultation and a six-month progress report. Result 256-150."
     meaning_aye: Voted to replace the Lords' ban on under-16s using social media with a Government consultation and a six-month progress report.
@@ -1066,6 +1078,10 @@ divisions:
     signed_off: true
     our_side: aye
     # Chris, 28 October 2026: "On UK under 16s, we are not in favour of a social media ban." Was "no" (signed 2026-09-11).
+    # Chris, 22 November 2026: off the parental-rights topic entirely, "an online safety
+    # vote, not parental rights"; CitizenGO UK has no agreed online safety position, so
+    # it sits on no topic (not flipped, not scored 0, not moved). Stays on the record.
+    not_areas: [6]
     short: "Insist on Amendment 38J; reject Lords Amendments 38V to 38X (third round)"
     context: "22 April 2026. The Lords had amended the Government's own power over children's access to social media (38J) to bind it to act; the Government insisted on the discretionary power. Result 260-161."
     meaning_aye: Voted with the Government to keep only a discretionary power over children's access to social media, rejecting the Lords' duty to act.
