@@ -89,6 +89,11 @@
   "last": "2026-11-21",
   "reason": "<urlopen error timed out>"
  },
+ "https://www.annaturley.org": {
+  "first": "2026-11-22",
+  "last": "2026-11-22",
+  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
  "https://www.chrisevansmp.com": {
   "first": "2026-11-22",
   "last": "2026-11-22",
