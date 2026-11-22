@@ -169,3 +169,54 @@ class RulesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class QueueOrderTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.execute(db.SOCIAL_SEEN_SQL)
+        self.conn.execute(db.MEMBER_POSTS_SQL)
+        for pid, posted in (("1", "2024-08-01"), ("2", "2026-11-01"), ("3", "2025-05-01")):
+            self.conn.execute("INSERT INTO social_seen (url, member_id, platform, account, post_id, found_via, "
+                              "found_on, posted) VALUES (?, 1, 'X', 'AnMP', ?, 'archive', '2026-11-22', ?)",
+                              ("https://x.com/AnMP/status/" + pid, pid, posted))
+
+    def run_with(self, client, cap=3):
+        return sp.read_queue(self.conn, client, TAX, WL, "2026-11-22", {"X": cap}, log=lambda *_: None)["X"]
+
+    def test_newest_first(self):
+        seen = []
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                seen.append(slug)
+                return oembed("Lovely day")
+        self.run_with(C(), cap=2)
+        self.assertEqual(seen, ["x-2", "x-3"])
+
+    def test_a_refused_post_goes_back_then_is_unavailable(self):
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                if slug == "x-2":
+                    raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+                return oembed("Lovely day")
+        t = self.run_with(C())
+        self.assertEqual((t["gap"], t["not ours"]), (1, 2))
+        self.assertEqual(self.conn.execute("SELECT outcome, fetched_on FROM social_seen WHERE post_id = '2'")
+                         .fetchone(), ("refused once", None))
+        t = self.run_with(C())
+        self.assertEqual(t["unavailable"], 1)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM social_seen WHERE fetched_on IS NULL").fetchone()[0], 0)
+
+    def test_three_refusals_in_a_row_stop_the_platform(self):
+        calls = []
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                calls.append(slug)
+                raise FetchError(url, feed, slug, 1, "HTTP Error 429: Too Many Requests")
+        self.conn.execute("INSERT INTO social_seen (url, member_id, platform, account, post_id, found_via, "
+                          "found_on, posted) VALUES ('https://x.com/AnMP/status/4', 1, 'X', 'AnMP', '4', "
+                          "'archive', '2026-11-22', '2024-07-10')")
+        self.run_with(C(), cap=10)
+        self.assertEqual(len(calls), 3)
