@@ -12,9 +12,13 @@ results where an official open source publishes them:
     2026, summed nationally per candidate, with blank, null and unmarked
     votes. The candidates' and parties' names are the files' own basic files
     (CANDIDATOS, PARTIDOS); the candidates' identity numbers in them are
-    never read into the store. Congress 2026 is not collected: its 521 MB
-    file is cut off by the server after about 100 seconds. The Observatorio
-    asks that the source be cited; the page does.
+    never read into the store. Congress 2026 (8 March): the Observatorio's
+    521 MB zip is cut off by its server after about 100 seconds and the
+    Registraduría refused an exception (19 November 2026), so its escrutinio
+    file is read from a Hugging Face copy (CC BY 4.0) by tools/co_congress_hf.py
+    on the Mac Mini: votes by list for the Senate and the House. The
+    Observatorio asks that the source be cited; the page does, and credits
+    the copy.
   * Uruguay: the Corte Electoral's Elecciones Nacionales 2024 on
     catalogodatos.gub.uy (Licencia de Datos Abiertos del Uruguay):
     desglose de votos (by polling station, summed per party) and the
@@ -323,6 +327,106 @@ def parse_do_one(raw):
                                for p, v in parties.items()], ("party",)) for year, parties in by.items()}
 
 
+# Colombia, Congress 2026: the Hugging Face copy of the escrutinio file ---------------------
+#
+# The Registraduría's Congress zip (521 MB) is cut off by its server after
+# about 100 seconds, and the Registraduría refused any exception (19 November
+# 2026, RNEC-E-2026-240006). ahenaor/colombia-congreso-2026-escrutinio on
+# Hugging Face (CC BY 4.0; robots.txt allows /) is that zip's escrutinio file
+# (MMV_9999.csv) as Parquet, one row per mesa, list and candidate; its README
+# says its row count (180,592,545) and vote sum (41,679,780) match the
+# source. tools/co_congress_hf.py reads it on the Mac Mini (pyarrow) and hands
+# these functions plain dicts. The candidates' identity numbers are never read.
+
+CO_HF_DATASET = "ahenaor/colombia-congreso-2026-escrutinio"
+CO_HF_URL = "https://huggingface.co/datasets/" + CO_HF_DATASET
+CO_CONGRESS_DATE = None             # no official page we read gives the polling day (config: status tbc)
+CO_HF_COLUMNS = ("corporacion", "circunscripcion", "circunscripcion_nombre", "cod_partido", "partido",
+                 "cod_candidato", "tipo_registro", "tipo_voto_especial", "votos")
+# The copy names the special codes the other way round from the Registraduría
+# (996 blank, 997 null, 998 unmarked: CO_SPECIAL, read from its own files): its
+# README maps 996/997/998 to "Tarjetas no marcadas / Votos nulos / Voto en
+# blanco" and says the mapping was not checked. Its TARJETAS_NO_MARCADAS rows
+# are the blank votes: Senate 622,149 and House 688,913 against the
+# Registraduría's published 616,998 and 681,007 blank votes (preconteo), while
+# its VOTO_EN_BLANCO rows (495,785; 360,484) plus its nulls make the published
+# invalid votes (1,069,091; 998,975). Read on the Mini, 22 November 2026.
+CO_SPECIAL_HF = {"tarjetas no marcadas": "blank", "votos nulos": "null", "voto en blanco": "unmarked"}
+
+
+CO_CIRC_NAMES = {"indigenas": "indigenous seats", "afro descendientes": "Afro-Colombian seats",
+                 "internacional": "seat for Colombians abroad", "citrep": "peace seats (CITREP)"}
+
+
+def co_congress_event(corporacion, circ_name):
+    """(event, title) for one corporation and circunscripción, or None.
+
+    The Senate's national list (NACIONAL) and the House's territorial seats
+    (TERRITORIAL DEPARTAMENTAL) are the page's two tables; each special
+    circunscripción (INDIGENAS, AFRO-DESCENDIENTES in the copy) is an event
+    of its own, stored but not drawn."""
+    corp, circ = fold(corporacion), fold(circ_name)
+    if "senado" in corp:
+        base, title = "co-2026-senate", "Congress election: Senate"
+        main = circ == "nacional"
+    elif "camara" in corp:
+        base, title = "co-2026-house", "Congress election: House of Representatives"
+        main = circ.startswith("territorial")
+    else:
+        return None
+    if main:
+        return base, title + (", national list" if base == "co-2026-senate" else ", territorial seats summed nationally")
+    if not circ:
+        raise Unreadable("a {0} row with no circunscripción".format(corporacion))
+    return base + "-" + circ.replace(" ", "-"), title + ", " + CO_CIRC_NAMES.get(circ, title_case(circ_name))
+
+
+def co_congress_sum(records):
+    """{(corporacion, circ_name, cod_partido, partido, tipo_registro, special): votes}
+    from the copy's rows (dicts with CO_HF_COLUMNS), mesas and candidates summed.
+    A list's votes are its own (SOLO_PARTIDO) plus every candidate's."""
+    out = {}
+    for r in records:
+        reg = str(r.get("tipo_registro") or "").upper()
+        special = fold(r.get("tipo_voto_especial")) if reg == "ESPECIAL" else ""
+        key = (str(r.get("corporacion") or ""), str(r.get("circunscripcion_nombre") or r.get("circunscripcion") or ""),
+               "" if special else str(r.get("cod_partido") or ""), "" if special else str(r.get("partido") or ""),
+               "special" if special else "list", special)
+        out[key] = out.get(key, 0) + int(r.get("votos") or 0)
+    return out
+
+
+def co_congress_events(sums):
+    """{event: (title, rows)} from co_congress_sum's totals."""
+    out = {}
+    for (corp, circ, code, party, what, special), votes in sums.items():
+        ev = co_congress_event(corp, circ)
+        if not ev:
+            continue
+        event, title = ev
+        rows = out.setdefault(event, (title, {}))[1]
+        if what == "special":
+            kind = CO_SPECIAL_HF.get(special)
+            if not kind:
+                raise Unreadable("an unknown special vote: {0!r}".format(special))
+            key, label = {"blank": ("996", "Votos en blanco"), "null": ("997", "Votos nulos"),
+                          "unmarked": ("998", "Tarjetas no marcadas")}[kind]
+        else:
+            if not code:
+                raise Unreadable("a list with no party code in {0} {1}".format(corp, circ))
+            # Keyed by the list's name: a party standing in many departments
+            # has a code per department list in the House (Movimiento Político
+            # Pacto Histórico under four), and the national table is by party.
+            label = title_case(party) or "List " + code
+            key, kind = fold(label), "party"
+        row = rows.setdefault(key, {"option_key": key, "option": label, "party": label if kind == "party" else None,
+                                    "kind": kind, "votes": 0})
+        row["votes"] += votes
+    if "co-2026-senate" not in out or "co-2026-house" not in out:
+        raise Unreadable("the copy has no Senate national list or no House territorial seats: {0}".format(sorted(out)))
+    return {event: (title, with_shares(list(rows.values()), ("party", "blank"))) for event, (title, rows) in out.items()}
+
+
 PARSERS = {"co_mmv": parse_co_mmv, "uy_desglose": parse_uy_desglose, "uy_totales": parse_uy_totales,
            "pa_president": parse_pa_president, "pa_seats": parse_pa_seats}
 
@@ -474,12 +578,17 @@ def country_results(e, cc, m, evs):
             continue
         if cc == "do" and key != "do-presidential-2024":
             continue
+        if cc == "co" and key.startswith(("co-2026-senate-", "co-2026-house-")):
+            continue                                        # the special seats: stored, not drawn
         head = '<h3 style="margin:.6rem 0 .3rem">{0}{1}</h3>'.format(
             e(ev["title"]), " · " + e(_when(ev["poll_date"])) if ev["poll_date"] else "")
         note = ""
         if cc == "co":
             note = ('<p class="el-mu" style="font-size:.78rem">Every polling station\'s count (escrutinio) summed. Shares are of the '
-                    'valid votes, blank votes included, as Colombian law counts them.</p>')
+                    'valid votes, blank votes included, as Colombian law counts them.{0}</p>').format(
+                ' Votes by list, each list\'s own votes and its candidates\' summed, from the Registraduría\'s escrutinio file as '
+                'republished on Hugging Face (<a href="{0}" target="_blank" rel="noopener">{1}</a>, CC BY 4.0); seats are not '
+                'shown.'.format(e(CO_HF_URL), e(CO_HF_DATASET)) if key.startswith("co-2026-senate") or key.startswith("co-2026-house") else "")
         if key == "uy-2024-national":
             tot = {r["option_key"]: r["votes"] for r in evs.get("uy-2024-totals", {}).get("rows", [])}
             if tot:
@@ -554,7 +663,8 @@ def page_html(conn, name, today, cfg=None):
             'in config/latam_elections.yaml, checked 29 October 2026.</p><div class="el-wrap"><table class="el"><tr><th>Country</th>'
             '<th>Last elections</th><th>Next</th><th>Legal basis</th><th>Results</th></tr>' + "".join(rows) + '</table></div></section>')
     foot = ('<p class="el-foot">Sources: Colombia, Registraduría Nacional del Estado Civil, "Históricos de resultados electorales", '
-            'Observatorio, observatorio.registraduria.gov.co{0}. Uruguay, Corte Electoral, catalogodatos.gub.uy (Licencia de Datos '
+            'Observatorio, observatorio.registraduria.gov.co{0}; the Congress 2026 escrutinio file as republished by '
+            'ahenaor/colombia-congreso-2026-escrutinio on Hugging Face (CC BY 4.0). Uruguay, Corte Electoral, catalogodatos.gub.uy (Licencia de Datos '
             'Abiertos del Uruguay). Panama, Tribunal Electoral, datosabiertos.gob.pa (CC0). Dominican Republic, Oficina Nacional '
             'de Estadística, datos.gob.do (ODbL). El Salvador\'s date: the TSE\'s own site. Dates and rules: each constitution and '
             'electoral law as cited, by hand.</p>').format(
