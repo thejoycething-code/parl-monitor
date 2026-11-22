@@ -218,7 +218,13 @@ def fetch_roster(ctx, legislature):
         have = ctx.conn.execute(
             "SELECT COUNT(*) FROM prov_member_terms WHERE prov=? AND member_key=? AND "
             "legislature=? AND source='member-page'", (PROV, r["mid"], legislature)).fetchone()[0]
-        if have and not ctx.refresh:
+        # A member the roster now lists as FORMER whose stored term is still
+        # open has left since the page was read: read it again for the end
+        # date (Shane Getson, read while sitting, 22 November 2026).
+        left = r["former"] and ctx.conn.execute(
+            "SELECT 1 FROM prov_member_terms WHERE prov=? AND member_key=? AND legislature=? AND "
+            "source='member-page' AND end IS NULL", (PROV, r["mid"], legislature)).fetchone()
+        if have and not ctx.refresh and not left:
             continue
         page_html = None if ctx.stop() else ctx.text(r["href"], "member-{0}".format(r["mid"]))
         page = parse_member_page(page_html) if page_html else None

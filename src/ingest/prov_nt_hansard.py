@@ -189,7 +189,7 @@ def read_day(ctx, day):
     # The key stays 'nt-<date>' (the listing gives no session): only the
     # Assembly and session read from the cover are filled in.
     day["legislature"], day["session"] = leg, sess
-    base.store_cover(ctx, cover, leg, current=False)
+    base.store_cover(ctx, cover, leg, current=False, date=day["date"])
     ctx.conn.commit()
     turns = parse_day(text)
     if not turns:
