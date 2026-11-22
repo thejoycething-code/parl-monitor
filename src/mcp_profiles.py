@@ -190,10 +190,43 @@ def gather(conn, today, site_dir):
     return got
 
 
+def _replace(folder, files):
+    """Write {name: text} as folder/, all at once."""
+    tmp = folder + ".tmp"
+    shutil.rmtree(tmp, ignore_errors=True)
+    os.makedirs(tmp)
+    for name, text in files.items():
+        with open(os.path.join(tmp, name), "w", encoding="utf-8") as fh:
+            fh.write(text)
+    shutil.rmtree(folder, ignore_errors=True)
+    os.replace(tmp, folder)
+
+
+def write_briefs(out_dir, conn, chambers, today, log=print):
+    """The one-page briefings (uk-brief/) and the live bills' target lists
+    (uk-targets/) for MPs and peers (src/mp_brief.py; 22 November 2026).
+    Same file names as the profiles, so a key finds both."""
+    from src import mp_brief
+    uk = [ch for ch, _people in chambers if ch.get("slug") in ("mps", "peers")]
+    mp_brief.attach(conn, uk)
+    briefs = {file_name(ch["slug"], p["key"]): mp_brief.brief(p, ch, today) for ch in uk for p in ch["people"]}
+    _replace(os.path.join(out_dir, "uk-brief"), briefs)
+    lists = {"bill-{0}.md".format(bid): text for bid, (_t, text) in mp_brief.target_lists(conn, uk, today).items()}
+    _replace(os.path.join(out_dir, "uk-targets"), lists)
+    log("mcp-profiles uk: {0} briefing(s), {1} target list(s)".format(len(briefs), len(lists)))
+    return len(briefs), len(lists)
+
+
 def write(out_dir, conn, today, site_dir, log=print):
     """Rewrite out_dir/<cc>/ for every MCP country; {cc: profiles written}."""
     done = {}
-    for cc, chambers in gather(conn, today, site_dir).items():
+    got = gather(conn, today, site_dir)
+    if got.get("uk"):
+        try:
+            write_briefs(out_dir, conn, got["uk"], today, log)
+        except Exception as exc:                            # noqa: BLE001
+            log("  [gap] mcp-profiles uk: briefings not built ({0}); the MCP keeps the last".format(exc))
+    for cc, chambers in got.items():
         folder = os.path.join(out_dir, cc)
         tmp = folder + ".tmp"
         shutil.rmtree(tmp, ignore_errors=True)

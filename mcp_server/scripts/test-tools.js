@@ -132,6 +132,34 @@ function fakeStore(answers) {
     assert.match(out.text, /Aaron Valent/);
   });
 
+  await test('get_member_brief by id reads the MP or peer briefing file', async () => {
+    const s = fakeStore([[/country = 'uk-brief'/, [{ name: 'Jo Bloggs', body: '# Jo Bloggs\n_One-page briefing._' }]]]);
+    const out = await callTool(s, 'get_member_brief', { key: '4131' });
+    assert.match(out.text, /One-page briefing/);
+    assert.match(s.seen[0].q, /file in \('mps-4131\.md', 'peers-4131\.md'\)/);
+  });
+  await test('get_member_brief by name lists several matches and quotes the name', async () => {
+    const s = fakeStore([[/country = 'uk-brief'/, [{ name: 'Jo Bloggs', file: 'mps-1.md' }, { name: 'Jo Smith', file: 'peers-2.md' }]]]);
+    const out = await callTool(s, 'get_member_brief', { name: "Jo'; --" });
+    assert.match(out.text, /2 members match/);
+    assert.match(out.text, /\| Jo Smith \| 2 \|/);
+    assert.match(s.seen[0].q, /'%Jo''; --%'/);
+  });
+  await test('get_member_brief wants a key or a name', async () => {
+    await assert.rejects(callTool(fakeStore([]), 'get_member_brief', {}), /key|name/);
+  });
+  await test('get_bill_targets lists the bills, then returns one by id', async () => {
+    const s = fakeStore([[/country = 'uk-targets' order by name/, [{ file: 'bill-4157.md', name: 'Targets: Terminally Ill Adults (End of Life) Bill' }]],
+      [/file = 'bill-4157\.md'/, [{ name: 'Targets: x', body: '# Targets: x\n## Persuadable (3)' }]]]);
+    assert.match((await callTool(s, 'get_bill_targets', {})).text, /\| 4157 \|/);
+    assert.match((await callTool(s, 'get_bill_targets', { bill: '4157' })).text, /Persuadable \(3\)/);
+  });
+  await test('find_members across countries leaves out briefings and target lists', async () => {
+    const s = fakeStore([]);
+    await callTool(s, 'find_members', { name: 'bloggs' });
+    assert.match(s.seen[0].q, /country not like '%-%'/);
+  });
+
   await test('get_5ca_sheet with country alone lists the sheets', async () => {
     const s = fakeStore([[/group by 1, 2, 3, 4/, [{ sheet: '5ca-abortion-2026-10-20', chamber: 'commons', issue: 'abortion', rows: 650, placed: 600 }]]]);
     const out = await callTool(s, 'get_5ca_sheet', { country: 'uk' });
