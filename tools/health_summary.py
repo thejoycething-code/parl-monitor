@@ -322,6 +322,53 @@ def disk_lines():
     return [line] if line else []
 
 
+PASS_PAT_WARN_DAYS = 14
+
+
+def pass_lines(runner=None, now=None):
+    """The Mini's secrets from Proton Pass (tools/mini_secrets.sh, 22 November
+    2026): a warning when the last rebuild failed, when the last good copy is
+    over a day old, or when the runner's PAT expires within 14 days
+    (PASS_PAT_EXPIRES=YYYY-MM-DD in ~/runner/settings). Silent otherwise, and
+    silent without the marker ~/runner/secrets-from-pass."""
+    runner = runner or os.path.join(os.path.expanduser("~"), "runner")
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    if not os.path.exists(os.path.join(runner, "secrets-from-pass")):
+        return []
+
+    def read(name):
+        try:
+            with open(os.path.join(runner, name), encoding="utf-8") as handle:
+                return handle.read().strip()
+        except OSError:
+            return ""
+
+    out = []
+    good, error = read("secrets-state/last-good"), read("secrets-state/last-error")
+    if error:
+        out.append("• :warning: secrets from Proton Pass: the last rebuild failed ({0}); jobs run on "
+                   "the copy from {1}".format(error[:160], good or "before the switch"))
+    elif good:
+        try:
+            when = datetime.datetime.strptime(good, "%Y-%m-%dT%H:%M:%SZ").replace(
+                tzinfo=datetime.timezone.utc)
+            if now - when > datetime.timedelta(days=1):
+                out.append("• :warning: secrets from Proton Pass: last rebuilt {0}".format(good))
+        except ValueError:
+            pass
+    for line in read("settings").splitlines():
+        if line.startswith("PASS_PAT_EXPIRES="):
+            try:
+                day = datetime.date.fromisoformat(line.split("=", 1)[1].strip().strip("'\""))
+            except ValueError:
+                continue
+            left = (day - now.date()).days
+            if left <= PASS_PAT_WARN_DAYS:
+                out.append("• :warning: the Mini's Proton Pass PAT expires {0} ({1} days): make a new "
+                           "one and replace it in the Keychain (docs/mac-mini.md)".format(day, left))
+    return out
+
+
 def london(when):
     try:
         from zoneinfo import ZoneInfo
@@ -507,7 +554,7 @@ def main(argv=None):
                   country_jobs=country_health.all_jobs() if countries else (),
                   store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
                   + (raw_size(os.path.join(ROOT, "data", "raw.json")) or [])
-                  + disk_lines() or None,
+                  + disk_lines() + pass_lines() or None,
                   stalls=stalls, warnings=source_warnings(full))
     print(text)
     if "--dm" in argv:

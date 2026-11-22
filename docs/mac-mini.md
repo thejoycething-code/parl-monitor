@@ -1726,3 +1726,55 @@ The move, in a quiet slot (nothing in a lane), after Full Disk Access:
 - Delete `~/runner.internal` only after a day of clean runs, with Chris's go.
 
 Tests: `tests/test_ssd_move.py`.
+
+## Secrets from Proton Pass (22 November 2026, branch `chore/mini-secrets-from-pass`)
+
+Chris: "Yes, as proposed". Proton Pass (the CitizenGO vault) is the source of truth for the
+Mini's secrets, as it already is on the laptop (`tools/secrets_from_pass.sh`). The jobs do not
+change: they still read `~/runner/parl-monitor/config/secrets.yaml`, `~/runner/env` and
+`config/google-service-account.json`. `tools/mini_secrets.sh` rebuilds all three from Pass at
+the start of every `tools/mini_run.sh` run, before `~/runner/env` is sourced. It runs only
+while the marker `~/runner/secrets-from-pass` exists.
+
+- **Templates (in the repo, no values):** `config/secrets.yaml.tpl` (shared with the laptop),
+  `config/runner-env.tpl` (the secret lines of `~/runner/env`, `NAME='{{ pass://... }}'`) and
+  `config/google-service-account.json.tpl`. The plain, non-secret lines of `~/runner/env`
+  (HC_* heartbeats, RUNNER_REF, IT_CAMERA_SOURCE, VERCEL_ORG_ID, PASS_PAT_EXPIRES, ...) live in
+  `~/runner/settings`, written in front of the secrets. **Never edit `~/runner/env` by hand
+  again**: change `~/runner/settings`, or the item in Pass, then
+  `tools/mini_secrets.sh --force`. A new secret is a Pass item plus a line in
+  `config/runner-env.tpl` (merged to main).
+- **Unattended login:** a read-only Proton Pass personal access token, scoped to the CitizenGO
+  vault, sits in the Mini's login Keychain (service `parl-monitor-pass-pat`). launchd jobs can
+  read it; SSH logins cannot, so a hand run over SSH says so. A PAT session lasts 2 hours and
+  cannot be locked, so the script logs in again whenever `pass-cli info` fails. The PAT goes
+  through `PROTON_PASS_PERSONAL_ACCESS_TOKEN`, never `--pat`, so `ps` cannot show it. The
+  runner's pass-cli session lives in `~/runner/pass-session` (700). A copy of the PAT is kept
+  in Pass as "Proton Pass PAT – Parl Monitor Mac Mini", and its expiry date is
+  `PASS_PAT_EXPIRES=YYYY-MM-DD` in `~/runner/settings`. The 07:30 health DM warns 14 days
+  ahead.
+- **Pass unreachable** (an outage, an expired or revoked PAT, a missing item): the live files
+  stay as they were (the last good copy), a DM goes out once a day ("Mini: secrets from Proton
+  Pass", with the reason, which never contains a value), and the job carries on. The health DM
+  also warns while the last rebuild has failed or is over a day old. State:
+  `~/runner/secrets-state/` (`last-good`, `last-error`, `alerted`).
+- **Rebuilt at most every 15 minutes** (`MINI_SECRETS_FRESH`), one rebuild at a time
+  (`~/runner/locks/pass`). Writes are atomic, mode 600, through any link to the SSD.
+- **The first rebuild** copies the hand-made files to `~/runner/pre-pass-backup/` (700).
+  Delete that folder after a clean week.
+- **Check without writing:** `tools/mini_secrets.sh --check` renders to a temp folder and
+  compares by meaning (YAML and JSON parsed, the env file as the variables it sets). It prints
+  key names only, and exits 2 when anything differs.
+- **Adding an item from a value already on the Mini**, never printed:
+  `python3 tools/pass_item_from_value.py --title "<What> – Parl Monitor" --env-file ~/runner/env --name NAME`
+  (or `--yaml-file ... --key ...`, or `--file ... --json`; `--dry-run` reports the length
+  only). It needs Chris's own interactive `pass-cli login`, not the read-only PAT.
+- **Rollback:** `rm ~/runner/secrets-from-pass`. The files stay as last rendered.
+
+Setup, once, at the Mini's own screen (the Keychain):
+
+    brew install protonpass/tap/pass-cli
+    pass-cli login                                   # Chris, interactive, to create items
+    read -rs PAT; security add-generic-password -a "$USER" -s parl-monitor-pass-pat -w "$PAT"; unset PAT
+    ~/runner/parl-monitor/tools/mini_secrets.sh --check    # must say "identical" three times
+    touch ~/runner/secrets-from-pass                 # the switch, between runs

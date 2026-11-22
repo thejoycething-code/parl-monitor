@@ -8,8 +8,8 @@
 #                                        writes nothing
 #
 # Needs pass-cli logged in (`pass-cli login`; `pass-cli info` to check). The
-# Mac Mini keeps its own secrets.yaml and ~/runner/env and is not changed by
-# this script.
+# Mac Mini rebuilds its own files from the same template with
+# tools/mini_secrets.sh (docs/mac-mini.md, "Secrets from Proton Pass").
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
