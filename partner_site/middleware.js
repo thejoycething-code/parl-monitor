@@ -59,22 +59,31 @@ export default async function middleware(request) {
   // opens nothing else. A missing or wrong key (or no CALENDAR_KEY set) gets
   // a plain 401, never the password page: a calendar app cannot use the page
   // and would only store it as a broken feed (22 November 2026).
-  if (url.pathname === "/calendar.ics") {
+  // The tracker's feeds too, /tracker/calendar.ics and each country's
+  // /<code>/tracker/calendar.ics, with the same key; and a browser already
+  // signed in opens any of them, so the tracker's own links download the
+  // file (22 November 2026, Chris: "fix the tracker calendar.ics links too").
+  const phrase = process.env.PARTNER_PASSPHRASE;
+  const cookie = request.headers.get("cookie") || "";
+  const unlocked = !!phrase && cookie.split(/;\s*/).includes("pm_access=" + encodeURIComponent(phrase));
+  const p = url.pathname;
+  if (p === "/calendar.ics" || (p.endsWith("/tracker/calendar.ics") && p.split("/").length <= 4)) {
     const ckey = process.env.CALENDAR_KEY;
     if (ckey && ckey.length >= 16 && await sameKey(url.searchParams.get("key") || "", ckey)) {
       return; // serve the static feed
+    }
+    if (unlocked) {
+      return; // a signed-in browser
     }
     return new Response("Unauthorized", {
       status: 401,
       headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
     });
   }
-  const phrase = process.env.PARTNER_PASSPHRASE;
   if (!phrase) {
     return new Response("Access is not configured.", { status: 503 });
   }
-  const cookie = request.headers.get("cookie") || "";
-  if (cookie.split(/;\s*/).includes("pm_access=" + encodeURIComponent(phrase))) {
+  if (unlocked) {
     return; // already unlocked: serve the static page
   }
   if (request.method === "POST") {
