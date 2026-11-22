@@ -123,5 +123,10 @@
   "first": "2026-11-21",
   "last": "2026-11-21",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
+ },
+ "https://www.sarahgreen.org.uk": {
+  "first": "2026-11-22",
+  "last": "2026-11-22",
+  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  }
 }
