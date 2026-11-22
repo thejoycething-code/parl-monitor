@@ -263,15 +263,16 @@ class SiteTests(unittest.TestCase):
         self.assertIn('const OLD = ["parl-monitor-partner.vercel.app"];', middleware)
         self.assertLess(middleware.index("Response.redirect(url.toString(), 308)"), middleware.index("PARTNER_PASSPHRASE;"))
         # The calendar feed passes the gate only with the CALENDAR_KEY, before the password check (22 November 2026).
-        self.assertIn('url.pathname === "/calendar.ics"', middleware)
+        self.assertIn('p === "/calendar.ics"', middleware)
+        self.assertIn('p.endsWith("/tracker/calendar.ics") && p.split("/").length <= 4', middleware)
         self.assertIn("ckey.length >= 16", middleware)
         self.assertIn("await sameKey(", middleware)
         self.assertNotIn('url.searchParams.get("key") === ckey', middleware)
         # A missing or wrong key is a plain 401 from the calendar block itself, not the password page.
-        cal = middleware[middleware.index('url.pathname === "/calendar.ics"'):middleware.index("PARTNER_PASSPHRASE;")]
+        cal = middleware[middleware.index('p === "/calendar.ics"'):middleware.index('"Access is not configured."')]
         self.assertIn('new Response("Unauthorized"', cal)
         self.assertIn("text/plain", cal)
-        self.assertLess(middleware.index("CALENDAR_KEY"), middleware.index("PARTNER_PASSPHRASE;"))
+        self.assertLess(middleware.index("process.env.CALENDAR_KEY"), middleware.index('"Access is not configured."'))
         with open(os.path.join(tmp, "edition.html")) as handle:
             edition = handle.read()
         self.assertIn('href="/archive/2026-08-03.html"', edition)
