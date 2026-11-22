@@ -1778,3 +1778,18 @@ Setup, once, at the Mini's own screen (the Keychain):
     read -rs PAT; security add-generic-password -a "$USER" -s parl-monitor-pass-pat -w "$PAT"; unset PAT
     ~/runner/parl-monitor/tools/mini_secrets.sh --check    # must say "identical" three times
     touch ~/runner/secrets-from-pass                 # the switch, between runs
+
+What the Mini held on 22 November 2026, mapped by key name only:
+
+- **Pass items to create** from the Mini's own values (`tools/pass_item_from_value.py`,
+  `--env-file ~/runner/env`): "Hungary W-API token – Parl Monitor" (`HU_WAPI_TOKEN`),
+  "Slovakia parlamentsr API key – Parl Monitor" (`SK_PARLAMENTSR_KEY`), "Sync database DSN –
+  Parl Monitor" (`PM_SYNC_DSN`, the live-sync database for `tools/mcp_sync.py`), and
+  "Google service account – Parl Monitor Drive" (`--file config/google-service-account.json --json`).
+- **`~/runner/settings`**, the plain lines: `CLAUDE_MODEL`, `DB_STATE_SHARDS`, `RAW_KEEP_DAYS`,
+  `VERCEL_API_DEPLOY`, plus `PASS_PAT_EXPIRES`.
+- **Not in `~/runner/env`:** `ANTHROPIC_API_KEY` and `SLACK_BOT_TOKEN`. The jobs read both
+  from `config/secrets.yaml` (`src/publish.py`), and an API key in the runner's environment
+  would bill any `claude` call that does not unset it to the API.
+- **`config/secrets.yaml`** gained `congress_api_key` and `openstates_api_key` (the same keys
+  as in `~/runner/env`) so that `--check` can say identical.

@@ -139,9 +139,9 @@ class MiniSecretsTests(unittest.TestCase):
         env = self.read(self.runner, "env")
         self.assertIn("HC_HEALTH=https://hc-ping.com/abc", env)
         self.assertIn("VERCEL_TOKEN='{0}'".format(self.vault["Vercel token – Parl Monitor"]), env)
-        got = subprocess.run([BASH, "-c", '. "$1"; printf %s "$SLACK_BOT_TOKEN"', "x",
+        got = subprocess.run([BASH, "-c", '. "$1"; printf %s "$PM_SYNC_DSN"', "x",
                               os.path.join(self.runner, "env")], capture_output=True, text=True).stdout
-        self.assertEqual(got, self.vault["Slack OAuth token"])
+        self.assertEqual(got, self.vault["Sync database DSN – Parl Monitor"])
         self.assertEqual(self.read(self.runner, "pre-pass-backup", "env"), "OLD=1\n")
         self.assertTrue(os.path.exists(os.path.join(self.runner, "secrets-state", "last-good")))
 
@@ -265,6 +265,13 @@ class TemplateTests(unittest.TestCase):
                         code += open(os.path.join(base, f), encoding="utf-8", errors="ignore").read()
         for name in names:
             self.assertIn(name, code, name)
+
+    def test_the_runner_env_never_carries_an_api_key_or_drops_the_sync_dsn(self):
+        names = re.findall(r"^([A-Z][A-Z0-9_]*)=", open(os.path.join(ROOT, "config", "runner-env.tpl"),
+                                                         encoding="utf-8").read(), re.M)
+        self.assertNotIn("ANTHROPIC_API_KEY", names)
+        self.assertNotIn("ANTHROPIC_AUTH_TOKEN", names)
+        self.assertIn("PM_SYNC_DSN", names)
 
     def test_no_template_holds_a_value(self):
         for name in TEMPLATES:
