@@ -4477,15 +4477,18 @@
       "sha256": "b426add017f70e060df728d6c6d8a10a12dab381c057ea23c757c38c4dff9d41"
     },
     "2026-11-23": {
-      "bytes": 1198420,
+      "bytes": 3383800,
       "feeds": [
+        "prov-bc",
+        "prov-pe",
+        "prov-yt",
         "social-posts"
       ],
-      "files": 2322,
-      "parts": 2,
+      "files": 2331,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-11-23T02:16:20Z",
-      "sha256": "b60c5538701dbe0bb87826e7a38f2373ffee114641889db7e20ab1a8005fcf59"
+      "published_utc": "2026-11-23T02:22:03Z",
+      "sha256": "9735210624fbfabfd954711c0b581e7abb1b25462abdb20cabf499e05352546a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
