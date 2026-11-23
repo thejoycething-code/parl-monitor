@@ -1847,8 +1847,11 @@ Iterable signs the profile out, the job changes nothing and DMs him to run the
 same command again. `python3 tools/iterable_export.py --check` says whether the
 sign-in still holds.
 
-**Setup, once.** `python3 -m pip install playwright` (it drives the installed
-Chrome; no browser download), `ITERABLE_LIST_ID=444090` in `~/runner/settings`
+**Setup, once.** `~/runner/venv/bin/pip install playwright==1.65.2` (it drives
+the installed Chrome; no browser download). It must go in the runner's venv:
+mini_run puts `~/runner/venv/bin` first on PATH, so a Playwright installed only
+for the system Python is not seen (the 23 November 2026 run failed "No module
+named 'playwright'"). Then `ITERABLE_LIST_ID=444090` in `~/runner/settings`
 (the dynamic list "[INTERNAL] UK supporters, pressure map": geolocations.country
 is GB or one of its spellings, or Is eligible to receive message types equals
 EN_GB), the plist in `~/Library/LaunchAgents`, then the sign-in.
