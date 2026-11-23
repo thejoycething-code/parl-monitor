@@ -63,11 +63,15 @@ export default async function middleware(request) {
   // /<code>/tracker/calendar.ics, with the same key; and a browser already
   // signed in opens any of them, so the tracker's own links download the
   // file (22 November 2026, Chris: "fix the tracker calendar.ics links too").
+  // The what-changed RSS, /tracker/feed.xml and /<code>/tracker/feed.xml,
+  // opens the same way: a feed reader cannot type the password either
+  // (23 November 2026, Chris: "open the RSS feed with the key too").
   const phrase = process.env.PARTNER_PASSPHRASE;
   const cookie = request.headers.get("cookie") || "";
   const unlocked = !!phrase && cookie.split(/;\s*/).includes("pm_access=" + encodeURIComponent(phrase));
   const p = url.pathname;
-  if (p === "/calendar.ics" || (p.endsWith("/tracker/calendar.ics") && p.split("/").length <= 4)) {
+  const trackerFeed = (p.endsWith("/tracker/calendar.ics") || p.endsWith("/tracker/feed.xml")) && p.split("/").length <= 4;
+  if (p === "/calendar.ics" || trackerFeed) {
     const ckey = process.env.CALENDAR_KEY;
     if (ckey && ckey.length >= 16 && await sameKey(url.searchParams.get("key") || "", ckey)) {
       return; // serve the static feed
