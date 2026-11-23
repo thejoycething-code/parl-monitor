@@ -4477,7 +4477,7 @@
       "sha256": "b426add017f70e060df728d6c6d8a10a12dab381c057ea23c757c38c4dff9d41"
     },
     "2026-11-23": {
-      "bytes": 5995601,
+      "bytes": 7699228,
       "feeds": [
         "mx-rollcalls",
         "prov-bc",
@@ -4485,11 +4485,11 @@
         "prov-yt",
         "social-posts"
       ],
-      "files": 6060,
-      "parts": 5,
+      "files": 9377,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-23T02:52:32Z",
-      "sha256": "24e91a6c6766966f8668dd7a3385f1d514b88bdab09a89fcf18a6302323accf1"
+      "published_utc": "2026-11-23T03:26:43Z",
+      "sha256": "f2cdcb4c9a8516f7d3a5899d5803db5eb3c01c564ecb869bb3be7ed54d132ac8"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
