@@ -4,12 +4,12 @@
   "bytes": 5459738624,
   "form": "shards",
   "gz_bytes": 137638256,
-  "gz_total_bytes": 1163308829,
-  "manifest_sha256": "070bfeb20a6553c5d139ff3cb1bf1bec3735ddae688ccc905e2e890ecfa85310",
+  "gz_total_bytes": 1163308968,
+  "manifest_sha256": "6c11b69e7309eaa8f92c1a65456c8b1815bc140edf26e565c21e6135e351f615",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-23T20:35:29Z",
-  "sha256": "b436f90d37a76a4f788058e7e286724beb1f18c708bdda74763b95480628391c",
+  "published_utc": "2026-11-23T20:52:17Z",
+  "sha256": "5d99653c76453726243971c8eed7cab067a9d22f0c3859f125ba8d9967fafad6",
   "shards": {
     "ar": {
       "asset": "store-ar-bf75e21c58a386b3.db.gz",
@@ -110,11 +110,11 @@
       "sha256": "70fa9e81a4901255061b15978697a3813b7f665a010c07218ef37f20296cf1be"
     },
     "co": {
-      "asset": "store-co-e6718291855ffc64.db.gz",
+      "asset": "store-co-c05f1a1792f52841.db.gz",
       "bytes": 18620416,
-      "gz_bytes": 3031398,
-      "gz_sha256": "e6718291855ffc6408d1aa1a02407d98d2a257c1581dd2f52d68bda68a674ea1",
-      "sha256": "e87a6dd5292b2e1b2addd87c92b68682662228787b1edc423a7e38d3a569a760"
+      "gz_bytes": 3031495,
+      "gz_sha256": "c05f1a1792f528413b20dd40d29a9c3c0dbd32e6ed9302b7647814c4a60626cb",
+      "sha256": "b59142d4f42ff6e24cd4be81451d9a9e55652c651a3301f47abe1e13df21d44f"
     },
     "core": {
       "asset": "store-core-0d213b8afcb91f86.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "155c5872120ddf2508a3c22a9ac138c305174a77c8876edde8ca11645d89d07e"
     },
     "runs": {
-      "asset": "store-runs-ead11188a0702b09.db.gz",
+      "asset": "store-runs-ba6d4530522774f1.db.gz",
       "bytes": 53248,
-      "gz_bytes": 14105,
-      "gz_sha256": "ead11188a0702b09202a9bcb19c53eb96f00a86479857b7acd1ae50ced8add0b",
-      "sha256": "934d56b9430b352ea8459850219cf3138dfbcdb0b1a5cc218ea9ffe09e8dcdf7"
+      "gz_bytes": 14147,
+      "gz_sha256": "ba6d4530522774f1450e536bd2e4caadc6521ea6248ac752901716cbdd91323b",
+      "sha256": "4e903df5bcc649c15038b66069256ae3c8c2cb3b2ad250a0d4c6fee9d14ebf57"
     },
     "sk": {
       "asset": "store-sk-d6a55daa6861bf74.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "480103fd05afe89c9cedf26df3e07710a29130ac3da903f7f6dc7e27b017f7d6",
+  "store_sha": "66031bdb4b1df5f78d23563090732428da25e3311546770a53db709045529125",
   "tables": {
-    "_delta_applied": 206,
+    "_delta_applied": 207,
     "amendment_text": 66181,
     "api_spend": 5416,
     "appg_officers": 24,
@@ -539,7 +539,7 @@
     "co_attendance": 1629,
     "co_bills": 1814,
     "co_divisions": 791,
-    "co_gacetas": 5056,
+    "co_gacetas": 5060,
     "co_members": 669,
     "co_registers": 1400,
     "co_rulings": 203,
