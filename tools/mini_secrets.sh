@@ -64,7 +64,14 @@ die() {
   [ "$MODE" = --check ] || printf '%s %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$*" > "$STATE/last-error"
   exit 1
 }
-mtime() { stat -f %m "$1" 2>/dev/null || stat -c %Y "$1" 2>/dev/null || echo 0; }
+# BSD stat (macOS) first; GNU stat reads -f as "file system" and prints a
+# "File:" block before failing, so only a bare number counts.
+mtime() {
+  local t
+  t=$(stat -f %m "$1" 2>/dev/null) && [[ "$t" =~ ^[0-9]+$ ]] && { echo "$t"; return; }
+  t=$(stat -c %Y "$1" 2>/dev/null) && [[ "$t" =~ ^[0-9]+$ ]] && { echo "$t"; return; }
+  echo 0
+}
 realpath_of() { python3 -c 'import os,sys; print(os.path.realpath(sys.argv[1]))' "$1"; }
 
 command -v pass-cli >/dev/null || die "pass-cli not installed (brew install protonpass/tap/pass-cli)"
