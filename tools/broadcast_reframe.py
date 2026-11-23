@@ -60,7 +60,7 @@ def ffmpeg():
 
 
 def run(args):
-    r = subprocess.run(args, capture_output=True, text=True)
+    r = subprocess.run(args, capture_output=True, text=True, stdin=subprocess.DEVNULL)
     if r.returncode:
         sys.exit("ffmpeg failed:\n" + r.stderr[-2000:])
 

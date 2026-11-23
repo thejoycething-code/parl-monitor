@@ -427,13 +427,13 @@ def ass_document(items, font, play, caption_pos, caption_size, plate_y, plate_x)
 # ---------------------------------------------------------------- the pipeline
 
 def _dur(ff, path):
-    info = subprocess.run([ff, "-i", path], capture_output=True, text=True).stderr
+    info = subprocess.run([ff, "-i", path], capture_output=True, text=True, stdin=subprocess.DEVNULL).stderr
     m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", info)
     return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0.0
 
 
 def _run(cmd):
-    subprocess.run(cmd, check=True, capture_output=True)
+    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL)
 
 
 def whole_debate_offset(state, media_name):

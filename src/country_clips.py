@@ -753,7 +753,7 @@ def tools():
 
 
 def _run(cmd):
-    subprocess.run(cmd, check=True, capture_output=True)
+    subprocess.run(cmd, check=True, capture_output=True, stdin=subprocess.DEVNULL)
 
 
 def fetch_window(ff, span, out_path):

@@ -15,7 +15,7 @@ import subprocess
 
 def _has_libass(ff):
     try:
-        out = subprocess.run([ff, "-hide_banner", "-filters"], capture_output=True, text=True, timeout=20).stdout
+        out = subprocess.run([ff, "-hide_banner", "-filters"], capture_output=True, text=True, timeout=20, stdin=subprocess.DEVNULL).stdout
     except (OSError, subprocess.SubprocessError):
         return False
     return any(line.split()[1:2] == ["ass"] for line in out.splitlines() if line.strip())

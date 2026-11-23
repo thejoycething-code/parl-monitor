@@ -141,9 +141,9 @@ def fetch_window(manifest_url, start_s, end_s, out_path, ffmpeg, height=1080,
     muxed = "%s-muxed.mp4" % stem
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-copyts", "-i", parts["v"], "-copyts", "-i", parts["a"],
                     "-map", "0:v:0", "-map", "1:a:0", "-c", "copy", "-muxpreload", "0", "-muxdelay", "0", muxed],
-                   check=True, capture_output=True)
+                   check=True, capture_output=True, stdin=subprocess.DEVNULL)
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", muxed, "-c", "copy",
-                    "-movflags", "+faststart", out_path], check=True, capture_output=True)
+                    "-movflags", "+faststart", out_path], check=True, capture_output=True, stdin=subprocess.DEVNULL)
     for tmp in list(parts.values()) + [muxed]:
         if os.path.exists(tmp):
             os.remove(tmp)

@@ -37,7 +37,7 @@ def transcribe(media_path, wav_path, ffmpeg, model_size="small.en", words_json=N
     language needs a multilingual model ("small")."""
     if words_json and os.path.exists(words_json):
         return [tuple(w) for w in json.load(open(words_json))]
-    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", media_path, "-vn", "-ac", "1", "-ar", "16000", wav_path], check=True)
+    subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", media_path, "-vn", "-ac", "1", "-ar", "16000", wav_path], check=True, stdin=subprocess.DEVNULL)
     from faster_whisper import WhisperModel
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
     segments, _info = model.transcribe(wav_path, word_timestamps=True, language=language, beam_size=3)
@@ -93,7 +93,7 @@ def cut(media_path, start_s, end_s, out_path, ffmpeg, pad_before=0.35, pad_after
     ss = max(0.0, start_s - pad_before)
     subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-ss", "%.2f" % ss, "-i", media_path, "-t", "%.2f" % (end_s + pad_after - ss),
                     "-vf", "scale=1024:576,fps=25", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-ar", "48000", "-ac", "2",
-                    out_path], check=True)
+                    out_path], check=True, stdin=subprocess.DEVNULL)
     return out_path
 
 
