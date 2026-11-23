@@ -76,7 +76,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, prov_classify as pc, prov_store  # noqa: E402
+from src import db, drain, prov_classify as pc, prov_names, prov_store  # noqa: E402
 from src.http import HttpClient  # noqa: E402
 from src.prov_fetch import Context, overlaps, session_order  # noqa: E402
 
@@ -238,6 +238,9 @@ def run(conn, client, prov, session=None, since=None, until=None, limit=None,
             _add(stats, mod.collect(ctx, **kwargs) or {})
         stats["sessions"] = len(codes)
     if not dry_run:
+        # Every printed bill sponsor linked to its member where exactly one
+        # fits (23 November 2026): sponsorship places nobody without a key.
+        _add(stats, prov_names.link_sponsors(conn, prov, log=log))
         # More sitting members than seats is a roster fault (22 October 2026,
         # prov_store.SEATS): said every run until the collector is fixed.
         over = prov_store.sitting_over_seats(conn, prov)
