@@ -4409,7 +4409,7 @@
       "sha256": "9ff555d56bb34fc6bc539acec7f2b381b561d61cccc0a024e47ea85d29014846"
     },
     "2026-11-22": {
-      "bytes": 565586564,
+      "bytes": 586325037,
       "feeds": [
         "bills",
         "bo-questions",
@@ -4470,30 +4470,42 @@
         "whatson",
         "wms"
       ],
-      "files": 43777,
-      "parts": 20,
+      "files": 44375,
+      "parts": 21,
       "published_by": "local",
-      "published_utc": "2026-11-23T00:08:51Z",
-      "sha256": "b426add017f70e060df728d6c6d8a10a12dab381c057ea23c757c38c4dff9d41"
+      "published_utc": "2026-11-23T04:22:55Z",
+      "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 9653203,
+      "bytes": 261982354,
       "feeds": [
         "bills",
+        "br-chamber",
+        "cl-rollcalls",
+        "do-chamber",
+        "es-rollcalls",
+        "hu-felicitas",
+        "ie-rollcalls",
         "members",
         "mx-rollcalls",
+        "nl-rollcalls",
+        "pl-rollcalls",
         "prov-bc",
         "prov-pe",
         "prov-yt",
         "scotland",
+        "sk-rollcalls",
         "social-posts",
+        "sv-rollcalls",
+        "us-record",
+        "us-senate-record",
         "whatson"
       ],
-      "files": 12769,
-      "parts": 8,
+      "files": 29462,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-11-23T04:17:01Z",
-      "sha256": "f2896b805fdede653b14f23b54ac86a364b8cbb15f4264178a3d6f24d4107143"
+      "published_utc": "2026-11-23T04:22:55Z",
+      "sha256": "72faccc4749e27dfcc3830db469ad5e3ca6797a386881214e1054dd1ec9403c5"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
