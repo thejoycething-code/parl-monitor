@@ -1,8 +1,9 @@
 {
  "cc": "br",
- "read": "2026-11-21",
+ "read": "2026-11-23",
  "seeded": "2026-10-12",
  "sent": {
+  "br|agenda|acrescenta o art. 27-a a lei nº 15.211, de 17 de setembro de 2025 (eca digital),|2026-11-25": "2026-11-23",
   "br|agenda|altera a da lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual d|2026-10-28": "2026-10-22",
   "br|agenda|altera a da lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual d|2026-11-04": "2026-10-29",
   "br|agenda|altera a da lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual d|2026-11-11": "2026-11-06",
@@ -51,6 +52,7 @@
   "br|new|PL 5587/2026": "2026-10-15",
   "br|new|PL 5624/2026": "2026-10-20",
   "br|new|PL 5795/2026": "2026-11-09",
+  "br|new|PL 5927/2026": "2026-11-23",
   "br|question|RIC 2747/2026": "2026-10-15",
   "br|question|RIC 2891/2026": "2026-11-04",
   "br|question|RIC 2898/2026": "2026-11-05",
