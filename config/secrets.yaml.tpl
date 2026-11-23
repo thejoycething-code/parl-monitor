@@ -11,3 +11,4 @@ slack_bot_token: "{{ pass://CitizenGO/Slack OAuth token/secret }}"
 slack_dm_user_id: U05LJP0BT61
 congress_api_key: "{{ pass://CitizenGO/Congress.gov API key (api.data.gov)/secret }}"
 openstates_api_key: "{{ pass://CitizenGO/OpenStates API key/secret }}"
+meta_ad_library_token: "{{ pass://CitizenGO/Meta Ad Library token/secret }}"
