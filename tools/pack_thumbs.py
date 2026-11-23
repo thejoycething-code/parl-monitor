@@ -70,10 +70,14 @@ def main(argv=None):
         if not meta.get("manifest"):
             continue
         at = moment(folder)
-        cmd = [exe, "-loglevel", "error", "-y", "-ss", str(at), "-i", meta["manifest"], "-frames:v", "1",
+        # -nostdin and a closed stdin: ffmpeg otherwise reads the keyboard, and
+        # a run started from a terminal (where the job is a background process
+        # group under tools/timelimit.pl) is stopped by the terminal on that
+        # read, so even the 120s timeout never fires (23 November 2026).
+        cmd = [exe, "-nostdin", "-loglevel", "error", "-y", "-ss", str(at), "-i", meta["manifest"], "-frames:v", "1",
                "-vf", "scale=640:-2", "-q:v", "4", out]
         try:
-            subprocess.run(cmd, check=True, timeout=120)
+            subprocess.run(cmd, check=True, timeout=120, stdin=subprocess.DEVNULL)
             made += 1
             print("  {0}: frame at {1}s".format(os.path.basename(folder.rstrip(os.sep)), at))
         except Exception as exc:                            # noqa: BLE001

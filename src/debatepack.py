@@ -701,7 +701,7 @@ def manifest_for(guid, yt_dlp="yt-dlp"):
     """The stream's master manifest URL (without its start parameter) and
     the event's start, via yt-dlp's parliamentlive.tv extractor."""
     out = subprocess.run([yt_dlp, "-J", "--no-warnings", "https://parliamentlive.tv/Event/Index/{0}".format(guid)],
-                         capture_output=True, text=True, timeout=120)
+                         capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL)
     if out.returncode:
         raise RuntimeError("yt-dlp could not read the event: {0}".format(out.stderr.strip()[:200]))
     data = json.loads(out.stdout)
@@ -793,7 +793,7 @@ def download_clip(manifest_base, start, end, out_path, yt_dlp="yt-dlp", ffmpeg=N
         b = (end - event_start).total_seconds()
         cmd += ["--download-sections", "*{0}-{1}".format(_hms(a), _hms(b)), "--force-keyframes-at-cuts",
                 "https://parliamentlive.tv/Event/Index/{0}".format(guid)]
-    out = subprocess.run(cmd, capture_output=True, text=True, timeout=1800)
+    out = subprocess.run(cmd, capture_output=True, text=True, timeout=1800, stdin=subprocess.DEVNULL)
     if out.returncode:
         raise RuntimeError("download failed: {0}".format((out.stderr or out.stdout).strip()[-300:]))
     return out_path
