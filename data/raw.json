@@ -4477,7 +4477,7 @@
       "sha256": "b426add017f70e060df728d6c6d8a10a12dab381c057ea23c757c38c4dff9d41"
     },
     "2026-11-23": {
-      "bytes": 7959875,
+      "bytes": 9653203,
       "feeds": [
         "bills",
         "members",
@@ -4489,11 +4489,11 @@
         "social-posts",
         "whatson"
       ],
-      "files": 9483,
-      "parts": 7,
+      "files": 12769,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-11-23T04:12:11Z",
-      "sha256": "a8595d101d3998ddb970397c4c002a3b6afaa13c010204d10552352433cdea20"
+      "published_utc": "2026-11-23T04:17:01Z",
+      "sha256": "f2896b805fdede653b14f23b54ac86a364b8cbb15f4264178a3d6f24d4107143"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
