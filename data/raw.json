@@ -4477,7 +4477,7 @@
       "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 273838645,
+      "bytes": 274800611,
       "feeds": [
         "bills",
         "br-chamber",
@@ -4488,9 +4488,11 @@
         "hansard",
         "hu-felicitas",
         "ie-rollcalls",
+        "igov",
         "members",
         "mx-rollcalls",
         "nl-rollcalls",
+        "pga",
         "pl-rollcalls",
         "prov-bc",
         "prov-pe",
@@ -4499,15 +4501,16 @@
         "sk-rollcalls",
         "social-posts",
         "sv-rollcalls",
+        "uncal",
         "us-record",
         "us-senate-record",
         "whatson"
       ],
-      "files": 52606,
-      "parts": 17,
+      "files": 52629,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-11-23T08:21:27Z",
-      "sha256": "01e1d5429fbd8f866acc920503958c222e068438985aeeea8e475e65462bf7f0"
+      "published_utc": "2026-11-23T08:34:27Z",
+      "sha256": "a583e36ecca2d54c77c6ac7b94243b40cb2c1cf0d5f6cc6301dbe80141bae742"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
