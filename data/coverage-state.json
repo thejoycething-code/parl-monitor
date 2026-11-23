@@ -14,21 +14,6 @@
     "reported": "2026-11-18",
     "reported_age": 11
   },
-  "feed:gt_initiatives": {
-    "first": "2026-11-19",
-    "reported": "2026-11-19",
-    "reported_age": 19
-  },
-  "feed:gt_members": {
-    "first": "2026-11-19",
-    "reported": "2026-11-19",
-    "reported_age": 19
-  },
-  "feed:gt_sessions": {
-    "first": "2026-11-19",
-    "reported": "2026-11-19",
-    "reported_age": 19
-  },
   "lost:Argentina weekly:ar_bills": {
     "first": "2026-11-15",
     "reported": "2026-11-22",
@@ -38,10 +23,5 @@
     "first": "2026-11-22",
     "reported": "2026-11-22",
     "reported_age": 15
-  },
-  "pipeline:Guatemala weekly": {
-    "first": "2026-11-19",
-    "reported": "2026-11-19",
-    "reported_age": 19
   }
 }
