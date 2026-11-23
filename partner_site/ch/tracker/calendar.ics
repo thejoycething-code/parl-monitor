@@ -4,38 +4,18 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ch-row-4f46fd1a0d-20261118@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:Date: Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Chamber business\, grosser rat
-URL:https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-74297e7509-20261118@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:Date: Postulat FDP-Fraktion «Chancen der Individualbesteuerung für eine liberale Steuerreform nutzen»
-CATEGORIES:Marriage family
-DESCRIPTION:Motion\, landrat
-URL:https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-3839092168-20261119@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Date: Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn
-CATEGORIES:Sex based rights\,Parental rights education
-DESCRIPTION:Chamber business\, landrat\; also on the agenda: verbindlicher deutscherwerb für eltern schulpflichtiger kinder und einschränkung des
-URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=059a45326f0049909c4044f08e238013
+UID:ch-row-f2709e979b-20261123@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Date: Jahresberichte und Nachweis der Einhaltung der negativen Zweckbindung der Kirchensteuern der juristischen Personen 2025 der Evangelisch-reformierten Landeskirche
+CATEGORIES:Sex based rights\,Freedom of religion
+DESCRIPTION:Zurich cantonal council business on 2025 annual reports from Protestant\, Roman Catholic\, Christian Catholic and Jewish communities on their use of church tax\, which bears on religious freedom.
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/1b519e202ad6477bb9f800002da2f9c4-332/1/pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-aaabdda814-20261123@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Lernen aus Femiziden: standardisiertes\, indikatorengestütztes Monitoring und interdisziplinäre Reviews
@@ -44,8 +24,58 @@ DESCRIPTION:A Bern cantonal item on monitoring femicides is violence prevention 
 URL:https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.html?guid=c65135376a4343ff9cc3deef915ba552
 END:VEVENT
 BEGIN:VEVENT
+UID:ch-row-c2497d38ff-20261123@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
+CATEGORIES:Conversion practices
+DESCRIPTION:The Zurich cantonal council holds a reduced debate on a cantonal initiative calling for conversion measures to be effectively banned\, which concerns conversion practices.
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/1b519e202ad6477bb9f800002da2f9c4-332/1/pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-127796db39-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Date: EMPD (1er débat) ordonnant la suspension du traitement de l’initiative « Pour un congé parental vaudois ».
+CATEGORIES:Marriage family
+DESCRIPTION:The Vaud Grand Council holds the first debate on a decree to suspend processing of the initiative "For a Vaud parental leave"\, bearing on parental leave policy.
+URL:https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/3e1a1414-8d0f-40b3-8c8a-836d1561715d/meeting/1033717
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-fb4ff91d71-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Date: Réponse du Conseil d'Etat au Grand Conseil à l'interpellation Géraldine Dubuis et consorts - Contraception d’urgence : faut-il revoir les pratiques ? (26_INT_46).
+CATEGORIES:Abortion
+DESCRIPTION:The Vaud Council of State's response to an interpellation by Géraldine Dubuis and others on whether emergency contraception practices should be revised\, a matter relevant to abortion policy.
+URL:https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/3168cf0a-669f-4c6a-b73f-bb6e528f23f8/meeting/1033717
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-f1b251cee7-20261125@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Date: Interpellation von Philip C. Brunner\, Fabio Iten\, Anna Bieri\, Gregor Bruhin\, Thomas Gwerder\, Manuela Käch\, Michael Riboni
+CATEGORIES:Marriage family
+DESCRIPTION:An interpellation by nine members of the Zug cantonal parliament asks about implementing individual taxation after the federal vote of 8 March 2026\, a reform that bears on how married couples are taxed.
+URL:https://kr-geschaefte.zug.ch/gast/geschaefte/3091
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-ac2cecd37a-20261126@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Date: Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci\, Sophie Bobillier\, David Martin\, Emilie Fernandez\, Marjorie de Chastonay\, Julien Nicolet-dit-Félix
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:The Geneva Grand Council's health committee reports on a resolution asking the Federal Assembly to let single women access medically assisted procreation\, a question of eligibility for assisted reproduction.
+URL:https://ge.ch/grandconseil/sessions/seances-odj-lion/116/?session=151
+END:VEVENT
+BEGIN:VEVENT
 UID:ch-row-d67043b8ca-20261130@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Big date: Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen
@@ -55,12 +85,42 @@ URL:https://www.ratsinfo.sg.ch/sessionen/110
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-5600d2c839-20261130@parl-monitor
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261123T060000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Date: Kostenexplosion bei schulergänzender Kinderbetreuung - Überforderung kleiner Schulgemeinden?
-CATEGORIES:Marriage family
+CATEGORIES:Freedom of religion\,Marriage family
 DESCRIPTION:A St Gallen cantonal question on rising after-school childcare costs for small municipalities is local funding background\, with no family policy principle at stake.
 URL:https://www.ratsinfo.sg.ch/sessionen/110
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-4e21736e68-20261203@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Date: Babyklappe und anonyme Kindesabgaben in der Region Basel - Versorgung\, Verantwortung und staatliche Zuständigkeit
+CATEGORIES:Abortion\,Sex based rights\,Parental rights education
+DESCRIPTION:On 3 December the Landrat takes up baby hatches and anonymous child surrender in the Basel region\, questions of care\, responsibility and state competence that bear on parental rights.
+URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=a13376ef72c348fc8a075518ed092663
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-e2c681de70-20261208@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Interpellation André Wyss (EVP\, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:On 8 December the Kantonsrat takes up an interpellation by André Wyss (EVP\, Rohr) on leaving prostitution and sex work and on occupational reorientation\, a matter bearing on prostitution and trafficking.
+URL:https://ratsinfo.so.ch/sessionen/1
+END:VEVENT
+BEGIN:VEVENT
+UID:ch-row-22f1fda690-20261208@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Date: Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit\, Gleichbehandlung und Kostenfreiheit der E-ID»
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:On 8 December the Kantonsrat considers a petition asking that the e-ID be anchored in law as voluntary\, with equal treatment and at no cost\, a matter bearing on civil liberties.
+URL:https://ratsinfo.so.ch/sessionen/1
 END:VEVENT
 END:VCALENDAR

@@ -4,13 +4,73 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:de-row-27450dc214-20261224@parl-monitor
-DTSTAMP:20261116T060000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Closes: Änderung des Beflaggungserlasses des Bundes
+UID:de-row-3af1aee5e5-20261123@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Date: Dringlichkeitsantrag der Abgeordneten Katrin Ebner-Steiner\, Ulrich Singer\, Christoph Maier u.a. und Fraktion Anlasslose digitale Chatkontrolle verhindern
 CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Chamber business\, plenum
+URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=24.11.2026&sitzungsnr=93&nachtragsnr=0&typ=pdf&wp=19
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-ed4baec978-20261125@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Date: Erteilung einer Verpflichtungsermächtigung zur Umsetzung der elektronischen Aufenthaltsüberwachung nach dem Gewaltschutzgesetz und dem Bremischen Polizeigesetz
+CATEGORIES:Sex based rights
+DESCRIPTION:Bill stage\, rechtsausschuss
+URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUEkqGY00Pvyg8kPKhhqhIA
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-a651a10758-20261125@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Date: Änderungsantrag der Abgeordneten Ulrich Singer\, Ferdinand Mang\, Benjamin Nolte und Fraktion zum Gesetzentwurf der Staatsregierung zur Änderung des Bayerischen Rundfunkgesetzes hier
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Bill stage\, ausschuss für wissenschaft und kunst
+URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=WK&sitzungsdatum=25.11.2026&sitzungsnr=55&nachtragsnr=0&typ=pdf&wp=19
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-206d5823f7-20261229@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: Dauerhaft stärker finanzielle Entlastungen für Familien mit Kindern
+CATEGORIES:Marriage family
 DESCRIPTION:Petition closes (co-signature)
-URL:https://epetitionen.bundestag.de/petitionen/_2026/_07/_14/Petition_204719.nc.html
+URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_17/Petition_209356.nc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-8fd5dc4efb-20261229@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: Einführung einer verbindlichen Kinder- und Familienfolgenabschätzung
+CATEGORIES:Marriage family
+DESCRIPTION:Petition closes (co-signature)
+URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_11/Petition_208880.nc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-06d5008918-20261229@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: Änderung des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit
+CATEGORIES:Assisted dying
+DESCRIPTION:Petition closes (co-signature)
+URL:https://epetitionen.bundestag.de/petitionen/_2026/_10/_07/Petition_210832.nc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-de69f2badd-20270112@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Date: Drs. 23/4645 Bestellung der Beauftragten für jüdisches Leben und die Bekämpfung und Prävention von Antisemitismus (Antisemitismusbeauftragte) (Senatsmitteilung)
+CATEGORIES:Freedom of religion
+DESCRIPTION:Committee business\, ausschuss für gleichstellung und antidiskriminierung
+URL:https://www.hamburgische-buergerschaft.de/resource/blob/1210032/664927f1638696c0d6cfcd542d9804c8/270112-dl-data.pdf
 END:VEVENT
 END:VCALENDAR

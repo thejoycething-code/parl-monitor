@@ -3,4 +3,34 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:br-row-e7bfff32ae-20261123@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Date: Altera as Leis nos 8.212 e 8.213\, ambas de 24 de julho de 1991\, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social
+CATEGORIES:Freedom of religion
+DESCRIPTION:Urgency request in the Chamber of Deputies plenary for a bill to include ministers of religious confessions of African matrix as individually insured persons in social security law\, bearing on religious freedom.
+URL:https://www.camara.leg.br/evento-legislativo/83419
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-adae47e604-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Date: Requer a aprovação de Moção de Louvor aos policiais militares do 16º Batalhão da Polícia Militar do Rio Grande do Norte que prestaram auxílio a uma gestante durante o nascimento de sua filha\, no bairro Guarapes
+CATEGORIES:Abortion
+DESCRIPTION:Comissão de segurança pública e combate ao crime organizado
+URL:https://www.camara.leg.br/evento-legislativo/83425
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-6a56fe16e3-20261124@parl-monitor
+DTSTAMP:20261123T060000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Date: Estabelece as Igrejas\, os templos religiosos de qualquer culto e as Comunidades Missionárias como atividade essencial para efeito de políticas públicas no âmbito do Poder Executivo.
+CATEGORIES:Freedom of religion
+DESCRIPTION:The Chamber of Deputies' Constitution and Justice committee is considering a bill to classify churches\, religious temples and missionary communities as essential activities for executive public policy\, bearing on religious freedom.
+URL:https://www.camara.leg.br/evento-legislativo/83357
+END:VEVENT
 END:VCALENDAR

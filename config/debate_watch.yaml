@@ -232,6 +232,12 @@ watches:
   note: 'auto: Legislation; abortions'
   source: auto
 - date: '2026-11-23'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-23'
   house: Lords
   term: Health Bill
   area: 3
@@ -253,3 +259,29 @@ watches:
   area: 7
   note: 'auto: Westminster Hall debate; Islamophobia'
   source: auto
+- date: '2026-11-26'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
+- date: '2026-11-27'
+  house: Commons
+  term: 'Hospice Funding Bill: Second Reading'
+  area: 2
+  note: 'auto: Private Members'' Bills; hospice; Hospice Funding Bill'
+  source: auto
+- date: '2026-12-01'
+  house: Lords
+  term: Courts and Tribunals Bill – report stage
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
+- date: '2026-12-08'
+  house: Lords
+  term: Health Bill
+  area: 3
+  note: 'gender medicine and single-sex: Committee stage (bill 4124)'
+  source: bill
+  bill: 4124
+  min_speakers: 8

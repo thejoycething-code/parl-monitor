@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Argentina Monitor - 2026-11-14</title>
+<title>Argentina Monitor - 2026-11-21</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/ar/" class=""><span class="nic">◉</span>Home</a><a href="/ar/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/ar-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/ar/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/5ca-countries.html#cc-ar" class=""><span class="nic">◐</span>5CA tracker</a><a href="/ar/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/ar/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/ar/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/ar/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#ar" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/ar/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/ar/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/ar/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/ar/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -151,8 +175,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/ar/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/ar/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -198,18 +226,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -226,24 +277,14 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<header class="b-head"><div class="b-ey">This week's edition · Argentina</div><h1 class="b-h1">Argentina Monitor - week to 14 November 2026</h1>
-<nav>Archive: <a href="/ar/archive/">all editions</a> | <a href="/ar/archive/2026-11-14.html">2026-11-14</a> | <a href="/ar/archive/2026-11-07.html">2026-11-07</a> | <a href="/ar/archive/2026-10-31.html">2026-10-31</a> | <a href="/ar/archive/2026-10-29.html">2026-10-29</a> | <a href="/ar/archive/2026-10-24.html">2026-10-24</a> | <a href="/ar/archive/2026-10-21.html">2026-10-21</a> | <a href="/ar/archive/2026-10-17.html">2026-10-17</a> | <a href="/ar/archive/2026-10-10.html">2026-10-10</a></nav></header>
+<header class="b-head"><div class="b-ey">This week's edition · Argentina</div><h1 class="b-h1">Argentina Monitor - week to 21 November 2026</h1>
+<nav>Archive: <a href="/ar/archive/">all editions</a> | <a href="/ar/archive/2026-11-21.html">2026-11-21</a> | <a href="/ar/archive/2026-11-14.html">2026-11-14</a> | <a href="/ar/archive/2026-11-07.html">2026-11-07</a> | <a href="/ar/archive/2026-10-31.html">2026-10-31</a> | <a href="/ar/archive/2026-10-29.html">2026-10-29</a> | <a href="/ar/archive/2026-10-24.html">2026-10-24</a> | <a href="/ar/archive/2026-10-21.html">2026-10-21</a> | <a href="/ar/archive/2026-10-17.html">2026-10-17</a> | <a href="/ar/archive/2026-10-10.html">2026-10-10</a></nav></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
-<p>_Senado and Cámara de Diputados de la Nación. Edition 8, covering 8 November 2026 to 14 November 2026. Weekly, to Chris by DM._</p>
-<p><em>Sitting this week:</em> Senado: no plenary on the published agenda this week (committees meeting Tue 17 and Wed 18 Nov) (published to Wed 18 Nov) · Legislatura Ba: on its agenda Mon 16, Tue 17, Wed 18 and Fri 20 Nov</p>
-<h2>This week · Sat 14 to Sun 22 November</h2>
-<div class="tablewrap"><table>
-<tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Mon 16 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_ASUNTOS_CONSTITUCIONALES_Y_JUSTICIA_10824.pdf?x=315212053">Proyecto de declaración: De preocupación ante la persecución, censura y silenciamiento que sufre la dra. virginia aparicio, investigadora de la estación espacial agropecuaria (eea) de balcarce</a>, committee business, Comisión de Asuntos Constitucionales y Justicia, then Tue 17 Nov</td><td>free speech and civil liberties</td></tr>
-<tr><td>Mon 16 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_ASUNTOS_CONSTITUCIONALES_Y_JUSTICIA_10824.pdf?x=315212053">Proyecto de ley: Creando la figura de cuidado permanente para niñas, niños y adolescentes sin cuidados parentales, con el fin de garantizar el derecho a la vida familiar</a>, bill stage, Comisión de Asuntos Constitucionales y Justicia, then Tue 17 Nov</td><td>abortion</td></tr>
-<tr><td>Tue 17 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_JUEGOS_DE_AZAR,_LOTERIA_Y_PREVENCION_DE_LA_LUDOPATIA_10810.pdf?x=981121573">Proyecto de ley: Creando el programa provincial de prevención de ludopatía infantil y adolescente en entornos digitales en el territorio de la provincia</a>, bill stage, Comisión de Juegos de Azar, Lotería y Prevención de la Ludopatía</td><td>free speech and civil liberties</td></tr>
-<tr><td>Tue 17 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_GENERO_Y_DIVERSIDAD_10812.pdf?x=880365727">Proyecto de ley: Derogación ley 14783, estableciendo para la administración pública obligatoriedad de ocupar en una proporción no inferior al 1% de su personal a personas travestis, transexuales y transgénero</a>, bill stage, Comisión de Género y Diversidad; also on the agenda: Proyecto de ley: Derogación ley 15134, estableciendo la capacitación obligatoria en la; Proyecto de ley: Sustituyendo el artículo 2 de la ley 15100</td><td>sex-based rights</td></tr>
-<tr><td>Wed 18 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_ASUNTOS_CULTURALES_10813.pdf?x=2049886042">Proyecto de declaración: De beneplácito al libro "olivia michi y el respeto", de paula mercogliano, que busca la lectura guiada y compartida de adultos/as y niños/as para aportar sobre el respeto, las diversidades</a>, committee business, Comisión de Asuntos Culturales</td><td>sex-based rights</td></tr>
-<tr><td>Wed 18 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_MUJER_10823.pdf?x=93163922">Proyecto de declaración: De beneplácito por conmemorarse un nuevo aniversario de la sanción de la ley de paridad de género</a>, bill stage, Comisión de Mujer; also on the agenda: Proyecto de ley: Estableciendo una pensión graciable, mensual y vitalicia; Proyecto de ley: Garantizando la limpieza, descontaminación; Proyecto de ley: Modificación ley 12569 y sus modificatorias and 1 more on our issues</td><td>sex-based rights · marriage and family</td></tr>
-<tr><td>Fri 20 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_NINEZ,_ADOLESCENCIA_Y_FAMILIA_10819.pdf?x=1854559861">Proyecto de declaración: De preocupación ante los alarmantes datos difundidos sobre violencia sexual infantil en la república argentina, los cuales reflejan una grave problemática social que afecta a niños</a>, committee business, Comisión de Niñez, Adolescencia y Familia</td><td>sex-based rights · prostitution and trafficking</td></tr>
-<tr><td>Fri 20 Nov</td><td>LEGISLATURA BA</td><td><a href="https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_NINEZ,_ADOLESCENCIA_Y_FAMILIA_10819.pdf?x=1854559861">Proyecto de ley: Incorporando la leyenda "grooming: la prevención nos conecta", en las boletas emitidas por la agencia de recaudación de la provincia y en la facturación de las empresas prestadoras de servicios</a>, bill stage, Comisión de Niñez, Adolescencia y Familia; also on the agenda: Proyecto de ley: Instituye como el "día de acción para la protección de niños; Proyecto de ley: Instituye el 28 de septiembre de cada año como el "día del acogimiento</td><td>sex-based rights · parental rights and education · free speech and civil liberties · marriage and family · prostitution and trafficking</td></tr>
-</table></div>
-<h2>Further afield · Mon 23 November to 17 January</h2>
+<p>_Senado and Cámara de Diputados de la Nación. Edition 9, covering 15 November 2026 to 21 November 2026. Weekly, to Chris by DM._</p>
+<p><em>Sitting this week:</em> Senado: no plenary on the published agenda this week (committees meeting Tue 24, Wed 25 and Fri 27 Nov) (published to Fri 27 Nov)</p>
+<h2>This week · Sat 21 to Sun 29 November</h2>
+<p class="key">Nothing on our issues in the published agendas this week.</p>
+<h2>Further afield · Mon 30 November to 24 January</h2>
 <p class="key">Nothing on our issues in the published agendas yet.</p>
 <h2>Reference</h2>
 <h3>Bills we track</h3>
@@ -269,22 +310,60 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <tr><td>dip/4772-D-2026</td><td>-</td><td>none set</td><td>conversion practices · religious freedom</td><td>Declaración welcoming an ecumenical group's statement against 'terapias de conversión'.</td><td>no change</td></tr>
 <tr><td>dip/4948-D-2026</td><td>-</td><td>none set</td><td>prostitution and trafficking</td><td>A national framework prohibiting establishments of sexual exploitation in federal jurisdiction (the abolitionist position).</td><td>no change</td></tr>
 </table></div>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. 5 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>A quiet week.</strong> Nothing on our ground in the Senado and Cámara de Diputados de la Nación between 8 November 2026 and 14 November 2026.</p>
+<p><strong>5 item(s) on our ground</strong>: 5 debates; none watched.</p>
+<p>Leading:</p>
 <ul>
-<li>Watchlist: 19 item(s), none moved.</li>
-<li>Store last read 14 November 2026.</li>
-<li>Left out by the noise filters: nothing.</li>
-<li>Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 14 November 2026, 7 point(s), 0 on our ground or watched; the agenda reaches 18 November 2026.</li>
+<li>Debate: <em>Consideración en conjunto de dictámenes de la Comisión de Relaciones Exteriores y Culto</em> (sex-based rights)</li>
 </ul>
-<h3>Coverage notes</h3>
+<h3>Said in the chamber</h3>
 <ul>
-<li>Countdown: the tables read the latest agenda run (country_agenda), 8 row(s) on our ground or watched to Sun 17 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
-<li>Government publications (gov_docs): nothing on our ground in the window.</li>
-<li>Secondary legislation: Decrees under Ley 26.122: the Comisión Bicameral's dictámenes (HCDN open data) and the Houses' record: read 2026-11-14, 1 in the window, 0 on our ground (gap: HCDN dictámenes of the Comisión Bicameral unreadable: fetch failed after 4 attempt(s) for ar-secleg/hcdn-dictamenes-bicameral: https://datos.hcdn.gob.ar/api/3/action/datastore_search_sql?sql=SEL); Boletín Oficial decretos, decisiones administrativas and resoluciones (mirrored from gov docs): read 2026-11-14, 0 in the window, 0 on our ground (gov docs last read 2026-11-14: bo 113 listed, 0 on our ground; cp 3 listed, 0 on our ground).</li>
-<li>Big dates are rows the free session judge scored 3 (0 of 8 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li>Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.</li>
+<li><strong>Debate</strong> · debate-963ec2afc899 · 19 Nov · sex-based rights · tier 1</li>
 </ul>
+<p class="key">Consideración en conjunto de dictámenes de la Comisión de Relaciones Exteriores y Culto</p>
+<p>1 speech on our ground (Senado), each matched in its own words: CAPITANICH, JORGE MILTON.</p>
+<p>_Judge 3/3: The Senate is approving the Istanbul Convention in a bundle, which the speaker says passed blind, with no named guarantor or costs; a direct sex-based rights trigger to act on now._</p>
+<p>CAPITANICH, JORGE MILTON (JUSTICIALISTA): Jorge Capitanich raised objections to the Paraguay flights agreement, citing asymmetry and no impact study, and said benefits of the Finland agreement are not demonstrated (“...que son estratégicos para este Consejo. Por eso, votamos a favor. Con respecto al Convenio de Estambul, creemos que…”)</p>
+<p><a href="https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-0f84d3d108b0 · 19 Nov · abortion, parental rights and education, free speech and civil liberties, religious freedom · tier 1</li>
+</ul>
+<p class="key">Moción de preferencia respecto del tratamiento del proyecto de ley en revisión sobre ludopatía. (CD. 26/24.)</p>
+<p>5 speeches on our ground (Senado), each matched in its own words: MAYANS, JOSÉ MIGUEL ÁNGEL, MÁRQUEZ, NADIA JUDITH, JUEZ, LUIS ALFREDO, ABDALA, BARTOLOMÉ ESTEBAN, GUZMÁN CORAITA, GONZALO.</p>
+<p>_Judge 2/3: Gambling bill debate includes calls to repeal abortion and Church requests. The gambling content is off our ground, but the abortion remarks are on record._</p>
+<p>MAYANS, JOSÉ MIGUEL ÁNGEL (JUSTICIALISTA): José Mayans urged the Senate to treat the gambling addiction prevention bill now, arguing it would otherwise lapse on 30 November and has broad backing, including from the Catholic Church (“...y que, obviamente, es de conocimiento público que también es un pedido de la Iglesia Católica y de otros credos, fun…”)</p>
+<p>MÁRQUEZ, NADIA JUDITH (LA LIBERTAD AVANZA): Márquez called on Kirchnerist senators to back repealing abortion, which their government approved, citing the Pope's call for life, while seeking changes to the gambling addiction bill (“...Muchas gracias. Si vamos a hablar de lo que pidió el Papa y de lo que piden otros cultos, deroguemos el aborto, que…”)</p>
+<p>JUEZ, LUIS ALFREDO (LA LIBERTAD AVANZA): Luis Juez said gambling is the most serious scourge facing society, one that is powerful and cross-party, and that some legislation is better than none (“...juego y las apuestas online en la provincia de Córdoba. Fue un terrible quilombo, se enojaron conmigo. Dije: “Loco,…”)</p>
+<p>ABDALA, BARTOLOMÉ ESTEBAN (LA LIBERTAD AVANZA): Bartolomé Abdala said the bill from Diputados did not satisfy the Senate and that illegal transnational websites should be addressed under the Penal Code (“...tenemos que legislar por una sociedad mejor. Estoy a favor, el día que se trate el aborto… Siempre me manifesté como…”)</p>
+<p>GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): Gonzalo Guzmán Coraita said the gambling addiction bill from Diputados has observations and that three committee chairs will convene a plenary to consider it, with urgency but prudence (“...de trabajar en esos puntos: ludopatía, protección integral de los menores en los entornos digitales y otros temas. A…”)</p>
+<p><a href="https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-5c90b6e72a3b · 19 Nov · parental rights and education, free speech and civil liberties, religious freedom, prostitution and trafficking · tier 1</li>
+</ul>
+<p class="key">Promoción de los Derechos de las Niñas, Niños y Adolescentes</p>
+<p>2 speeches on our ground (Senado), each matched in its own words: CRISTINA, ANDREA MARCELA, GUZMÁN CORAITA, GONZALO.</p>
+<p>_Judge 1/3: Senate speeches on children's digital exposure and grooming with no bill attached; background for the online-safety debate, nothing to action yet._</p>
+<p>CRISTINA, ANDREA MARCELA (FRENTE PRO): Andrea Cristina argued that a children's protection bill, pending for almost eight years after unanimous approval in each chamber, should pass as violence against children has grown, increasingly online (“...potenció, teniendo en los últimos años cada vez más presencia fundamentalmente en entornos digitales, y exponiendo a…”)</p>
+<p>GUZMÁN CORAITA, GONZALO (LA LIBERTAD AVANZA): Gonzalo Guzmán Coraita backed Andrea Cristina's bill, arguing it would set safe protocols for responding to violence in homes, schools, clubs, religious institutions and online (“...en las redes sociales, y el 46,9 por ciento ha declarado no saber qué es el grooming. Eso nos hace notar la necesida…”)</p>
+<p><a href="https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-73f2d429f97e · 19 Nov · abortion, religious freedom · tier 1</li>
+</ul>
+<p class="key">Inviolabilidad de la Propiedad Privada</p>
+<p>1 speech on our ground (Senado), each matched in its own words: CAPITANICH, JORGE MILTON.</p>
+<p>_Judge 1/3: Property-rights debate in the Senate; the Catholic social doctrine citation is incidental, so this is background for religious freedom work only._</p>
+<p>CAPITANICH, JORGE MILTON (JUSTICIALISTA): Jorge Capitanich objected to reforms on expropriation, including Law 21.499, which he said created arbitrary costs for the public sector, and noted Article 17 protects property (“...Pero también es necesario remarcar -hablando de León XIV- el concepto que la Santa Iglesia católica tiene a través d…”)</p>
+<p><a href="https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-fb1bc3ed8a79 · 19 Nov · abortion, religious freedom · tier 1</li>
+</ul>
+<p class="key">Homenajes</p>
+<p>2 speeches on our ground (Senado), each matched in its own words: BEDIA, VILMA FACUNDA, MAYANS, JOSÉ MIGUEL ÁNGEL.</p>
+<p>_Judge 1/3: A tribute session, not a vote; speeches invoking 'el niño por nacer' signal pro-life framing in the Argentine Senate but create no trigger, so background only._</p>
+<p>BEDIA, VILMA FACUNDA (LA LIBERTAD AVANZA): Vilma Bedia paid tribute to Pope León XIV, stressing the unborn child and the family as the principle of divine creation, speaking as a woman of faith (“Hay un mensaje fundamental del Papa basado en su encíclica Magnifica humanitas: el niño por nacer, la familia, que es e…”)</p>
+<p>MAYANS, JOSÉ MIGUEL ÁNGEL (JUSTICIALISTA): Mayans said the Pope's visit was a moment of reflection, that the Pope urged the state to ensure a dignified life, and that workers' rights had just been undermined (“...a esas personas por derecho propio y por un Estado de derecho, dado que tienen derecho a la vida y a la salud… ¿Cómo…”)</p>
+<p><a href="https://www.senado.gob.ar/parlamentario/sesiones/19-11-2026/13/downloadTac">Source</a></p>
 <h3>Nearing lapse (Ley 13.640)</h3>
 <p>_A bill with no sanction lapses at the end of February of the parliamentary year after the one it entered in (a year more once one chamber has passed it). Bills on our ground only; entry is the Trámite Parlamentario date for Diputados, the number's year for the Senate._</p>
 <ul>
@@ -293,107 +372,158 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <p class="key">LOSADA Y GALARETTO: PROYECTO DE LEY QUE MODIFICA EL ART. 139 DEL CÓDIGO PENAL DE LA NACIÓN TIPIFICANDO LA SUSTRACCIÓN Y/O COMERCIALIZACIÓN DE MENORES DE EDAD.</p>
 <p><a href="https://www.senado.gob.ar/parlamentario/comisiones/verExp/284.24/S/PL">Source</a></p>
 <p>Later: 11 bill(s) lapse on 29 February 2028.</p>
+<h3>Congress in the news</h3>
+<p>Headlines on our ground from Parlamentario.com, a parliamentary news site, while the Cámara de Diputados' own sites are down; the article is the source, not this line.</p>
+<ul>
+<li>19 Nov · conversion practices, sex-based rights · Legislatura Porteña, Cupo Laboral travesti trans, Delfina Velázquez · <a href="https://www.parlamentario.com/2026/11/19/en-la-legislatura-portena-avanzan-debates-sobre-cupo-laboral-trans-y-la-prohibicion-de-las-terapias-de-conversion/">En la Legislatura porteña avanzan debates sobre cupo laboral trans y la prohibición de las terapias de conversión</a></li>
+<li>18 Nov · sex-based rights · Relaciones Exteriores, Asamblea General, Coalición Cívica · <a href="https://www.parlamentario.com/2026/11/18/la-abstencion-argentina-en-la-onu-contra-la-violencia-de-genero-genero-criticas-de-monica-frade/">La abstención argentina en la ONU contra la violencia de género generó críticas de Mónica Frade</a></li>
+<li>16 Nov · free speech and civil liberties · Agenda, Cámara de Diputados, Derechos Humanos · <a href="https://www.parlamentario.com/2026/11/16/diputados-debatiran-sobre-libertad-de-expresion-discursos-de-odio-y-estigmatizacion-en-el-ambito-politico/">Diputados debatirán sobre libertad de expresión, discursos de odio y estigmatización en el ámbito político</a></li>
+<li>16 Nov · parental rights and education · Legislatura Porteña, Educación Sexual Integral, ESI · <a href="https://www.parlamentario.com/2026/11/16/el-peronismo-porteno-celebro-los-20-anos-de-la-esi/">El peronismo porteño celebró los 20 años de la ESI</a></li>
+<li>16 Nov · free speech and civil liberties, prostitution and trafficking · Coyuntura, Colectoras, Maximiliano Ferraro · <a href="https://www.parlamentario.com/2026/11/16/ferraro-enfatizo-que-las-colectoras-son-inconstitucionales-y-hablo-de-una-especulacion-electoral-pornografica/">Ferraro enfatizó que las colectoras son "inconstitucionales" y habló de una "especulación electoral pornográfica"</a></li>
+</ul>
 <h3>Provincial legislatures</h3>
+<p>#### Provincial laws</p>
+<ul>
+<li><strong>Law</strong> · cat/ley/5971 · 13 Nov · sex-based rights · tier 1</li>
+</ul>
+<p class="key">Ley de Protección Integral y Desarrollo Económico Productivo de las Mujeres y Población LGBTIQ+ en contexto de ruralidad</p>
+<p>Law 5971 of Catamarca, published in the Boletín Oficial on 13 November 2026.</p>
+<p><a href="https://www.saij.gob.ar/5971-local-catamarca-ley-proteccion-integral-desarrollo-economico-productivo-mujeres-poblacion-lgbtiq-contexto-ruralidad-lpk0005971-2026-10-15/123456789-0abc-defg-179-5000kvorpyel">Source</a></p>
 <p>#### New provincial bills</p>
 <ul>
-<li><strong>New item</strong> · chu:PR246/2026 · 12 Nov · sex-based rights · tier 1</li>
+<li><strong>New item</strong> · sf-dip:60478 · 19 Nov · religious freedom · tier 1</li>
 </ul>
-<p class="key">Declara de interés la participación y visibilización de las identidades LGBTIQ en la 8° Marcha Provincial del Orgullo LGBTIQ.</p>
-<p>Draft resolution in the Legislatura del Chubut from AQUINO, Juan Luis. Status: “Ejecutivo · C/ Nota N° 041/2026 HL, se envió al Poder Ejecutivo el día 13/11/2026”.</p>
+<p class="key">POR EL CUAL SE SOLICITA DISPONGA GARANTIZAR Y ASEGURAR LA ASISTENCIA ESPIRITUAL ACORDE A LA FE QUE PROFESAN, RESPETÁNDOSE EL DERECHO HUMANO FUNDAMENTAL A LA LIBERTAD RELIGIOSA, AL PERSONAL PENITENCIARIO Y DE SUS INTERNOS ALOJADOS EN LAS UNIDADES PENITENCIARIAS DE LA PROVINCIA</p>
+<p>Draft communication in the Cámara de Diputados de Santa Fe from ARMAS BELAVI, Natalia (BLOQUE VIDA Y FAMILIA). Status: “En Comisión”.</p>
+<p><a href="https://siel.diputadossantafe.gov.ar/index.php?go=d&amp;id=60446">Source</a></p>
 <ul>
-<li><strong>New item</strong> · caba:3523-D-2026 · 12 Nov · religious freedom · tier 2</li>
+<li><strong>New item</strong> · caba:3582-D-2026 · 18 Nov · sex-based rights · tier 1</li>
 </ul>
-<p class="key">SE DECLARA DE INTERÉS SOCIAL LA LABOR DESARROLLADA POR LOS VOLUNTARIOS DE LA CONFERENCIA EPISCOPAL ARGENTINA, QUE PARTICIPARON EN LAS ACTIVIDADES REALIZADAS DURANTE LA VISITA APOSTÓLICA DE EL PAPA LEÓN XIV</p>
-<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Freguia, Andrea. Status: “ESPERANDO ENVIO A COMISION (ESPERANDO RECEPCION) · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143155">Source</a></p>
+<p class="key">SE DECLARA DE INTERÉS PARA LA PROMOCIÓN Y DEFENSA DE LOS DERECHOS DE LAS MUJERES, GÉNEROS Y DIVERSIDADES LA 5TA MARCHA DEL ORGULLO LGBTIQNB+ QUE SE REALIZA EN LA VILLA 21-24 Y ZAVALETA</p>
+<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Salvatierra, Alejandro; Barroetaveña, Matías; Freire, Victoria; La Blunda, Andrés; Peñafort, Graciana; Velázquez, Delfina. Status: “EN COMISION (ESPERANDO RECEPCION) · MUJERES, GÉNEROS Y DIVERSIDADES”.</p>
+<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143215">Source</a></p>
 <ul>
-<li><strong>New item</strong> · sal-sen:90-34809/2026 · 12 Nov · abortion · tier 2</li>
+<li><strong>New item</strong> · cba:48685/D/26 · 18 Nov · sex-based rights · tier 1</li>
 </ul>
-<p class="key">Crear el Plan Provincial del embarazo no intencional: Del señor Senador MANUEL OSCAR PAILLER, por el cual se crea el Plan Provincial del embarazo no intencional en la adolescencia. (Expte.</p>
-<p>Bill in the Cámara de Senadores de Salta from Manuel Oscar Pailler. Status: “En trámite”.</p>
-<p><a href="https://senadosalta.gob.ar/proyectos/en-tramite/proyectos-en-tramite-de-ley/expte-no-90-34-809-2026-12-11-26-crear-el-plan-provincial-del-embarazo-no-intencional/">Source</a></p>
+<p class="key">Proyecto de Declaración, iniciado por el Legislador Rossi, repudiando los hechos de violencia en contra personas de diversidad sexual ocurridos en localidades del Dpto. Colón, así como el ocurrido el pasado 2 de noviembre en la ciudad Autónoma de Buenos Aires.</p>
+<p>Draft declaration in the Legislatura de la Provincia de Córdoba from Rossi sent to De Género y Diversidad. Status: “Asunto entrado 2026-11-18”.</p>
+<p><a href="https://gld.legislaturacba.gob.ar/Publics/Asuntos.aspx?id=uEgH03TMWzo=">Source</a></p>
+<ul>
+<li><strong>New item</strong> · rn:1486/2026 · 21 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Su más enérgico repudio a la decisión adoptada por la delegación argentina ante la Organización de las Naciones Unidas -ONU-, al abstenerse de votar la resolución destinada a intensificar los esfuerzos para prevenir y eliminar todas las formas de violencia contra las mujeres y las niñas, el día 17 de noviembre de 2026, en el ámbito de la Tercera Comisión de la Asamblea General.</p>
+<p>Draft declaration in the Legislatura de Río Negro from MAS María Alejandra - BELLOSO Daniel Rubén - IVANCICH Luis Ángel - DANTAS Pedro Cristian - GARCÍA Leandro Gastón.</p>
+<p><a href="https://web.legisrn.gov.ar/legislativa/proyectos/ver?c=P&amp;n=1486&amp;a=2026">Source</a></p>
+<ul>
+<li><strong>New item</strong> · rn:1487/2026 · 21 Nov · assisted dying · tier 2</li>
+</ul>
+<p class="key">De interés sanitario, social y comunitario la labor que desarrolla el Servicio de Cuidados Paliativos del Hospital "Dr. Rogelio Cortizo" de la localidad de Ingeniero Jacobacci, así como la presentación de la "Guía de Herramientas para Personas y Familias en Duelo, realizada los días 15 y 16 de octubre de 2026 en la ciudad de San Carlos de Bariloche.</p>
+<p>Draft declaration in the Legislatura de Río Negro from MORENO Norberto Emanuel.</p>
+<p><a href="https://web.legisrn.gov.ar/legislativa/proyectos/ver?c=P&amp;n=1487&amp;a=2026">Source</a></p>
+<ul>
+<li><strong>New item</strong> · caba:3594-D-2026 · 19 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">REPUDIO ANTE LA ABSTENCIÓN DE LA REPÚBLICA ARGENTINA EN LA TERCERA COMISIÓN DE LA ASAMBLEA GENERAL DE LAS NACIONES UNIDAS, RESPECTO DE LA INICIATIVA PARA PREVENIR Y ELIMINAR TODAS LAS FORMAS DE VIOLENCIA CONTRA LAS MUJERES Y LAS NIÑAS.</p>
+<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Velázquez, Delfina; Bielli, María; Caporiccio, Francisco; Ferreño, Claudio Américo; Freire, Victoria; González, Andrea Mariana; Grillo, Alejandro Omar; Iañez, Berenice; La Blunda, Andrés; Lammens , Matías; Mochi, Federico; Modarelli, Juan Pablo; Negri, Claudia; Neira, Claudia; Peñafort, Graciana; Ro. Status: “EN COMISION (ESPERANDO RECEPCION) · Asuntos Metropolitanos y Relaciones Interjurisdiccionales”.</p>
+<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143228">Source</a></p>
+<ul>
+<li><strong>New item</strong> · sf-dip:60469 · 19 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">POR EL CUAL LA PROVINCIA ADHIERE A LA LEY NACIONAL N° 27.533, MODIFICATORIA DE LA LEY NACIONAL N° 26.485 "LEY DE PROTECCIÓN INTEGRAL PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES EN LOS ÁMBITOS QUE SE DESARROLLEN SUS RELACIONES INTERPERSONALES"</p>
+<p>Bill in the Cámara de Diputados de Santa Fe from CATTALINI, Lionella (BLOQUE SOCIALISTA-UNIDOS PARA CAMBIAR SANTA FE). Status: “En Comisión”.</p>
+<p><a href="https://siel.diputadossantafe.gov.ar/index.php?go=d&amp;id=60437">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cba:48700/D/26 · 18 Nov · free speech and civil liberties · tier 2</li>
+</ul>
+<p class="key">Proyecto de Declaración, iniciado por la Legisladora Contrera, expresando beneplácito por el Día Internacional contra la Violencia y el Acoso en la Escuela, incluido el Ciberacoso, que se celebra el primer jueves de noviembre de cada año.</p>
+<p>Draft declaration in the Legislatura de la Provincia de Córdoba from Contrera sent to De Educación. Status: “Asunto entrado 2026-11-18”.</p>
+<p><a href="https://gld.legislaturacba.gob.ar/Publics/Asuntos.aspx?id=uEgH03TMWzo=">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cba:48703/D/26 · 18 Nov · sex-based rights · tier 2</li>
+</ul>
+<p class="key">Proyecto de Declaración, iniciado por la Legisladora Contrera, adhiriendo al Día Internacional de la Eliminación de la Violencia contra la Mujer, a conmemorarse el 25 de noviembre.</p>
+<p>Draft declaration in the Legislatura de la Provincia de Córdoba from Contrera sent to De Género y Diversidad. Status: “Asunto entrado 2026-11-18”.</p>
+<p><a href="https://gld.legislaturacba.gob.ar/Publics/Asuntos.aspx?id=uEgH03TMWzo=">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cba:48754/D/26 · 18 Nov · sex-based rights, prostitution and trafficking · tier 2</li>
+</ul>
+<p class="key">Proyecto de Declaración, iniciado por el Legislador Jaimes, declarando de Interés Legislativo a la Segunda Jornada Nacional "Dar Voz a las Infancias: construyendo redes de apoyo frente a la violencia sexual", a desarrollarse el día 19 de noviembre en el Concejo Deliberante de Córdoba.</p>
+<p>Draft declaration in the Legislatura de la Provincia de Córdoba from Jaimes sent to De Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia. Status: “Asunto entrado 2026-11-18”.</p>
+<p><a href="https://gld.legislaturacba.gob.ar/Publics/Asuntos.aspx?id=uEgH03TMWzo=">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cba:48770/R/26 · 18 Nov · religious freedom · tier 2</li>
+</ul>
+<p class="key">Proyecto de Resolución, iniciado por el Legislador Luna, instando al Poder Ejecutivo a mejorar el abastecimiento de agua potable en la localidad de Iglesia Vieja, Dpto. Cruz del Eje.</p>
+<p>Draft resolution in the Legislatura de la Provincia de Córdoba from Luna sent to De Infraestructura y Servicios Públicos. Status: “Asunto entrado 2026-11-18”.</p>
+<p><a href="https://gld.legislaturacba.gob.ar/Publics/Asuntos.aspx?id=uEgH03TMWzo=">Source</a></p>
+<ul>
+<li><strong>New item</strong> · cba:48806/D/26 · 18 Nov · prostitution and trafficking · tier 2</li>
+</ul>
+<p class="key">Proyecto de Declaración, iniciado por la Legisladora Suárez, expresando beneplácito por el Día Mundial para Prevenir la Explotación, los Abusos y la Violencia Sexuales contra los Niños y Promover la Sanación, que se conmemora cada 18 de noviembre.</p>
+<p>Draft declaration in the Legislatura de la Provincia de Córdoba from Suárez sent to De Promoción y Defensa de los Derechos de la Niñez, Adolescencia y Familia. Status: “Asunto entrado 2026-11-18”.</p>
+<p><a href="https://gld.legislaturacba.gob.ar/Publics/Asuntos.aspx?id=uEgH03TMWzo=">Source</a></p>
+<ul>
+<li>_And 2 more, lower in the order; in the store._</li>
+</ul>
 <p>#### Provincial stage moves</p>
 <ul>
-<li><strong>Stage move</strong> · caba:2528-D-2026 · 14 Nov · sex-based rights · tier 1</li>
+<li><strong>Stage move</strong> · caba:3202-D-2026 · 21 Nov · free speech and civil liberties · tier 1</li>
 </ul>
-<p class="key">SE CONMEMORA EL 30 ANIVERSARIO DEL FALLECIMIENTO DE LA ACTIVISTA TRAVESTI MIRTA ‘MOCHA’ CELIS Y SE DISPONE LA COLOCACIÓN DE UNA PLACA DONDE FUNCIONA EL BACHILLERATO POPULAR QUE LLEVA SU NOMBRE</p>
-<p>Draft resolution in the Legislatura de la Ciudad Autónoma de Buenos Aires from Velázquez, Delfina; Barroetaveña, Matías; Bielli, María; Freire, Victoria; La Blunda, Andrés; Peñafort, Graciana; Salvatierra, Alejandro; was: DESPACHO ESPERANDO NUMERACION (ESPERANDO RECEPCION) · DGDP. Status: “SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES (ESPERANDO RECEPCION) · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142109">Source</a></p>
+<p class="key">SE DECLARA DE INTERÉS PARA LA COMUNICACIÓN SOCIAL EL LIBRO “LA GUERRA DE LA DESINFORMACIÓN”</p>
+<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Wolff, Waldo; Donati, Pablo Alejandro; Parera, Ignacio José; was: EN COMISION · COMUNICACIÓN SOCIAL, MEDIOS DE COMUNICACIÓN Y TECNOLOGÍAS DE LA COMUNICACIÓN. Status: “DESPACHO NUMERADO. ESPERANDO INICIO DE PLAZO DE OBSERVACIONES · DGDP”.</p>
+<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142821">Source</a></p>
 <ul>
-<li><strong>Stage move</strong> · caba:3306-D-2026 · 14 Nov · sex-based rights · tier 1</li>
+<li><strong>Stage move</strong> · chu:PR246/2026 · 21 Nov · sex-based rights · tier 1</li>
 </ul>
-<p class="key">SE DECLARA DE INTERÉS PARA LA PROMOCIÓN Y DEFENSA DE LOS DERECHOS DE LAS MUJERES, GÉNEROS Y DIVERSIDADES LA 8VA MARCHA DEL ORGULLO LGBTIQNB+ TRANSVILLERA PLURINACIONAL</p>
-<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Salvatierra, Alejandro; was: EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION) · MEP. Status: “SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142928">Source</a></p>
+<p class="key">Declara de interés la participación y visibilización de las identidades LGBTIQ en la 8° Marcha Provincial del Orgullo LGBTIQ.</p>
+<p>Draft resolution in the Legislatura del Chubut from AQUINO, Juan Luis; was: Ejecutivo · C/ Nota N° 041/2026 HL, se envió al Poder Ejecutivo el día 13/11/2026. Status: “Archivo de Leyes · Resolución N°272/2026 Aprobada 12/11/2026”.</p>
 <ul>
-<li><strong>Stage move</strong> · caba:3459-D-2026 · 14 Nov · sex-based rights · tier 1</li>
+<li><strong>Stage move</strong> · caba:3523-D-2026 · 21 Nov · religious freedom · tier 2</li>
 </ul>
-<p class="key">REPUDIO ANTE EL VIOLENTO ATAQUE TRANSODIANTE, PERPETRADO POR UN GRUPO DE HOMBRES CONTRA MUJERES TRANS EN LOS BOSQUES DE PALERMO.</p>
-<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Velázquez, Delfina; Alifraco, Edgardo Nestor; Barroetaveña, Matías; Biasi, Vanina; Bielli, María; Caporiccio, Francisco; Crucitta, Aldana Belén; Ferrario, Emmanuel; Ferreño, Claudio Américo; Freire, Victoria; González, Andrea Mariana; Grillo, Alejandro Omar; La Blunda, Andrés; Lammens , Matías; Loup; was: EN COMISION · MUJERES, GÉNEROS Y DIVERSIDADES. Status: “SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143089">Source</a></p>
+<p class="key">SE DECLARA DE INTERÉS SOCIAL LA LABOR DESARROLLADA POR LOS VOLUNTARIOS DE LA CONFERENCIA EPISCOPAL ARGENTINA, QUE PARTICIPARON EN LAS ACTIVIDADES REALIZADAS DURANTE LA VISITA APOSTÓLICA DE EL PAPA LEÓN XIV</p>
+<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Freguia, Andrea; was: ESPERANDO ENVIO A COMISION (ESPERANDO RECEPCION) · MEP. Status: “EN COMISION (ESPERANDO RECEPCION) · CULTURA”.</p>
+<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143155">Source</a></p>
 <ul>
-<li><strong>Stage move</strong> · caba:3463-D-2026 · 14 Nov · sex-based rights · tier 1</li>
+<li><strong>Stage move</strong> · cba:48587/P/26 · 21 Nov · sex-based rights · tier 2</li>
 </ul>
-<p class="key">PREOCUPACION ANTE EL VIOLENTO ATAQUE PERPETRADO POR UN GRUPO DE HOMBRES CONTRA MUJERES TRANS EN LOS BOSQUES DE PALERMO.</p>
-<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Ferrario, Emmanuel; Alifraco, Edgardo Nestor; Nagata, Sebastián; Ocaña, María Graciela; Rodríguez Larreta, Horacio; Tagliaferri, Guadalupe; was: EN COMISION · MUJERES, GÉNEROS Y DIVERSIDADES. Status: “EXPEDIENTE EN MEP AGREGADO A UN EXPEDIENTE CABEZA · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143093">Source</a></p>
+<p class="key">Pliego, remitido por el Poder Ejecutivo, solicitando acuerdo para designar al Sr. abogado Santiago Nicolás Hiruela, como Fiscal de Instrucción "reemplazante" en la Fiscalía de Instrucción en Violencia de Género y Familia de Quinto Turno del Centro Judicial Capital, perteneciente a la Primera Circunscripción Judicial.</p>
+<p>Nomination in the Legislatura de la Provincia de Córdoba sent to De Asuntos Constitucionales, Justicia y Acuerdos; was: Asunto entrado 2026-11-04. Status: “Asunto entrado 2026-11-18”.</p>
+<p><a href="https://gld.legislaturacba.gob.ar/Publics/Asuntos.aspx?id=uEgH03TMWzo=">Source</a></p>
 <ul>
-<li><strong>Stage move</strong> · caba:3464-D-2026 · 14 Nov · sex-based rights · tier 1</li>
+<li><strong>Stage move</strong> · sf-dip:60410 · 21 Nov · abortion · tier 2</li>
 </ul>
-<p class="key">INFORMES SOBRE EL ATAQUE PERPETRADO POR UN GRUPO DE HOMBRES CONTRA MUJERES TRANS EN LOS BOSQUES DE PALERMO.</p>
-<p>Draft resolution in the Legislatura de la Ciudad Autónoma de Buenos Aires from Ferrario, Emmanuel; Alifraco, Edgardo Nestor; Nagata, Sebastián; Ocaña, María Graciela; Rodríguez Larreta, Horacio; Tagliaferri, Guadalupe; was: EN COMISION (ESPERANDO RECEPCION) · SEGURIDAD. Status: “SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143094">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · caba:3468-D-2026 · 14 Nov · sex-based rights · tier 1</li>
-</ul>
-<p class="key">INFORMES SOBRE EL ATAQUE PERPETRADO POR UN GRUPO DE HOMBRES CONTRA MUJERES TRANS EN LOS BOSQUES DE PALERMO.</p>
-<p>Draft resolution in the Legislatura de la Ciudad Autónoma de Buenos Aires from Freire, Victoria; Bielli, María; Caporiccio, Francisco; Geminiani, Noemí; González, Andrea Mariana; Grillo, Alejandro Omar; La Blunda, Andrés; Lammens , Matías; Modarelli, Juan Pablo; Peñafort, Graciana; Rossen, Bárbara; Salvatierra, Alejandro; Santoro, Leandro; Velázquez, Delfina; was: EN COMISION (ESPERANDO RECEPCION) · SEGURIDAD. Status: “EXPEDIENTE EN MEP AGREGADO A UN EXPEDIENTE CABEZA · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143098">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · caba:3470-D-2026 · 14 Nov · sex-based rights · tier 1</li>
-</ul>
-<p class="key">REPUDIO ANTE EL ATAQUE PERPETRADO POR UN GRUPO DE HOMBRES CONTRA MUJERES TRANS EN LOS BOSQUES DE PALERMO.</p>
-<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Lospennato, Silvia; Alonso, Laura; Del Gaiso, Juan Facundo; Donati, Pablo Alejandro; Figueroa, Rocío; Glize, Patricia Inés; López, Matías Damián; Nieto, Darío Hugo; Parera, Ignacio José; Siciliano, Sergio Hernán ; Villafruela, Gimena; Wolff, Waldo; was: EN COMISION (ESPERANDO RECEPCION) · MUJERES, GÉNEROS Y DIVERSIDADES. Status: “EXPEDIENTE EN MEP AGREGADO A UN EXPEDIENTE CABEZA · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143100">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · caba:3482-D-2026 · 14 Nov · sex-based rights, prostitution and trafficking · tier 1</li>
-</ul>
-<p class="key">SE DECLARA DE INTERÉS PARA LA PROMOCIÓN Y DEFENSA DE LAS MUJERES Y DIVERSIDADES DE LA CIUDAD EL LIBRO “NUESTROS CUERPOS NO SE REGLAMENTAN: RELATOS DE ORGANIZACIÓN Y LUCHA DESDE LA PROSTITUCIÓN”</p>
-<p>Draft declaration in the Legislatura de la Ciudad Autónoma de Buenos Aires from Martín, Amanda; Biasi, Vanina; was: EN COMISION (ESPERANDO RECEPCION) · COMUNICACIÓN SOCIAL, MEDIOS DE COMUNICACIÓN Y TECNOLOGÍAS DE LA COMUNICACIÓN. Status: “EN COMISION · COMUNICACIÓN SOCIAL, MEDIOS DE COMUNICACIÓN Y TECNOLOGÍAS DE LA COMUNICACIÓN”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143112">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · caba:3500-D-2026 · 14 Nov · parental rights and education · tier 1</li>
-</ul>
-<p class="key">PROGRAMA DE FORTALECIMIENTO DE LA EDUCACIÓN SEXUAL INTEGRAL</p>
-<p>Bill in the Legislatura de la Ciudad Autónoma de Buenos Aires from Freire, Victoria; Velázquez, Delfina; was: ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION) · SP. Status: “EN COMISION · EDUCACIÓN, CIENCIA Y TECNOLOGÍA”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143131">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · caba:3501-D-2026 · 14 Nov · parental rights and education · tier 1</li>
-</ul>
-<p class="key">PROGRAMA DE FORTALECIMIENTO DE LA EDUCACIÓN SEXUAL INTEGRAL EN ESPACIOS SOCIOCOMUNITARIOS</p>
-<p>Bill in the Legislatura de la Ciudad Autónoma de Buenos Aires from Freire, Victoria; Velázquez, Delfina; was: ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION) · SP. Status: “EN COMISION · EDUCACIÓN, CIENCIA Y TECNOLOGÍA”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143132">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · caba:2412-D-2026 · 14 Nov · religious freedom · tier 2</li>
-</ul>
-<p class="key">SE CONMEMORA EL 65° ANIVERSARIO DE LA ESCUELA CRISTIANA EVANGÉLICA ARGENTINA (ECEAYSE DISPONE LA COLOCACIÓN DE UNA PLACA</p>
-<p>Draft resolution in the Legislatura de la Ciudad Autónoma de Buenos Aires from Siciliano, Sergio Hernán; was: DESPACHO ESPERANDO NUMERACION (ESPERANDO RECEPCION) · DGDP. Status: “SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES (ESPERANDO RECEPCION) · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=141974">Source</a></p>
-<ul>
-<li><strong>Stage move</strong> · caba:2933-D-2026 · 14 Nov · sex-based rights · tier 2</li>
-</ul>
-<p class="key">INFORMES RELACIONADOS A LAS CAMPAÑAS DE DIFUSIÓN Y CONCIENTIZACIÓN PÚBLICA OBLIGATORIAS DISPUESTAS POR LEYES VINCULADAS A VIOLENCIA DE GÉNERO.</p>
-<p>Draft resolution in the Legislatura de la Ciudad Autónoma de Buenos Aires from Tagliaferri, Guadalupe; was: EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION) · MEP. Status: “SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES · MEP”.</p>
-<p><a href="https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142537">Source</a></p>
-<ul>
-<li>_And 4 more, lower in the order; in the store._</li>
-</ul>
+<p class="key">POR EL CUAL SE IMPLEMENTA EN LA PROVINCIA EL PROTOCOLO DENOMINADO "CÓDIGO MARIPOSA" PARA EL ACOMPAÑAMIENTO INTEGRAL DEL DUELO GESTACIONAL, PERINATAL Y NEONATAL</p>
+<p>Bill in the Cámara de Diputados de Santa Fe from BROUWER, Beatriz Ana (UNITE POR SANTA FE); was: En Carátula. Status: “En Comisión”.</p>
+<p><a href="https://siel.diputadossantafe.gov.ar/index.php?go=d&amp;id=60377">Source</a></p>
 <p>Provincial coverage:</p>
 <ul>
-<li>Laws of all 24 jurisdictions through SAIJ (failed: failed: SAIJ search unreadable: fetch failed after 4 attempt(s) for ar-regions/saij-0: https://www.saij.gob.ar/busqueda?o=0&amp;p=50) and Buenos Aires province's normative system (read 14 Nov): 15 law(s) from 1 province(s) new to the store in this period. SAIJ lists a law one to three weeks after its Boletín Oficial.</li>
-<li>Bills, from the legislatures' own lists: Cámara de Diputados de la Provincia de Buenos Aires (read 14 Nov); Legislatura de la Ciudad Autónoma de Buenos Aires (read 14 Nov); Legislatura de la Provincia de Córdoba (read 14 Nov); Cámara de Senadores de Entre Ríos (read 14 Nov); Legislatura de Río Negro (read 14 Nov); Legislatura del Chubut (read 14 Nov); Legislatura de Jujuy (read 14 Nov); Cámara de Diputados de Corrientes (read 14 Nov); Cámara de Diputados de Santa Fe (read 14 Nov); Cámara de Senadores de Salta (read 14 Nov); Cámara de Diputados de Salta (read 14 Nov).</li>
-<li>No bills are read from the other 14 jurisdictions, nor from the Senates of Buenos Aires, Corrientes, Catamarca, San Luis, Santa Fe and Mendoza or the Diputados of Entre Ríos (a reCAPTCHA, refusals, timeouts, PDF-only or no list to read, or not yet built): their laws arrive through SAIJ (<a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/argentina-regions-scope.md">scope</a>). Salta's Diputados are read through their approved lists and their Asuntos Entrados PDFs (read 14 Nov). No provincial legislature publishes roll calls in a form we read.</li>
+<li>Laws of all 24 jurisdictions through SAIJ (read 21 Nov) and Buenos Aires province's normative system (read 21 Nov): 35 law(s) from 11 province(s) new to the store in this period. SAIJ lists a law one to three weeks after its Boletín Oficial.</li>
+<li>Bills, from the legislatures' own lists: Cámara de Diputados de la Provincia de Buenos Aires (read 21 Nov); Legislatura de la Ciudad Autónoma de Buenos Aires (read 21 Nov); Legislatura de la Provincia de Córdoba (read 21 Nov); Cámara de Senadores de Entre Ríos (read 21 Nov); Legislatura de Río Negro (read 21 Nov); Legislatura del Chubut (read 21 Nov); Legislatura de Jujuy (read 21 Nov); Cámara de Diputados de Corrientes (read 21 Nov); Cámara de Diputados de Santa Fe (read 21 Nov); Cámara de Senadores de Salta (read 21 Nov); Cámara de Diputados de Salta (read 21 Nov).</li>
+<li>No bills are read from the other 14 jurisdictions, nor from the Senates of Buenos Aires, Corrientes, Catamarca, San Luis, Santa Fe and Mendoza or the Diputados of Entre Ríos (a reCAPTCHA, refusals, timeouts, PDF-only or no list to read, or not yet built): their laws arrive through SAIJ (<a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/argentina-regions-scope.md">scope</a>). Salta's Diputados are read through their approved lists and their Asuntos Entrados PDFs (read 21 Nov). No provincial legislature publishes roll calls in a form we read.</li>
 <li>Left out by the noise filters: 1 excluded title.</li>
+</ul>
+<h3>Watchlist</h3>
+<p>None of the 19 watched item(s) moved in this edition's period.</p>
+<h3>Coverage</h3>
+<ul>
+<li>Countdown: the tables read the latest agenda run (country_agenda), 0 row(s) on our ground or watched to Sun 24 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
+<li>Government publications (gov_docs): nothing on our ground in the window.</li>
+<li>Secondary legislation: Decrees under Ley 26.122: the Comisión Bicameral's dictámenes (HCDN open data) and the Houses' record: read 2026-11-21, 1 in the window, 0 on our ground (gap: HCDN dictámenes of the Comisión Bicameral unreadable: fetch failed after 4 attempt(s) for ar-secleg/hcdn-dictamenes-bicameral: https://datos.hcdn.gob.ar/api/3/action/datastore_search_sql?sql=SEL); Boletín Oficial decretos, decisiones administrativas and resoluciones (mirrored from gov docs): read 2026-11-21, 0 in the window, 0 on our ground (gov docs last read 2026-11-21: bo 184 listed, 0 on our ground; cp 3 listed, 0 on our ground).</li>
+<li>Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.</li>
+<li>Store last read 21 November 2026.</li>
+<li>Collected: Senate roll calls with every position, the Senate expedientes they name, and the Diputados register of expedientes, read gently (one month a request, a few requests a run) because datos.hcdn.gob.ar turns clients away.</li>
+<li>Blocked: Diputados roll calls (AR2: to be tried from the Mini).</li>
+<li>Not yet collected: the full Senate register and committee dictámenes.</li>
+<li>The provincial legislatures have their own section above, with its own coverage lines (docs/argentina-regions-scope.md).</li>
+<li>The week ahead is the Senate's agenda of activities (committee meetings and their Temario, sessions) and the Chamber of Deputies' committee agenda (read by the scheduled monitor), each classified on its own words.</li>
+<li>Lapse dates follow Ley 13.640 (AR7) and are computed, not printed by either chamber.</li>
+<li>Said in the chamber: 1 report(s) read in the window, 265 speeches in them, 18 on our ground (each speech matched in its own words, never the whole sitting).</li>
+<li>Questions: 1 batch(es) read in the window, 8 questions in them, 0 on our ground.</li>
+<li>Petitions and consultations: national public consultations (consultapublica): read 21 November 2026, 1 listed, 0 on our ground (20 consultations on the site, 1 open or just closed).</li>
+<li>Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 21 November 2026, 4 point(s), 0 on our ground or watched; the agenda reaches 27 November 2026.</li>
+<li><strong>Left out by the noise filters</strong> (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): 3 items the judge scored 0.</li>
+<li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>
 </div></div></div><script>
 document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });

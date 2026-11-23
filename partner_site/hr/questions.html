@@ -114,6 +114,11 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
 }
 /* A page wrapped in the shell (tools/wrap_site.py): its own centred body
    becomes a centred column beside the sidebar. */
@@ -131,7 +136,26 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <a href="/hr/" class=""><span class="nic">◉</span>Home</a><a href="/hr/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/hr-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/hr/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/hr/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-hr" class=""><span class="nic">◐</span>5CA tracker</a><a href="/hr/questions.html" class="on"><span class="nic">?</span>Questions and answers</a><a href="/hr/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/hr/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/hr/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#hr" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/hr/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/hr/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/hr/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/hr/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/hr/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -151,8 +175,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
 .gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
 .gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/hr/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/hr/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
   const box = document.getElementById('gq'), res = document.getElementById('gres');
   if (!box) return;
   const INDEX = box.dataset.index;
@@ -198,18 +226,41 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       pcGo = false;
     }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
     if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    load().then(all => {
-      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
-      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
       let n = 0; sel = -1;
-      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
       res.hidden = false;
     }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
   }
@@ -228,10 +279,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
 <header class="b-head"><div class="b-ey">Questions and answers · Croatia</div><h1 class="b-h1">Questions to the government on our issues</h1></header>
 <p>Every question to the government on our campaign areas in the last six months, with the government's answer where the store holds one. The answer column carries the key line the editions quote, the one sentence of the answer that says the most, verbatim and in the original language; the full answer is at the link. A question without an answer stored says so.</p>
-<h2>Marriage family (7)</h2>
+<h2>Marriage family (9)</h2>
 <div class="tablewrap"><table>
 <tr><th>Member</th><th>Question</th><th>Asked of</th><th>Date</th><th>The question as asked</th><th>The answer's key line</th></tr>
+<tr><td>Krpan, Sandra (SDP)</td><td><a href="https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15313">procjenjivanje negativnih posljedica odredbi Konačnog prijedloga zakona o ugostiteljskoj djelatnosti na male obiteljske iznajmljivače</a></td><td>Glavina, Tonči / Ministarstvo turizma i sporta</td><td>2026-11-17</td><td>PREDSJEDNIK / HRVATSKI SABOR KLASA: 021-03/26-14/380 URBROJ: 65-26-2 Zagreb, 17. studenoga 2026. MINISTARSTVO TURIZMA I SPORTA gospodinu Tončiju Glavini, ministru U prilogu dostavljam zastupničko pitanje Sandre Krpan, zastupnice u Hrvatskom saboru, postavljeno u skladu s odredbom članka 140. Poslovnika Hrvatskoga sabora. Na temelju članka 142. stavka 1. Poslovnika Hrvatskoga sabora, odgovor u…</td><td>No answer stored yet.</td></tr>
 <tr><td>Bilek, Vladimir (Nezavisni)</td><td><a href="https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15267">sufinanciranje fotonaponske elektrane na obiteljskim kućama i kupnje električnih vozila</a></td><td>Ministarstvo zaštite okoliša i zelene tranzicije</td><td>2026-11-10</td><td>Zahvaljujem poštovani predsjedniče HS. Poštovani predsjedniče hrvatske Vlade, poštovani potpredsjednici, ministri, uvažene kolegice i kolege, moje pitanje kao što je predsjednik rekao bit će postavljano poštovanoj ministrici Mariji Vučković gdje evo prije svega želim pozdraviti nastojanje Vlade RH i Fonda za zaštitu okoliša i energetsku učinkovitost u poticanju energetske tranzicije, posebice…</td><td>“Hvala lijepa poštovani zastupniče Bilek, kao što ste sami rekli Vlada RH značajnu pažnju i velika sredstva osigurava za praktično energetsku zelenu tranziciju hrvatskog stanovništva, hrvatskih građana i za jačanje njihove otpornosti.”</td></tr>
+<tr><td>Barbir, Damir (Centar)</td><td><a href="https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15294">povećanje broja obiteljskih i invalidskih mirovina pripadnika HVO-a</a></td><td>Plenković, Andrej / Predsjednik Vlade RH</td><td>2026-11-10</td><td>PREDSJEDNIK. 1 &gt; Gordan HRVATSKI SABOR KLASA: 021-03/26-14/365 URBROJ: 65-26-2 Zagreb, 11. studenoga 2026. VLADI REPUBLIKE HRVATSKE U prilogu dostavljam zastupničko pitanje Damira Barbira, zastupnika u Hrvatskom saboru, postavljeno u skladu s odredbom članka 140. Poslovnika Hrvatskoga sabora. Na temelju članka 142. stavka 1. Poslovnika Hrvatskoga sabora, odgovor u pisanom obliku na postavljeno…</td><td>No answer stored yet.</td></tr>
 <tr><td>Barbir, Damir (Centar)</td><td><a href="https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15251">mjere zaštite građana koji zbog teške bolesti, gubitka posla ili smrti člana obitelji privremeno ne mogu otplaćivati kredit</a></td><td>Plenković, Andrej / Predsjednik Vlade RH</td><td>2026-10-20</td><td>šal PREDSJEDNIK / HRVATSKI SABOR KLASA: 021-03/26-14/346 URBROJ: 65-26-2 Zagreb, 20. listopada 2026 VLADI REPUBLIKE HRVATSKE U prilogu dostavljam zastupničko pitanje Damira Barbira, zastupnika u Hrvatskom saboru, postavljeno u skladu s odredbom članka 140. Poslovnika Hrvatskoga sabora. Na temelju članka 142. stavka 1. Poslovnika Hrvatskoga sabora, odgovor u pisanom obliku na postavljeno…</td><td>No answer stored yet.</td></tr>
 <tr><td>Vukušić, Mate (SDP)</td><td><a href="https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15235">sprječavanje vršnjačkog nasilja te građenje partnerskog odnosa između Ministarstva rada, mirovinskoga sustava, obitelji i socijalne politike, udruga roditelja i Ministarstva znanosti, obrazovanja i mladih</a></td><td>Ružić, Alen / Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike</td><td>2026-10-14</td><td>prilogu stavljen postavlje stavljeno. MINISTARSTVO RADA, SUSTAVA, OBITELJI I S POLITIKE zastupničk ća, zastupni odredbom Hrvatskoga lovnika Hrvat ć stavite u roku PREDSJEDNIK Pi HRVATSKI SABOR KLASA: 021-03/26-14/330 URBROJ: 65-26-2 Zagreb, 15. listopada 2026. MIROVINSKOGA OCIJALNE gospodinu dr. sc. Alenu Ružiću, dr. med., ministru U dostavljam O pitanje Mate Vukuši ka u Hrvatskom saboru, po O U…</td><td>No answer stored yet.</td></tr>
 <tr><td>Kekin, Ivana (Možemo!)</td><td><a href="https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15229">razjašnjenje svih okolnosti koje su prethodile ubojstvu žene u Slatini, od zaprimanja dojave o nasilju u obitelji, do postupanja policije</a></td><td>Božinović, Davor / Ministarstvo unutarnjih poslova</td><td>2026-10-14</td><td>= PREDSJEDNIK sj HRVATSKI SABOR KLASA: 021-03/26-14/324 URBROJ: 65-26-2 Zagreb, 14. listopada 2026. MINISTARSTVO UNUTARNJIH POSLOVA gospodinu dr. sc. Davoru Božinoviću, potpredsjedniku Vlade Republike Hrvatske i ministru U prilogu dostavljam zastupničko pitanje Ivane Kekin, zastupnice u Hrvatskom saboru, postavljeno u skladu s odredbom članka 140. Poslovnika Hrvatskoga sabora. Na temelju članka…</td><td>No answer stored yet.</td></tr>

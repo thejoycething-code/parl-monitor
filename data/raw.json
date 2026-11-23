@@ -4477,19 +4477,23 @@
       "sha256": "b426add017f70e060df728d6c6d8a10a12dab381c057ea23c757c38c4dff9d41"
     },
     "2026-11-23": {
-      "bytes": 7699228,
+      "bytes": 7959875,
       "feeds": [
+        "bills",
+        "members",
         "mx-rollcalls",
         "prov-bc",
         "prov-pe",
         "prov-yt",
-        "social-posts"
+        "scotland",
+        "social-posts",
+        "whatson"
       ],
-      "files": 9377,
-      "parts": 6,
+      "files": 9483,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-11-23T03:26:43Z",
-      "sha256": "f2cdcb4c9a8516f7d3a5899d5803db5eb3c01c564ecb869bb3be7ed54d132ac8"
+      "published_utc": "2026-11-23T04:12:11Z",
+      "sha256": "a8595d101d3998ddb970397c4c002a3b6afaa13c010204d10552352433cdea20"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
