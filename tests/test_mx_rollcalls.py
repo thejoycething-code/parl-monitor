@@ -600,6 +600,25 @@ class GacetaHistory(unittest.TestCase):
                                        "division_key='dip-63-111001'").fetchone()[0])
         self.assertEqual(conn.execute("SELECT count(*) FROM mx_votes").fetchone()[0], 0)
 
+    def test_an_unnamed_absentee_keeps_the_vote(self):
+        # The LXI's SP absentee cell answers with no names (20 November 2026).
+        page = two_cell_tabla().decode("latin-1").replace(
+            '<INPUT TYPE=BUTTON BORDER="5" VALUE=" 0 ">',
+            '<input type="submit" name="lola[25]" value="1">', 1)
+        empty = hist("post-63-62").decode("latin-1")
+        empty = re.sub(r"\d+:[^<]+<br>", "", empty).replace("en contra: 35", "ausentes: 1")
+        client = history_client({"lola[21]": hist("post-63-21"), "lola[62]": hist("post-63-62"),
+                                 "lola[25]": empty.encode("latin-1")})
+        client.routes[2] = ("tabla1or1-1.php3", page.encode("latin-1"))
+        conn = store()
+        _new, read, _ours, gaps = mxr.pull_gaceta_history(conn, client, "2026-11-18", 63,
+                                                          log=lambda *a: None, limit=1)
+        self.assertEqual((read, gaps), (1, 0))
+        self.assertEqual(conn.execute("SELECT positions FROM mx_divisions WHERE "
+                                      "division_key='dip-63-111001'").fetchone()[0], 223)
+        self.assertIn("1 absent deputy(ies) counted but not named", conn.execute(
+            "SELECT detail FROM gaps").fetchone()[0])
+
     def test_a_failed_button_is_a_gap_and_read_again(self):
         conn = store()
         client = history_client({"lola[21]": hist("post-63-21")})
