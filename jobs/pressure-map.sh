@@ -17,6 +17,14 @@ set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Pressure map}"
 export PYTHONUNBUFFERED=1
+# mini_run sources ~/runner/env without exporting it and runs this job as a
+# child, so the list IDs never arrive: read them here (23 November 2026).
+for v in ITERABLE_LIST_ID ITERABLE_MARKETABLE_LIST_ID; do
+  if [ -z "${!v:-}" ] && [ -f "${RUNNER:-$HOME/runner}/env" ]; then
+    val=$(sed -n "s/^$v=//p" "${RUNNER:-$HOME/runner}/env" | tail -n 1)
+    [ -n "$val" ] && export "$v=$val"
+  fi
+done
 
 python3 tools/iterable_export.py
 rc=$?
