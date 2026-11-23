@@ -252,7 +252,7 @@ def run(today=None, force=False, headless=True, send=None, exporter=None, counte
         marks = [(exporter or export)(folder, mark_id, headless, fields=MARK_FIELDS, name="marketable.csv")] \
             if mark_id else None
         got = (counter or pm.count_seats)([path], None, log, mark_paths=marks)
-        per_seat, missed, marketable = (tuple(got) + (None,))[:3]
+        per_seat, missed, marketable, people = (tuple(got) + (None, None))[:4]
     finally:
         shutil.rmtree(folder, ignore_errors=True)           # the export never outlives the run
     total = sum(per_seat.values())
@@ -262,11 +262,14 @@ def run(today=None, force=False, headless=True, send=None, exporter=None, counte
         log("  refused: " + why)
         dm("Pressure map not refreshed: {0}. Last week's map stays.".format(why), send)
         return 1
-    pm.store(per_seat, SOURCE, today, out, marketable)
+    pm.store(per_seat, SOURCE, today, out, marketable, people)
     line = "Pressure map refreshed from Iterable: {0:,} supporters in {1} seats ({2:+,} on last time){3}{4}.".format(
         total, len(per_seat), total - old,
         ", {0:,} of them marketable".format(sum(marketable.values())) if marketable else "",
         ", {0:,} not placed".format(missed) if missed else "")
+    if people and people.get("all"):
+        line += " Projected with those who have no usable postcode shared out in proportion: {0:,} in all{1}.".format(
+            people["all"], ", {0:,} marketable".format(people["marketable"]) if people.get("marketable") is not None else "")
     log(line)
     dm(line, send)
     return 0

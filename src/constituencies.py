@@ -474,7 +474,7 @@ INDEX_JS = r"""
   var TAB = {pcon:'westminster', hol:'holyrood', sen:'senedd', ni:'stormont', lad:'councils'};
   function norm(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function majCol(m){ return m == null ? '#ccc' : m < 1000 ? '#B80000' : m < 5000 ? '#F28B82' : m < 10000 ? '#FAD2CF' : '#E8F0FE'; }
-  // CitizenGO supporters per seat (22 November 2026): sup = [all, marketable, not marketable], marketable unknown as null;
+  // CitizenGO supporters per seat (22 November 2026): sup = [all, marketable, not marketable, projected], marketable unknown as null;
   // coloured in fifths of the seats for the chosen measure, so marketable and not each use their own spread
   var sub = 'all', SUPC = ['#E8F0FE', '#B8D0FB', '#7FA9F5', '#3F7AE0', '#1A4FA8'], SUPN = {all:'all supporters', mk:'marketable', nm:'not marketable'};
   function supVal(s){ var x = s && s.sup; if (!x) return null; return sub === 'all' ? x[0] : sub === 'mk' ? x[1] : x[2]; }
@@ -483,7 +483,8 @@ INDEX_JS = r"""
   function supCol(s, br){ var v = supVal(s); if (v == null || !br) return '#ccc'; for (var i = 0; i < br.length; i++) if (v < br[i]) return SUPC[i]; return SUPC[4]; }
   function fmtSup(n){ return n ? n.toLocaleString('en-GB') : 'fewer than 5'; }
   function supPanel(x){
-    var h = '<div class="cs-lvl">CitizenGO supporters</div><span class="cs-mu"><b style="color:#20242a">' + fmtSup(x[0]) + '</b> in this seat</span>';
+    var h = '<div class="cs-lvl">CitizenGO supporters</div><span class="cs-mu"><b style="color:#20242a">' + (x[3] && x[0] ? 'about ' : '') + fmtSup(x[0]) + '</b> in this seat</span>';
+    if (x[3]) h += '<small class="cs-mu" style="display:block">Projected: those with no usable postcode shared out in proportion</small>';
     if (x[1] == null || !x[0]) return h;
     var w = Math.round(100 * x[1] / x[0]);
     h += '<div class="cs-bar2"><i title="Marketable ' + w + '%" style="width:' + w + '%;background:#3F7AE0"></i><i title="Not marketable" style="flex:1;background:#C9D3E3"></i></div>';
@@ -841,7 +842,9 @@ def index_page(rows, dv, ch, areas, seats, dev, councils=None):
     sup_seg = ('<div class="cs-seg" id="cs-sup" hidden><button data-s="all" class="on">All</button><button data-s="mk">Marketable</button>'
                '<button data-s="nm">Not marketable</button></div>') if any(x[1] is not None for x in sups) else ""
     sup_note = (" Supporters: CitizenGO's UK supporters by the seat of their postcode, counted from Iterable each Saturday; marketable "
-                "ones are those a UK send reaches (EN_GB, less Iterable's suppressions). A figure under 5 shows as fewer than 5.") if sups else ""      # no issue column (25 Oct 2026): 5CA lines are on the profiles
+                "ones are those a UK send reaches (EN_GB, less Iterable's suppressions). A figure under 5 shows as fewer than 5." +
+                (" Figures are projected: supporters with no usable postcode are shared out across the seats in proportion to those we can place."
+                 if any(len(x) > 3 and x[3] for x in sups) else "")) if sups else ""      # no issue column (25 Oct 2026): 5CA lines are on the profiles
     return (_head("Constituencies & councils · CitizenGO staff") + brand.header("Constituencies &amp; councils", "Every seat and council, and who represents it") +
             '<div class="cs-bar"><div class="cs-seg" id="cs-tabs"><button data-l="pcon" class="on">Westminster</button><button data-l="hol">Holyrood</button>'
             '<button data-l="sen">Senedd</button><button data-l="ni">Stormont</button><button data-l="lad">Councils</button></div>'
@@ -1066,8 +1069,8 @@ def seat_page(r, seat, story, by, ch, dev, info=None, slugs=None, councils=None,
 
 
 def add_supporters(seats, path=None):
-    """Each seat's CitizenGO supporters, [all, marketable, not marketable], from
-    data/seat-supporters.csv (tools/pressure_map.py); none without the file."""
+    """Each seat's CitizenGO supporters, [all, marketable, not marketable, projected], from
+    data/seat-supporters.csv (tools/pressure_map.py), with whether they are projected; none without the file."""
     import importlib.util
     spec = importlib.util.spec_from_file_location("pressure_map", os.path.join(ROOT, "tools", "pressure_map.py"))
     pm = importlib.util.module_from_spec(spec)

@@ -144,7 +144,7 @@ class PressureMapTests(unittest.TestCase):
         orig = pm.lookup
         pm.lookup = lambda client, counts: seats
         try:
-            per_seat, missed, marketable = pm.count_seats([path], log=lambda *_: None, client=object(),
+            per_seat, missed, marketable, people = pm.count_seats([path], log=lambda *_: None, client=object(),
                                                           mark_paths=[mark])
             self.assertIsNone(pm.count_seats([path], log=lambda *_: None, client=object())[2])
         finally:
@@ -158,17 +158,49 @@ class PressureMapTests(unittest.TestCase):
             pm.lookup = orig
         self.assertNotIn("x.org", open(out).read())
 
+    def test_projection_shares_out_the_unplaced_in_proportion_and_adds_up(self):
+        got = pm.project({"A": 600, "B": 300, "C": 100}, 1300)
+        self.assertEqual(got, {"A": 780, "B": 390, "C": 130})
+        got = pm.project({"A": 1, "B": 1, "C": 1}, 4)                 # remainders: whole people, exact total
+        self.assertEqual(sum(got.values()), 4)
+        self.assertEqual(pm.project({"A": 5}, None), {"A": 5})
+        self.assertEqual(pm.project({"A": 5}, 3), {"A": 5})             # never shrinks the counted
+
+    def test_people_without_a_postcode_count_towards_the_totals(self):
+        d = tempfile.mkdtemp()
+        path, mark = os.path.join(d, "uk.csv"), os.path.join(d, "mk.csv")
+        with open(path, "w", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["email", "geolocations"])
+            w.writerow(["a@x.org", json.dumps({"country": "GB", "postalCode": "SW1A 1AA"})])
+            w.writerow(["b@x.org", ""])                                  # no postcode, marketable
+            w.writerow(["c@x.org", ""])                                  # no postcode, not
+            w.writerow(["a@x.org", ""])                                  # a again
+        with open(mark, "w") as fh:
+            fh.write("email\na@x.org\nb@x.org\n")
+        people = {}
+        counts, _ = pm.read_many([path], None, {}, [mark], people)
+        self.assertEqual(counts, {"SW1A 1AA": 1})
+        self.assertEqual(people, {"all": 3, "marketable": 2})
+        out = os.path.join(d, "s.csv")
+        pm.store({"Hull East": 600, "Leeds Central": 300}, "t", "2026-11-28", out,
+                 {"Hull East": 100, "Leeds Central": 50}, {"all": 1200, "marketable": 180})
+        got = pm.split(out)
+        self.assertEqual(got[pm.norm_seat("Hull East")], (800, 120, 680, True))
+        self.assertEqual(got[pm.norm_seat("Leeds Central")], (400, 60, 340, True))
+        self.assertEqual(pm.supporters(out)[pm.norm_seat("Hull East")], 600)     # briefs keep the counted
+
     def test_the_split_keeps_small_parts_hidden_and_unknown_marketable_blank(self):
         path = os.path.join(tempfile.mkdtemp(), "s.csv")
         pm.store({"Hull East": 400, "Leeds Central": 300, "Ynys Môn": 3}, "t", "2026-11-28", path,
                  {"Hull East": 397, "Leeds Central": 2, "Ynys Môn": 3})
         got = pm.split(path)
-        self.assertEqual(got[pm.norm_seat("Hull East")], (400, 397, 0))       # 3 not marketable: hidden
-        self.assertEqual(got[pm.norm_seat("Leeds Central")], (300, 0, 300))
-        self.assertEqual(got[pm.norm_seat("Ynys Mon")], (0, 0, 0))
+        self.assertEqual(got[pm.norm_seat("Hull East")], (400, 397, 0, False))       # 3 not marketable: hidden
+        self.assertEqual(got[pm.norm_seat("Leeds Central")], (300, 0, 300, False))
+        self.assertEqual(got[pm.norm_seat("Ynys Mon")], (0, 0, 0, False))
         self.assertEqual(pm.supporters(path)[pm.norm_seat("Hull East")], 400)
         pm.store({"Hull East": 400}, "t", "2026-11-28", path)
-        self.assertEqual(pm.split(path)[pm.norm_seat("Hull East")], (400, None, None))
+        self.assertEqual(pm.split(path)[pm.norm_seat("Hull East")], (400, None, None, False))
 
     def test_a_missing_export_is_a_plain_error_not_a_traceback(self):
         self.assertEqual(pm.main(["--import", "/no/such/export.csv"]), 1)

@@ -1873,6 +1873,17 @@ member briefs still rank by all supporters. The first run on the UK list
 moves the total by more than the guard allows, so it was run once by hand
 with `--force`.
 
+**Projected (23 November 2026).** Supporters with no usable postcode are
+still supporters, and many are marketable; we just do not know their seat
+(Chris: "Those with no postcode are marketable we just don't know where they
+are"). Each run also counts everyone in the UK file, and everyone in it who
+is marketable, postcode or not, and writes `supporters_projected` and
+`marketable_projected`: the counted seat figures scaled up to those totals,
+in proportion, rounded by largest remainder so the seats add up exactly. The
+map and its panels show the projected columns, marked as such; the member
+briefs and the change guard keep to the counted `supporters`. The DM gives
+both totals.
+
 **Privacy.** The export lands in a temporary folder outside the repo and is
 deleted in a `finally` block whatever happens. It is never archived. Only the
 postcode is read, the email only as an in-memory keyed hash, postcodes go to

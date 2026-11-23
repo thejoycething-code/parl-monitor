@@ -76,7 +76,7 @@ class IterableExportTests(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(asked, [("123", ("email", "geolocations")), ("456", ("email",))])
         self.assertEqual(marks, [["marketable.csv"]])
-        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, 100000, 50000))
+        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, 100000, 50000, False))
         self.assertIn("220,000 of them marketable", self.sent[0])
 
     def test_without_a_marketable_list_marketable_stays_unknown(self):
@@ -87,7 +87,7 @@ class IterableExportTests(unittest.TestCase):
                     out=self.out, log=lambda *_: None)
         self.assertEqual(rc, 0)
         self.assertEqual(len(asked), 1)
-        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, None, None))
+        self.assertEqual(pm.split(self.out)[pm.norm_seat("Hull East")], (150000, None, None, False))
 
     def test_a_big_drop_keeps_last_weeks_map(self):
         pm.store({"Hull East": 330000}, "old", "2026-11-21", self.out)
