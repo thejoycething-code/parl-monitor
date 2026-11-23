@@ -104,14 +104,13 @@ def cmd_fetch(args, client=None, log=print):
     return rc
 
 
+# No size line here (23 November 2026). The pack runs before tools/wrap_site.py
+# shares the pages' styles, scripts, menus and data, so its "deploy size" was
+# the unslimmed site: 2,022 MB and a [gap] "near the limit" on 23 November,
+# when what went up was 738 MB. The wrap's own size line, the last step before
+# the upload, is the only one.
 def cmd_pack(args, log=print):
     mph.pack(args.site, manifest_dir=args.manifests, photos_dir=args.photos, log=log)
-    try:
-        from tools.wrap_site import size_line
-    except ImportError:
-        sys.path.insert(0, os.path.join(ROOT, "tools"))
-        from wrap_site import size_line
-    log(size_line(args.site))
     return 0
 
 

@@ -366,6 +366,14 @@ def fix_member_links(site_dir):
 # files deployed that day, and the old 13,000-file warning fired on every wrap
 # while warning about nothing. The file count is still printed; the 1 GB of
 # source is the limit left, so the warning is 800 MB.
+#
+# MEASURED HERE ONLY (23 November 2026). tools/member_photos.py pack printed
+# this line too, before the slimming above, and called the site 2,022 MB "near
+# the limit" while 738 MB went up; it no longer does. The measure stays the
+# uncompressed source, the cautious reading: Vercel's limits page (updated
+# 16 September 2026) still says 1 GB of source for a CLI deploy on Pro without
+# saying compressed or not, though its changelog of 17 June 2026 says the
+# CLI-specific limits were removed, and the archive itself was 136 MB.
 SIZE_LIMIT = 10 ** 9
 WARN_BYTES = 800 * 10 ** 6
 _IGNORED = (".vercel", ".git", "node_modules", "__pycache__")
