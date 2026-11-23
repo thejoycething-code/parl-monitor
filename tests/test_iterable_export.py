@@ -135,5 +135,28 @@ class IterableExportTests(unittest.TestCase):
             self.assertNotIn(word, src)
 
 
+class JobTests(unittest.TestCase):
+    def test_the_job_reads_the_list_ids_from_the_runner_env(self):
+        """mini_run sources ~/runner/env without exporting it and runs the job
+        as a child (the 23 November 2026 run failed: ITERABLE_LIST_ID not set)."""
+        import subprocess
+        d = tempfile.mkdtemp()
+        for sub in ("jobs", "tools", "runner"):
+            os.makedirs(os.path.join(d, sub))
+        with open(os.path.join(ROOT, "jobs", "pressure-map.sh")) as fh:
+            job = fh.read()
+        with open(os.path.join(d, "jobs", "pressure-map.sh"), "w") as fh:
+            fh.write(job)
+        with open(os.path.join(d, "tools", "iterable_export.py"), "w") as fh:
+            fh.write("import os\nprint(os.environ.get('ITERABLE_LIST_ID'), os.environ.get('ITERABLE_MARKETABLE_LIST_ID'))\n")
+        with open(os.path.join(d, "runner", "env"), "w") as fh:
+            fh.write("# comment\nITERABLE_LIST_ID=11\nITERABLE_MARKETABLE_LIST_ID=22\n")
+        env = {k: v for k, v in os.environ.items() if not k.startswith("ITERABLE_")}
+        env["RUNNER"] = os.path.join(d, "runner")
+        run = lambda e: subprocess.run(["bash", "jobs/pressure-map.sh"], cwd=d, env=e, capture_output=True, text=True).stdout.strip()
+        self.assertEqual(run(env), "11 22")
+        self.assertEqual(run(dict(env, ITERABLE_LIST_ID="9")), "9 22")         # a set value wins
+
+
 if __name__ == "__main__":
     unittest.main()
