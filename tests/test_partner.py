@@ -264,7 +264,8 @@ class SiteTests(unittest.TestCase):
         self.assertLess(middleware.index("Response.redirect(url.toString(), 308)"), middleware.index("PARTNER_PASSPHRASE;"))
         # The calendar feed passes the gate only with the CALENDAR_KEY, before the password check (22 November 2026).
         self.assertIn('p === "/calendar.ics"', middleware)
-        self.assertIn('p.endsWith("/tracker/calendar.ics") && p.split("/").length <= 4', middleware)
+        self.assertIn('(p.endsWith("/tracker/calendar.ics") || p.endsWith("/tracker/feed.xml")) && p.split("/").length <= 4', middleware)
+        self.assertIn('if (p === "/calendar.ics" || trackerFeed)', middleware)
         self.assertIn("ckey.length >= 16", middleware)
         self.assertIn("await sameKey(", middleware)
         self.assertNotIn('url.searchParams.get("key") === ckey', middleware)
