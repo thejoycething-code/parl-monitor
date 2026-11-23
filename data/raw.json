@@ -4477,13 +4477,15 @@
       "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 270468916,
+      "bytes": 270506448,
       "feeds": [
         "bills",
         "br-chamber",
         "cl-rollcalls",
+        "consultation",
         "do-chamber",
         "es-rollcalls",
+        "hansard",
         "hu-felicitas",
         "ie-rollcalls",
         "members",
@@ -4501,11 +4503,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 45974,
-      "parts": 14,
+      "files": 45980,
+      "parts": 15,
       "published_by": "local",
-      "published_utc": "2026-11-23T07:12:17Z",
-      "sha256": "f8122b7fee1a2e79c13e13021698cfabb4f12ee9d22880c8793bf7a71a349b83"
+      "published_utc": "2026-11-23T07:24:23Z",
+      "sha256": "05ad50381f558c08f5472cc2769623954516b5476bf22ee4155ef60c274c66c2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
