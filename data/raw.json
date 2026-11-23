@@ -4477,7 +4477,7 @@
       "sha256": "e0e7f025868db050967ce3c5d251f9db615212eedbf3d4d5ffbaae03f03f07ef"
     },
     "2026-11-23": {
-      "bytes": 307275385,
+      "bytes": 308969287,
       "feeds": [
         "bills",
         "br-chamber",
@@ -4507,11 +4507,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 116184,
-      "parts": 8,
+      "files": 119467,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-11-23T19:25:08Z",
-      "sha256": "f0a1c46fd577cfa0334adef372be1cb78e111150e5cd03b0eb31b5f4b8908b18"
+      "published_utc": "2026-11-23T19:59:09Z",
+      "sha256": "047461aee119caee0b4b726d1920498cfe7a66f408c5987c365eab8c5305040b"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
