@@ -150,6 +150,9 @@ def render(person, chamber, today):
     if p.get("ads"):
         from src import on_record
         out += ["## Paid political ads", ""] + on_record.ad_lines(p["ads"]) + [""]
+    if p.get("ad_spend"):
+        from src import ad_spend
+        out += ["## Election ad spend", ""] + ad_spend.lines(p["ad_spend"]) + [""]
 
     com, grp = f.get("com") or [], f.get("grp") or []
     if com or grp:

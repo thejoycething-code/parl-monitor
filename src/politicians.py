@@ -544,6 +544,20 @@ def _ads_card(person):
             '{2} on our issues.</p>{3}</div>').format(a["ads"], e(_day(a["since"])), a["ours"], rows)
 
 
+def _ad_spend_card(person):
+    """Election ad spend on Google and YouTube by the member's own campaign committees (src/ad_spend.py)."""
+    s = person.get("ad_spend")
+    if not s:
+        return ""
+    rows = "".join('<div class="pp-q"><b>{0}</b>: {1}{2} <a href="{3}">Ads Transparency</a></div>'.format(
+        e(name), e(spend), ", latest week {0}".format(e(_day(last))) if last else "", e(url))
+        for name, spend, _rec, last, url in s["advertisers"])
+    return ('<div class="pp-panel pp-ads"><h3>Election ad spend</h3><p>{0} on Google and YouTube since 2018, {1} in '
+            'the last 90 days.</p>{2}<p class="pp-note">Google\'s political ads report, for the committees the FEC links '
+            'to the member. Spend as Google reports it, never converted.</p></div>').format(
+        e(s["total"]), e(s["recent"]), rows)
+
+
 def _attach_on_record(conn, chambers):
     """Each Westminster member's said-versus-voted records (src/on_record.py;
     22 November 2026, Chris: "Do A and B"). Only the chambers whose keys are
@@ -1233,7 +1247,7 @@ def profile_page(person, ch, vdb=None):
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
         _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch),
-        _on_record_card(person) + _ads_card(person))
+        _on_record_card(person) + _ads_card(person) + _ad_spend_card(person))
     if person.get("archive"):
         # A former member no vote page shows (src/country_politicians.py,
         # 19 November 2026): their record as the weekly wrote it.
