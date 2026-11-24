@@ -1,0 +1,101 @@
+"""src/ad_spend.py: members' election ad spend from Google's report (Chris, 24 November 2026)."""
+import datetime
+import io
+import json
+import os
+import sqlite3
+import sys
+import unittest
+import zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import ad_spend, db  # noqa: E402
+
+TODAY = datetime.date(2026, 11, 24)
+HEAD = ("Advertiser_ID,Advertiser_Name,Public_IDs_List,Regions,Elections,Total_Creatives,Spend_USD,Spend_EUR,"
+        "Spend_GBP\n")
+STATS = HEAD + ("AR1,CRUZ FOR SENATE,FEC ID C00492785,US,,40,250000,0,0\n"
+                "AR2,SARAH G. NORMAN,,US,,4,400,0,0\n"
+                "AR3,Some PAC,EIN ID 81-1; FEC ID C00999999,US,,2,200,0,0\n")
+WEEKLY = ("Advertiser_ID,Advertiser_Name,Election_Cycle,Week_Start_Date,Spend_USD,Spend_EUR,Spend_GBP\n"
+          "AR1,CRUZ FOR SENATE,,2024-10-27,90000,0,0\n"
+          "AR1,CRUZ FOR SENATE,,2026-10-04,300,0,0\n"
+          "AR1,CRUZ FOR SENATE,,2026-11-15,200,0,0\n"
+          "AR2,SARAH G. NORMAN,,2026-11-15,100,0,0\n")
+LEGISLATORS = [{"id": {"bioguide": "C001098", "fec": ["S2TX00312"]}},
+               {"id": {"bioguide": "X000001"}}]
+CCL = "S2TX00312|2024|2024|C00492785|S|P|1\nH0XX00001|2024|2024|C00111111|H|P|2\n"
+
+
+def bundle():
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("README.txt", "readme " * 50)
+        z.writestr(ad_spend.STATS, STATS)
+        z.writestr(ad_spend.WEEKLY, WEEKLY)
+    return buf.getvalue()
+
+
+class ZipTests(unittest.TestCase):
+    def test_two_files_read_by_range_from_the_tail_alone(self):
+        data = bundle()
+        entries = ad_spend.zip_directory(data[-400:])
+        self.assertEqual(set(entries), {"README.txt", ad_spend.STATS, ad_spend.WEEKLY})
+        first, last = ad_spend.entry_range(entries[ad_spend.STATS])
+        rows = ad_spend.read_csv(ad_spend.inflate(data[first:last + 1]))
+        self.assertEqual([r["Advertiser_ID"] for r in rows], ["AR1", "AR2", "AR3"])
+
+    def test_a_tail_without_the_directory_says_so(self):
+        with self.assertRaises(ValueError):
+            ad_spend.zip_directory(b"no zip here")
+
+
+class MatchTests(unittest.TestCase):
+    def test_only_fec_committees_linked_to_a_member_match(self):
+        links = ad_spend.us_links(LEGISLATORS, [CCL])
+        self.assertEqual(links, {"C00492785": "C001098"})
+        stats = ad_spend.read_csv(STATS.encode())
+        got = ad_spend.us_matches(stats, links)
+        self.assertEqual([(k, r["Advertiser_ID"], c) for k, r, c in got], [("C001098", "AR1", "C00492785")])
+
+    def test_recent_spend_counts_the_last_90_days(self):
+        weekly = ad_spend.read_csv(WEEKLY.encode())
+        got = ad_spend.recent_spend(weekly, {"AR1"}, TODAY)
+        self.assertEqual(got, {"AR1": ({"USD": 500}, "2026-11-15")})
+
+
+class StoreTests(unittest.TestCase):
+    def test_stored_and_summarised_for_a_profile(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        links = ad_spend.us_links(LEGISLATORS, [CCL])
+        matches = ad_spend.us_matches(ad_spend.read_csv(STATS.encode()), links)
+        recent = ad_spend.recent_spend(ad_spend.read_csv(WEEKLY.encode()), {"AR1"}, TODAY)
+        ad_spend.store(conn, "us", matches, recent, TODAY)
+        ad_spend.store(conn, "us", matches, recent, TODAY)          # idempotent
+        row = conn.execute("SELECT advertiser, how, spend, recent, url FROM ad_spend").fetchall()
+        self.assertEqual(len(row), 1)
+        self.assertEqual(json.loads(row[0][2]), {"USD": 250000})
+        self.assertEqual(row[0][1], "fec-committee C00492785")
+        self.assertIn("adstransparency.google.com/advertiser/AR1", row[0][4])
+        s = ad_spend.summary(conn, "us", "C001098")
+        self.assertEqual((s["total"], s["recent"]), ("$250,000", "$500"))
+        lines = ad_spend.lines(s)
+        self.assertIn("$250,000 in all since 2018, $500 in the last 90 days", lines[0])
+        self.assertTrue(lines[1].startswith("- CRUZ FOR SENATE: $250,000, latest week 2026-11-15"))
+        self.assertIsNone(ad_spend.summary(conn, "us", "X000001"))
+        self.assertNotIn("—", "\n".join(lines))
+
+    def test_the_profile_card(self):
+        from src import politicians
+        s = {"advertisers": [("CRUZ FOR SENATE", "$250,000", "$500", "2026-11-15", "https://x/AR1")],
+             "total": "$250,000", "recent": "$500"}
+        html = politicians._ad_spend_card({"ad_spend": s})
+        self.assertIn("Election ad spend", html)
+        self.assertIn("$250,000 on Google and YouTube since 2018, $500 in the last 90 days", html)
+        self.assertEqual(politicians._ad_spend_card({}), "")
+
+
+if __name__ == "__main__":
+    unittest.main()

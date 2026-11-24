@@ -64,6 +64,28 @@ ON_RECORD_CHECKS_SQL = """CREATE TABLE IF NOT EXISTS on_record_checks (
   PRIMARY KEY (word_ref, vote_ref)
 )"""
 
+# Members' election ad spend (src/ad_spend.py, tools/pull_ad_spend.py; 24
+# November 2026, Chris: "members' political ad spend"): Google's political
+# ads report, an advertiser linked to a member by the FEC's committees.
+AD_SPEND_SQL = """CREATE TABLE IF NOT EXISTS ad_spend (
+    cc           TEXT NOT NULL,          -- 'us'
+    member_key   TEXT NOT NULL,          -- the member's key in that country (bioguide)
+    source       TEXT NOT NULL,          -- 'google'
+    advertiser_id TEXT NOT NULL,         -- 'AR17536331266041839617'
+    advertiser   TEXT,                   -- the advertiser's name as Google prints it
+    how          TEXT,                   -- 'fec-committee C00694323': why it is the member's
+    regions      TEXT,
+    creatives    INTEGER,
+    spend        TEXT,                   -- JSON {"USD": 4100}: total since Google began (2018)
+    recent       TEXT,                   -- JSON {"USD": 300}: the last RECENT_DAYS of weeks
+    last_week    TEXT,                   -- the latest week with spend
+    url          TEXT,
+    first_seen   TEXT,
+    last_seen    TEXT,
+    PRIMARY KEY (cc, member_key, source, advertiser_id)
+)"""
+
+
 MP_ADS_SQL = """CREATE TABLE IF NOT EXISTS mp_ads (
   -- A member's own paid political or issue ad on Facebook or Instagram, from
   -- Meta's Ad Library API (tools/mp_ads.py; 22 November 2026, Chris: "Add in
@@ -2404,7 +2426,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, AD_SPEND_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3180,6 +3202,7 @@ TABLES = (
     "social_scan",
     "on_record_checks",
     "mp_ads",
+    "ad_spend",               # members' election ad spend, Google's report (src/ad_spend.py, 24 November 2026)
     "mp_ad_pages",
     "target_asks",
     "target_snapshots",
