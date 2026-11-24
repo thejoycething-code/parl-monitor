@@ -28,6 +28,13 @@ keyed on the candidate IDs congress-legislators lists for each member).
 Elsewhere (not yet built) the only link would be the name, and a page that
 shows one would say so.
 
+FEC MEDIA SPEND (source "fec", 24 November 2026). Google is one platform;
+the FEC holds what a member's own campaign spent on advertising of every kind
+(television, radio, mail, digital): the by-purpose totals of each principal or
+authorised committee's disbursements (Schedule B), category ADVERTISING, per
+two-year cycle, from the FEC's API with the repo's api.data.gov key (sent as a
+header, never in a URL). One row per member, committee and cycle.
+
 Stored in ad_spend, one row per member and advertiser. Spend is the
 advertiser's own total as Google reports it, in each currency it paid in,
 never converted. Read-only on the network beyond those files; no AI, no key.
@@ -129,6 +136,104 @@ def us_links(legislators, ccl_texts):
             f = line.split("|")
             if len(f) >= 4 and f[0] in cand and re.match(r"C\d{8}$", f[3]):
                 out[f[3]] = cand[f[0]]
+    return out
+
+
+CAMPAIGN_DESIGNATIONS = ("P", "A")     # principal and authorised committees; never joint fundraising or leadership PACs
+FEC_BY_PURPOSE = "https://api.open.fec.gov/v1/schedules/schedule_b/by_purpose/?committee_id={0}&cycle={1}&per_page=20"
+FEC_COMMITTEE_URL = "https://www.fec.gov/data/committee/{0}/?cycle={1}&tab=spending"
+FEC = "fec"
+
+
+def us_campaign_committees(legislators, ccl_texts):
+    """{committee id: bioguide} for members' principal and authorised campaign committees only."""
+    cand = {}
+    for m in legislators or []:
+        bio = (m.get("id") or {}).get("bioguide")
+        for f in (m.get("id") or {}).get("fec") or []:
+            if bio:
+                cand[f] = bio
+    out = {}
+    for text in ccl_texts:
+        for line in text.splitlines():
+            f = line.split("|")
+            if (len(f) >= 6 and f[0] in cand and re.match(r"C\d{8}$", f[3])
+                    and f[5] in CAMPAIGN_DESIGNATIONS):
+                out[f[3]] = cand[f[0]]
+    return out
+
+
+def advertising_of(by_purpose):
+    """(total, count) of the ADVERTISING row in an FEC by_purpose reply, or (0, 0)."""
+    for r in (by_purpose or {}).get("results") or []:
+        if (r.get("purpose") or "").upper() == "ADVERTISING":
+            return int(round(float(r.get("total") or 0))), int(r.get("count") or 0)
+    return 0, 0
+
+
+def store_fec(conn, cc, key, committee, cycle, total, count, today):
+    """One member's committee and cycle: advertising disbursements in USD. Upserted, never deleted."""
+    ensure(conn)
+    t = today.isoformat() if hasattr(today, "isoformat") else str(today)
+    conn.execute(
+        "INSERT INTO ad_spend (cc, member_key, source, advertiser_id, advertiser, how, regions, creatives, spend, "
+        "recent, last_week, url, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
+        "ON CONFLICT(cc, member_key, source, advertiser_id) DO UPDATE SET creatives=excluded.creatives, "
+        "spend=excluded.spend, last_seen=excluded.last_seen",
+        (cc, key, FEC, "{0}/{1}".format(committee, cycle), "{0} ({1} cycle)".format(committee, cycle),
+         "fec-committee " + committee, None, count, json.dumps({"USD": total} if total else {}), "{}", None,
+         FEC_COMMITTEE_URL.format(committee, cycle), t, t))
+
+
+def fec_due(conn, committees, cycles, today, every_days=28, limit=200):
+    """[(committee, cycle)] to read this run: never read first, then the current cycle's oldest beyond
+    `every_days`; a closed cycle is read once. At most `limit` (api.data.gov allows 1,000 an hour)."""
+    ensure(conn)
+    t = today.isoformat() if hasattr(today, "isoformat") else str(today)
+    seen = {r[0]: r[1] for r in conn.execute("SELECT advertiser_id, last_seen FROM ad_spend WHERE source = ?", (FEC,))}
+    stale = (today - datetime.timedelta(days=every_days)).isoformat()
+    current = max(cycles) if cycles else None
+    fresh, old = [], []
+    for cid in sorted(committees):
+        for cyc in cycles:
+            last = seen.get("{0}/{1}".format(cid, cyc))
+            if last is None:
+                fresh.append((cid, cyc))
+            elif cyc == current and last < stale and last != t:
+                old.append((last, cid, cyc))
+    return (fresh + [(c, y) for _l, c, y in sorted(old)])[:limit]
+
+
+def fec_summary(conn, cc, key):
+    """{"cycles": [(cycle, "$n", [(committee, url)])], "total": "$n"} or None."""
+    try:
+        rows = conn.execute("SELECT advertiser_id, spend, url FROM ad_spend WHERE cc = ? AND member_key = ? AND "
+                            "source = ? ORDER BY advertiser_id", (cc, str(key), FEC)).fetchall()
+    except Exception:                                       # noqa: BLE001
+        return None
+    by, total = {}, 0
+    for aid, spend, url in rows:
+        n = json.loads(spend or "{}").get("USD", 0)
+        if not n:
+            continue
+        cid, cyc = aid.split("/", 1)
+        b = by.setdefault(cyc, [0, []])
+        b[0] += n
+        b[1].append((cid, url))
+        total += n
+    if not by:
+        return None
+    return {"cycles": [(c, _money({"USD": by[c][0]}), by[c][1]) for c in sorted(by, reverse=True)],
+            "total": _money({"USD": total})}
+
+
+def fec_lines(s):
+    if not s:
+        return []
+    out = ["- Campaign advertising (FEC): {0} across {1} cycle(s), the member's own campaign committees' "
+           "disbursements filed as advertising (every medium).".format(s["total"], len(s["cycles"]))]
+    for cyc, money, cmtes in s["cycles"]:
+        out.append("- {0} cycle: {1} ({2})".format(cyc, money, ", ".join("[{0}]({1})".format(c, u) for c, u in cmtes)))
     return out
 
 

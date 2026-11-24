@@ -558,6 +558,19 @@ def _ad_spend_card(person):
         e(s["total"]), e(s["recent"]), rows)
 
 
+def _fec_media_card(person):
+    """Campaign advertising from the member's own committees' FEC filings (src/ad_spend.py)."""
+    s = person.get("fec_media")
+    if not s:
+        return ""
+    rows = "".join('<div class="pp-q"><b>{0} cycle</b>: {1} ({2})</div>'.format(
+        e(cyc), e(money), ", ".join('<a href="{0}">{1}</a>'.format(e(u), e(c)) for c, u in cmtes))
+        for cyc, money, cmtes in s["cycles"])
+    return ('<div class="pp-panel pp-ads"><h3>Campaign advertising</h3><p>{0} spent on advertising by the member\'s '
+            'own campaign committees.</p>{1}<p class="pp-note">FEC filings: disbursements filed as advertising, '
+            'every medium (television, radio, mail, digital).</p></div>').format(e(s["total"]), rows)
+
+
 def _attach_on_record(conn, chambers):
     """Each Westminster member's said-versus-voted records (src/on_record.py;
     22 November 2026, Chris: "Do A and B"). Only the chambers whose keys are
@@ -1247,7 +1260,7 @@ def profile_page(person, ch, vdb=None):
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
         _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch),
-        _on_record_card(person) + _ads_card(person) + _ad_spend_card(person))
+        _on_record_card(person) + _ads_card(person) + _ad_spend_card(person) + _fec_media_card(person))
     if person.get("archive"):
         # A former member no vote page shows (src/country_politicians.py,
         # 19 November 2026): their record as the weekly wrote it.
