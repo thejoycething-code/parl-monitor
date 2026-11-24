@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-11-24",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": null,
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 1,
+   "run_at": "2026-11-24T06:44Z",
+   "verdict": "blocked"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-11-21",
    "divisions_stored": 0,
    "formats": {},
@@ -92,18 +104,18 @@
    "ahead": 0,
    "details_read": 0,
    "meetings": 0,
-   "status": "robots.txt refuses",
+   "status": "not read",
    "url": "https://www.hcdn.gob.ar/comisiones/agenda/",
    "with_subject": 0
   },
   "candidates": [],
-  "date": "2026-11-21",
+  "date": "2026-11-24",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
   "formats": {},
   "gaps": [
-   "committee agenda: robots.txt refuses us; not asked"
+   "committee agenda not read (HTTP 403); the step stops for this run, never retried"
   ],
   "home_status": null,
   "host": "www.hcdn.gob.ar",
@@ -114,22 +126,20 @@
   "newest_date": null,
   "positions_stored": 0,
   "reader": "built blind on 21 October 2026 from hand-written fixtures; unmeasured until a run stores an acta",
-  "requests": 0,
+  "requests": 1,
   "robots": {
    "www.hcdn.gob.ar": {
     "asked": [
      {
-      "allowed": false,
+      "allowed": true,
       "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
      }
     ],
     "crawl_delay": null,
-    "disallows_for_us": [
-     "unreachable: robots.txt for www.hcdn.gob.ar unreachable (The read operation timed out); host skipped until it answers"
-    ]
+    "disallows_for_us": []
    }
   },
-  "run_at": "2026-11-21T18:45Z",
+  "run_at": "2026-11-24T06:44Z",
   "verdict": "blocked"
  }
 }

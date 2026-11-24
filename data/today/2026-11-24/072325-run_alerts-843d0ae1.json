@@ -1,0 +1,6 @@
+{
+ "at": "2026-11-24T07:23:25+00:00",
+ "source": "run_alerts",
+ "text": "Same-day alerts, Tuesday 24 November (filter matches, not yet reviewed)\n\n*Stages in the next 7 days*\n- Courts and Tribunals Bill: Report stage (Lords) on Tuesday 1 December. https://bills.parliament.uk/bills/4083\n\nCould not check: SIs 'Crime and Policing': HTTP Error 503: Service Unavailable; SIs \"Children's Wellbeing and Schools\": HTTP Error 503: Service Unavailable; SIs 'Border Security, Asylum and Immigration': HTTP Error 503: Service Unavailable",
+ "job": "alerts"
+}

@@ -1,12 +1,12 @@
 # Argentina: member profiles
 
-Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 112 with a record on our ground (a profile each); 8 vote(s) on our ground in the store.
+Store read 24 November 2026. 379 member(s) listed (sitting, or with a record), 112 with a record on our ground (a profile each); 8 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
-| [ABAD, MAXIMILIANO](abad-maximiliano-sen-546.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | BUENOS AIRES | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
-| [ABDALA, BARTOLOMÉ ESTEBAN](abdala-bartolome-esteban-sen-564.md) | LA LIBERTAD AVANZA | Senado | SAN LUIS | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [ABAD, MAXIMILIANO](abad-maximiliano-sen-546.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | BUENOS AIRES | serving since at least 10 December 2023 | 6 |  |  | 2 area(s) (1 speech) |
+| [ABDALA, BARTOLOMÉ ESTEBAN](abdala-bartolome-esteban-sen-564.md) | LA LIBERTAD AVANZA | Senado | SAN LUIS | serving since at least 10 December 2023 | 6 |  |  | 3 area(s) (2 speech) |
 | AGUERO, GUILLERMO CESAR | UCR - UNIN CVICA RADICAL | Cámara de Diputados | CHACO | serving since at least 10 December 2025 |  |  |  |  |
 | AGUIRRE, HILDA | UNIN POR LA PATRIA | Cámara de Diputados | LA RIOJA | serving since at least 10 December 2023 |  |  |  |  |
 | AJMECHET, SABRINA | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
@@ -14,24 +14,24 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | ALMEIDA, ROMINA MARÍA | LA LIBERTAD AVANZA | Senado | ENTRE RÍOS | serving since at least 10 December 2025 |  |  |  |  |
 | ALMENA, CARLOS ALBERTO | LA LIBERTAD AVANZA | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2025 |  |  |  |  |
 | ALMIRON, LISANDRO | LA LIBERTAD AVANZA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2023 |  |  |  |  |
-| [ALVAREZ RIVERO, CARMEN](alvarez-rivero-carmen-sen-522.md) | LA LIBERTAD AVANZA | Senado | CÓRDOBA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [ALVAREZ RIVERO, CARMEN](alvarez-rivero-carmen-sen-522.md) | LA LIBERTAD AVANZA | Senado | CÓRDOBA | serving since at least 10 December 2021 | 8 |  |  | 5 area(s) (4 speech) |
 | ALVAREZ, CLAUDIO | ARGENTINA FEDERAL | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2023 |  |  |  |  |
 | ANDINO, CRISTIAN | UNIN POR LA PATRIA | Cámara de Diputados | SAN JUAN | serving since at least 10 December 2025 |  |  |  |  |
-| [ANDRADA, GUILLERMO EDUARDO](andrada-guillermo-eduardo-sen-519.md) | CONVICCIÓN FEDERAL | Senado | CATAMARCA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [ANDRADA, GUILLERMO EDUARDO](andrada-guillermo-eduardo-sen-519.md) | CONVICCIÓN FEDERAL | Senado | CATAMARCA | serving since at least 10 December 2021 | 8 |  |  | 3 area(s) (2 speech) |
 | ANDRADE, JAVIER | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | ANDREUSSI, BARBARA | LA LIBERTAD AVANZA | Cámara de Diputados | JUJUY | serving since at least 10 December 2025 |  |  |  |  |
 | ANSALONI, PABLO | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | ARABIA, DAMIAN | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | ARAUJO HERNANDEZ, JORGE NERI | UNIN POR LA PATRIA | Cámara de Diputados | TIERRA DEL FUEGO | serving since at least 10 December 2023 |  |  |  |  |
-| [ARCE, CARLOS OMAR](arce-carlos-omar-sen-558.md) | MOVIMIENTO POR MISIONES | Senado | MISIONES | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [ARCE, CARLOS OMAR](arce-carlos-omar-sen-558.md) | MOVIMIENTO POR MISIONES | Senado | MISIONES | serving since at least 10 December 2023 | 6 |  |  | 2 area(s) (1 speech) |
 | ARDOHAIN, MARTIN | PRO | Cámara de Diputados | LA PAMPA | serving since at least 10 December 2023 |  |  |  |  |
 | [ARRASCAETA, IVANNA MARCELA](arrascaeta-ivanna-marcela-sen-565.md) | LA LIBERTAD AVANZA | Senado | SAN LUIS | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
 | ARRIETA, LOURDES MICAELA | PROVINCIAS UNIDAS | Cámara de Diputados | MENDOZA | serving since at least 10 December 2023 |  |  |  |  |
 | ARRUA, ALBERTO | ARGENTINA FEDERAL | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 |  |  |  |  |
-| [ATAUCHE, EZEQUIEL](atauche-ezequiel-sen-552.md) | LA LIBERTAD AVANZA | Senado | JUJUY | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [ATAUCHE, EZEQUIEL](atauche-ezequiel-sen-552.md) | LA LIBERTAD AVANZA | Senado | JUJUY | serving since at least 10 December 2023 | 6 |  |  | 2 area(s) (1 speech) |
 | AVEIRO, MARTIN | UNIN POR LA PATRIA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2023 |  |  |  |  |
 | AVICO, BELEN | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2023 |  |  |  |  |
-| [AVILA, BEATRIZ LUISA](avila-beatriz-luisa-sen-541.md) | INDEPENDENCIA | Senado | TUCUMÁN | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [AVILA, BEATRIZ LUISA](avila-beatriz-luisa-sen-541.md) | INDEPENDENCIA | Senado | TUCUMÁN | serving since at least 10 December 2021 | 8 |  |  | 2 area(s) (1 speech) |
 | AVILA, FERNANDA | ELIJO CATAMARCA | Cámara de Diputados | CATAMARCA | serving since at least 10 December 2023 |  |  |  |  |
 | AVILA, JORGE ANTONIO | PROVINCIAS UNIDAS | Cámara de Diputados | CHUBUT | serving since at least 10 December 2023 |  |  |  |  |
 | BAHL, ADÁN HUMBERTO | JUSTICIALISTA | Senado | ENTRE RÍOS | serving since at least 10 December 2025 |  |  |  |  |
@@ -42,11 +42,11 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | [BASUALDO, CAROLINA](basualdo-carolina-dip-hcdn3209.md) | PROVINCIAS UNIDAS | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 |  | 2 |  |  |
 | [BASUALDO, ROBERTO GUSTAVO](basualdo-roberto-gustavo-sen-362.md) | PRODUCCIÓN Y TRABAJO | Senado | SAN JUAN |  | 2 |  |  |  |
 | BECERRA, MONICA | LA LIBERTAD AVANZA | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2025 |  |  |  |  |
-| [BEDIA, VILMA FACUNDA](bedia-vilma-facunda-sen-553.md) | LA LIBERTAD AVANZA | Senado | JUJUY | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [BEDIA, VILMA FACUNDA](bedia-vilma-facunda-sen-553.md) | LA LIBERTAD AVANZA | Senado | JUJUY | serving since at least 10 December 2023 | 6 |  |  | 3 area(s) (2 speech) |
 | BENEDIT, BELTRAN | LA LIBERTAD AVANZA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2023 |  |  |  |  |
-| BENEGAS LYNCH, BERTIE | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
-| BENEGAS LYNCH, JOAQUÍN ALBERTO | LA LIBERTAD AVANZA | Senado | ENTRE RÍOS | serving since at least 10 December 2025 |  |  |  |  |
-| [BENSUSÁN, DANIEL PABLO](bensusan-daniel-pablo-sen-532.md) | JUSTICIALISTA | Senado | LA PAMPA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| BENEGAS LYNCH, ALBERTO | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES |  |  |  |  |  |
+| BENEGAS LYNCH, JOAQUÍN ALBERTO | LA LIBERTAD AVANZA | Senado | ENTRE RÍOS | serving since at least 10 December 2025 |  |  |  | 1 area(s) (1 speech) |
+| [BENSUSÁN, DANIEL PABLO](bensusan-daniel-pablo-sen-532.md) | JUSTICIALISTA | Senado | LA PAMPA | serving since at least 10 December 2021 | 8 |  |  | 3 area(s) (2 speech) |
 | BIANCHETTI, EMMANUEL | PRO | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 |  |  |  |  |
 | BIELLA, BERNARDO | ARGENTINA FEDERAL | Cámara de Diputados | SALTA | serving since at least 10 December 2025 |  |  |  |  |
 | [BLANCO, PABLO DANIEL](blanco-pablo-daniel-sen-511.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | TIERRA DEL FUEGO, ANTÁRTIDA E ISLAS DEL ATLÁNTICO SUR |  | 8 |  |  | 1 area(s) |
@@ -59,13 +59,13 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | BRGGE, JUAN FERNANDO | PROVINCIAS UNIDAS | Cámara de Diputados | CORDOBA | serving since at least 10 December 2023 |  |  |  |  |
 | BRIZUELA, ADRIAN | LA LIBERTAD AVANZA | Cámara de Diputados | CATAMARCA | serving since at least 10 December 2025 |  |  |  |  |
 | BRUNO, ELIANA | LA LIBERTAD AVANZA | Cámara de Diputados | SALTA | serving since at least 10 December 2023 |  |  |  |  |
-| BULLRICH, PATRICIA | LA LIBERTAD AVANZA | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
+| BULLRICH, PATRICIA | LA LIBERTAD AVANZA | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  | 5 area(s) (5 speech) |
 | CAFIERO, SANTIAGO | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | CAMPERO, MARIANO | LA LIBERTAD AVANZA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2023 |  |  |  |  |
 | CAMPITELLI, CELIA | UNIN POR LA PATRIA | Cámara de Diputados | SANTIAGO DEL ESTERO | serving since at least 10 December 2023 |  |  |  |  |
 | CAMPO, JULIETA MARISOL | UNIN POR LA PATRIA | Cámara de Diputados | CHACO | serving since at least 10 December 2025 |  |  |  |  |
 | CAMPORA, LUCIA | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| CAPITANICH, JORGE MILTON | JUSTICIALISTA | Senado | CHACO | serving since at least 10 December 2025 |  |  |  |  |
+| CAPITANICH, JORGE MILTON | JUSTICIALISTA | Senado | CHACO | serving since at least 10 December 2025 |  |  |  | 5 area(s) (5 speech) |
 | [CAPOZZI, SERGIO EDUARDO](capozzi-sergio-eduardo-dip-hcdn3080.md) | PROVINCIAS UNIDAS | Cámara de Diputados | RIO NEGRO | serving since at least 10 December 2023 |  | 1 |  |  |
 | [CARAMBIA, JOSÉ MARÍA](carambia-jose-maria-sen-567.md) | MOVERE SANTA CRUZ | Senado | SANTA CRUZ | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
 | CARIGNANO, FLORENCIA | UNIN POR LA PATRIA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 |  |  |  |  |
@@ -83,23 +83,23 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | COLETTA, MARIELA | PROVINCIAS UNIDAS | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | [CORA, STEFANIA](cora-stefania-sen-577.md) | UNIDAD CIUDADANA | Senado | ENTRE RÍOS |  | 1 |  |  |  |
 | [CORNEJO, ALFREDO VICTOR](cornejo-alfredo-victor-sen-533.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | MENDOZA |  | 2 |  |  |  |
-| [CORPACCI, LUCÍA BENIGNA](corpacci-lucia-benigna-sen-398.md) | JUSTICIALISTA | Senado | CATAMARCA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [CORPACCI, LUCÍA BENIGNA](corpacci-lucia-benigna-sen-398.md) | JUSTICIALISTA | Senado | CATAMARCA | serving since at least 10 December 2021 | 8 |  |  | 5 area(s) (4 speech) |
 | CORREA LLANO, FACUNDO | LA LIBERTAD AVANZA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2023 |  |  |  |  |
 | CORROZA, JULIETA | LA NEUQUINIDAD | Senado | NEUQUÉN | serving since at least 10 December 2025 |  |  |  |  |
 | [COSTA, EDUARDO RAÚL](costa-eduardo-raul-sen-490.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | SANTA CRUZ |  | 2 |  |  |  |
 | COTO, AGUSTÍN PEDRO | LA LIBERTAD AVANZA | Senado | TIERRA DEL FUEGO, ANTÁRTIDA E ISLAS DEL ATLÁNTICO SUR | serving since at least 10 December 2025 |  |  |  |  |
 | [CREXELL, CARMEN LUCILA](crexell-carmen-lucila-sen-440.md) | MOVIMIENTO NEUQUINO | Senado | NEUQUÉN |  | 8 |  |  | 1 area(s) |
-| [CRISTINA, ANDREA MARCELA](cristina-andrea-marcela-sen-570.md) | FRENTE PRO | Senado | CHUBUT | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [CRISTINA, ANDREA MARCELA](cristina-andrea-marcela-sen-570.md) | FRENTE PRO | Senado | CHUBUT | serving since at least 10 December 2023 | 6 |  |  | 4 area(s) (3 speech) |
 | DAIVES, RICARDO | UNIN POR LA PATRIA | Cámara de Diputados | SANTIAGO DEL ESTERO | serving since at least 10 December 2023 |  |  |  |  |
 | DE ANDREIS, FERNANDO | PRO | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [DE ANGELI, ALFREDO LUIS](de-angeli-alfredo-luis-sen-438.md) | FRENTE PRO | Senado | ENTRE RÍOS |  | 8 |  |  | 1 area(s) |
 | DE LA ROSA, MARIA GRACIELA | UNIN POR LA PATRIA | Cámara de Diputados | FORMOSA | serving since at least 10 December 2025 |  |  |  |  |
 | DE LA SOTA, NATALIA | DEFENDAMOS CRDOBA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 |  |  |  |  |
-| [DE PEDRO, EDUARDO ENRIQUE](de-pedro-eduardo-enrique-sen-545.md) | JUSTICIALISTA | Senado | BUENOS AIRES | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [DE PEDRO, EDUARDO ENRIQUE](de-pedro-eduardo-enrique-sen-545.md) | JUSTICIALISTA | Senado | BUENOS AIRES | serving since at least 10 December 2023 | 6 |  |  | 2 area(s) (1 speech) |
 | DE SENSI, MARIA FLORENCIA | PRO | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | DEL CAO, NICOLAS | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | DEL PLA, ROMINA | PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [DI TULLIO, JULIANA](di-tullio-juliana-sen-517.md) | JUSTICIALISTA | Senado | BUENOS AIRES | serving since at least 10 December 2023 | 8 |  |  | 1 area(s) |
+| [DI TULLIO, JULIANA](di-tullio-juliana-sen-517.md) | JUSTICIALISTA | Senado | BUENOS AIRES | serving since at least 10 December 2023 | 8 |  |  | 2 area(s) (1 speech) |
 | DIAZ, FERNANDA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | DIEZ, ROMINA | LA LIBERTAD AVANZA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 |  |  |  |  |
 | DOLCE, SERGIO | UNIN POR LA PATRIA | Cámara de Diputados | CHACO | serving since at least 10 December 2025 |  |  |  |  |
@@ -114,7 +114,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | FARIAS, PABLO | PROVINCIAS UNIDAS | Cámara de Diputados | SANTA FE | serving since at least 10 December 2025 |  |  |  |  |
 | FELIX, EMIR | UNIN POR LA PATRIA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 |  |  |  |  |
 | FERNANDEZ MOLERO, DAIANA | PRO | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
-| [FERNÁNDEZ SAGASTI, ANABEL](fernandez-sagasti-anabel-sen-468.md) | JUSTICIALISTA | Senado | MENDOZA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [FERNÁNDEZ SAGASTI, ANABEL](fernandez-sagasti-anabel-sen-468.md) | JUSTICIALISTA | Senado | MENDOZA | serving since at least 10 December 2021 | 8 |  |  | 7 area(s) (6 speech) |
 | FERNANDEZ, ELIA MARINA | INDEPENDENCIA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2023 |  |  |  |  |
 | FERNANDEZ, JORGE | PRIMERO SAN LUIS | Cámara de Diputados | SAN LUIS | serving since at least 10 December 2025 |  |  |  |  |
 | FERRAN, ABELARDO | UNIN POR LA PATRIA | Cámara de Diputados | LA PAMPA | serving since at least 10 December 2025 |  |  |  |  |
@@ -141,13 +141,13 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | GARRIDO, JOSE LUIS | POR SANTA CRUZ | Cámara de Diputados | SANTA CRUZ | serving since at least 10 December 2023 |  |  |  |  |
 | [GIACOPPO, SILVIA DEL ROSARIO](giacoppo-silvia-del-rosario-sen-473.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | JUJUY |  | 2 |  |  |  |
 | GIAMPIERI, ANTONELA | PRO | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [GIMÉNEZ NAVARRO, MARÍA CELESTE](gimenez-navarro-maria-celeste-sen-562.md) | JUSTICIALISTA | Senado | SAN JUAN | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [GIMÉNEZ NAVARRO, MARÍA CELESTE](gimenez-navarro-maria-celeste-sen-562.md) | JUSTICIALISTA | Senado | SAN JUAN | serving since at least 10 December 2023 | 6 |  |  | 7 area(s) (6 speech) |
 | [GIMÉNEZ, NORA DEL VALLE](gimenez-nora-del-valle-sen-507.md) | UNIDAD CIUDADANA | Senado | SALTA |  | 8 |  |  | 1 area(s) |
 | GIORDANO, JUAN CARLOS | IZQUIERDA SOCIALISTA - FRENTE DE IZQUIERDA UNIDAD | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | GIUDICI, SILVANA | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | GIULIANO, DIEGO A. | UNIN POR LA PATRIA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 |  |  |  |  |
 | GLINSKI, JOSE | UNIN POR LA PATRIA | Cámara de Diputados | CHUBUT | serving since at least 10 December 2023 |  |  |  |  |
-| GODOY, JUAN CRUZ | LA LIBERTAD AVANZA | Senado | CHACO | serving since at least 10 December 2025 |  |  |  |  |
+| GODOY, JUAN CRUZ | LA LIBERTAD AVANZA | Senado | CHACO | serving since at least 10 December 2025 |  |  |  | 2 area(s) (2 speech) |
 | [GOERLING LARA, ENRIQUE MARTÍN](goerling-lara-enrique-martin-sen-560.md) | FRENTE PRO | Senado | MISIONES | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
 | GOITIA, ROSARIO | LA LIBERTAD AVANZA | Cámara de Diputados | CHACO | serving since at least 10 December 2025 |  |  |  |  |
 | GOMEZ, JOSE | UNIN POR LA PATRIA | Cámara de Diputados | SANTIAGO DEL ESTERO | serving since at least 10 December 2023 |  |  |  |  |
@@ -158,13 +158,13 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | GONZALEZ, DIOGENES IGNACIO | UCR - UNIN CVICA RADICAL | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2025 |  |  |  |  |
 | GONZALEZ, GERARDO GUSTAVO | ARGENTINA FEDERAL | Cámara de Diputados | FORMOSA | serving since at least 10 December 2023 |  |  |  |  |
 | [GONZÁLEZ, GLADYS ESTHER](gonzalez-gladys-esther-sen-494.md) | FRENTE PRO | Senado | BUENOS AIRES |  | 2 |  |  |  |
-| [GONZÁLEZ, MARÍA TERESA MARGARITA](gonzalez-maria-teresa-margarita-sen-477.md) | JUSTICIALISTA | Senado | FORMOSA | serving since at least 10 December 2023 | 8 |  |  | 1 area(s) |
+| [GONZÁLEZ, MARÍA TERESA MARGARITA](gonzalez-maria-teresa-margarita-sen-477.md) | JUSTICIALISTA | Senado | FORMOSA | serving since at least 10 December 2023 | 8 |  |  | 8 area(s) (7 speech) |
 | GRABOIS, JUAN | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | GRUBER, MAURA | LA LIBERTAD AVANZA | Cámara de Diputados | MISIONES | serving since at least 10 December 2025 |  |  |  |  |
 | [GUERRA, RICARDO ANTONIO](guerra-ricardo-antonio-sen-515.md) | FRENTE NACIONAL Y POPULAR | Senado | LA RIOJA |  | 2 |  |  |  |
 | GUTIERREZ, CARLOS | PROVINCIAS UNIDAS | Cámara de Diputados | CORDOBA | serving since at least 10 December 2023 |  |  |  |  |
 | GUTIERREZ, RAMIRO | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
-| GUZMÁN CORAITA, GONZALO | LA LIBERTAD AVANZA | Senado | SALTA | serving since at least 10 December 2025 |  |  |  |  |
+| GUZMÁN CORAITA, GONZALO | LA LIBERTAD AVANZA | Senado | SALTA | serving since at least 10 December 2025 |  |  |  | 5 area(s) (5 speech) |
 | GUZMAN, JAIRO | LA LIBERTAD AVANZA | Cámara de Diputados | SANTA CRUZ | serving since at least 10 December 2025 |  |  |  |  |
 | HADAD, RAUL | UNIN POR LA PATRIA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2025 |  |  |  |  |
 | HAGMAN, ITAI | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
@@ -178,12 +178,12 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | [IANNI, ANA MARÍA](ianni-ana-maria-sen-492.md) | UNIDAD CIUDADANA | Senado | SANTA CRUZ |  | 2 |  |  |  |
 | IBAEZ, MARIA CECILIA | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2023 |  |  |  |  |
 | JAIME QUIROGA, CARLOS GUSTAVO | PRODUCCION Y TRABAJO | Cámara de Diputados | SAN JUAN | serving since at least 10 December 2025 |  |  |  |  |
-| [JUEZ, LUIS ALFREDO](juez-luis-alfredo-sen-400.md) | LA LIBERTAD AVANZA | Senado | CÓRDOBA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [JUEZ, LUIS ALFREDO](juez-luis-alfredo-sen-400.md) | LA LIBERTAD AVANZA | Senado | CÓRDOBA | serving since at least 10 December 2021 | 8 |  |  | 4 area(s) (3 speech) |
 | JULIANO, PABLO | PROVINCIAS UNIDAS | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
-| [JURI, MARIANA](juri-mariana-sen-534.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | MENDOZA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
-| [KIRCHNER, ALICIA MARGARITA ANTONIA](kirchner-alicia-margarita-antonia-sen-366.md) | JUSTICIALISTA | Senado | SANTA CRUZ | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [JURI, MARIANA](juri-mariana-sen-534.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | MENDOZA | serving since at least 10 December 2021 | 8 |  |  | 3 area(s) (2 speech) |
+| [KIRCHNER, ALICIA MARGARITA ANTONIA](kirchner-alicia-margarita-antonia-sen-366.md) | JUSTICIALISTA | Senado | SANTA CRUZ | serving since at least 10 December 2023 | 6 |  |  | 3 area(s) (2 speech) |
 | KIRCHNER, MAXIMO CARLOS | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
-| [KRONEBERGER, DANIEL RICARDO](kroneberger-daniel-ricardo-sen-530.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | LA PAMPA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [KRONEBERGER, DANIEL RICARDO](kroneberger-daniel-ricardo-sen-530.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | LA PAMPA | serving since at least 10 December 2021 | 8 |  |  | 2 area(s) (1 speech) |
 | [KUEIDER, EDGARDO DARÍO](kueider-edgardo-dario-sen-502.md) | UNIDAD FEDERAL | Senado | ENTRE RÍOS |  | 7 |  |  | 1 area(s) |
 | LANESAN SANCHO, MOIRA | UNIN POR LA PATRIA | Cámara de Diputados | SANTA CRUZ | serving since at least 10 December 2025 |  |  |  |  |
 | LAUMANN, ANDRES ARIEL | LA LIBERTAD AVANZA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2025 |  |  |  |  |
@@ -192,18 +192,18 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | LEIVA, ALDO | UNIN POR LA PATRIA | Cámara de Diputados | CHACO | serving since at least 10 December 2023 |  |  |  |  |
 | LEMOINE, LILIA | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | LEONE, ANDRES | LA LIBERTAD AVANZA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [LEWANDOWSKI, MARCELO NÉSTOR](lewandowski-marcelo-nestor-sen-538.md) | JUSTICIALISTA | Senado | SANTA FE | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
-| [LINARES, CARLOS ALBERTO](linares-carlos-alberto-sen-529.md) | JUSTICIALISTA | Senado | CHUBUT | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [LEWANDOWSKI, MARCELO NÉSTOR](lewandowski-marcelo-nestor-sen-538.md) | JUSTICIALISTA | Senado | SANTA FE | serving since at least 10 December 2021 | 8 |  |  | 2 area(s) (1 speech) |
+| [LINARES, CARLOS ALBERTO](linares-carlos-alberto-sen-529.md) | JUSTICIALISTA | Senado | CHUBUT | serving since at least 10 December 2021 | 8 |  |  | 4 area(s) (3 speech) |
 | LLANO, MERCEDES | LA LIBERTAD AVANZA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2023 |  |  |  |  |
 | LLUCH, ENRIQUE | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 |  |  |  |  |
 | LONGO, JOHANNA SABRINA | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | LOPEZ PASQUALI, CECILIA | UNIN POR LA PATRIA | Cámara de Diputados | SANTIAGO DEL ESTERO | serving since at least 10 December 2025 |  |  |  |  |
 | [LÓPEZ VALVERDE, CRISTINA DEL CARMEN](lopez-valverde-cristina-del-carmen-sen-487.md) | FRENTE NACIONAL Y POPULAR | Senado | SAN JUAN |  | 2 |  |  |  |
-| [LÓPEZ, CÁNDIDA CRISTINA](lopez-candida-cristina-sen-574.md) | JUSTICIALISTA | Senado | TIERRA DEL FUEGO, ANTÁRTIDA E ISLAS DEL ATLÁNTICO SUR | serving since at least 10 December 2025 | 6 |  |  | 1 area(s) |
+| [LÓPEZ, CÁNDIDA CRISTINA](lopez-candida-cristina-sen-574.md) | JUSTICIALISTA | Senado | TIERRA DEL FUEGO, ANTÁRTIDA E ISLAS DEL ATLÁNTICO SUR | serving since at least 10 December 2025 | 6 |  |  | 2 area(s) (1 speech) |
 | LÓPEZ, CLAUDIA CECILIA | LA LIBERTAD AVANZA | Senado | LA RIOJA | serving since at least 29 October 2026 |  |  |  |  |
 | LOPEZ, JIMENA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [LÓPEZ, MARÍA FLORENCIA](lopez-maria-florencia-sen-555.md) | JUSTICIALISTA | Senado | LA RIOJA | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
-| [LOSADA, CAROLINA](losada-carolina-sen-536.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | SANTA FE | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [LÓPEZ, MARÍA FLORENCIA](lopez-maria-florencia-sen-555.md) | JUSTICIALISTA | Senado | LA RIOJA | serving since at least 10 December 2023 | 6 |  |  | 3 area(s) (2 speech) |
+| [LOSADA, CAROLINA](losada-carolina-sen-536.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | SANTA FE | serving since at least 10 December 2021 | 8 |  |  | 2 area(s) (1 speech) |
 | LOUSTEAU, MARTIN | PROVINCIAS UNIDAS | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [LOUSTEAU, MARTÍN](lousteau-martin-sen-497.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES |  | 8 |  |  |  |
 | LUQUE, JUAN PABLO | UNIN POR LA PATRIA | Cámara de Diputados | CHUBUT | serving since at least 10 December 2025 |  |  |  |  |
@@ -215,22 +215,22 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | MARIN, VARINIA LIS | UNIN POR LA PATRIA | Cámara de Diputados | LA PAMPA | serving since at least 10 December 2025 |  |  |  |  |
 | MARINO, JUAN | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | MARKS, ANA INÉS | JUSTICIALISTA | Senado | RÍO NEGRO | serving since at least 10 December 2025 |  |  |  |  |
-| MÁRQUEZ, NADIA JUDITH | LA LIBERTAD AVANZA | Senado | NEUQUÉN | serving since at least 10 December 2025 |  |  |  |  |
+| MÁRQUEZ, NADIA JUDITH | LA LIBERTAD AVANZA | Senado | NEUQUÉN | serving since at least 10 December 2025 |  |  |  | 3 area(s) (3 speech) |
 | MARTINEZ, ALVARO | LA LIBERTAD AVANZA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 |  |  |  |  |
 | MARTINEZ, GERMAN PEDRO | UNIN POR LA PATRIA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 |  |  |  |  |
 | [MARTÍNEZ, JULIO CÉSAR](martinez-julio-cesar-sen-482.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | LA RIOJA |  | 2 |  |  |  |
 | MASSOT, NICOLAS | ENCUENTRO FEDERAL | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | MATZKIN, MARTIN | LA LIBERTAD AVANZA | Cámara de Diputados | LA PAMPA | serving since at least 10 December 2025 |  |  |  |  |
 | MAUREIRA, KARINA | LA NEUQUINIDAD | Cámara de Diputados | NEUQUEN | serving since at least 10 December 2025 |  |  |  |  |
-| [MAYANS, JOSÉ MIGUEL ÁNGEL](mayans-jose-miguel-angel-sen-294.md) | JUSTICIALISTA | Senado | FORMOSA | serving since at least 10 December 2023 | 8 |  |  | 1 area(s) |
+| [MAYANS, JOSÉ MIGUEL ÁNGEL](mayans-jose-miguel-angel-sen-294.md) | JUSTICIALISTA | Senado | FORMOSA | serving since at least 10 December 2023 | 8 |  |  | 6 area(s) (5 speech) |
 | [MAYORAZ, NICOLAS](mayoraz-nicolas-dip-hcdn3071.md) | LA LIBERTAD AVANZA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 |  | 1 |  |  |
 | MEDINA, GLADYS | INDEPENDENCIA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2025 |  |  |  |  |
-| [MENDOZA, SANDRA MARIELA](mendoza-sandra-mariela-sen-540.md) | CONVICCIÓN FEDERAL | Senado | TUCUMÁN | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [MENDOZA, SANDRA MARIELA](mendoza-sandra-mariela-sen-540.md) | CONVICCIÓN FEDERAL | Senado | TUCUMÁN | serving since at least 10 December 2021 | 8 |  |  | 3 area(s) (2 speech) |
 | MENEM, MARTIN | LA LIBERTAD AVANZA | Cámara de Diputados | LA RIOJA | serving since at least 10 December 2023 |  |  |  |  |
 | METRAL ASENSIO, JULIETA | LA LIBERTAD AVANZA | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 |  |  |  |  |
 | MICHEL, GUILLERMO | UNIN POR LA PATRIA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2025 |  |  |  |  |
 | MIO, FERNANDA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
-| [MOISES, MARÍA CAROLINA](moises-maria-carolina-sen-554.md) | CONVICCIÓN FEDERAL | Senado | JUJUY | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [MOISES, MARÍA CAROLINA](moises-maria-carolina-sen-554.md) | CONVICCIÓN FEDERAL | Senado | JUJUY | serving since at least 10 December 2023 | 6 |  |  | 2 area(s) (1 speech) |
 | MOLINA, JUAN CARLOS | UNIN POR LA PATRIA | Cámara de Diputados | SANTA CRUZ | serving since at least 10 December 2025 |  |  |  |  |
 | MOLINUEVO, SOLEDAD | LA LIBERTAD AVANZA | Cámara de Diputados | TUCUMAN | serving since at least 10 December 2025 |  |  |  |  |
 | MOLLE, MATIAS | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
@@ -240,7 +240,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | [MONTENEGRO, GERARDO ANTENOR](montenegro-gerardo-antenor-sen-446.md) | FRENTE NACIONAL Y POPULAR | Senado | SANTIAGO DEL ESTERO |  | 8 |  |  | 1 area(s) |
 | MONTENEGRO, GUILLERMO | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | MONTENEGRO, JUAN PABLO | LA LIBERTAD AVANZA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2025 |  |  |  |  |
-| MONTEVERDE, AGUSTÍN ANÍBAL | LA LIBERTAD AVANZA | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
+| MONTEVERDE, AGUSTÍN ANÍBAL | LA LIBERTAD AVANZA | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES | serving since at least 10 December 2025 |  |  |  | 2 area(s) (2 speech) |
 | MONZON, ROXANA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | MORCHIO, FRANCISCO | LA LIBERTAD AVANZA | Cámara de Diputados | ENTRE RIOS | serving since at least 10 December 2023 |  |  |  |  |
 | MOREAU, CECILIA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
@@ -250,7 +250,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | MUKDISE, JORGE | UNIN POR LA PATRIA | Cámara de Diputados | SANTIAGO DEL ESTERO | serving since at least 10 December 2025 |  |  |  |  |
 | MUOZ, GABRIELA LUCIANA | LA LIBERTAD AVANZA | Cámara de Diputados | NEUQUEN | serving since at least 10 December 2023 |  |  |  |  |
 | NEDER, ESTELA MARY | UNIN POR LA PATRIA | Cámara de Diputados | SANTIAGO DEL ESTERO | serving since at least 10 December 2023 |  |  |  |  |
-| [NEDER, JOSÉ EMILIO](neder-jose-emilio-sen-510.md) | JUSTICIALISTA | Senado | SANTIAGO DEL ESTERO | serving since at least 10 December 2025 | 8 |  |  | 1 area(s) |
+| [NEDER, JOSÉ EMILIO](neder-jose-emilio-sen-510.md) | JUSTICIALISTA | Senado | SANTIAGO DEL ESTERO | serving since at least 10 December 2025 | 8 |  |  | 2 area(s) (1 speech) |
 | NIERI, LISANDRO | UCR - UNIN CVICA RADICAL | Cámara de Diputados | MENDOZA | serving since at least 10 December 2023 |  |  |  |  |
 | NIVEYRO, MIRIAM | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | NOBLEGA, SEBASTIAN | ELIJO CATAMARCA | Cámara de Diputados | CATAMARCA | serving since at least 10 December 2023 |  |  |  |  |
@@ -267,7 +267,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | [PAGOTTO, JUAN CARLOS](pagotto-juan-carlos-sen-557.md) | LA LIBERTAD AVANZA | Senado | LA RIOJA |  | 6 |  |  | 1 area(s) |
 | PALAZZO, SERGIO OMAR | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | PALLADINO, CLAUDIA MARIA | UNIN POR LA PATRIA | Cámara de Diputados | CATAMARCA | serving since at least 10 December 2025 |  |  |  |  |
-| [PAOLTRONI, FRANCISCO MANUEL](paoltroni-francisco-manuel-sen-551.md) | LA LIBERTAD AVANZA | Senado | FORMOSA | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [PAOLTRONI, FRANCISCO MANUEL](paoltroni-francisco-manuel-sen-551.md) | LA LIBERTAD AVANZA | Senado | FORMOSA | serving since at least 10 December 2023 | 6 |  |  | 4 area(s) (3 speech) |
 | PAREJA, SEBASTIAN | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | PAROLA, MARIA GRACIELA | UNIN POR LA PATRIA | Cámara de Diputados | FORMOSA | serving since at least 10 December 2023 |  |  |  |  |
 | [PARRILLI, OSCAR ISIDRO](parrilli-oscar-isidro-sen-504.md) | UNIDAD CIUDADANA | Senado | NEUQUÉN |  | 8 |  |  | 1 area(s) |
@@ -295,7 +295,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | RAUSCHENBERGER, ARIEL | UNIN POR LA PATRIA | Cámara de Diputados | LA PAMPA | serving since at least 10 December 2023 |  |  |  |  |
 | RAVERA, VALENTINA | LA LIBERTAD AVANZA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2025 |  |  |  |  |
 | RAZZINI, VERONICA | LA LIBERTAD AVANZA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2023 |  |  |  |  |
-| [RECALDE, MARIANO](recalde-mariano-sen-498.md) | JUSTICIALISTA | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES | serving since at least 10 December 2025 | 8 |  |  | 1 area(s) |
+| [RECALDE, MARIANO](recalde-mariano-sen-498.md) | JUSTICIALISTA | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES | serving since at least 10 December 2025 | 8 |  |  | 7 area(s) (6 speech) |
 | REICHARDT, KAREN | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [REJAL, JESÚS FERNANDO](rejal-jesus-fernando-sen-556.md) | JUSTICIALISTA | Senado | LA RIOJA | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
 | RIESCO, GASTON | LA LIBERTAD AVANZA | Cámara de Diputados | NEUQUEN | serving since at least 10 December 2025 |  |  |  |  |
@@ -313,7 +313,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | ROSSI, AGUSTIN OSCAR | UNIN POR LA PATRIA | Cámara de Diputados | SANTA FE | serving since at least 10 December 2025 |  |  |  |  |
 | ROYON, FLAVIA GABRIELA | PRIMERO LOS SALTEÑOS | Senado | SALTA | serving since at least 10 December 2025 |  |  |  |  |
 | RUIZ, YAMILA | ARGENTINA FEDERAL | Cámara de Diputados | MISIONES | serving since at least 10 December 2023 |  |  |  |  |
-| [SALINO, FERNANDO ALDO](salino-fernando-aldo-sen-566.md) | JUSTICIA SOCIAL FEDERAL | Senado | SAN LUIS | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [SALINO, FERNANDO ALDO](salino-fernando-aldo-sen-566.md) | JUSTICIA SOCIAL FEDERAL | Senado | SAN LUIS | serving since at least 10 December 2023 | 6 |  |  | 4 area(s) (3 speech) |
 | SALZMANN, MARINA DOROTEA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [SANCHEZ WRBA, JAVIER](sanchez-wrba-javier-dip-hcdn3148.md) | PRO | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  | 2 |  |  |
 | SAND, NANCY | UNIN POR LA PATRIA | Cámara de Diputados | CORRIENTES | serving since at least 10 December 2023 |  |  |  |  |
@@ -334,7 +334,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | [SNOPEK, GUILLERMO EUGENIO MARIO](snopek-guillermo-eugenio-mario-sen-481.md) | UNIDAD FEDERAL | Senado | JUJUY |  | 2 |  |  |  |
 | [SOLARI QUINTANA, MAGDALENA](solari-quintana-magdalena-sen-484.md) | MISIONES | Senado | MISIONES |  | 2 |  |  |  |
 | SOLDANO, LAURA | LA LIBERTAD AVANZA | Cámara de Diputados | CORDOBA | serving since at least 10 December 2025 |  |  |  |  |
-| SORIA, MARTIN IGNACIO | JUSTICIALISTA | Senado | RÍO NEGRO | serving since at least 10 December 2025 |  |  |  |  |
+| SORIA, MARTIN IGNACIO | JUSTICIALISTA | Senado | RÍO NEGRO | serving since at least 10 December 2025 |  |  |  | 2 area(s) (2 speech) |
 | STRADA, JULIA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | [SUÁREZ, RODOLFO ALEJANDRO](suarez-rodolfo-alejandro-sen-571.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | MENDOZA | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
 | [TAGLIAFERRI, GUADALUPE](tagliaferri-guadalupe-sen-499.md) | FRENTE PRO | Senado | CIUDAD AUTÓNOMA DE BUENOS AIRES |  | 8 |  |  | 1 area(s) |
@@ -356,7 +356,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | TREFFINGER, CESAR | LA LIBERTAD AVANZA | Cámara de Diputados | CHUBUT | serving since at least 10 December 2023 |  |  |  |  |
 | TROTTA, NICOLAS ALFREDO | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [UÑAC, JOSÉ RUBÉN](unac-jose-ruben-sen-486.md) | FRENTE NACIONAL Y POPULAR | Senado | SAN JUAN |  | 2 |  |  |  |
-| [UÑAC, SERGIO MAURICIO](unac-sergio-mauricio-sen-561.md) | JUSTICIALISTA | Senado | SAN JUAN | serving since at least 10 December 2023 | 6 |  |  | 1 area(s) |
+| [UÑAC, SERGIO MAURICIO](unac-sergio-mauricio-sen-561.md) | JUSTICIALISTA | Senado | SAN JUAN | serving since at least 10 December 2023 | 6 |  |  | 3 area(s) (2 speech) |
 | URIEN, HERNAN | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | [VALDES, EDUARDO FELIX](valdes-eduardo-felix-dip-hcdn2825.md) | UNIN POR LA PATRIA | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  | 1 |  |  |
 | [VALENZUELA, MERCEDES GABRIELA](valenzuela-mercedes-gabriela-sen-525.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | CORRIENTES | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
@@ -367,9 +367,9 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | VELAZQUEZ, M. ELENA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | VERA, ANDREA FERNANDA | LA LIBERTAD AVANZA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2025 |  |  |  |  |
 | VERASAY, PAMELA FERNANDA | UCR - UNIN CVICA RADICAL | Cámara de Diputados | MENDOZA | serving since at least 10 December 2025 |  |  |  |  |
-| [VIGO, ALEJANDRA MARÍA](vigo-alejandra-maria-sen-523.md) | PROVINCIAS UNIDAS | Senado | CÓRDOBA | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [VIGO, ALEJANDRA MARÍA](vigo-alejandra-maria-sen-523.md) | PROVINCIAS UNIDAS | Senado | CÓRDOBA | serving since at least 10 December 2021 | 8 |  |  | 3 area(s) (2 speech) |
 | VILLAVERDE, LORENA | LA LIBERTAD AVANZA | Cámara de Diputados | RIO NEGRO | serving since at least 10 December 2023 |  |  |  |  |
-| [VISCHI, EDUARDO ALEJANDRO](vischi-eduardo-alejandro-sen-524.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | CORRIENTES | serving since at least 10 December 2021 | 8 |  |  | 1 area(s) |
+| [VISCHI, EDUARDO ALEJANDRO](vischi-eduardo-alejandro-sen-524.md) | UCR - UNIÓN CÍVICA RADICAL | Senado | CORRIENTES | serving since at least 10 December 2021 | 8 |  |  | 4 area(s) (3 speech) |
 | VISCONTI, GINO | LA LIBERTAD AVANZA | Cámara de Diputados | LA RIOJA | serving since at least 10 December 2025 |  |  |  |  |
 | VOLNOVICH, LUANA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | [WERETILNECK, ALBERTO EDGARDO](weretilneck-alberto-edgardo-sen-506.md) | JUNTOS SOMOS RÍO NEGRO | Senado | RÍO NEGRO |  | 2 |  |  |  |
@@ -378,7 +378,7 @@ Store read 14 November 2026. 379 member(s) listed (sitting, or with a record), 1
 | [YEDLIN, PABLO RAÚL](yedlin-pablo-raul-sen-539.md) | FRENTE NACIONAL Y POPULAR | Senado | TUCUMÁN |  | 2 |  |  |  |
 | YEZA, MARTIN | PRO | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | ZAGO, OSCAR | MID - MOVIMIENTO DE INTEGRACIN Y DESARROLLO | Cámara de Diputados | CIUDAD DE BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
-| ZAMORA, GERARDO | FRENTE CÍVICO POR SANTIAGO | Senado | SANTIAGO DEL ESTERO | serving since at least 10 December 2025 |  |  |  |  |
+| ZAMORA, GERARDO | FRENTE CÍVICO POR SANTIAGO | Senado | SANTIAGO DEL ESTERO | serving since at least 10 December 2025 |  |  |  | 2 area(s) (2 speech) |
 | ZAPATA, CARLOS RAUL | LA LIBERTAD AVANZA | Cámara de Diputados | SALTA | serving since at least 10 December 2025 |  |  |  |  |
 | ZARACHO, NATALIA | UNIN POR LA PATRIA | Cámara de Diputados | BUENOS AIRES | serving since at least 10 December 2023 |  |  |  |  |
 | [ZIGARAN, MARIA INES](zigaran-maria-ines-dip-hcdn3182.md) | PROVINCIAS UNIDAS | Cámara de Diputados | JUJUY | serving since at least 10 December 2025 |  | 2 |  |  |
@@ -404,7 +404,7 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-ar.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/ar-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; ar-roster read 14 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ar-ddjj read 2026-11-14 (2562 row(s)); ar-senado-comisiones read 2026-11-14 (798 row(s)); ar-senado-grupos-amistad read 2026-11-14 (420 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 1940 row(s) named no listed member and are not shown.
-- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-10-29. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; ar-roster read 21 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ar-ddjj read 2026-11-24 (2562 row(s)); ar-senado-comisiones read 2026-11-24 (798 row(s)); ar-senado-grupos-amistad read 2026-11-24 (420 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 1939 row(s) named no listed member and are not shown.
+- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-19. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.
