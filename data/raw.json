@@ -3910,7 +3910,7 @@
       "sha256": "294962030fcfee10166a1d3121bccf2b12ddbf3b8a2f9df832406c8b8cf5cb0c"
     },
     "2026-11-17": {
-      "bytes": 234766481,
+      "bytes": 234839573,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -3985,9 +3985,10 @@
         "whatson"
       ],
       "files": 25556,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-24T08:12:16Z",
-      "sha256": "8b87119acdc5f50ed60cbd94c659fe3b4a636ff9babe589a26273f6592aa87db"
+      "published_utc": "2026-11-24T08:26:25Z",
+      "sha256": "064300848d89f545c2caa1b4b04639bdd723991c10fd9fd5cc4509255523f15a"
     },
     "2026-11-18": {
       "bytes": 187827460,
@@ -4546,9 +4547,17 @@
       "sha256": "e80ff75a81d94c623e6354302465d9e0f5ad72ef1ab0ad1bd3fb227a467b5bd8"
     },
     "2026-11-24": {
-      "bytes": 239618154,
+      "bytes": 254813322,
       "feeds": [
         "ar-agenda",
+        "ar-amendment-text",
+        "ar-chamber",
+        "ar-govdocs",
+        "ar-news",
+        "ar-petitions",
+        "ar-regional-agenda",
+        "ar-regions",
+        "ar-rollcalls",
         "at-agenda",
         "at-rollcalls",
         "au-agenda",
@@ -4578,6 +4587,7 @@
         "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
+        "member-intel",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -4605,10 +4615,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 49998,
+      "files": 53497,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-11-24T08:12:16Z",
-      "sha256": "617a71cb579ed31363e42a6cd9a086116a299e487c8165aef33bc2221870293a"
+      "published_utc": "2026-11-24T08:26:25Z",
+      "sha256": "98ca1ed98080cbd3fcb909205e99a52dd0cd127bb4efd4e6a05234a3a8cd5481"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
