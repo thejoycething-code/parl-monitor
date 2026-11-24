@@ -26,7 +26,13 @@ const { tokenTable, isAllies } = require('./audience');
 
 // Thirty seconds per warm instance: a revocation bites within that window.
 const CACHE_MS = Number(process.env.TOKEN_CACHE_MS || 30_000);
-let cache = { rows: null, at: 0, pending: null };
+// One cache per key table: staff and allies share a process, and a list
+// fetched for one must never answer for the other.
+const caches = new Map();
+const cacheFor = (table) => {
+  if (!caches.has(table)) caches.set(table, { rows: null, at: 0, pending: null });
+  return caches.get(table);
+};
 
 function sb() {
   assertTokenStoreSafe();
@@ -43,7 +49,8 @@ function sb() {
 const hash = (t) => crypto.createHash('sha256').update(String(t)).digest('hex');
 
 // Active rows as { name, token_hash }. Concurrent cache misses share one fetch.
-async function activeRows() {
+async function activeRows(table = tokenTable()) {
+  const cache = cacheFor(table);
   const now = Date.now();
   if (cache.rows && now - cache.at < CACHE_MS) return cache.rows;
   if (cache.pending) return cache.pending;
@@ -52,17 +59,17 @@ async function activeRows() {
   cache.pending = (async () => {
     try {
       const res = await fetch(
-        `${s.base}/rest/v1/${tokenTable()}?select=name,token_hash,expires_at&revoked_at=is.null&limit=1000`,
+        `${s.base}/rest/v1/${table}?select=name,token_hash,expires_at&revoked_at=is.null&limit=1000`,
         { headers: s.headers },
       );
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const rows = await res.json();
-      cache = { rows: Array.isArray(rows) ? rows : [], at: Date.now(), pending: null };
+      Object.assign(cache, { rows: Array.isArray(rows) ? rows : [], at: Date.now(), pending: null });
       return cache.rows;
     } catch (e) {
       // Availability beats strictness: the last good list stays in force and
       // MCP_TOKENS still applies. Logged so a dead table is never silent.
-      console.error(`token store unreachable: ${e.message}`);
+      console.error(`token store unreachable (${table}): ${e.message}`);
       cache.pending = null;
       return cache.rows || [];
     }
@@ -81,15 +88,15 @@ function live(row) {
 
 // Constant time over digests with no early exit - the same discipline as
 // guard.identify, applied to stored hashes.
-async function identifyStored(supplied) {
+async function identifyStored(supplied, table = tokenTable()) {
   if (!supplied) return null;
   const given = Buffer.from(hash(supplied), 'hex');
   let matched = null;
-  for (const r of (await activeRows()).filter(live)) {
+  for (const r of (await activeRows(table)).filter(live)) {
     const expect = Buffer.from(String(r.token_hash || ''), 'hex');
     if (expect.length === given.length && crypto.timingSafeEqual(given, expect)) matched = r.name;
   }
-  if (matched) touch(matched);
+  if (matched) touch(matched, table);
   return matched;
 }
 
@@ -97,13 +104,14 @@ async function identifyStored(supplied) {
 // the request path stays read-only in practice and `list` can still answer
 // "does anyone use this?".
 const touched = new Map();
-function touch(name) {
+function touch(name, table) {
   const now = Date.now();
-  if (now - (touched.get(name) || 0) < 15 * 60_000) return;
-  touched.set(name, now);
+  const key = `${table}:${name}`;
+  if (now - (touched.get(key) || 0) < 15 * 60_000) return;
+  touched.set(key, now);
   const s = sb();
   if (!s) return;
-  fetch(`${s.base}/rest/v1/${tokenTable()}?name=eq.${encodeURIComponent(name)}&revoked_at=is.null`, {
+  fetch(`${s.base}/rest/v1/${table}?name=eq.${encodeURIComponent(name)}&revoked_at=is.null`, {
     method: 'PATCH',
     headers: { ...s.headers, Prefer: 'return=minimal' },
     body: JSON.stringify({ last_used_at: new Date().toISOString() }),
@@ -117,18 +125,20 @@ function touch(name) {
 const envTokens = () => (isAllies() ? [] : guard.usableTokens(process.env.MCP_TOKENS));
 
 async function identify(supplied) {
-  const fromEnv = guard.identify(supplied, envTokens());
+  const table = tokenTable();            // fixed for the whole lookup
+  const fromEnv = guard.identify(supplied, table === 'pm_ally_tokens' ? [] : envTokens());
   if (fromEnv) return fromEnv;
-  return identifyStored(supplied);
+  return identifyStored(supplied, table);
 }
 
 // Is this NAME still permitted? Consulted on every request that presents an
 // OAuth token, so revoking a row ends that person's assistant session too.
 async function nameActive(name) {
-  if (envTokens().some((e) => e.name === name)) return true;
-  return (await activeRows()).filter(live).some((r) => r.name === name);
+  const table = tokenTable();
+  if (table !== 'pm_ally_tokens' && envTokens().some((e) => e.name === name)) return true;
+  return (await activeRows(table)).filter(live).some((r) => r.name === name);
 }
 
-function resetCache() { cache = { rows: null, at: 0, pending: null }; touched.clear(); }
+function resetCache() { caches.clear(); touched.clear(); }
 
 module.exports = { identify, identifyStored, nameActive, activeRows, live, hash, resetCache, CACHE_MS };
