@@ -457,11 +457,23 @@ from src.gt_store import DIARIO_VOTES_SCHEMA as VOTE_SCHEMA  # noqa: E402
 
 
 def divisions_on(conn, date):
-    """[(division_key, yes, no)] of the day, in session and question order."""
+    """[(division_key, yes, no)] of the sitting, in session and question order.
+    A sitting that runs past midnight keeps its session id, and the vote pages
+    date its last votes the next day (24 November 2026: 41 of the 44 Diario
+    votes left unlinked were those, e.g. session 41245 of 26 November 2024
+    voting until 05:41 on the 27th). So the next day's votes of the day's
+    sessions belong here, and the day's own votes of a session that began the
+    day before do not."""
     try:
         rows = conn.execute(
             "SELECT d.division_key, d.yes, d.no, d.session_id, d.number, d.question_id "
-            "FROM gt_divisions d WHERE d.date=?", (date,)).fetchall()
+            "FROM gt_divisions d WHERE d.date=? AND d.session_id NOT IN (SELECT session_id "
+            "FROM gt_divisions WHERE date=date(?, '-1 day') AND session_id IS NOT NULL) "
+            "UNION ALL "
+            "SELECT d.division_key, d.yes, d.no, d.session_id, d.number, d.question_id "
+            "FROM gt_divisions d WHERE d.date=date(?, '+1 day') AND d.session_id IN (SELECT "
+            "session_id FROM gt_divisions WHERE date=? AND session_id IS NOT NULL)",
+            (date, date, date, date)).fetchall()
     except Exception:                                # noqa: BLE001 - no vote tables yet
         return []
 
@@ -491,6 +503,30 @@ def align(dvotes, divisions):
         else:
             j += 1
     return out
+
+
+def relink(conn):
+    """Align again every document with a Diario vote left unlinked, from the
+    stored tallies (no PDF re-read): the vote pages may have arrived since, or
+    the sitting ran past midnight. Returns how many votes gained a link."""
+    try:
+        docs = conn.execute("SELECT DISTINCT doc_id, date FROM gt_diario_votes "
+                            "WHERE division_key IS NULL").fetchall()
+    except Exception:                                # noqa: BLE001 - no table yet
+        return 0
+    gained = 0
+    for did, date in docs:
+        rows = conn.execute("SELECT seq, yes, no, division_key FROM gt_diario_votes WHERE "
+                            "doc_id=? ORDER BY seq", (did,)).fetchall()
+        links = align([{"seq": r[0], "yes": r[1], "no": r[2]} for r in rows],
+                      divisions_on(conn, date))
+        for seq, _y, _n, old in rows:
+            new = links.get(seq)
+            if new and new != old:
+                gained += old is None
+                conn.execute("UPDATE gt_diario_votes SET division_key=?, linked_by='order+tallies' "
+                             "WHERE doc_id=? AND seq=?", (new, did, seq))
+    return gained
 
 
 def store_votes(conn, did, date, dvotes):
@@ -696,6 +732,10 @@ def speeches(run):
             continue
         process(run, f, text, members)
         done += 1
+    if not run.dry_run:
+        gained = relink(run.conn)
+        if gained:
+            run.log("  [diario] {0} earlier vote(s) linked to a division".format(gained))
 
 
 def main(argv=None):
