@@ -783,5 +783,36 @@ class JudgeTests(unittest.TestCase):
         self.assertEqual(us_triage.rescore(conn, "uss_bills:ocd-bill/0"), 1)
 
 
+class NameLinkTests(unittest.TestCase):
+    """Chris, 24 November 2026: positions Open States left unlinked take the
+    one legislator with the same first and last name."""
+
+    def test_exact_unique_first_and_last_names_link(self):
+        conn = store()
+        conn.executemany("INSERT INTO uss_people (person_id, state, name, given_name, family_name, "
+                         "chamber) VALUES (?,?,?,?,?,?)", [
+                             ("p1", "nh", "Wendy Thomas", "Wendy", "Thomas", "lower"),
+                             ("p2", "nj", "Wayne DeAngelo", "Wayne", "DeAngelo", "lower"),
+                             ("p3", "tx", "Juan Martinez", "Juan", "Martinez", "lower"),
+                             ("p4", "tx", "Juan Martinez", "Juan", "Martinez", "upper"),
+                             ("p5", "ca", "Ann Lee", "Ann", "Lee", "lower"),
+                             ("p6", "ca", "Ann Lee", "Ann", "Lee", "lower")])
+        conn.executemany("INSERT INTO uss_votes (vote_id, bill_id, state, chamber) VALUES (?, 'b', ?, ?)",
+                         [("v1", "nh", "lower"), ("v2", "nj", "lower"), ("v3", "tx", "upper"),
+                          ("v4", "ca", "lower")])
+        conn.executemany("INSERT INTO uss_vote_people (vote_id, seq, voter_name, person_id, option) "
+                         "VALUES (?,?,?,?,'yes')", [
+                             ("v1", 1, "Wendy Ellen N Thomas", None), ("v1", 2, "Thomas", None),
+                             ("v1", 3, "W. Thomas", None), ("v2", 1, "DeAngelo, Wayne P.", None),
+                             ("v3", 1, "Juan Martinez Jr", None), ("v4", 1, "Ann Lee", None),
+                             ("v1", 4, "Wendy Thomas", "p9")])
+        self.assertEqual(ust.link_named_voters(conn), 3)
+        got = dict(((v, s), p) for v, s, p in conn.execute(
+            "SELECT vote_id, seq, person_id FROM uss_vote_people"))
+        self.assertEqual(got, {("v1", 1): "p1", ("v1", 2): None, ("v1", 3): None, ("v2", 1): "p2",
+                               ("v3", 1): "p4", ("v4", 1): None, ("v1", 4): "p9"})
+        self.assertEqual(ust.link_named_voters(conn), 0)
+
+
 if __name__ == "__main__":
     unittest.main()
