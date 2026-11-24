@@ -1606,9 +1606,13 @@ def pull_vic_votes(conn, client, today, tax, budget):
             break
         try:
             raw = client.get_bytes(url, FEED, "vic-" + pid, archive=False)
-            divs = votes.parse_vic(votes.docx_paragraphs(raw))
+            divs = votes.parse_vic(votes.vic_paragraphs(raw))
         except FetchError as e:
             _gap(conn, today, "Victoria {0} {1}: {2}".format(chamber, date, _cause(e)))
+            gaps += 1
+            continue
+        except votes.NoReader as e:  # read on the Mini, which has textutil
+            _gap(conn, today, "Victoria {0} {1}: {2}".format(chamber, date, e))
             gaps += 1
             continue
         except Exception as e:  # a damaged Word file
