@@ -49,7 +49,33 @@ def read_env(path):
     return out
 
 
+JAMES_BOT_SENDER = os.environ.get(
+    "COS_ALERT_SENDER",
+    os.path.expanduser("~/Claude/os/automation/cos-agent/slack-app/slack_bot.py"))
+
+
+def dm_james_bot(text):
+    """One place for alerts (24 November 2026): send as Chris's assistant, "Bot, James Bot",
+    via slack_bot.py (token in the Keychain). True when sent; False falls back to this app."""
+    import subprocess
+    # Never from a test run unless the test points COS_ALERT_SENDER at a fake sender.
+    if ("pytest" in sys.modules or "unittest" in sys.modules) and "COS_ALERT_SENDER" not in os.environ:
+        return False
+    sender = os.environ.get("COS_ALERT_SENDER", JAMES_BOT_SENDER)
+    if not sender or not os.path.isfile(sender):
+        return False
+    try:
+        r = subprocess.run([sys.executable, sender, "alert", "monitor:ssd_watch"],
+                           input="\U0001F3DB\ufe0f *Parliamentary Monitor* \u00b7 ssd_watch\n" + text,
+                           capture_output=True, text=True, timeout=30)
+        return r.returncode == 0 and '"ok": true' in (r.stdout or "")
+    except Exception:                                           # noqa: BLE001
+        return False
+
+
 def dm(text, env, post=None):
+    if post is None and dm_james_bot(text):
+        return "sent"
     token, user = env.get("SLACK_BOT_TOKEN"), env.get("SLACK_DM_USER_ID")
     if not token or not user:
         return "skipped: no token or user in ssd-watch.env"

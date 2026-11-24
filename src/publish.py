@@ -295,6 +295,41 @@ def _to_chris(secrets):
     return not user or user == CHRIS_SLACK_ID
 
 
+# ONE PLACE FOR ALERTS (Chris, 24 November 2026: "Create just one place for alerts").
+# On his Mac, a DM to Chris goes through his own assistant's Slack app, "Bot, James Bot",
+# so every alert lands in the one DM where his briefs and the CoS's alerts already are,
+# instead of a separate DM with this app. slack_bot.py reads its token from the macOS
+# Keychain; nothing here holds it. Off his Mac (GitHub's runs, tests) the sender is not
+# there and the message goes through this app as before; a failed send falls back too.
+JAMES_BOT_SENDER = os.environ.get(
+    "COS_ALERT_SENDER",
+    os.path.expanduser("~/Claude/os/automation/cos-agent/slack-app/slack_bot.py"))
+
+
+def _via_james_bot(text, source=None):
+    """Send an alert to Chris as James Bot. Returns the delivery dict, or None to fall back."""
+    import json as _json
+    import subprocess
+    import sys as _sys
+    # Never from a test run unless the test points COS_ALERT_SENDER at a fake sender.
+    if ("pytest" in _sys.modules or "unittest" in _sys.modules) and "COS_ALERT_SENDER" not in os.environ:
+        return None
+    sender = os.environ.get("COS_ALERT_SENDER", JAMES_BOT_SENDER)
+    if not sender or not os.path.isfile(sender):
+        return None
+    src = source or os.path.splitext(os.path.basename(_sys.argv[0] or "monitor"))[0]
+    body = "\U0001F3DB\ufe0f *Parliamentary Monitor* \u00b7 {0}\n{1}".format(src, text)
+    try:
+        r = subprocess.run([_sys.executable, sender, "alert", "monitor:" + src],
+                           input=body, capture_output=True, text=True, timeout=30)
+        got = _json.loads((r.stdout or "").strip().splitlines()[-1]) if r.stdout.strip() else {}
+    except Exception:  # noqa: BLE001  any failure falls back to this app's own DM
+        return None
+    if r.returncode == 0 and got.get("ok"):
+        return {"channel": "james-bot", "message_ts": got.get("ts")}
+    return None
+
+
 def slack_dm(secrets, text, transport=None, urgent=None, source=None):
     """Direct message the configured recipient.
 
@@ -320,6 +355,10 @@ def slack_dm(secrets, text, transport=None, urgent=None, source=None):
     from src import today_feed
     if today_feed.routed(source, urgent) and _to_chris(secrets):
         return {"channel": "today-page", "today": today_feed.add(text, source=source)}
+    if transport is None and _to_chris(secrets):
+        sent = _via_james_bot(text, source)
+        if sent:
+            return sent
     token = secrets.get("slack_bot_token")
     user = secrets.get("slack_dm_user_id")
     if not token or not user:

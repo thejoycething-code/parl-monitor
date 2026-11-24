@@ -257,3 +257,54 @@ class SecretsTests(unittest.TestCase):
 
     def test_nothing_set_means_an_empty_dict(self):
         self.assertEqual(self._with_env({}, "/nonexistent/secrets.yaml"), {})
+
+
+class JamesBotAlertTests(unittest.TestCase):
+    """One place for alerts (24 November 2026): DMs to Chris go as James Bot when the sender exists."""
+
+    def _sender(self, d, ok=True):
+        p = os.path.join(d, "fake_sender.py")
+        with open(p, "w") as h:
+            h.write("import sys, json\n"
+                    "text = sys.stdin.read()\n"
+                    "open(sys.argv[0] + '.got', 'w').write(sys.argv[2] + '\\n' + text)\n"
+                    "print(json.dumps({'ok': %s, 'ts': '123.456'}))\n"
+                    "sys.exit(%d)\n" % ("True" if ok else "False", 0 if ok else 1))
+        return p
+
+    def _secrets(self):
+        return {"slack_bot_token": "x", "slack_dm_user_id": publish.CHRIS_SLACK_ID}
+
+    def test_sends_as_james_bot_when_the_sender_works(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            p = self._sender(d)
+            old = os.environ.get("COS_ALERT_SENDER"); os.environ["COS_ALERT_SENDER"] = p
+            try:
+                got = publish._via_james_bot("Job failed: x", source="alert_failure")
+            finally:
+                if old is None: os.environ.pop("COS_ALERT_SENDER", None)
+                else: os.environ["COS_ALERT_SENDER"] = old
+            self.assertEqual(got, {"channel": "james-bot", "message_ts": "123.456"})
+            sent = open(p + ".got").read()
+            self.assertTrue(sent.startswith("monitor:alert_failure\n"))
+            self.assertIn("*Parliamentary Monitor*", sent)
+            self.assertIn("Job failed: x", sent)
+
+    def test_falls_back_when_the_sender_fails_or_is_missing(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            for env in (self._sender(d, ok=False), os.path.join(d, "missing.py"), ""):
+                old = os.environ.get("COS_ALERT_SENDER"); os.environ["COS_ALERT_SENDER"] = env
+                try:
+                    self.assertIsNone(publish._via_james_bot("x", source="t"))
+                finally:
+                    if old is None: os.environ.pop("COS_ALERT_SENDER", None)
+                    else: os.environ["COS_ALERT_SENDER"] = old
+
+    def test_never_used_in_tests_without_an_explicit_sender(self):
+        old = os.environ.pop("COS_ALERT_SENDER", None)
+        try:
+            self.assertIsNone(publish._via_james_bot("x", source="t"))
+        finally:
+            if old is not None: os.environ["COS_ALERT_SENDER"] = old
