@@ -68,7 +68,12 @@ if [ -e "$RUNNER/secrets-from-pass" ] && [ -f "$RUNNER/parl-monitor/tools/mini_s
     fi
   fi
 fi
-[ -f "$RUNNER/env" ] && . "$RUNNER/env"
+# Export everything ~/runner/env sets (24 November 2026). Since the secrets
+# came from Proton Pass (22 November), tools/mini_secrets.sh writes plain
+# NAME='value' lines with no "export", so Python jobs could not see them:
+# mcp-sync stopped with "PM_SYNC_DSN is not set" on 23 and 24 November.
+# set -a exports whatever the file sets, in either format.
+if [ -f "$RUNNER/env" ]; then set -a; . "$RUNNER/env"; set +a; fi
 REF="${RUNNER_REF:-main}"
 UPPER=$(echo "$JOB" | tr 'a-z-' 'A-Z_')
 STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)

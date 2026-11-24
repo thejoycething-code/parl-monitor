@@ -260,17 +260,31 @@ class HookTests(unittest.TestCase):
 
     def test_pass_runs_before_the_env_is_read_and_only_with_the_marker(self):
         hook = self.src.index('bash "$RUNNER/parl-monitor/tools/mini_secrets.sh"')
-        self.assertLess(hook, self.src.index('[ -f "$RUNNER/env" ] && . "$RUNNER/env"'))
+        self.assertLess(hook, self.src.index('if [ -f "$RUNNER/env" ]; then set -a; . "$RUNNER/env"; set +a; fi'))
         self.assertIn('if [ -e "$RUNNER/secrets-from-pass" ]', self.src[hook - 400:hook])
 
     def test_a_failure_alerts_once_a_day_and_carries_on(self):
         start = self.src.index("# THE SECRETS FROM PROTON PASS")
-        block = self.src[start:self.src.index('[ -f "$RUNNER/env" ] && . "$RUNNER/env"')]
+        block = self.src[start:self.src.index('if [ -f "$RUNNER/env" ]; then set -a; . "$RUNNER/env"; set +a; fi')]
         self.assertIn("secrets-state/alerted", block)
         self.assertIn("alert_failure.py ) || true", block)
         self.assertIn('[ "$secrets_rc" -ne 3 ]', block)       # skipped over SSH: no DM
         self.assertNotIn("fail ", block)
         self.assertNotIn("exit", block)
+
+    def test_the_env_is_exported_to_child_programs(self):
+        # mini_secrets.sh writes NAME='value' with no "export" (24 November 2026:
+        # mcp-sync could not see PM_SYNC_DSN). The loading line must export it.
+        line = 'if [ -f "$RUNNER/env" ]; then set -a; . "$RUNNER/env"; set +a; fi'
+        self.assertIn(line, self.src)
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "env"), "w") as h:
+                h.write("PLAIN_ONE='plain'\nexport OLD_ONE='old'\n")
+            got = subprocess.run(
+                [BASH, "-c", 'RUNNER="$1"; ' + line + '; printf %s "$(set -o | grep -c "allexport.*on")"; '
+                 'python3 -c "import os; print(os.environ.get(\'PLAIN_ONE\'), os.environ.get(\'OLD_ONE\'))"',
+                 "x", d], capture_output=True, text=True, check=True).stdout
+        self.assertEqual(got, "0plain old\n")
 
 
 class TemplateTests(unittest.TestCase):
