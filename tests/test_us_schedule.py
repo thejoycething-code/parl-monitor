@@ -211,6 +211,38 @@ class HouseCommitteeTests(unittest.TestCase):
                          ("hearing", "rescheduled", "2026-09-15"))
         self.assertEqual(len(ev["bills"]), 16)
 
+    def test_witnesses_with_their_roles_and_documents(self):
+        ev = uss.parse_house_event(text("house_cmte_event_119549.html.gz"), 119)
+        w = ev["witnesses"]
+        self.assertEqual(len(w), 6)
+        self.assertEqual(w[0]["name"], "Greg Garcia")
+        self.assertTrue(w[0]["role"].startswith("Executive Director for Cybersecurity"))
+        self.assertEqual(w[0]["docs"][0], ["Witness Statement", "https://docs.house.gov/meetings/IF/IF14/20260915/"
+                                           "119549/HHRG-119-IF14-Wstate-GarciaG-20260915.pdf"])
+        self.assertEqual([x["name"] for x in uss.parse_house_event(
+            text("house_cmte_event_119539.html.gz"), 119)["witnesses"]],
+            ["Dr. Brian Blase", "Ms. Katherine Martin", "Dr. Brian Miller"])
+        self.assertEqual(uss.parse_house_event(text("house_cmte_event_119568.html.gz"), 119)["witnesses"], [])
+
+    def test_witnesses_are_stored_and_a_page_without_them_keeps_them(self):
+        conn = store()
+        ev = uss.parse_house_event(text("house_cmte_event_119539.html.gz"), 119)
+        m = dict(ev, meeting_key="house-119539", chamber="house", event_id="119539", url="u")
+        uss.store_meeting(conn, m, TAX, WL, "2026-09-11")
+        uss.store_meeting(conn, dict(m, witnesses=[]), TAX, WL, "2026-09-18")
+        rows = conn.execute("SELECT name, seq, role, docs, last_seen FROM us_witnesses ORDER BY seq").fetchall()
+        self.assertEqual([r["name"] for r in rows], ["Dr. Brian Blase", "Ms. Katherine Martin", "Dr. Brian Miller"])
+        self.assertEqual(json.loads(rows[0]["docs"])[0][0], "Blase Testimony")
+        self.assertEqual(rows[0]["last_seen"], "2026-09-11")
+
+    def test_the_history_read_skips_weekends_and_days_read_with_witnesses(self):
+        conn = store()
+        for key, day, seen in (("house-1", "2026-11-18", "2026-11-24"), ("house-2", "2026-11-19", "2026-11-01")):
+            conn.execute("INSERT INTO us_meetings (meeting_key, chamber, date, last_seen) VALUES (?, 'house', ?, ?)",
+                         (key, day, seen))
+        days = [d.isoformat() for d in uss.history_days(conn, "2026-11-16", datetime.date(2026, 11, 24))]
+        self.assertEqual(days, ["2026-11-23", "2026-11-20", "2026-11-19", "2026-11-17", "2026-11-16"])
+
     def test_a_rules_meeting_and_a_field_hearing(self):
         rules = uss.parse_house_event(text("house_cmte_event_118858.html.gz"), 119)
         self.assertEqual(rules["kind"], "meeting")

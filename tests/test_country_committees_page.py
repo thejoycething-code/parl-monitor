@@ -112,3 +112,39 @@ class CanadaInquiries(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class UsHearings(unittest.TestCase):
+    """24 November 2026: a card per US committee meeting on our issues, with its witnesses."""
+
+    def store(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        meets = [("house-1", "house", "Judiciary", "hearing", "Protecting the unborn", "2026-10-20", "[1]", "[]"),
+                 ("house-2", "house", "Ways and Means", "markup", "Tax bills", "2026-11-04", "[]", '["119/hr/21"]'),
+                 ("house-3", "house", "Agriculture", "hearing", "Crop insurance", "2026-11-04", "[]", "[]"),
+                 ("senate-X", "senate", "HELP", "hearing", "Title IX", "2026-10-21", "[5]", "[]")]
+        for key, ch, cmte, kind, title, day, own, bills in meets:
+            conn.execute("INSERT INTO us_meetings (meeting_key, chamber, committee, kind, title, date, status, url, "
+                         "bills, own_areas) VALUES (?,?,?,?,?,?,'scheduled','https://docs/' || ?,?,?)",
+                         (key, ch, cmte, kind, title, day, key, bills, own))
+        conn.execute("INSERT INTO us_bills (bill_key, congress, bill_type, number, title, areas) "
+                     "VALUES ('119/hr/21', 119, 'hr', 21, 'Born-Alive', '[1]')")
+        conn.execute("INSERT INTO us_schedule (sched_key, bill_key, chamber, kind, week_of, date, meeting_key, text, "
+                     "own_areas) VALUES ('house-cmte-2/119/hr/21', '119/hr/21', 'house', 'markup', '2026-11-02', "
+                     "'2026-11-04', 'house-2', 'H.R. 21', '[]')")
+        conn.execute("INSERT INTO us_witnesses (meeting_key, name, seq, role, docs) VALUES ('house-1', 'Dr. A', 1, "
+                     "'President, Group', '[[\"Witness Statement\", \"https://docs/a.pdf\"]]')")
+        conn.commit()
+        return conn
+
+    def test_cards_with_witnesses_and_no_duplicate_agenda_line(self):
+        got, order = ccp.legs(self.store(), "us", {1: "Abortion", 5: "Sex"}, TODAY)
+        house = got["house"]
+        self.assertEqual([c["t"] for c in house["cards"]], ["Tax bills", "Protecting the unborn"])
+        hearing = house["cards"][1]
+        self.assertEqual(hearing["s"][0]["w"], [{"n": "Dr. A", "o": [["President, Group", "https://docs/a.pdf"]],
+                                                 "m": ""}])
+        self.assertEqual(house["cards"][0]["ar"], ["Abortion"])          # from the bill it takes up
+        self.assertIn("2 committee meetings on our issues", house["about"])
+        senate = got["senate"]["cards"][0]
+        self.assertIn("not collected for the Senate", senate["s"][0]["b"])
