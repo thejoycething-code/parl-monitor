@@ -89,9 +89,11 @@ revoke all on public.pm_ally_tokens from anon, authenticated;
 
 -- Check after the first sync that ran ally_refresh: allies can read the
 -- allowed tables and none of the denied ones. Both counts should be 0.
---   select count(*) from pg_tables where schemaname = 'pm'
---     and tablename in ('campaign_performance', 'fundraising_series', '_profiles', '_editions', '_tables', '_fiveca')
---     and has_table_privilege('pm_ally_reader', 'pm.' || quote_ident(tablename), 'SELECT');
+--   with t as materialized (select c.oid, c.relname from pg_class c join pg_namespace n on n.oid = c.relnamespace
+--     where n.nspname = 'pm' and c.relkind = 'r')
+--   select count(*) from t where relname in ('campaign_performance', 'fundraising_series', '_profiles', '_editions', '_tables', '_fiveca')
+--     and has_table_privilege('pm_ally_reader', t.oid, 'SELECT');
+--   (Materialized first: Postgres may otherwise test tables outside pm and fail.)
 --   select count(*) from information_schema.column_privileges
 --     where grantee = 'pm_ally_reader' and table_schema = 'pm'
 --     and column_name ~* '(^|_)(amount|donations?|raised|revenue|spend|budget|supporters?)(_|$)'
