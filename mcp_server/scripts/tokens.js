@@ -36,6 +36,10 @@ const base = url.trim().replace(/\/rest\/v1\/?$/, '').replace(/\/+$/, '');
 const H = { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' };
 const ALLIES = process.argv[2] === '--allies';
 if (ALLIES) process.argv.splice(2, 1);
+// Ally keys never expire (Chris, 24 November 2026): they stay until revoked,
+// one by one or a whole organisation at once with revoke-org. Staff keys keep
+// their 90 days. A null expires_at is live (lib/tokens.js live()).
+const EXPIRES = !ALLIES;
 const T = `${base}/rest/v1/${ALLIES ? 'pm_ally_tokens' : 'pm_access_tokens'}`;
 // "<org>--<person>": each part lower case, letters, digits and single hyphens.
 const ALLY_NAME = /^([a-z0-9][a-z0-9-]{0,40})--[a-z0-9][a-z0-9-]{0,40}$/;
@@ -62,7 +66,7 @@ async function add(rawName, note) {
   if (!name) throw new Error('a name is required, e.g. add candela');
   if (ALLIES && !ALLY_NAME.test(name)) throw new Error('an ally key is named "<org>--<person>", e.g. facl-example--jane');
   if (await active(name)) throw new Error(`"${name}" already has an active token. Use: rotate ${name}`);
-  const expiresAt = new Date(Date.now() + TTL_DAYS * 86400_000);
+  const expiresAt = EXPIRES ? new Date(Date.now() + TTL_DAYS * 86400_000) : null;
   // No leading '_' after the prefix: base64url allows it, but a token that
   // reads as "pmon__..." invites a mangled copy-paste.
   let token;
@@ -71,11 +75,11 @@ async function add(rawName, note) {
   if (weak) throw new Error(`generated token judged weak (${weak}) - this should not happen`);
   await rest('', {
     method: 'POST', headers: { Prefer: 'return=minimal' },
-    body: JSON.stringify([{ name, ...(ALLIES ? { org: name.split('--')[0] } : {}), token_hash: hash(token), note: note || null, created_by: os.userInfo().username, expires_at: expiresAt.toISOString() }]),
+    body: JSON.stringify([{ name, ...(ALLIES ? { org: name.split('--')[0] } : {}), token_hash: hash(token), note: note || null, created_by: os.userInfo().username, expires_at: expiresAt ? expiresAt.toISOString() : null }]),
   });
   console.log(`\nToken for ${name}${note ? ` (${note})` : ''} - shown ONCE, not stored anywhere:\n`);
   console.log(`  ${token}\n`);
-  console.log(`Valid for ${TTL_DAYS} days — expires ${expiresAt.toISOString().slice(0, 10)}.`);
+  console.log(expiresAt ? `Valid for ${TTL_DAYS} days — expires ${expiresAt.toISOString().slice(0, 10)}.` : 'Never expires. Withdraw it with revoke (or revoke-org for the whole organisation).');
   console.log('Send it to them privately. They paste it once on the consent page when connecting.');
   console.log(`To withdraw it: npm run tokens --${ALLIES ? ' --allies' : ''} revoke ${name}\n`);
 }
