@@ -1,0 +1,677 @@
+{
+ "event_start": "2026-11-11T15:04:23+00:00",
+ "title": "Health Bill",
+ "house": "Lords",
+ "date": "2026-11-11",
+ "ext_id": "B07B15EE-AB9A-4A65-B3A6-71C077E4B16A",
+ "event": "9ecac115-b6c4-4cff-ae9c-ab8d65b3c205",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/9ecac115-b6c4-4cff-ae9c-ab8d65b3c205_0D62A9b/materials/6y3f4fqINL_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {
+  "4098": {
+   "stance": 0,
+   "why": "Occupational health and NEET amendment; no CitizenGO area touched.",
+   "words": 3580,
+   "by": "session"
+  },
+  "347": {
+   "stance": 0,
+   "why": "Minister responds on dentistry duty amendments; no CitizenGO area touched.",
+   "words": 2576,
+   "by": "session"
+  },
+  "4719": {
+   "stance": 0,
+   "why": "Workplace autonomy and youth mental health consultation; no CitizenGO area touched.",
+   "words": 2510,
+   "by": "session"
+  },
+  "3798": {
+   "stance": 0,
+   "why": "Coastal health inequalities and oral health; no CitizenGO area touched.",
+   "words": 2053,
+   "by": "session"
+  },
+  "5366": {
+   "stance": 0,
+   "why": "NHS dentistry access scheme including pregnant women and transplant patients; no stance on listed areas.",
+   "words": 1939,
+   "by": "session"
+  },
+  "5425": {
+   "stance": 0,
+   "why": "Minister on health and work programmes; no CitizenGO area touched.",
+   "words": 1617,
+   "by": "session"
+  },
+  "1649": {
+   "stance": 0,
+   "why": "Climate change duties on NHS bodies; no CitizenGO area touched.",
+   "words": 1457,
+   "by": "session"
+  },
+  "3830": {
+   "stance": 0,
+   "why": "Employment as a health benefit in east London; no CitizenGO area touched.",
+   "words": 1338,
+   "by": "session"
+  },
+  "5027": {
+   "stance": 0,
+   "why": "NHS data and single patient record procurement; no CitizenGO area touched.",
+   "words": 1313,
+   "by": "session"
+  },
+  "1511": {
+   "stance": 0,
+   "why": "Annual report on NHS procurement of medical devices; no CitizenGO area touched.",
+   "words": 1302,
+   "by": "session"
+  },
+  "5462": {
+   "stance": 0,
+   "why": "Review of work in young people's mental illness recovery; no CitizenGO area touched.",
+   "words": 1160,
+   "by": "session"
+  },
+  "3609": {
+   "stance": 0,
+   "why": "Children's dental decay prevention and fluoridation; no CitizenGO area touched.",
+   "words": 797,
+   "by": "session"
+  },
+  "123": {
+   "stance": 0,
+   "why": "Dental contract reform and capitation; no CitizenGO area touched.",
+   "words": 774,
+   "by": "session"
+  },
+  "2024": {
+   "stance": 0,
+   "why": "Access to NHS dentistry and reporting amendment; no CitizenGO area touched.",
+   "words": 676,
+   "by": "session"
+  },
+  "2000": {
+   "stance": 0,
+   "why": "Ambulance response times and corridor care; no CitizenGO area touched.",
+   "words": 651,
+   "by": "session"
+  },
+  "4258": {
+   "stance": 0,
+   "why": "NHS data sovereignty and supplier access; no CitizenGO area touched.",
+   "words": 628,
+   "by": "session"
+  },
+  "3783": {
+   "stance": 0,
+   "why": "Climate resilience plans for NHS bodies; no CitizenGO area touched.",
+   "words": 563,
+   "by": "session"
+  },
+  "4081": {
+   "stance": 0,
+   "why": "Equitable access to NHS dentistry; no CitizenGO area touched.",
+   "words": 532,
+   "by": "session"
+  },
+  "4190": {
+   "stance": 0,
+   "why": "NHS staff sickness, stress and suicide; no CitizenGO area touched.",
+   "words": 490,
+   "by": "session"
+  },
+  "4704": {
+   "stance": 0,
+   "why": "Heatwave risks to health including pregnancy; no stance on listed areas.",
+   "words": 485,
+   "by": "session"
+  },
+  "3396": {
+   "stance": 0,
+   "why": "NHS data governance and vendor lock-in; no CitizenGO area touched.",
+   "words": 324,
+   "by": "session"
+  },
+  "4909": {
+   "stance": 0,
+   "why": "Ill health, economic inactivity and sick notes; no CitizenGO area touched.",
+   "words": 231,
+   "by": "session"
+  },
+  "3766": {
+   "stance": 0,
+   "why": "Gum disease links to cardiovascular health and dentistry reporting; no CitizenGO area touched.",
+   "words": 218,
+   "by": "session"
+  },
+  "57": {
+   "stance": 0,
+   "why": "Urgent dental treatment, child extractions and fluoridation; no CitizenGO area touched.",
+   "words": 212,
+   "by": "session"
+  },
+  "4333": {
+   "stance": 0,
+   "why": "Correction on ambulance staff sickness and ICB reporting query; no CitizenGO area touched.",
+   "words": 79,
+   "by": "session"
+  }
+ },
+ "areas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "speakers": [
+  {
+   "key": "4098",
+   "name": "Baroness Coffey",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T15:55:00+00:00",
+     "2026-11-11T15:59:40+00:00"
+    ],
+    [
+     "2026-11-11T16:36:03+00:00",
+     "2026-11-11T16:36:58+00:00"
+    ],
+    [
+     "2026-11-11T16:37:04+00:00",
+     "2026-11-11T16:37:12+00:00"
+    ],
+    [
+     "2026-11-11T16:37:34+00:00",
+     "2026-11-11T16:39:33+00:00"
+    ],
+    [
+     "2026-11-11T16:39:33+00:00",
+     "2026-11-11T16:43:13+00:00"
+    ],
+    [
+     "2026-11-11T17:30:22+00:00",
+     "2026-11-11T17:31:49+00:00"
+    ],
+    [
+     "2026-11-11T17:31:49+00:00",
+     "2026-11-11T17:37:03+00:00"
+    ],
+    [
+     "2026-11-11T17:37:27+00:00",
+     "2026-11-11T17:37:57+00:00"
+    ],
+    [
+     "2026-11-11T18:16:21+00:00",
+     "2026-11-11T18:17:57+00:00"
+    ],
+    [
+     "2026-11-11T18:37:56+00:00",
+     "2026-11-11T18:42:15+00:00"
+    ],
+    [
+     "2026-11-11T18:58:34+00:00",
+     "2026-11-11T18:58:58+00:00"
+    ]
+   ],
+   "first": "2026-11-11T15:55:00+00:00"
+  },
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-11-11T17:18:38+00:00",
+     "2026-11-11T17:27:05+00:00"
+    ],
+    [
+     "2026-11-11T17:30:00+00:00",
+     "2026-11-11T17:30:22+00:00"
+    ],
+    [
+     "2026-11-11T18:00:00+00:00",
+     "2026-11-11T18:04:43+00:00"
+    ],
+    [
+     "2026-11-11T18:06:06+00:00",
+     "2026-11-11T18:06:17+00:00"
+    ],
+    [
+     "2026-11-11T18:06:25+00:00",
+     "2026-11-11T18:09:28+00:00"
+    ],
+    [
+     "2026-11-11T18:09:47+00:00",
+     "2026-11-11T18:10:04+00:00"
+    ],
+    [
+     "2026-11-11T18:15:00+00:00",
+     "2026-11-11T18:15:31+00:00"
+    ],
+    [
+     "2026-11-11T18:16:00+00:00",
+     "2026-11-11T18:16:21+00:00"
+    ]
+   ],
+   "first": "2026-11-11T17:18:38+00:00"
+  },
+  {
+   "key": "4719",
+   "name": "Baroness Bennett of Manor Castle",
+   "party": "GP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:15:00+00:00",
+     "2026-11-11T16:18:18+00:00"
+    ],
+    [
+     "2026-11-11T16:56:57+00:00",
+     "2026-11-11T16:58:53+00:00"
+    ],
+    [
+     "2026-11-11T18:33:51+00:00",
+     "2026-11-11T18:37:56+00:00"
+    ],
+    [
+     "2026-11-11T18:57:34+00:00",
+     "2026-11-11T18:58:18+00:00"
+    ],
+    [
+     "2026-11-11T19:15:00+00:00",
+     "2026-11-11T19:22:09+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:15:00+00:00"
+  },
+  {
+   "key": "3798",
+   "name": "Lord Patel of Bradford",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:47:53+00:00",
+     "2026-11-11T16:53:47+00:00"
+    ],
+    [
+     "2026-11-11T17:27:05+00:00",
+     "2026-11-11T17:27:45+00:00"
+    ],
+    [
+     "2026-11-11T17:37:57+00:00",
+     "2026-11-11T17:44:00+00:00"
+    ],
+    [
+     "2026-11-11T18:10:04+00:00",
+     "2026-11-11T18:11:08+00:00"
+    ],
+    [
+     "2026-11-11T18:15:31+00:00",
+     "2026-11-11T18:16:00+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:47:53+00:00"
+  },
+  {
+   "key": "5366",
+   "name": "Baroness Pidgeon",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T17:06:48+00:00",
+     "2026-11-11T17:10:37+00:00"
+    ],
+    [
+     "2026-11-11T17:48:50+00:00",
+     "2026-11-11T17:54:11+00:00"
+    ],
+    [
+     "2026-11-11T18:04:43+00:00",
+     "2026-11-11T18:06:06+00:00"
+    ],
+    [
+     "2026-11-11T18:06:17+00:00",
+     "2026-11-11T18:06:25+00:00"
+    ],
+    [
+     "2026-11-11T18:46:32+00:00",
+     "2026-11-11T18:49:15+00:00"
+    ]
+   ],
+   "first": "2026-11-11T17:06:48+00:00"
+  },
+  {
+   "key": "5425",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Hyde of Bemerton",
+   "spans": [
+    [
+     "2026-11-11T16:30:00+00:00",
+     "2026-11-11T16:33:48+00:00"
+    ],
+    [
+     "2026-11-11T16:35:11+00:00",
+     "2026-11-11T16:36:03+00:00"
+    ],
+    [
+     "2026-11-11T18:52:05+00:00",
+     "2026-11-11T18:57:34+00:00"
+    ],
+    [
+     "2026-11-11T18:58:18+00:00",
+     "2026-11-11T18:58:34+00:00"
+    ],
+    [
+     "2026-11-11T18:58:58+00:00",
+     "2026-11-11T18:59:33+00:00"
+    ],
+    [
+     "2026-11-11T19:45:00+00:00",
+     "2026-11-11T19:45:20+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:30:00+00:00"
+  },
+  {
+   "key": "1649",
+   "name": "Baroness Hayman",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T18:17:57+00:00",
+     "2026-11-11T18:25:59+00:00"
+    ],
+    [
+     "2026-11-11T19:00:00+00:00",
+     "2026-11-11T19:01:52+00:00"
+    ]
+   ],
+   "first": "2026-11-11T18:17:57+00:00"
+  },
+  {
+   "key": "3830",
+   "name": "Lord Mawson",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:18:18+00:00",
+     "2026-11-11T16:23:17+00:00"
+    ],
+    [
+     "2026-11-11T16:33:48+00:00",
+     "2026-11-11T16:35:11+00:00"
+    ],
+    [
+     "2026-11-11T17:10:37+00:00",
+     "2026-11-11T17:13:27+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:18:18+00:00"
+  },
+  {
+   "key": "5027",
+   "name": "Lord Tarassenko",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T19:01:52+00:00",
+     "2026-11-11T19:10:43+00:00"
+    ]
+   ],
+   "first": "2026-11-11T19:01:52+00:00"
+  },
+  {
+   "key": "1511",
+   "name": "Lord Austin of Dudley",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T19:30:00+00:00",
+     "2026-11-11T19:38:46+00:00"
+    ]
+   ],
+   "first": "2026-11-11T19:30:00+00:00"
+  },
+  {
+   "key": "5462",
+   "name": "Lord Singh of Solihull",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:00:00+00:00",
+     "2026-11-11T16:07:50+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:00:00+00:00"
+  },
+  {
+   "key": "3609",
+   "name": "Baroness Finlay of Llandaff",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:55:17+00:00",
+     "2026-11-11T16:56:57+00:00"
+    ],
+    [
+     "2026-11-11T17:45:00+00:00",
+     "2026-11-11T17:48:50+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:55:17+00:00"
+  },
+  {
+   "key": "123",
+   "name": "Lord Lansley",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T17:00:00+00:00",
+     "2026-11-11T17:05:15+00:00"
+    ]
+   ],
+   "first": "2026-11-11T17:00:00+00:00"
+  },
+  {
+   "key": "2024",
+   "name": "Lord Hunt of Kings Heath",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:36:58+00:00",
+     "2026-11-11T16:37:04+00:00"
+    ],
+    [
+     "2026-11-11T16:37:12+00:00",
+     "2026-11-11T16:37:34+00:00"
+    ],
+    [
+     "2026-11-11T16:45:00+00:00",
+     "2026-11-11T16:47:53+00:00"
+    ],
+    [
+     "2026-11-11T18:45:00+00:00",
+     "2026-11-11T18:46:32+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:36:58+00:00"
+  },
+  {
+   "key": "2000",
+   "name": "Earl Howe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T17:54:11+00:00",
+     "2026-11-11T17:55:53+00:00"
+    ],
+    [
+     "2026-11-11T18:49:15+00:00",
+     "2026-11-11T18:52:05+00:00"
+    ]
+   ],
+   "first": "2026-11-11T17:54:11+00:00"
+  },
+  {
+   "key": "4258",
+   "name": "Baroness Kidron",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T19:38:46+00:00",
+     "2026-11-11T19:43:03+00:00"
+    ]
+   ],
+   "first": "2026-11-11T19:38:46+00:00"
+  },
+  {
+   "key": "3783",
+   "name": "Lord Crisp",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T18:30:00+00:00",
+     "2026-11-11T18:33:51+00:00"
+    ]
+   ],
+   "first": "2026-11-11T18:30:00+00:00"
+  },
+  {
+   "key": "4081",
+   "name": "Lord Evans of Rainow",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T17:15:00+00:00",
+     "2026-11-11T17:18:38+00:00"
+    ]
+   ],
+   "first": "2026-11-11T17:15:00+00:00"
+  },
+  {
+   "key": "4190",
+   "name": "Baroness Hollins",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:07:50+00:00",
+     "2026-11-11T16:11:12+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:07:50+00:00"
+  },
+  {
+   "key": "4704",
+   "name": "Baroness Boycott",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T18:25:59+00:00",
+     "2026-11-11T18:29:19+00:00"
+    ]
+   ],
+   "first": "2026-11-11T18:25:59+00:00"
+  },
+  {
+   "key": "3396",
+   "name": "Lord Clement-Jones",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T19:10:43+00:00",
+     "2026-11-11T19:12:58+00:00"
+    ]
+   ],
+   "first": "2026-11-11T19:10:43+00:00"
+  },
+  {
+   "key": "4909",
+   "name": "Lord Kamall",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:23:17+00:00",
+     "2026-11-11T16:24:55+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:23:17+00:00"
+  },
+  {
+   "key": "3766",
+   "name": "Lord Kakkar",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T17:05:15+00:00",
+     "2026-11-11T17:06:48+00:00"
+    ]
+   ],
+   "first": "2026-11-11T17:05:15+00:00"
+  },
+  {
+   "key": "57",
+   "name": "Lord Young of Cookham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T16:53:47+00:00",
+     "2026-11-11T16:55:17+00:00"
+    ]
+   ],
+   "first": "2026-11-11T16:53:47+00:00"
+  },
+  {
+   "key": "4333",
+   "name": "Lord Scriven",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T17:37:03+00:00",
+     "2026-11-11T17:37:27+00:00"
+    ],
+    [
+     "2026-11-11T18:09:28+00:00",
+     "2026-11-11T18:09:47+00:00"
+    ]
+   ],
+   "first": "2026-11-11T17:37:03+00:00"
+  }
+ ]
+}

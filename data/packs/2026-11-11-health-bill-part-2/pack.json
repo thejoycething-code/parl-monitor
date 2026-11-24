@@ -1,0 +1,516 @@
+{
+ "event_start": "2026-11-11T15:04:23+00:00",
+ "title": "Health Bill",
+ "house": "Lords",
+ "date": "2026-11-11",
+ "ext_id": "807661E0-C838-4EF8-B5BE-ACE1EEF738BB",
+ "event": "9ecac115-b6c4-4cff-ae9c-ab8d65b3c205",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2F0F8Fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/9ecac115-b6c4-4cff-ae9c-ab8d65b3c205_0D62A9b/materials/6y3f4fqINL_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {
+  "4909": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 1613,
+   "by": "session"
+  },
+  "4098": {
+   "stance": 1,
+   "why": "Defends others' right to hold contested views as a matter of freedom of speech and thought.",
+   "words": 1270,
+   "by": "session"
+  },
+  "347": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 1261,
+   "by": "session"
+  },
+  "2484": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 1200,
+   "by": "session"
+  },
+  "123": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 1120,
+   "by": "session"
+  },
+  "4333": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 959,
+   "by": "session"
+  },
+  "5369": {
+   "stance": 0,
+   "why": "Backs a medical disinformation strategy without proposing speech restrictions; direction on free speech unclear.",
+   "words": 912,
+   "by": "session"
+  },
+  "5425": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 912,
+   "by": "session"
+  },
+  "4196": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 867,
+   "by": "session"
+  },
+  "5366": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 708,
+   "by": "session"
+  },
+  "2000": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 513,
+   "by": "session"
+  },
+  "2542": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 463,
+   "by": "session"
+  },
+  "2024": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 439,
+   "by": "session"
+  },
+  "57": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 394,
+   "by": "session"
+  },
+  "4928": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 392,
+   "by": "session"
+  },
+  "2501": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 382,
+   "by": "session"
+  },
+  "3862": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 380,
+   "by": "session"
+  },
+  "4330": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 371,
+   "by": "session"
+  },
+  "4700": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 358,
+   "by": "session"
+  },
+  "5027": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 357,
+   "by": "session"
+  },
+  "4719": {
+   "stance": 0,
+   "why": "Raises tech oligarch security risks in NHS contracts; does not address free speech.",
+   "words": 355,
+   "by": "session"
+  },
+  "3396": {
+   "stance": 0,
+   "why": "NHS commissioning, procurement or public health speech; does not touch free speech.",
+   "words": 110,
+   "by": "session"
+  }
+ },
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "4909",
+   "name": "Lord Kamall",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T20:38:25+00:00",
+     "2026-11-11T20:40:59+00:00"
+    ],
+    [
+     "2026-11-11T20:41:13+00:00",
+     "2026-11-11T20:43:28+00:00"
+    ],
+    [
+     "2026-11-11T21:30:00+00:00",
+     "2026-11-11T21:36:13+00:00"
+    ]
+   ],
+   "first": "2026-11-11T20:38:25+00:00"
+  },
+  {
+   "key": "4098",
+   "name": "Baroness Coffey",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T20:30:00+00:00",
+     "2026-11-11T20:38:25+00:00"
+    ],
+    [
+     "2026-11-11T20:40:59+00:00",
+     "2026-11-11T20:41:13+00:00"
+    ]
+   ],
+   "first": "2026-11-11T20:30:00+00:00"
+  },
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-11-11T20:45:00+00:00",
+     "2026-11-11T20:47:14+00:00"
+    ],
+    [
+     "2026-11-11T20:47:30+00:00",
+     "2026-11-11T20:51:14+00:00"
+    ],
+    [
+     "2026-11-11T20:51:40+00:00",
+     "2026-11-11T20:51:52+00:00"
+    ],
+    [
+     "2026-11-11T20:52:27+00:00",
+     "2026-11-11T20:53:31+00:00"
+    ],
+    [
+     "2026-11-11T21:00:40+00:00",
+     "2026-11-11T21:00:50+00:00"
+    ],
+    [
+     "2026-11-11T21:01:31+00:00",
+     "2026-11-11T21:01:54+00:00"
+    ],
+    [
+     "2026-11-11T22:39:57+00:00",
+     "2026-11-11T22:41:13+00:00"
+    ]
+   ],
+   "first": "2026-11-11T20:45:00+00:00"
+  },
+  {
+   "key": "2484",
+   "name": "Lord Rennard",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T21:04:22+00:00",
+     "2026-11-11T21:11:14+00:00"
+    ],
+    [
+     "2026-11-11T21:46:09+00:00",
+     "2026-11-11T21:47:29+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:04:22+00:00"
+  },
+  {
+   "key": "123",
+   "name": "Lord Lansley",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T21:47:29+00:00",
+     "2026-11-11T21:54:46+00:00"
+    ],
+    [
+     "2026-11-11T22:45:00+00:00",
+     "2026-11-11T22:45:22+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:47:29+00:00"
+  },
+  {
+   "key": "4333",
+   "name": "Lord Scriven",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T20:51:14+00:00",
+     "2026-11-11T20:51:40+00:00"
+    ],
+    [
+     "2026-11-11T20:51:52+00:00",
+     "2026-11-11T20:52:27+00:00"
+    ],
+    [
+     "2026-11-11T21:22:15+00:00",
+     "2026-11-11T21:24:31+00:00"
+    ],
+    [
+     "2026-11-11T22:08:50+00:00",
+     "2026-11-11T22:12:18+00:00"
+    ]
+   ],
+   "first": "2026-11-11T20:51:14+00:00"
+  },
+  {
+   "key": "5369",
+   "name": "Baroness Cass",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T21:17:43+00:00",
+     "2026-11-11T21:22:15+00:00"
+    ],
+    [
+     "2026-11-11T21:45:00+00:00",
+     "2026-11-11T21:45:38+00:00"
+    ],
+    [
+     "2026-11-11T22:12:18+00:00",
+     "2026-11-11T22:13:29+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:17:43+00:00"
+  },
+  {
+   "key": "5425",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Hyde of Bemerton",
+   "spans": [
+    [
+     "2026-11-11T21:36:13+00:00",
+     "2026-11-11T21:41:58+00:00"
+    ],
+    [
+     "2026-11-11T21:45:38+00:00",
+     "2026-11-11T21:46:09+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:36:13+00:00"
+  },
+  {
+   "key": "4196",
+   "name": "Lord Sharkey",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:15:00+00:00",
+     "2026-11-11T22:20:52+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:15:00+00:00"
+  },
+  {
+   "key": "5366",
+   "name": "Baroness Pidgeon",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T21:24:31+00:00",
+     "2026-11-11T21:25:37+00:00"
+    ],
+    [
+     "2026-11-11T22:32:38+00:00",
+     "2026-11-11T22:36:26+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:24:31+00:00"
+  },
+  {
+   "key": "2000",
+   "name": "Earl Howe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:36:26+00:00",
+     "2026-11-11T22:39:57+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:36:26+00:00"
+  },
+  {
+   "key": "2542",
+   "name": "Baroness Scott of Needham Market",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:05:39+00:00",
+     "2026-11-11T22:08:50+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:05:39+00:00"
+  },
+  {
+   "key": "2024",
+   "name": "Lord Hunt of Kings Heath",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:02:38+00:00",
+     "2026-11-11T22:05:39+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:02:38+00:00"
+  },
+  {
+   "key": "57",
+   "name": "Lord Young of Cookham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T21:15:00+00:00",
+     "2026-11-11T21:17:43+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:15:00+00:00"
+  },
+  {
+   "key": "4928",
+   "name": "Lord Harlech",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:25:55+00:00",
+     "2026-11-11T22:28:37+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:25:55+00:00"
+  },
+  {
+   "key": "2501",
+   "name": "Baroness Barker",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:30:00+00:00",
+     "2026-11-11T22:32:38+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:30:00+00:00"
+  },
+  {
+   "key": "3862",
+   "name": "Baroness Grey-Thompson",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:00:00+00:00",
+     "2026-11-11T22:02:38+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:00:00+00:00"
+  },
+  {
+   "key": "4330",
+   "name": "Baroness Chisholm of Owlpen",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:20:52+00:00",
+     "2026-11-11T22:23:26+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:20:52+00:00"
+  },
+  {
+   "key": "4700",
+   "name": "Baroness Sater",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T22:23:26+00:00",
+     "2026-11-11T22:25:55+00:00"
+    ]
+   ],
+   "first": "2026-11-11T22:23:26+00:00"
+  },
+  {
+   "key": "5027",
+   "name": "Lord Tarassenko",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T21:01:54+00:00",
+     "2026-11-11T21:04:22+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:01:54+00:00"
+  },
+  {
+   "key": "4719",
+   "name": "Baroness Bennett of Manor Castle",
+   "party": "GP",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T21:00:50+00:00",
+     "2026-11-11T21:01:31+00:00"
+    ],
+    [
+     "2026-11-11T21:11:14+00:00",
+     "2026-11-11T21:13:06+00:00"
+    ]
+   ],
+   "first": "2026-11-11T21:00:50+00:00"
+  },
+  {
+   "key": "3396",
+   "name": "Lord Clement-Jones",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-11T20:47:14+00:00",
+     "2026-11-11T20:47:30+00:00"
+    ],
+    [
+     "2026-11-11T21:00:00+00:00",
+     "2026-11-11T21:00:40+00:00"
+    ]
+   ],
+   "first": "2026-11-11T20:47:14+00:00"
+  }
+ ]
+}
