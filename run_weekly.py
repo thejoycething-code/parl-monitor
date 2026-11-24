@@ -84,7 +84,8 @@ def build_board_rows(client, run_date, closed_bill_ids=None, wl=None):
     closures = board.discover_closures(candidates, session, run_date,
                                        closed_bill_ids=closed_bill_ids or set())
     closures = [decorate(row, candidate_specs.get(row.bill_id, {})) for row in closures]
-    return rows + closures, closures
+    # Closed live bills are recorded too (24 November 2026, board.split_board_rows).
+    return board.split_board_rows(rows, closures, closed_bill_ids)
 
 
 def holyrood_rows(client, watchlist):
