@@ -1,33 +1,5 @@
 {
  "entries": {
-  "dr1:resolucao-assembleia-republica/266-2026-1182082466": {
-   "body": "Assembleia da República",
-   "closing_date": null,
-   "doc_id": "dr1:resolucao-assembleia-republica/266-2026-1182082466",
-   "doc_type": "publication",
-   "published": "2026-10-19",
-   "refs": [],
-   "seen": "2026-10-19",
-   "source": "dr1",
-   "status": "Diário da República, Série I",
-   "summary": "Recomenda ao Governo o desenvolvimento de uma estratégia nacional para a natalidade nas áreas da fiscalidade e da segurança social.",
-   "title": "Resolução da Assembleia da República n.º 266/2026: Recomenda ao Governo o desenvolvimento de uma estratégia nacional para a natalidade nas áreas da fiscalidade e da segurança social.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/266-2026-1182082466"
-  },
-  "dr1:resolucao-assembleia-republica/269-2026-1182082469": {
-   "body": "Assembleia da República",
-   "closing_date": null,
-   "doc_id": "dr1:resolucao-assembleia-republica/269-2026-1182082469",
-   "doc_type": "publication",
-   "published": "2026-10-19",
-   "refs": [],
-   "seen": "2026-10-19",
-   "source": "dr1",
-   "status": "Diário da República, Série I",
-   "summary": "Recomenda ao Governo a promoção do aumento da taxa de natalidade no âmbito da tributação fiscal e das prestações sociais.",
-   "title": "Resolução da Assembleia da República n.º 269/2026: Recomenda ao Governo a promoção do aumento da taxa de natalidade no âmbito da tributação fiscal e das prestações sociais.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/269-2026-1182082469"
-  },
   "dr1:resolucao-conselho-ministros/213-2026-1190370818": {
    "body": "Presidência do Conselho de Ministros",
    "closing_date": null,
@@ -293,34 +265,6 @@
    "summary": "Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Conclusão do período experimental na carreira e categoria de técnico superior.",
    "title": "Despacho (extrato) n.º 14124/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Conclusão do período experimental na carreira e categoria de técnico superior.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14124-2026-1196086999"
-  },
-  "dr2c:despacho/12687-2026-1182870587": {
-   "body": "Saúde - Gabinete da Secretária de Estado da Saúde",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/12687-2026-1182870587",
-   "doc_type": "regulation",
-   "published": "2026-10-19",
-   "refs": [],
-   "seen": "2026-10-19",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Atualiza os limites máximos da compensação atribuída aos dadores de gâmetas e revoga o Despacho n.º 3192/2017, de 17 de abril.",
-   "title": "Despacho n.º 12687/2026: Atualiza os limites máximos da compensação atribuída aos dadores de gâmetas e revoga o Despacho n.º 3192/2017, de 17 de abril.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/12687-2026-1182870587"
-  },
-  "dr2c:despacho/12688-2026-1182870588": {
-   "body": "Saúde - Gabinete da Secretária de Estado da Saúde",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/12688-2026-1182870588",
-   "doc_type": "regulation",
-   "published": "2026-10-19",
-   "refs": [],
-   "seen": "2026-10-19",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Determina a adoção de medidas destinadas a reforçar o acesso dos centros públicos de procriação medicamente assistida a células reprodutivas.",
-   "title": "Despacho n.º 12688/2026: Determina a adoção de medidas destinadas a reforçar o acesso dos centros públicos de procriação medicamente assistida a células reprodutivas.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/12688-2026-1182870588"
   },
   "dr2c:despacho/12719-2026-1182979618": {
    "body": "Presidência do Conselho de Ministros - Autoridade de Gestão do Programa do Fundo para o Asilo, a Migração e a Integração 2030",
@@ -1080,5 +1024,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-11-23"
+ "updated": "2026-11-24"
 }
