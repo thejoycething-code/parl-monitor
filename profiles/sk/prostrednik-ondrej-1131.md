@@ -15,12 +15,16 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
+- conversion practices (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; conflicting (1 item point the other way)).
+- gender medicine and children (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
+- marriage and family (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
 - parental rights and education (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/sk-5ca-*.csv).
+- From the sheets (data/5ca/sk-5ca-*.csv): 4 of these 10 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +35,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (778): “? (zdržal sa)” 434, “Z (za)” 188, “P (proti)” 104, “0 (neprítomný)” 52.
 By area (every vote): abortion: “? (zdržal sa)” 16, “Z (za)” 16, “P (proti)” 7, “0 (neprítomný)” 4; sex-based rights: “Z (za)” 15, “P (proti)” 14, “? (zdržal sa)” 11, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 60, “? (zdržal sa)” 57, “P (proti)” 39, “0 (neprítomný)” 5; free speech and civil liberties: “P (proti)” 51, “? (zdržal sa)” 13, “Z (za)” 12, “0 (neprítomný)” 2; religious freedom: “Z (za)” 22, “0 (neprítomný)” 20, “? (zdržal sa)” 8, “P (proti)” 2; marriage and family: “? (zdržal sa)” 395, “Z (za)” 133, “P (proti)” 38, “0 (neprítomný)” 27; surrogacy and embryology: “P (proti)” 12, “Z (za)” 4, “0 (neprítomný)” 2, “? (zdržal sa)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “Z (za)” 13, “? (zdržal sa)” 8, “P (proti)” 2, “0 (neprítomný)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 292 vote(s): with their party's majority 292, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 3, against us 13 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

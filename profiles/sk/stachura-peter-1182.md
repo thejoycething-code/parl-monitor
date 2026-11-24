@@ -15,12 +15,14 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/sk-5ca-*.csv).
+- assisted dying (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-11-27; weak (automatic verdict, not signed off)).
+- marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +33,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (778): “? (zdržal sa)” 267, “Z (za)” 267, “0 (neprítomný)” 166, “P (proti)” 76, “N (nehlasoval)” 2.
 By area (every vote): abortion: “? (zdržal sa)” 23, “Z (za)” 17, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 21, “Z (za)” 10, “0 (neprítomný)” 8, “P (proti)” 4; parental rights and education: “Z (za)” 76, “? (zdržal sa)” 54, “P (proti)” 17, “0 (neprítomný)” 13, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 47, “? (zdržal sa)” 11, “0 (neprítomný)” 10, “Z (za)” 10; religious freedom: “Z (za)” 28, “? (zdržal sa)” 17, “0 (neprítomný)” 4, “P (proti)” 3; marriage and family: “? (zdržal sa)” 216, “Z (za)” 207, “0 (neprítomný)” 146, “P (proti)” 23, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 2, “0 (neprítomný)” 1, “Z (za)” 1; organ donation: “? (zdržal sa)” 15, “Z (za)” 5, “0 (neprítomný)” 3, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 343 vote(s): with their party's majority 340, against it 3.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

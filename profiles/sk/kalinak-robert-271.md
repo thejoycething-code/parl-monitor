@@ -14,7 +14,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- abortion (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; neutral (spoke, no stance)).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -25,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (54): “Z (za)” 22, “P (proti)” 17, “? (zdržal sa)” 12, “0 (neprítomný)” 3.
 By area (every vote): abortion: “Z (za)” 1; sex-based rights: “P (proti)” 1; parental rights and education: “Z (za)” 9, “P (proti)” 5, “0 (neprítomný)” 3, “? (zdržal sa)” 3; free speech and civil liberties: “Z (za)” 5, “P (proti)” 4, “? (zdržal sa)” 1; religious freedom: “Z (za)” 1; marriage and family: “? (zdržal sa)” 8, “P (proti)” 7, “Z (za)” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

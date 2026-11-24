@@ -14,8 +14,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- abortion (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; conflicting (2 items point the other way)).
+- marriage and family (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
 - religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/sk-5ca-*.csv).
+- sex-based rights (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -26,7 +29,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (330): “Z (za)” 201, “? (zdržal sa)” 67, “P (proti)” 31, “0 (neprítomný)” 30, “N (nehlasoval)” 1.
 By area (every vote): abortion: “? (zdržal sa)” 22, “P (proti)” 14, “Z (za)” 13, “0 (neprítomný)” 3; sex-based rights: “Z (za)” 10, “P (proti)” 6, “? (zdržal sa)” 4, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 92, “? (zdržal sa)” 31, “0 (neprítomný)” 16, “P (proti)” 7; free speech and civil liberties: “Z (za)” 17, “0 (neprítomný)” 4, “? (zdržal sa)” 2; religious freedom: “Z (za)” 13, “P (proti)” 2; marriage and family: “Z (za)” 53, “? (zdržal sa)” 8, “0 (neprítomný)” 6, “P (proti)” 4; organ donation: “Z (za)” 6, “? (zdržal sa)” 1, “N (nehlasoval)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 231 vote(s): with their party's majority 221, against it 10.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

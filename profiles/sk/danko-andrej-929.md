@@ -15,12 +15,13 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
-- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
-- parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 6 rest on speech readings.
+- free speech and civil liberties (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
+- marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +32,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (961): “P (proti)” 588, “Z (za)” 257, “? (zdržal sa)” 57, “0 (neprítomný)” 51, “N (nehlasoval)” 8.
 By area (every vote): abortion: “Z (za)” 22, “P (proti)” 14, “? (zdržal sa)” 12, “N (nehlasoval)” 1; sex-based rights: “Z (za)” 27, “P (proti)” 21, “? (zdržal sa)” 6, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 110, “P (proti)” 82, “? (zdržal sa)” 32, “0 (neprítomný)” 17; free speech and civil liberties: “P (proti)” 48, “Z (za)” 43, “0 (neprítomný)” 5, “? (zdržal sa)” 2; religious freedom: “Z (za)” 31, “P (proti)” 26, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 468, “Z (za)” 121, “0 (neprítomný)” 24, “? (zdržal sa)” 23, “N (nehlasoval)” 7; surrogacy and embryology: “Z (za)” 11, “? (zdržal sa)” 5, “P (proti)” 3; prostitution and trafficking: “Z (za)” 3, “P (proti)” 1; organ donation: “Z (za)” 17, “P (proti)” 6, “0 (neprítomný)” 3, “? (zdržal sa)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 803 vote(s): with their party's majority 802, against it 1.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 12, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -13,7 +13,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- abortion (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -24,6 +28,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (202): “Z (za)” 99, “? (zdržal sa)” 52, “0 (neprítomný)” 33, “P (proti)” 18.
 By area (every vote): abortion: “P (proti)” 2, “? (zdržal sa)” 1; sex-based rights: “0 (neprítomný)” 4, “? (zdržal sa)” 3, “P (proti)” 2, “Z (za)” 1; parental rights and education: “Z (za)” 47, “? (zdržal sa)” 35, “0 (neprítomný)” 22, “P (proti)” 5; free speech and civil liberties: “Z (za)” 12, “P (proti)” 3, “0 (neprítomný)” 2, “? (zdržal sa)” 2; religious freedom: “P (proti)” 5, “? (zdržal sa)” 1, “Z (za)” 1; marriage and family: “Z (za)” 34, “? (zdržal sa)” 10, “0 (neprítomný)” 5, “P (proti)” 1; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 96, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

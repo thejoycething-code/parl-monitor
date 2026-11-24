@@ -15,12 +15,13 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; conflicting (1 item point the other way)).
+- marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-06; weak (automatic verdict, not signed off)).
+- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/sk-5ca-*.csv).
+- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +32,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (1096): “Z (za)” 640, “0 (neprítomný)” 219, “? (zdržal sa)” 165, “P (proti)” 55, “N (nehlasoval)” 17.
 By area (every vote): abortion: “? (zdržal sa)” 26, “Z (za)” 26, “0 (neprítomný)” 25, “P (proti)” 15, “N (nehlasoval)” 1; sex-based rights: “0 (neprítomný)” 19, “? (zdržal sa)” 18, “Z (za)” 15, “N (nehlasoval)” 8, “P (proti)” 4; parental rights and education: “Z (za)” 134, “? (zdržal sa)” 76, “0 (neprítomný)” 62, “P (proti)” 17, “N (nehlasoval)” 8; free speech and civil liberties: “0 (neprítomný)” 64, “Z (za)” 23, “? (zdržal sa)” 9, “P (proti)” 3, “N (nehlasoval)” 2; religious freedom: “Z (za)” 31, “? (zdržal sa)” 20, “0 (neprítomný)” 12, “P (proti)” 3, “N (nehlasoval)” 1; marriage and family: “Z (za)” 449, “0 (neprítomný)” 122, “? (zdržal sa)” 62, “P (proti)” 22, “N (nehlasoval)” 9; surrogacy and embryology: “N (nehlasoval)” 7, “0 (neprítomný)” 4, “? (zdržal sa)” 4, “Z (za)” 3, “P (proti)” 1; prostitution and trafficking: “0 (neprítomný)” 2, “? (zdržal sa)” 2; organ donation: “? (zdržal sa)” 15, “Z (za)” 10, “0 (neprítomný)” 4, “N (nehlasoval)” 2, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 705 vote(s): with their party's majority 699, against it 6.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 12, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -14,7 +14,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
@@ -25,6 +29,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (212): “Z (za)” 84, “? (zdržal sa)” 73, “P (proti)” 44, “0 (neprítomný)” 11.
 By area (every vote): abortion: “? (zdržal sa)” 2; sex-based rights: “Z (za)” 8, “? (zdržal sa)” 2, “P (proti)” 1; parental rights and education: “Z (za)” 36, “? (zdržal sa)” 33, “P (proti)” 26, “0 (neprítomný)” 4; free speech and civil liberties: “Z (za)” 4, “P (proti)” 2, “0 (neprítomný)” 1, “? (zdržal sa)” 1; religious freedom: “Z (za)” 5, “P (proti)” 2, “? (zdržal sa)” 1; marriage and family: “? (zdržal sa)” 34, “Z (za)” 27, “P (proti)” 13, “0 (neprítomný)” 6; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 128 vote(s): with their party's majority 128, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

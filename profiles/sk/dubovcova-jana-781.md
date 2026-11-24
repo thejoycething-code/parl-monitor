@@ -13,7 +13,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-29; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 Recorded positions (24): “Z (za)” 14, “P (proti)” 8, “0 (neprítomný)” 1, “? (zdržal sa)” 1.
 By area (every vote): parental rights and education: “Z (za)” 6, “P (proti)” 2; religious freedom: “Z (za)” 1; marriage and family: “Z (za)” 7, “P (proti)” 6, “0 (neprítomný)” 1, “? (zdržal sa)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 22, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +40,7 @@ The latest 20:
 | 24 May 2011 | P (proti) | SDKÚ - DS (at the vote) | [Hlasovanie o návrhu, nepokračovať v rokovaní o návrhu zákona. Návrh poslancov Národnej rady Slovenskej republiky Ľudovíta KANÍKA, Kamila KR…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=28490) | marriage and family, tier 2 |
 | 24 May 2011 | P (proti) | SDKÚ - DS (at the vote) | [Hlasovanie o návrhu, vrátiť návrh zákona na dopracovanie. Návrh poslancov Národnej rady Slovenskej republiky Ľudovíta KANÍKA, Kamila KRNÁČA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=28491) | marriage and family, tier 2 |
 | 24 May 2011 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ľudovíta KANÍKA, Kam…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=28492) | marriage and family, tier 2 |
-| 29 Mar 2011 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o návrhu uznesenia. Návrh poslancov Národnej rady Slovenskej republiky na prijatie Vyhlásenia Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=28298) | religious freedom, tier 2 |
+| 29 Mar 2011 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o návrhu uznesenia. Návrh poslancov Národnej rady Slovenskej republiky na prijatie Vyhlásenia Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=28298) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 1 Feb 2011 | P (proti) | SDKÚ - DS (at the vote) | [Hlasovanie o 1. pripomienke prezidenta Slovenskej republiky. Zákon zo 14. decembra 2010, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27963) | parental rights and education, tier 2 |
 | 1 Feb 2011 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o pripomienke 2 a 3 prezidenta Slovenskej republiky. Zákon zo 14. decembra 2010, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27964) | parental rights and education, tier 2 |
 | 1 Feb 2011 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Zákon zo 14. decembra 2010, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=27965) | parental rights and education, tier 2 |
