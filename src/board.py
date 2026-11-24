@@ -283,6 +283,25 @@ def discover_closures(bills, session_id, run_date, closed_bill_ids):
     return rows
 
 
+
+def split_board_rows(live_rows, discovered, closed_bill_ids=None):
+    """(board rows, closures to record) for one edition.
+
+    live_rows are build_row() results for the watchlist's live bills; one can
+    come back closed (an Act, or a lost reading the Bills API has not flagged).
+    discovered are discover_closures() results. A closed live row must be
+    recorded like a discovered one, or bills_board keeps saying "live" (24
+    November 2026: the Terminally Ill Adults (End of Life) Bill, 4157, lost its
+    second reading on 11 September but stayed "live, 2nd reading" in the table
+    the alerts and the MCP read, and re-rendered as defeated every week). A bill
+    already closed in an earlier edition is left out of both, so its closing
+    entry renders in exactly one edition.
+    """
+    done = set(closed_bill_ids or ())
+    kept = [r for r in live_rows if not (r.status == "closed" and r.bill_id in done)]
+    closed_live = [r for r in kept if r.status == "closed"]
+    return kept + list(discovered), closed_live + list(discovered)
+
 def load_closed_bill_ids(conn, exclude_edition=None):
     """Bill ids the board has already emitted a closing entry for.
 
