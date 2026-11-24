@@ -111,6 +111,14 @@ class History(unittest.TestCase):
         # Parliament 54 reaches back past 2019, so 53 is never asked.
         self.assertNotIn(("/Parliament53(2014-2018)", "desc"), client.asked)
 
+    def test_a_library_reply_that_is_not_json_is_a_fetch_error(self):
+        class Empty(Client):
+            def post_json(self, *a, **kw):
+                import json
+                return json.loads("")
+        with self.assertRaises(FetchError):
+            S._sa_library(Empty(), "7", "", "x")
+
     def test_sa_folders_are_highest_first(self):
         listing = {"folders": [{"folderName": "Parliament 54", "serverRelativeUrl": "/54"},
                                {"folderName": "Parliament 56 (2026-)", "serverRelativeUrl": "/56"},
@@ -128,6 +136,75 @@ class History(unittest.TestCase):
             self.assertIn("--since", per.argv)
             self.assertEqual(per.argv[per.argv.index("--since") + 1], "2010-01-01")
 
+
+class OldWord(unittest.TestCase):
+    """Victoria's 2010-2015 records are binary Word .doc (OLE), read with
+    macOS textutil on the Mini; elsewhere they are a gap, not a crash. The
+    text below is textutil's output for two real Minutes (Council, 14 October
+    2014 and 18 August 2015), cut to fewer names."""
+
+    MINUTES_2014 = ("13\tCASINO AND GAMBLING LEGISLATION AMENDMENT BILL 2014 \u2014 Debate resumed on the "
+                    "question, That the Bill be now read a second time.\n"
+                    "\tQuestion \u2014 put.\n"
+                    "\tThe Council divided \u2014 The President in the Chair.\n"
+                    "AYES, 5\tNOES, 2\n"
+                    "Mr Atkinson\nMr\u00a0 Drum\nMs Lewis (Teller)\nMrs Peulich\u2028Ms Pulford\n"
+                    "Mr Barber (Teller)\nMs Pennicuik\n\n"
+                    "\tQuestion agreed to.\n\tBill read a second time.\n")
+    MINUTES_2015 = ("\tQuestion \u2014 That the amendments moved by Mr\u00a0Ondarchie be agreed to \u2014 put.\n"
+                    "\tThe Council divided \u2014 The President in the Chair.\n"
+                    "AYES, 3\n"
+                    "Mr Atkinson; Mr Ramsay; Ms Springle.\n"
+                    "(Tellers: Mr Ramsay and Ms Springle)\n"
+                    "\fNOES, 2\n"
+                    "Mr\u00a0Mulino; Ms\u00a0Shing.\n"
+                    "(Tellers: Mr Mulino and Ms Shing)\n"
+                    "\tQuestion agreed to.\n")
+
+    def textutil(self, text):
+        import stat
+        import tempfile
+        d = tempfile.mkdtemp()
+        with open(os.path.join(d, "out.txt"), "w", encoding="utf-8") as f:
+            f.write(text)
+        tool = os.path.join(d, "textutil")
+        with open(tool, "w") as f:
+            f.write("#!/bin/sh\ncat '{0}'\n".format(os.path.join(d, "out.txt")))
+        os.chmod(tool, os.stat(tool).st_mode | stat.S_IEXEC)
+        return tool
+
+    def read(self, text):
+        from src import au_states_votes as V
+        return V.parse_vic(V.vic_paragraphs(V.OLE_MAGIC + b"rest", textutil=self.textutil(text)))
+
+    def test_2014_two_column_table_splits_by_the_counts(self):
+        d = self.read(self.MINUTES_2014)[0]
+        self.assertEqual((d["ayes"], d["noes"]), (5, 2))
+        self.assertEqual(d["votes"], [("Mr Atkinson", "aye", False), ("Mr Drum", "aye", False),
+                                      ("Ms Lewis", "aye", True), ("Mrs Peulich", "aye", False),
+                                      ("Ms Pulford", "aye", False), ("Mr Barber", "no", True),
+                                      ("Ms Pennicuik", "no", False)])
+        self.assertEqual(d["heading"], "Casino and Gambling Legislation Amendment Bill 2014")
+        self.assertEqual(d["question"], "That the Bill be now read a second time.")
+        self.assertEqual(d["result"], "Question agreed to.")
+
+    def test_2015_lists_mark_their_tellers_once(self):
+        d = self.read(self.MINUTES_2015)[0]
+        self.assertEqual(d["votes"], [("Mr Atkinson", "aye", False), ("Mr Ramsay", "aye", True),
+                                      ("Ms Springle", "aye", True), ("Mr Mulino", "no", True),
+                                      ("Ms Shing", "no", True)])
+        self.assertEqual((d["ayes"], d["noes"]), (3, 2))
+
+    def test_a_table_that_does_not_add_up_keeps_counts_only(self):
+        d = self.read(self.MINUTES_2014.replace("AYES, 5\tNOES, 2", "AYES, 6\tNOES, 2"))[0]
+        self.assertEqual((d["ayes"], d["noes"], d["votes"]), (6, 2, []))
+
+    def test_without_textutil_an_ole_doc_is_no_reader(self):
+        from unittest import mock
+        from src import au_states_votes as V
+        with mock.patch.object(V.shutil, "which", return_value=None):
+            with self.assertRaises(V.NoReader):
+                V.vic_paragraphs(V.OLE_MAGIC + b"rest")
 
 if __name__ == "__main__":
     unittest.main()
