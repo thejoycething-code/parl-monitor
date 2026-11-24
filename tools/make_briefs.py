@@ -1546,7 +1546,7 @@ def render_markdown(subject, fields, rf4_hints, expectation, fca,
     lines.append("Political impact; signatures and delivery; funds raised/spent; "
                  "was it a good decision; practices to repeat; improvement areas. "
                  "For tracked divisions the Evaluate 5CA can be generated with "
-                 "tools/ca_campaign.py.")
+                 "tools/cgo_campaign.py.")
     lines.append("")
     return "\n".join(lines)
 

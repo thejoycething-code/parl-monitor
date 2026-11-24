@@ -536,7 +536,7 @@ behind each decisive column).
 ## Campaign targets and outcomes for the new countries (10 October 2026, branch `camp-targets`)
 
 `tools/country_campaign.py` (src/country_campaign.py) is the UK's
-`tools/ca_campaign.py` (the Evaluate phase, src/evaluate.py) and
+`tools/cgo_campaign.py` (the Evaluate phase, src/evaluate.py) and
 `tools/campaign_targets.py` for every country in `src/country5ca.COUNTRIES`.
 A campaign is one area in one chamber; its state is one JSON file,
 `data/campaigns/<cc>/<slug>.json`, committed by whoever runs the command. The

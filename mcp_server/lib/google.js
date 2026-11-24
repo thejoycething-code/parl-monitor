@@ -26,7 +26,10 @@ const JWKS_URL = () => seams().GOOGLE_JWKS_URL || 'https://www.googleapis.com/oa
 const ISSUERS = () => String(seams().GOOGLE_ISSUERS || 'https://accounts.google.com,accounts.google.com')
   .split(',').map((s) => s.trim()).filter(Boolean);
 
+// Off on the allies' deployment whatever is set (lib/audience.js): a Google
+// account in an allowed domain is a CitizenGO login, never an ally's.
 function configured() {
+  if (require('./audience').isAllies()) return false;
   return !!(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 }
 

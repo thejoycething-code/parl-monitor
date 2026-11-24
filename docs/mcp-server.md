@@ -3,8 +3,9 @@
 A read-only connector that lets CitizenGO staff ask Claude about the monitor's
 data: members' records and stance scores, the 5CA sheets, profiles, editions,
 and any table in the store. Internal use first (Chris, 22 October 2026: "for
-internal use first so it should get everything readable"); sharing with allies
-comes later and will need its own review of what is exposed.
+internal use first so it should get everything readable"). Sharing with allies
+is a second deployment of the same code, without CitizenGO's financial and
+campaign data: see docs/allies-connector.md (24 November 2026).
 
 Approved by Carlo and Ignacio through the AI Support form (Asana task
 1219781545320144), at about $10 a month for a Micro Supabase project.

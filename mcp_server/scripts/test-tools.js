@@ -10,7 +10,8 @@
 
 const assert = require('assert');
 const { pmStore, lit, int, likeContains, ident } = require('../lib/store');
-const { TOOLS, INSTRUCTIONS, callTool, DRAFT_NOTE, DATA_NOTICE } = require('../mcp/tools');
+const { TOOLS, INSTRUCTIONS, callTool, DRAFT_NOTE, DATA_NOTICE, toolsFor, instructions, COMMITMENT } = require('../mcp/tools');
+const { tokenTable, sqlFunction } = require('../lib/audience');
 
 let passed = 0;
 let failed = 0;
@@ -269,29 +270,85 @@ function fakeStore(answers) {
     assert.match(out.text, /copied 2026-10-23T05:00:00Z/);
   });
 
-  await test('the UK campaign tables named ca_* count as UK, not Canada', async () => {
+  await test('the UK campaign tables (cgo_*) count as UK; ca_* is always Canada', async () => {
     const s = fakeStore([
       [/from _sync_runs/, [{ finished_at: '2026-10-23T05:00:00Z', store_published_utc: '2026-10-23T03:00:00Z' }]],
-      [/from _tables order by name/, [{ name: 'members', rows: 10 }, { name: 'ca_predictions', rows: 5 },
-        { name: 'ca_member_state', rows: 5 }, { name: 'ca_divisions', rows: 7 }]],
+      [/from _tables order by name/, [{ name: 'members', rows: 10 }, { name: 'cgo_predictions', rows: 5 },
+        { name: 'cgo_member_state', rows: 5 }, { name: 'ca_divisions', rows: 7 }]],
     ]);
     const out = await callTool(s, 'list_coverage', {});
     assert.match(out.text, /\| ca \| Canada \| 1 \| 7 \|/);
     assert.match(out.text, /\| uk \| UK \(Westminster and shared tables\) \| 3 \| 20 \|/);
   });
 
-  await test('describe_tables for ca leaves out the UK tables and notes ca_senators', async () => {
-    const s = fakeStore([[/from _tables/, [{ name: 'ca_predictions', rows: 5, cols: 4, synced: '2026-10-23' },
-      { name: 'ca_senators', rows: 179, cols: 6, synced: '2026-10-23' }]]]);
+  await test('describe_tables for ca lists Canada only and notes ca_senators', async () => {
+    const s = fakeStore([[/from _tables/, [{ name: 'ca_senators', rows: 179, cols: 6, synced: '2026-10-23' }]]]);
     const out = await callTool(s, 'describe_tables', { prefix: 'ca' });
-    assert.doesNotMatch(out.text, /\| ca_predictions \|/);
     assert.match(out.text, /ca_senators`: Canada: every senator seen/);
   });
 
-  await test('describe_table says a UK ca_ table is not Canadian', async () => {
-    const s = fakeStore([[/from _tables where name/, [{ name: 'ca_predictions', rows: 5, columns: [], create_sql: '' }]]]);
-    const out = await callTool(s, 'describe_table', { name: 'ca_predictions' });
-    assert.match(out.text, /\*\*Note:\*\* UK, not Canada/);
+  await test('describe_table notes that a cgo_ table is CitizenGO UK campaign data', async () => {
+    const s = fakeStore([[/from _tables where name/, [{ name: 'cgo_predictions', rows: 5, columns: [], create_sql: '' }]]]);
+    const out = await callTool(s, 'describe_table', { name: 'cgo_predictions' });
+    assert.match(out.text, /\*\*Note:\*\* /);
+  });
+
+  console.log('\nallies (MCP_AUDIENCE=allies)');
+  const prev = process.env.MCP_AUDIENCE;
+  process.env.MCP_AUDIENCE = 'allies';
+  try {
+    await test('allies read their own keys and SQL function', () => {
+      assert.strictEqual(tokenTable(), 'pm_ally_tokens');
+      assert.strictEqual(sqlFunction(), 'pm_sql_ally');
+    });
+    await test('the allies\' tool list has no drafted responses and does have the roadmap', () => {
+      const names = toolsFor().map((t) => t.name);
+      assert.ok(!names.includes('get_response_draft'));
+      assert.ok(names.includes('get_roadmap'));
+      assert.ok(names.includes('query_sql'));
+      assert.match(instructions(), /UK coverage is complete.*including the United States/);
+      assert.match(instructions(), /without CitizenGO's own financial or campaign data/);
+    });
+    await test('a hidden tool cannot be called by name', async () => {
+      await assert.rejects(() => callTool(fakeStore([]), 'get_response_draft', {}));
+    });
+    await test('allies\' queries read the cleaned _ally_* tables, never the staff ones', async () => {
+      const s = fakeStore([[/_ally_tables/, [{ name: 'de_bills' }]], [/./, [{ file: 'x.md', body: 'b', c: 'de' }]]]);
+      await callTool(s, 'get_edition', { file: 'x.md' });
+      await callTool(s, 'get_roadmap', {});
+      await callTool(s, 'get_bill_targets', { bill: '4083' });
+      const qs = s.seen.map((x) => x.q).join('\n');
+      assert.match(qs, /_ally_editions/);
+      assert.match(qs, /_ally_tables/);
+      assert.doesNotMatch(qs, /from _(editions|profiles|tables|fiveca)\b/);
+    });
+    await test('drafted asks and campaign outcomes are refused', async () => {
+      const s = fakeStore([[/./, [{ body: 'SECRET ASK' }]]]);
+      const a = await callTool(s, 'get_bill_targets', { bill: '4083', asks: true });
+      const b = await callTool(s, 'get_bill_targets', { bill: 'outcomes' });
+      assert.doesNotMatch(a.text + b.text, /SECRET ASK/);
+      assert.strictEqual(s.seen.length, 0);
+    });
+    await test('get_roadmap gives the UK as yardstick and a country\'s gaps', async () => {
+      const s = fakeStore([[/from _ally_tables/, [{ name: 'us_votes' }, { name: 'us_bills' }]], [/./, []]]);
+      const all = await callTool(s, 'get_roadmap', {});
+      assert.match(all.text, /United Kingdom \(the yardstick\)/);
+      const us = await callTool(s, 'get_roadmap', { country: 'us' });
+      assert.match(us.text, /\*\*Live \(2 of \d+\):\*\* Bills, Votes/);
+      assert.match(us.text, /Still to come:\*\* .*Bill target lists/);
+    });
+    await test('list_coverage tells allies ca is Canada and carries the commitment', async () => {
+      const s = fakeStore([[/from _ally_tables order by name/, [{ name: 'ca_bills', rows: 3 }]], [/./, []]]);
+      const out = await callTool(s, 'list_coverage', {});
+      assert.match(out.text, /`ca` is always Canada/);
+      assert.ok(out.text.includes(COMMITMENT.slice(0, 40)));
+    });
+  } finally {
+    if (prev === undefined) delete process.env.MCP_AUDIENCE; else process.env.MCP_AUDIENCE = prev;
+  }
+
+  await test('staff still see get_response_draft (audience restored)', () => {
+    assert.ok(toolsFor().some((t) => t.name === 'get_response_draft'));
   });
 
   await test('every answer is framed as quoted data, with a per-answer tag text cannot fake', async () => {

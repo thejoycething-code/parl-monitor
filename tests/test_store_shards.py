@@ -34,7 +34,7 @@ def make_store(path):
         CREATE INDEX amendment_text_ref ON amendment_text (ref);
         CREATE TABLE it_votes (id INTEGER PRIMARY KEY AUTOINCREMENT, member TEXT, vote TEXT);
         CREATE INDEX it_votes_member ON it_votes (member);
-        CREATE TABLE ca_campaigns (id INTEGER PRIMARY KEY, name TEXT);
+        CREATE TABLE cgo_campaigns (id INTEGER PRIMARY KEY, name TEXT);
         CREATE TABLE ca_speeches (id TEXT PRIMARY KEY, body TEXT);
         CREATE TABLE sp_votes (id INTEGER, member TEXT);
         CREATE TABLE source_runs (source TEXT PRIMARY KEY, last_run TEXT, run_id TEXT);
@@ -50,7 +50,7 @@ def make_store(path):
     conn.executemany("INSERT INTO it_votes (member, vote) VALUES (?, ?)",
                      [("m%d" % (i % 9), "aye") for i in range(60)])
     conn.execute("DELETE FROM it_votes WHERE id > 55")               # the sequence runs ahead
-    conn.executemany("INSERT INTO ca_campaigns VALUES (?, ?)", [(1, "a"), (2, "b")])
+    conn.executemany("INSERT INTO cgo_campaigns VALUES (?, ?)", [(1, "a"), (2, "b")])
     conn.executemany("INSERT INTO ca_speeches VALUES (?, ?)", [("c%d" % i, "s") for i in range(10)])
     conn.executemany("INSERT INTO sp_votes VALUES (?, ?)", [(i, "msp") for i in range(10)])
     conn.execute("INSERT INTO source_runs VALUES ('Sunday pull', '2026-11-09', NULL)")
@@ -85,7 +85,7 @@ class ClassificationTests(unittest.TestCase):
         self.assertEqual(ss.table_shard("source_runs"), "runs")
 
     def test_the_uk_campaign_tables_and_unprefixed_tables_are_core(self):
-        for name in ("ca_campaigns", "ca_member_state", "bills", "stance", "member_interest",
+        for name in ("cgo_campaigns", "cgo_member_state", "bills", "stance", "member_interest",
                      "gov_docs"):
             self.assertEqual(ss.table_shard(name), ss.CORE, name)
 

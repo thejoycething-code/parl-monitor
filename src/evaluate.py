@@ -6,7 +6,7 @@ almost never gets filled in, because reconciling 650 names against a division
 list by hand is nobody's afternoon.
 
 You cannot score a forecast you did not keep, so opening a campaign SNAPSHOTS
-the placements as they stood that day (ca_predictions). Nominating a division
+the placements as they stood that day (cgo_predictions). Nominating a division
 as the campaign's outcome then produces the scorecard.
 
 `our_side` is stated explicitly per division and matters more than anything
@@ -22,14 +22,14 @@ us, not that we moved them. The campaigner attributes; the tool counts.
 from __future__ import annotations
 
 SCHEMA = """
-CREATE TABLE IF NOT EXISTS ca_campaigns (
+CREATE TABLE IF NOT EXISTS cgo_campaigns (
   slug TEXT PRIMARY KEY, area INTEGER, label TEXT, opened TEXT, note TEXT
 );
-CREATE TABLE IF NOT EXISTS ca_predictions (
+CREATE TABLE IF NOT EXISTS cgo_predictions (
   slug TEXT, member_id INTEGER, decision_maker TEXT, placement TEXT,
   n_events INTEGER, PRIMARY KEY (slug, member_id)
 );
-CREATE TABLE IF NOT EXISTS ca_outcomes (
+CREATE TABLE IF NOT EXISTS cgo_outcomes (
   slug TEXT, ref_base TEXT, title TEXT, date TEXT, our_side TEXT,
   PRIMARY KEY (slug, ref_base)
 );
@@ -51,11 +51,11 @@ def open_campaign(conn, slug, area, label, opened, rows, note=None):
     before any vote should be scored against what it actually predicted.
     """
     ensure_tables(conn)
-    conn.execute("INSERT OR REPLACE INTO ca_campaigns (slug, area, label, opened, note) "
+    conn.execute("INSERT OR REPLACE INTO cgo_campaigns (slug, area, label, opened, note) "
                  "VALUES (?, ?, ?, ?, ?)", (slug, area, label, opened, note))
-    conn.execute("DELETE FROM ca_predictions WHERE slug = ?", (slug,))
+    conn.execute("DELETE FROM cgo_predictions WHERE slug = ?", (slug,))
     conn.executemany(
-        "INSERT INTO ca_predictions (slug, member_id, decision_maker, placement, n_events) "
+        "INSERT INTO cgo_predictions (slug, member_id, decision_maker, placement, n_events) "
         "VALUES (?, ?, ?, ?, ?)",
         [(slug, r["member_id"], r["decision_maker"], r["column"], r["n_events"])
          for r in rows])
@@ -71,7 +71,7 @@ def record_outcome(conn, slug, ref_base, title, date, our_side):
     if our_side not in ("aye", "no"):
         raise ValueError("our_side must be 'aye' or 'no', got {0!r}".format(our_side))
     ensure_tables(conn)
-    conn.execute("INSERT OR REPLACE INTO ca_outcomes (slug, ref_base, title, date, our_side) "
+    conn.execute("INSERT OR REPLACE INTO cgo_outcomes (slug, ref_base, title, date, our_side) "
                  "VALUES (?, ?, ?, ?, ?)", (slug, ref_base, title, date, our_side))
     conn.commit()
 
@@ -88,14 +88,14 @@ def evaluate(conn, slug):
     """Per-member outcomes plus the scorecard, or None if nothing to score."""
     ensure_tables(conn)
     campaign = conn.execute(
-        "SELECT slug, area, label, opened FROM ca_campaigns WHERE slug = ?", (slug,)).fetchone()
+        "SELECT slug, area, label, opened FROM cgo_campaigns WHERE slug = ?", (slug,)).fetchone()
     if campaign is None:
         return None
     outcomes = conn.execute(
-        "SELECT ref_base, title, date, our_side FROM ca_outcomes WHERE slug = ? "
+        "SELECT ref_base, title, date, our_side FROM cgo_outcomes WHERE slug = ? "
         "ORDER BY date", (slug,)).fetchall()
     predictions = conn.execute(
-        "SELECT member_id, decision_maker, placement, n_events FROM ca_predictions "
+        "SELECT member_id, decision_maker, placement, n_events FROM cgo_predictions "
         "WHERE slug = ? ORDER BY decision_maker", (slug,)).fetchall()
     if not outcomes or not predictions:
         return {"campaign": dict(campaign), "outcomes": [], "rows": [], "summary": {}}
