@@ -71,18 +71,13 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-11-24",
+  "last": "2026-11-23",
   "reason": "500"
  },
  "https://sjconsulta.csjn.gov.ar": {
   "first": "2026-11-21",
-  "last": "2026-11-21",
-  "reason": "503"
- },
- "https://votaciones.hcdn.gob.ar": {
-  "first": "2026-11-14",
-  "last": "2026-11-21",
-  "reason": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
+  "last": "2026-11-24",
+  "reason": "<urlopen error timed out>"
  },
  "https://www.almg.gov.br": {
   "first": "2026-11-21",
@@ -108,11 +103,6 @@
   "first": "2026-11-21",
   "last": "2026-11-21",
   "reason": "<urlopen error timed out>"
- },
- "https://www.hcdn.gob.ar": {
-  "first": "2026-11-14",
-  "last": "2026-11-21",
-  "reason": "The read operation timed out"
  },
  "https://www.ianlavery.co.uk": {
   "first": "2026-11-22",

@@ -22,9 +22,9 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 |---|---|---|---|---|
 | 20 Aug 2026 | EXPRESAR BENEPLACITO POR LA ADHESION DE LA REPUBLICA ARGENTINA A LA "DECLARACION DEL CONSENSO DE GINEBRA SOBRE LA PROMOCION DE LA SALUD DE… | dip/4139-D-2026 | author | abortion, marriage and family, **watched** |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Bicameral Permanente de Trámite Legislativo (Ley 26.122) (Vocal); Bicameral Permanente del Defensor de los Derechos de Niñas, Niños y Adolescentes (Ley 26.061) (Vicepresidente).
+- **Committees:** Bicameral Permanente de la Defensoría del Pueblo (Vocal); Bicameral Permanente de Trámite Legislativo (Ley 26.122) (Vocal); Bicameral Permanente del Defensor de los Derechos de Niñas, Niños y Adolescentes (Ley 26.061) (Vicepresidente).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
