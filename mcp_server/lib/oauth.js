@@ -166,10 +166,14 @@ function originOf(req) {
 
 // The MCP resource this deployment protects, exactly as the discovery document
 // publishes it - and therefore exactly as clients send it in `resource`.
-function resourceOf(req) { return `${originOf(req)}/api/mcp`; }
+// Staff: /api/mcp, issuer the origin. Allies: /api/allies, issuer
+// `${origin}/allies` (lib/audience.js). Both differ, so a token minted for one
+// path fails verify() on the other.
+function resourceOf(req) { return `${originOf(req)}/api/${require('./audience').isAllies() ? 'allies' : 'mcp'}`; }
+function issuerOf(req) { return `${originOf(req)}${require('./audience').isAllies() ? '/allies' : ''}`; }
 
 // Issuer and audience for every token this server mints or accepts.
-function claimsFor(req) { return { iss: originOf(req), aud: resourceOf(req) }; }
+function claimsFor(req) { return { iss: issuerOf(req), aud: resourceOf(req) }; }
 
 // RFC 8707: a client may say which resource it wants a token for. If it does,
 // it had better be this one. A trailing slash is tolerated; nothing else is.
@@ -180,5 +184,5 @@ function resourceMatches(requested, req) {
 
 module.exports = {
   sign, verify, verifyPkce, seal, unseal, redirectUriAllowed, teamTokenValid, teamTokenIdentity, originOf, b64url,
-  resourceOf, claimsFor, resourceMatches, REDIRECT_ORIGINS,
+  resourceOf, issuerOf, claimsFor, resourceMatches, REDIRECT_ORIGINS,
 };

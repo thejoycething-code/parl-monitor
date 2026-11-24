@@ -243,7 +243,7 @@ module.exports = async function handler(req, res) {
     // 401 with WWW-Authenticate is what MCP clients expect. RFC 6750: a request
     // that sent a credential and was refused is told so with error=invalid_token;
     // one that sent none gets the bare challenge pointing at discovery.
-    const challenge = [`Bearer resource_metadata="${originOf(req)}/.well-known/oauth-protected-resource"`];
+    const challenge = [`Bearer resource_metadata="${originOf(req)}/.well-known/oauth-protected-resource${isAllies() ? '/api/allies' : ''}"`];
     if (supplied) challenge.push('error="invalid_token"');
     res.setHeader('WWW-Authenticate', challenge.join(', '));
     res.status(401).json(rpcError(null, -32001, 'Unauthorized'));

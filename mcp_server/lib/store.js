@@ -18,13 +18,16 @@ const { sqlFunction } = require('./audience');
 
 function pmStore({ url, serviceKey, fetchImpl = fetch }) {
   const b = base(url);
+  // Fixed now, inside the request's audience, so the store cannot drift to
+  // the staff function later in the request (lib/audience.js).
+  const fn = sqlFunction();
   const headers = {
     apikey: serviceKey, Authorization: `Bearer ${serviceKey}`, 'Content-Type': 'application/json',
   };
   return {
     async sql(q, maxRows = 500) {
       // pm_sql for staff; pm_sql_ally (pm_ally_reader) for allies (lib/audience.js).
-      const res = await fetchImpl(`${b}/rest/v1/rpc/${sqlFunction()}`, {
+      const res = await fetchImpl(`${b}/rest/v1/rpc/${fn}`, {
         method: 'POST', headers, body: JSON.stringify({ q, max_rows: maxRows }),
       });
       const text = await res.text();
