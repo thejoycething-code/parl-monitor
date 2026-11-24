@@ -2630,6 +2630,7 @@ TABLES = (
     # The week ahead (tools/us_schedule.py, 9 October 2026).
     "us_schedule",
     "us_meetings",
+    "us_witnesses",           # each House meeting's witnesses (24 November 2026)
     "us_schedule_weeks",
     "us_elections",           # the Elections page (29 October 2026, tools/us_elections.py)
     # The US executive and the Supreme Court (9 October 2026):
