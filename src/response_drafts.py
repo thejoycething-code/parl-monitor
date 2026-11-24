@@ -1,4 +1,4 @@
-"""Drafted CitizenGO UK responses to open consultations and calls for evidence on our issues.
+"""Drafted CitizenGO responses to open consultations, calls for evidence and US comment periods on our issues.
 
     from src import response_drafts as rd
     rd.open_calls(conn, today)        # what is open, soonest deadline first
@@ -18,6 +18,10 @@ What a call is:
     by the loose judge (loose_verdicts score 0).
   * evidence: committee_business kept on our issues with a written-evidence
     period open (open: true, or an end date at least MIN_LEAD_DAYS away).
+  * comment (US, 24 November 2026, Chris: "comment-period responses"): a
+    Federal Register document (us_fr_documents) on our issues whose public
+    comment period closes at least MIN_LEAD_DAYS away, not triaged 0. Keyed
+    fr:<document number>; drafted as CitizenGO, in American spelling.
 A call is drafted once; a rejected or skipped one is never drafted again.
 """
 
@@ -91,6 +95,21 @@ def open_calls(conn, today):
                                 "closes": end, "url": url or "https://committees.parliament.uk/work/{0}/".format(bid),
                                 "areas": a, "text": _plain(scope)[:MAX_TEXT]})
                     break
+    if _has(conn, "us_fr_documents"):
+        for num, title, agencies, closing, comment_url, html_url, areas, abstract, action in conn.execute(
+                "SELECT document_number, title, agencies, comments_close_on, comment_url, html_url, areas, abstract, "
+                "action FROM us_fr_documents WHERE comments_close_on >= ? AND (triage_score IS NULL OR triage_score > 0)",
+                (floor,)):
+            a = _areas(areas)
+            if not a:
+                continue
+            try:
+                body = "; ".join(json.loads(agencies or "[]")) or "a federal agency"
+            except ValueError:
+                body = "a federal agency"
+            out.append({"key": "fr:" + num, "kind": "comment", "title": title, "body": body,
+                        "closes": closing[:10], "url": comment_url or html_url, "areas": a,
+                        "text": _plain(" ".join(x for x in (action, abstract) if x))[:MAX_TEXT]})
     return sorted(out, key=lambda c: (c["closes"] is None, c["closes"] or "", c["title"]))
 
 
@@ -109,10 +128,20 @@ def positions(areas):
     return " ".join(text.split())
 
 
+KINDS = {"consultation": "UK Government consultation", "evidence": "UK select committee call for written evidence",
+         "comment": "US federal agency rule or notice open for public comment"}
+LABELS = {"consultation": "consultation", "evidence": "call for evidence", "comment": "US public comment"}
+RESPONDENT = {"comment": ("CitizenGO, a citizen-participation platform that campaigns for life, family and freedom, "
+                          "commenting for its supporters in the United States", "American")}
+UK_RESPONDENT = ("CitizenGO UK, part of CitizenGO, a citizen-participation platform that campaigns for life, family "
+                 "and freedom", "British")
+
+
 def context(call):
     from src import mp_brief
-    lines = ["- kind: {0}".format({"consultation": "Government consultation",
-                                    "evidence": "select committee call for written evidence"}[call["kind"]]),
+    who, spelling = RESPONDENT.get(call["kind"], UK_RESPONDENT)
+    lines = ["- kind: {0}".format(KINDS[call["kind"]]),
+             "- respond as: " + who, "- spelling: " + spelling,
              "- title: " + call["title"], "- from: " + call["body"],
              "- closes: " + (call["closes"] or "no deadline given"), "- link: " + call["url"],
              "- our issues on it: " + ", ".join(mp_brief._area(a) for a in call["areas"]),
@@ -140,7 +169,7 @@ def pages(conn, today):
     for c in calls:
         d = drafts.get(c["key"])
         idx.append("| {0} | {1} | [{2}]({3}) | {4} | {5} |".format(
-            c["closes"] or "open", c["kind"], c["title"].replace("|", "/"), c["url"],
+            c["closes"] or "open", LABELS.get(c["kind"], c["kind"]), c["title"].replace("|", "/"), c["url"],
             "{0}, {1}".format(d[0], d[1]) if d else "not yet drafted", c["key"]))
     if not calls:
         idx.append("| | | None open | | |")
@@ -148,7 +177,7 @@ def pages(conn, today):
     for key, (status, drafted_on, draft, title, url, closes, kind) in drafts.items():
         out[_file(key)] = "\n".join([
             "# {0}".format(title), "",
-            "{0}, closes {1}. {2}. Key: {3}.".format("Consultation" if kind == "consultation" else "Call for evidence",
+            "{0}, closes {1}. {2}. Key: {3}.".format(LABELS.get(kind, kind).capitalize(),
                                                     closes or "with no deadline given", url, key), "",
             "_Draft by the session judge on {0}, status: {1}. Check every fact against the source before submitting; "
             "lines marked [CHECK] need your input._".format(drafted_on, status), "", draft]) + "\n"
