@@ -14,24 +14,23 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Abortion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; thin (only 1 evidence item on record)).
-- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; consistent (2 items)).
-- Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 months ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 7 rest on speech readings.
+- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 months ago; neutral (spoke, no stance)).
+- Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (48)
 
-Recorded positions (44): “Yea” 23, “Nay” 18, “Did not vote” 3.
-By area (every vote): assisted dying: “Yea” 12, “Nay” 8, “Did not vote” 3; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 8, “Yea” 8; religious freedom: “Nay” 2, “Yea” 1.
+Recorded positions (48): “Yea” 24, “Nay” 21, “Did not vote” 3.
+By area (every vote): assisted dying: “Yea” 12, “Nay” 8, “Did not vote” 3; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 11, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 41 vote(s): with their party's majority 40, against it 1.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 23, against us 1.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 24, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +57,7 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (47)
 

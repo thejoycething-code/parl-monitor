@@ -13,9 +13,8 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
@@ -23,12 +22,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (48)
 
-Recorded positions (44): “Yea” 24, “Nay” 16, “Did not vote” 3, “Abstention” 1.
-By area (every vote): assisted dying: “Yea” 14, “Nay” 9; sex-based rights: “Yea” 2, “Abstention” 1, “Did not vote” 1, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Yea” 8, “Nay” 6, “Did not vote” 2; religious freedom: “Nay” 2, “Yea” 1.
+Recorded positions (48): “Yea” 25, “Nay” 19, “Did not vote” 3, “Abstention” 1.
+By area (every vote): assisted dying: “Yea” 14, “Nay” 9; sex-based rights: “Yea” 2, “Abstention” 1, “Did not vote” 1, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 9, “Yea” 9, “Did not vote” 2; religious freedom: “Nay” 2, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 40 vote(s): with their party's majority 39, against it 1.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 25, against us 1.
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 26, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +54,7 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (12)
 

@@ -15,6 +15,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - Abortion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-02-24; weak (automatic verdict, not signed off)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
@@ -29,13 +30,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (20): “Yea” 10, “Nay” 8, “Paired” 2.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Paired” 1, “Yea” 1; sex-based rights: “Yea” 6, “Paired” 1; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 2, “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 15 vote(s): with their party's majority 15, against it 0.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 0, against us 11.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Feb 2015 | Yea | Independent (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2015 | Yea | Independent (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | Independent (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/Members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 25 Sep 2014 | Nay | Independent (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/Members/en/votes/41/2/233) · **watched** · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 24 Apr 2013 | Yea | Bloc Québécois (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/Members/en/votes/41/1/668) · their vote meant: to adopt private member's motion M-382 (Religious freedom) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |

@@ -13,11 +13,11 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
-- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; neutral (spoke, no stance)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 7 rest on speech readings.
@@ -123,9 +123,9 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 83 of 88 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 26 of 58 sitting(s), 2025-09-24 to 2026-10-29.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 28 of 60 sitting(s), 2025-09-24 to 2026-11-05.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 8 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-06-09.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-02-23.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-11-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

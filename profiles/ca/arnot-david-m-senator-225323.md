@@ -14,7 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 months ago; consistent (5 items)).
+- Freedom of religion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; consistent (5 items)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
@@ -74,8 +74,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 82 of 88 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 of 58 sitting(s), 2025-09-24 to 2026-10-29.
-- **The Standing Senate Committee on Human Rights**: attended 16 of 25 sitting(s), 2025-10-20 to 2026-11-02.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 of 60 sitting(s), 2025-09-24 to 2026-11-05.
+- **The Standing Senate Committee on Human Rights**: attended 16 of 26 sitting(s), 2025-10-20 to 2026-11-16.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) as a member (absences not recorded), 2025-11-17 to 2025-11-18.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

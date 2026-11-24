@@ -14,11 +14,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 16 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 17 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 14 years ago; thin (only 1 evidence item on record)).
+- Sex based rights (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 

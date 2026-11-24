@@ -48,6 +48,17 @@
   "sha": "54991547dc33a1cde8a7be601ff7d1935effd7a31872bc59b04bc31eb0c4bb17",
   "title": "An Act to amend the Criminal Code (medical assistance in dying)"
  },
+ "ca-an-act-to-amend-the-criminal-code-mischief-relig-45-1-c-255": {
+  "changelog": [
+   "2026-11-24 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "38ffc1765eb9948029c8ddb706797277d714298c54e48fde478a30dd4c58a881",
+  "generated": "2026-11-24",
+  "key": "45-1/C-255",
+  "ready": false,
+  "sha": "ac7a965e41bbd9290e6800b7a6f82d0770f862db794def8813b617b988a62999",
+  "title": "An Act to amend the Criminal Code (mischief - religious property)"
+ },
  "ca-medical-assistance-in-dying-safeguards-act-45-1-c-41": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",

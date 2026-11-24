@@ -15,11 +15,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - Abortion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 15 years ago; consistent (2 items)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -30,13 +30,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (21): “Yea” 13, “Nay” 8.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 3, “Nay” 1; sex-based rights: “Yea” 7; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Yea” 2, “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 21 vote(s): with their party's majority 21, against it 0.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 1, against us 12.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 1, against us 13 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Feb 2015 | Yea | NDP (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2015 | Yea | NDP (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/Members/en/votes/41/2/340) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Jun 2014 | Nay | NDP (at the vote) | [2nd reading of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Cana…](https://www.ourcommons.ca/Members/en/votes/41/2/209) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 28 May 2014 | Yea | NDP (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy)](https://www.ourcommons.ca/Members/en/votes/41/2/149) | assisted dying, tier 2 |
 | 28 May 2014 | Yea | NDP (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy) (amendment)](https://www.ourcommons.ca/Members/en/votes/41/2/148) | assisted dying, tier 2 |

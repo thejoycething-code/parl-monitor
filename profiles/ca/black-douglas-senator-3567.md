@@ -8,12 +8,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 19 June 2013 (Senate; DERIVED: the first division or speech the store records for this member, last 17 March 2021. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 17 June 2013 (Senate; DERIVED: the first division or speech the store records for this member, last 17 March 2021. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
 - Sex based rights (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
@@ -21,12 +22,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 17 June 2016); Independent Senators Group (first 8 June 2017, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 17 March 2021).
 
-## Votes on our ground (27)
+## Votes on our ground (31)
 
-Recorded positions (27): “Nay” 11, “Yea” 10, “Did not vote” 6.
-By area (every vote): assisted dying: “Yea” 10, “Nay” 9, “Did not vote” 4; sex-based rights: “Did not vote” 2, “Nay” 2.
+Recorded positions (31): “Nay” 14, “Yea” 11, “Did not vote” 6.
+By area (every vote): assisted dying: “Yea” 10, “Nay” 9, “Did not vote” 4; sex-based rights: “Did not vote” 2, “Nay” 2; free speech and civil liberties: “Nay” 3, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 21 vote(s): with their party's majority 13, against it 8.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 1, against us 16.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 2, against us 19 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +54,7 @@ The latest 20:
 | 13 Jun 2016 | Did not vote | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432095/42-1) | assisted dying, tier 1 |
 | 13 Jun 2016 | Did not vote | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432056/42-1) | assisted dying, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (3)
 

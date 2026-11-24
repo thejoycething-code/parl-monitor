@@ -15,8 +15,8 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 14 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
@@ -31,7 +31,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (45): “Yea” 22, “Nay” 21, “Paired” 2.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 10, “Yea” 10; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 4, “Paired” 2, “Yea” 1; religious freedom: “Paired” 2, “Nay” 1; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 43 vote(s): with their party's majority 40, against it 3.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 4, against us 16 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 4, against us 17 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

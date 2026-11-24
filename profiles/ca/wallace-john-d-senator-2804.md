@@ -14,18 +14,19 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 17 years ago; conflicting (3 items point the other way)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Non-affiliated (first 8 June 2016, last 17 June 2016).
 
-## Votes on our ground (14)
+## Votes on our ground (18)
 
-Recorded positions (14): “Nay” 9, “Yea” 3, “Did not vote” 2.
-By area (every vote): assisted dying: “Nay” 9, “Yea” 3, “Did not vote” 2.
+Recorded positions (18): “Nay” 12, “Yea” 4, “Did not vote” 2.
+By area (every vote): assisted dying: “Nay” 9, “Yea” 3, “Did not vote” 2; free speech and civil liberties: “Nay” 3, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 12 vote(s): with their party's majority 9, against it 3.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 4, against us 5.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 5, against us 8 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -45,6 +46,10 @@ Every vote:
 | 9 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2013 | Yea | Non-affiliated (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Nay | Non-affiliated (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Nay | Non-affiliated (as listed, not at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Nay | Non-affiliated (as listed, not at the vote) | [postponed until the next sitting. Commons Public Bills - Second Reading Orders No. 1 and 2 were called and postponed until the next sitting…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
 
 ## Debates on our ground they spoke in (13)
 

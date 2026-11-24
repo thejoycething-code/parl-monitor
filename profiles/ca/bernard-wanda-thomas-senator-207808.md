@@ -14,11 +14,10 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 years ago; neutral (spoke, no stance)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 5 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -58,12 +57,13 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (13)
+## Debates on our ground they spoke in (14)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 19 Nov 2026 | [16 Days of Activism against Gender-Based Violence](https://sencanada.ca/en/content/sen/chamber/451/debates/104db_2026-11-19-e) | Senate | 1 | prostitution and trafficking |
 | 15 Jun 2026 | [Bill C-234, An Act respecting the establishment and award of a Living Donor Recognition Medal](https://sencanada.ca/en/content/sen/committee/451/ridr/24ev-57798-e) | Senate committee RIDR | 1 | organ donation |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 4 | free speech and civil liberties, religious freedom |
 | 1 Jun 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/22ev-57737-e) | Senate committee RIDR | 19 | free speech and civil liberties, religious freedom |
@@ -87,7 +87,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 32 of 88 sitting(s) (56 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Human Rights**: attended 14 of 25 sitting(s), 2025-10-20 to 2026-11-02.
+- **The Standing Senate Committee on Human Rights**: attended 15 of 26 sitting(s), 2025-10-20 to 2026-11-16.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 7 sitting(s) as a member (absences not recorded), 2025-10-01 to 2025-10-29.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

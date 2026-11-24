@@ -13,8 +13,8 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
@@ -22,12 +22,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 17 June 2016); Non-affiliated (first 8 June 2017, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 27 April 2023).
 
-## Votes on our ground (40)
+## Votes on our ground (44)
 
-Recorded positions (40): “Nay” 17, “Yea” 13, “Did not vote” 8, “Abstention” 2.
-By area (every vote): assisted dying: “Nay” 11, “Yea” 9, “Did not vote” 2, “Abstention” 1; sex-based rights: “Nay” 2, “Yea” 2; free speech and civil liberties: “Did not vote” 6, “Nay” 4, “Yea” 2, “Abstention” 1.
+Recorded positions (44): “Nay” 20, “Yea” 14, “Did not vote” 8, “Abstention” 2.
+By area (every vote): assisted dying: “Nay” 11, “Yea” 9, “Did not vote” 2, “Abstention” 1; sex-based rights: “Nay” 2, “Yea” 2; free speech and civil liberties: “Nay” 7, “Did not vote” 6, “Yea” 3, “Abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 28 vote(s): with their party's majority 17, against it 11.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 7, against us 14.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 8, against us 17 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 10 Feb 2021 | Yea | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt Senator Wallin's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Nay | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (1)
 

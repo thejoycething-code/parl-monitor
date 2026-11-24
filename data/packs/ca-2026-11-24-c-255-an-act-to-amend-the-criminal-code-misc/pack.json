@@ -1,0 +1,35 @@
+{
+ "cc": "ca",
+ "date": "2026-11-24",
+ "built": "2026-11-24",
+ "sample": false,
+ "subject": "45-1/C-255",
+ "title": "C-255, An Act to amend the Criminal Code (mischief — religious property): Second reading (resuming debate)",
+ "ids": [
+  "45-1/C-255",
+  "agenda:hoc-pob-171-C-255"
+ ],
+ "areas": [
+  8
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "hoc-pob-171-C-255"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "HOUSE",
+  "matched_by": "45-1/C-255"
+ }
+}
