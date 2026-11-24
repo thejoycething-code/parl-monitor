@@ -161,6 +161,18 @@ function fakeStore(answers) {
     assert.match((await callTool(s, 'get_bill_targets', { bill: 'outcomes' })).text, /foretold/);
     await assert.rejects(callTool(s, 'get_bill_targets', { bill: 'x', asks: true }), /bill id/);
   });
+  await test('get_bill_targets serves US lists by key, by number and by title', async () => {
+    const s = fakeStore([[/country = 'us-targets' and file = 'list\.md'/, [{ body: '# US bills with a target list' }]],
+      [/file = 'bill-119-hr-21\.md'/, [{ name: 'Targets: H.R. 21', body: '# Targets: H.R. 21 Born-Alive' }]],
+      [/file like 'bill-%-s-6\.md'/, [{ name: 'Targets: S. 6', body: '# Targets: S. 6' }]],
+      [/name ilike '%born%'/, [{ name: 'Targets: H.R. 21', body: '# Targets: H.R. 21 Born-Alive' }]]]);
+    assert.match((await callTool(s, 'get_bill_targets', { country: 'us' })).text, /US bills with a target list/);
+    assert.match((await callTool(s, 'get_bill_targets', { country: 'us', bill: '119/hr/21' })).text, /Born-Alive/);
+    assert.match((await callTool(s, 'get_bill_targets', { country: 'us', bill: 'S. 6' })).text, /S\. 6/);
+    assert.match((await callTool(s, 'get_bill_targets', { country: 'US', bill: 'born' })).text, /Born-Alive/);
+    await assert.rejects(callTool(s, 'get_bill_targets', { country: 'us', bill: '119/hr/21', asks: true }), /UK bills only/);
+    await assert.rejects(callTool(s, 'get_bill_targets', { country: 'fr' }), /uk and us/);
+  });
   await test('get_response_draft lists the open calls, then gives a draft by key', async () => {
     const s = fakeStore([[/country = 'uk-responses' and file = 'index\.md'/, [{ body: '# Consultations and calls for evidence on our issues' }]],
       [/file = 'committee-9370\.md'/, [{ body: '# Border security' }]]]);
