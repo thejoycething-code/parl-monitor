@@ -54,7 +54,7 @@ import json
 import os
 import re
 
-from src import ad_spend, politicians as pol
+from src import ad_spend, lobbying, politicians as pol
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -535,6 +535,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
                 "ad_spend": ad_spend.summary(conn, cc, key),
                 "fec_media": ad_spend.fec_summary(conn, cc, key),
+                "lobbying": lobbying.summary(conn, cc, key, today),
             })
         # FORMER MEMBERS (19 November 2026, Chris: "do all four"): a member
         # with an old Markdown profile whom no vote page shows lost their page
