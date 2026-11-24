@@ -229,6 +229,35 @@ function fakeStore(answers) {
     assert.match(out.text, /Cut at 60,000 characters/);
   });
 
+  const ED = '# Parliamentary Monitor\nIntro line\n## Do this week\nWrite to MPs on assisted dying\n## Big dates\nFri 27 Nov: Hospice Funding Bill\nAssisted dying committee 3 Dec\n## Reference\nSources';
+  const edStore = () => fakeStore([[/from _editions where file/, [{ file: 'uk.md', body: ED }]]]);
+  await test('get_edition with no options still returns the whole edition', async () => {
+    const out = await callTool(edStore(), 'get_edition', { file: 'uk.md' });
+    assert.ok(out.text.includes('Hospice Funding Bill') && out.text.includes('Sources'));
+  });
+  await test('get_edition outline lists the sections only', async () => {
+    const out = await callTool(edStore(), 'get_edition', { file: 'uk.md', outline: true });
+    assert.match(out.text, /Do this week/);
+    assert.match(out.text, /Big dates/);
+    assert.ok(!out.text.includes('Hospice Funding Bill'));
+  });
+  await test('get_edition section returns just that section', async () => {
+    const out = await callTool(edStore(), 'get_edition', { file: 'uk.md', section: 'big dates' });
+    assert.ok(out.text.includes('Hospice Funding Bill'));
+    assert.ok(!out.text.includes('Write to MPs'));
+  });
+  await test('get_edition section that matches nothing names the sections', async () => {
+    const out = await callTool(edStore(), 'get_edition', { file: 'uk.md', section: 'nope' });
+    assert.match(out.text, /No section .* Sections: .*Big dates/);
+  });
+  await test('get_edition search returns matching lines with their section', async () => {
+    const out = await callTool(edStore(), 'get_edition', { file: 'uk.md', search: 'assisted dying' });
+    assert.match(out.text, /\(2\)/);
+    assert.match(out.text, /\*\*Do this week\*\*: Write to MPs on assisted dying/);
+    assert.match(out.text, /\*\*Big dates\*\*: Assisted dying committee/);
+    assert.ok(!out.text.includes('Hospice'));
+  });
+
   await test('list_coverage groups tables by country prefix', async () => {
     const s = fakeStore([
       [/from _sync_runs/, [{ finished_at: '2026-10-23T05:00:00Z', store_published_utc: '2026-10-23T03:00:00Z' }]],

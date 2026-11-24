@@ -351,11 +351,49 @@ async function listEditions(store, { country, limit }) {
     rows.map((r) => [r.file, r.country, r.published, r.chars])));
 }
 
-async function getEdition(store, { file }) {
+// Split an edition into its ## sections (24 November 2026: a 59,000-character
+// UK edition came back whole but too long for an assistant to use; outline,
+// section and search let it read only the part it needs).
+function editionSections(body) {
+  const out = [];
+  let cur = { heading: '(top)', lines: [] };
+  for (const line of String(body).split('\n')) {
+    if (/^## /.test(line)) { out.push(cur); cur = { heading: line.slice(3).trim(), lines: [line] }; } else cur.lines.push(line);
+  }
+  out.push(cur);
+  return out.filter((x) => x.lines.join('').trim());
+}
+
+async function getEdition(store, { file, outline, section, search }) {
   if (!file) throw new Error('file is required: use list_editions');
   const [e] = await store.sql(`select file, body from _editions where file = ${lit(file)}`, 1);
   if (!e) throw new Error(`no edition ${file}; use list_editions`);
-  return ok(e.body);
+  if (!outline && !section && !search) return ok(e.body);
+  const parts = editionSections(e.body);
+  if (outline) {
+    return ok(`# ${e.file}: outline\n\n` + table(['Section', 'Characters'],
+      parts.map((p) => [p.heading, p.lines.join('\n').length])) +
+      '\n\nPass section (part of a heading) to read one, or search for a word.');
+  }
+  if (section) {
+    const want = String(section).toLowerCase();
+    const hits = parts.filter((p) => p.heading.toLowerCase().includes(want));
+    if (!hits.length) {
+      return ok(`No section in ${e.file} matches "${section}". Sections: ${parts.map((p) => p.heading).join(' · ')}`);
+    }
+    return ok(hits.map((p) => p.lines.join('\n').trim()).join('\n\n'));
+  }
+  const term = String(search).toLowerCase();
+  const found = [];
+  for (const p of parts) {
+    for (const line of p.lines) {
+      if (line.toLowerCase().includes(term) && !/^## /.test(line)) found.push(`**${p.heading}**: ${line.trim()}`);
+    }
+  }
+  if (!found.length) return ok(`"${search}" does not appear in ${e.file}.`);
+  const shown = found.slice(0, 60);
+  return ok(`# ${e.file}: lines with "${search}" (${found.length})\n\n` + shown.map((l) => `- ${l}`).join('\n') +
+    (found.length > shown.length ? `\n\n_${found.length - shown.length} more; narrow the search or read a section._` : ''));
 }
 
 async function describeTables(store, { prefix, search }) {
@@ -478,8 +516,13 @@ const TOOLS = [
   },
   {
     name: 'get_edition',
-    description: 'One published edition in full, as Markdown.',
-    inputSchema: S({ file: { type: 'string', description: 'From list_editions.' } }, ['file']),
+    description: 'One published edition as Markdown: in full by default. A long edition (the UK one runs to 60,000 characters) is easier read in parts: outline lists its sections, section returns one, search returns the lines that mention a word with their section.',
+    inputSchema: S({
+      file: { type: 'string', description: 'From list_editions.' },
+      outline: { type: 'boolean', description: 'List the sections and their sizes only.' },
+      section: { type: 'string', description: 'Part of a section heading, e.g. "Big dates" or "This week".' },
+      search: { type: 'string', description: 'A word or phrase; returns each line that contains it, with its section.' },
+    }, ['file']),
     handler: (store, a) => getEdition(store, a),
   },
   {
