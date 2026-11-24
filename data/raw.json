@@ -4547,7 +4547,7 @@
       "sha256": "e80ff75a81d94c623e6354302465d9e0f5ad72ef1ab0ad1bd3fb227a467b5bd8"
     },
     "2026-11-24": {
-      "bytes": 269228743,
+      "bytes": 269346338,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4600,6 +4600,7 @@
         "it-agenda",
         "it-rollcalls",
         "member-intel",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -4629,11 +4630,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 75347,
-      "parts": 11,
+      "files": 75350,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-11-24T12:26:45Z",
-      "sha256": "93dc4c7352a1129d86ae99cccb3d96864c850e720dded1b05f7418f6299a345e"
+      "published_utc": "2026-11-24T12:46:15Z",
+      "sha256": "202099334ea6e0a157e10e05100cb4827eb81f566ecffd56c44fe9d1510208be"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
