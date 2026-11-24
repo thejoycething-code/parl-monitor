@@ -3469,12 +3469,45 @@ def step_heartbeat(conn, source, last_run, note):
     return True
 
 
+# CitizenGO's UK campaign tables were named ca_* until 24 November 2026, which
+# read as Canada (every Canadian table is ca_*): a trap for staff and, once the
+# allies' connector existed, for allies too (Chris: "Fix the naming trap for
+# allies and CitizenGO"). cgo_ is used by no country.
+CAMPAIGN_RENAMES = (
+    ("ca_campaigns", "cgo_campaigns"), ("ca_predictions", "cgo_predictions"),
+    ("ca_outcomes", "cgo_outcomes"), ("ca_snapshots", "cgo_snapshots"),
+    ("ca_member_state", "cgo_member_state"),
+)
+
+
+def _migrate_campaign_names(conn):
+    """Rename the five ca_* campaign tables to cgo_*. Idempotent.
+
+    Where both names exist (a writer made the new table before this ran, or a
+    job's copy merged the old one back), the old rows are carried over without
+    overwriting newer ones and the old table is dropped."""
+    have = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
+    for old, new in CAMPAIGN_RENAMES:
+        if old not in have:
+            continue
+        if new not in have:
+            conn.execute('ALTER TABLE "{0}" RENAME TO "{1}"'.format(old, new))
+            continue
+        cols = [r[1] for r in conn.execute('PRAGMA table_info("{0}")'.format(new))]
+        old_cols = {r[1] for r in conn.execute('PRAGMA table_info("{0}")'.format(old))}
+        shared = ", ".join('"{0}"'.format(c) for c in cols if c in old_cols)
+        if shared:
+            conn.execute('INSERT OR IGNORE INTO "{0}" ({1}) SELECT {1} FROM "{2}"'.format(new, shared, old))
+        conn.execute('DROP TABLE "{0}"'.format(old))
+
+
 def init_db(conn):
     """Create all tables if absent, and apply column migrations. Idempotent."""
     from src import vote_intern   # eu_votes and sp_votes are stored as numbers
     vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)
     _migrate_gaps(conn)
+    _migrate_campaign_names(conn)
     # amendment_text gained reader_version on 16 October 2026, the day it was made.
     at_cols = {r[1] for r in conn.execute("PRAGMA table_info(amendment_text)")}
     if at_cols and "reader_version" not in at_cols:

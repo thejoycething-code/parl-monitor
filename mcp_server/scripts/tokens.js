@@ -7,6 +7,13 @@
 //   npm run tokens -- rotate <name>                          revoke + add
 //   npm run tokens -- list                                   who has one, when it was last used
 //
+// Allies (24 November 2026; mcp_server/sql/allies.sql): put --allies first and
+// the keys go to pm_ally_tokens, which only the allies' deployment reads. Names
+// are "<org>--<person>", so a whole organisation can be withdrawn at once:
+//   npm run tokens -- --allies add facl-example--jane [--note "Jane Doe, Example Trust"]
+//   npm run tokens -- --allies revoke-org facl-example
+//   npm run tokens -- --allies list
+//
 // Runs on the operator's machine with SUPABASE_SERVICE_KEY from .env. Nothing
 // here redeploys anything: the connector reads the table live (30s cache).
 // The token is printed exactly once and never stored; lose it and you rotate.
@@ -27,10 +34,16 @@ const key = process.env.SUPABASE_SERVICE_KEY;
 if (!url || !key) { console.error('SUPABASE_URL and SUPABASE_SERVICE_KEY are required (see .env)'); process.exit(2); }
 const base = url.trim().replace(/\/rest\/v1\/?$/, '').replace(/\/+$/, '');
 const H = { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' };
-const T = `${base}/rest/v1/pm_access_tokens`;
+const ALLIES = process.argv[2] === '--allies';
+if (ALLIES) process.argv.splice(2, 1);
+const T = `${base}/rest/v1/${ALLIES ? 'pm_ally_tokens' : 'pm_access_tokens'}`;
+// "<org>--<person>": each part lower case, letters, digits and single hyphens.
+const ALLY_NAME = /^([a-z0-9][a-z0-9-]{0,40})--[a-z0-9][a-z0-9-]{0,40}$/;
 
-const slug = (s) => String(s || '').trim().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
+const slugPart = (s) => String(s || '').trim().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 63);
+// An ally name keeps its "--" between organisation and person.
+const slug = (s) => (ALLIES ? String(s || '').split('--').map((p) => slugPart(p).slice(0, 40)).join('--') : slugPart(s));
 
 async function rest(path, init = {}) {
   const res = await fetch(`${T}${path}`, { ...init, headers: { ...H, ...(init.headers || {}) } });
@@ -47,6 +60,7 @@ async function active(name) {
 async function add(rawName, note) {
   const name = slug(rawName);
   if (!name) throw new Error('a name is required, e.g. add candela');
+  if (ALLIES && !ALLY_NAME.test(name)) throw new Error('an ally key is named "<org>--<person>", e.g. facl-example--jane');
   if (await active(name)) throw new Error(`"${name}" already has an active token. Use: rotate ${name}`);
   const expiresAt = new Date(Date.now() + TTL_DAYS * 86400_000);
   // No leading '_' after the prefix: base64url allows it, but a token that
@@ -57,13 +71,13 @@ async function add(rawName, note) {
   if (weak) throw new Error(`generated token judged weak (${weak}) - this should not happen`);
   await rest('', {
     method: 'POST', headers: { Prefer: 'return=minimal' },
-    body: JSON.stringify([{ name, token_hash: hash(token), note: note || null, created_by: os.userInfo().username, expires_at: expiresAt.toISOString() }]),
+    body: JSON.stringify([{ name, ...(ALLIES ? { org: name.split('--')[0] } : {}), token_hash: hash(token), note: note || null, created_by: os.userInfo().username, expires_at: expiresAt.toISOString() }]),
   });
   console.log(`\nToken for ${name}${note ? ` (${note})` : ''} - shown ONCE, not stored anywhere:\n`);
   console.log(`  ${token}\n`);
   console.log(`Valid for ${TTL_DAYS} days — expires ${expiresAt.toISOString().slice(0, 10)}.`);
   console.log('Send it to them privately. They paste it once on the consent page when connecting.');
-  console.log(`To withdraw it: npm run tokens -- revoke ${name}\n`);
+  console.log(`To withdraw it: npm run tokens --${ALLIES ? ' --allies' : ''} revoke ${name}\n`);
 }
 
 async function revoke(rawName) {
@@ -74,6 +88,17 @@ async function revoke(rawName) {
   });
   if (!rows.length) { console.log(`No active token for "${name}".`); return; }
   console.log(`Revoked ${rows.length} token${rows.length === 1 ? '' : 's'} for ${name}. Takes effect within 30 seconds.`);
+}
+
+async function revokeOrg(rawOrg) {
+  if (!ALLIES) throw new Error('revoke-org is for ally keys: npm run tokens -- --allies revoke-org <org>');
+  const org = slugPart(rawOrg);
+  if (!org) throw new Error('an organisation is required');
+  const rows = await rest(`?org=eq.${encodeURIComponent(org)}&revoked_at=is.null`, {
+    method: 'PATCH', headers: { Prefer: 'return=representation' },
+    body: JSON.stringify({ revoked_at: new Date().toISOString() }),
+  });
+  console.log(rows.length ? `Revoked ${rows.length} key(s) for ${org}. Takes effect within 30 seconds.` : `No active keys for ${org}.`);
 }
 
 async function list() {
@@ -110,6 +135,7 @@ async function list() {
     else if (cmd === 'revoke') await revoke(name);
     else if (cmd === 'rotate') { await revoke(name); await add(name, note); }
     else if (cmd === 'list') await list();
+    else if (cmd === 'revoke-org') await revokeOrg(name);
     else { console.log('usage: npm run tokens -- add <name> [--note "..."] | revoke <name> | rotate <name> | list'); process.exit(cmd ? 2 : 0); }
   } catch (e) { console.error(`error: ${e.message}`); process.exit(1); }
 })();

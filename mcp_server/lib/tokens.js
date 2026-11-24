@@ -22,6 +22,7 @@
 const crypto = require('crypto');
 const guard = require('./guard');
 const { assertTokenStoreSafe } = require('./env-guard');
+const { tokenTable, isAllies } = require('./audience');
 
 // Thirty seconds per warm instance: a revocation bites within that window.
 const CACHE_MS = Number(process.env.TOKEN_CACHE_MS || 30_000);
@@ -51,7 +52,7 @@ async function activeRows() {
   cache.pending = (async () => {
     try {
       const res = await fetch(
-        `${s.base}/rest/v1/pm_access_tokens?select=name,token_hash,expires_at&revoked_at=is.null&limit=1000`,
+        `${s.base}/rest/v1/${tokenTable()}?select=name,token_hash,expires_at&revoked_at=is.null&limit=1000`,
         { headers: s.headers },
       );
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -102,7 +103,7 @@ function touch(name) {
   touched.set(name, now);
   const s = sb();
   if (!s) return;
-  fetch(`${s.base}/rest/v1/pm_access_tokens?name=eq.${encodeURIComponent(name)}&revoked_at=is.null`, {
+  fetch(`${s.base}/rest/v1/${tokenTable()}?name=eq.${encodeURIComponent(name)}&revoked_at=is.null`, {
     method: 'PATCH',
     headers: { ...s.headers, Prefer: 'return=minimal' },
     body: JSON.stringify({ last_used_at: new Date().toISOString() }),
@@ -111,8 +112,12 @@ function touch(name) {
 
 // Either source. The env is checked first: it needs no network and it is what
 // keeps the door open if the table is down.
+// The allies' deployment has no break-glass env tokens: its only keys are rows
+// in pm_ally_tokens, so nothing set for staff can ever open it.
+const envTokens = () => (isAllies() ? [] : guard.usableTokens(process.env.MCP_TOKENS));
+
 async function identify(supplied) {
-  const fromEnv = guard.identify(supplied, guard.usableTokens(process.env.MCP_TOKENS));
+  const fromEnv = guard.identify(supplied, envTokens());
   if (fromEnv) return fromEnv;
   return identifyStored(supplied);
 }
@@ -120,7 +125,7 @@ async function identify(supplied) {
 // Is this NAME still permitted? Consulted on every request that presents an
 // OAuth token, so revoking a row ends that person's assistant session too.
 async function nameActive(name) {
-  if (guard.usableTokens(process.env.MCP_TOKENS).some((e) => e.name === name)) return true;
+  if (envTokens().some((e) => e.name === name)) return true;
   return (await activeRows()).filter(live).some((r) => r.name === name);
 }
 

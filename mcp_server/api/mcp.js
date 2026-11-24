@@ -20,14 +20,17 @@
 
 const { pmStore } = require('../lib/store');
 const { verify, originOf, claimsFor } = require('../lib/oauth');
-const { TOOLS, INSTRUCTIONS, callTool } = require('../mcp/tools');
+const { toolsFor, instructions, callTool } = require('../mcp/tools');
+const { isAllies, audience } = require('../lib/audience');
 const guard = require('../lib/guard');
 const { corsFor } = require('../lib/origin');
 const { onVercelProduction } = require('../lib/env-guard');
 const { identityStillValid } = require('../lib/identity');
 const tokens = require('../lib/tokens');
 
-const SERVER_INFO = { name: 'parliamentary-monitor', version: '1.0.0' };
+const serverInfo = () => (isAllies()
+  ? { name: 'parliamentary-monitor-allies', version: '1.0.0' }
+  : { name: 'parliamentary-monitor', version: '1.0.0' });
 
 // OPEN ACCESS - withdrawn.
 //
@@ -146,8 +149,8 @@ async function handleRpc(msg, store, who) {
       return rpcResult(id, {
         protocolVersion: (params && params.protocolVersion) || '2024-11-05',
         capabilities: { tools: {} },
-        serverInfo: SERVER_INFO,
-        instructions: INSTRUCTIONS,
+        serverInfo: serverInfo(),
+        instructions: instructions(),
       });
 
     case 'ping':
@@ -155,7 +158,7 @@ async function handleRpc(msg, store, who) {
 
     case 'tools/list':
       return rpcResult(id, {
-        tools: TOOLS.map((t) => ({
+        tools: toolsFor().map((t) => ({
           name: t.name, description: t.description, inputSchema: t.inputSchema,
         })),
       });
@@ -304,6 +307,9 @@ module.exports = async function handler(req, res) {
       const tool = msg.params && msg.params.name;
       const entry = {
         at: new Date().toISOString(), who, kind: identityKind(who), tool, event: 'tools/call',
+        audience: audience(),
+        // An ally key is "<org>--<person>": the org makes usage per organisation answerable.
+        ...(isAllies() ? { org: String(who).split('--')[0] } : {}),
       };
       // query_sql is the one tool that can read anything, so its SQL is kept
       // (Carlo Manuali's review, 10 Nov 2026). Capped, so one call cannot fill

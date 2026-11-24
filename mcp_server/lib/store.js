@@ -14,6 +14,8 @@ function base(url) {
   return String(url || '').trim().replace(/\/rest\/v1\/?$/, '').replace(/\/+$/, '');
 }
 
+const { sqlFunction } = require('./audience');
+
 function pmStore({ url, serviceKey, fetchImpl = fetch }) {
   const b = base(url);
   const headers = {
@@ -21,7 +23,8 @@ function pmStore({ url, serviceKey, fetchImpl = fetch }) {
   };
   return {
     async sql(q, maxRows = 500) {
-      const res = await fetchImpl(`${b}/rest/v1/rpc/pm_sql`, {
+      // pm_sql for staff; pm_sql_ally (pm_ally_reader) for allies (lib/audience.js).
+      const res = await fetchImpl(`${b}/rest/v1/rpc/${sqlFunction()}`, {
         method: 'POST', headers, body: JSON.stringify({ q, max_rows: maxRows }),
       });
       const text = await res.text();
