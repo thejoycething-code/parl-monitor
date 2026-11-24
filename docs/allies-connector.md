@@ -2,10 +2,11 @@
 
 24 November 2026. CitizenGO has signed off on sharing the Parliamentary Monitor with allied organisations. The first users are a few people from FACL. The rule is that allies get the parliamentary record but **none of CitizenGO's financial or campaign data**.
 
-The connector is the same code as the staff one (`mcp_server`), deployed a second time with `MCP_AUDIENCE=allies`. Every place the two differ fails towards showing less.
+There is **one Supabase project and one Vercel deployment** (`parl-monitor-mcp`). Allies connect to a second endpoint on it, **`<connector origin>/api/allies`**, while staff keep `/api/mcp`. Each request is tagged with its audience (`lib/audience.js`), and every place the two differ fails towards showing less. Chris and staff keep full access to everything, real and personal data included: the hiding applies only to the allies' endpoint.
 
-| | Staff (`parl-monitor-mcp`) | Allies (`parl-monitor-allies`) |
+| | Staff (`/api/mcp`) | Allies (`/api/allies`) |
 |---|---|---|
+| OAuth | issuer `<origin>`, `/api/oauth/authorize`, `/api/oauth/token` | issuer `<origin>/allies`, `/api/oauth/allies/authorize`, `/api/oauth/allies/token`. Tokens carry the issuer and resource, so a token from one endpoint is refused by the other |
 | Keys | `pm_access_tokens`, Google sign-in (citizengo.net), `MCP_TOKENS` | `pm_ally_tokens` only; no Google sign-in; no `MCP_TOKENS` break-glass |
 | Data | `public.pm_sql` as `pm_reader` (all of `pm`) | `public.pm_sql_ally` as `pm_ally_reader` (only the tables granted each night) |
 | Tools | all | no `get_response_draft`; `get_bill_targets` refuses `asks` and `outcomes`; profiles, editions and 5CA sheets come from cleaned `_ally_*` copies |
@@ -36,13 +37,10 @@ From the first sync after this lands, both connectors show `cgo_*`, and `ca` alw
 
 1. **Database.** Run `mcp_server/sql/allies.sql` in the Supabase SQL editor. It is idempotent. It creates `pm_ally_reader`, `pm_sql_ally` and `pm_ally_tokens`, and does not touch any staff object.
 2. **First grants.** Let the next nightly sync run, or run `tools/mcp_sync.py` by hand on the Mini. It prints `allies: N table(s) allowed, …`. Then run the two checks at the bottom of `allies.sql`. Both must return 0.
-3. **Vercel.** Create a new project, `parl-monitor-allies`, from the same repo with root `mcp_server`. Set these environment variables:
-   - `MCP_AUDIENCE=allies`
-   - `SUPABASE_URL`, `SUPABASE_MCP_KEY` (the same service key; the function, not the key, sets what can be read)
-   - `OAUTH_SIGNING_SECRET`: a **new** secret, never the staff one, so that tokens from one connector cannot open the other
-   - `PUBLIC_ORIGIN`: the allies' URL
-   - **Do not set** `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `ALLOWED_GOOGLE_DOMAINS` or `MCP_TOKENS`.
-4. **Keys.** Key names are `<org>--<person>`, so that a whole organisation can be cut off at once:
+3. **Vercel.** Nothing to do: no new project and no new environment variables. The allies' endpoint ships with the staff connector. (`MCP_AUDIENCE=allies` still exists and forces allies mode on a whole deployment, should a separate one ever be wanted.)
+4. **Keys.** Allies add a custom connector in Claude with the URL `<connector origin>/api/allies` and sign in with their key on the consent page (there is no Google option for them).
+
+   Key names are `<org>--<person>`, so that a whole organisation can be cut off at once:
 
    ```bash
    npm run tokens -- --allies add facl-example--jane
