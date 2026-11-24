@@ -1629,7 +1629,17 @@ def pull_vic_votes(conn, client, today, tax, budget):
 def _sa_library(client, ctrl, folder, slug_):
     body = json.dumps({"controlId": ctrl, "folderRelativeUrl": folder, "pageInfo": "",
                        "pageSize": "100", "sortFolders": "asc", "sortFiles": "desc"})
-    return client.post_json(SA_DOCLIB, body, FEED, slug_)
+    return _sa_post(client, body, slug_)
+
+
+def _sa_post(client, body, slug_):
+    """The library's POST; a reply that is not JSON (an empty body, seen 24
+    November 2026 after 73 requests in the history read) is a FetchError,
+    so the caller records a gap and the other states still run."""
+    try:
+        return client.post_json(SA_DOCLIB, body, FEED, slug_)
+    except ValueError as e:
+        raise FetchError(SA_DOCLIB, FEED, slug_, 1, e)
 
 
 def sa_latest_folder(listing, word):
@@ -1672,8 +1682,7 @@ def sa_history_listings(client, ctrl, root, since):
             if len(files) >= 100 and surl:
                 body = json.dumps({"controlId": ctrl, "folderRelativeUrl": surl, "pageInfo": "",
                                    "pageSize": "100", "sortFolders": "asc", "sortFiles": "asc"})
-                older = client.post_json(SA_DOCLIB, body, FEED,
-                                         "sa-lib-{0}-p{1}-s{2}-asc".format(ctrl, pnum, snum))
+                older = _sa_post(client, body, "sa-lib-{0}-p{1}-s{2}-asc".format(ctrl, pnum, snum))
                 seen = {f.get("id") for f in files}
                 extra = [f for f in (older or {}).get("files") or [] if f.get("id") not in seen]
                 truncated = truncated or len(extra) >= 100

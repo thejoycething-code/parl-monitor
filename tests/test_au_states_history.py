@@ -111,6 +111,14 @@ class History(unittest.TestCase):
         # Parliament 54 reaches back past 2019, so 53 is never asked.
         self.assertNotIn(("/Parliament53(2014-2018)", "desc"), client.asked)
 
+    def test_a_library_reply_that_is_not_json_is_a_fetch_error(self):
+        class Empty(Client):
+            def post_json(self, *a, **kw):
+                import json
+                return json.loads("")
+        with self.assertRaises(FetchError):
+            S._sa_library(Empty(), "7", "", "x")
+
     def test_sa_folders_are_highest_first(self):
         listing = {"folders": [{"folderName": "Parliament 54", "serverRelativeUrl": "/54"},
                                {"folderName": "Parliament 56 (2026-)", "serverRelativeUrl": "/56"},
