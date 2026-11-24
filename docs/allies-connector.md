@@ -49,7 +49,7 @@ From the first sync after this lands, both connectors show `cgo_*`, and `ca` alw
    npm run tokens -- --allies revoke-org facl-example
    ```
 
-   The key is shown once. Send it by a private channel, never by email in the clear.
+   The key is shown once. Send it by a private channel, never by email in the clear. Ally keys never expire (staff keys last 90 days): they stay until you revoke them, one person at a time or a whole organisation with `revoke-org`.
 5. **Smoke test.** With an ally key, run `list_coverage`. It should show the commitment, and `cgo_*` should not appear. `query_sql` with `select * from campaign_performance` should return "permission denied". `get_bill_targets` with `asks: true` should be refused.
 
 ## Changing what allies see
