@@ -423,11 +423,11 @@
   "20964": {
    "name": "Smith, Alyn",
    "route": "scottish-parliament",
-   "file": "7254394f95ca8806.jpg",
-   "image_url": "https://scottishparliament.chorus-mk.thirdlight.com/file/24/FMBpxEfFMAng9_6FMPqRFMGTIZJ/Alyn%20Smith%20MSP.jpg",
+   "file": "f7cbb116abdbea7d.jpg",
+   "image_url": "https://scottishparliament.chorus-mk.thirdlight.com/file/24/IwuC-AmIweP0n2LIwBN8IytRCYo/Alyn%20Smith%20MSP.jpg",
    "page_url": "https://data.parliament.scot/api/members/20964",
-   "fetched": "2026-10-24",
-   "bytes": 9867,
+   "fetched": "2026-11-24",
+   "bytes": 10122,
    "sitting": true
   },
   "20965": {
@@ -1300,13 +1300,28 @@
   }
  },
  "missing": {
+  "20968": {
+   "checked": "2026-11-24",
+   "image_url": "https://scottishparliament.chorus-mk.thirdlight.com/file/24/E0tdMGjE0Tsza1.E0wb3E0KoWQe/Patricia Gibson MSP.jpg",
+   "why": "fetch failed: RL can't contain control characters. '/file/24/E0tdMGjE0Tsza1.E0wb3E0KoWQe/Patricia Gibson MSP.jpg' (found at least ' ')"
+  },
+  "21005": {
+   "checked": "2026-11-24",
+   "image_url": "https://scottishparliament.chorus-mk.thirdlight.com/file/24/E0tdMGjE0iRsBRWE0INyE8Z.cSxE/Malcolm%20Offord%20MSP.jpg",
+   "why": "fetch failed: ent.chorus-mk.thirdlight.com/file/24/E0tdMGjE0iRsBRWE0INyE8Z.cSxE/Malcolm%20Offord%20MSP.jpg (HTTP Error 403: Forbidden)"
+  },
   "5580": {
-   "checked": "2026-10-24",
+   "checked": "2026-11-24",
    "why": "no photo for this member",
    "page_url": null,
    "checked_by": {
-    "scottish-parliament-wikimedia-commons": "2026-10-24"
+    "scottish-parliament-wikimedia-commons": "2026-11-24"
    }
+  },
+  "5665": {
+   "checked": "2026-11-24",
+   "why": "no photo for this member",
+   "page_url": null
   }
  },
  "country": "sp",

@@ -2224,6 +2224,22 @@
    "source_file": "Georges Naturel.jpg",
    "wikidata": "Q3103258"
   },
+  "21031W": {
+   "name": "Jean-Marc Vayssouze-Faure",
+   "route": "senat-wikimedia-commons",
+   "file": "68d39d57c35e0efa.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jean-Marc_Vayssouze-Faure.png/250px-Jean-Marc_Vayssouze-Faure.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Jean-Marc_Vayssouze-Faure.png",
+   "fetched": "2026-11-24",
+   "bytes": 8358,
+   "sitting": true,
+   "credit": "PPVal78960, CC0, via Wikimedia Commons",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "PPVal78960",
+   "source_file": "Jean-Marc Vayssouze-Faure.png",
+   "wikidata": "Q65605022"
+  },
   "21032X": {
    "name": "Annick Girardin",
    "route": "senat-wikimedia-commons",
@@ -3007,6 +3023,22 @@
    "author": "Marianne Casamance",
    "source_file": "Apt - Salon des vins et produits du terroirs 2019 - Dominique Santoni.jpg",
    "wikidata": "Q63766561"
+  },
+  "21710P": {
+   "name": "Christine Bost",
+   "route": "senat-wikimedia-commons",
+   "file": "6e24f553bdc910e0.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Christine_BOST.jpg/250px-Christine_BOST.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Christine_BOST.jpg",
+   "fetched": "2026-11-24",
+   "bytes": 6956,
+   "sitting": true,
+   "credit": "VilledEysines, CC BY 4.0, via Wikimedia Commons",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "VilledEysines",
+   "source_file": "Christine BOST.jpg",
+   "wikidata": "Q63763155"
   },
   "21716V": {
    "name": "Laurent Castillo",
@@ -4117,37 +4149,37 @@
   "07033P": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "08011M": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "08012N": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "08060W": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "08069G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "11053K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "11110B": {
@@ -4159,79 +4191,79 @@
   "11115U": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14030Q": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14053L": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14083S": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14107H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14111D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14147R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14173T": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14187A": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14205J": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14215L": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14221J": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14223L": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14231L": {
@@ -4243,481 +4275,475 @@
   "14267Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "14357A": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "15197G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "18193Q": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19335Q": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19349W": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19367Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19383Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19421M": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19447X": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19479G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19563B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19573D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19629C": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19631V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19657G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19673G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19679N": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19681G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19687N": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19697Q": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19703U": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19735D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19758L": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19768N": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19820Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19826F": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19866P": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19916G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "19954N": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20018V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20020P": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20022R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20026V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20028X": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20032T": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20034V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20036X": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20040T": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20048C": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20054A": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20056C": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20058E": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20062A": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20074E": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20082E": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20086J": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20090E": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20098N": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20102Q": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20106U": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20112S": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20114U": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20118Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20132W": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "20180F": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21030V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
-   }
-  },
-  "21031W": {
-   "why": "no freely licensed Wikimedia Commons photo",
-   "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21033Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21034A": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21035B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21036C": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21038E": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21040X": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21046E": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21048G": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21049H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21050A": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21051B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21052C": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21053D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21054E": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21055F": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21059K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21067K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21068L": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21071F": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21075K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21081H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21087P": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21088Q": {
@@ -4729,37 +4755,37 @@
   "21089R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21092L": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21096Q": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21097R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21125C": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21415K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21421H": {
@@ -4771,295 +4797,289 @@
   "21436Q": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21470S": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21510H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21512K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21514M": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21534R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21584C": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21638Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21640S": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21644W": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21648B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21650U": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21652W": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21654Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21656B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21658D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21660W": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21662Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21664B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21668F": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21670Y": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21672B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21674D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21678H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21680B": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21682D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21684F": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21686H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21688K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21690D": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21692F": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21694H": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21696K": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21698M": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21700M": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21704R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21706T": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21708V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
-   }
-  },
-  "21710P": {
-   "why": "no freely licensed Wikimedia Commons photo",
-   "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21712R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21714T": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21718X": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21720R": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21722T": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21724V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21726X": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21728A": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21730T": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "21732V": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "senat-wikimedia-commons": "2026-10-23"
+    "senat-wikimedia-commons": "2026-11-24"
    }
   },
   "PA1008": {
@@ -5257,7 +5277,7 @@
   "PA342196": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA342240": {
@@ -5275,7 +5295,7 @@
   "PA342415": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA345722": {
@@ -5401,7 +5421,7 @@
   "PA642734": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA642764": {
@@ -5414,6 +5434,12 @@
    "why": "no freely licensed photo listed now",
    "checked_by": {
     "assemblee-nationale-wikimedia-commons": "2026-10-27"
+   }
+  },
+  "PA642905": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA642935": {
@@ -5509,7 +5535,7 @@
   "PA718838": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA718850": {
@@ -5527,7 +5553,7 @@
   "PA719032": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA719080": {
@@ -5635,7 +5661,7 @@
   "PA719632": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA719640": {
@@ -5815,7 +5841,7 @@
   "PA720468": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA720480": {
@@ -5953,13 +5979,13 @@
   "PA721612": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA721632": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA721750": {
@@ -6139,7 +6165,7 @@
   "PA774960": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA774962": {
@@ -6349,7 +6375,7 @@
   "PA793528": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA793548": {
@@ -6505,13 +6531,13 @@
   "PA793924": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA793944": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA793948": {
@@ -6673,7 +6699,7 @@
   "PA794330": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA794354": {
@@ -6691,7 +6717,7 @@
   "PA794430": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA794434": {
@@ -6733,7 +6759,7 @@
   "PA794518": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA794530": {
@@ -6757,7 +6783,7 @@
   "PA794578": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA794582": {
@@ -6847,7 +6873,7 @@
   "PA794778": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA794786": {
@@ -6913,7 +6939,7 @@
   "PA794910": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA794938": {
@@ -6973,7 +6999,7 @@
   "PA795124": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA795136": {
@@ -7009,7 +7035,7 @@
   "PA795334": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA795350": {
@@ -7033,7 +7059,7 @@
   "PA795390": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA795410": {
@@ -7057,7 +7083,7 @@
   "PA795454": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA795466": {
@@ -7231,7 +7257,7 @@
   "PA795962": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA795966": {
@@ -7243,7 +7269,7 @@
   "PA795974": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA795982": {
@@ -7291,7 +7317,7 @@
   "PA796070": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA796106": {
@@ -7375,7 +7401,7 @@
   "PA840195": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA840657": {
@@ -7393,7 +7419,7 @@
   "PA840673": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA840685": {
@@ -7519,7 +7545,7 @@
   "PA840955": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA840967": {
@@ -7561,7 +7587,7 @@
   "PA841079": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841091": {
@@ -7579,7 +7605,7 @@
   "PA841135": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841139": {
@@ -7675,7 +7701,7 @@
   "PA841367": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841381": {
@@ -7705,7 +7731,7 @@
   "PA841439": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841451": {
@@ -7747,7 +7773,7 @@
   "PA841531": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841543": {
@@ -7759,7 +7785,7 @@
   "PA841553": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841563": {
@@ -7795,7 +7821,7 @@
   "PA841621": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841633": {
@@ -7831,7 +7857,7 @@
   "PA841709": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA841713": {
@@ -7993,7 +8019,7 @@
   "PA842045": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA842073": {
@@ -8011,7 +8037,7 @@
   "PA842097": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA842105": {
@@ -8107,7 +8133,7 @@
   "PA879389": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-10-23"
+    "assemblee-nationale-wikimedia-commons": "2026-11-24"
    }
   },
   "PA942": {
