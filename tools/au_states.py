@@ -722,6 +722,32 @@ def _names_match(want, toks):
     return all(g.startswith(i) for i, g in zip(lead, given))
 
 
+# A member last or first seen within this many years of a vote is a nearer
+# fit than one seen only decades away ('Mr Smith' in 2010: Greg Smith, seen
+# from March 2010, not Nathaniel Smith, seen in 2022).
+NEAR_YEARS = 2
+
+
+def _years_apart(date, first, last):
+    """Years between a date and a member's first_seen..last_seen (0 inside)."""
+    y = int(date[:4])
+    lo, hi = int(first[:4]), int((last or "9999")[:4])
+    return 0 if lo <= y <= hi else min(abs(y - lo), abs(y - hi))
+
+
+def _given_name_sexes(conn):
+    """{'christine': 'f', 'john': 'm'}: a given name's sex, learned from the
+    members of every state whose name carries Mr or Ms/Mrs and who all agree,
+    so 'The Hon. Christine Robertson' is not offered for 'Mr Robertson'."""
+    seen = {}
+    for (name,) in conn.execute("SELECT name FROM aus_members").fetchall():
+        h, toks = _name_parts(name)
+        sx = _sex(h)
+        if sx and len(toks) > 1 and len(toks[0]) > 1:
+            seen.setdefault(toks[0], set()).add(sx)
+    return {g: next(iter(v)) for g, v in seen.items() if len(v) == 1}
+
+
 def nsw_name_resolver(conn, talkers, chamber, date):
     """member id for a voter the file names but does not number (before 2016:
     '<aye><id>0</id><name>Mr Anderson</name>'). Asked in order, the first that
@@ -733,6 +759,7 @@ def nsw_name_resolver(conn, talkers, chamber, date):
     names), and a woman's honorific never matches 'Mr' or the reverse. A name
     left unmatched or ambiguous stays 'name:<name>' (resolve_nsw_named_votes
     tries again once more days are read)."""
+    learned = _given_name_sexes(conn)
     pool = {}
     for mid, (name, _e) in talkers.items():
         pool[mid] = (name, None, None, True, True)
@@ -743,7 +770,9 @@ def nsw_name_resolver(conn, talkers, chamber, date):
         if mid not in pool and not mid.startswith("name:"):
             pool[mid] = (name, first, last, False, ch == chamber)
 
-    def resolve(voter):
+    def resolve(voter, taken=()):
+        """taken: members already voting in the same division, who cannot
+        also be this voter ('Mr Robertson' beside Christine Robertson)."""
         if not voter.startswith("name:"):
             return voter
         hons, want = _name_parts(voter[5:])
@@ -753,14 +782,16 @@ def nsw_name_resolver(conn, talkers, chamber, date):
         found = []
         for mid, (name, first, last, today_, same) in pool.items():
             h, toks = _name_parts(name)
-            if not _names_match(want, toks):
+            if mid in taken or not _names_match(want, toks):
                 continue
-            if sex and _sex(h) and _sex(h) != sex:
+            his = _sex(h) or (learned.get(toks[0]) if len(toks) > 1 else None)
+            if sex and his and his != sex:
                 continue
             sat = bool(first) and first <= date <= (last or "9999")
-            found.append((mid, today_, sat, same))
-        for pick in (lambda f: f[1], lambda f: f[3] and f[2], lambda f: f[3],
-                     lambda f: f[2], lambda f: True):
+            near = bool(first) and _years_apart(date, first, last) <= NEAR_YEARS
+            found.append((mid, today_, sat, same, near))
+        for pick in (lambda f: f[1], lambda f: f[3] and f[2], lambda f: f[3] and f[4],
+                     lambda f: f[3], lambda f: f[2], lambda f: True):
             hit = {f[0] for f in found if pick(f)}
             if len(hit) == 1:
                 return hit.pop()
@@ -771,6 +802,17 @@ def nsw_name_resolver(conn, talkers, chamber, date):
 
 
 def resolve_nsw_named_votes(conn):
+    """Passes until one names no one more: a vote named in one pass can
+    rule a member out for another voter in the same division."""
+    left = _resolve_nsw_named_pass(conn)
+    while True:
+        again = _resolve_nsw_named_pass(conn)
+        if again >= left:
+            return again
+        left = again
+
+
+def _resolve_nsw_named_pass(conn):
     """Give an id to votes stored under a name ('nsw:name:Mr Anderson') now
     that more sitting days, and so more members, have been read. Returns how
     many votes are still unnamed."""
@@ -784,7 +826,10 @@ def resolve_nsw_named_votes(conn):
         k = (chamber, date)
         if k not in cache:
             cache[k] = nsw_name_resolver(conn, {}, chamber, date)
-        got = cache[k](mkey[4:])
+        taken = {m.split(":", 1)[1] for (m,) in conn.execute(
+            "SELECT member_key FROM aus_votes WHERE division_key=? AND member_key NOT LIKE "
+            "'nsw:name:%'", (dkey,)).fetchall()}
+        got = cache[k](mkey[4:], taken)
         if got.startswith("name:"):
             left += 1
             continue
