@@ -155,6 +155,7 @@ DOCUMENTED_APIS = (
     # political ads transparency report, published as open data (the bundle's
     # own README), and the FEC's bulk candidate-committee linkage files.
     "https://storage.googleapis.com/political-csv/",
+    "https://api.open.fec.gov/v1/",
     "https://www.fec.gov/files/bulk-downloads/",
     # US states, alternative sources (13 October 2026): LegiScan's documented
     # Pull API (keyed; legiscan.com itself sits behind a Cloudflare challenge

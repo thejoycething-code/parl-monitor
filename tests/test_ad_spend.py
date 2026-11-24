@@ -97,5 +97,50 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(politicians._ad_spend_card({}), "")
 
 
+class FecTests(unittest.TestCase):
+    BY_PURPOSE = {"results": [{"purpose": "ADMINISTRATIVE", "total": 8719130.15, "count": 297},
+                              {"purpose": "ADVERTISING", "total": 33852473.1, "count": 55}]}
+
+    def test_campaign_committees_only_principal_and_authorised(self):
+        ccl = CCL + "S2TX00312|2024|2024|C00777777|N|J|3\n"            # joint fundraising: left out
+        self.assertEqual(ad_spend.us_campaign_committees(LEGISLATORS, [ccl]), {"C00492785": "C001098"})
+        self.assertEqual(ad_spend.advertising_of(self.BY_PURPOSE), (33852473, 55))
+        self.assertEqual(ad_spend.advertising_of({"results": []}), (0, 0))
+
+    def test_due_store_and_summary(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        cmtes = {"C00492785": "C001098"}
+        self.assertEqual(ad_spend.fec_due(conn, cmtes, [2026, 2024], TODAY), [("C00492785", 2026), ("C00492785", 2024)])
+        ad_spend.store_fec(conn, "us", "C001098", "C00492785", 2024, 33852473, 55, TODAY)
+        ad_spend.store_fec(conn, "us", "C001098", "C00492785", 2026, 0, 0, TODAY)
+        self.assertEqual(ad_spend.fec_due(conn, cmtes, [2026, 2024], TODAY), [])
+        later = TODAY + datetime.timedelta(days=30)
+        self.assertEqual(ad_spend.fec_due(conn, cmtes, [2026, 2024], later), [("C00492785", 2026)])   # closed cycle read once
+        s = ad_spend.fec_summary(conn, "us", "C001098")
+        self.assertEqual(s["total"], "$33,852,473")
+        self.assertEqual([c[0] for c in s["cycles"]], ["2024"])
+        self.assertIsNone(ad_spend.summary(conn, "us", "C001098"))          # the Google summary is its own
+        lines = ad_spend.fec_lines(s)
+        self.assertIn("$33,852,473 across 1 cycle(s)", lines[0])
+        self.assertIn("fec.gov/data/committee/C00492785/?cycle=2024", lines[1])
+        from src import politicians
+        self.assertIn("Campaign advertising", politicians._fec_media_card({"fec_media": s}))
+
+    def test_the_key_travels_as_a_header(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import pull_ad_spend as tool
+        calls = []
+
+        class Client:
+            def get_bytes(self, url, feed, slug, headers=None, **_kw):
+                calls.append((url, headers))
+                return json.dumps(FecTests.BY_PURPOSE).encode()
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        gaps = tool.fec_media(conn, Client(), {"C00492785": "C001098"}, TODAY, key="SECRET")
+        self.assertEqual(gaps, [])
+        self.assertTrue(calls and all("SECRET" not in u and h == {"X-Api-Key": "SECRET"} for u, h in calls))
+        self.assertIsNotNone(ad_spend.fec_summary(conn, "us", "C001098"))
+
+
 if __name__ == "__main__":
     unittest.main()

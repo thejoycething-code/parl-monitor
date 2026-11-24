@@ -534,6 +534,7 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
                 "whip": pol.whip_record(i, rows_of.get(i, []), lines, words, groups, side_of) if i is not None else {"n": 0, "defied": []},
                 "ad_spend": ad_spend.summary(conn, cc, key),
+                "fec_media": ad_spend.fec_summary(conn, cc, key),
             })
         # FORMER MEMBERS (19 November 2026, Chris: "do all four"): a member
         # with an old Markdown profile whom no vote page shows lost their page
