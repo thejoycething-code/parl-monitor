@@ -153,9 +153,10 @@ def record(person, areas=None):
     return out
 
 
-def openings(person, areas=None, today=None, weights=None):
+def openings(person, areas=None, today=None, weights=None, said="spoken or posted"):
     """[(weight, kind, sentence)], strongest first: why this member may be worth working on.
-    `weights`: learned weights by kind (src/target_outcomes.learned_weights), else WEIGHTS."""
+    `weights`: learned weights by kind (src/target_outcomes.learned_weights), else WEIGHTS.
+    `said`: what the member's words are, in the chamber's terms (the US: cosponsored)."""
     W = dict(WEIGHTS, **(weights or {}))
     today = today or datetime.date.today()
     recent = (today - datetime.timedelta(days=RECENT_DAYS)).isoformat()
@@ -168,15 +169,16 @@ def openings(person, areas=None, today=None, weights=None):
                 name, r["with"], r["against"])))
         if r["said_with"] > r["said_against"] and n and r["against"] > r["with"]:
             out.append((W["said-with"], "said-with",
-                        "Has spoken or posted with us on {0} ({1} time(s)) but votes mostly against ({2} of {3}).".format(
-                            name, r["said_with"], r["against"], n)))
+                        "Has {0} with us on {1} ({2} time(s)) but votes mostly against ({3} of {4}).".format(
+                            said, name, r["said_with"], r["against"], n)))
         elif r["said_against"] > r["said_with"] and n and r["with"] > r["against"]:
             out.append((W["said-against"], "said-against",
-                        "Has spoken or posted against us on {0} but votes mostly with us ({1} of {2}).".format(
-                            name, r["with"], n)))
+                        "Has {0} against us on {1} but votes mostly with us ({2} of {3}).".format(
+                            said, name, r["with"], n)))
         if not n and (r["said_with"] or r["said_against"]):
-            out.append((W["engaged"], "engaged", "Has spoken, asked or posted on {0} ({1} time(s), {2} with "
-                        "us) with no vote on it recorded.".format(name, r["said_with"] + r["said_against"],
+            out.append((W["engaged"], "engaged", "Has {0} on {1} ({2} time(s), {3} with "
+                        "us) with no vote on it recorded.".format(
+                            "spoken, asked or posted" if said == "spoken or posted" else said, name, r["said_with"] + r["said_against"],
                                                                  r["said_with"])))
         if r["last_post"] and r["last_post"] >= recent:
             out.append((W["recent"], "recent", "Posted on {0} on {1}.".format(name, r["last_post"])))
@@ -187,7 +189,7 @@ def openings(person, areas=None, today=None, weights=None):
         out.append((W["rebel"], "rebel", "Has voted against their party's majority on {0} {1} {2}, most "
                     "recently on the {3} ({4}).".format("these issues" if areas else "our ground", len(rebels),
                                                        "time" if len(rebels) == 1 else "times",
-                                                       last.get("bill") or "a division", last.get("d"))))
+                                                       _clip(last.get("bill"), 100) or "a division", last.get("d"))))
     for r in person.get("on_record") or []:
         if areas and r.get("area") not in areas:
             continue
@@ -383,7 +385,7 @@ def on_this_bill(person, title):
     return out
 
 
-def rank(bill, people, today, weights=None):
+def rank(bill, people, today, weights=None, said="spoken or posted"):
     """(persuadable, allies) for one bill: persuadable [(score, person, openings, with, against)]
     by score, then supporters in the seat; allies [(with, person, with, against)]."""
     areas = bill["areas"]
@@ -397,7 +399,7 @@ def rank(bill, people, today, weights=None):
         if ally(p, areas):
             allies.append((w, p, w, b))
             continue
-        ops = openings(p, areas, today, weights)
+        ops = openings(p, areas, today, weights, said)
         score = sum(o[0] for o in ops)
         if score >= 2:
             persuadable.append((score, p, ops, w, b))
