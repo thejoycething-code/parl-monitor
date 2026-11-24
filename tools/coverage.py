@@ -351,6 +351,13 @@ FEEDS = [
     ("us_elections", "last_seen", 7, 4, "Elections: House vacancies, Senate seats up, the general election (US weekly)"),
     ("us_schedule", "last_seen", 7, 7, "bills scheduled for the floor or a committee (US weekly)"),
     ("us_meetings", "last_seen", 31, 31, "House and Senate committee meetings (US weekly)"),
+    # House hearing witnesses (tools/us_schedule.py, 24 November 2026): the
+    # week just gone is re-read each run, so they move while the House sits;
+    # a month plus a month's grace for recess, as for the meetings.
+    ("us_witnesses", "last_seen", 31, 31, "House committee hearing witnesses (US weekly)"),
+    # Members' election ad spend (tools/pull_ad_spend.py, 24 November 2026):
+    # every matched advertiser is re-stamped each run from Google's weekly report.
+    ("ad_spend", "last_seen", 7, 7, "members' election ad spend on Google, by FEC-linked committee (US weekly)"),
     # The executive and the Court (9 October 2026). Each Federal Register run
     # re-reads the last fourteen days of publication and re-stamps what it
     # sees, and the Register publishes every working day, so this moves every
@@ -1927,6 +1934,11 @@ def table_exists(conn, table):
 # first heartbeat can excuse it: excused while empty until a date, then
 # OVERDUE like any other. table -> (until, why). Additive, 10 October 2026.
 AWAITING_STEP_UNTIL = {
+    # 24 November 2026: both join the US weekly (Mondays) on merge.
+    "us_witnesses": ("2026-12-08", "the witnesses read (tools/us_schedule.py) joins the US weekly "
+                     "on merge; it fills on its next run while the House sits"),
+    "ad_spend": ("2026-12-08", "the ad spend step (tools/pull_ad_spend.py) joins the US weekly "
+                 "on merge; it fills on its next run"),
     # Irish committee witnesses join the debates step on merge, 28 October
     # 2026; "IE debates" stamped long ago, so only a date can excuse them.
     "ie_testimony": ("2026-11-15", "committee witnesses (tools/ie_debates.py) join the "
