@@ -4548,9 +4548,17 @@
       "sha256": "e80ff75a81d94c623e6354302465d9e0f5ad72ef1ab0ad1bd3fb227a467b5bd8"
     },
     "2026-11-24": {
-      "bytes": 14228600,
+      "bytes": 228318789,
       "feeds": [
         "au-rollcalls",
+        "au-states",
+        "br-chamber",
+        "cl-rollcalls",
+        "es-rollcalls",
+        "hu-felicitas",
+        "ie-rollcalls",
+        "nl-rollcalls",
+        "pl-rollcalls",
         "sk-agenda",
         "sk-govdocs",
         "sk-parlamentsr-export",
@@ -4559,15 +4567,16 @@
         "sk-rollcalls",
         "sk-slovlex",
         "social-posts",
+        "sv-rollcalls",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 22675,
-      "parts": 11,
+      "files": 34974,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-11-24T04:15:41Z",
-      "sha256": "4d58222e75c960b1c19a147471bc8eb5c85bf4de0c3d1f97a10e0c21a8a40e0e"
+      "published_utc": "2026-11-24T04:21:26Z",
+      "sha256": "80393d82daa1ec29dee36412a15881e39c2decfaf8ca2b475dd486d03a4b86ae"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
