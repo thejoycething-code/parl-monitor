@@ -4547,7 +4547,7 @@
       "sha256": "e80ff75a81d94c623e6354302465d9e0f5ad72ef1ab0ad1bd3fb227a467b5bd8"
     },
     "2026-11-24": {
-      "bytes": 259114980,
+      "bytes": 260808851,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -4618,11 +4618,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 60030,
-      "parts": 5,
+      "files": 63298,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-11-24T09:39:32Z",
-      "sha256": "5190751f8ec63e98e71ee79d965db5c49d24360307d7bba695267715a8340fe5"
+      "published_utc": "2026-11-24T10:16:10Z",
+      "sha256": "8f7281cb2a1638d421a3de45a20d93a9f1ba823657829518def2ed07d96fdd6b"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
