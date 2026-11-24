@@ -618,6 +618,23 @@ class StoreTests(unittest.TestCase):
         self.assertIn(3, areas)
         self.assertEqual(tier, 1)
 
+    def test_a_vote_printed_without_ids_takes_the_names_one_id(self):
+        # Thurgau, 24 November 2026: 12 votes from OpenParlData carried names
+        # and no ids (1,560 member votes); each name has one id elsewhere.
+        def vote(key, people):
+            return {"key": key, "canton": "tg", "date": "2024-06-05", "subject": "s",
+                    "positions": [{"member": n, "member_id": i, "position": "Ja"} for n, i in people]}
+        C.store_vote(self.conn, vote("tg/v/1", [("Ammann Reto", "11"), ("Meier Hans", "13")]),
+                     "2026-10-13")
+        C.store_vote(self.conn, vote("tg/v/2", [("Meier Hans", "14")]), "2026-10-13")
+        C.store_vote(self.conn, vote("tg/v/3", [("Ammann Reto", None), ("Meier Hans", None),
+                                                ("Unbekannt Udo", None)]), "2026-10-13")
+        self.assertEqual(C.fill_member_ids(self.conn), 1)
+        self.assertEqual(dict(self.conn.execute(
+            "SELECT member, member_id FROM ch_canton_votes WHERE vote_key='tg/v/3'").fetchall()),
+            {"Ammann Reto": "11", "Meier Hans": None, "Unbekannt Udo": None})   # two ids: none
+        self.assertEqual(C.fill_member_ids(self.conn), 0)
+
     def test_the_first_sighting_is_never_a_change(self):
         a = {"key": "vd/26_MOT_1", "canton": "vd", "kind": "Motion", "title": "t",
              "status": "A", "dated": False}

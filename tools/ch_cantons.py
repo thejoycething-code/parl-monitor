@@ -1755,6 +1755,32 @@ def store_vote(conn, v, today, tax=None):
               p.get("party")) for p in v["positions"] if p.get("member")])
 
 
+def fill_member_ids(conn):
+    """A member vote printed with no id (Thurgau, 24 November 2026: 12 votes,
+    1,560 member votes, from OpenParlData) takes the id its exact name carries
+    on the canton's other votes, when that name carries exactly one. Returns
+    how many were filled."""
+    rows = conn.execute(
+        "SELECT v.vote_key, v.member, d.canton FROM ch_canton_votes v JOIN ch_canton_divisions d "
+        "ON d.vote_key = v.vote_key WHERE v.member_id IS NULL OR v.member_id = ''").fetchall()
+    if not rows:
+        return 0
+    known = {}
+    for name, canton, mid in conn.execute(
+            "SELECT v.member, d.canton, v.member_id FROM ch_canton_votes v JOIN ch_canton_divisions d "
+            "ON d.vote_key = v.vote_key WHERE v.member_id IS NOT NULL AND v.member_id != '' "
+            "GROUP BY 1, 2, 3").fetchall():
+        known.setdefault((canton, name), set()).add(mid)
+    n = 0
+    for key, name, canton in rows:
+        ids = known.get((canton, name))
+        if ids and len(ids) == 1:
+            conn.execute("UPDATE ch_canton_votes SET member_id=? WHERE vote_key=? AND member=?",
+                         (next(iter(ids)), key, name))
+            n += 1
+    return n
+
+
 def store_all(conn, acts, tax, today, baseline=False):
     """(read, on our ground, new, moved)."""
     n = ours = new = moved = 0
@@ -2463,6 +2489,11 @@ def main(argv=None):
                                             if npos else "") if votes else ""))
     if not args.canton or args.opd_votes:
         gaps += store_opd_votes(client, conn, today, tax)
+    filled = fill_member_ids(conn)
+    if filled:
+        print("ch-cantons: {0} member vote(s) given the id the same name carries "
+              "elsewhere in its canton".format(filled))
+    conn.commit()
     summary(conn)
     conn.close()
     return 3 if gaps else 0
