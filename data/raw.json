@@ -4642,7 +4642,7 @@
       "sha256": "17ae5a9e43eff049801926b9547d83d76458cd814309dc1bbf14f1367ab87d84"
     },
     "2026-11-25": {
-      "bytes": 6881346,
+      "bytes": 8341144,
       "feeds": [
         "au-rollcalls",
         "eu-texts",
@@ -4651,11 +4651,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 10513,
-      "parts": 7,
+      "files": 13341,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-11-25T02:21:15Z",
-      "sha256": "9aec9c64f4d0de23764ded384e87f4ae48a66a0f1e646adcce97b373b4f5dc61"
+      "published_utc": "2026-11-25T02:52:31Z",
+      "sha256": "79958ff19f9027b0d9abfd2c9ebc6d24c96f0c19b350eb2a7052bcff0d06c21a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

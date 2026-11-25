@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 5655429120,
+  "bytes": 5655519232,
   "form": "shards",
   "gz_bytes": 137639948,
-  "gz_total_bytes": 1199897506,
-  "manifest_sha256": "b48caf588ca79cb1465e09a022d4492f0ae39aaed9f49df272fabe59a27e90d7",
+  "gz_total_bytes": 1199918229,
+  "manifest_sha256": "da3435ed81434fe8f5bff2ee0ce752541db0949b76360d3caff0a571b51bb6d1",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-11-25T02:23:56Z",
-  "sha256": "2e612cef810c61fa677c781ca0612374bfe28916dd551ff3d4e92b17c55bcd09",
+  "published_utc": "2026-11-25T02:55:07Z",
+  "sha256": "265dad681fa8f4330be2ad8cbad7f8ea30ec71e3c5c0484586e5853686f7465f",
   "shards": {
     "ar": {
       "asset": "store-ar-01ae6ba8e1bcc2b0.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "e557b943a6ed485aa539f730dda1d402f4e80371a48bb3f777376a8ca0121520"
     },
     "core": {
-      "asset": "store-core-262ae8d6c386785d.db.gz",
-      "bytes": 292065280,
-      "gz_bytes": 48388868,
-      "gz_sha256": "262ae8d6c386785df02c1e6fe8064ba69c33ee4afb1b09e94fbbadffccb44680",
-      "sha256": "5cc373ec07058120ed0d23530981dd5c1ff453dd321a2cac10fa6925fb023de7"
+      "asset": "store-core-7c362f0812d138f8.db.gz",
+      "bytes": 292151296,
+      "gz_bytes": 48409556,
+      "gz_sha256": "7c362f0812d138f80843e949b94f0bb1a23a7e627b40072c91119b984a7858bb",
+      "sha256": "42731b7b99d56fe4682dfc556c748db8695e080661c7942660106a59be51853f"
     },
     "de": {
       "asset": "store-de-2060a87c613cb0b0.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "9de50e2450e67628b97c5db3e812d5b143ba31dbe21527ffb35e012959ed2f06"
     },
     "runs": {
-      "asset": "store-runs-4aaa87e01bfd30cc.db.gz",
+      "asset": "store-runs-3a0df1d50273cd2b.db.gz",
       "bytes": 65536,
-      "gz_bytes": 17046,
-      "gz_sha256": "4aaa87e01bfd30cc3c07ae44206384b87fd8cac9da39c7e9653d26220f121c58",
-      "sha256": "efbb23ed6b67fa023e4bb50e67afb897971f463505cf37d4e538f466e2e1abc1"
+      "gz_bytes": 17081,
+      "gz_sha256": "3a0df1d50273cd2b15fcbd94cf96d04e5dd550f17068863b1738b0d43099e4ca",
+      "sha256": "0063b09f7848492e7efd02b5cb2554e18337e6dafafb47e6a1c259e7311e884a"
     },
     "sk": {
       "asset": "store-sk-dc67ea42282b9666.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "ca8f99289072c7c36cf754d3e8c115017f63f875e8a1db6a13d6fdb2d7ac2212"
     }
   },
-  "store_sha": "6572e47d27765fce9be3ea650f2f5150d56f712dedc3df8159931b1e8d3bfc48",
+  "store_sha": "7ad9c76463b07d44ba6f58f76441cd54dab902544e6a5cd43776cdf6e08b1e8e",
   "tables": {
-    "_delta_applied": 272,
+    "_delta_applied": 273,
     "ad_spend": 0,
     "amendment_text": 66254,
     "api_spend": 5416,
@@ -764,6 +764,7 @@
     "latam_election_results": 290,
     "latam_gov_posts": 47,
     "latam_seat_results": 1860,
+    "lobbying": 0,
     "local_results": 59866,
     "looker_campaigns": 104,
     "loose_verdicts": 927,
@@ -772,7 +773,7 @@
     "member_interest": 4483,
     "member_party": 3878,
     "member_post": 6124,
-    "member_posts": 3528,
+    "member_posts": 3567,
     "member_seat": 650,
     "member_service": 5228,
     "members": 2840,
