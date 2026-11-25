@@ -115,6 +115,14 @@ UNITS = {"un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco":
          "seiscientos": 600}
 
 
+# The Gaceta's day issues are read under /Gaceta/66/ (day_url): the LXVI
+# only. The earlier legislatures' votes in the store since 13-23 November
+# 2026 (tools/mx_rollcalls.py history) were asked under that path and gave
+# 12 unreadable days a run (21 November 2026); they wait for a reader of
+# their own issues.
+LEGISLATURE = 66
+
+
 def day_url(iso):
     y, m, d = iso.split("-")
     return "{0}/Gaceta/66/{1}/{2}/{1}{3}{4}.html".format(BASE, y, MONTHS[int(m) - 1], m, d)
@@ -245,9 +253,9 @@ def candidates(conn):
     newest first."""
     return [dict(zip(("division_key", "date", "favor", "contra"), r)) for r in conn.execute(
         "SELECT d.division_key, d.date, d.favor, d.contra FROM mx_divisions d WHERE d.chamber='diputados' "
-        "AND d.title LIKE ? AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
+        "AND d.legislature = ? AND d.title LIKE ? AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
         "WHERE r.division_key = d.division_key), '') < ? ORDER BY d.date DESC, d.division_key DESC",
-        (RESERVED, REREAD_BEFORE))]
+        (LEGISLATURE, RESERVED, REREAD_BEFORE))]
 
 
 def store(conn, key, block, url, tax, today):
@@ -274,8 +282,8 @@ def run(conn, client, today, tax, budget=None, log=print):
             log("  mx-reservas: budget spent; {0} vote day(s) wait for next run".format(len(by_date)))
             break
         divs = [dict(zip(("division_key", "favor", "contra"), r)) for r in conn.execute(
-            "SELECT division_key, favor, contra FROM mx_divisions WHERE chamber='diputados' AND date=?",
-            (date,))]
+            "SELECT division_key, favor, contra FROM mx_divisions WHERE chamber='diputados' AND "
+            "legislature=? AND date=?", (LEGISLATURE, date))]
         blocks, days = [], []           # (issue day, block): every acta of `date`, wherever printed
         d = datetime.date.fromisoformat(date)
         for k in range(1, LOOKAHEAD + 1):
