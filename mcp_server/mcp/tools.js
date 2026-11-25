@@ -277,6 +277,30 @@ async function getUsBillTargets(store, bill) {
   return ok(rows[0].body);
 }
 
+// Canada, Australia and Ireland (src/country_bill_targets.py): <cc>-targets/, files
+// bill-<id>.md named from the store's bill id (45-1/C-34, r7553, 2026/19).
+async function getCountryBillTargets(store, cc, bill) {
+  const set = `${cc}-targets`;
+  if (!bill) {
+    const [r] = await store.sql(`select body from ${T('_profiles')} where country = ${lit(set)} and file = 'list.md'`, 1);
+    return ok(r ? r.body : `No target lists for ${cc} yet.`);
+  }
+  const b = String(bill).trim();
+  const f = 'bill-' + b.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') + '.md';
+  let rows = await store.sql(`select name, body from ${T('_profiles')} where country = ${lit(set)} and file = ${lit(f)}`, 1);
+  if (!rows.length) {
+    const num = b.match(/^(?:bill\s+)?([cs]-\d+)$/i);           // Canada: "C-34" or "Bill C-34"
+    rows = num
+      ? await store.sql(`select name, body from ${T('_profiles')} where country = ${lit(set)}
+          and file like ${lit(`bill-%-${num[1].toLowerCase()}.md`)} order by file desc limit 1`, 1)
+      : await store.sql(`select name, body from ${T('_profiles')} where country = ${lit(set)} and file like 'bill-%'
+          and name ilike ${likeContains(b)} order by name limit 5`, 5);
+  }
+  if (!rows.length) return ok(`No ${cc} target list for "${clip(b, 60)}". Call get_bill_targets with country "${cc}" and no bill to list them.`);
+  if (rows.length > 1) return ok(`${rows.length} bills match: ${rows.map((r) => r.name).join('; ')}. Pass the bill id from the list.`);
+  return ok(rows[0].body);
+}
+
 async function getBillTargets(store, { bill, asks, country }) {
   const cc = String(country || 'uk').trim().toLowerCase();
   // Drafted asks and campaign outcomes are CitizenGO's own campaign work.
@@ -287,7 +311,11 @@ async function getBillTargets(store, { bill, asks, country }) {
     if (asks) throw new Error('asks: drafted asks are for UK bills only so far');
     return getUsBillTargets(store, bill);
   }
-  if (cc !== 'uk') throw new Error('country: target lists exist for uk and us so far');
+  if (['ca', 'au', 'ie'].includes(cc)) {
+    if (asks) throw new Error('asks: drafted asks are for UK bills only so far');
+    return getCountryBillTargets(store, cc, bill);
+  }
+  if (cc !== 'uk') throw new Error('country: target lists exist for uk, us, ca, au and ie so far');
   if (String(bill || '').trim().toLowerCase() === 'outcomes') {
     const [r] = await store.sql(`select body from ${T('_profiles')} where country = 'uk-targets' and file = 'outcomes.md'`, 1);
     return ok(r ? r.body : 'No outcomes report yet.');
@@ -570,9 +598,9 @@ const TOOLS = [
   },
   {
     name: 'get_bill_targets',
-    description: 'The target list for a live bill: members of the chamber it is in now who look persuadable on its issues (ranked, with the reasons; in the UK also our supporters in their seat) and the allies to mobilise. UK board bills by default; country "us" for US Congress bills. With no bill, lists the bills that have one. asks: true gives the drafted asks to the top targets (UK only; drafts until Chris approves them). bill "outcomes" gives what past UK lists foretold at the next division.',
+    description: 'The target list for a live bill: members of the chamber it is in now who look persuadable on its issues (ranked, with the reasons; in the UK also our supporters in their seat) and the allies to mobilise. UK board bills by default; country "us" for US Congress bills; "ca", "au" or "ie" for live bills in Canada, Australia and Ireland. With no bill, lists the bills that have one. asks: true gives the drafted asks to the top targets (UK only; drafts until Chris approves them). bill "outcomes" gives what past UK lists foretold at the next division.',
     inputSchema: S({
-      country: { type: 'string', description: 'uk (default) or us.' },
+      country: { type: 'string', description: 'uk (default), us, ca, au or ie.' },
       bill: { type: 'string', description: 'The bill id (UK: 4157; US: 119/hr/21 or H.R. 21), part of its title, or "outcomes" (UK).' },
       asks: { type: 'boolean', description: 'The drafted asks for this bill (by id) instead of the list.' },
     }),
