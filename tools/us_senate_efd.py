@@ -95,6 +95,13 @@ def probe(args):
         for number, title, headers, rows in efd.parts(html):
             print("    Part {0}: {1} | kept as {2} | columns {3} | {4} row(s)".format(
                 number, title, efd.category(title), headers, len(rows)))
+            # The cells' shape only (never their text), and the owner column's values.
+            shapes = sorted({tuple("num" if c.strip().isdigit() else "empty" if not c.strip()
+                                   else "text" for c in row) for row in rows})[:3]
+            owner = next((i for i, h in enumerate(headers) if efd.OWNER_HEAD.match(h or "")), None)
+            owners = sorted({row[owner] for row in rows if owner is not None and owner < len(row)})
+            print("      row shapes {0}; owner values {1}; kept {2}".format(
+                shapes, owners, len(efd.entries(number, title, headers, rows))))
         time.sleep(1)
     return 0
 

@@ -1,8 +1,9 @@
 """The Senate eFD reader (src/us_senate_efd.py, tools/us_senate_efd.py).
 
 The pages here are SYNTHETIC, written to the shape the site serves (a
-Django terms form, a DataTables JSON listing, one HTML table per Part); the
-scoping probe (efd-probe.yml) checks the real shape before the first run.
+Django terms form, a DataTables JSON listing, one HTML table per Part) with
+the columns the probe of 25 November 2026 printed (efd-probe.yml run 1: a
+first column without a header; 'Who Was Paid', 'Owner', 'Debtor').
 """
 
 import json
@@ -47,13 +48,13 @@ LISTING = {"draw": 1, "recordsTotal": 4, "recordsFiltered": 4, "data": [
 REPORT = """<html><body>
 <section><h3 class="h4">Part 1. Honoraria Payments</h3><p>None disclosed.</p></section>
 <section><h3 class="h4">Part 2. Earned and Non-Investment Income</h3>
-<table class="table"><thead><tr><th>#</th><th>Who Was Paid</th><th>Type</th><th>Who Paid</th>
+<table class="table"><thead><tr><th></th><th>#</th><th>Who Was Paid</th><th>Type</th><th>Who Paid</th>
 <th>Amount Paid</th></tr></thead><tbody>
-<tr><td>1</td><td>Self</td><td>Salary</td><td>State University</td><td>$12,000.00</td></tr>
-<tr><td>2</td><td>Spouse</td><td>Salary</td><td>Acme Corp</td><td>N/A</td></tr>
+<tr><td></td><td>1</td><td>Self</td><td>Salary</td><td>State University</td><td>$12,000.00</td></tr>
+<tr><td></td><td>2</td><td>Spouse</td><td>Salary</td><td>Acme Corp</td><td>N/A</td></tr>
 </tbody></table></section>
 <section><h3 class="h4">Part 3. Assets</h3>
-<table class="table"><thead><tr><th>#</th><th>Asset</th><th>Asset Type</th><th>Owner</th>
+<table class="table"><thead><tr><th></th><th>Asset</th><th>Asset Type</th><th>Owner</th>
 <th>Value</th><th>Income Type</th><th>Income</th></tr></thead><tbody>
 <tr><td>1</td><td><strong>Vanguard 500 Index</strong><div class="muted">Fund</div></td>
 <td>Mutual Funds</td><td>Self</td><td>$15,001 - $50,000</td><td>Dividends</td><td>$201 - $1,000</td></tr>
@@ -207,6 +208,11 @@ class Matching(unittest.TestCase):
         self.assertEqual(efd.match({"first": "Martin", "last": "Heinrich"}, self.keys), "H000001")
         self.assertIsNone(efd.match({"first": "Mo", "last": "Heinrich"}, self.keys))
         self.assertIsNone(efd.match({"first": "No", "last": "Body"}, self.keys))
+        # The listing's 'Justice, II' and a middle name.
+        self.conn.execute("INSERT INTO us_members (bioguide, name, chamber, last_seen) "
+                          "VALUES ('J000312','Jim Justice','senate','2026-11-20')")
+        keys = efd.senate_keys(self.conn)
+        self.assertEqual(efd.match({"first": "James Conley", "last": "Justice, II"}, keys), "J000312")
 
 
 class Run(unittest.TestCase):
