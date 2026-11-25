@@ -84,6 +84,27 @@ class History(unittest.TestCase):
         self.assertTrue(client.asked)
         self.assertTrue(all("/11th-assembly/" in u for u in client.asked), client.asked)
 
+    def test_act_lists_read_every_years_file_names(self):
+        page = S.ACT_HANSARD.format(assembly="10th-assembly", year=2022)
+        self.assertEqual(S.parse_act_list('<a href="../2022/PDF/20220208.pdf">8 Feb</a>', page),
+                         [("2022-02-08", "https://www.hansard.act.gov.au/hansard/10th-assembly/2022/PDF/20220208.pdf")])
+        base = "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/"
+        page = S.ACT_HANSARD.format(assembly="11th-assembly", year=2026)
+        text = ('<a href="{0}tP260225.pdf">p</a><a href="{0}tP260203.pdf">p</a>'
+                '<a href="{0}P260203.pdf">f</a>').format(base)
+        self.assertEqual(S.parse_act_list(text, page),
+                         [("2026-02-25", base + "tP260225.pdf"), ("2026-02-03", base + "P260203.pdf")])
+
+    def test_a_past_act_year_that_lists_nothing_is_a_gap(self):
+        S.HISTORY_SINCE = "2025-01-01"
+        page = S.ACT_HANSARD.format(assembly="11th-assembly", year=2025)
+        client = Client(get={page: "<html>redesigned</html>"})
+        conn = store()
+        with redirect_stdout(io.StringIO()):
+            read, ndiv, ours, gaps = S.pull_act_votes(conn, client, TODAY, S.load_taxonomy(None),
+                                                      drain.Budget(60))
+        self.assertEqual(gaps, 1)
+
     def test_tasmania_asks_every_years_sitting_days(self):
         S.HISTORY_SINCE = "2021-01-01"
         client = Client()
