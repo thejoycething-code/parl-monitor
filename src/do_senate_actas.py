@@ -42,10 +42,19 @@ OPENING = re.compile(r"\n\s*1\.1\s+Senadores\s+presentes\s*\((\d+)\)")
 LATE = re.compile(r"\n\s*1\.4\s+Senadores\s+incorporados[^(]*\((\d+)\)")
 FINAL = re.compile(r"\n\s*\d+\.\s+Pase\s+de\s+lista\s+final\s*\n")
 FINAL_PRESENT = re.compile(r"\n\s*\d+\.1\s+Senadores\s+presentes\s*\((\d+)\)")
+# The absent lists under each roll call (1.2/1.3 and 11.2/11.3): with them a
+# roll call can be checked against the 32 seats when its printed count is a
+# clerical slip ('(21)' over twenty names that, with the absent, make 32).
+ABSENT = re.compile(r"\n\s*\d+\.[23]\s+Senadores\s+ausentes\s+(?:con|sin)\s+excusa[^(\n]*\((\d+)\)")
+SEATS = 32
+PARSER_VERSION = 2       # 2 (25 November 2026): absent lists, the 32-seat check
 SECTION_END = re.compile(r"\n\s*\d+\.(?:\d+)?\s+[A-ZÁÉÍÓÚ]")
 VOTE = re.compile(
-    r"Votaci[óo]n\s+electr[óo]nica\s+(\d{3})\.\s+(Sometid[ao].*?)\s(\d+)\s+votos?\s+a\s+favor,\s+(\d+)\s+"
-    r"senadores?\s+presentes\s+para\s+esta\s+votaci[óo]n\.\s*(.*?)(?:\.\s*Votaci[óo]n\s+adjunta|$)", re.S)
+    r"Votaci[óo]n\s+(?:electr[óo]nica\s+)?(\d{3})\.\s+(Sometid[ao](?!\s+a\s+votaci[óo]n\s+de\s+mano).*?)\s(\d+)\s+votos?\s+a\s+favor,\s+(\d+)\s+"
+    r"senadores?\s+presentes\s+para\s+esta\s+votaci[óo]n\.\s*([^.]{0,300})", re.S)
+# The result is the sentence after the counts ('Aprobada en segunda
+# discusión'); 2022 boxes end 'La información detallada de esta votación
+# electrónica está adjunta', not 'Votación adjunta al acta'.
 INICIATIVA = re.compile(r"Iniciativa\s+n[úu]m\.\s*(?:Iniciativa\s+n[úu]m\.\s*)?(\d{5}-\d{4})")
 NAME_LINE = re.compile(r"^[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚÑáéíóúñü.' -]+$")
 
@@ -97,6 +106,9 @@ def parse(text):
     n_late, late = _list_after(body, LATE)
     fin = [x.start() for x in FINAL.finditer(body)]
     n_final, final = _list_after(body[fin[-1]:], FINAL_PRESENT) if fin else (None, [])
+    late_at = LATE.search(body)
+    opening_absent = _absent(body[:late_at.start()] if late_at else body[:4000])
+    final_absent = _absent(body[fin[-1]:]) if fin else []
     flat = re.sub(r"\s+", " ", t)
     votes = []
     for v in VOTE.finditer(flat):
@@ -104,15 +116,42 @@ def parse(text):
         votes.append({"n": v.group(1), "motion": v.group(2).strip(), "iniciativa": ini.group(1) if ini else None,
                       "yes": int(v.group(3)), "present": int(v.group(4)), "result": v.group(5).strip()})
     return {"acta": acta, "date": date, "opening": opening, "opening_count": n_open,
-            "late": late, "late_count": n_late, "final": final, "final_count": n_final, "votes": votes}
+            "late": late, "late_count": n_late, "final": final, "final_count": n_final, "votes": votes,
+            "opening_absent": opening_absent, "final_absent": final_absent, "parser": PARSER_VERSION}
+
+
+def _absent(block):
+    """Names in the 'ausentes con/sin excusa' lists of one roll call."""
+    out = []
+    for m in ABSENT.finditer(block):
+        rest = block[m.end():]
+        e = SECTION_END.search(rest)
+        out += _names(rest[:e.start()] if e else rest)
+    return out
 
 
 def complete(acta):
-    """True when every roll call parsed to its printed count, so the union
-    can be trusted. A list that lost a name makes everything unprovable."""
-    return all(c is not None and c == len(names) for c, names in (
-        (acta["opening_count"], acta["opening"]), (acta["late_count"] or 0, acta["late"]),
-        (acta["final_count"], acta["final"])))
+    """True when the union of the roll calls can be trusted. A list that
+    lost a name makes everything unprovable. A sitting with no final roll
+    is never complete.
+
+    Trusted when every roll call parsed to its printed count, or (parser 2,
+    25 November 2026) when the opening roll, its absent lists, the late
+    arrivals, the final roll and its absent lists name the 32 seats between
+    them. The clerks' slips that this absorbs: a wrong printed count (acta
+    0229 of 23 July 2024 prints '(21)' over twenty names; 0160 prints '(00)'
+    over eleven late arrivals), a senator left off the opening lists who is
+    at the final roll (0136), a late arrival listed twice (0191) or who left
+    before the final roll (0207). Each senator still appears in some list,
+    so the union of those present stays whole."""
+    if acta["final_count"] is None and not acta["final"]:
+        return False
+    if all(c is not None and c == len(names) for c, names in (
+            (acta["opening_count"], acta["opening"]), (acta["late_count"] or 0, acta["late"]),
+            (acta["final_count"], acta["final"]))):
+        return True
+    named = acta["opening"] + acta.get("opening_absent", []) + acta["late"] + acta["final"] + acta.get("final_absent", [])
+    return len({member_key(n) for n in named}) == SEATS
 
 
 def resolve(acta):

@@ -241,7 +241,13 @@ def run(conn, client, today, budget_s, log=print):
         reresolve(conn, today, log=log)
     start, gaps = time.monotonic(), False
     dissent = load_dissent()
-    seen = {r[0] for r in conn.execute("SELECT item_uuid FROM do_senate_actas")}
+    # Read already: everything except an incomplete acta parsed by an older
+    # parser (src/do_senate_actas.PARSER_VERSION), which is read again.
+    seen = set()
+    for uuid, complete, parsed in conn.execute("SELECT item_uuid, complete, parsed FROM do_senate_actas").fetchall():
+        old = (json.loads(parsed or "{}").get("parser") or 1) < sa.PARSER_VERSION
+        if complete or not old:
+            seen.add(uuid)
     todo = []
     for coll, name in collections(client):
         for it in items(client, coll):
@@ -253,6 +259,7 @@ def run(conn, client, today, budget_s, log=print):
     for it in todo:
         if time.monotonic() - start > budget_s:
             _gap(conn, today, "budget spent; {0} actas left for the next run".format(len(todo) - totals[0]))
+            log("do-senate-actas: {0} actas, {1} votes, {2} proven, {3} senator positions".format(*totals))
             return 3
         try:
             url = pdf_url(client, it["uuid"])
