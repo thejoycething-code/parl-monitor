@@ -441,6 +441,12 @@ def outcome(rc, out):
         if PERMANENT.search(out or "") and not unfinished and not closed:
             return "done", False                       # done with permanent gaps on record
         return "partial", True if closed else False
+    if CAP_SPENT.search(out or "") and not REFUSED.search(out or ""):
+        # 25 November 2026: US speeches 2017 reached the job's 6,000 requests
+        # to www.govinfo.gov part-way, us_record exits 1 on any gap, and the
+        # period was marked failed. Our own cap is not the collector failing:
+        # the period stays partial, and the run stops there.
+        return "partial", True
     return "failed", True
 
 
