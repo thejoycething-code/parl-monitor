@@ -118,10 +118,12 @@ def _try(conn, sql):
         return []
 
 
-# State bills are judged only once they MOVE: one with an action in the last
+# State bills are judged once they MOVE: one with an action in the last
 # STATE_RECENT_DAYS. The first read of the fifty stored 4,418 bills on our
 # ground (9 October 2026), most of them dead with their session; judging the
-# lot would cost about $11 for scores the edition never shows.
+# lot would cost about $11 for scores the edition never shows. Since 25
+# November 2026 a bill with a recorded roll call is judged too, whenever it
+# moved (the judge is free, and a vote's verdict needs its bill scored).
 STATE_RECENT_DAYS = 30
 
 
@@ -218,11 +220,15 @@ def pending(conn):
                       triage.TriageItem(id="us_record_speeches:" + r["speech_key"], title=title,
                                         text=text[:1500], tier=r["tier"] or 2,
                                         issue_areas=areas, watchlist_hit=False)))
-    # The fifty states (tools/us_states.py): only bills that moved recently.
+    # The fifty states (tools/us_states.py): bills that moved recently, and
+    # (25 November 2026) any bill with a recorded roll call, whenever it
+    # moved: until the judge scores it, its votes give no legislator a
+    # verdict, so nobody in that state can be placed.
     recent = (datetime.date.today() - datetime.timedelta(days=STATE_RECENT_DAYS)).isoformat()
     try:
         state_rows = conn.execute("SELECT * FROM uss_bills WHERE triage_score IS NULL "
-                                  "AND areas NOT IN ('[]', '[11]') AND latest_action_at >= ?",
+                                  "AND areas NOT IN ('[]', '[11]') AND (latest_action_at >= ? OR bill_id IN "
+                                  "(SELECT bill_id FROM uss_votes WHERE positions_ok = 1))",
                                   (recent,)).fetchall()
     except Exception:                                       # noqa: BLE001
         state_rows = []
