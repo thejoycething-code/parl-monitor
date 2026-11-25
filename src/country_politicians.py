@@ -562,31 +562,6 @@ def gather(conn, cc, today, site_dir, prefix=False):
                 "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
                 "whip": {"n": 0, "defied": []},
             })
-        # FORMER MEMBERS (19 November 2026, Chris: "do all four"): a member
-        # with an old Markdown profile whom no vote page shows lost their page
-        # when the old pages retired. Each gets a page here: the card, and
-        # their whole record as the weekly wrote it (votes, debates, service,
-        # placement) on the Overview. Never on the index, which lists the
-        # sitting members.
-        have = {p["key"] for p in people}
-        for key, stem in sorted(_old_index(cc).items()):
-            r = by_key.get(key)
-            if key in have or r is None or getattr(r, "stub", False) or (r.chamber or chambers[0]) != chamber:
-                continue
-            old = old_profile(cc, r)
-            if not old:
-                continue
-            party = r.party or ""
-            people.append({
-                "old": "{0}{1}.html".format(members_base(ed, cc), old[0]), "record": "",
-                "archive": record_html(old[1], None),
-                "key": key, "slug": slug, "sitting": False, "name": r.shown or key, "party": party, "seat": r.region or "",
-                "colour": parties.info(party)[0] if party else None,
-                "votes": [], "own": own, "took": 0, "good": 0, "bad": 0, "rebels": 0, "auto": False,
-                "facts": {}, "chips": [], "fca_url": None, "events": _events(key, debates, questions, us), "said": [],
-                "photo": pol._devolved_photo(cc, key), "bio": bios.get("{0}:{1}".format(cc, key)),
-                "whip": {"n": 0, "defied": []},
-            })
         if not people:
             continue
         people.sort(key=lambda p: (p["name"].split()[-1].lower() if p["name"] else "", p["name"]))
