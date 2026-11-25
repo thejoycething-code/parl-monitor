@@ -592,3 +592,12 @@ only dictámenes that were taken up, and stores a roll call only when the list
 adds up to SIL's tally (tables mx_sen_*, src/mx_store.py). SIL itemises one
 roll call per asunto; the others keep only their tallies in the trámites.
 Not yet wired into profiles, 5CA or the editions.
+
+**SIL refuses a fast reader.** The Air's dry run (25 November 2026, one
+request a second) read 31 LXVI sessions (40 dictámenes asked, 25 roll calls
+that added up, 0 gaps; 15 asuntos had a tally but no itemised list), then
+every page, session lists included, came back as a 730-byte "This page can't
+be displayed ... The incident ID is" page after about 290 requests. The
+reader now stops at the first such page (a gap; the session stays owed) and
+keeps one request every five seconds. The Air and the Mini share one home
+address, so the first Mini run waits until SIL answers the Air again.
