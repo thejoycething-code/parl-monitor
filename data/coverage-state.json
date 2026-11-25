@@ -1,9 +1,4 @@
 {
-  "feed:ar_bills": {
-    "first": "2026-11-12",
-    "reported": "2026-11-19",
-    "reported_age": 19
-  },
   "feed:br_seat_events": {
     "first": "2026-11-22",
     "reported": "2026-11-22",
@@ -11,13 +6,8 @@
   },
   "feed:eu_consultations": {
     "first": "2026-11-18",
-    "reported": "2026-11-18",
-    "reported_age": 11
-  },
-  "lost:Argentina weekly:ar_bills": {
-    "first": "2026-11-15",
-    "reported": "2026-11-22",
-    "reported_age": 22
+    "reported": "2026-11-25",
+    "reported_age": 18
   },
   "lost:EU weekly:eu_consultations": {
     "first": "2026-11-22",
