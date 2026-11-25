@@ -156,6 +156,9 @@ DOCUMENTED_APIS = (
     # own README), and the FEC's bulk candidate-committee linkage files.
     "https://storage.googleapis.com/political-csv/",
     "https://api.open.fec.gov/v1/",
+    # Ireland's Register of Lobbying (src/lobbying.py, 24 November 2026): the
+    # public API behind lobbying.ie's own search page; no robots.txt (404).
+    "https://api.lobbying.ie/api/",
     "https://www.fec.gov/files/bulk-downloads/",
     # US states, alternative sources (13 October 2026): LegiScan's documented
     # Pull API (keyed; legiscan.com itself sits behind a Cloudflare challenge

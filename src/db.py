@@ -86,6 +86,31 @@ AD_SPEND_SQL = """CREATE TABLE IF NOT EXISTS ad_spend (
 )"""
 
 
+# Members lobbied (src/lobbying.py, 24 November 2026, Chris: "financial
+# disclosures and lobbying meetings"): one row per member and lobbying return
+# that names them as lobbied. Ireland first (the Register of Lobbying).
+LOBBYING_SQL = """CREATE TABLE IF NOT EXISTS lobbying (
+    cc           TEXT NOT NULL,          -- 'ie'
+    member_key   TEXT NOT NULL,          -- the member's key in that country (Oireachtas member code)
+    source       TEXT NOT NULL,          -- 'lobbying.ie'
+    return_id    TEXT NOT NULL,          -- the register's own id for the return
+    lobbyist     TEXT,
+    client       TEXT,                   -- on whose behalf, when a client is named
+    period       TEXT,                   -- the return period as the register prints it
+    published    TEXT,                   -- ISO date the return was published
+    matter       TEXT,                   -- relevant matter
+    area         TEXT,                   -- public policy area
+    details      TEXT,                   -- specific details
+    intended     TEXT,                   -- intended results
+    activities   TEXT,                   -- JSON [[description, kind, count]]
+    lobbied_as   TEXT,                   -- the title the return gives the member ('TD', 'Minister')
+    url          TEXT,
+    first_seen   TEXT,
+    last_seen    TEXT,
+    PRIMARY KEY (cc, member_key, source, return_id)
+)"""
+
+
 MP_ADS_SQL = """CREATE TABLE IF NOT EXISTS mp_ads (
   -- A member's own paid political or issue ad on Facebook or Instagram, from
   -- Meta's Ad Library API (tools/mp_ads.py; 22 November 2026, Chris: "Add in
@@ -2426,7 +2451,7 @@ CREATE TABLE IF NOT EXISTS sec_leg_runs (
   PRIMARY KEY (cc, source, run_date)
 );
 """
-SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, AD_SPEND_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
+SCHEMA = SCHEMA + ";\n".join((BRIEF_STAGE_WATCH_SQL, BRIEF_EVALUATE_SQL, MEMBER_POSTS_SQL, SOCIAL_SEEN_SQL, SOCIAL_SCAN_SQL, ON_RECORD_CHECKS_SQL, MP_ADS_SQL, MP_AD_PAGES_SQL, AD_SPEND_SQL, LOBBYING_SQL, TARGET_ASKS_SQL, TARGET_SNAPSHOTS_SQL, OPPOSITION_ITEMS_SQL, OPPOSITION_ECHOES_SQL, PETITION_ALERTS_SQL, RESPONSE_DRAFTS_SQL, RESPONSE_GUIDES_SQL)) + ";\n"
 
 
 # NOT SENT IS NOT A GAP (22 November 2026, Chris: "Yes, quiet them"). A
@@ -3203,6 +3228,7 @@ TABLES = (
     "on_record_checks",
     "mp_ads",
     "ad_spend",               # members' election ad spend, Google's report (src/ad_spend.py, 24 November 2026)
+    "lobbying",               # members named in lobbying returns, Ireland first (src/lobbying.py, 24 November 2026)
     "mp_ad_pages",
     "target_asks",
     "target_snapshots",

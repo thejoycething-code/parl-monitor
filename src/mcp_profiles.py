@@ -156,6 +156,9 @@ def render(person, chamber, today):
     if p.get("fec_media"):
         from src import ad_spend
         out += ["## Campaign advertising", ""] + ad_spend.fec_lines(p["fec_media"]) + [""]
+    if p.get("lobbying"):
+        from src import lobbying
+        out += ["## Lobbied", ""] + lobbying.lines(p["lobbying"]) + [""]
 
     com, grp = f.get("com") or [], f.get("grp") or []
     if com or grp:

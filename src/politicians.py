@@ -571,6 +571,20 @@ def _fec_media_card(person):
             'every medium (television, radio, mail, digital).</p></div>').format(e(s["total"]), rows)
 
 
+def _lobbying_card(person):
+    """Lobbying returns that name the member as lobbied (src/lobbying.py; Ireland's Register of Lobbying)."""
+    s = person.get("lobbying")
+    if not s:
+        return ""
+    rows = "".join('<div class="pp-q">{0}, <b>{1}</b>{2}: {3} <a href="{4}">Return</a></div>'.format(
+        e(_day(pub) if pub else "undated"), e(who), ", " + e(area) if area else "", e(" ".join((d or "").split())[:160]),
+        e(url)) for pub, who, area, d, url in s["latest"])
+    return ('<div class="pp-panel pp-lobby"><h3>Lobbied</h3><p>Named in {0} lobbying return(s), {1} in the last year, '
+            'from {2} lobbyist(s); {3} report a meeting.</p>{4}<p class="pp-note">The Register of Lobbying: what '
+            'lobbyists report, by four-month period. It says who was lobbied, not what the member said or '
+            'did.</p></div>').format(s["total"], s["recent"], s["lobbyists"], s["meetings"], rows)
+
+
 def _attach_on_record(conn, chambers):
     """Each Westminster member's said-versus-voted records (src/on_record.py;
     22 November 2026, Chris: "Do A and B"). Only the chambers whose keys are
@@ -1260,7 +1274,7 @@ def profile_page(person, ch, vdb=None):
         " · {0}".format(len(person["said"])) if person["said"] else "",
         said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
         _loyalty_card(person, ch), _committees_card(person, ch), _interests_card(person, ch),
-        _on_record_card(person) + _ads_card(person) + _ad_spend_card(person) + _fec_media_card(person))
+        _on_record_card(person) + _ads_card(person) + _ad_spend_card(person) + _fec_media_card(person) + _lobbying_card(person))
     if person.get("archive"):
         # A former member no vote page shows (src/country_politicians.py,
         # 19 November 2026): their record as the weekly wrote it.

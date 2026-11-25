@@ -236,6 +236,12 @@ python3 tools/country_agenda.py ie | tee "$LOG_DIR/ie-agenda.log" \
 # from config/ie_elections.yaml. Before the edition. Never fatal.
 python3 tools/ie_elections.py | tee "$LOG_DIR/ie-elections.log" \
   || echo "  [gap] the elections step ended with gaps; the rows stored stand"
+# Members lobbied (tools/pull_ie_lobbying.py, src/lobbying.py; 24 November
+# 2026, Chris: "lobbying meetings"): the Register of Lobbying's returns for
+# the open period and the one before (two CSV requests), each return naming a
+# sitting TD or senator stored against them. Never fatal.
+python3 tools/pull_ie_lobbying.py | tee "$LOG_DIR/ie-lobbying.log" \
+  || echo "  [gap] the lobbying step ended with gaps; the rows stored stand"
 if git ls-files --error-unmatch "editions/ie-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/ie_monitor.py --edition | tee "$LOG_DIR/ie-monitor.log"
