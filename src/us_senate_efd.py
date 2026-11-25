@@ -97,6 +97,7 @@ CELL = re.compile(r"<t([hd])\b[^>]*>(.*?)</t[hd]>", re.I | re.S)
 HREF = re.compile(r'href="([^"]+)"', re.I)
 DATE = re.compile(r"(\d{1,2}/\d{1,2}/\d{4})")
 YEAR = re.compile(r"\b(19|20)\d{2}\b")
+SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
 FAMILY = re.compile(r"\b(child(ren)?'?s?|dependent'?s?|spouse'?s?|husband|wife)\b", re.I)
 
 
@@ -261,7 +262,8 @@ def entries(number, title, headers, rows):
             out.append((text, "value " + val if val and val.lower() != "none" else None, None,
                         None))
             continue
-        skip = {owner, num}
+        # The page's first column has no header (a toggle or the row number).
+        skip = {owner, num} | {i for i, h in enumerate(headers) if not (h or "").strip()}
         start = end = None
         d = _col(headers, r"date")
         if cat == "Travel paid by others" and d is not None:
@@ -325,8 +327,9 @@ def match(report, keys):
     """The bioguide of the one Senator whose name holds the report's last name
     (every word of it) and its first name; failing the first name, the one
     Senator of that last name. None when not exactly one."""
-    last = mi.fold(report["last"]).replace("-", " ").split()
-    first = (mi.fold(report["first"]).replace(".", " ").split() or [""])[0]
+    last = [w for w in re.sub(r"[^a-z ]", " ", mi.fold(report["last"]).replace("-", " ")).split()
+            if w not in SUFFIXES]
+    first = (re.sub(r"[^a-z ]", " ", mi.fold(report["first"])).split() or [""])[0]
     if not last:
         return None
     by_last = {b for b, toks in keys if all(w in toks for w in last)}
