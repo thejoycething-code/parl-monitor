@@ -158,6 +158,37 @@ class Proposiciones(unittest.TestCase):
         self.assertEqual(reads, [("prop/2026-10-13", "questions", 1, 1)])
 
 
+class PdfAnnex(unittest.TestCase):
+    """A PDF Anexo III (25 November 2026, mx-annex-probe): read when it is not
+    the proposiciones, a gap when it is."""
+
+    def run_day(self, title):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        issue = ('<a class="Anexo" href="/PDF/66/2026/jul/20260722-III.pdf">Anexo III</a> '
+                 + title)
+        run = cs.Run("mx", conn, mock.Mock(), "2026-11-25", "2026-11-25",
+                     mock.Mock(exhausted=lambda: False), cs.load_taxonomies("mx"),
+                     log=lambda *a: None)
+        client = mock.Mock()
+        with mock.patch.object(g.mxa, "anexos",
+                               return_value=[("III", "/PDF/66/2026/jul/20260722-III.pdf", title)]):
+            g.read_proposiciones(run, client, {"2026-07-22": ("U", issue)})
+        client.get_bytes.assert_not_called()
+        return conn, run
+
+    def test_other_contents_are_read_not_a_gap(self):
+        conn, run = self.run_day("Iniciativas recibidas en la sesión de la Comisión Permanente")
+        self.assertEqual(run.gaps, 0)
+        reads = conn.execute("SELECT doc_id, version, segments FROM mx_record_reads").fetchall()
+        self.assertEqual(reads, [("prop/2026-07-22", "Anexo III is not proposiciones", 0)])
+
+    def test_pdf_proposiciones_stay_a_gap(self):
+        conn, run = self.run_day("Proposiciones con punto de acuerdo de los diputados")
+        self.assertEqual(run.gaps, 1)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_record_reads").fetchone()[0], 0)
+
+
 class Backlog(unittest.TestCase):
     """The older issues' proposiciones (13 November 2026): newest first, each
     day once, a day with no issue remembered, stopped by its own clock."""
