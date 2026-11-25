@@ -65,7 +65,7 @@ except ImportError:                                          # pragma: no cover
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 KINDS = ("votes", "members", "questions", "speeches", "bills", "committees",
-         "secondary", "petitions", "registers")
+         "secondary", "petitions", "registers", "states")
 
 # A plan's status. Only "ready" plans run.
 STATUSES = {
@@ -141,6 +141,45 @@ def permanent_line(gaps, what):
                 PERMANENT_MARK, gaps, what))
 
 
+# SETTLED WITH GAPS (25 November 2026: the US Senate years 2019 to 2023 stayed
+# 'partial' after ten reruns that each added 0 new votes and left the same few
+# gaps; the drain works newest first, so it reran them every night and the
+# older years never got a turn). A partial period that exited 3 last time,
+# whose rerun exits 3 again adding nothing new and recording no more gaps than
+# last time, is marked done with SETTLED_MARK at the head of its note: a third
+# read would find the same. Its gaps stay in the gaps table and the note for a
+# repair (tools/us_senate_record.py --repair-cut and the like) to take up.
+SETTLED_MARK = "[settled with gaps]"
+_GAPS_N = re.compile(r"(\d+) gaps?\b|(\d+) gap\(s\)")
+_NEW_N = re.compile(r"\b(\d+) new\b")
+
+
+def _count(rx, line):
+    m = rx.search(line or "")
+    return None if not m else int(next(g for g in m.groups() if g is not None))
+
+
+def settled(prev, status, rc, out):
+    """True when this partial rerun repeats the last one: nothing new, no more
+    gaps. Never when a clock, a cap or a refusal cut either run short."""
+    if status != "partial" or rc != EXIT_GAPS or not prev:
+        return False
+    if prev.get("status") != "partial" or prev.get("exit_code") != EXIT_GAPS:
+        return False
+    text = out or ""
+    if PAST_TIME in text or HOST_CLOSED.search(text) or UNFINISHED.search(text):
+        return False
+    line, before = last_line(text), prev.get("note") or ""
+    if UNFINISHED.search(before) or HOST_CLOSED.search(before):
+        return False
+    gaps_now, gaps_before = _count(_GAPS_N, line), _count(_GAPS_N, before)
+    if gaps_now is None or gaps_before is None:
+        return line[:400] == before
+    new = _count(_NEW_N, line)
+    nothing_new = new == 0 if new is not None else line[:400] == before
+    return nothing_new and gaps_now <= gaps_before
+
+
 # The breaker's line: a host refused us. The run stops there.
 HOST_CLOSED = re.compile(r"\[breaker\]|closed for this run|request cap \d+ reached")
 CAP_SPENT = re.compile(r"request cap \d+ reached")
@@ -187,6 +226,9 @@ class Plan:
     # on to the next period while time is left, and N is the most requests
     # to one host the whole run may send (the lower of N and --host-cap).
     drain_cap: int = 0
+    # False: the nightly drain (HB_PLANS=auto) leaves the plan to its own job
+    # (us:states, jobs/us-states-history.sh, 25 November 2026).
+    auto: bool = True
 
     def total_requests(self):
         return sum(p.est_requests for p in self.periods) or self.est_requests
@@ -416,7 +458,8 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             "HB_FORCE_HOURS=1 overrides.".format(plan.cc, plan.kind, plan.quiet_hours[0],
                                                  plan.quiet_hours[1], plan.note))
         return EXIT_OK
-    todo = only_periods(due(plan, since, progress(conn, plan.cc, plan.kind)))
+    before = progress(conn, plan.cc, plan.kind)
+    todo = only_periods(due(plan, since, before))
     log("{0} {1}: {2} period(s) due back to {3} ({4}); {5} min, {6:.1f} s between requests "
         "to a host at least".format(plan.cc, plan.kind, len(todo), since, plan.source, minutes,
                                     plan.interval()))
@@ -483,7 +526,12 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             rc, out = runner(argv, env, left, log)
             status, stop = outcome(rc, out)
             yielded = YIELDED in (out or "")
-            record(conn, plan, p, status, rc, clock() - t0, last_line(out), counts=not yielded)
+            note = last_line(out)
+            if not yielded and settled(before.get((plan.cc, plan.kind, p.label)), status, rc, out):
+                status, note = "done", SETTLED_MARK + " " + note
+                log("  {0} {1}: the rerun added nothing and no new gaps; settled, its gaps on "
+                    "record for a repair".format(plan.cc, p.label))
+            record(conn, plan, p, status, rc, clock() - t0, note, counts=not yielded)
             ran += 1
             log("  -> {0} {1}: {2} (exit {3})".format(plan.cc, p.label, status, rc))
             if yielded:
