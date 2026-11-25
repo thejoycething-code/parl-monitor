@@ -1,0 +1,689 @@
+<mods xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:exslt="http://exslt.org/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/mods/v3" version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd" ID="P0b002ee1e9cfb315">
+    <name type="corporate">
+         <namePart>United States Government Publishing Office</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">publisher</roleTerm>
+              <roleTerm authority="marcrelator" type="code">pbl</roleTerm>
+        </role>
+         <role>
+              <roleTerm authority="marcrelator" type="text">distributor</roleTerm>
+              <roleTerm authority="marcrelator" type="code">dst</roleTerm>
+        </role>
+    </name>
+    <name type="corporate">
+         <namePart>United States</namePart>
+         <namePart>Congress</namePart>
+         <namePart>Senate</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">author</roleTerm>
+              <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+        </role>
+         <description>Government Organization</description>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <genre authority="marcgt">government publication</genre>
+    <language>
+         <languageTerm type="code" authority="iso639-2b">eng</languageTerm>
+    </language>
+    <extension>
+         <collectionCode>CHRG</collectionCode>
+         <category>Congressional Committee Materials</category>
+         <waisDatabaseName>119_senate_hearings</waisDatabaseName>
+         <branch>legislative</branch>
+         <dateIngested>2026-11-20</dateIngested>
+    </extension>
+    <titleInfo>
+         <title>LIABILITY OR DENIABILITY? PLATFORM POWER AS SECTION 230 TURNS 30</title>
+    </titleInfo>
+    <titleInfo type="alternative"></titleInfo>
+    <location>
+         <url displayLabel="Content Detail" access="object in context">https://www.govinfo.gov/app/details/CHRG-119shrg64395</url>
+         <url displayLabel="HTML rendition" access="raw object">https://www.govinfo.gov/content/pkg/CHRG-119shrg64395/html/CHRG-119shrg64395.htm</url>
+         <url displayLabel="PDF rendition" access="raw object">https://www.govinfo.gov/content/pkg/CHRG-119shrg64395/pdf/CHRG-119shrg64395.pdf</url>
+    </location>
+    <originInfo>
+         <publisher>U.S. Government Publishing Office</publisher>
+         <dateIssued encoding="w3cdtf">2026-03-18</dateIssued>
+         <issuance>monographic</issuance>
+    </originInfo>
+    <physicalDescription>
+         <note type="source content type">deposited</note>
+         <digitalOrigin>born digital</digitalOrigin>
+         <extent>171 digital object pages</extent>
+    </physicalDescription>
+    <classification authority="sudocs">Y 4.C 73/7:</classification>
+    <identifier type="uri">https://www.govinfo.gov/app/details/CHRG-119shrg64395</identifier>
+    <identifier type="local">P0b002ee1e9cfb315</identifier>
+    <identifier type="former package identifier">f:64395.txt</identifier>
+    <recordInfo>
+         <recordContentSource authority="marcorg">DGPO</recordContentSource>
+         <recordCreationDate encoding="w3cdtf">2026-11-20</recordCreationDate>
+         <recordChangeDate encoding="w3cdtf">2026-11-21</recordChangeDate>
+         <recordIdentifier source="DGPO">CHRG-119shrg64395</recordIdentifier>
+         <recordOrigin>machine generated</recordOrigin>
+         <languageOfCataloging>
+              <languageTerm type="code" authority="iso639-2b">eng</languageTerm>
+        </languageOfCataloging>
+    </recordInfo>
+    <accessCondition type="GPO scope determination">fdlp</accessCondition>
+    <extension>
+         <docClass>SHRG</docClass>
+         <accessId>CHRG-119shrg64395</accessId>
+         <type>G</type>
+         <chamber>SENATE</chamber>
+         <congress years="2025-2026">119</congress>
+         <session>2</session>
+         <number>507</number>
+         <heldDate>2026-03-18</heldDate>
+         <preferredCitation>S. Hrg. 119-507</preferredCitation>
+    </extension>
+    <extension>
+         <searchTitle>LIABILITY OR DENIABILITY? PLATFORM POWER AS SECTION 230 TURNS 30</searchTitle>
+         <granuleClass>OTHERPART</granuleClass>
+         <accessId>CHRG-119shrg64395</accessId>
+         <graphicsInPDF>true</graphicsInPDF>
+         <witness>Daphne Keller, Director of Platform Regulation, Program in Law, Science, and Technology, Stanford Law School</witness>
+         <witness>Nadine Farid Johnson, Policy Director, Knight First Amendment Institute</witness>
+         <witness>Matthew Bergman, Founding Attorney, Social Media Victims Law Center</witness>
+         <witness>Brad Carson, President, Americans for Responsible Innovation</witness>
+         <isAppropriation>false</isAppropriation>
+         <jacketId>64-395</jacketId>
+         <congCommittee authorityId="sscm00" chamber="S" congress="119" type="S">
+                                    
+              <name type="authority-standard">Committee on Commerce, Science, and Transportation</name>
+                                    
+              <name type="authority-short">Commerce, Science, and Transportation</name>
+                                
+        </congCommittee>
+         <congMember bioGuideId="B001230" chamber="S" congress="119" party="D" role="COMMMEMBER" state="WI">
+                                    
+              <name type="parsed">TAMMY BALDWIN of Wisconsin</name>
+                                    
+              <name type="authority-fnf">Tammy Baldwin</name>
+                                    
+              <name type="authority-lnf">Baldwin, Tammy</name>
+                                
+        </congMember>
+         <congMember bioGuideId="B001243" chamber="S" congress="119" party="R" role="COMMMEMBER" state="TN">
+                                    
+              <name type="parsed">MARSHA BLACKBURN of Tennessee</name>
+                                    
+              <name type="authority-fnf">Marsha Blackburn</name>
+                                    
+              <name type="authority-lnf">Blackburn, Marsha</name>
+                                
+        </congMember>
+         <congMember bioGuideId="B001303" chamber="S" congress="119" party="D" role="COMMMEMBER" state="DE">
+                                    
+              <name type="parsed">LISA BLUNT ROCHESTER of Delaware</name>
+                                    
+              <name type="authority-fnf">Lisa Blunt Rochester</name>
+                                    
+              <name type="authority-lnf">Blunt Rochester, Lisa</name>
+                                
+        </congMember>
+         <congMember bioGuideId="B001305" chamber="S" congress="119" party="R" role="COMMMEMBER" state="NC">
+                                    
+              <name type="parsed">TED BUDD of North Carolina</name>
+                                    
+              <name type="authority-fnf">Ted Budd</name>
+                                    
+              <name type="authority-lnf">Budd, Ted</name>
+                                
+        </congMember>
+         <congMember bioGuideId="C000127" chamber="S" congress="119" party="D" role="COMMMEMBER" state="WA">
+                                    
+              <name type="parsed">MARIA CANTWELL of Washington</name>
+                                    
+              <name type="authority-fnf">Maria Cantwell</name>
+                                    
+              <name type="authority-lnf">Cantwell, Maria</name>
+                                
+        </congMember>
+         <congMember bioGuideId="C001047" chamber="S" congress="119" party="R" role="COMMMEMBER" state="WV">
+                                    
+              <name type="parsed">SHELLEY MOORE CAPITO of West Virginia</name>
+                                    
+              <name type="authority-fnf">Shelley Moore Capito</name>
+                                    
+              <name type="authority-lnf">Capito, Shelley Moore</name>
+                                    
+              <name type="authority-other">Shelley Capito</name>
+                                
+        </congMember>
+         <congMember bioGuideId="C001098" chamber="S" congress="119" party="R" role="COMMMEMBER" state="TX">
+                                    
+              <name type="parsed">TED CRUZ of Texas</name>
+                                    
+              <name type="authority-fnf">Ted Cruz</name>
+                                    
+              <name type="authority-lnf">Cruz, Ted</name>
+                                
+        </congMember>
+         <congMember bioGuideId="C001114" chamber="S" congress="119" party="R" role="COMMMEMBER" state="UT">
+                                    
+              <name type="parsed">JOHN CURTIS of Utah</name>
+                                    
+              <name type="authority-fnf">John R. Curtis</name>
+                                    
+              <name type="authority-lnf">Curtis, John R.</name>
+                                    
+              <name type="authority-other">John Curtis</name>
+                                
+        </congMember>
+         <congMember bioGuideId="D000622" chamber="S" congress="119" party="D" role="COMMMEMBER" state="IL">
+                                    
+              <name type="parsed">TAMMY DUCKWORTH of Illinois</name>
+                                    
+              <name type="authority-fnf">Tammy Duckworth</name>
+                                    
+              <name type="authority-lnf">Duckworth, Tammy</name>
+                                
+        </congMember>
+         <congMember bioGuideId="F000463" chamber="S" congress="119" party="R" role="COMMMEMBER" state="NE">
+                                    
+              <name type="parsed">DEB FISCHER of Nebraska</name>
+                                    
+              <name type="authority-fnf">Deb Fischer</name>
+                                    
+              <name type="authority-lnf">Fischer, Deb</name>
+                                
+        </congMember>
+         <congMember bioGuideId="F000479" chamber="S" congress="119" party="D" role="COMMMEMBER" state="PA">
+                                    
+              <name type="parsed">JOHN FETTERMAN of Pennsylvania</name>
+                                    
+              <name type="authority-fnf">John Fetterman</name>
+                                    
+              <name type="authority-lnf">Fetterman, John</name>
+                                    
+              <name type="authority-other">John K. Fetterman</name>
+                                
+        </congMember>
+         <congMember bioGuideId="H000273" chamber="S" congress="119" party="D" role="COMMMEMBER" state="CO">
+                                    
+              <name type="parsed">JOHN HICKENLOOPER of Colorado</name>
+                                    
+              <name type="authority-fnf">John W. Hickenlooper</name>
+                                    
+              <name type="authority-lnf">Hickenlooper, John W.</name>
+                                    
+              <name type="authority-other">John Hickenlooper</name>
+                                
+        </congMember>
+         <congMember bioGuideId="K000367" chamber="S" congress="119" party="D" role="COMMMEMBER" state="MN">
+                                    
+              <name type="parsed">AMY KLOBUCHAR of Minnesota</name>
+                                    
+              <name type="authority-fnf">Amy Klobuchar</name>
+                                    
+              <name type="authority-lnf">Klobuchar, Amy</name>
+                                
+        </congMember>
+         <congMember bioGuideId="K000394" chamber="S" congress="119" party="D" role="COMMMEMBER" state="NJ">
+                                    
+              <name type="parsed">ANDY KIM of New Jersey</name>
+                                    
+              <name type="authority-fnf">Andy Kim</name>
+                                    
+              <name type="authority-lnf">Kim, Andy</name>
+                                
+        </congMember>
+         <congMember bioGuideId="L000570" chamber="S" congress="119" party="D" role="COMMMEMBER" state="NM">
+                                    
+              <name type="parsed">BEN RAY LUJAN of New Mexico</name>
+                                    
+              <name type="authority-fnf">Ben Ray Lujan</name>
+                                    
+              <name type="authority-lnf">Lujan, Ben Ray</name>
+                                    
+              <name type="authority-other">Ben Lujan</name>
+                                    
+              <name type="authority-other">Ben R. Lujan</name>
+                                
+        </congMember>
+         <congMember bioGuideId="L000571" chamber="S" congress="119" party="R" role="COMMMEMBER" state="WY">
+                                    
+              <name type="parsed">CYNTHIA LUMMIS of Wyoming</name>
+                                    
+              <name type="authority-fnf">Cynthia M. Lummis</name>
+                                    
+              <name type="authority-lnf">Lummis, Cynthia M.</name>
+                                    
+              <name type="authority-other">Cynthia Lummis</name>
+                                
+        </congMember>
+         <congMember bioGuideId="M000133" chamber="S" congress="119" party="D" role="COMMMEMBER" state="MA">
+                                    
+              <name type="parsed">EDWARD MARKEY of Massachusetts</name>
+                                    
+              <name type="authority-fnf">Edward J. Markey</name>
+                                    
+              <name type="authority-lnf">Markey, Edward J.</name>
+                                    
+              <name type="authority-other">Edward Markey</name>
+                                
+        </congMember>
+         <congMember bioGuideId="M000934" chamber="S" congress="119" party="R" role="COMMMEMBER" state="KS">
+                                    
+              <name type="parsed">JERRY MORAN of Kansas</name>
+                                    
+              <name type="authority-fnf">Jerry Moran</name>
+                                    
+              <name type="authority-lnf">Moran, Jerry</name>
+                                
+        </congMember>
+         <congMember bioGuideId="M001242" chamber="S" congress="119" party="R" role="COMMMEMBER" state="OH">
+                                    
+              <name type="parsed">BERNIE MORENO of Ohio</name>
+                                    
+              <name type="authority-fnf">Bernie Moreno</name>
+                                    
+              <name type="authority-lnf">Moreno, Bernie</name>
+                                
+        </congMember>
+         <congMember bioGuideId="P000595" chamber="S" congress="119" party="D" role="COMMMEMBER" state="MI">
+                                    
+              <name type="parsed">GARY PETERS of Michigan</name>
+                                    
+              <name type="authority-fnf">Gary C. Peters</name>
+                                    
+              <name type="authority-lnf">Peters, Gary C.</name>
+                                    
+              <name type="authority-other">Gary Peters</name>
+                                
+        </congMember>
+         <congMember bioGuideId="R000608" chamber="S" congress="119" party="D" role="COMMMEMBER" state="NV">
+                                    
+              <name type="parsed">JACKY ROSEN of Nevada</name>
+                                    
+              <name type="authority-fnf">Jacky Rosen</name>
+                                    
+              <name type="authority-lnf">Rosen, Jacky</name>
+                                
+        </congMember>
+         <congMember bioGuideId="S001194" chamber="S" congress="119" party="D" role="COMMMEMBER" state="HI">
+                                    
+              <name type="parsed">BRIAN SCHATZ of Hawaii</name>
+                                    
+              <name type="authority-fnf">Brian Schatz</name>
+                                    
+              <name type="authority-lnf">Schatz, Brian</name>
+                                
+        </congMember>
+         <congMember bioGuideId="S001198" chamber="S" congress="119" party="R" role="COMMMEMBER" state="AK">
+                                    
+              <name type="parsed">DAN SULLIVAN of Alaska</name>
+                                    
+              <name type="authority-fnf">Dan Sullivan</name>
+                                    
+              <name type="authority-lnf">Sullivan, Dan</name>
+                                
+        </congMember>
+         <congMember bioGuideId="S001227" chamber="S" congress="119" party="R" role="COMMMEMBER" state="MO">
+                                    
+              <name type="parsed">ERIC SCHMITT of Missouri</name>
+                                    
+              <name type="authority-fnf">Eric Schmitt</name>
+                                    
+              <name type="authority-lnf">Schmitt, Eric</name>
+                                    
+              <name type="authority-other">Eric S. Schmitt</name>
+                                
+        </congMember>
+         <congMember bioGuideId="S001232" chamber="S" congress="119" party="R" role="COMMMEMBER" state="MT">
+                                    
+              <name type="parsed">TIM SHEEHY of Montana</name>
+                                    
+              <name type="authority-fnf">Tim Sheehy</name>
+                                    
+              <name type="authority-lnf">Sheehy, Tim</name>
+                                
+        </congMember>
+         <congMember bioGuideId="T000250" chamber="S" congress="119" party="R" role="COMMMEMBER" state="SD">
+                                    
+              <name type="parsed">JOHN THUNE of South Dakota</name>
+                                    
+              <name type="authority-fnf">John Thune</name>
+                                    
+              <name type="authority-lnf">Thune, John</name>
+                                    
+              <name type="authority-other">John R. Thune</name>
+                                
+        </congMember>
+         <congMember bioGuideId="W000437" chamber="S" congress="119" party="R" role="COMMMEMBER" state="MS">
+                                    
+              <name type="parsed">ROGER WICKER of Mississippi</name>
+                                    
+              <name type="authority-fnf">Roger F. Wicker</name>
+                                    
+              <name type="authority-lnf">Wicker, Roger F.</name>
+                                    
+              <name type="authority-other">Roger Wicker</name>
+                                
+        </congMember>
+         <congMember bioGuideId="Y000064" chamber="S" congress="119" party="R" role="COMMMEMBER" state="IN">
+                                    
+              <name type="parsed">TODD YOUNG of Indiana</name>
+                                    
+              <name type="authority-fnf">Todd Young</name>
+                                    
+              <name type="authority-lnf">Young, Todd</name>
+                                    
+              <name type="authority-other">Todd C. Young</name>
+                                
+        </congMember>
+         <USCode title="28">
+                                    
+              <section detail="(d)" number="2412"></section>
+                                
+        </USCode>
+         <USCode title="47">
+                                    
+              <section number="230"></section>
+                                    
+              <section detail="(b)" number="230"></section>
+                                    
+              <section detail="(c)" number="230"></section>
+                                    
+              <section detail="(e)(3)" number="230"></section>
+                                    
+              <section detail="(f)(3)" number="230"></section>
+                                
+        </USCode>
+         <isNomination>false</isNomination>
+         <isErrata>false</isErrata>
+    </extension>
+    <name type="corporate">
+         <namePart>United States</namePart>
+         <namePart>Congress</namePart>
+         <namePart>Senate</namePart>
+         <namePart>Committee on Commerce, Science, and Transportation</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">associated name</roleTerm>
+              <roleTerm authority="marcrelator" type="code">asn</roleTerm>
+        </role>
+         <description>Government Organization</description>
+    </name>
+    <name type="personal">
+         <namePart>Tammy Baldwin</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Marsha Blackburn</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Lisa Blunt Rochester</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Ted Budd</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Maria Cantwell</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Shelley Moore Capito</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Ted Cruz</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>John R. Curtis</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Tammy Duckworth</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Deb Fischer</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>John Fetterman</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>John W. Hickenlooper</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Amy Klobuchar</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Andy Kim</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Ben Ray Lujan</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Cynthia M. Lummis</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Edward J. Markey</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Jerry Moran</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Bernie Moreno</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Gary C. Peters</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Jacky Rosen</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Brian Schatz</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Dan Sullivan</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Eric Schmitt</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Tim Sheehy</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>John Thune</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Roger F. Wicker</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Todd Young</namePart>
+         <affiliation>United States Senate</affiliation>
+         <role>
+              <roleTerm type="text">committee member</roleTerm>
+        </role>
+         <description>United States Congressional Member</description>
+    </name>
+    <name type="personal">
+         <namePart>Daphne Keller, Director of Platform Regulation, Program in Law, Science, and Technology, Stanford Law School</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">witness</roleTerm>
+              <roleTerm authority="marcrelator" type="code">wit</roleTerm>
+        </role>
+         <description>Hearing Witness</description>
+    </name>
+    <name type="personal">
+         <namePart>Nadine Farid Johnson, Policy Director, Knight First Amendment Institute</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">witness</roleTerm>
+              <roleTerm authority="marcrelator" type="code">wit</roleTerm>
+        </role>
+         <description>Hearing Witness</description>
+    </name>
+    <name type="personal">
+         <namePart>Matthew Bergman, Founding Attorney, Social Media Victims Law Center</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">witness</roleTerm>
+              <roleTerm authority="marcrelator" type="code">wit</roleTerm>
+        </role>
+         <description>Hearing Witness</description>
+    </name>
+    <name type="personal">
+         <namePart>Brad Carson, President, Americans for Responsible Innovation</namePart>
+         <role>
+              <roleTerm authority="marcrelator" type="text">witness</roleTerm>
+              <roleTerm authority="marcrelator" type="code">wit</roleTerm>
+        </role>
+         <description>Hearing Witness</description>
+    </name>
+    <relatedItem type="isReferencedBy">
+         <identifier type="Jacket citation"></identifier>
+    </relatedItem>
+    <relatedItem type="isReferencedBy">
+         <titleInfo>
+              <title>United States Code</title>
+              <partNumber>Title 28 Section 2412(d)</partNumber>
+        </titleInfo>
+         <identifier type="USC citation">28 U.S.C. 2412(d)</identifier>
+    </relatedItem>
+    <relatedItem type="isReferencedBy">
+         <titleInfo>
+              <title>United States Code</title>
+              <partNumber>Title 47 Section 230</partNumber>
+              <partNumber>Title 47 Section 230(b)</partNumber>
+              <partNumber>Title 47 Section 230(c)</partNumber>
+              <partNumber>Title 47 Section 230(e)(3)</partNumber>
+              <partNumber>Title 47 Section 230(f)(3)</partNumber>
+        </titleInfo>
+         <identifier type="USC citation">47 U.S.C. 230</identifier>
+         <identifier type="USC citation">47 U.S.C. 230(b)</identifier>
+         <identifier type="USC citation">47 U.S.C. 230(c)</identifier>
+         <identifier type="USC citation">47 U.S.C. 230(e)(3)</identifier>
+         <identifier type="USC citation">47 U.S.C. 230(f)(3)</identifier>
+    </relatedItem>
+</mods>

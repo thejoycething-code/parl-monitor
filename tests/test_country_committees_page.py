@@ -147,4 +147,4 @@ class UsHearings(unittest.TestCase):
         self.assertEqual(house["cards"][0]["ar"], ["Abortion"])          # from the bill it takes up
         self.assertIn("2 committee meetings on our issues", house["about"])
         senate = got["senate"]["cards"][0]
-        self.assertIn("not collected for the Senate", senate["s"][0]["b"])
+        self.assertIn("printed hearing record on GovInfo", senate["s"][0]["b"])

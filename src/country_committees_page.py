@@ -225,8 +225,9 @@ def us_hearings(conn, labels, today):
             "s": [{"d": day, "e": "", "ty": (kind or "meeting").title() + (" ({0})".format(status) if status in
                                                                           ("cancelled", "postponed") else ""),
                    "loc": "", "tr": url or "", "w": w,
-                   "b": "" if w or chamber == "house" else "Witnesses: not collected for the Senate (each committee "
-                                                            "posts them on its own site).", "u": url or ""}],
+                   "b": "" if w or chamber == "house" else "Witnesses: not yet published. The Senate's come from "
+                                                            "its printed hearing record on GovInfo, weeks or months "
+                                                            "after the hearing.", "u": url or ""}],
             "p": []})
     for label, cards in out.items():
         cards.sort(key=lambda c: c["od"], reverse=True)
@@ -388,7 +389,8 @@ def legs(conn, code, labels, today):
         elif studied and code == "us":
             about = ("{0} committee meetings on our issues (their own title, or a bill on our ground they take up): "
                      "click a card for the witnesses the House's meeting page lists, each linked to their statement. "
-                     "The Senate's witnesses are not collected yet. ").format(len(studied))
+                     "The Senate's witnesses come from its printed hearing records on GovInfo, published weeks or "
+                     "months after each hearing. ").format(len(studied))
         elif studied and code == "ch":
             about = CH_ABOUT.format(len(studied), released)
         elif studied:
@@ -444,8 +446,8 @@ def write(site_dir, code, name, conn, labels, today):
                 "open data (ws.parlament.ch).")
     elif code == "us":
         foot = ("Every date, meeting and witness is the committee's own, as the monitor last collected it: the House's "
-                "from its committee repository (docs.house.gov), the Senate's from senate.gov's hearing schedule, which "
-                "names no witnesses.")
+                "from its committee repository (docs.house.gov), the Senate's from senate.gov's hearing schedule, and its "
+                "witnesses from the printed hearing records on GovInfo (govinfo.gov).")
     else:
         foot = ("Every date and agenda item is the legislature's own, in its own language, as the monitor last collected it. "
                 "The editions hold committee agendas only: no inquiry, witness list, report or government response is collected.")
