@@ -20,3 +20,30 @@
   position: "NO"
   basis: "party bloc: Acento says the three against were Fuerza del Pueblo; FP's three senators were all present"
   source: https://acento.com.do/actualidad/senado-aprueba-sin-nuevas-reformas-el-codigo-penal-y-lo-envia-al-ejecutivo-9724251.html
+
+# named_only rows: the source names how these senators voted. Only they get a
+# position ("No (según la prensa)"); nothing is deduced about the others, so
+# they also serve votes whose present senators the acta cannot prove.
+
+- acta: 222
+  vote: 16
+  date: 2024-07-03
+  iniciativa: 02889-2024
+  subject: Código Penal, second discussion (20 of 22 present in favour)
+  names: [Faride Virginia Raful Soriano, Aris Yván Lorenzo Suero]
+  position: "NO"
+  named_only: true
+  basis: "named in the press: Diario Libre and Acento both say Raful and Lorenzo were the only two who voted against"
+  source: https://diariolibre.com/politica/congreso-nacional/2024/07/03/aprueban-proyecto-ley-del-nuevo-codigo-penal-sin-las-tres-causales/2775757
+  also: https://acento.com.do/actualidad/senado-aprueba-codigo-penal-sin-las-causales-y-ahora-decidiran-los-diputados-9361403.html
+
+- acta: 68
+  vote: 13
+  date: 2025-07-31
+  iniciativa: 00437-2025
+  subject: Código Penal, the Chamber's modifications in a single discussion (26 of 27 present in favour; became Ley 74-25)
+  names: [Antonio Manuel Taveras Guzmán]
+  position: "NO"
+  named_only: true
+  basis: "named in the press: Diario Libre says the one vote against was Antonio Taveras (PRM, Santo Domingo)"
+  source: https://www.diariolibre.com/politica/congreso-nacional/2025/07/31/senado-convierte-en-ley-el-codigo-penal/3200523

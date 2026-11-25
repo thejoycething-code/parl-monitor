@@ -22,7 +22,9 @@ Per-senator rows into do_votes ONLY for votes whose voters are PROVEN
 that day) and whose positions are known: unanimous of those present, or
 the dissenters named by config/do-senate-named-dissent.yaml. Each such row
 carries the label "Sí (deducido del acta)" / "No (deducido del acta y
-prensa)", which is the flag the profiles print. 'Probable' votes keep their
+prensa)", which is the flag the profiles print. A `named_only` row in that
+file stores just the senators the source names ("No (según la prensa)"),
+on any vote, proven or not, and deduces nothing about the others. 'Probable' votes keep their
 header only and are never scored (Chris, 19 November 2026).
 
 Senators are keyed 'sen/<folded name>' in do_members (role 'Senador');
@@ -59,6 +61,8 @@ SENATE_SEATS = 32
 LABEL_YES = "Sí (deducido del acta)"
 LABEL_NO = "No (deducido del acta y prensa)"
 LABEL_NOT_YES = "No o abstención (deducido del acta y prensa)"
+LABEL_PRESS_NO = "No (según la prensa)"
+LABEL_PRESS_NOT_YES = "No o abstención (según la prensa)"
 
 
 def make_client():
@@ -197,12 +201,16 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
              "total_votes": v["yes"], "present": v["present"], "members": SENATE_SEATS}
         own, areas = dr.classify_division(tax, wl, d, [])
         dr.store_division(conn, d, ref, own, areas, today)
-        if v["tier"] != "proven":
-            continue
-        proven += 1
         named = dissent.get((num, v["n"]))
         if named and str(named.get("date") or date) != str(date):
             named = None        # the same acta number in another period
+        if named and named.get("named_only"):
+            proven += v["tier"] == "proven"
+            rows += store_named_only(conn, acta, num, v, key, date, named, today)
+            continue
+        if v["tier"] != "proven":
+            continue
+        proven += 1
         positions = v["positions"]
         if not positions and named:
             positions = sa.apply_named_dissent(v, named["names"])
@@ -234,6 +242,32 @@ def store_acta(conn, acta, item, today, dissent, tax=None, wl=None):
     if not sa.complete(acta):
         _gap(conn, today, "acta {0}: a roll call did not parse to its printed count; no votes named".format(num))
     return len(resolved), proven, rows
+
+
+def store_named_only(conn, acta, num, v, key, date, named, today):
+    """A `named_only` row: the source names how these senators voted, and
+    nothing is deduced about anyone else. Used where the acta cannot prove
+    who was present for the vote (tier not 'proven'), so the yes voters stay
+    unnamed. The names must be on that day's roll calls and must not
+    outnumber the vote's not-yes count; otherwise nothing is stored and the
+    row is a gap. Returns the rows written."""
+    rolled = {sa.member_key(n) for n in acta["opening"] + acta["late"] + acta["final"]}
+    keys = [sa.member_key(n) for n in named["names"]]
+    if len(set(keys)) > v["not_yes"] or not set(keys) <= rolled:
+        _gap(conn, today, "named dissent does not fit acta {0} vote {1}".format(num, v["n"]))
+        return 0
+    pos, label = ("NO", LABEL_PRESS_NO) if named.get("position") == "NO" else ("NOT_YES", LABEL_PRESS_NOT_YES)
+    for name in named["names"]:
+        conn.execute("INSERT OR REPLACE INTO do_votes (division_key, member_key, name, party, position, label) "
+                     "VALUES (?,?,?,?,?,?)", (key, senator_key(name), name, None, pos, label))
+        conn.execute("INSERT INTO do_members (member_key, legislador_id, name, role, party, province, "
+                     "constituency, period, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "
+                     "ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
+                     (senator_key(name), 0, name, "Senador", None, None, None,
+                      "2024-2028" if (date or "") >= "2024-08-16" else "2020-2024", today, today))
+    # positions_read stays 0: only the named senators' positions are known
+    conn.execute("UPDATE do_divisions SET positions=? WHERE division_key=?", (len(named["names"]), key))
+    return len(named["names"])
 
 
 def run(conn, client, today, budget_s, log=print):

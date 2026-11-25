@@ -162,6 +162,38 @@ class StoreTest(unittest.TestCase):
             "SELECT member_key FROM do_votes WHERE division_key='sen/2026-07-22/127/002' AND position='NO'")}
         self.assertIn("sen/omar-leonel-fernandes-domingues", no)
 
+    def test_named_only_stores_just_the_named_on_an_unproven_vote(self):
+        a = acta("2026-07-22-0127")
+        for v in a["votes"]:
+            if v["n"] == "002":
+                v["present"], v["yes"] = 27, 25        # no longer equals any roll: not proven
+        v = {x["n"]: x for x in sa.resolve(a)}["002"]
+        self.assertIsNone(v["tier"])
+        row = {"names": ["Omar Leonel Fernández Domínguez", "Félix Ramón Bautista Rosario"],
+               "position": "NO", "named_only": True, "date": "2026-07-22"}
+        tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+        rows = self.conn.execute("SELECT position, label FROM do_votes WHERE division_key='sen/2026-07-22/127/002'").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [("NO", tool.LABEL_PRESS_NO)] * 2)
+        read, n = self.conn.execute("SELECT positions_read, positions FROM do_divisions "
+                                    "WHERE division_key='sen/2026-07-22/127/002'").fetchone()
+        self.assertEqual((read, n), (0, 2))
+
+    def test_named_only_that_does_not_fit_is_a_gap(self):
+        a = acta("2026-07-22-0127")
+        three = ["Omar Leonel Fernández Domínguez", "Félix Ramón Bautista Rosario", "Eduard Alexis Espiritusanto Castillo"]
+        for names in (three + ["Ricardo De Los Santos Polanco"], ["Nadie Presente"]):   # too many; not on the roll
+            self.conn.execute("DELETE FROM do_votes")
+            row = {"names": names, "position": "NO", "named_only": True, "date": "2026-07-22"}
+            tool.store_acta(self.conn, a, {"uuid": "x", "name": "x"}, self.today, {("127", "002"): row})
+            self.assertEqual(self.conn.execute(
+                "SELECT COUNT(*) FROM do_votes WHERE division_key='sen/2026-07-22/127/002'").fetchone()[0], 0)
+
+    def test_config_press_rows_are_named_only(self):
+        dissent = tool.load_dissent()
+        for key in (("222", "016"), ("68", "013")):
+            self.assertTrue(dissent[key]["named_only"])
+            self.assertEqual(dissent[key]["position"], "NO")
+
     def test_same_acta_number_in_two_periods_keeps_both(self):
         a = acta("2026-07-22-0127")
         old = dict(a, date="2022-08-16")         # acta 0127 of the 2020-24 period
