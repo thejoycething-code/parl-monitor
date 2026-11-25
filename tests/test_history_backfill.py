@@ -197,6 +197,21 @@ class RunTests(unittest.TestCase):
         self.assertEqual(sorted(k[2] for k in hb.progress(self.conn)), ["t6", "t8"])
         self.assertEqual(list(hb.only_periods(self.p.periods, env={})), list(self.p.periods))
 
+    def test_hb_redo_reads_named_done_periods_again(self):
+        # 25 November 2026: Brazil's Senate speeches of 2015 and 2016 needed a
+        # second reader after their periods were done.
+        from unittest import mock
+        r = Runner([(0, "ok\n")] * 4)
+        self.assertEqual(self.run_(r), hb.EXIT_OK)                  # all done
+        r2 = Runner([(0, "ok\n")] * 2)
+        with mock.patch.dict(os.environ, {hb.PERIODS_ENV: "t8"}):
+            self.assertEqual(self.run_(r2), hb.EXIT_OK)
+        self.assertEqual(r2.calls, [])                              # done stays done
+        with mock.patch.dict(os.environ, {hb.PERIODS_ENV: "t8", hb.REDO_ENV: "1"}):
+            self.assertEqual(self.run_(r2), hb.EXIT_OK)
+        self.assertEqual([c[0][2] for c in r2.calls], ["8"])
+        self.assertIsNone(hb.redo_periods(self.p, "2010-01-01", env={hb.REDO_ENV: "1"}))
+
     def test_a_period_whose_host_is_spent_is_not_started(self):
         # 20 November 2026: US speeches 2017 began after the Senate years had
         # sent the job's 6,000 requests to www.govinfo.gov and was marked failed.

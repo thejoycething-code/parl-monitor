@@ -20,6 +20,9 @@
 #                   after the pull less 25 minutes (tools/collector_budget.sh)
 #     HB_FORCE_HOURS=1  run a plan with quiet hours (Germany's abgeordnetenwatch:
 #                   22:00-06:00 London) outside them
+#     HB_PERIODS    only these periods ("2016,2015")
+#     HB_REDO=1     with HB_PERIODS: read those periods again even when done
+#                   (a collector that learned to read more, 25 November 2026)
 #     HB_SKIP_WHEN_DONE=1  with HB_COUNTRY/HB_KIND: exit 0 at once, before the
 #                   pull, when every period of the plan is done
 #     HB_PLANS      instead of HB_COUNTRY/HB_KIND: "nl:votes pl:votes uk:questions",

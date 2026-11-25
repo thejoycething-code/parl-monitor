@@ -490,12 +490,120 @@ def _ymd(iso):
     return iso.replace("-", "")
 
 
+# --- the Senate before 2017, one senator at a time (25 November 2026) ---------------
+#
+# Probed from the Mini on 25 November 2026: the plenary list answers Sessoes
+# null for every 2015 and 2016 window, even one day on which senators spoke,
+# but each senator's own list (senador/{codigo}/discursos) has them, with the
+# Senate's summary and index; the texts (discurso/texto-integral) carry the
+# usual "O SR. NAME (PARTY - UF) -" label. The list names no session, so a
+# speech is kept by its date. Senators come from each legislature's list
+# (legislature 54 began 1 February 2011, one every four years); 250 in the
+# 55th, so a year is about 250 list requests. Only for SENADO_BY_SENATOR:
+# other years keep the plenary list, which names the session.
+# The years the plenary list has nothing for (2014 and 2017 answer).
+SENADO_BY_SENATOR = ("2015-01-01", "2016-12-31")
+SENADOR_LIST = ("https://legis.senado.leg.br/dadosabertos/senador/{0}/discursos.json"
+                "?dataInicio={1}&dataFim={2}")
+SENADO_LEGISLATURA = "https://legis.senado.leg.br/dadosabertos/senador/lista/legislatura/{0}.json"
+SENADOR_WINDOW_DAYS = 366
+
+
+def legislatures(since, until):
+    """The Senate legislatures that sat between two ISO dates (54: 2011-2015)."""
+    def leg(iso):
+        y, m = int(iso[:4]), int(iso[5:7])
+        if m < 2:
+            y -= 1
+        return 54 + (y - 2011) // 4
+    return list(range(leg(since), leg(until) + 1))
+
+
+def _codes(obj, out):
+    """Every CodigoParlamentar in a JSON tree, in order."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k == "CodigoParlamentar" and str(v or "").strip():
+                code = str(v).strip()
+                if code not in out:
+                    out.append(code)
+            else:
+                _codes(v, out)
+    elif isinstance(obj, list):
+        for v in obj:
+            _codes(v, out)
+    return out
+
+
+def listed_senador_speeches(obj):
+    """The same dicts as listed_senado_speeches, from one senator's
+    DiscursosParlamentar JSON; Senate (SF) speeches only, keyed by date."""
+    par = ((obj or {}).get("DiscursosParlamentar") or {}).get("Parlamentar") or {}
+    ident = par.get("IdentificacaoParlamentar") or {}
+    code = str(ident.get("CodigoParlamentar") or "").strip() or None
+    nome = (ident.get("NomeParlamentar") or "").strip()
+    out = []
+    for p in _many((par.get("Pronunciamentos") or {}).get("Pronunciamento")):
+        if (p.get("SiglaCasaPronunciamento") or "SF").strip() != "SF":
+            continue
+        pid = str(p.get("CodigoPronunciamento") or "").strip()
+        if not pid:
+            continue
+        uso = p.get("TipoUsoPalavra") or {}
+        data = (p.get("DataPronunciamento") or "")[:10] or None
+        out.append({
+            "sessao": "d{0}".format(data or pid), "sessao_desc": "Sessão de {0}".format(data),
+            "data": data, "id": pid,
+            "fase": (uso.get("Descricao") or uso.get("Sigla") or "").strip(),
+            "nome": nome, "tipo": "Senador", "codigo": code,
+            "partido": (p.get("SiglaPartidoParlamentarNaData") or "").strip() or None,
+            "uf": (p.get("UfParlamentarNaData") or "").strip() or None,
+            "indexacao": (p.get("Indexacao") or "").strip(),
+            "sumario": (p.get("TextoResumo") or "").strip(),
+            "text_url": SENADO_TEXT.format(pid)})
+    return out
+
+
+def senador_speeches(run, since, until):
+    """(listed, failed) for since..until from each senator's own list."""
+    codes, failed = [], 0
+    for n in legislatures(since, until):
+        try:
+            _codes(run.client.get_json(SENADO_LEGISLATURA.format(n), FEED,
+                                       "senado-legislatura-{0}".format(n), timeout=120), codes)
+        except (FetchError, ValueError) as exc:
+            failed += 1
+            run.gap("Senate legislature {0} list unreadable: {1}".format(n, str(exc)[:100]))
+    listed = []
+    for code in codes:
+        if run.out_of_time("Senate speech lists by senator", len(listed)):
+            break
+        for start, end in windows(since, until, SENADOR_WINDOW_DAYS):
+            try:
+                obj = run.client.get_json(SENADOR_LIST.format(code, _ymd(start), _ymd(end)),
+                                          FEED, "senador-{0}-discursos-{1}-{2}".format(
+                                              code, start, end), timeout=120)
+                listed += listed_senador_speeches(obj)
+            except (FetchError, ValueError) as exc:
+                failed += 1
+                run.gap("Senate speeches of senator {0}, {1} to {2}, unreadable: {3}".format(
+                    code, start, end, str(exc)[:80]))
+    return listed, failed
+
+
 def senado_speeches(run):
     until = getattr(run, "until", None) or run.today
     listed, failed = [], 0
     if run.out_of_time("Senate speech lists", 0):
         return
+    lo, hi = max(run.since, SENADO_BY_SENATOR[0]), min(until, SENADO_BY_SENATOR[1])
+    if lo <= hi:
+        got, bad = senador_speeches(run, lo, hi)
+        listed += got
+        failed += bad
     for start, end in windows(run.since, until, SENADO_WINDOW_DAYS):
+        if SENADO_BY_SENATOR[0] <= start and end <= SENADO_BY_SENATOR[1]:
+            continue                    # the plenary list is empty there
         if run.out_of_time("Senate speech lists", len(listed)):
             break
         try:

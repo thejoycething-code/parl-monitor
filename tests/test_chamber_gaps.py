@@ -549,6 +549,65 @@ class BrazilTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT status FROM br_record_reads WHERE "
                                       "feed = 'speech-file'").fetchone()[0], "read")
 
+    def test_senate_2015_and_2016_are_read_one_senator_at_a_time(self):
+        # 25 November 2026: the plenary list answers Sessoes null for 2015 and
+        # 2016 (probed from the Mini), but each senator's own list has the
+        # speeches. Shapes as probed (DiscursosParlamentar v5, senator 5012,
+        # speech 411831 of 10 March 2015); the texts here are made up.
+        lista = {"ListaParlamentarLegislatura": {"Parlamentares": {"Parlamentar": [
+            {"IdentificacaoParlamentar": {"CodigoParlamentar": "5012"}},
+            {"IdentificacaoParlamentar": {"CodigoParlamentar": "4981"}}]}}}
+        mine = {"DiscursosParlamentar": {"Parlamentar": {
+            "IdentificacaoParlamentar": {"CodigoParlamentar": "5012",
+                                         "NomeParlamentar": "Randolfe Rodrigues"},
+            "Pronunciamentos": {"Pronunciamento": [
+                {"CodigoPronunciamento": "411831", "DataPronunciamento": "2015-03-10",
+                 "TipoUsoPalavra": {"Sigla": "DIS", "Descricao": "Discurso"},
+                 "SiglaPartidoParlamentarNaData": "PSOL", "UfParlamentarNaData": "AP",
+                 "SiglaCasaPronunciamento": "SF",
+                 "TextoResumo": "Defesa da vida desde a concepção e críticas ao aborto.",
+                 "Indexacao": "ABORTO, VIDA"},
+                {"CodigoPronunciamento": "411900", "DataPronunciamento": "2015-03-11",
+                 "TipoUsoPalavra": {"Sigla": "DIS"}, "SiglaCasaPronunciamento": "SF",
+                 "TextoResumo": "Obras na BR-156.", "Indexacao": "RODOVIA"},
+                {"CodigoPronunciamento": "999", "DataPronunciamento": "2015-03-12",
+                 "SiglaCasaPronunciamento": "CN", "TextoResumo": "Aborto.",
+                 "Indexacao": "ABORTO"}]}}}}
+        other = {"DiscursosParlamentar": {"Parlamentar": {
+            "IdentificacaoParlamentar": {"CodigoParlamentar": "4981"}}}}
+        text = ("O SR. RANDOLFE RODRIGUES (Bloco Socialismo e Democracia/PSOL - AP. Sem "
+                "revisão do orador.) - Sr. Presidente, defendo a vida desde a concepção e sou "
+                "contra o aborto e a legalização do aborto no Brasil.\n"
+                "O SR. PRESIDENTE (Renan Calheiros. PMDB - AL) - Obrigado, Senador.")
+        client = FakeClient({"ListarDiscursosPlenario": "<sessoesDiscursos/>",
+                             "legislatura/54.json": lista, "legislatura/55.json": lista,
+                             "senador/5012/discursos.json": mine,
+                             "senador/4981/discursos.json": other,
+                             "texto-integral/411831": text})
+        conn = store()
+        run = run_for("br", conn, client, "2015-01-01")
+        run.until = "2015-12-31"
+        self.br.senado_speeches(run)
+        self.assertNotIn("plenario/lista/discursos", client.fetched)
+        self.assertEqual(client.fetched.count("senador/5012/discursos.json"), 1)
+        self.assertNotIn("texto-integral/999", client.fetched)      # Congress, not SF
+        rows = conn.execute("SELECT speech_id, speaker, chamber, date, doc_id, text FROM "
+                            "br_speeches").fetchall()
+        self.assertEqual([tuple(r[:5]) for r in rows],
+                         [("sf-411831", "Randolfe Rodrigues", "Senado Federal", "2015-03-10",
+                           "senado-sessao-d2015-03-10")])
+        self.assertNotIn("Obrigado, Senador", rows[0][5])
+        self.assertEqual(self.br.legislatures("2011-01-01", "2011-12-31"), [53, 54])
+
+    def test_senate_years_around_the_gap_keep_the_plenary_list(self):
+        client = FakeClient({"ListarDiscursosPlenario": "<sessoesDiscursos/>",
+                             "plenario/lista/discursos": {"DiscursosSessao": {}}})
+        run = run_for("br", store(), client, "2014-01-01")
+        run.until = "2014-12-31"
+        self.br.senado_speeches(run)
+        self.assertFalse([f for f in client.fetched if "legislatura" in f or "senador/" in f])
+        self.assertIn("plenario/lista/discursos", client.fetched)
+
     def test_senate_lists_stay_inside_a_month(self):
         # 15 November 2026: 25 February to 27 March failed in every year.
         import datetime

@@ -1934,3 +1934,14 @@ and explanatory-notes PDFs its Publications endpoint links to, on
 publications.parliament.uk, answer our reader with HTTP 403. Extent is kept by
 hand in `config/bill-extent.yaml` (or read from a title that names it) for the
 target lists and drafted asks (src/mp_brief.py `bill_extent`).
+
+## legis.senado.leg.br: no plenary speech list for 2015 and 2016 (2026-11-25)
+
+`/dadosabertos/plenario/lista/discursos/{ymd}/{ymd}.json` answers 200 with
+`Sessoes: null` for every 2015 and 2016 window, even a single day on which
+senators spoke (probed from the Mini, 10 March 2015); 2014 and 2017 answer.
+Each senator's own list, `/dadosabertos/senador/{codigo}/discursos.json?dataInicio=&dataFim=`
+(DiscursosParlamentar v5), has the speeches with TextoResumo and Indexacao but no
+session code, and `/discurso/texto-integral/{id}` gives the text with the usual
+label. tools/br_chamber.py reads those two years one senator at a time
+(senators from `/senador/lista/legislatura/{n}.json`; 250 in the 55th).
